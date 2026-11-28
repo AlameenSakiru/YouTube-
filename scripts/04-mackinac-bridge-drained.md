@@ -79,3 +79,7 @@ The Line 5 question is asked neutrally, with both sides given in the script, so 
 | Alpena–Amberley Ridge in Lake Huron: exposed about 9,000 years ago when the lake was about 330 ft lower; at least 60 stone constructions thought to be Paleo-Indian caribou hunting blinds | Wikipedia, "Lake Huron" |
 
 Still to confirm before upload: the month of the 2018 anchor strike (left out of the script), and the current status of the Line 5 tunnel in late 2026 (the script says only that it "has been planned since 2018" and that the pipes are "still here").
+
+## Correction (28 November 2026)
+
+The video says the Cedarville lies "in two pieces" (3:10) and "in her two halves" (5:39), following Wikipedia. That is wrong: the Straits of Mackinac Shipwreck Preserve describes her as intact, on her starboard side, her forward section about 45 degrees from fully inverted (https://www.straitspreserve.com/shipwrecks/cedarville/). A viewer who knows the wreck pointed it out. Lesson: check a wreck's condition against the preserve or dive sources, not only Wikipedia.

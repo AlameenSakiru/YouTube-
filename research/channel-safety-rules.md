@@ -61,3 +61,7 @@ It is a monetization rule, judged on the channel as a whole, and the decision ca
 - https://www.techtimes.com/articles/320629/20260715/youtube-wiped-35m-subscribers-over-ai-slop-now-its-judging-your-taste.htm
 - https://www.awarexone.com/research/youtube-demonetized-unsatisfying-or-off-putting-content-reapply
 - https://keepmonetized.com/guides/reused-vs-inauthentic-content/
+
+## Fact-checking lesson (28 November 2026)
+
+Video 4 said the Cedarville lies in two pieces (from Wikipedia); she is intact and mostly upside down (Straits of Mackinac Shipwreck Preserve). For every wreck: check its condition and position against the preserve, a dive guide or a survey report as well as Wikipedia, and say "according to" when sources disagree.
