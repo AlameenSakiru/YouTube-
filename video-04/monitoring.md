@@ -21,3 +21,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-11-27 09:03 | No change | Public counter did not move in 3 hours (likely frozen or cached, as subscribers also stayed at 71) | |
 | 2026-11-27 12:03 | No change | 628 → 701 public views over 6 hours (counter froze at 09:03), about 12 an hour | |
 | 2026-11-28 14:37 | No change | Surge: 861 → 1,203 public views in 2 hours (170 an hour, up from 12); passed 1,000; subscribers 222 → 265 | Rule: change nothing while it climbs |
+| 2026-11-28 16:36 | No change | Breakout: 1,203 → 6,130 public views in 2 hours (about 2,470 an hour); subscribers 294. A Mackinac Bridge news video ("The Mackinac Bridge Just Took a Turn Nobody Saw Coming", Infinity News, 203K in 2 days) is in search right now | Rule: change nothing while it climbs |
