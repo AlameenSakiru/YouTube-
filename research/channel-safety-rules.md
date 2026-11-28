@@ -65,3 +65,11 @@ It is a monetization rule, judged on the channel as a whole, and the decision ca
 ## Fact-checking lesson (28 November 2026)
 
 Video 4 said the Cedarville lies in two pieces (from Wikipedia); she is intact and mostly upside down (Straits of Mackinac Shipwreck Preserve). For every wreck: check its condition and position against the preserve, a dive guide or a survey report as well as Wikipedia, and say "according to" when sources disagree.
+
+## Narrator decision (28 November 2026)
+
+The user decided to keep the AI narrator (the channel is an automation). Viewers have criticised the AI voice, the AI pictures and one mispronunciation (video 3, "Sault Sainte Marie"). To keep the AI voice from hurting the channel:
+- every script gets a pronunciation table and spells tricky names the way they are said ("Soo", "Mackinaw");
+- listen to every section for mispronounced names before editing;
+- keep the "Altered or synthetic content: Yes" disclosure and the AI line in each description;
+- the value has to come from the research, the story and the original graphics, which the inauthentic-content and unsatisfying-content rules look at.
