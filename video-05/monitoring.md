@@ -26,3 +26,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-11-28 00:03 | No change | 118 public views after 29 hours (6 an hour) | |
 | 2026-11-28 04:52 | No change | 118 → 219 public views in 4.8 hours (21 an hour, up from 6), likely from video 3 | |
 | 2026-11-28 18:36 | No change | Picking up: 275 → 374 public views in 2 hours (50 an hour, up from 3), likely from video 4's end screen during its breakout; subscribers 341 | |
+| 2026-11-28 20:36 | No change | 48 hours passed at 19:00 UTC: 469 public views (47 an hour). Reach and Engagement screenshots requested | Waiting for the screenshots |
