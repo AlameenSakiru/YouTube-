@@ -42,3 +42,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-11-28 08:19 | No change | Studio: 19.8K views, 917 watch hours (about 2:47 a view) | Still climbing |
 | 2026-11-28 12:37 | No change | Passed 20,000 public views (20,243); 189 an hour, slowing from the overnight peak of about 1,060; subscribers 222 | Slowing |
 | 2026-11-28 20:36 | No change | 22,727 → 24,815 public views in 2 hours (about 1,040 an hour); subscribers 424 (+83 in 2 hours) | Climbing again |
+| 2026-11-28 21:41 | No change | Studio: 28.0K views, 1.2K watch hours. With video 4 (742 hours) the channel is near 2,000 watch hours | Still climbing |
