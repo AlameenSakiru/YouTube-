@@ -40,11 +40,11 @@ The pictures in this video are AI illustrations, not photographs or footage of t
 12:18 Your verdict
 
 Sources:
-SS Henry B. Smith (Wikipedia): https://en.wikipedia.org/wiki/SS_Henry_B._Smith
-Great Lakes Storm of 1913 (Wikipedia): https://en.wikipedia.org/wiki/Great_Lakes_Storm_of_1913
-Henry B. Smith shipwreck found near Marquette (HuffPost, June 2013): https://huffingtonpost.com/2013/06/10/henry-b-smith-shipwreck_n_3415966.html
-Lake Superior shipwreck believed to be Henry B. Smith (UPI, June 2013): https://www.upi.com/Science_News/2013/06/11/Lake-Superior-shipwreck-believed-to-be-Henry-B-Smith/4331370950857/
-Video confirms 1913 Lake Superior shipwreck (MPR News, July 2013): https://www.mprnews.org/story/2013/07/01/video-confirms-1913-lake-superior-shipwreck
+SS Henry B. Smith (Wikipedia)
+Great Lakes Storm of 1913 (Wikipedia)
+Henry B. Smith shipwreck found near Marquette (HuffPost, June 2013)
+Lake Superior shipwreck believed to be Henry B. Smith (UPI, June 2013)
+Video confirms 1913 Lake Superior shipwreck (MPR News, July 2013)
 
 #LakeSuperior #Shipwreck #GreatLakes
 ```
