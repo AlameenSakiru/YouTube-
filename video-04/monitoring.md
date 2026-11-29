@@ -27,3 +27,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-11-28 21:39 | No change | Studio: 17.6K views, 742 watch hours (about 2:32 a view) | Still climbing |
 | 2026-11-28 22:37 | No change | 9,417 → 13,723 public views in 2 hours (about 2,150 an hour); subscribers passed 500 (520) | Still climbing |
 | 2026-11-29 00:36 | No change | Viral: 13,723 → 23,444 public views in 2 hours (about 4,870 an hour); subscribers 669 (+149 in 2 hours) | Still climbing |
+| 2026-11-29 02:37 | No change | 23,444 → 37,183 public views in 2 hours (about 6,840 an hour), now the biggest video on the channel; subscribers 809 | Still climbing |
