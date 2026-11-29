@@ -33,3 +33,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-11-29 16:36 | No change | Second wave: 81,724 → 88,623 public views in 2 hours (about 3,450 an hour, up from 1,820); subscribers 1,390 | Still climbing |
 | 2026-11-29 18:02 | No change | A diver who has dived the Cedarville many times: "upside down and split but still pretty much intact", propeller removed, unloading boom still on her. The correction line should say "largely intact", not "in one piece" | |
 | 2026-11-29 18:36 | No change | Public counter shows "99K" (about 5,200 an hour, third surge); subscribers 1,540. Video 6 went live at about 18:13 UTC | Still climbing |
+| 2026-11-29 20:36 | No change | Passed 100,000 public views (110,804; about 5,900 an hour); subscribers 1,670 | Still climbing |
