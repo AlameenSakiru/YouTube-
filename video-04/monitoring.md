@@ -28,3 +28,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-11-28 22:37 | No change | 9,417 → 13,723 public views in 2 hours (about 2,150 an hour); subscribers passed 500 (520) | Still climbing |
 | 2026-11-29 00:36 | No change | Viral: 13,723 → 23,444 public views in 2 hours (about 4,870 an hour); subscribers 669 (+149 in 2 hours) | Still climbing |
 | 2026-11-29 02:37 | No change | 23,444 → 37,183 public views in 2 hours (about 6,840 an hour), now the biggest video on the channel; subscribers 809 | Still climbing |
+| 2026-11-29 04:36 | No change | 37,183 → 47,679 public views in 2 hours (about 5,280 an hour, slightly down overnight); subscribers 989, eleven short of 1,000; estimated channel watch hours about 3,600 | Still climbing |
