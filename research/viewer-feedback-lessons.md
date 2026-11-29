@@ -1,0 +1,45 @@
+# What the comments taught us (videos 3 to 5, up to 29 November 2026)
+
+Read this before writing every new script. Each lesson comes from real viewer comments during the breakouts of videos 3 and 4.
+
+## Who is watching
+
+- **Locals and people who know the lakes:** Michiganders who have crossed the bridge for 60 years, a retired mariner, a sailor's son, people who dive the wrecks. They spot every wrong detail, and they love sharing what they know.
+- **They come with stories.** A father who sailed Lake Superior after World War II; a Beetle lifted by the wind on the Mackinac Bridge in the 1970s. Comments like these are the channel's best engagement.
+- **They argue theories.** The Fitzgerald debate (the shoal, the hatches, her own hull, the waves, the captain) brought the longest threads. The guess and verdict questions work.
+
+## Mistakes viewers caught, and the rule for each
+
+| What happened | Rule from now on |
+|---|---|
+| Video 3 narration said "Salt Sant Marie" for Sault Ste. Marie; three viewers caught it, one called the channel a scam | Spell every local name the way it is said ("Soo", "Mackinaw", "Mar-KET"), keep a pronunciation table, and check every voice file for names before editing |
+| Video 4 said the Cedarville lies "in two pieces"; she is intact and mostly upside down (Wikipedia was wrong) | Check a wreck's condition and position with the preserve, dive guides or survey reports, not only Wikipedia |
+| Viewers disputed where Superior Shoal is | Show the source on screen (coordinates, "charted at", "according to") and say so when sources disagree |
+| "Could have at least found a correct picture of the Cedarville" and "horrible AI graphics" | Ships must look like the real ship (hull shape, where the pilothouse and funnel are, colours). Where a free public-domain photo exists (Library of Congress, NOAA, government archives), show it once, labelled, next to the illustrations |
+| YouTube's suggested replies used the wrong term ("hogging" for a ship held up at both ends) | Use technical terms correctly in scripts and replies (sagging: ends supported, middle unsupported; hogging: middle supported, ends unsupported) |
+| "You drained Lake Superior?" and "Where will the water go?" | Any hypothetical premise must be explained in the first 30 seconds, on screen as well as spoken. (The "We Drained" format is retired from video 6 on.) |
+| "Mackinac" in the captions, "Mackinaw" in the narration confused a viewer | The first time a name is spelled differently from how it is said, show it on screen once: MACKINAC (SAID "MACKINAW") |
+| Complaints about the AI voice | The user chose to keep the AI narrator. Answer honestly, never pretend it is human, keep the AI disclosure |
+
+## Topics that pull people in
+
+- **Theory debates with a verdict:** what really sank a ship. Present the evidence fairly, name the official finding, let viewers vote.
+- **Documented details viewers love:** the steward's testimony about the Fitzgerald's keel, the raised load line, Captain Cooper's account, the radar and beacon failures that night.
+- **Geology under the water:** viewers added that glacial lakes drained across the Upper Peninsula; there is appetite for how the lakes formed.
+- **Ideas viewers raised for future videos:** World War II planes in Lake Michigan; the Mackinac Bridge's own history; the Straits' other wrecks; more lost ships "found years later".
+
+## Handle with care
+
+- **Politics (Line 5, the tunnel, named politicians):** stay neutral in videos and replies. Never take a side, never reply to digs at politicians or the state. Vary the wording of replies so they don't look copy-pasted.
+- **The dead:** wrecks are graves. No detail about bodies, no speculating about the crew's last moments, no blaming a dead captain as fact.
+- **Unproven claims in comments** (welding rods in the keel, a captain chasing a record): never repeat them as fact in replies or scripts.
+
+## Already applied to video 6
+
+Pronunciation table and phonetic spelling ("Soo", Marquette, Keweenaw); all voice files checked; facts checked against the 2013 news reports, not only Wikipedia; the camera and wreck details corrected before recording; "Illustration" and "approximate" labels on the maps and diagrams; the sagging diagram ("a wave under each end") described correctly; the crew treated as a grave, with no detail.
+
+## Still to do from video 7
+
+- One real public-domain photo of the main ship where one exists, labelled.
+- The on-screen pronunciation note for names spelled differently from how they're said.
+- A second source for every wreck's condition and position.
