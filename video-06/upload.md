@@ -60,7 +60,7 @@ Left out on purpose: "footage", "wreck video" and "ROV" (there is no real footag
 ## Settings
 
 - **File:** upload `A Ship Vanished in Lake Superior in 1913.mp4` (already named, with the title and channel name in its details and no encoder tags)
-- **Thumbnail:** your own from the Flow thumbnail prompts; send it and I add the text (suggested: LOST 1913 · FOUND 2013)
+- **Thumbnail:** `thumbnails/thumb-main.jpg` (yours: "100 YEARS LOST" over the wreck in a camera light, 1280×720)
 - **Audience:** No, it's not made for kids
 - **Altered or synthetic content:** Yes
 - **Subtitles:** upload `subtitles-en.srt` under Subtitles, English, Upload file, With timing
