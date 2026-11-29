@@ -17,3 +17,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 |---|---|---|---|
 | 2026-11-29 about 18:13 | Published (about 7:13 PM Nigeria time) with the user's "100 YEARS LOST" thumbnail | Video 4 was at about 99,000 views and 5,000 an hour; subscribers 1,540 | |
 | 2026-11-29 20:36 | No change | 177 public views after 2.4 hours (about 84 an hour) | |
+| 2026-11-29 22:37 | No change | 560 public views after 4.4 hours (191 an hour, up from 84) | |
