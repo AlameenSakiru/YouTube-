@@ -13,7 +13,7 @@ Read this before writing every new script. Each lesson comes from real viewer co
 | What happened | Rule from now on |
 |---|---|
 | Video 3 narration said "Salt Sant Marie" for Sault Ste. Marie; three viewers caught it, one called the channel a scam | Spell every local name the way it is said ("Soo", "Mackinaw", "Mar-KET"), keep a pronunciation table, and check every voice file for names before editing |
-| Video 4 said the Cedarville lies "in two pieces"; she is intact and mostly upside down (Wikipedia was wrong) | Check a wreck's condition and position with the preserve, dive guides or survey reports, not only Wikipedia |
+| Video 4 said the Cedarville lies "in two pieces"; the preserve says intact, and a diver who knows her says "upside down and split but still pretty much intact" (so neither "two halves" nor "one piece" is quite right) | Check a wreck's condition and position with the preserve, dive guides or survey reports, not only Wikipedia |
 | Viewers disputed where Superior Shoal is | Show the source on screen (coordinates, "charted at", "according to") and say so when sources disagree |
 | "Could have at least found a correct picture of the Cedarville" and "horrible AI graphics" | Ships must look like the real ship (hull shape, where the pilothouse and funnel are, colours). Where a free public-domain photo exists (Library of Congress, NOAA, government archives), show it once, labelled, next to the illustrations |
 | YouTube's suggested replies used the wrong term ("hogging" for a ship held up at both ends) | Use technical terms correctly in scripts and replies (sagging: ends supported, middle unsupported; hogging: middle supported, ends unsupported) |
@@ -26,7 +26,7 @@ Read this before writing every new script. Each lesson comes from real viewer co
 - **Theory debates with a verdict:** what really sank a ship. Present the evidence fairly, name the official finding, let viewers vote.
 - **Documented details viewers love:** the steward's testimony about the Fitzgerald's keel, the raised load line, Captain Cooper's account, the radar and beacon failures that night.
 - **Geology under the water:** viewers added that glacial lakes drained across the Upper Peninsula; there is appetite for how the lakes formed.
-- **Ideas viewers raised for future videos:** World War II planes in Lake Michigan; the Mackinac Bridge's own history; the Straits' other wrecks; more lost ships "found years later".
+- **Ideas viewers raised for future videos:** the salt mines under Detroit and Lake Huron, left by an ancient sea (a 64-year-old Michigander subscribed over it); World War II planes in Lake Michigan; the Mackinac Bridge's own history; the Straits' other wrecks; more lost ships "found years later".
 
 ## Handle with care
 
