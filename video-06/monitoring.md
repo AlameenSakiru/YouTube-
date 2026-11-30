@@ -19,3 +19,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-11-29 20:36 | No change | 177 public views after 2.4 hours (about 84 an hour) | |
 | 2026-11-29 22:37 | No change | 560 public views after 4.4 hours (191 an hour, up from 84) | |
 | 2026-11-30 00:37 | No change | 1,304 public views after 6.4 hours (about 370 an hour, rising every check) | |
+| 2026-11-30 02:36 | No change | 2,247 public views after 8.4 hours (about 470 an hour, still rising) | |
