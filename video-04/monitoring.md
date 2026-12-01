@@ -36,3 +36,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-11-29 20:36 | No change | Passed 100,000 public views (110,804; about 5,900 an hour); subscribers 1,670 | Still climbing |
 | 2026-12-01 02:37 | No change | Passed 200,000 public views (217,743); about 2,700 an hour over the last 22 hours, slowing; subscribers 2,920 | Slowing |
 | 2026-12-01 04:36 | No change | 226,320 public views (about 4,300 an hour, up from about 2,700 a day earlier); channel subscribers passed 3,000 (3,030) | Still climbing |
+| 2026-12-01 20:37 | No change | Passed 250,000 public views (254,825); about 3,100 an hour, up from about 1,600 two hours earlier (US afternoon); subscribers 3,310 | Still climbing |
