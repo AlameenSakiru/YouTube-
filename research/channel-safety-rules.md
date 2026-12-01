@@ -51,6 +51,22 @@ It is a monetization rule, judged on the channel as a whole, and the decision ca
 
 **Before publishing each video, ask:** would a viewer finish it knowing something true they did not know before, and would they feel the title was honest? If either answer is no, fix the video first.
 
+## Format and title-shape log (added 1 December 2026)
+
+The user asked to keep a note of repeated patterns. The two-in-a-row rule (rule 1) covers the **title shape** as well as the video format: no more than two videos in a row with the same title shape, and never three in a row with the same format. Check this table before choosing every title, and add a row when a video is published.
+
+| Video | Format | Title (as live) | Title shape |
+|---|---|---|---|
+| 1 | Explainer (a natural disaster) | The Lake Michigan Tsunami That Killed 8 in Chicago on a Calm, Sunny Morning | "The [place] [event] That [fact]" |
+| 2 | Explainer (a natural disaster) | Buffalo's Deadliest Natural Disaster Came From Lake Erie, Not Snow | "[Place]'s [superlative] came from X, not Y" |
+| 3 | Investigation | Something About the Edmund Fitzgerald's Wreck No Longer Makes Sense (first published as "Did a Hidden Mountain Sink the Edmund Fitzgerald?") | Curiosity statement |
+| 4 | "We Drained" (another channel's format, retired) | We Drained the Water Under the Mackinac Bridge. Here's What Was Hidden. | "We Drained X. Here's What Was Hidden." |
+| 5 | "We Drained" (retired) | We Drained the Edmund Fitzgerald's Graveyard. Here's What Was Hidden. | Same as video 4 |
+| 6 | Investigation (single-ship mystery) | A Ship Vanished in Lake Superior in 1913. It Was Found 100 Years Later. | Two sentences: "A ship [event] in [place]. [Twist]." |
+| 7 (planned) | Investigation (single-ship, with a verdict) | A Freighter Sank Near the Mackinac Bridge. Her Captain Took the Blame. | **Same as video 6** (second in a row) |
+
+**Same-pattern warning for video 8:** videos 6 and 7 share both the format (investigation) and the title shape (two sentences: a ship, a place, then a twist). Video 8 must use a **different format** (for example a history explainer or a "how it works" story; the WWII carriers on Lake Michigan suit this) **and a different title shape** (not "A [ship] [verb] … . [Twist]."). Video 9 can return to an investigation.
+
 ## Sources
 
 - https://www.searchenginejournal.com/youtube-targets-mass-produced-content-in-monetization-update/550337/
