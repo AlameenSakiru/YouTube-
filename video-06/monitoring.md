@@ -22,3 +22,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-11-30 02:36 | No change | 2,247 public views after 8.4 hours (about 470 an hour, still rising) | |
 | 2026-11-30 04:37 | No change | 3,814 public views after 10.4 hours (about 780 an hour, still rising) | |
 | 2026-12-01 02:37 | No change | 8,603 public views after 32 hours (about 220 an hour over the last 22; no checks ran 06:00 to 00:00 UTC while the session restarted) | |
+| 2026-12-01 18:36 | No change | 48 hours passed at 18:13 UTC: 11,275 public views (97 an hour, up from 40 two hours earlier as US afternoon traffic arrives). Reach and Engagement screenshots requested | Waiting for the screenshots |
