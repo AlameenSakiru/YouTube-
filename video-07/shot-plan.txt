@@ -6,8 +6,7 @@
 == 1
 F|H|on the morning of the seventh|THE SIGNATURE IMAGE: the Cedarville steaming through thick grey fog, her shape soft in the mist
 G|-|toward the mackinaw bridge|Location card: STRAITS OF MACKINAC (SAID "MACKINAW") · 7 MAY 1965
-F|H|she was almost six hundred feet|Low close shot of her grey bow cutting fast through flat water in fog, white bow wave
-G|-|loaded with limestone and going at|Card: 588 FT · LIMESTONE · FULL SPEED
+F|H|loaded with limestone and going at|Low close shot of her grey bow cutting fast through flat water in fog, white bow wave
 F|H|somewhere ahead of her in the|The faint dark shape of another ship far off in the fog
 F|H|both ships tried to use their|A 1960s pilothouse, an officer from behind with a radio handset, windows white with fog
 G|-|and both captains had a plan|Diagram: two ships, two dotted passing plans that do not match
@@ -23,6 +22,7 @@ G|-|so who was really to blame|Case file: three cards face down, THE CAPTAIN · 
 F|H|let's go through the evidence the|The Cedarville's lit pilothouse at the bow, seen along her deck from the stern, fog all around
 == 2
 V4:1|B|if you came here from our|The Mackinac Bridge at dawn over dark water (video 4's opening image)
+R:she is lying on her right|-|and some of you have dived|The wreck under water, divers beside her
 G|-|and if you'd like more stories|Animated Subscribe button and bell
 G|-|first the name|Name card: MACKINAC → SAID "MACKINAW"
 F|B|the straits of mackinaw are the|Aerial view today of the Mackinac Bridge spanning the Straits on a clear day
@@ -41,11 +41,12 @@ F|H|she left early that morning with|The Cedarville loaded and low in the water,
 G|-|about fourteen thousand tons of limestone|Ship cutaway: holds full of pale limestone · 14,411 TONS
 F|H|the fog grew thicker as she|View forward from inside the pilothouse: fog so thick the deck fades away
 G|-|the crew could see only a|Visibility graphic: the ship (588 ft) inside a circle of 300 to 600 ft of visibility
-G|-|the rules for ships in fog|Rules card: RULES IN FOG · 1 MODERATE SPEED · 2 SOUND YOUR FOG SIGNAL · 3 UNSURE? SLOW DOWN
-F|H|sound your fog signal|Close shot of a steam whistle on a freighter's funnel blowing a white plume into the fog
+F|H|the rules for ships in fog|Close shot of a steam whistle on a freighter's funnel blowing a white plume into the fog
+G|-|go at a moderate speed slow|Rules card: RULES IN FOG · 1 MODERATE SPEED · 2 SOUND YOUR FOG SIGNAL · 3 UNSURE? SLOW DOWN
 G|-|the cedarville didn't she kept going|Engine order telegraph pointer swinging to FULL AHEAD
 G|-|why hold on to that question|Card: WHY FULL SPEED? · HOLD THAT THOUGHT
 F|R|two years later a federal judge|Close shot of court papers and a gavel on a 1960s wooden bench, papers blank
+G|-|the company's officials made a practice|Card: 1967 · A FEDERAL JUDGE FINDS · FULL SPEED IN FOG WAS COMPANY PRACTICE
 F|H|she did have radar so her|A 1960s pilothouse, an officer from behind at a round radar screen with glowing blips
 G|-|but radar couldn't tell them which|Radar screen: two blips, each with question-mark arrows for the way it might turn
 G|-|for that ships had to agree|Passing diagram: two ships agreeing which side to pass, radio and whistle icons
@@ -54,10 +55,10 @@ G|-|then the german captain warned that|Map of the Straits: Cedarville heading w
 F|H|a norwegian freighter the topdalsfjord|The heavy, raked bow of a 1950s Norwegian cargo ship looming in the fog, far off
 == 4
 F|H|the cedarville's captain tried to call|A captain from behind at a fogged pilothouse window, radio handset in hand, waiting
-G|-|he later said he got no|Card: CAPT. MARTIN JOPPICH · "NO ANSWER" · his later testimony
 F|H|the norwegian captain said he had|The bridge of a 1950s Norwegian cargo ship, an officer from behind at a radio set, fog outside
-G|-|so each captain went with his|Diagram: PLAN 1 cross ahead of her · PLAN 2 pass right side to right side
-G|-|neither ship heard the other's plan|The two plans head for the same point
+G|-|so each captain went with his|Diagram: PLAN 1 · the Cedarville crosses ahead of the Norwegian ship
+R:a norwegian freighter the topdalsfjord|-|the norwegian captain set a course|The Norwegian ship's bow far off in the fog
+G|-|neither ship heard the other's plan|PLAN 1 and PLAN 2 together: both head for the same point
 F|H|the norwegian ship had already slowed|The Norwegian ship moving slowly in the fog, a small bow wave
 G|-|the cedarville kept up her speed|Comparison: CEDARVILLE · FULL SPEED vs TOPDALSFJORD · DEAD SLOW (court record)
 G|-|at about a quarter to ten|Clock card: ABOUT 9:45 A.M. · 7 MAY 1965
@@ -71,6 +72,7 @@ G|-|and the lake was pouring into|Cutaway: water flooding into the cargo hold
 F|H|her captain sounded the general alarm|Crewmen from behind running along a long deck in fog, pulling on life jackets
 G|-|now put yourself in that pilothouse|Choice card: WAIT FOR HELP or RUN FOR THE BEACH?
 F|H|a german ship is close by|The German freighter close by in the fog, lifeboats swung out over the side
+G|-|the shore is a few miles|Map: the Cedarville in the Straits, the south shore a few miles away
 G|-|tell me in the comments wait|Comment box: WAIT, OR RUN? ↓
 == 5
 F|H|first the cedarville dropped her anchor|An anchor chain roaring out of a freighter's bow into grey water, splash, fog
@@ -78,14 +80,14 @@ R:a german ship is close by|-|the weissenburg stayed close by and|The German fre
 G|-|he asked if the cedarville needed|Card: HELP OFFERED → TURNED DOWN
 R:the cedarville's captain tried to call|-|he tried to reach the head|The captain at the window with the radio handset
 G|-|then he gave the order pull|Map: the run for a beach about 4 miles away, south shore of the Straits
-G|-|why a beach because a ship|Diagram: a ship resting on the bottom in shallow water vs a ship gone in deep water
+G|-|why a beach because a ship|Diagram: a ship resting on the bottom in shallow water, patched and floated off
+G|-|a ship that sinks in deep|Diagram: a ship gone in deep water
 F|H|but the anchor had caught on|A heavy anchor chain straining tight from the bow, the windlass on the foredeck, fog
 F|H|and as she moved toward the|Wide: the long freighter low by the bow in fog, water washing over the foredeck
-G|-|the weight of the water inside|Side diagram: the bow sinking lower as water fills the holds
+G|-|dragged her bow lower and lower|Side diagram: the bow sinking lower as water fills the holds
 F|H|the crew put on life jackets|1960s crewmen from behind in bulky life jackets gathered on deck, fog
-F|H|the lifeboats were swung out and|A white lifeboat hanging from davits, swung out over grey water, fog
-G|-|she made it just over two|Map: track of 2.3 of the 4.3 miles, then an X where she sank
-G|-|at about twenty five past ten|Clock card: ABOUT 10:25 A.M.
+F|H|and men on deck were told|A white lifeboat hanging from davits, swung out over grey water, fog
+G|-|she made it just over two|Map: track of 2.3 of the 4.3 miles, then an X where she sank and ABOUT 10:25 A.M.
 F|H|the cedarville rolled over onto her|From a distance in the fog: the long freighter rolling over onto her side, her deck rising out of the water
 F|H|the coast guard later found that|Empty grey water in fog where a ship has just gone, ripples and a little floating debris
 == 6
@@ -111,12 +113,14 @@ F|U|that leaves her left side facing|Looking along the upward-facing side of a l
 F|U|and she is still in one|Wide: the long wreck in one piece fading into green gloom, divers' lights far along it
 F|U|there's a crack near her middle|Close shot: a crack running across steel hull plates, mussels, a diver's light
 G|-|which means i owe some of|Correction card: VIDEO 4 SAID "TWO HALVES" ✗ · SHE IS IN ONE PIECE, CRACKED NEAR THE MIDDLE ✓ · source: Straits of Mackinac Shipwreck Preserve
-G|-|thank you for setting us straight|Card: THANK YOU, DIVERS
+G|-|and the shipwreck preserve agrees with|Card: THANK YOU, DIVERS · source: Straits of Mackinac Shipwreck Preserve
 F|B|she is protected now and for|Calm water at sunset with a white mooring buoy, the bridge far away on the horizon
 == 8
 G|-|so who was to blame here|Case file: three suspects face down
 G|-|one the captain|Card turns over: THE CAPTAIN · Capt. Martin Joppich
 R:on the morning of the seventh|-|he kept his ship at full|The Cedarville at full speed in fog
+R:the topdalsfjord's bow came out of|-|tried to cross in front of|The Norwegian bow bursting out of the fog
+R:a german ship is close by|-|turned down help and ran for|The German freighter standing by
 G|-|the coast guard charged him with|Evidence card: COAST GUARD · 4 COUNTS OF FAULTY SEAMANSHIP · incl. FAILING TO SLOW DOWN IN FOG
 G|-|and said he misjudged the danger|Quote card: "judged poorly the peril to his crew and vessel and the time remaining for him to beach his ship" · Coast Guard board, as reported
 G|-|he pleaded guilty and lost his|Stamp: GUILTY PLEA · LICENSE SUSPENDED 1 YEAR
@@ -130,14 +134,17 @@ F|R|but in nineteen sixty nine the|A 1960s appeals courtroom seen from the back,
 G|-|it called the run for the|Quote card: "a tragic error in judgment" · "good faith" · U.S. Court of Appeals, Sixth Circuit, 1969
 G|-|the punishment went but the compensation|Scales: PUNISHMENT ✗ REVERSED · COMPENSATION ✓ STANDS
 F|B|forty years after the sinking an|A plain hardcover book lying closed on a wooden table beside old papers and a pair of reading glasses, blank cover
+G|-|wrote a whole book arguing that|Card: L. STEPHEN COX · QUESTIONED MANY OF THE SURVIVORS · ARGUES THE COMPANY DESERVED MORE OF THE BLAME
 G|-|he called it the cedarville conspiracy|Book card: THE CEDARVILLE CONSPIRACY · L. STEPHEN COX · 2005
 G|-|three the fog and the other|Card turns over: THE FOG · THE OTHER SHIP
 R:a norwegian freighter the topdalsfjord|-|two captains with two different plans|The Norwegian ship's bow in the fog
 G|-|and radios that never connected|Card: 2 PLANS · NO RADIO CONTACT
 R:her bow built strong enough to|-|but she was still moving when|The collision in the fog
 == 9
-G|-|so now it's your call was|Verdict cards: THE CAPTAIN · THE COMPANY · THE FOG · ALL THREE
-G|-|leave your verdict in the comments|Comment box: YOUR VERDICT ↓
+R:the cedarville's captain tried to call|-|so now it's your call was|The captain at the window
+R:but two years later a federal|-|the company which a judge said|The courtroom
+R:somewhere ahead of her in the|-|the fog and two ships that|A ship's shape in the fog
+G|-|or all three leave your verdict|Verdict cards: THE CAPTAIN · THE COMPANY · THE FOG · ALL THREE, then the comment box: YOUR VERDICT ↓
 F|B|in rogers city there's a memorial|A lakeside memorial in a small park today: a dark stone monument with a large ship's anchor beside it, calm Lake Huron behind
 F|B|and every may at the town's|A large old brass ship's bell hanging in a small maritime museum, soft window light
 G|-|a bell is rung for the|Card: IN MEMORY · THE 10 MEN OF THE CEDARVILLE · 7 MAY 1965
