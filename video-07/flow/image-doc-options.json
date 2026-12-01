@@ -1,0 +1,15 @@
+{
+  "video": 7,
+  "title": "A Freighter Sank Near the Mackinac Bridge. Her Captain Took the Blame.",
+  "styleNames": {"H": "the Straits in fog, 7 May 1965", "R": "Rogers City and the courts, 1958 to 1969", "U": "the wreck today, under water", "B": "the Straits today"},
+  "checks": [
+    "Any readable text, letters, numbers, ship names or signs.",
+    "The Cedarville (a lake freighter) with her pilothouse anywhere but the very front, or her funnel anywhere but the very back. She should have a long unloading boom lying along her deck.",
+    "The Norwegian and German ships drawn as lake freighters: they are ocean cargo ships with their cabins and bridge in the middle.",
+    "Modern things in the 1965 pictures (flat-screen radar, modern orange survival suits, modern boats), or 1960s things in the pictures of today.",
+    "Faces shown close up. People should be small, far away or seen from behind.",
+    "Anyone shown injured or dead. The man in the water in image 42 must be alive and reaching up, in a life jacket.",
+    "The Mackinac Bridge with the wrong shape: two tall towers in the middle, one long suspension span between them, long low truss spans to each shore."
+  ],
+  "thumbText": "Make all three, two or three versions each. I will add the text and pick the one that reads best at phone size. Thumbnail 1 leaves the left third as fog for text."
+}

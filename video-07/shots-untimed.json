@@ -1,0 +1,1246 @@
+[
+ {
+  "sec": 1,
+  "kind": "F",
+  "style": "H",
+  "cue": "on the morning of the seventh",
+  "desc": "THE SIGNATURE IMAGE: the Cedarville steaming through thick grey fog, her shape soft in the mist",
+  "optional": false,
+  "img": 1,
+  "prompt": "Epic wide shot from low on the water of a 1920s Great Lakes self-unloading freighter about 590 feet long, with a long, low grey hull, white cabins at the very front topped by a small square pilothouse with a row of windows, a long flat deck lined with square hatch covers, a long steel unloading boom lying flat along the deck, and at the very back a white deckhouse with one funnel, steaming fast through thick grey fog on flat water, her outline soft and grey in the mist, a white bow wave, the rest of the world hidden. 35mm lens. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "toward the mackinaw bridge",
+  "desc": "Location card: STRAITS OF MACKINAC (SAID \"MACKINAW\") \u00b7 7 MAY 1965",
+  "optional": false,
+  "gid": "G01"
+ },
+ {
+  "sec": 1,
+  "kind": "F",
+  "style": "H",
+  "cue": "she was almost six hundred feet",
+  "desc": "Low close shot of her grey bow cutting fast through flat water in fog, white bow wave",
+  "optional": false,
+  "img": 2,
+  "prompt": "Low close shot from the water of the grey steel bow of a long lake freighter cutting fast through flat, grey-green water in thick fog, a white bow wave curling away, the rest of the ship lost in the mist. Telephoto lens. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "loaded with limestone and going at",
+  "desc": "Card: 588 FT \u00b7 LIMESTONE \u00b7 FULL SPEED",
+  "optional": false,
+  "gid": "G02"
+ },
+ {
+  "sec": 1,
+  "kind": "F",
+  "style": "H",
+  "cue": "somewhere ahead of her in the",
+  "desc": "The faint dark shape of another ship far off in the fog",
+  "optional": false,
+  "img": 3,
+  "prompt": "Wide shot across flat grey water in thick fog, the faint dark outline of a large ship just visible far away in the mist, barely more than a shadow, an eerie stillness. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 1,
+  "kind": "F",
+  "style": "H",
+  "cue": "both ships tried to use their",
+  "desc": "A 1960s pilothouse, an officer from behind with a radio handset, windows white with fog",
+  "optional": false,
+  "img": 4,
+  "prompt": "Wide shot of the inside of a 1960s Great Lakes freighter's pilothouse: a row of square windows across the front, a large ship's wheel, a brass engine-order telegraph, a round radar screen and a radio telephone handset on the wall, worn wooden panelling, an officer in a 1960s work jacket and cap seen from behind holding the radio telephone handset to his ear, the windows completely white with fog. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "and both captains had a plan",
+  "desc": "Diagram: two ships, two dotted passing plans that do not match",
+  "optional": false,
+  "gid": "G03"
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "the trouble was it wasn't the",
+  "desc": "The two plans cross: a red cross where they meet",
+  "optional": false,
+  "gid": "G04"
+ },
+ {
+  "sec": 1,
+  "kind": "F",
+  "style": "H",
+  "cue": "about forty minutes after they met",
+  "desc": "Empty grey water in fog, a wooden oar and a life ring floating, calm and still",
+  "optional": false,
+  "img": 5,
+  "prompt": "Wide shot of empty, flat grey water in thick fog, a single orange-and-white ring buoy and a wooden oar floating on the surface, nothing else in sight, a quiet and sombre mood. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "ten of her thirty five men",
+  "desc": "Number card: 10 OF 35 MEN LOST",
+  "optional": false,
+  "gid": "G05"
+ },
+ {
+  "sec": 1,
+  "kind": "F",
+  "style": "R",
+  "cue": "the coast guard put the blame",
+  "desc": "A 1960s Coast Guard hearing room seen from the back: officers in uniform at a long table",
+  "optional": false,
+  "img": 6,
+  "prompt": "Wide interior shot from the back of a plain 1960s government hearing room, three United States Coast Guard officers in dark blue uniforms seated at a long wooden table at the far end, a few men in suits seen from behind on wooden chairs in the foreground, tall windows, flat daylight, a serious mood. Shot as a 1960s colour photograph in northern Michigan, faded Kodachrome colours, natural light, fine grain. Every building, vehicle, piece of furniture and item of clothing is accurate for the late 1950s and the 1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "he pleaded guilty and lost his",
+  "desc": "Card: COAST GUARD \u00b7 CAPTAIN AT FAULT \u00b7 LICENSE SUSPENDED 1 YEAR",
+  "optional": false,
+  "gid": "G06"
+ },
+ {
+  "sec": 1,
+  "kind": "F",
+  "style": "R",
+  "cue": "but two years later a federal",
+  "desc": "A 1960s federal courtroom seen from the back of the room, the judge's bench far away",
+  "optional": false,
+  "img": 7,
+  "prompt": "Wide interior shot from the back of a 1960s American federal courtroom, rows of empty wooden benches in the foreground, the judge's high wooden bench far away at the front with an American flag beside it, wood panelling, tall windows, a serious mood. Shot as a 1960s colour photograph in northern Michigan, faded Kodachrome colours, natural light, fine grain. Every building, vehicle, piece of furniture and item of clothing is accurate for the late 1950s and the 1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "the company that owned the ship",
+  "desc": "Card: OWNER \u00b7 UNITED STATES STEEL",
+  "optional": false,
+  "gid": "G07"
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "and two years after that a",
+  "desc": "Timeline: 1965 COAST GUARD \u2192 1967 FEDERAL JUDGE \u2192 1969 APPEALS COURT",
+  "optional": false,
+  "gid": "G08"
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "so who was really to blame",
+  "desc": "Case file: three cards face down, THE CAPTAIN \u00b7 THE COMPANY \u00b7 THE FOG",
+  "optional": false,
+  "gid": "G09"
+ },
+ {
+  "sec": 1,
+  "kind": "F",
+  "style": "H",
+  "cue": "let's go through the evidence the",
+  "desc": "The Cedarville's lit pilothouse at the bow, seen along her deck from the stern, fog all around",
+  "optional": false,
+  "img": 8,
+  "prompt": "Wide shot looking forward along the deck of a 1920s Great Lakes self-unloading freighter about 590 feet long, with a long, low grey hull, white cabins at the very front topped by a small square pilothouse with a row of windows, a long flat deck lined with square hatch covers, a long steel unloading boom lying flat along the deck, and at the very back a white deckhouse with one funnel from her stern, the long row of hatch covers and the unloading boom leading toward her small lit pilothouse at the very front, thick grey fog all around, the pilothouse windows glowing faintly. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 2,
+  "kind": "V4",
+  "style": "B",
+  "cue": "if you came here from our",
+  "desc": "The Mackinac Bridge at dawn over dark water (video 4's opening image)",
+  "optional": false,
+  "img": 1
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "and if you'd like more stories",
+  "desc": "Animated Subscribe button and bell",
+  "optional": false,
+  "gid": "G10"
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "first the name",
+  "desc": "Name card: MACKINAC \u2192 SAID \"MACKINAW\"",
+  "optional": false,
+  "gid": "G11"
+ },
+ {
+  "sec": 2,
+  "kind": "F",
+  "style": "B",
+  "cue": "the straits of mackinaw are the",
+  "desc": "Aerial view today of the Mackinac Bridge spanning the Straits on a clear day",
+  "optional": false,
+  "img": 9,
+  "prompt": "Aerial wide shot on a clear summer day of the Mackinac Bridge, a five-mile-long suspension bridge with two tall ivory-coloured towers in the middle, a long green central suspension span between them, and long, low green steel truss approach spans running to each shore, spanning the deep blue Straits of Mackinac between two forested shores, a lake freighter passing far below it. Shot as a modern colour documentary photograph in the Straits of Mackinac in northern Michigan, natural light, true-to-life colour, sharp detail. People are small in the frame or seen from behind. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "where lake michigan meets lake huron",
+  "desc": "Map: Michigan's two peninsulas, Lake Michigan and Lake Huron, the Straits between them",
+  "optional": false,
+  "gid": "G12"
+ },
+ {
+  "sec": 2,
+  "kind": "F",
+  "style": "B",
+  "cue": "in spring when warm air moves",
+  "desc": "A bank of fog rolling over cold water toward the bridge towers, today",
+  "optional": false,
+  "img": 10,
+  "prompt": "Wide shot from a shoreline of a thick bank of white fog rolling low over cold, calm water toward the tall towers of the Mackinac Bridge, a five-mile-long suspension bridge with two tall ivory-coloured towers in the middle, a long green central suspension span between them, and long, low green steel truss approach spans running to each shore, the towers rising out of the fog, soft spring morning light. Shot as a modern colour documentary photograph in the Straits of Mackinac in northern Michigan, natural light, true-to-life colour, sharp detail. People are small in the frame or seen from behind. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "fog can fill them for hours",
+  "desc": "Diagram: warm air over ice-cold water \u2192 fog",
+  "optional": false,
+  "gid": "G13"
+ },
+ {
+  "sec": 2,
+  "kind": "F",
+  "style": "R",
+  "cue": "the cedarville belonged to a fleet",
+  "desc": "A 1960s limestone harbour: a self-unloading freighter at a loading dock, a huge pale quarry behind",
+  "optional": false,
+  "img": 11,
+  "prompt": "Wide shot of a busy limestone shipping harbour on Lake Huron in the 1960s, a long Great Lakes self-unloading freighter with a grey hull, white cabins and a small pilothouse at the very front, a long deck with an unloading boom lying along it, and a deckhouse with one funnel at the very back, tied up at a long concrete loading dock, conveyor belts carrying pale crushed limestone, and a huge pale-grey quarry with terraced walls behind the harbour, bright overcast day. Shot as a 1960s colour photograph in northern Michigan, faded Kodachrome colours, natural light, fine grain. Every building, vehicle, piece of furniture and item of clothing is accurate for the late 1950s and the 1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "on the lake huron shore about",
+  "desc": "Map: Rogers City about 50 miles southeast of the Straits",
+  "optional": false,
+  "gid": "G14"
+ },
+ {
+  "sec": 2,
+  "kind": "F",
+  "style": "R",
+  "cue": "most of their crews came from",
+  "desc": "A small 1960s Michigan lakeside town in spring: modest houses, a church steeple, the lake beyond",
+  "optional": false,
+  "img": 12,
+  "prompt": "Wide shot of a small Michigan lakeside town in spring in the 1960s, modest wooden houses with front porches along a quiet street, a white church steeple, bare trees just coming into leaf, the grey lake visible at the end of the street. Shot as a 1960s colour photograph in northern Michigan, faded Kodachrome colours, natural light, fine grain. Every building, vehicle, piece of furniture and item of clothing is accurate for the late 1950s and the 1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 2,
+  "kind": "F",
+  "style": "R",
+  "cue": "in november nineteen fifty eight the",
+  "desc": "A long self-unloading freighter in huge storm waves at night on Lake Michigan, 1958",
+  "optional": false,
+  "img": 13,
+  "prompt": "Wide shot at night from a distance of a long Great Lakes self-unloading freighter with a grey hull, white cabins and a small pilothouse at the very front, a long deck with an unloading boom lying along it, and a deckhouse with one funnel at the very back, plunging through enormous storm waves on Lake Michigan in November 1958, white water bursting over her deck, rain and spray blowing sideways through the glow of her deck lights. Shot as a 1960s colour photograph in northern Michigan, faded Kodachrome colours, natural light, fine grain. Every building, vehicle, piece of furniture and item of clothing is accurate for the late 1950s and the 1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "thirty three of her thirty five",
+  "desc": "Card: CARL D. BRADLEY \u00b7 18 NOVEMBER 1958 \u00b7 33 OF 35 LOST \u00b7 23 FROM ROGERS CITY",
+  "optional": false,
+  "gid": "G15"
+ },
+ {
+  "sec": 2,
+  "kind": "F",
+  "style": "R",
+  "cue": "six and a half years later",
+  "desc": "The Cedarville leaving a breakwater at dawn in spring 1965, mist on the water",
+  "optional": false,
+  "img": 14,
+  "prompt": "Wide shot at dawn of a 1920s Great Lakes self-unloading freighter about 590 feet long, with a long, low grey hull, white cabins at the very front topped by a small square pilothouse with a row of windows, a long flat deck lined with square hatch covers, a long steel unloading boom lying flat along the deck, and at the very back a white deckhouse with one funnel, steaming out of a small harbour past the end of a concrete breakwater with a small white light on it, low mist on the calm water, a pale spring sky. Shot as a 1960s colour photograph in northern Michigan, faded Kodachrome colours, natural light, fine grain. Every building, vehicle, piece of furniture and item of clothing is accurate for the late 1950s and the 1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "to the steel mills at gary",
+  "desc": "Route map: Rogers City \u2192 the Straits \u2192 Gary, Indiana",
+  "optional": false,
+  "gid": "G16"
+ },
+ {
+  "sec": 3,
+  "kind": "F",
+  "style": "H",
+  "cue": "she left early that morning with",
+  "desc": "The Cedarville loaded and low in the water, hatches closed, grey early light and mist",
+  "optional": false,
+  "img": 15,
+  "prompt": "Wide side-on shot of a 1920s Great Lakes self-unloading freighter about 590 feet long, with a long, low grey hull, white cabins at the very front topped by a small square pilothouse with a row of windows, a long flat deck lined with square hatch covers, a long steel unloading boom lying flat along the deck, and at the very back a white deckhouse with one funnel, loaded deep and low in the water, her hatch covers closed, steaming through grey early-morning light with mist thickening on the water around her. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "about fourteen thousand tons of limestone",
+  "desc": "Ship cutaway: holds full of pale limestone \u00b7 14,411 TONS",
+  "optional": false,
+  "gid": "G17"
+ },
+ {
+  "sec": 3,
+  "kind": "F",
+  "style": "H",
+  "cue": "the fog grew thicker as she",
+  "desc": "View forward from inside the pilothouse: fog so thick the deck fades away",
+  "optional": false,
+  "img": 16,
+  "prompt": "Shot from inside a 1960s freighter's pilothouse looking forward through a row of square windows, the long deck and hatch covers in front fading into thick white fog after a short distance, a ship's wheel in the foreground. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the crew could see only a",
+  "desc": "Visibility graphic: the ship (588 ft) inside a circle of 300 to 600 ft of visibility",
+  "optional": false,
+  "gid": "G18"
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the rules for ships in fog",
+  "desc": "Rules card: RULES IN FOG \u00b7 1 MODERATE SPEED \u00b7 2 SOUND YOUR FOG SIGNAL \u00b7 3 UNSURE? SLOW DOWN",
+  "optional": false,
+  "gid": "G19"
+ },
+ {
+  "sec": 3,
+  "kind": "F",
+  "style": "H",
+  "cue": "sound your fog signal",
+  "desc": "Close shot of a steam whistle on a freighter's funnel blowing a white plume into the fog",
+  "optional": false,
+  "img": 17,
+  "prompt": "Close shot of the brass steam whistle on the funnel of a 1960s lake freighter blowing a thick plume of white steam into grey fog, condensation dripping from the metal. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the cedarville didn't she kept going",
+  "desc": "Engine order telegraph pointer swinging to FULL AHEAD",
+  "optional": false,
+  "gid": "G20"
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "why hold on to that question",
+  "desc": "Card: WHY FULL SPEED? \u00b7 HOLD THAT THOUGHT",
+  "optional": false,
+  "gid": "G21"
+ },
+ {
+  "sec": 3,
+  "kind": "F",
+  "style": "R",
+  "cue": "two years later a federal judge",
+  "desc": "Close shot of court papers and a gavel on a 1960s wooden bench, papers blank",
+  "optional": false,
+  "img": 18,
+  "prompt": "Close shot of a 1960s wooden judge's bench with a wooden gavel resting on a neat stack of blank typed court papers, a brass desk lamp, soft window light, shallow depth of field. Shot as a 1960s colour photograph in northern Michigan, faded Kodachrome colours, natural light, fine grain. Every building, vehicle, piece of furniture and item of clothing is accurate for the late 1950s and the 1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 3,
+  "kind": "F",
+  "style": "H",
+  "cue": "she did have radar so her",
+  "desc": "A 1960s pilothouse, an officer from behind at a round radar screen with glowing blips",
+  "optional": false,
+  "img": 19,
+  "prompt": "Wide shot of the inside of a 1960s Great Lakes freighter's pilothouse: a row of square windows across the front, a large ship's wheel, a brass engine-order telegraph, a round radar screen and a radio telephone handset on the wall, worn wooden panelling, an officer in a 1960s work jacket seen from behind leaning over the round radar screen, its green sweep showing several glowing blips, the windows white with fog. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "but radar couldn't tell them which",
+  "desc": "Radar screen: two blips, each with question-mark arrows for the way it might turn",
+  "optional": false,
+  "gid": "G22"
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "for that ships had to agree",
+  "desc": "Passing diagram: two ships agreeing which side to pass, radio and whistle icons",
+  "optional": false,
+  "gid": "G23"
+ },
+ {
+  "sec": 3,
+  "kind": "F",
+  "style": "H",
+  "cue": "that morning the cedarville agreed a",
+  "desc": "A 1960s German cargo ship coming the other way, faint in the fog, lifeboats on her davits",
+  "optional": false,
+  "img": 20,
+  "prompt": "Wide shot in thick grey fog of a 1960s West German ocean-going cargo ship with a dark hull, a white superstructure in the middle of the ship, cargo derricks, and white wooden lifeboats hanging from davits, heading toward the camera at a distance, her shape faint in the mist, a pale bow wave, her lifeboats hanging on their davits. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "then the german captain warned that",
+  "desc": "Map of the Straits: Cedarville heading west, Weissenburg heading east, a third ship just ahead of the Weissenburg",
+  "optional": false,
+  "gid": "G24"
+ },
+ {
+  "sec": 3,
+  "kind": "F",
+  "style": "H",
+  "cue": "a norwegian freighter the topdalsfjord",
+  "desc": "The heavy, raked bow of a 1950s Norwegian cargo ship looming in the fog, far off",
+  "optional": false,
+  "img": 21,
+  "prompt": "Wide shot in thick grey fog of the tall, sharply raked bow of a 1950s Norwegian ocean-going cargo ship with a tall, sharply raked, heavy steel bow, a dark hull, cargo masts and derricks on her foredeck, and a white superstructure in the middle of the ship, looming far off, dark and indistinct, a faint bow wave below it, menacing. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 4,
+  "kind": "F",
+  "style": "H",
+  "cue": "the cedarville's captain tried to call",
+  "desc": "A captain from behind at a fogged pilothouse window, radio handset in hand, waiting",
+  "optional": false,
+  "img": 22,
+  "prompt": "Wide shot of the inside of a 1960s Great Lakes freighter's pilothouse: a row of square windows across the front, a large ship's wheel, a brass engine-order telegraph, a round radar screen and a radio telephone handset on the wall, worn wooden panelling, a captain in a dark 1960s uniform jacket and peaked cap seen from behind, standing at the fogged front windows with the radio telephone handset held to his ear, waiting, tense. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "he later said he got no",
+  "desc": "Card: CAPT. MARTIN JOPPICH \u00b7 \"NO ANSWER\" \u00b7 his later testimony",
+  "optional": false,
+  "gid": "G25"
+ },
+ {
+  "sec": 4,
+  "kind": "F",
+  "style": "H",
+  "cue": "the norwegian captain said he had",
+  "desc": "The bridge of a 1950s Norwegian cargo ship, an officer from behind at a radio set, fog outside",
+  "optional": false,
+  "img": 23,
+  "prompt": "Wide interior shot of the bridge of a 1950s Norwegian ocean-going cargo ship with a tall, sharply raked, heavy steel bow, a dark hull, cargo masts and derricks on her foredeck, and a white superstructure in the middle of the ship, an officer in a dark 1950s merchant navy uniform seen from behind speaking into a radio telephone handset, large windows white with fog, brass instruments and a wooden wheel. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "so each captain went with his",
+  "desc": "Diagram: PLAN 1 cross ahead of her \u00b7 PLAN 2 pass right side to right side",
+  "optional": false,
+  "gid": "G26"
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "neither ship heard the other's plan",
+  "desc": "The two plans head for the same point",
+  "optional": false,
+  "gid": "G27"
+ },
+ {
+  "sec": 4,
+  "kind": "F",
+  "style": "H",
+  "cue": "the norwegian ship had already slowed",
+  "desc": "The Norwegian ship moving slowly in the fog, a small bow wave",
+  "optional": false,
+  "img": 24,
+  "prompt": "Wide shot in thick fog of a 1950s Norwegian ocean-going cargo ship with a tall, sharply raked, heavy steel bow, a dark hull, cargo masts and derricks on her foredeck, and a white superstructure in the middle of the ship, moving slowly through flat grey water, only a small ripple at her bow, her masts and derricks faint in the mist. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "the cedarville kept up her speed",
+  "desc": "Comparison: CEDARVILLE \u00b7 FULL SPEED vs TOPDALSFJORD \u00b7 DEAD SLOW (court record)",
+  "optional": false,
+  "gid": "G28"
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "at about a quarter to ten",
+  "desc": "Clock card: ABOUT 9:45 A.M. \u00b7 7 MAY 1965",
+  "optional": false,
+  "gid": "G29"
+ },
+ {
+  "sec": 4,
+  "kind": "F",
+  "style": "H",
+  "cue": "the topdalsfjord's bow came out of",
+  "desc": "From the Cedarville's deck: a huge dark bow bursting out of the fog close by",
+  "optional": false,
+  "img": 25,
+  "prompt": "Wide shot from the deck of a long grey lake freighter looking out over the rail as the enormous dark, sharply raked bow of an ocean cargo ship bursts out of the thick fog only a short distance away, heading straight for the side of the ship, terrifying scale. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 4,
+  "kind": "F",
+  "style": "H",
+  "cue": "her captain threw his engines into",
+  "desc": "White water churning at a cargo ship's stern as the propeller goes into reverse, fog",
+  "optional": false,
+  "img": 26,
+  "prompt": "Close shot from above of white water boiling and churning at the stern of a dark-hulled cargo ship as her propeller goes hard into reverse, grey fog over the water. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 4,
+  "kind": "F",
+  "style": "H",
+  "cue": "her bow built strong enough to",
+  "desc": "Wide, from a distance: a heavy bow striking the side of the long grey freighter, steel buckling, spray, fog",
+  "optional": false,
+  "img": 27,
+  "prompt": "Wide shot from a distance in thick grey fog of the tall, sharply raked bow of a 1950s Norwegian ocean-going cargo ship with a tall, sharply raked, heavy steel bow, a dark hull, cargo masts and derricks on her foredeck, and a white superstructure in the middle of the ship, striking the side of a long Great Lakes self-unloading freighter with a grey hull, white cabins and a small pilothouse at the very front, a long deck with an unloading boom lying along it, and a deckhouse with one funnel at the very back, near the middle of the long grey hull, steel plates buckling, spray bursting up, no people visible. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "cut deep into the cedarville's left",
+  "desc": "Side diagram: the hole on the PORT side between hatches 7 and 8, below the waterline",
+  "optional": false,
+  "gid": "G30"
+ },
+ {
+  "sec": 4,
+  "kind": "F",
+  "style": "H",
+  "cue": "above the water the damage looked",
+  "desc": "Close shot of bent railings and buckled deck plates at a freighter's side, fog",
+  "optional": false,
+  "img": 28,
+  "prompt": "Close shot of bent and twisted steel railings and buckled deck plates at the edge of a grey freighter's deck, scraped paint, fog drifting past. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 4,
+  "kind": "F",
+  "style": "H",
+  "cue": "below it the hole was too",
+  "desc": "Crewmen from behind struggling to pull a big canvas tarp over the side, water churning below",
+  "optional": false,
+  "img": 29,
+  "prompt": "Wide shot from behind of several 1960s crewmen in work clothes struggling to pull a huge canvas tarpaulin down over the side of a grey freighter's hull, grey water churning far below, thick fog all around. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the lake was pouring into",
+  "desc": "Cutaway: water flooding into the cargo hold",
+  "optional": false,
+  "gid": "G31"
+ },
+ {
+  "sec": 4,
+  "kind": "F",
+  "style": "H",
+  "cue": "her captain sounded the general alarm",
+  "desc": "Crewmen from behind running along a long deck in fog, pulling on life jackets",
+  "optional": false,
+  "img": 30,
+  "prompt": "Wide shot from behind of 1960s crewmen hurrying along the long deck of a grey lake freighter in thick fog, pulling bulky orange life jackets over their work clothes, hatch covers beside them. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "now put yourself in that pilothouse",
+  "desc": "Choice card: WAIT FOR HELP or RUN FOR THE BEACH?",
+  "optional": false,
+  "gid": "G32"
+ },
+ {
+  "sec": 4,
+  "kind": "F",
+  "style": "H",
+  "cue": "a german ship is close by",
+  "desc": "The German freighter close by in the fog, lifeboats swung out over the side",
+  "optional": false,
+  "img": 31,
+  "prompt": "Wide shot in fog of a 1960s West German ocean-going cargo ship with a dark hull, a white superstructure in the middle of the ship, cargo derricks, and white wooden lifeboats hanging from davits, standing close by on flat grey water, her white lifeboats swung out over the side on their davits, ready to lower, small figures at her rail. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "tell me in the comments wait",
+  "desc": "Comment box: WAIT, OR RUN? \u2193",
+  "optional": false,
+  "gid": "G33"
+ },
+ {
+  "sec": 5,
+  "kind": "F",
+  "style": "H",
+  "cue": "first the cedarville dropped her anchor",
+  "desc": "An anchor chain roaring out of a freighter's bow into grey water, splash, fog",
+  "optional": false,
+  "img": 32,
+  "prompt": "Close shot of a heavy anchor chain roaring out of the hawse pipe at the bow of a grey lake freighter, the anchor plunging into grey water with a splash, rust flakes flying, fog. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 5,
+  "kind": "R",
+  "style": "-",
+  "cue": "the weissenburg stayed close by and",
+  "desc": "The German freighter standing by",
+  "optional": false,
+  "img": 31
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "he asked if the cedarville needed",
+  "desc": "Card: HELP OFFERED \u2192 TURNED DOWN",
+  "optional": false,
+  "gid": "G34"
+ },
+ {
+  "sec": 5,
+  "kind": "R",
+  "style": "-",
+  "cue": "he tried to reach the head",
+  "desc": "The captain at the window with the radio handset",
+  "optional": false,
+  "img": 22
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "then he gave the order pull",
+  "desc": "Map: the run for a beach about 4 miles away, south shore of the Straits",
+  "optional": false,
+  "gid": "G35"
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "why a beach because a ship",
+  "desc": "Diagram: a ship resting on the bottom in shallow water vs a ship gone in deep water",
+  "optional": false,
+  "gid": "G36"
+ },
+ {
+  "sec": 5,
+  "kind": "F",
+  "style": "H",
+  "cue": "but the anchor had caught on",
+  "desc": "A heavy anchor chain straining tight from the bow, the windlass on the foredeck, fog",
+  "optional": false,
+  "img": 33,
+  "prompt": "Close shot of a heavy anchor chain pulled bar-tight from the bow of a grey lake freighter down into the grey water, the steam windlass on the foredeck straining, spray, fog. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 5,
+  "kind": "F",
+  "style": "H",
+  "cue": "and as she moved toward the",
+  "desc": "Wide: the long freighter low by the bow in fog, water washing over the foredeck",
+  "optional": false,
+  "img": 34,
+  "prompt": "Wide shot from a distance in thick fog of a 1920s Great Lakes self-unloading freighter about 590 feet long, with a long, low grey hull, white cabins at the very front topped by a small square pilothouse with a row of windows, a long flat deck lined with square hatch covers, a long steel unloading boom lying flat along the deck, and at the very back a white deckhouse with one funnel, low in the water at the bow, grey water washing over her foredeck around the pilothouse, her stern riding high, moving slowly. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "the weight of the water inside",
+  "desc": "Side diagram: the bow sinking lower as water fills the holds",
+  "optional": false,
+  "gid": "G37"
+ },
+ {
+  "sec": 5,
+  "kind": "F",
+  "style": "H",
+  "cue": "the crew put on life jackets",
+  "desc": "1960s crewmen from behind in bulky life jackets gathered on deck, fog",
+  "optional": false,
+  "img": 35,
+  "prompt": "Wide shot from behind of a group of 1960s sailors in bulky orange life jackets gathered on the deck of a grey lake freighter, tilted slightly, waiting near the rail, thick fog. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 5,
+  "kind": "F",
+  "style": "H",
+  "cue": "the lifeboats were swung out and",
+  "desc": "A white lifeboat hanging from davits, swung out over grey water, fog",
+  "optional": false,
+  "img": 36,
+  "prompt": "Wide shot of a white steel lifeboat hanging from its davits, swung out over the side of a grey lake freighter above grey water, the ropes taut, thick fog beyond. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "she made it just over two",
+  "desc": "Map: track of 2.3 of the 4.3 miles, then an X where she sank",
+  "optional": false,
+  "gid": "G38"
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "at about twenty five past ten",
+  "desc": "Clock card: ABOUT 10:25 A.M.",
+  "optional": false,
+  "gid": "G39"
+ },
+ {
+  "sec": 5,
+  "kind": "F",
+  "style": "H",
+  "cue": "the cedarville rolled over onto her",
+  "desc": "From a distance in the fog: the long freighter rolling over onto her side, her deck rising out of the water",
+  "optional": false,
+  "img": 37,
+  "prompt": "Wide shot from far away in thick grey fog of a long grey lake freighter rolling over onto her side, her deck tilting up toward the sky, water pouring off her, a dark, sombre moment, no people visible. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 5,
+  "kind": "F",
+  "style": "H",
+  "cue": "the coast guard later found that",
+  "desc": "Empty grey water in fog where a ship has just gone, ripples and a little floating debris",
+  "optional": false,
+  "img": 38,
+  "prompt": "Wide shot of flat grey water in thick fog where a ship has just gone down, slow rings of ripples spreading out, a few pieces of floating wood, nothing else, a heavy silence. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 6,
+  "kind": "F",
+  "style": "H",
+  "cue": "the weissenburg's crew lowered their boats",
+  "desc": "A wooden lifeboat being lowered on ropes down a cargo ship's side into the water, fog",
+  "optional": false,
+  "img": 39,
+  "prompt": "Wide shot of a white wooden lifeboat being lowered on ropes down the dark side of an ocean cargo ship toward grey water, sailors in it seen from behind, thick fog. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 6,
+  "kind": "F",
+  "style": "H",
+  "cue": "their first search found no one",
+  "desc": "A lifeboat with oarsmen seen from behind, rowing into thick fog, nothing ahead",
+  "optional": false,
+  "img": 40,
+  "prompt": "Wide shot from behind of sailors in a white wooden lifeboat rowing into thick grey fog, oars dipping into flat water, nothing visible ahead of them. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 6,
+  "kind": "F",
+  "style": "H",
+  "cue": "then a lookout on the ship",
+  "desc": "A lookout from behind at a ship's rail, pointing out into the fog",
+  "optional": false,
+  "img": 41,
+  "prompt": "Wide shot from behind of a lookout in a 1960s seaman's jacket at the rail of a cargo ship, his arm stretched out pointing into the grey fog over the water. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 6,
+  "kind": "F",
+  "style": "H",
+  "cue": "in the icy water of the",
+  "desc": "Sailors in a lifeboat from behind, reaching down toward a man in a life jacket in the water",
+  "optional": false,
+  "img": 42,
+  "prompt": "Wide shot from behind of sailors in a white wooden lifeboat leaning over the side and reaching down toward a man in an orange life jacket in the grey water beside the boat, his arm raised to grab their hands, alive and holding on, fog, urgent. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 6,
+  "kind": "F",
+  "style": "H",
+  "cue": "one by one the german sailors",
+  "desc": "A lifeboat alongside a cargo ship, a rope ladder hanging down its side, fog lifting a little",
+  "optional": false,
+  "img": 43,
+  "prompt": "Wide shot of a white wooden lifeboat alongside the dark hull of an ocean cargo ship, a rope ladder hanging down the side to it, the fog beginning to thin, pale light. Shot as a cinematic still from a historical drama set in the Straits of Mackinac, Michigan, on a May morning in 1965: muted 1960s colour film with fine grain, thick cold grey fog, soft diffused light, grey-green water. Every ship, piece of equipment and item of clothing is accurate for the mid-1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "twenty five men were saved ten",
+  "desc": "Card: 25 SAVED \u00b7 10 LOST",
+  "optional": false,
+  "gid": "G40"
+ },
+ {
+  "sec": 6,
+  "kind": "F",
+  "style": "R",
+  "cue": "most of the men who died",
+  "desc": "The empty breakwater of a small Lake Huron harbour on a grey spring day in 1965, calm water, no ships",
+  "optional": false,
+  "img": 44,
+  "prompt": "Wide shot of the empty concrete breakwater of a small Lake Huron harbour on a grey spring day in 1965, calm grey water, no ships, a quiet, sad stillness. Shot as a 1960s colour photograph in northern Michigan, faded Kodachrome colours, natural light, fine grain. Every building, vehicle, piece of furniture and item of clothing is accurate for the late 1950s and the 1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "for the second time in less",
+  "desc": "Card: ROGERS CITY \u00b7 1958 CARL D. BRADLEY \u00b7 1965 CEDARVILLE",
+  "optional": false,
+  "gid": "G41"
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "years later the united states gave",
+  "desc": "Award card: GALLANT SHIP AWARD \u00b7 MV WEISSENBURG \u00b7 7 MAY 1965",
+  "optional": false,
+  "gid": "G42"
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the citation says she felt her",
+  "desc": "Quote card: \"Her lifeboats in readiness, the WEISSENBURG felt her way through the fog to a position close to the stricken ship\" \u00b7 U.S. Maritime Administration",
+  "optional": false,
+  "gid": "G43"
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "if this story is worth telling",
+  "desc": "Like card",
+  "optional": false,
+  "gid": "G44"
+ },
+ {
+  "sec": 7,
+  "kind": "F",
+  "style": "B",
+  "cue": "today the cedarville lies a little",
+  "desc": "Today: calm water in the Straits, a small dive boat tied to a white mooring buoy, the bridge far off",
+  "optional": false,
+  "img": 45,
+  "prompt": "Wide shot today of calm blue water in the Straits of Mackinac, a small white dive boat tied to a white mooring buoy, divers' flags on its stern, the Mackinac Bridge, a five-mile-long suspension bridge with two tall ivory-coloured towers in the middle, a long green central suspension span between them, and long, low green steel truss approach spans running to each shore far away on the horizon. Shot as a modern colour documentary photograph in the Straits of Mackinac in northern Michigan, natural light, true-to-life colour, sharp detail. People are small in the frame or seen from behind. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "inside the straits of mackinaw shipwreck",
+  "desc": "Map: the wreck's position, about 3.2 miles from the bridge's south tower \u00b7 Straits of Mackinac Shipwreck Preserve",
+  "optional": false,
+  "gid": "G45"
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the bottom there is about a",
+  "desc": "Depth diagram: surface \u00b7 top of hull about 40 ft \u00b7 lake bed about 110 ft",
+  "optional": false,
+  "gid": "G46"
+ },
+ {
+  "sec": 7,
+  "kind": "F",
+  "style": "U",
+  "cue": "she is lying on her right",
+  "desc": "Under water: the huge rusted hull of a freighter lying on its side, small divers with lights",
+  "optional": false,
+  "img": 46,
+  "prompt": "Underwater wide shot of the enormous rusted hull of a long freighter lying on its side on the lake bed, its upturned flat bottom forming a wall of steel covered in mussels, two small divers with lights hovering beside it. Shot as an underwater documentary photograph of a shipwreck in the cold, clear fresh water of the Straits of Mackinac, between 40 and 110 feet deep: green-blue water, soft daylight filtering down from above, the bright white beams of divers' lights, quagga mussels and fine silt on the rusted steel, realistic detail. Divers, if any, are small in the frame and seen from behind. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "rolled more than halfway over so",
+  "desc": "Cross-section: the hull rolled about 135 degrees, keel up and to one side",
+  "optional": false,
+  "gid": "G47"
+ },
+ {
+  "sec": 7,
+  "kind": "F",
+  "style": "U",
+  "cue": "in places divers swim along what",
+  "desc": "A diver from behind gliding along a ship's upturned bottom plates, green water",
+  "optional": false,
+  "img": 47,
+  "prompt": "Underwater shot of a diver seen from behind gliding slowly along the flat, upturned bottom plates of a sunken freighter, rows of rivets and mussels, green-blue water, light filtering from above. Shot as an underwater documentary photograph of a shipwreck in the cold, clear fresh water of the Straits of Mackinac, between 40 and 110 feet deep: green-blue water, soft daylight filtering down from above, the bright white beams of divers' lights, quagga mussels and fine silt on the rusted steel, realistic detail. Divers, if any, are small in the frame and seen from behind. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 7,
+  "kind": "F",
+  "style": "U",
+  "cue": "that leaves her left side facing",
+  "desc": "Looking along the upward-facing side of a long wreck covered in mussels, green gloom",
+  "optional": false,
+  "img": 48,
+  "prompt": "Underwater shot looking along the upward-facing side of a long sunken freighter covered in mussels and silt, the hull stretching away into green gloom, shafts of daylight from the surface. Shot as an underwater documentary photograph of a shipwreck in the cold, clear fresh water of the Straits of Mackinac, between 40 and 110 feet deep: green-blue water, soft daylight filtering down from above, the bright white beams of divers' lights, quagga mussels and fine silt on the rusted steel, realistic detail. Divers, if any, are small in the frame and seen from behind. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 7,
+  "kind": "F",
+  "style": "U",
+  "cue": "and she is still in one",
+  "desc": "Wide: the long wreck in one piece fading into green gloom, divers' lights far along it",
+  "optional": false,
+  "img": 49,
+  "prompt": "Underwater wide shot of a long sunken freighter lying in one piece on the lake bed, fading away into green-blue gloom, the small lights of divers far along her hull. Shot as an underwater documentary photograph of a shipwreck in the cold, clear fresh water of the Straits of Mackinac, between 40 and 110 feet deep: green-blue water, soft daylight filtering down from above, the bright white beams of divers' lights, quagga mussels and fine silt on the rusted steel, realistic detail. Divers, if any, are small in the frame and seen from behind. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 7,
+  "kind": "F",
+  "style": "U",
+  "cue": "there's a crack near her middle",
+  "desc": "Close shot: a crack running across steel hull plates, mussels, a diver's light",
+  "optional": false,
+  "img": 50,
+  "prompt": "Underwater close shot of a crack running across the rusted steel plates of a sunken ship's hull, mussels growing along its edges, lit by a diver's white light, green water beyond. Shot as an underwater documentary photograph of a shipwreck in the cold, clear fresh water of the Straits of Mackinac, between 40 and 110 feet deep: green-blue water, soft daylight filtering down from above, the bright white beams of divers' lights, quagga mussels and fine silt on the rusted steel, realistic detail. Divers, if any, are small in the frame and seen from behind. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "which means i owe some of",
+  "desc": "Correction card: VIDEO 4 SAID \"TWO HALVES\" \u2717 \u00b7 SHE IS IN ONE PIECE, CRACKED NEAR THE MIDDLE \u2713 \u00b7 source: Straits of Mackinac Shipwreck Preserve",
+  "optional": false,
+  "gid": "G48"
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "thank you for setting us straight",
+  "desc": "Card: THANK YOU, DIVERS",
+  "optional": false,
+  "gid": "G49"
+ },
+ {
+  "sec": 7,
+  "kind": "F",
+  "style": "B",
+  "cue": "she is protected now and for",
+  "desc": "Calm water at sunset with a white mooring buoy, the bridge far away on the horizon",
+  "optional": false,
+  "img": 51,
+  "prompt": "Wide shot at sunset of calm water in the Straits of Mackinac, a single white mooring buoy floating in the foreground, the Mackinac Bridge, a five-mile-long suspension bridge with two tall ivory-coloured towers in the middle, a long green central suspension span between them, and long, low green steel truss approach spans running to each shore far away on the horizon, orange and purple sky. Shot as a modern colour documentary photograph in the Straits of Mackinac in northern Michigan, natural light, true-to-life colour, sharp detail. People are small in the frame or seen from behind. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "so who was to blame here",
+  "desc": "Case file: three suspects face down",
+  "optional": false,
+  "gid": "G50"
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "one the captain",
+  "desc": "Card turns over: THE CAPTAIN \u00b7 Capt. Martin Joppich",
+  "optional": false,
+  "gid": "G51"
+ },
+ {
+  "sec": 8,
+  "kind": "R",
+  "style": "-",
+  "cue": "he kept his ship at full",
+  "desc": "The Cedarville at full speed in fog",
+  "optional": false,
+  "img": 1
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the coast guard charged him with",
+  "desc": "Evidence card: COAST GUARD \u00b7 4 COUNTS OF FAULTY SEAMANSHIP \u00b7 incl. FAILING TO SLOW DOWN IN FOG",
+  "optional": false,
+  "gid": "G52"
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "and said he misjudged the danger",
+  "desc": "Quote card: \"judged poorly the peril to his crew and vessel and the time remaining for him to beach his ship\" \u00b7 Coast Guard board, as reported",
+  "optional": false,
+  "gid": "G53"
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "he pleaded guilty and lost his",
+  "desc": "Stamp: GUILTY PLEA \u00b7 LICENSE SUSPENDED 1 YEAR",
+  "optional": false,
+  "gid": "G54"
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "two the company",
+  "desc": "Card turns over: THE COMPANY \u00b7 UNITED STATES STEEL",
+  "optional": false,
+  "gid": "G55"
+ },
+ {
+  "sec": 8,
+  "kind": "R",
+  "style": "-",
+  "cue": "in the court cases that followed",
+  "desc": "The 1960s courtroom",
+  "optional": false,
+  "img": 7
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "then he went further he found",
+  "desc": "Finding 1: \"common practice \u2026 to order its ships to proceed at full speed ahead in the fog\"",
+  "optional": false,
+  "gid": "G56"
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "and to leave the courses the",
+  "desc": "Finding 2: \"\u2026 and to deviate from recommended courses published by the United States Coast Guard\"",
+  "optional": false,
+  "gid": "G57"
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "and he found the company had",
+  "desc": "Finding 3: \"callous disregard\" \u00b7 officials failed to countermand the order to beach her",
+  "optional": false,
+  "gid": "G58"
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "he ordered united states steel to",
+  "desc": "Card: PUNITIVE DAMAGES \u00b7 FEDERAL COURT, OHIO \u00b7 1967",
+  "optional": false,
+  "gid": "G59"
+ },
+ {
+  "sec": 8,
+  "kind": "F",
+  "style": "R",
+  "cue": "but in nineteen sixty nine the",
+  "desc": "A 1960s appeals courtroom seen from the back, three judges' chairs at a long raised bench",
+  "optional": false,
+  "img": 52,
+  "prompt": "Wide interior shot from the back of a 1960s American federal appeals courtroom, rows of empty wooden benches, a long raised wooden bench at the front with three tall empty leather chairs, wood panelling, tall windows, a solemn mood. Shot as a 1960s colour photograph in northern Michigan, faded Kodachrome colours, natural light, fine grain. Every building, vehicle, piece of furniture and item of clothing is accurate for the late 1950s and the 1960s. People are small in the frame or seen from behind, never close up. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "it called the run for the",
+  "desc": "Quote card: \"a tragic error in judgment\" \u00b7 \"good faith\" \u00b7 U.S. Court of Appeals, Sixth Circuit, 1969",
+  "optional": false,
+  "gid": "G60"
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the punishment went but the compensation",
+  "desc": "Scales: PUNISHMENT \u2717 REVERSED \u00b7 COMPENSATION \u2713 STANDS",
+  "optional": false,
+  "gid": "G61"
+ },
+ {
+  "sec": 8,
+  "kind": "F",
+  "style": "B",
+  "cue": "forty years after the sinking an",
+  "desc": "A plain hardcover book lying closed on a wooden table beside old papers and a pair of reading glasses, blank cover",
+  "optional": false,
+  "img": 53,
+  "prompt": "Close shot of a plain, closed hardcover book with a blank dark cover lying on a wooden table beside a stack of old typed papers and a pair of reading glasses, soft lamp light. Shot as a modern colour documentary photograph in the Straits of Mackinac in northern Michigan, natural light, true-to-life colour, sharp detail. People are small in the frame or seen from behind. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "he called it the cedarville conspiracy",
+  "desc": "Book card: THE CEDARVILLE CONSPIRACY \u00b7 L. STEPHEN COX \u00b7 2005",
+  "optional": false,
+  "gid": "G62"
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "three the fog and the other",
+  "desc": "Card turns over: THE FOG \u00b7 THE OTHER SHIP",
+  "optional": false,
+  "gid": "G63"
+ },
+ {
+  "sec": 8,
+  "kind": "R",
+  "style": "-",
+  "cue": "two captains with two different plans",
+  "desc": "The Norwegian ship's bow in the fog",
+  "optional": false,
+  "img": 21
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "and radios that never connected",
+  "desc": "Card: 2 PLANS \u00b7 NO RADIO CONTACT",
+  "optional": false,
+  "gid": "G64"
+ },
+ {
+  "sec": 8,
+  "kind": "R",
+  "style": "-",
+  "cue": "but she was still moving when",
+  "desc": "The collision in the fog",
+  "optional": false,
+  "img": 27
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "so now it's your call was",
+  "desc": "Verdict cards: THE CAPTAIN \u00b7 THE COMPANY \u00b7 THE FOG \u00b7 ALL THREE",
+  "optional": false,
+  "gid": "G65"
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "leave your verdict in the comments",
+  "desc": "Comment box: YOUR VERDICT \u2193",
+  "optional": false,
+  "gid": "G66"
+ },
+ {
+  "sec": 9,
+  "kind": "F",
+  "style": "B",
+  "cue": "in rogers city there's a memorial",
+  "desc": "A lakeside memorial in a small park today: a dark stone monument with a large ship's anchor beside it, calm Lake Huron behind",
+  "optional": false,
+  "img": 54,
+  "prompt": "Wide shot today of a small lakeside park on Lake Huron, a dark polished stone memorial with a large old ship's anchor resting beside it on the grass, the calm blue lake behind, the stone's face turned away from the camera, a quiet morning. Shot as a modern colour documentary photograph in the Straits of Mackinac in northern Michigan, natural light, true-to-life colour, sharp detail. People are small in the frame or seen from behind. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 9,
+  "kind": "F",
+  "style": "B",
+  "cue": "and every may at the town's",
+  "desc": "A large old brass ship's bell hanging in a small maritime museum, soft window light",
+  "optional": false,
+  "img": 55,
+  "prompt": "Wide shot of a large old brass ship's bell hanging from a wooden frame inside a small maritime museum, soft window light falling on it, a quiet, respectful mood. Shot as a modern colour documentary photograph in the Straits of Mackinac in northern Michigan, natural light, true-to-life colour, sharp detail. People are small in the frame or seen from behind. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "a bell is rung for the",
+  "desc": "Card: IN MEMORY \u00b7 THE 10 MEN OF THE CEDARVILLE \u00b7 7 MAY 1965",
+  "optional": false,
+  "gid": "G67"
+ },
+ {
+  "sec": 9,
+  "kind": "F",
+  "style": "B",
+  "cue": "if you'd like more stories from",
+  "desc": "The Mackinac Bridge at dusk, the last fog lifting, a modern freighter passing under it",
+  "optional": false,
+  "img": 56,
+  "prompt": "Wide shot at dusk of the Mackinac Bridge, a five-mile-long suspension bridge with two tall ivory-coloured towers in the middle, a long green central suspension span between them, and long, low green steel truss approach spans running to each shore, the last wisps of fog lifting off the water, its lights coming on, a modern Great Lakes freighter passing beneath the central span. Shot as a modern colour documentary photograph in the Straits of Mackinac in northern Michigan, natural light, true-to-life colour, sharp detail. People are small in the frame or seen from behind. A clean image with plain, unmarked hulls, surfaces and signs, and no lettering, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "subscribe and if you haven't seen",
+  "desc": "Animated Subscribe button and bell",
+  "optional": false,
+  "gid": "G68"
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "our video on what lies under",
+  "desc": "End card on the sunset Straits",
+  "optional": false,
+  "gid": "G69"
+ }
+]

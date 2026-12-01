@@ -89,6 +89,6 @@ The Coast Guard report itself and the full court opinions could not be opened fr
 - No detail about the men who died, no names, no description of bodies. "The place where their men were lost", not "grave" (we don't know how many were recovered).
 - Pronunciation: Mackinac typed as Mackinaw; on-screen note the first time (MACKINAC, SAID "MACKINAW"); Topdalsfjord and Weissenburg in the table.
 
-## Real photos to use (free licences only, credited on screen)
+## Pictures
 
-To be listed with the image prompts. Candidates: the Commons photo "Cedarville.jpg" (CC BY-SA 4.0, by Gotanero; check what it shows), Mackinac Bridge and Straits photos (Library of Congress HAER, public domain; Commons, CC), the US Coast Guard cutter Mackinaw (US government, public domain), the Rogers City memorial and the Great Lakes Lore Maritime Museum (Commons, if available).
+The user decided on 1 December to use our own Flow images for video 7 rather than stock or archive photos. To answer the video 4 complaint ("could have at least found a correct picture of the Cedarville"), every prompt describes the ships as they really were: the Cedarville as a laker with her pilothouse at the very front, her funnel at the very back and a long unloading boom on deck; the Topdalsfjord and the Weissenburg as ocean cargo ships with their bridge in the middle; the Mackinac Bridge with its real shape and colours. Shot plan: [video-07/shot-plan.txt](../video-07/shot-plan.txt) (132 shots: 57 Flow images, 69 graphics, 6 reuses, 1 image from video 4). Prompts: [video-07/prompts.py](../video-07/prompts.py).

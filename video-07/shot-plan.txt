@@ -1,0 +1,147 @@
+# kind | style | cue (first words of the line it starts on) | description
+# kind: F = Flow image, G = graphic I make, R:<cue> = reuse the Flow image that starts at <cue>,
+#       V4:<n> = reuse image n from video 4 (style column = its look, for the sound bed), F- = made but not shown
+# style: H = the Straits in fog, 7 May 1965 (1960s colour film), R = Rogers City and the courts, 1958 to 1969,
+#        U = the wreck today, under water (divers allowed: she is a dive site at 40 to 110 feet), B = present day
+== 1
+F|H|on the morning of the seventh|THE SIGNATURE IMAGE: the Cedarville steaming through thick grey fog, her shape soft in the mist
+G|-|toward the mackinaw bridge|Location card: STRAITS OF MACKINAC (SAID "MACKINAW") · 7 MAY 1965
+F|H|she was almost six hundred feet|Low close shot of her grey bow cutting fast through flat water in fog, white bow wave
+G|-|loaded with limestone and going at|Card: 588 FT · LIMESTONE · FULL SPEED
+F|H|somewhere ahead of her in the|The faint dark shape of another ship far off in the fog
+F|H|both ships tried to use their|A 1960s pilothouse, an officer from behind with a radio handset, windows white with fog
+G|-|and both captains had a plan|Diagram: two ships, two dotted passing plans that do not match
+G|-|the trouble was it wasn't the|The two plans cross: a red cross where they meet
+F|H|about forty minutes after they met|Empty grey water in fog, a wooden oar and a life ring floating, calm and still
+G|-|ten of her thirty five men|Number card: 10 OF 35 MEN LOST
+F|R|the coast guard put the blame|A 1960s Coast Guard hearing room seen from the back: officers in uniform at a long table
+G|-|he pleaded guilty and lost his|Card: COAST GUARD · CAPTAIN AT FAULT · LICENSE SUSPENDED 1 YEAR
+F|R|but two years later a federal|A 1960s federal courtroom seen from the back of the room, the judge's bench far away
+G|-|the company that owned the ship|Card: OWNER · UNITED STATES STEEL
+G|-|and two years after that a|Timeline: 1965 COAST GUARD → 1967 FEDERAL JUDGE → 1969 APPEALS COURT
+G|-|so who was really to blame|Case file: three cards face down, THE CAPTAIN · THE COMPANY · THE FOG
+F|H|let's go through the evidence the|The Cedarville's lit pilothouse at the bow, seen along her deck from the stern, fog all around
+== 2
+V4:1|B|if you came here from our|The Mackinac Bridge at dawn over dark water (video 4's opening image)
+G|-|and if you'd like more stories|Animated Subscribe button and bell
+G|-|first the name|Name card: MACKINAC → SAID "MACKINAW"
+F|B|the straits of mackinaw are the|Aerial view today of the Mackinac Bridge spanning the Straits on a clear day
+G|-|where lake michigan meets lake huron|Map: Michigan's two peninsulas, Lake Michigan and Lake Huron, the Straits between them
+F|B|in spring when warm air moves|A bank of fog rolling over cold water toward the bridge towers, today
+G|-|fog can fill them for hours|Diagram: warm air over ice-cold water → fog
+F|R|the cedarville belonged to a fleet|A 1960s limestone harbour: a self-unloading freighter at a loading dock, a huge pale quarry behind
+G|-|on the lake huron shore about|Map: Rogers City about 50 miles southeast of the Straits
+F|R|most of their crews came from|A small 1960s Michigan lakeside town in spring: modest houses, a church steeple, the lake beyond
+F|R|in november nineteen fifty eight the|A long self-unloading freighter in huge storm waves at night on Lake Michigan, 1958
+G|-|thirty three of her thirty five|Card: CARL D. BRADLEY · 18 NOVEMBER 1958 · 33 OF 35 LOST · 23 FROM ROGERS CITY
+F|R|six and a half years later|The Cedarville leaving a breakwater at dawn in spring 1965, mist on the water
+G|-|to the steel mills at gary|Route map: Rogers City → the Straits → Gary, Indiana
+== 3
+F|H|she left early that morning with|The Cedarville loaded and low in the water, hatches closed, grey early light and mist
+G|-|about fourteen thousand tons of limestone|Ship cutaway: holds full of pale limestone · 14,411 TONS
+F|H|the fog grew thicker as she|View forward from inside the pilothouse: fog so thick the deck fades away
+G|-|the crew could see only a|Visibility graphic: the ship (588 ft) inside a circle of 300 to 600 ft of visibility
+G|-|the rules for ships in fog|Rules card: RULES IN FOG · 1 MODERATE SPEED · 2 SOUND YOUR FOG SIGNAL · 3 UNSURE? SLOW DOWN
+F|H|sound your fog signal|Close shot of a steam whistle on a freighter's funnel blowing a white plume into the fog
+G|-|the cedarville didn't she kept going|Engine order telegraph pointer swinging to FULL AHEAD
+G|-|why hold on to that question|Card: WHY FULL SPEED? · HOLD THAT THOUGHT
+F|R|two years later a federal judge|Close shot of court papers and a gavel on a 1960s wooden bench, papers blank
+F|H|she did have radar so her|A 1960s pilothouse, an officer from behind at a round radar screen with glowing blips
+G|-|but radar couldn't tell them which|Radar screen: two blips, each with question-mark arrows for the way it might turn
+G|-|for that ships had to agree|Passing diagram: two ships agreeing which side to pass, radio and whistle icons
+F|H|that morning the cedarville agreed a|A 1960s German cargo ship coming the other way, faint in the fog, lifeboats on her davits
+G|-|then the german captain warned that|Map of the Straits: Cedarville heading west, Weissenburg heading east, a third ship just ahead of the Weissenburg
+F|H|a norwegian freighter the topdalsfjord|The heavy, raked bow of a 1950s Norwegian cargo ship looming in the fog, far off
+== 4
+F|H|the cedarville's captain tried to call|A captain from behind at a fogged pilothouse window, radio handset in hand, waiting
+G|-|he later said he got no|Card: CAPT. MARTIN JOPPICH · "NO ANSWER" · his later testimony
+F|H|the norwegian captain said he had|The bridge of a 1950s Norwegian cargo ship, an officer from behind at a radio set, fog outside
+G|-|so each captain went with his|Diagram: PLAN 1 cross ahead of her · PLAN 2 pass right side to right side
+G|-|neither ship heard the other's plan|The two plans head for the same point
+F|H|the norwegian ship had already slowed|The Norwegian ship moving slowly in the fog, a small bow wave
+G|-|the cedarville kept up her speed|Comparison: CEDARVILLE · FULL SPEED vs TOPDALSFJORD · DEAD SLOW (court record)
+G|-|at about a quarter to ten|Clock card: ABOUT 9:45 A.M. · 7 MAY 1965
+F|H|the topdalsfjord's bow came out of|From the Cedarville's deck: a huge dark bow bursting out of the fog close by
+F|H|her captain threw his engines into|White water churning at a cargo ship's stern as the propeller goes into reverse, fog
+F|H|her bow built strong enough to|Wide, from a distance: a heavy bow striking the side of the long grey freighter, steel buckling, spray, fog
+G|-|cut deep into the cedarville's left|Side diagram: the hole on the PORT side between hatches 7 and 8, below the waterline
+F|H|above the water the damage looked|Close shot of bent railings and buckled deck plates at a freighter's side, fog
+F|H|below it the hole was too|Crewmen from behind struggling to pull a big canvas tarp over the side, water churning below
+G|-|and the lake was pouring into|Cutaway: water flooding into the cargo hold
+F|H|her captain sounded the general alarm|Crewmen from behind running along a long deck in fog, pulling on life jackets
+G|-|now put yourself in that pilothouse|Choice card: WAIT FOR HELP or RUN FOR THE BEACH?
+F|H|a german ship is close by|The German freighter close by in the fog, lifeboats swung out over the side
+G|-|tell me in the comments wait|Comment box: WAIT, OR RUN? ↓
+== 5
+F|H|first the cedarville dropped her anchor|An anchor chain roaring out of a freighter's bow into grey water, splash, fog
+R:a german ship is close by|-|the weissenburg stayed close by and|The German freighter standing by
+G|-|he asked if the cedarville needed|Card: HELP OFFERED → TURNED DOWN
+R:the cedarville's captain tried to call|-|he tried to reach the head|The captain at the window with the radio handset
+G|-|then he gave the order pull|Map: the run for a beach about 4 miles away, south shore of the Straits
+G|-|why a beach because a ship|Diagram: a ship resting on the bottom in shallow water vs a ship gone in deep water
+F|H|but the anchor had caught on|A heavy anchor chain straining tight from the bow, the windlass on the foredeck, fog
+F|H|and as she moved toward the|Wide: the long freighter low by the bow in fog, water washing over the foredeck
+G|-|the weight of the water inside|Side diagram: the bow sinking lower as water fills the holds
+F|H|the crew put on life jackets|1960s crewmen from behind in bulky life jackets gathered on deck, fog
+F|H|the lifeboats were swung out and|A white lifeboat hanging from davits, swung out over grey water, fog
+G|-|she made it just over two|Map: track of 2.3 of the 4.3 miles, then an X where she sank
+G|-|at about twenty five past ten|Clock card: ABOUT 10:25 A.M.
+F|H|the cedarville rolled over onto her|From a distance in the fog: the long freighter rolling over onto her side, her deck rising out of the water
+F|H|the coast guard later found that|Empty grey water in fog where a ship has just gone, ripples and a little floating debris
+== 6
+F|H|the weissenburg's crew lowered their boats|A wooden lifeboat being lowered on ropes down a cargo ship's side into the water, fog
+F|H|their first search found no one|A lifeboat with oarsmen seen from behind, rowing into thick fog, nothing ahead
+F|H|then a lookout on the ship|A lookout from behind at a ship's rail, pointing out into the fog
+F|H|in the icy water of the|Sailors in a lifeboat from behind, reaching down toward a man in a life jacket in the water
+F|H|one by one the german sailors|A lifeboat alongside a cargo ship, a rope ladder hanging down its side, fog lifting a little
+G|-|twenty five men were saved ten|Card: 25 SAVED · 10 LOST
+F|R|most of the men who died|The empty breakwater of a small Lake Huron harbour on a grey spring day in 1965, calm water, no ships
+G|-|for the second time in less|Card: ROGERS CITY · 1958 CARL D. BRADLEY · 1965 CEDARVILLE
+G|-|years later the united states gave|Award card: GALLANT SHIP AWARD · MV WEISSENBURG · 7 MAY 1965
+G|-|the citation says she felt her|Quote card: "Her lifeboats in readiness, the WEISSENBURG felt her way through the fog to a position close to the stricken ship" · U.S. Maritime Administration
+G|-|if this story is worth telling|Like card
+== 7
+F|B|today the cedarville lies a little|Today: calm water in the Straits, a small dive boat tied to a white mooring buoy, the bridge far off
+G|-|inside the straits of mackinaw shipwreck|Map: the wreck's position, about 3.2 miles from the bridge's south tower · Straits of Mackinac Shipwreck Preserve
+G|-|the bottom there is about a|Depth diagram: surface · top of hull about 40 ft · lake bed about 110 ft
+F|U|she is lying on her right|Under water: the huge rusted hull of a freighter lying on its side, small divers with lights
+G|-|rolled more than halfway over so|Cross-section: the hull rolled about 135 degrees, keel up and to one side
+F|U|in places divers swim along what|A diver from behind gliding along a ship's upturned bottom plates, green water
+F|U|that leaves her left side facing|Looking along the upward-facing side of a long wreck covered in mussels, green gloom
+F|U|and she is still in one|Wide: the long wreck in one piece fading into green gloom, divers' lights far along it
+F|U|there's a crack near her middle|Close shot: a crack running across steel hull plates, mussels, a diver's light
+G|-|which means i owe some of|Correction card: VIDEO 4 SAID "TWO HALVES" ✗ · SHE IS IN ONE PIECE, CRACKED NEAR THE MIDDLE ✓ · source: Straits of Mackinac Shipwreck Preserve
+G|-|thank you for setting us straight|Card: THANK YOU, DIVERS
+F|B|she is protected now and for|Calm water at sunset with a white mooring buoy, the bridge far away on the horizon
+== 8
+G|-|so who was to blame here|Case file: three suspects face down
+G|-|one the captain|Card turns over: THE CAPTAIN · Capt. Martin Joppich
+R:on the morning of the seventh|-|he kept his ship at full|The Cedarville at full speed in fog
+G|-|the coast guard charged him with|Evidence card: COAST GUARD · 4 COUNTS OF FAULTY SEAMANSHIP · incl. FAILING TO SLOW DOWN IN FOG
+G|-|and said he misjudged the danger|Quote card: "judged poorly the peril to his crew and vessel and the time remaining for him to beach his ship" · Coast Guard board, as reported
+G|-|he pleaded guilty and lost his|Stamp: GUILTY PLEA · LICENSE SUSPENDED 1 YEAR
+G|-|two the company|Card turns over: THE COMPANY · UNITED STATES STEEL
+R:but two years later a federal|-|in the court cases that followed|The 1960s courtroom
+G|-|then he went further he found|Finding 1: "common practice … to order its ships to proceed at full speed ahead in the fog"
+G|-|and to leave the courses the|Finding 2: "… and to deviate from recommended courses published by the United States Coast Guard"
+G|-|and he found the company had|Finding 3: "callous disregard" · officials failed to countermand the order to beach her
+G|-|he ordered united states steel to|Card: PUNITIVE DAMAGES · FEDERAL COURT, OHIO · 1967
+F|R|but in nineteen sixty nine the|A 1960s appeals courtroom seen from the back, three judges' chairs at a long raised bench
+G|-|it called the run for the|Quote card: "a tragic error in judgment" · "good faith" · U.S. Court of Appeals, Sixth Circuit, 1969
+G|-|the punishment went but the compensation|Scales: PUNISHMENT ✗ REVERSED · COMPENSATION ✓ STANDS
+F|B|forty years after the sinking an|A plain hardcover book lying closed on a wooden table beside old papers and a pair of reading glasses, blank cover
+G|-|he called it the cedarville conspiracy|Book card: THE CEDARVILLE CONSPIRACY · L. STEPHEN COX · 2005
+G|-|three the fog and the other|Card turns over: THE FOG · THE OTHER SHIP
+R:a norwegian freighter the topdalsfjord|-|two captains with two different plans|The Norwegian ship's bow in the fog
+G|-|and radios that never connected|Card: 2 PLANS · NO RADIO CONTACT
+R:her bow built strong enough to|-|but she was still moving when|The collision in the fog
+== 9
+G|-|so now it's your call was|Verdict cards: THE CAPTAIN · THE COMPANY · THE FOG · ALL THREE
+G|-|leave your verdict in the comments|Comment box: YOUR VERDICT ↓
+F|B|in rogers city there's a memorial|A lakeside memorial in a small park today: a dark stone monument with a large ship's anchor beside it, calm Lake Huron behind
+F|B|and every may at the town's|A large old brass ship's bell hanging in a small maritime museum, soft window light
+G|-|a bell is rung for the|Card: IN MEMORY · THE 10 MEN OF THE CEDARVILLE · 7 MAY 1965
+F|B|if you'd like more stories from|The Mackinac Bridge at dusk, the last fog lifting, a modern freighter passing under it
+G|-|subscribe and if you haven't seen|Animated Subscribe button and bell
+F-|B|our video on what lies under|The Straits at sunset from the shore, the bridge on the right, calm water, end card background
+G|-|our video on what lies under|End card on the sunset Straits

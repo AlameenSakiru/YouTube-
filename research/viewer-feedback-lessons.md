@@ -43,3 +43,5 @@ Pronunciation table and phonetic spelling ("Soo", Marquette, Keweenaw); all voic
 - **Real archival photos wherever they exist** (Library of Congress, NOAA, government and university archives), labelled; AI illustrations only for scenes no camera ever saw (the moment of a sinking, a wreck on the lake floor). By 29 November four viewers had complained about the AI pictures, one unsubscribed over it, and the complaints grow as the videos reach people outside the core audience.
 - The on-screen pronunciation note for names spelled differently from how they're said.
 - A second source for every wreck's condition and position.
+
+Update, 1 December: for video 7 the user chose our own Flow images over stock or archive photos. The answer to the "correct picture" complaints is accuracy: every ship prompt describes the real ship's layout and the right type (lake freighter or ocean cargo ship), and the image checklist rejects any picture that gets it wrong.
