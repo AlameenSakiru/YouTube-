@@ -1,0 +1,150 @@
+{
+ "video": 7,
+ "title": "A Freighter Sank Near the Mackinac Bridge. Her Captain Took the Blame.",
+ "folder": "video-07/voice",
+ "voice": "Use the same voice as videos 1 to 6 (Sawyer, Midnight Storyteller) with exactly the same settings, so the channel always sounds like one narrator.",
+ "pronNote": "These are the words an AI voice is most likely to say wrong. Mackinac is already typed the way it is said (Mackinaw); the captions will show the right spelling. If a word comes out wrong, type it the way the last column shows and generate that section again. Listen to every section for these names before sending the files.",
+ "pron": [
+  [
+   "Mackinaw (Mackinac)",
+   "MAK-ih-naw",
+   "Mackinaw (already spelled for the ear)"
+  ],
+  [
+   "Topdalsfjord",
+   "TOP-dahls-fyord",
+   "Top-dahls-fyord"
+  ],
+  [
+   "Weissenburg",
+   "VICE-en-burg (German; my best guess)",
+   "Vice-en-burg"
+  ],
+  [
+   "Cedarville",
+   "SEE-der-vill",
+   "Seeder-vill"
+  ],
+  [
+   "Rogers City",
+   "ROJ-erz city",
+   "Rojers City"
+  ],
+  [
+   "Gary, Indiana",
+   "GAIR-ee",
+   "Gairy"
+  ]
+ ],
+ "done": [
+  "Every number, year and date is written out in words, so the AI reads them the way a person would.",
+  "Three dots are not used in this script; the pauses are in the directions for each section.",
+  "The captain's surname is shown on screen, not spoken, so the AI can't get it wrong.",
+  "The like, subscribe and comment asks are part of the script on purpose, and each one is new for this video. Each comes right after a moment that earns it. Don't cut them.",
+  "Save each section as its own file, named 01.mp3 to 09.mp3, in the order of this script."
+ ],
+ "sections": [
+  {
+   "title": "Forty minutes",
+   "dir": "Quiet and tense, like the opening of a true story. Slow down for \"The trouble was, it wasn't the same plan.\" Leave a pause after \"Ten of her thirty-five men were dead.\" The last paragraph is direct and inviting.",
+   "paras": [
+    "On the morning of the seventh of May, nineteen sixty-five, a freighter called the Cedarville was steaming through thick fog toward the Mackinaw Bridge. She was almost six hundred feet long, loaded with limestone, and going at full speed.",
+    "Somewhere ahead of her, in the same fog, was a Norwegian freighter. Both ships tried to use their radios. And both captains had a plan to pass the other safely. The trouble was, it wasn't the same plan.",
+    "About forty minutes after they met, the Cedarville was on the bottom of the Straits. Ten of her thirty-five men were dead.",
+    "The Coast Guard put the blame on her captain. He pleaded guilty and lost his license for a year. But two years later, a federal judge went further, and also blamed the company that owned the ship, United States Steel. And two years after that, a higher court threw that part out.",
+    "So who was really to blame? The captain, the company, or the fog and the other ship? Let's go through the evidence the way the investigators did, and at the end, you decide."
+   ]
+  },
+  {
+   "title": "The Straits",
+   "dir": "Friendly and quick for the first paragraph, like greeting people who already know us. The name note is light, almost a smile. The last two paragraphs slow down and turn serious.",
+   "paras": [
+    "If you came here from our Mackinaw Bridge video, welcome back. Many of you brought up the Cedarville in the comments, and some of you have dived her. This one's for you. And if you'd like more stories from the Straits, subscribing is the surest way to see them.",
+    "First, the name. It's spelled with a C at the end, but it's said Mackinaw. The Straits of Mackinaw are the narrow channel where Lake Michigan meets Lake Huron, and every ship sailing between the two lakes has to pass through. In spring, when warm air moves over water that is still ice cold, fog can fill them for hours.",
+    "The Cedarville belonged to a fleet of limestone carriers based in Rogers City, Michigan, on the Lake Huron shore about fifty miles to the southeast. Most of their crews came from the town itself.",
+    "And that town had been through this before. In November, nineteen fifty-eight, the Cedarville's fleet mate, the Carl D. Bradley, broke in two in a storm on Lake Michigan. Thirty-three of her thirty-five men died, twenty-three of them from Rogers City.",
+    "Six and a half years later, the Cedarville sailed out of the same harbor, on what should have been an ordinary trip to the steel mills at Gary, Indiana."
+   ]
+  },
+  {
+   "title": "Full speed in fog",
+   "dir": "Clear and patient, like a teacher explaining the rules of the road. Say the three rules with a small pause after each. \"Hold on to that question.\" is said quietly.",
+   "paras": [
+    "She left early that morning with thirty-five men and about fourteen thousand tons of limestone. The fog grew thicker as she went. By the time she reached the Straits, the crew could see only a few hundred feet.",
+    "The rules for ships in fog were clear, even in nineteen sixty-five. Go at a moderate speed, slow enough to stop in time. Sound your fog signal. And if you can't tell what another ship is doing, slow down until you can.",
+    "The Cedarville didn't. She kept going at full speed.",
+    "Why? Hold on to that question. Two years later, a federal judge would find that the company's officials made a practice of ordering their ships to run at full speed in fog.",
+    "She did have radar, so her officers could see other ships as spots of light on a screen. But radar couldn't tell them which way another ship was about to turn. For that, ships had to agree, by radio and by whistle signals, which side they would pass on.",
+    "That morning, the Cedarville agreed a plan by radio with a German freighter coming the other way, the Weissenburg. Then the German captain warned that there was another ship just ahead of him. A Norwegian freighter, the Topdalsfjord."
+   ]
+  },
+  {
+   "title": "Two plans",
+   "dir": "Tense and steady, getting faster as the ships close in. Slow right down for \"At about a quarter to ten\" and leave a beat before \"below the waterline.\" The last paragraph is direct and friendly, talking straight to the viewer.",
+   "paras": [
+    "The Cedarville's captain tried to call the Norwegian ship on the radio. He later said he got no answer. The Norwegian captain said he had been trying to make contact too, and had broadcast what he was going to do.",
+    "So each captain went with his own plan. The Cedarville's captain decided to cross in front of the Norwegian ship. The Norwegian captain set a course to pass her the other way, right side to right side. Neither ship heard the other's plan.",
+    "The Norwegian ship had already slowed right down. The Cedarville kept up her speed until a collision could no longer be avoided.",
+    "At about a quarter to ten, the Topdalsfjord's bow came out of the fog. Her captain threw his engines into full reverse, but she was still moving. Her bow, built strong enough to break through ice, cut deep into the Cedarville's left side, below the waterline.",
+    "Above the water, the damage looked small. Below it, the hole was too big for the crew's canvas patch, and the lake was pouring into her cargo hold. Her captain sounded the general alarm and sent out a Mayday.",
+    "Now, put yourself in that pilothouse. Your ship is flooding. A German ship is close by, with her lifeboats ready. The shore is a few miles away. Do you wait for help, or do you run for the beach? Tell me in the comments. Wait, or run. Then let's see what he chose."
+   ]
+  },
+  {
+   "title": "Run for the beach",
+   "dir": "Urgent but controlled. The paragraph about why ships are beached is calmer, explaining. Slow down and lower your voice for the last two paragraphs. Leave a pause after \"and sank.\"",
+   "paras": [
+    "First, the Cedarville dropped her anchor. The Weissenburg stayed close by, and her captain had his lifeboats ready to lower. He asked if the Cedarville needed help. The Cedarville's captain turned him down.",
+    "He tried to reach the head of his company's marine operations by radio. Then he gave the order. Pull up the anchor, and run for the nearest beach, about four miles away.",
+    "Why a beach? Because a ship resting on the bottom in shallow water can be patched and floated off again, and her crew can wait on board in safety. A ship that sinks in deep water is gone.",
+    "But the anchor had caught on the bottom, and it took precious time to pull it free. And as she moved toward the shore, the weight of the water inside her dragged her bow lower and lower.",
+    "The crew put on life jackets. The lifeboats were swung out, and men on deck were told to get ready to abandon ship.",
+    "She made it just over two miles. At about twenty-five past ten, two miles short of the beach, the Cedarville rolled over onto her right side and sank.",
+    "The Coast Guard later found that waiting to give the order to abandon ship had cost lives."
+   ]
+  },
+  {
+   "title": "The Weissenburg",
+   "dir": "Hopeful but respectful. \"Ten were not.\" is said plainly, then a pause. The like ask is light and quick, in a normal voice.",
+   "paras": [
+    "The Weissenburg's crew lowered their boats into the fog. Their first search found no one. Then a lookout on the ship spotted men in the water.",
+    "In the icy water of the Straits, every minute counted. One by one, the German sailors pulled the survivors into their boats and brought them aboard. Twenty-five men were saved. Ten were not.",
+    "Most of the men who died were from Rogers City. For the second time in less than seven years, the same small town had lost its sailors to the lakes.",
+    "Years later, the United States gave the Weissenburg its Gallant Ship award for the rescue. The citation says she felt her way through the fog to the stricken ship, with her lifeboats ready.",
+    "If this story is worth telling, a like is the simplest way to help it reach more people who'd want to hear it."
+   ]
+  },
+  {
+   "title": "What the wreck shows",
+   "dir": "Calm and clear, like a diver describing a site. The correction paragraph is honest and warm, not embarrassed. The last line is quiet.",
+   "paras": [
+    "Today, the Cedarville lies a little over three miles from the Mackinaw Bridge, inside the Straits of Mackinaw Shipwreck Preserve. The bottom there is about a hundred and ten feet down. The highest part of her hull is only about forty.",
+    "She is lying on her right side, rolled more than halfway over, so in places divers swim along what used to be her bottom. That leaves her left side facing up, the side the Norwegian ship hit.",
+    "And she is still in one piece. There's a crack near her middle, but she didn't break in two.",
+    "Which means I owe some of you a correction. In our Mackinaw Bridge video, we said the Cedarville lies in two halves. That was wrong. Divers who know her told us so in the comments, and the shipwreck preserve agrees with them. Thank you for setting us straight.",
+    "She is protected now. And for the families in Rogers City, this is the place where their men were lost."
+   ]
+  },
+  {
+   "title": "Three suspects",
+   "dir": "Thoughtful, like a closing argument. Say \"One.\", \"Two.\" and \"Three.\" as their own words, with a pause after each. Read the court findings carefully and evenly, without taking a side.",
+   "paras": [
+    "So who was to blame? Here are the three suspects, and what the people who investigated actually found.",
+    "One. The captain. He kept his ship at full speed in thick fog, tried to cross in front of a ship he couldn't reach on the radio, and after the collision, turned down help and ran for the beach. The Coast Guard charged him with four counts of faulty seamanship, including failing to slow down in fog, and said he misjudged the danger to his crew and the time he had left. He pleaded guilty, and lost his license for a year.",
+    "Two. The company. In the court cases that followed, a federal judge in Ohio found that the Cedarville had raced through dense fog at full speed. Then he went further. He found it was common practice for the company's officials to order their ships to run at full speed in fog, and to leave the courses the Coast Guard recommended. And he found the company had shown callous disregard for the crew, because its officials didn't step in and stop the run for the beach. He ordered United States Steel to pay punitive damages, money meant as a punishment.",
+    "But in nineteen sixty-nine, the appeals court threw the punishment out. It called the run for the beach a tragic error in judgment by the captain, made in good faith. The punishment went, but the compensation for the families stood.",
+    "Forty years after the sinking, an author named L. Stephen Cox, who had questioned many of the survivors, wrote a whole book arguing that the company deserved more of the blame. He called it The Cedarville Conspiracy.",
+    "Three. The fog, and the other ship. Two captains with two different plans, and radios that never connected. The Norwegian ship had slowed down, and tried to stop. But she was still moving when she came out of the fog, and her ice-strengthened bow did the damage."
+   ]
+  },
+  {
+   "title": "Your verdict",
+   "dir": "Direct and warm, then quiet and respectful for the paragraph about Rogers City. The last paragraph is friendly, with a smile in the voice on \"Thanks for watching.\"",
+   "paras": [
+    "So now it's your call. Was it the captain, who kept up his speed and ran for the beach? The company, which a judge said had its ships run that way? The fog, and two ships that never heard each other? Or all three? Leave your verdict in the comments. Captain, company, fog, or all three. I'll be reading them.",
+    "In Rogers City, there's a memorial by the lake for the men of the Carl D. Bradley and the Cedarville. And every May, at the town's maritime museum, a bell is rung for the men of the Cedarville.",
+    "If you'd like more stories from these waters, subscribe. And if you haven't seen it yet, our video on what lies under the Mackinaw Bridge is right here. That's where a lot of you first heard about the Cedarville. Thanks for watching."
+   ]
+  }
+ ]
+}
