@@ -1,5 +1,7 @@
 # Video 7 monitoring
 
+https://youtu.be/6ok4PligU7U
+
 Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thing at a time, judge after 48 hours, and if the click rate is under 4% after 1,000 impressions, change the title first (backup in [upload.md](upload.md)); the thumbnail should fit both titles.
 
 ## What to watch on this video
@@ -13,3 +15,5 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 
 | Date (UTC) | Change | Why | Result after 48 hours |
 |---|---|---|---|
+| 2026-12-02 about 05:40 | Published with the user's "HIS FAULT?" thumbnail (live about 1 hour before the 06:36 UTC check, about 1 AM in New York) | Video 4 at about 2,000 views an hour; subscribers about 3,540 | |
+| 2026-12-02 06:36 | No change | 67 public views in about the first hour | |
