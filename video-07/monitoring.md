@@ -21,3 +21,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-02 11:31 | No change | 554 public views after about 6 hours (80 an hour over the last 3 hours, during the US night; the 10:36 check was missed when the session restarted) | |
 | 2026-12-02 12:37 | No change | 682 public views after about 7 hours (117 an hour, up from 80 as the US morning starts) | |
 | 2026-12-02 14:37 | No change | 942 public views after about 9 hours (130 an hour, rising slowly with the US morning) | |
+| 2026-12-02 16:37 | No change | 1,565 public views after about 11 hours: 311 an hour, more than double the 130 two hours earlier as the US afternoon starts | Rising |
