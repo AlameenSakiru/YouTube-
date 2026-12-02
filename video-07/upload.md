@@ -53,7 +53,7 @@ Left out on purpose: "footage", "wreck video", "dive video" (there is no real fo
 ## Settings
 
 - **File:** upload `A Freighter Sank Near the Mackinac Bridge.mp4` (already named, with the title and channel name in its details and no encoder tags)
-- **Thumbnail:** yours, as before. It should state a fact, not a shock line: for example **WHO WAS TO BLAME?** or **1 MILE FROM THE BRIDGE**, with no number of dead. The three Flow thumbnail prompts are on the last page of the prompts file
+- **Thumbnail:** `thumbnails/thumb-main.jpg` (yours: "HIS FAULT?" over the Cedarville and the Norwegian bow in the fog, 1280×720)
 - **Audience:** No, it's not made for kids
 - **Altered or synthetic content:** Yes
 - **Subtitles:** upload `subtitles-en.srt` under Subtitles, English, Upload file, With timing
