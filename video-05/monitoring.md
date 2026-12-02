@@ -29,3 +29,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-11-28 20:36 | No change | 48 hours passed at 19:00 UTC: 469 public views (47 an hour). Reach and Engagement screenshots requested | Waiting for the screenshots |
 | 2026-11-28 22:37 | No change | 469 → 750 public views in 2 hours (140 an hour, up from 47) | |
 | 2026-11-29 02:37 | No change | 1,200 → 1,886 public views in 2 hours (342 an hour) | |
+| 2026-12-02 08:36 | No change | Public counter stuck at 8,197 for two checks (+22, then +0) while the other videos move: probably the counter lagging | |

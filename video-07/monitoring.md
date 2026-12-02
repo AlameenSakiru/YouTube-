@@ -17,3 +17,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 |---|---|---|---|
 | 2026-12-02 about 05:40 | Published with the user's "HIS FAULT?" thumbnail (live about 1 hour before the 06:36 UTC check, about 1 AM in New York) | Video 4 at about 2,000 views an hour; subscribers about 3,540 | |
 | 2026-12-02 06:36 | No change | 67 public views in about the first hour | |
+| 2026-12-02 08:36 | No change | 321 public views after about 3 hours (127 an hour). Video 6 had 177 after 2.4 hours, so video 7 is ahead, during the US night | |
