@@ -109,8 +109,9 @@ G|-|the bottom there is about a|Depth diagram: surface · top of hull about 40 f
 F|U|she is lying on her right|Under water: the huge rusted hull of a freighter lying on its side, small divers with lights
 G|-|rolled more than halfway over so|Cross-section: the hull rolled about 135 degrees, keel up and to one side
 F|U|in places divers swim along what|A diver from behind gliding along a ship's upturned bottom plates, green water
-F|U|that leaves her left side facing|Looking along the upward-facing side of a long wreck covered in mussels, green gloom
-F|U|and she is still in one|Wide: the long wreck in one piece fading into green gloom, divers' lights far along it
+F-|U|that leaves her left side facing|Looking along the upward-facing side of a long wreck covered in mussels, green gloom
+R:she is lying on her right|-|that leaves her left side facing|The wreck on her side again (image 48 showed her upright)
+F-|U|and she is still in one|Wide: the long wreck in one piece fading into green gloom, divers' lights far along it (not used: shows her upright; she lies on her side)
 F|U|there's a crack near her middle|Close shot: a crack running across steel hull plates, mussels, a diver's light
 G|-|which means i owe some of|Correction card: VIDEO 4 SAID "TWO HALVES" ✗ · SHE IS IN ONE PIECE, CRACKED NEAR THE MIDDLE ✓ · source: Straits of Mackinac Shipwreck Preserve
 G|-|and the shipwreck preserve agrees with|Card: THANK YOU, DIVERS · source: Straits of Mackinac Shipwreck Preserve

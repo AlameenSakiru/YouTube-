@@ -53,6 +53,7 @@ REUSE_FOCUS = [
     ("the norwegian ship's bow in the fog", (0.50, 0.45, 1.25, 1.40)), ('the collision in the fog', (0.50, 0.50, 1.18, 1.32)),
     ('the courtroom', (0.50, 0.40, 1.15, 1.28)), ("a ship's shape in the fog", (0.50, 0.50, 1.20, 1.35)),
     ('the mackinac bridge at dawn', (0.50, 0.50, 1.04, 1.16)),
+    ('the wreck on her side again', (0.40, 0.50, 1.18, 1.32)),
 ]
 
 # what viewers read: spoken words -> shown text (captions and the .srt). Matched on whole words, any case.
