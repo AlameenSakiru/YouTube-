@@ -1,6 +1,6 @@
 # Video 7 upload details
 
-Copy these into YouTube Studio when you upload `A Freighter Sank Near the Mackinac Bridge.mp4`. Chapter times match the voice track (11:44 long); they will be checked again against the final cut.
+Copy these into YouTube Studio when you upload `A Freighter Sank Near the Mackinac Bridge.mp4`. Chapter times match the final cut (11:44 long).
 
 ## Title
 
@@ -59,7 +59,7 @@ Left out on purpose: "footage", "wreck video", "dive video" (there is no real fo
 - **Subtitles:** upload `subtitles-en.srt` under Subtitles, English, Upload file, With timing
 - **Category:** Education
 - **Playlist:** "Great Lakes Mysteries and Disasters", first in the list
-- **End screen:** the last seconds show "Thanks for watching" on the left. Put a **Video** element on the right pointing to **video 4** (the Mackinac Bridge: the script says "our video on what lies under the Mackinaw Bridge is right here"), and a **Subscribe** element
+- **End screen:** the last 16 seconds show "Thanks for watching" on the left. Put a **Video** element on the right pointing to **video 4** (the Mackinac Bridge: the script says "our video on what lies under the Mackinaw Bridge is right here"), and a **Subscribe** element
 - **Visibility:** schedule for **8:00 PM Nigeria time (PM, not AM)**, which is 2:00 PM in New York. Check the box says **PM** before you click Schedule
 
 ## After it goes live

@@ -1,0 +1,15 @@
+# Video 7 monitoring
+
+Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thing at a time, judge after 48 hours, and if the click rate is under 4% after 1,000 impressions, change the title first (backup in [upload.md](upload.md)); the thumbnail should fit both titles.
+
+## What to watch on this video
+
+- **Click rate in the first 48 hours,** against videos 4 and 6. This is the Mackinac Bridge audience's topic: video 4's end screen should point here.
+- **Retention:** this cut is tighter than video 6 (about 5 seconds a shot instead of 6.5, 11:44 instead of 13:21), after a viewer called video 6 "long drawn out". Compare the retention graph with video 6's.
+- **Retention at the asks:** about 1:15 (subscribe, for viewers from video 4), about 5:20 (wait, or run?), about 7:35 (like, after the rescue), about 10:50 (the verdict).
+- **Comments:** divers and Rogers City readers. Thank them for corrections; never add details about the men who died.
+
+## Log
+
+| Date (UTC) | Change | Why | Result after 48 hours |
+|---|---|---|---|
