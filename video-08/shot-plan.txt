@@ -13,7 +13,7 @@ F|L|so we're going down there|Aerial looking straight down at the grey-green sur
 G|-|and the deeper we go the|THE DESCENT GRAPHIC: a cross-section (lake, rock, salt) with a depth counter and a time counter side by side
 F|S|by the bottom we'll be four|A blinding white salt flat with shallow brine pools under a hot hazy sun, a reef far off
 == 2
-F|L|we're on a boat a few|A small boat on Lake Erie in the morning, a city skyline low on the horizon
+F|L|we're on a boat a few|A small boat on Lake Erie in the morning, the shore faint on the horizon
 G|-|lake erie is the shallowest of|Chart: the five lakes' depths, Erie the shallowest
 F|L|and here above one of the|Looking down from the boat into green water, sun rays fading into murk
 G|-|the floor is only fifty six|Counter: 56 FT · TODAY
@@ -73,7 +73,7 @@ G|-|scientists have studied drops like these|Card: SALT FROM UNDER DETROIT · DR
 R:reefs grew around its edges and|-|seawater from four hundred and twenty|The Silurian reef
 G|-|that's the first stop on our|Counter recap: FIRST STOP · 1,800 FT · 420 MILLION YEARS, then the subscribe button and bell
 == 6
-F|L|and people are down here right|A lakeside salt mine today: a shaft building and a huge salt pile by the water, a city behind
+F|L|and people are down here right|A lakeside salt mine today: a shaft building and a huge salt pile by the water
 G|-|we've arrived in the whiskey island|Location card: WHISKEY ISLAND MINE · CLEVELAND · CARGILL · OPENED 1962 · 1,793 FT DOWN
 F|M|the elevator ride from the shore|Looking up a mine shaft from inside the cage, steel and lights streaking past
 F|M|in mines like this one a|An undercutting machine cutting a long slot along the bottom of a salt face

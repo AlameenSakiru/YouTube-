@@ -65,7 +65,7 @@
   "desc": "A small boat on Lake Erie in the morning, a city skyline low on the horizon",
   "optional": false,
   "img": 5,
-  "prompt": "Wide shot from the water of a small open fishing boat on calm Lake Erie in early morning, the low skyline of a mid-sized city of modern towers faint on the horizon, soft golden light on the water. Shot as a modern colour documentary photograph around Lake Erie in northern Ohio, natural light, true-to-life colour, sharp detail. People are small in the frame or seen from behind. A clean image with plain, unmarked surfaces, vehicles and signs, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+  "prompt": "Wide shot from the water of a small open fishing boat on calm Lake Erie in early morning, a low, flat shoreline faint and hazy on the horizon, soft golden light on the water. Shot as a modern colour documentary photograph around Lake Erie in northern Ohio, natural light, true-to-life colour, sharp detail. People are small in the frame or seen from behind. A clean image with plain, unmarked surfaces, vehicles and signs, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
   "sec": 2,
@@ -123,7 +123,7 @@
   "desc": "The ice grinding over bedrock, long deep grooves cut in the rock",
   "optional": false,
   "img": 9,
-  "prompt": "Close, low shot of a glacier's base grinding slowly over smooth grey bedrock, long, deep parallel grooves scratched into the rock, stones frozen into the dirty ice, cold light. Shot as a photorealistic natural history documentary reconstruction of the last ice age in the Great Lakes region, about 20,000 years ago: cold blue-white light, vast scale, barren ground with no trees and no people. A clean image with plain, unmarked surfaces, vehicles and signs, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+  "prompt": "Wide, low shot across smooth, polished grey bedrock carved with long, deep, parallel grooves and scratches left by moving ice, the dirty blue-white edge of a glacier towering in the background, cold light. Shot as a photorealistic natural history documentary reconstruction of the last ice age in the Great Lakes region, about 20,000 years ago: cold blue-white light, vast scale, barren ground with no trees and no people. A clean image with plain, unmarked surfaces, vehicles and signs, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
   "sec": 2,
@@ -239,7 +239,7 @@
   "desc": "Side close-up of its open jaws: blades of bone, no teeth",
   "optional": false,
   "img": 17,
-  "prompt": "Underwater close side view of the armoured head of Dunkleosteus, a prehistoric fish, its jaws wide open showing sharp blades of bone and pointed bony fangs at the front instead of teeth, thick dark armour plates around a large round eye. Shot as a photorealistic underwater natural history documentary reconstruction of a warm, shallow sea about 360 million years ago, in the Late Devonian period, over what is now Ohio: slightly murky blue-green water, soft light filtering down from above, a dark muddy sea floor, every animal scientifically accurate for the Late Devonian, with no modern fish or modern corals. A clean image with plain, unmarked surfaces, vehicles and signs, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+  "prompt": "Underwater close side view of the armoured head of Dunkleosteus, a prehistoric fish, its jaws wide open, the edges of the jaws formed by smooth, sharp blades of bone that meet like scissors, with pointed bony tips at the front, thick dark armour plates around a large round eye. Shot as a photorealistic underwater natural history documentary reconstruction of a warm, shallow sea about 360 million years ago, in the Late Devonian period, over what is now Ohio: slightly murky blue-green water, soft light filtering down from above, a dark muddy sea floor, every animal scientifically accurate for the Late Devonian, with no modern fish or modern corals. A clean image with plain, unmarked surfaces, vehicles and signs, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
   "sec": 4,
@@ -599,7 +599,7 @@
   "desc": "A lakeside salt mine today: a shaft building and a huge salt pile by the water, a city behind",
   "optional": false,
   "img": 35,
-  "prompt": "Wide shot of a rock salt mine's surface plant: a tall steel headframe over the shaft, grey industrial buildings, a long enclosed conveyor and a huge pile of grey road salt on the shore of Lake Erie beside a harbour, a city skyline behind it, a grey winter sky, the lake calm. Shot as a modern colour documentary photograph around Lake Erie in northern Ohio, natural light, true-to-life colour, sharp detail. People are small in the frame or seen from behind. A clean image with plain, unmarked surfaces, vehicles and signs, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+  "prompt": "Wide shot of a rock salt mine's surface plant: a tall steel headframe over the shaft, grey industrial buildings, a long enclosed conveyor and a huge pile of grey road salt on the shore of Lake Erie beside a harbour, a grey winter sky, the lake calm. Shot as a modern colour documentary photograph around Lake Erie in northern Ohio, natural light, true-to-life colour, sharp detail. People are small in the frame or seen from behind. A clean image with plain, unmarked surfaces, vehicles and signs, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
   "sec": 6,
@@ -618,7 +618,7 @@
   "desc": "Looking up a mine shaft from inside the cage, steel and lights streaking past",
   "optional": false,
   "img": 36,
-  "prompt": "Shot looking straight up a deep, concrete-lined mine shaft from inside a steel mine elevator cage, the shaft walls and cables streaking past, a tiny square of light far above. Shot as a modern colour documentary photograph deep underground in a rock salt mine, lit only by bright work lights, vehicle headlights and cap lamps against deep darkness. The rock salt of the walls, floor, roof and pillars is grey to light brownish-grey with faint horizontal bands, matte and rough, not white and not glittering. Fine salt dust hangs in the light beams. Miners wear hard hats with cap lamps and reflective vests and are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles and signs, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+  "prompt": "Shot looking straight up a deep, round, concrete-lined mine shaft from its bottom, steel guide rails and cables running up the walls, a tiny circle of daylight far above, dark and vertiginous. Shot as a modern colour documentary photograph deep underground in a rock salt mine, lit only by bright work lights, vehicle headlights and cap lamps against deep darkness. The rock salt of the walls, floor, roof and pillars is grey to light brownish-grey with faint horizontal bands, matte and rough, not white and not glittering. Fine salt dust hangs in the light beams. Miners wear hard hats with cap lamps and reflective vests and are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles and signs, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
   "sec": 6,
@@ -628,7 +628,7 @@
   "desc": "An undercutting machine cutting a long slot along the bottom of a salt face",
   "optional": false,
   "img": 37,
-  "prompt": "Wide shot in a salt mine of a large, low, tracked undercutting machine with a long chain-saw cutter bar, cutting a horizontal slot along the bottom of a grey salt face, salt dust flying in its lights. Shot as a modern colour documentary photograph deep underground in a rock salt mine, lit only by bright work lights, vehicle headlights and cap lamps against deep darkness. The rock salt of the walls, floor, roof and pillars is grey to light brownish-grey with faint horizontal bands, matte and rough, not white and not glittering. Fine salt dust hangs in the light beams. Miners wear hard hats with cap lamps and reflective vests and are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles and signs, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+  "prompt": "Wide shot in a salt mine of a large, low mining machine with a long, flat cutting arm reaching forward at floor level, cutting a deep horizontal slot along the bottom of a grey salt face, salt dust flying in its headlights. Shot as a modern colour documentary photograph deep underground in a rock salt mine, lit only by bright work lights, vehicle headlights and cap lamps against deep darkness. The rock salt of the walls, floor, roof and pillars is grey to light brownish-grey with faint horizontal bands, matte and rough, not white and not glittering. Fine salt dust hangs in the light beams. Miners wear hard hats with cap lamps and reflective vests and are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles and signs, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
   "sec": 6,
