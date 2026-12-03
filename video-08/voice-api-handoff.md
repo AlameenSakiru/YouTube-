@@ -1,0 +1,18 @@
+# Making the video 8 voiceover through the ai33 API
+
+This note is for a fresh session that has the user's ai33 key saved as a network secret. **Never print, echo or paste the key.** The proxy adds it to requests to `api.ai33.pro` in the `xi-api-key` header, so send that header with a dummy value, for example `xi-api-key: proxy`.
+
+## What to make
+
+- Text: `video-08/voiceover-sections.json`, `sections[i].paras` joined with blank lines. Section 1 becomes `01.mp3`, and so on up to `09.mp3`.
+- Output folder: `video-08/voice/`.
+- Voice: the same voice as videos 1 to 7, **Sawyer (Midnight Storyteller)**. Find its ID with `GET https://api.ai33.pro/v3/voices`, then confirm the name with the user before generating.
+- Settings: the user's settings from the web app (model, stability, similarity, style, speed). Ask the user if they are not written here: _(not yet given)_.
+- Endpoint: the text-to-speech section of the ai33 docs. The part the user pasted covered only dubbing, speech-to-text, sound effects, voice changer and voice isolate. Ask the user for the text-to-speech section; don't guess.
+
+## Steps
+
+1. Make `01.mp3` only and send it to the user. Ask them to compare it with video 7's `video-07/voice/01.mp3` before making the rest.
+2. Make `02.mp3` to `09.mp3`, one request per section, and poll each task until it finishes.
+3. Run `python3 tools/align-voice.py` for video 8 and check that these words matched: Goderich, Retsof, Painesville, Fairport Harbor, Devonian, dolomite (see `pron` in the sections file). If one did not match, listen to it, respell it as the `pron` table shows, and redo that section only.
+4. Commit the mp3s and push to branch `ccr-40348e87-m37waw`. The main session then carries on with the shot plan and the edit.
