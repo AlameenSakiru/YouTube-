@@ -1,0 +1,146 @@
+{
+ "video": 8,
+ "title": "The Great Lakes Are Hiding an Ancient Sea of Salt, and Water Has Broken Into It",
+ "folder": "video-08/voice",
+ "voice": "Use the same voice as videos 1 to 7 (Sawyer, Midnight Storyteller) with exactly the same settings, so the channel always sounds like one narrator.",
+ "pronNote": "These are the words an AI voice is most likely to say wrong. If a word comes out wrong, type it the way the last column shows and generate that section again. Listen to every section for these names before sending the files.",
+ "pron": [
+  [
+   "Goderich",
+   "GOD-rich",
+   "God-rich"
+  ],
+  [
+   "Retsof",
+   "RET-soff",
+   "Ret-soff"
+  ],
+  [
+   "Silurian",
+   "sih-LOOR-ee-un",
+   "Sih-loor-ee-un"
+  ],
+  [
+   "Painesville",
+   "PAINS-vil",
+   "Pains-vill"
+  ],
+  [
+   "Fairport Harbor",
+   "FAIR-port",
+   "Fair-port Harbor"
+  ],
+  [
+   "Cayuga",
+   "kay-YOO-guh",
+   "Kay-yoo-ga"
+  ]
+ ],
+ "done": [
+  "Every number, year and date is written out in words, so the AI reads them the way a person would.",
+  "Three dots are not used in this script; the pauses are in the directions for each section.",
+  "The like, subscribe and comment asks are part of the script on purpose, and each one is new for this video.",
+  "Save each section as its own file, named 01.mp3 to 09.mp3, in the order of this script."
+ ],
+ "sections": [
+  {
+   "title": "Two thousand feet down",
+   "dir": "Quiet and clear, like the opening of a news documentary. Slow down for \"The mine was shut.\" The last paragraph is warmer and inviting.",
+   "paras": [
+    "On the twenty-second of October, twenty twenty-six, miners working about two thousand feet below Lake Erie found something no salt miner ever wants to see. Water. A lot of it, coming into the mine.",
+    "Every miner was brought up safely. Nobody was hurt. But the mine was shut, seventy-seven people lost their jobs, and towns across northeast Ohio are now heading into winter with a fraction of the road salt they ordered.",
+    "To understand why a little water is such a big problem, you have to go back four hundred and twenty million years, to a sea that dried up and left something behind. A layer of salt, in places more than a thousand feet thick, buried under Michigan, Ohio, Ontario and New York. Right under the Great Lakes.",
+    "So let's go down there together. How that salt got there. How people mine it, two thousand feet under a lake. Why water and salt are such a dangerous mix. And what we know, and don't know yet, about the mine that's flooding right now."
+   ]
+  },
+  {
+   "title": "A sea that dried up",
+   "dir": "Wonder and clarity, like a science teacher who loves the subject. Slow down for \"Then the water went away.\" The subscribe line is light and quick.",
+   "paras": [
+    "If you've been with us for the Edmund Fitzgerald or the Mackinac Bridge, welcome back. This time we're going deeper than any shipwreck. And if you'd like to see what else is under these lakes, subscribing is how you'll find the next one.",
+    "Picture the Great Lakes region four hundred and twenty million years ago. No lakes. No ice. North America sat near the equator, and much of this land lay under a warm, shallow sea.",
+    "In what's now Michigan, that sea filled a great sinking bowl in the earth's crust that geologists call the Michigan Basin. Reefs grew around its edges, and they nearly closed it off from the open ocean. Seawater could still trickle in, but the hot sun was taking water out faster.",
+    "Then the water went away. As it evaporated, everything dissolved in it was left behind. First gypsum. Then a mineral called anhydrite. And finally, the last thing to come out of seawater when it dries: ordinary salt.",
+    "It happened again and again, for millions of years, layer on layer. In the middle of the Michigan Basin, the rock salt alone is about sixteen hundred feet thick. Geologists call these rocks the Salina Group, and in Michigan alone they hold an estimated twenty-five thousand cubic kilometers of salt."
+   ]
+  },
+  {
+   "title": "Found by accident",
+   "dir": "Storytelling, a little faster. Each discovery has a small pause before it. The last line is said with a smile.",
+   "paras": [
+    "For a long time, nobody knew it was there. Long before anyone drilled, Native Americans in Ohio collected salt from springs where salty water seeped out of the ground. Licking County is named after those salt licks.",
+    "The buried salt was found by people looking for something else. In eighteen sixty-six, a man named Sam Platt was drilling for oil at Goderich, on the shore of Lake Huron. He hit rock salt instead.",
+    "In eighteen eighty-six, a Cleveland steel company drilling for natural gas hit salty brine about nineteen hundred feet down.",
+    "And under Detroit, rock salt was found in eighteen ninety-five. A shaft more than a thousand feet deep was finished around nineteen ten, and the Detroit salt mine has been worked, on and off, ever since.",
+    "Oil men, gas drillers and steel makers. None of them were looking for salt. They found an ancient sea."
+   ]
+  },
+  {
+   "title": "A city under the city",
+   "dir": "Vivid and steady, like a guided tour. Slow down for the depth comparison in the third paragraph.",
+   "paras": [
+    "Today, some of the biggest salt mines on Earth sit right here, under the Great Lakes and the cities on their shores.",
+    "Under Detroit, about eleven or twelve hundred feet down, there's a network of underground roads that, by most accounts, runs for around a hundred miles under more than fifteen hundred acres. A city under the city.",
+    "In Cleveland, the Whiskey Island mine goes straight down through the rock to almost eighteen hundred feet, then spreads out under Lake Erie. The lake above it is only about fifty-six feet deep. So between the miners and the lake floor, there's more than a quarter of a mile of solid rock.",
+    "And at Goderich, eighteen hundred feet under Lake Huron, is what its owner calls the largest underground salt mine in the world.",
+    "They're mined in a pattern called room and pillar. At the Cleveland mine, the miners blast out huge rooms, about twenty-five feet high, and leave thick pillars of salt standing to hold up the roof. The machines are brought down in pieces, put together underground, and they never come back up. The air down there is dry, about seventy degrees all year round.",
+    "And most of what comes out goes onto your roads. At the Cleveland mine, about eighty percent of the salt is used to melt winter ice."
+   ]
+  },
+  {
+   "title": "Why salt and water don't mix",
+   "dir": "Clear and a little serious. Slow down for \"The hole makes itself bigger.\" The last paragraph is friendly and direct.",
+   "paras": [
+    "Salt has one weakness. It dissolves.",
+    "A salt mine can stay dry for a century, because the rock above it seals the water out. But if water finds a way in, it doesn't just fill the empty rooms. It starts eating the walls.",
+    "Government geologists at the U.S. Geological Survey describe it simply: when water flows into a salt mine, the channels it flows through get wider as the salt around them dissolves. The hole makes itself bigger.",
+    "And salt does something else most rock doesn't. Under the weight of the rock above it, it slowly creeps and flows, like very thick putty. If the pillars and the roof start to weaken, the rock above can sag, crack, and let in even more water.",
+    "That has happened before, not far from the Great Lakes. So before I tell you how it went, here's a question. The biggest salt mine in North America started flooding one spring. How long do you think it took to fill completely? A day? A month? Or almost two years? Put your guess in the comments."
+   ]
+  },
+  {
+   "title": "Retsof",
+   "dir": "Steady and serious, like a news report from the past. Leave a pause after \"It was never mined again.\"",
+   "paras": [
+    "In nineteen ninety-four, the Retsof mine in western New York was the largest salt mine in North America. About three hundred people worked a thousand feet underground, in the same ancient salt that runs under the Great Lakes.",
+    "For a hundred and ten years, it had stayed dry.",
+    "On the twelfth of March, nineteen ninety-four, part of the roof collapsed. Water from the rock layers above began pouring in at about fifty-five hundred gallons a minute. Three weeks later, a second collapse, and the flow rose to as much as twenty thousand gallons a minute.",
+    "The miners raced to work the parts they could still reach. It wasn't enough. By January, nineteen ninety-six, almost two years after the first collapse, the whole mine was full. If you guessed almost two years, you were right.",
+    "It was never mined again.",
+    "Above it, the ground began to sink. Sinkholes opened up, one of them about two hundred feet wide. Wells that families depended on for water went dry. And the flooded mine below is now full of brine, about sixteen billion gallons of it."
+   ]
+  },
+  {
+   "title": "Fairport Harbor",
+   "dir": "Careful and even. This is current news about real people: no drama, no guessing. The like ask is short and warm.",
+   "paras": [
+    "Which brings us back to Lake Erie.",
+    "The Morton Salt mine near Fairport Harbor, about thirty miles east of Cleveland, works the same salt, about two thousand feet below the lake. On the twenty-second of October, the company found what it called a significant inflow of water. It evacuated the mine, stopped all underground work and told the authorities.",
+    "Seventy-seven workers have been laid off. Federal mine safety inspectors are investigating, and the company hasn't said when, or whether, the mine will reopen.",
+    "Where is the water coming from? Nobody knows yet. A geologist at Case Western Reserve University told Ideastream Public Media that there are several possibilities: a leak around the mine shafts, a seal that failed, or water coming up along a fault in the rock. He said deep groundwater is more likely than the lake itself.",
+    "Some of the laid-off workers have filed a lawsuit. It's mainly about their notice and pay, but it also claims that miners had warned for years about digging toward old, water-filled brine caverns nearby. Those are claims in a lawsuit, not findings, and nothing has been proven.",
+    "What is clear is the cost on the surface. The mine supplied road salt to six Ohio counties. The city of Painesville, for example, has been told it will get about a third of the salt it ordered.",
+    "If you're finding this worth your time, a like helps more people who live around these lakes see it."
+   ]
+  },
+  {
+   "title": "What we don't know yet",
+   "dir": "Thoughtful and honest. Not alarming. Slow down for the last paragraph.",
+   "paras": [
+    "So is Fairport Harbor the next Retsof? Nobody can say that, and it would be wrong to pretend otherwise.",
+    "We don't know how much water has come in, or how fast. We don't know where it's coming from. We don't know whether it can be sealed off. Every mine is different, and Retsof's roof collapsed before its flood began.",
+    "Salt mines under these lakes have had scares before and come back. In twenty thirteen, the Cleveland mine was shut down after sensors noticed the floor and roof were slowly closing together. Ten days later, it began reopening.",
+    "What we do know is what the salt itself teaches: it can stay dry for a century, and still only takes one way in. Everything in this video is as of early December, twenty twenty-six. If there's news, I'll share it in the pinned comment."
+   ]
+  },
+  {
+   "title": "Under your feet",
+   "dir": "Warm and wondering, then friendly. Smile on \"Thanks for watching.\"",
+   "paras": [
+    "Four hundred and twenty million years ago, a sea dried up under the sun. Today, that sea is under Detroit, under Cleveland, under Lake Huron and Lake Erie, and every winter some of it ends up on your roads.",
+    "If you live around these lakes, I'd love to hear from you. Is your town short of salt this winter? Have you ever been down in one of these mines? Tell me in the comments.",
+    "And if you'd like to see what else is hiding under these waters, subscribe, and watch our video on what lies under the Mackinaw Bridge. It's right here. Thanks for watching."
+   ]
+  }
+ ]
+}
