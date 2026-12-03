@@ -62,7 +62,7 @@
   "kind": "F",
   "style": "L",
   "cue": "we're on a boat a few",
-  "desc": "A small boat on Lake Erie in the morning, a city skyline low on the horizon",
+  "desc": "A small boat on Lake Erie in the morning, the shore faint on the horizon",
   "optional": false,
   "img": 5,
   "prompt": "Wide shot from the water of a small open fishing boat on calm Lake Erie in early morning, a low, flat shoreline faint and hazy on the horizon, soft golden light on the water. Shot as a modern colour documentary photograph around Lake Erie in northern Ohio, natural light, true-to-life colour, sharp detail. People are small in the frame or seen from behind. A clean image with plain, unmarked surfaces, vehicles and signs, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
@@ -596,7 +596,7 @@
   "kind": "F",
   "style": "L",
   "cue": "and people are down here right",
-  "desc": "A lakeside salt mine today: a shaft building and a huge salt pile by the water, a city behind",
+  "desc": "A lakeside salt mine today: a shaft building and a huge salt pile by the water",
   "optional": false,
   "img": 35,
   "prompt": "Wide shot of a rock salt mine's surface plant: a tall steel headframe over the shaft, grey industrial buildings, a long enclosed conveyor and a huge pile of grey road salt on the shore of Lake Erie beside a harbour, a grey winter sky, the lake calm. Shot as a modern colour documentary photograph around Lake Erie in northern Ohio, natural light, true-to-life colour, sharp detail. People are small in the frame or seen from behind. A clean image with plain, unmarked surfaces, vehicles and signs, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
