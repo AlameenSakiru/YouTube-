@@ -88,8 +88,13 @@ STORM = ('night', 'storm', 'waves', 'wave', 'snow', 'sea')
 INSIDE = ('pilothouse', 'engine room', 'mess', 'hold', 'desk', 'classroom', 'church', 'museum', 'students')
 
 
+AMB_RULES = {}      # set by build.py from a video's edit_config: style -> [(keywords or None, (wind, waves, rumble)), ...]
+
+
 def amb(style, desc):
     d = desc.lower()
+    for kws, trip in AMB_RULES.get(style, []):
+        if kws is None or any(w in d for w in kws): return trip
     if style == 'U': return (0.0, 0.05, 1.0)
     if style == 'X' and any(w in d for w in ('flooding', 'pouring back', 'rising', 'covering')): return (0.2, 0.95, 0.35)
     if style == 'X': return (0.38, 0.10, 0.30)       # the drained Straits: wind over an empty lake bed

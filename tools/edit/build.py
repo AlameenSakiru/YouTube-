@@ -564,6 +564,7 @@ DEPTH_SHOW = None
 DEPTH_HIDE = set()
 DEPTH_MAX = 295
 SOUND = None
+AMB_RULES = {}          # per-video ambience: style -> [(keywords or None, (wind, waves, rumble)), ...]
 _cfg = os.path.join(V, 'edit_config.py')
 if os.path.exists(_cfg):
     exec(open(_cfg).read())
@@ -644,6 +645,7 @@ if __name__ == '__main__':
         import sound
         tl_ = timeline(); al_ = json.load(open(os.path.join(V, 'voice', 'word-timings.json')))
         depth_T = [phrase_time(tl_, al_, s_, ph) for s_, ph, _, _ in DEPTH_KEYS]
+        sound.AMB_RULES = AMB_RULES
         sound.make(tl_, V, BUILD, SOUND, depth_T)
     elif m == 'audio': audio()
     elif m == 'subs': subs()
