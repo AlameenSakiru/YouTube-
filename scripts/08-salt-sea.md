@@ -1,6 +1,6 @@
 # Video 8: the ancient sea of salt and the flooded mine
 
-The words to record are in [video-08/voiceover-script.docx](../video-08/voiceover-script.docx) (source: [voiceover-sections.json](../video-08/voiceover-sections.json)). 10 sections, 1,612 words, about 10½ minutes. Topic research: [research/video-08-topic-2026-12-03.md](../research/video-08-topic-2026-12-03.md).
+The words to record are in [video-08/voiceover-script.docx](../video-08/voiceover-script.docx) (source: [voiceover-sections.json](../video-08/voiceover-sections.json)). 9 sections, 1,404 words, about 9 minutes. Topic research: [research/video-08-topic-2026-12-03.md](../research/video-08-topic-2026-12-03.md).
 
 ## Title
 
@@ -15,21 +15,22 @@ Video 4 (287,000+ views, our best) held viewers with a journey downward: a depth
 What is new compared with video 4:
 - **Two counters at once:** depth and time ("fifty-six feet" and "fifteen thousand years"; "eighteen hundred feet" and "420 million years").
 - **More open loops, paid off on schedule:** the dry rock ("hold on to that") pays off at "salt's one weakness"; the mile-thick ice pays off on the ride back up; the Retsof guess pays off within a minute.
-- **Shorter:** 10 sections, 1,612 words, about 10½ minutes (video 4: 13:13). The first reveal comes at about 1:30 and a new one roughly every minute after.
+- **Shorter:** 9 sections, 1,404 words, about 9 minutes (video 4: 13:13). The first reveal comes at about 1:30 and a new one roughly every minute after.
 - **A ride back up** that replays the journey in seconds, the same closing move as video 4's "let the water back in".
+
+Rebuilt again on 3 December after video 4's retention graph arrived (95% to 43% in the first 70 seconds, then flat until the ending): the opening is cut to 90 words and the first depth reveal comes at about 0:35; the subscribe ask moves to after the salt reveal (about 3:30); the like ask sits in the flat middle; the ending is under a minute. 9 sections, 1,404 words, about 9 minutes.
 
 | Time (about) | Section |
 |---|---|
-| 0:00 | Two thousand feet: the flood, the trip, three promises |
-| 1:05 | The surface (subscribe ask): a boat off Cleveland, Lake Erie the shallowest lake |
-| 1:40 | Fifty-six feet: the lake floor and the mile-thick ice (open loop) |
-| 2:20 | Into the rock: Devonian shale, limestone and dolomite, the watertight layers (open loop) |
-| 3:15 | The salt: 420 million years, the evaporating sea |
-| 4:25 | A city under the lake: Whiskey Island, Detroit, Goderich, found by accident |
-| 5:40 | Salt's one weakness (pays off the first loop; the Retsof guess) |
-| 6:40 | The last time: Retsof, 1994 to 1996 |
-| 7:45 | Two thousand feet: Fairport Harbor, what is known (like ask) |
-| 9:15 | Back to the surface: what we don't know, the ride up (pays off the ice), comments, subscribe |
+| 0:00 | Two thousand feet: the flood, the trip through time, "Let's go down" |
+| 0:35 | Fifty-six feet: a boat off Cleveland, the lake floor, the mile-thick ice (open loop) |
+| 1:20 | Into the rock: Devonian shale, limestone and dolomite, the watertight layers (open loop) |
+| 2:15 | The salt: 420 million years, the evaporating sea (subscribe ask at the end) |
+| 3:35 | A city under the lake: Whiskey Island, Detroit, Goderich, found by accident (like ask) |
+| 4:55 | Salt's one weakness (pays off the first loop; the Retsof guess) |
+| 5:55 | The last time: Retsof, 1994 to 1996 |
+| 7:00 | The bottom: Fairport Harbor, what is known |
+| 8:20 | Back to the surface: what we don't know, the ride up (pays off the ice), one comment ask, end screen |
 
 ## Fact check (two sources per claim unless marked)
 

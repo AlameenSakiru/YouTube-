@@ -45,3 +45,14 @@ Pronunciation table and phonetic spelling ("Soo", Marquette, Keweenaw); all voic
 - A second source for every wreck's condition and position.
 
 Update, 1 December: for video 7 the user chose our own Flow images over stock or archive photos. The answer to the "correct picture" complaints is accuracy: every ship prompt describes the real ship's layout and the right type (lake freighter or ocean cargo ship), and the image checklist rejects any picture that gets it wrong.
+
+## What video 4's retention graph taught us (3 December 2026)
+
+Average view 4:27 (33%) of 13:12. More than half the viewers left in the first 70 seconds, before the first reveal (the setup, the channel intro and an early subscribe ask). Those who reached the first reveal mostly stayed to the end of the descent (about 43% down to 30% over ten minutes). The slide began at the like and subscribe ask near the end and continued through the wind-down.
+
+Rules from now on:
+- **The first reveal within about 40 seconds.** No channel introduction and no subscribe ask in the first minute.
+- **Keep the "going deeper" structure:** a counter and a new reveal every minute or so holds people.
+- **Asks after a payoff,** in the flat middle of the video, short.
+- **End fast:** once the last reveal is done, wrap up in under a minute.
+
