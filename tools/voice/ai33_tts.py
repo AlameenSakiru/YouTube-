@@ -186,7 +186,7 @@ def main():
     m.add_argument('--stability', type=float, default=0.5)
     m.add_argument('--similarity', type=float, default=0.75)
     m.add_argument('--style', type=float, default=0.0)
-    m.add_argument('--speed', type=float, default=None)
+    m.add_argument('--speed', type=float, default=0.95)        # the user's web setting
     m.add_argument('--no-speaker-boost', action='store_true')
     m.add_argument('--output-format', default='mp3_44100_128')
     m.add_argument('--only', help='section numbers, e.g. 1 or 2,5')

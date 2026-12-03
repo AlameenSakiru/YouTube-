@@ -7,7 +7,7 @@ This note is for a fresh session that has the user's ai33 key saved as a network
 - Text: `video-08/voiceover-sections.json`, `sections[i].paras` joined with blank lines. Section 1 becomes `01.mp3`, and so on up to `09.mp3`.
 - Output folder: `video-08/voice/`.
 - Voice: the same voice as videos 1 to 7, **Sawyer (Midnight Storyteller)**. Find its ID with `GET https://api.ai33.pro/v3/voices`, then confirm the name with the user before generating.
-- Settings: the user's settings from the web app (model, stability, similarity, style, speed). Ask the user if they are not written here: _(not yet given)_.
+- Settings, from the user's ai33 web app screenshot (3 Dec): voice **Sawyer - Midnight Storyteller** (ElevenLabs), **speed 0.95** (the tool's default), pronunciation dictionary **None**, quality **High quality**, export transcript off. Not shown: the model behind "High quality" and the "AI controls settings" panel (stability, similarity, style). Ask the user for that panel; until then the tool uses ElevenLabs' defaults (0.5 / 0.75 / 0).
 - Endpoint: the text-to-speech section of the ai33 docs. The part the user pasted covered only dubbing, speech-to-text, sound effects, voice changer and voice isolate. Ask the user for the text-to-speech section; don't guess.
 
 ## The tool
