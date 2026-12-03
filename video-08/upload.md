@@ -1,6 +1,6 @@
 # Video 8 upload details
 
-Copy these into YouTube Studio when you upload the finished video 8 file. Chapter times match the final cut (16:04 long).
+Copy these into YouTube Studio when you upload `The Great Lakes Are Hiding an Ancient Sea of Salt.mp4`. Chapter times match the final cut (16:04 long).
 
 ## Title
 
@@ -60,6 +60,7 @@ Left out on purpose: "footage", "collapse imminent", "disaster" (there is no rea
 
 ## Settings
 
+- **File:** upload `The Great Lakes Are Hiding an Ancient Sea of Salt.mp4` (already named, with the title and channel name in its details and no encoder tags)
 - **Thumbnail:** not made yet. The three thumbnail prompts are in `flow/flow-thumbnails.txt`
 - **Audience:** No, it's not made for kids
 - **Altered or synthetic content:** Yes
