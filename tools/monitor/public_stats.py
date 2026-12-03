@@ -75,7 +75,23 @@ def read():
             try: n = exact_views(title) or n
             except Exception: pass
         videos.append(dict(video_id=l.get('contentId'), title=title, views=n, age=age))
+    if not subs or 'subscriber' not in subs:
+        try: subs = subs_from_search() or subs
+        except Exception: pass
     return number(subs) if subs and 'No subscriber' not in subs else 0, videos
+
+
+def subs_from_search():
+    """Fallback when the channel page header has no subscriber count: the channel's entry in search results."""
+    import urllib.parse
+    d = initial(fetch('https://www.youtube.com/results?search_query=' + urllib.parse.quote('Great Lakes Files') + '&sp=EgIQAg%3D%3D'))
+    cr = []; walk(d or {}, 'channelRenderer', cr)
+    for c in cr:
+        if txt(c.get('title')) == 'Great Lakes Files':
+            for k in ('videoCountText', 'subscriberCountText'):
+                t = txt(c.get(k))
+                if 'subscriber' in t: return t
+    return ''
 
 
 def exact_views(title):
