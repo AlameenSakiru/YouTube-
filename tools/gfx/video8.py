@@ -113,8 +113,17 @@ def backdrop(cr, gid, t, d, blur=14, dark=0.56, n=None):
 
 
 v3.backdrop = backdrop
-from video3 import (hud, head, mono, body, bar, box, stamp, count, sonar, cursor, bell, thumb, sub_button, comment_box,
+from video3 import (head, mono, body, bar, box, stamp, count, sonar, cursor, bell, thumb, sub_button, comment_box,
                     card_quote)
+_hud3 = v3.hud
+
+
+def hud(cr, t, label='FILE 08 · UNDER LAKE ERIE', coords=None, a=1.0):
+    """The case-file frame without coordinates: the channel name sits in the top-right corner."""
+    _hud3(cr, t, label, None, a)
+
+
+v3.hud = hud
 
 
 def reg(gid):
