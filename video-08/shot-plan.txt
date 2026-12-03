@@ -2,7 +2,7 @@
 # kind: F = Flow image, G = graphic I make, R:<cue> = reuse the Flow image that starts at <cue>, F- = made but not shown
 # style: L = Lake Erie and Ohio today, I = the ice age (about 20,000 to 15,000 years ago), V = the Devonian sea (about 360
 #        million years ago), S = the evaporating Silurian sea (about 420 million years ago), M = a salt mine today,
-#        underground, H = the 1800s, Y = Retsof, New York, 1994 to 1996
+#        underground, H = the 1800s, W = a prehistoric sea from above the surface, N = wilderness in 1800s sepia, Y = Retsof, New York, 1994 to 1996
 # No picture shows the inside of the real Fairport Harbor mine or the real flood: the mine pictures are illustrations of
 # salt mines in general, and the description says so.
 == 1
@@ -26,7 +26,7 @@ G|-|remember that ice|Counter: 56 FT · 15,000 YEARS AGO, an ice symbol to remem
 G|-|under the mud we hit solid|Cross-section: the mud ends, bedrock begins, and the time counter spins back: 15,000 → 360 MILLION YEARS
 F|L|first dark shale|Close: thin, flaky layers of dark grey-black shale in a cliff face
 G|-|in a period geologists call the|Card: DEVONIAN · 360 TO 400 MILLION YEARS AGO
-F|V|long before dinosaurs there was warm|A warm, shallow sea to the horizon under a hazy sky, no land in sight
+F|W|long before dinosaurs there was warm|A warm, shallow sea to the horizon under a hazy sky, no land in sight
 F|V|and that sea had a monster|Murky water, the dark silhouette of a huge armoured fish coming out of the gloom
 == 4
 F|H|in eighteen sixty seven an amateur|1867: a man in 1860s clothes, seen from behind, searching dark shale cliffs on a Lake Erie beach
@@ -97,7 +97,7 @@ F|M|and it isn't the only one|A pickup truck driving along a wide road in a vast
 G|-|and eighteen hundred feet under lake|Map: Cleveland, Detroit and Goderich, Goderich highlighted: 1,800 FT UNDER LAKE HURON
 F|L|at goderich in ontario is what|A salt mine's shaft building and harbour on the shore of Lake Huron at sunset
 G|-|the largest underground salt mine in|Card: "THE LARGEST UNDERGROUND SALT MINE IN THE WORLD" · its owner
-F|H|long before anyone drilled native americans|A natural salt spring in an old forest: brine seeping over stones crusted white, a deer at the water
+F|N|long before anyone drilled native americans|A natural salt spring in an old forest: brine seeping over stones crusted white, a deer at the water
 F|H|then goderich's salt was hit by|1866: a wooden oil-drilling derrick on the Lake Huron shore, workers seen from behind
 F|H|cleveland's by a company drilling for|1886: a gas-well drilling rig by an industrial lakeshore, smoke from chimneys
 G|-|people went looking for oil and|Icons: an oil drop and a gas flame turn into a salt crystal

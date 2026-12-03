@@ -175,12 +175,12 @@
  {
   "sec": 3,
   "kind": "F",
-  "style": "V",
+  "style": "W",
   "cue": "long before dinosaurs there was warm",
   "desc": "A warm, shallow sea to the horizon under a hazy sky, no land in sight",
   "optional": false,
   "img": 12,
-  "prompt": "Wide shot at sea level over a warm, calm, shallow sea stretching to the horizon in every direction, gentle swells, a hazy pale sky and a soft sun, no land in sight. Shot as a photorealistic underwater natural history documentary reconstruction of a warm, shallow sea about 360 million years ago, in the Late Devonian period, over what is now Ohio: slightly murky blue-green water, soft light filtering down from above, a dark muddy sea floor, every animal scientifically accurate for the Late Devonian, with no modern fish or modern corals. A clean image with plain, unmarked surfaces, vehicles and signs, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+  "prompt": "A photograph taken from just above the water of a warm, calm, empty sea stretching to the horizon in every direction, gentle swells, a hazy pale sky and a soft sun, no land, no animals and nothing under the surface shown. A real photograph, not a diagram, not an illustration, no labels. Shot as a photorealistic natural history documentary photograph of a prehistoric sea seen from just above the surface: open water to a flat horizon, soft hazy light, no land, no animals, no people and no boats. A clean image with plain, unmarked surfaces, vehicles and signs, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
   "sec": 3,
@@ -239,7 +239,7 @@
   "desc": "Side close-up of its open jaws: blades of bone, no teeth",
   "optional": false,
   "img": 17,
-  "prompt": "Underwater close side view of the armoured head of Dunkleosteus, a prehistoric fish, its jaws wide open, the edges of the jaws formed by smooth, sharp blades of bone that meet like scissors, with pointed bony tips at the front, thick dark armour plates around a large round eye. Shot as a photorealistic underwater natural history documentary reconstruction of a warm, shallow sea about 360 million years ago, in the Late Devonian period, over what is now Ohio: slightly murky blue-green water, soft light filtering down from above, a dark muddy sea floor, every animal scientifically accurate for the Late Devonian, with no modern fish or modern corals. A clean image with plain, unmarked surfaces, vehicles and signs, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+  "prompt": "Underwater close side view of the armoured head of Dunkleosteus, a prehistoric fish, its jaws slightly open: the jaw edges are smooth, continuous plates of sharp-edged bone that close like a pair of shears, with a single small bony point at the very front of each jaw and no rows of teeth, thick dark armour plates around a large round eye. Shot as a photorealistic underwater natural history documentary reconstruction of a warm, shallow sea about 360 million years ago, in the Late Devonian period, over what is now Ohio: slightly murky blue-green water, soft light filtering down from above, a dark muddy sea floor, every animal scientifically accurate for the Late Devonian, with no modern fish or modern corals. A clean image with plain, unmarked surfaces, vehicles and signs, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
   "sec": 4,
@@ -815,12 +815,12 @@
  {
   "sec": 7,
   "kind": "F",
-  "style": "H",
+  "style": "N",
   "cue": "long before anyone drilled native americans",
   "desc": "A natural salt spring in an old forest: brine seeping over stones crusted white, a deer at the water",
   "optional": false,
   "img": 49,
-  "prompt": "Wide shot of a natural salt spring in an old, quiet forest, clear brine seeping out over flat stones that are crusted white with salt, a white-tailed deer drinking at the edge, soft morning light through the trees. Shot as a 19th-century photograph, warm sepia tones, soft focus at the edges, fine grain. Every person, building, tool and item of clothing is accurate for the 1860s to 1880s around the Great Lakes. People are small in the frame or seen from behind. A clean image with plain, unmarked surfaces, vehicles and signs, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+  "prompt": "Wide shot of a natural salt spring in an untouched old forest, clear brine seeping out over flat stones that are crusted white with salt, a white-tailed deer drinking at the edge, soft morning light through the trees. Wilderness only: no people, no buildings, no fences and no paths. Shot as a 19th-century landscape photograph, warm sepia tones, soft focus at the edges, fine grain, untouched wilderness with no people, buildings, fences or paths anywhere. A clean image with plain, unmarked surfaces, vehicles and signs, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
   "sec": 7,
