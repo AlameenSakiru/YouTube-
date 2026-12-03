@@ -1,6 +1,6 @@
 # Video 8: the ancient sea of salt and the flooded mine
 
-The words to record are in [video-08/voiceover-script.docx](../video-08/voiceover-script.docx) (source: [voiceover-sections.json](../video-08/voiceover-sections.json)). 9 sections, 1,607 words, about 10½ minutes. Topic research: [research/video-08-topic-2026-12-03.md](../research/video-08-topic-2026-12-03.md).
+The words to record are in [video-08/voiceover-script.docx](../video-08/voiceover-script.docx) (source: [voiceover-sections.json](../video-08/voiceover-sections.json)). 10 sections, 1,612 words, about 10½ minutes. Topic research: [research/video-08-topic-2026-12-03.md](../research/video-08-topic-2026-12-03.md).
 
 ## Title
 
@@ -8,24 +8,38 @@ The words to record are in [video-08/voiceover-script.docx](../video-08/voiceove
 
 Format check ([channel-safety-rules.md](../research/channel-safety-rules.md), format log): an **explainer**, not an investigation, and the title is not the "A ship did X. Twist." shape used by videos 6 and 7.
 
-## Format
+## Format: a descent through time (built on video 4's structure)
+
+Video 4 (287,000+ views, our best) held viewers with a journey downward: a depth counter, a new reveal at every level, open loops ("hold on to that question, the answer is at the very bottom"), a guess in the middle and a payoff at the bottom. Its average view was about 2:32 of 13:13 (Studio, 28 Nov); its retention graph never arrived, so we know the structure worked but not exactly where viewers left. Video 8 uses the same engine without the retired "We Drained" premise: we go down through the real rock under Lake Erie, and every step down is a step back in time, ending at the mine.
+
+What is new compared with video 4:
+- **Two counters at once:** depth and time ("fifty-six feet" and "fifteen thousand years"; "eighteen hundred feet" and "420 million years").
+- **More open loops, paid off on schedule:** the dry rock ("hold on to that") pays off at "salt's one weakness"; the mile-thick ice pays off on the ride back up; the Retsof guess pays off within a minute.
+- **Shorter:** 10 sections, 1,612 words, about 10½ minutes (video 4: 13:13). The first reveal comes at about 1:30 and a new one roughly every minute after.
+- **A ride back up** that replays the journey in seconds, the same closing move as video 4's "let the water back in".
 
 | Time (about) | Section |
 |---|---|
-| 0:00 | Two thousand feet down: the flood, the shutdown, the question |
-| 1:10 | A sea that dried up (subscribe ask): the Silurian sea, the Michigan Basin, evaporation, the Salina salt |
-| 2:35 | Found by accident: salt licks, Goderich 1866, Cleveland 1886, Detroit 1895 |
-| 3:35 | A city under the city: Detroit, Cleveland's Whiskey Island, Goderich; room and pillar |
-| 5:00 | Why salt and water don't mix (the guess: a day, a month, or almost two years?) |
-| 6:15 | Retsof, 1994 to 1996 |
-| 7:25 | Fairport Harbor: what is known (like ask) |
-| 9:00 | What we don't know yet |
-| 9:55 | Under your feet (comment ask, subscribe, end screen to video 4) |
+| 0:00 | Two thousand feet: the flood, the trip, three promises |
+| 1:05 | The surface (subscribe ask): a boat off Cleveland, Lake Erie the shallowest lake |
+| 1:40 | Fifty-six feet: the lake floor and the mile-thick ice (open loop) |
+| 2:20 | Into the rock: Devonian shale, limestone and dolomite, the watertight layers (open loop) |
+| 3:15 | The salt: 420 million years, the evaporating sea |
+| 4:25 | A city under the lake: Whiskey Island, Detroit, Goderich, found by accident |
+| 5:40 | Salt's one weakness (pays off the first loop; the Retsof guess) |
+| 6:40 | The last time: Retsof, 1994 to 1996 |
+| 7:45 | Two thousand feet: Fairport Harbor, what is known (like ask) |
+| 9:15 | Back to the surface: what we don't know, the ride up (pays off the ice), comments, subscribe |
 
 ## Fact check (two sources per claim unless marked)
 
 | Claim | Sources |
 |---|---|
+| Lake Erie the shallowest Great Lake; about 56 ft deep above the Cleveland mine | NOAA / USGS (search results); Wikipedia "Whiskey Island mine" |
+| Ice sheet over the region about 20,000 years ago, more than a mile thick; final retreat beginning about 15,000 years ago (14,800); it scoured the basins | Laurentide ice sheet sources (Wikipedia; educational and NRCan pages via search). "More than a mile" is conservative (one source says up to two miles) |
+| Bedrock under eastern Lake Erie is Devonian shale; the Devonian ran about 360 to 400+ million years ago; fish in warm seas (the Cleveland Shale is famous for Devonian fish fossils) | USGS Open-File Report 1995-0220; Ohio DNR coastal atlas; Wikipedia "Geology of Ohio" |
+| Limestone and dolomite above the Salina; overlying layers seal the salt (aquifers above, as at Retsof) | Wikipedia "Salina Group" (Bass Islands, Lockport); Whiskey Island ("dives through limestone"); USGS on Retsof (water from overlying aquifers) |
+| Salt reached at about 1,800 ft at Cleveland; the F1 salt more than 70 ft thick there; elevator about four minutes; main tunnel about 4 miles north under the lake | Wikipedia "Whiskey Island mine" |
 | Water inflow found 22 Oct 2026 at Morton's Fairport Harbor mine; miners evacuated, nobody hurt, underground work stopped, authorities told; announced 26 Oct | Morton release via Ideastream (26 Oct), FOX 8, News 5 Cleveland, Cleveland 19, WKYC |
 | About 2,000 ft below Lake Erie | Several outlets (Spectrum News, Alliance Chemical, Autonocion); not from a survey. Said as "about" |
 | 77 workers laid off | WKYC; Ideastream; WARN notice reported by several outlets |
