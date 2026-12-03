@@ -10,6 +10,18 @@ This note is for a fresh session that has the user's ai33 key saved as a network
 - Settings: the user's settings from the web app (model, stability, similarity, style, speed). Ask the user if they are not written here: _(not yet given)_.
 - Endpoint: the text-to-speech section of the ai33 docs. The part the user pasted covered only dubbing, speech-to-text, sound effects, voice changer and voice isolate. Ask the user for the text-to-speech section; don't guess.
 
+## The tool
+
+`tools/voice/ai33_tts.py` does all of this. It was tested against a fake server, not yet against ai33 itself. The text-to-speech path and the task path are guesses (`--tts-path`, `--task-path`): check them against ai33's text-to-speech docs first. Also check whether that path wants the `elevenlabs_`-prefixed voice ID from `/v3/voices` or the plain ElevenLabs ID.
+
+```
+python3 tools/voice/ai33_tts.py voices --search sawyer
+python3 tools/voice/ai33_tts.py make 8 --voice-id ID --dry-run
+python3 tools/voice/ai33_tts.py make 8 --voice-id ID --only 1 [--stability .. --similarity .. --style .. --speed .. --model ..]
+python3 tools/voice/ai33_tts.py make 8 --voice-id ID
+python3 tools/voice/ai33_tts.py make 8 --voice-id ID --only 5 --force --respell Goderich
+```
+
 ## Steps
 
 1. Make `01.mp3` only and send it to the user. Ask them to compare it with video 7's `video-07/voice/01.mp3` before making the rest.
