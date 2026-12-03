@@ -34,13 +34,18 @@
    "dolomite",
    "DOH-luh-mite",
    "Doh-luh-mite"
+  ],
+  [
+   "Dunkleosteus",
+   "dunk-ul-OSS-tee-us",
+   "Dunkle-oss-tee-us"
   ]
  ],
  "done": [
   "Every number, year and date is written out in words, so the AI reads them the way a person would.",
   "Three dots are not used in this script; the pauses are in the directions for each section.",
   "The like, subscribe and comment asks are part of the script on purpose, and each one is new for this video.",
-  "Save each section as its own file, named 01.mp3 to 09.mp3, in the order of this script."
+  "Save each section as its own file, named 01.mp3 to 12.mp3, in the order of this script."
  ],
  "sections": [
   {
@@ -57,7 +62,7 @@
    "title": "Fifty-six feet",
    "dir": "Steady and vivid. A small pause before each date. The last line is quiet.",
    "paras": [
-    "We're on a boat a few miles off Cleveland. Lake Erie is the shallowest of the five Great Lakes, and here, above one of the biggest salt mines in the world, the floor is only fifty-six feet down.",
+    "We're on a boat a few miles off Cleveland. Lake Erie is the shallowest of the five Great Lakes, and the warmest, and here, above one of the biggest salt mines in the world, the floor is only fifty-six feet down.",
     "Fifty-six feet. Soft mud, sand and clay. Almost all of it left by ice.",
     "About twenty thousand years ago, this whole region lay under a sheet of ice more than a mile thick. It scoured out the basins that became the Great Lakes. About fifteen thousand years ago, it began its last retreat, dumping clay and gravel as it melted.",
     "Remember that ice. We'll come back to it at the very end."
@@ -65,36 +70,62 @@
   },
   {
    "title": "Into the rock",
-   "dir": "Slower, with a sense of wonder. Read the time jumps clearly, with a short pause after each.",
+   "dir": "Slower, with a sense of wonder. Read the time jump clearly. The last line is low and a little ominous.",
    "paras": [
     "Under the mud, we hit solid rock. And the clock jumps back.",
-    "First, dark shale. It was laid down as mud at the bottom of a sea, in a period geologists call the Devonian, somewhere between three hundred and sixty and four hundred million years ago. Long before dinosaurs, fish were swimming in warm water right above where Cleveland stands today.",
-    "Keep going down, hundreds of feet. The shale gives way to limestone and dolomite, rock laid down in ancient seas, layer on layer. Some of these layers hold water. Others are almost watertight, and they seal what's below away from it.",
+    "First, dark shale. It was laid down as mud at the bottom of a sea, in a period geologists call the Devonian, somewhere between three hundred and sixty and four hundred million years ago. Long before dinosaurs, there was warm seawater right above where Cleveland stands today.",
+    "And that sea had a monster in it."
+   ]
+  },
+  {
+   "title": "The monster in the rock",
+   "dir": "Vivid, with a little awe, like telling a campfire story that happens to be true. Slow down for \"Its jaws ended in blades of bone.\" Pick up the pace again from \"Keep going down.\"",
+   "paras": [
+    "In eighteen sixty-seven, an amateur fossil hunter named Jay Terrell was searching the dark shale cliffs along Lake Erie, west of Cleveland. He found pieces of something huge. Today it's called Dunkleosteus.",
+    "It was a fish, but its head and chest were wrapped in thick plates of bony armor. It had no real teeth. Its jaws ended in blades of bone, and scientists who modeled its bite estimated it was one of the most powerful of any fish that has ever lived.",
+    "For a long time, it was thought to reach almost thirty feet. In twenty twenty-three, a study at Case Western Reserve University cut that to about thirteen feet, but much stockier. Still about the length of a car, and the top predator in that sea. It shared the water with some of the earliest known sharks, which turn up in the same rock.",
+    "Its bones keep coming out of this dark shale, in river valleys and road cuts around Cleveland. When a highway was built through a creek valley there in the nineteen sixties, the Cleveland Museum of Natural History dug out huge amounts of fossil-filled rock from the site. The museum now holds one of the biggest collections of these fish anywhere.",
+    "Keep going down, hundreds of feet past the monster. The shale gives way to limestone and dolomite, rock laid down in ancient seas, layer on layer. Some of these layers hold water. Others are almost watertight, and they seal what's below away from it.",
     "Hold on to that. It's the only reason what's at the bottom has survived.",
     "Because at about eighteen hundred feet down, the rock changes. And if you touched it to your tongue, it would taste of salt."
    ]
   },
   {
    "title": "The salt",
-   "dir": "Storytelling with wonder. Slow down for \"Then the water went away.\" The last paragraph is big and clear. The subscribe line at the end is light and quick.",
+   "dir": "Storytelling with wonder. Slow down for \"Then the water went away.\" Read \"And here's the strangest part\" a little hushed. The subscribe line at the end is light and quick.",
    "paras": [
     "We've reached it. A layer of rock salt more than seventy feet thick right here. And we've gone back about four hundred and twenty million years.",
     "Back then there were no Great Lakes. North America sat near the equator, and a warm, shallow sea covered much of this land. In what's now Michigan, the sea filled a great sinking bowl in the earth's crust that geologists call the Michigan Basin. Reefs grew around its edges and almost closed it off from the ocean.",
     "Seawater could still trickle in. But the hot sun took water out faster.",
     "Then the water went away. As it evaporated, everything dissolved in it was left behind. First gypsum. Then a mineral called anhydrite. And last of all, ordinary salt.",
     "It happened over and over, for millions of years. In the middle of the Michigan Basin, the rock salt is about sixteen hundred feet thick, and Michigan alone holds an estimated twenty-five thousand cubic kilometers of it. It runs under Michigan, Ohio, Ontario and New York. Under the Great Lakes themselves.",
+    "And here's the strangest part. Inside some of these salt crystals are tiny drops of liquid, trapped as the crystals grew. Scientists have studied drops like these, in salt mined under Detroit, and they say the liquid comes from that ancient sea. Seawater from four hundred and twenty million years ago, still sealed inside the rock.",
     "That's the first stop on our way down. If you'd like to come on the next trip under these lakes too, subscribing is how you'll find it."
    ]
   },
   {
    "title": "A city under the lake",
-   "dir": "Like a guided tour, vivid and steady. Each mine gets a small pause. The last line is a little playful. The like line at the end is quick and light.",
+   "dir": "Like a guided tour, vivid and steady. Slow down for \"Remember those pillars.\" The last paragraph has a bit of energy.",
    "paras": [
-    "And people are down here, right now. We've arrived in the Whiskey Island mine, under Lake Erie, owned by Cargill. The elevator ride from the shore takes about four minutes.",
-    "Down here, the miners blast out huge rooms, about twenty-five feet high, and leave thick pillars of salt standing to hold up the roof. A main tunnel runs about four miles out under the lake. The machines are lowered down in pieces, put together underground, and they never come back up. It's dry, and about seventy degrees all year round.",
-    "And it isn't the only one. Under Detroit, a mine at about eleven hundred feet has, by most accounts, around a hundred miles of underground roads. And eighteen hundred feet under Lake Huron, at Goderich in Ontario, is what its owner calls the largest underground salt mine in the world.",
-    "None of them were found on purpose. Goderich's salt was hit by a man drilling for oil in eighteen sixty-six. Cleveland's, by a steel company drilling for natural gas in eighteen eighty-six.",
-    "And about eighty percent of what comes out of the Cleveland mine ends up on your roads in winter. If you're enjoying the trip so far, a quick like helps it reach more people around these lakes."
+    "And people are down here, right now. We've arrived in the Whiskey Island mine, under Lake Erie, owned by Cargill. It opened in nineteen sixty-two. The elevator ride from the shore takes about four minutes.",
+    "This is how you mine salt under a lake. In mines like this one, a machine first cuts a long slot along the bottom of the salt wall. Then miners drill holes into the wall above it, load them with explosives, and blast. The salt drops in broken chunks, and it's loaded, hauled away, and sent up to the surface.",
+    "They work in a grid. Huge rooms, about twenty-five feet high, with thick pillars of salt left standing between them. Those pillars stay. They hold up the roof, and everything above it: more than a quarter of a mile of rock, with the lake on top.",
+    "Remember those pillars.",
+    "A main tunnel runs about four miles out under the lake. The machines are lowered down in pieces, put together underground, and they never come back up. It's dry down here, and about seventy degrees all year round.",
+    "And in winter, it's busy. In hard winters, this mine has run around the clock, three shifts a day, seven days a week. Last winter, Cargill said its teams had been working overtime since September."
+   ]
+  },
+  {
+   "title": "Under the other lakes",
+   "dir": "Steady and curious. Each place gets a small pause. The line about driving on an ancient sea is a little playful. The like line at the end is quick and light.",
+   "paras": [
+    "And it isn't the only one. Under Detroit, a mine at about eleven hundred feet has, by most accounts, around a hundred miles of underground roads. It closed in the nineteen eighties, sat empty for years, and was reopened in the late nineties.",
+    "And eighteen hundred feet under Lake Huron, at Goderich in Ontario, is what its owner calls the largest underground salt mine in the world. Its tunnels reach out under the lake bed, and Ontario's government expects it to keep working until the twenty-nineties.",
+    "None of them were found on purpose. Long before anyone drilled, Native Americans collected salt from springs where salty water seeps up from below. Then Goderich's salt was hit by a man drilling for oil in eighteen sixty-six. Cleveland's, by a company drilling for natural gas in eighteen eighty-six. People went looking for oil and gas, and found an ancient sea instead.",
+    "In New York, the city of Syracuse grew up around salt springs. By the middle of the eighteen hundreds, it was the biggest salt producer in the country, and it's still nicknamed the Salt City.",
+    "And here's where most of it ends up. About eighty percent of what comes out of the Cleveland mine goes on roads in winter. In an ordinary winter, Ohio's highway department alone spreads more than six hundred thousand tons of salt. In the record winter of twenty thirteen to twenty fourteen, it used about a million tons.",
+    "So if you've driven around these lakes in winter, there's a good chance you've driven on a sea that dried up more than four hundred million years ago.",
+    "If you're enjoying the trip so far, a quick like helps it reach more people around these lakes."
    ]
   },
   {
@@ -104,29 +135,43 @@
     "Remember how tight and dry that rock above us was? That's what keeps a salt mine alive. Because salt has one weakness. It dissolves.",
     "Government geologists at the U.S. Geological Survey put it simply: when water flows into a salt mine, the channels it flows through get wider, as the salt around them dissolves. The hole makes itself bigger.",
     "And salt does something most rock doesn't. Under all that weight, it slowly creeps and flows, like very thick putty. If the roof and the pillars weaken, the rock above can sag, crack, and let in even more water.",
+    "There's a second way to get salt out of the ground, too. Instead of digging, companies pump water down wells, let it dissolve the salt, and pump the salty water back up. It works, but it leaves big caverns deep underground, full of brine. Keep those in mind as well.",
     "It has happened before, in this same ancient salt. So here's a question before I tell you how it went. The biggest salt mine in North America started flooding one spring. How long did it take to fill completely? A day, a month, or almost two years? Put your guess in the comments."
    ]
   },
   {
    "title": "The last time",
-   "dir": "Steady and serious, like a news report from the past. Leave a pause after \"It was never mined again.\"",
+   "dir": "Steady and serious, like a news report from the past. Leave a pause after \"It was never mined again.\" The last two paragraphs are quiet.",
    "paras": [
     "In nineteen ninety-four, the Retsof mine in western New York was the largest salt mine in North America. About three hundred people worked a thousand feet underground, in the same salt that runs under the Great Lakes. For a hundred and ten years, it had stayed dry.",
-    "On the twelfth of March, nineteen ninety-four, part of its roof collapsed. Water began pouring in at about fifty-five hundred gallons a minute. Three weeks later came a second collapse, and the flow rose to as much as twenty thousand gallons a minute.",
-    "The miners raced to work the parts they could still reach. By January, nineteen ninety-six, almost two years after the first collapse, the whole mine was full. If you guessed almost two years, you were right.",
+    "On the twelfth of March, nineteen ninety-four, part of its roof collapsed. It shook the ground like a small earthquake, magnitude three point six, picked up by instruments three hundred miles away. Water began pouring in at about fifty-five hundred gallons a minute. Three weeks later came a second collapse, and the flow rose to as much as twenty thousand gallons a minute.",
+    "The company fought back. It pumped water out, and drilled holes down from the surface to try to find the leak and plug it. Meanwhile, the miners raced to work the parts they could still reach.",
+    "It wasn't enough. By January, nineteen ninety-six, almost two years after the first collapse, the whole mine was full. If you guessed almost two years, you were right.",
     "It was never mined again.",
-    "Above it, the ground sank. Sinkholes opened, one about two hundred feet wide. Family wells went dry. The mine below is now full of salty brine, about sixteen billion gallons of it."
+    "Above it, the ground sank. Sinkholes opened, one about two hundred feet wide. Buildings cracked. The water pouring into the mine had drained the underground water supplies above it. Some family wells went dry. Others turned salty, and in some homes, natural gas came up through the water wells.",
+    "The mine below is now full of salty brine, about sixteen billion gallons of it. And years later, scientists were still tracking salty water rising slowly out of it."
    ]
   },
   {
    "title": "The bottom",
    "dir": "Careful and even. This is current news about real people: no drama, no guessing.",
    "paras": [
-    "Now, the bottom of our trip. About thirty miles east, near Fairport Harbor, Morton Salt mines the same layer, about two thousand feet below the lake.",
+    "Now, the bottom of our trip. About thirty miles east, near Fairport Harbor, Morton Salt mines the same layer, about two thousand feet below the lake. It has been mining there since about nineteen sixty, with tunnels running roughly three miles out under Lake Erie, and almost all of its salt goes on roads.",
     "On the twenty-second of October, the company found what it called a significant inflow of water. It evacuated the mine, stopped all underground work and told the authorities. Seventy-seven workers have been laid off. Federal mine inspectors are investigating, and the company hasn't said when, or whether, the mine will reopen.",
     "Where is the water coming from? Nobody knows yet. A geologist at Case Western Reserve University told Ideastream Public Media there are several possibilities: a leak around the mine shafts, a seal that failed, or water rising along a fault in the rock. He thinks deep groundwater is more likely than the lake itself.",
-    "Some of the laid-off workers have filed a lawsuit. It's mainly about their notice and pay, but it also claims miners had warned for years about digging toward old, water-filled brine caverns nearby. Those are claims, not findings. Nothing has been proven.",
-    "Up on the surface, the mine supplied road salt to six Ohio counties. The city of Painesville has been told it will get about a third of what it ordered."
+    "Some of the laid-off workers have filed a lawsuit. It's mainly about their notice and pay, but it also claims miners had warned for years about digging toward old, water-filled brine caverns nearby. Those are claims, not findings. Nothing has been proven."
+   ]
+  },
+  {
+   "title": "What the water could do",
+   "dir": "Careful and clear, never alarming. Slow down for \"Remember those pillars.\" The last paragraph is plain and factual.",
+   "paras": [
+    "So how worried should people be? Two experts at Case Western Reserve University have spoken about it.",
+    "That geologist, Albert Colman, says Lake Erie itself is unlikely to be contaminated. The mine is two thousand feet down, under layers of strong shale.",
+    "But he also warned about the mine itself. Remember those pillars, holding up the roof and everything above it? Water coming into the mine could dissolve them. And fresh water dissolves far more salt than water that's already salty. A large inflow, he said, could raise the risk of the ground sinking or the mine collapsing.",
+    "An engineer at the same university, Bill Yu, has gone further. He's urged regulators to review the risk of water getting into the salt mines under the Great Lakes, not just this one.",
+    "And for balance: in twenty nineteen, Ohio's emergency management agency wrote that salt mining under Lake Erie had not caused any known sinking of the ground. None of these warnings mean a collapse is coming. They mean the people who study this think it should be taken seriously.",
+    "And up on the surface, it's already being felt. The mine supplied road salt to six Ohio counties. The city of Painesville has been told it will get about a third of what it ordered. One township ordered eight hundred tons, and had its order cut to two hundred and fifty-three."
    ]
   },
   {
@@ -134,7 +179,7 @@
    "dir": "Honest and calm, then a quick, warm close. Keep it short: the story is done, so don't linger.",
    "paras": [
     "So is Fairport Harbor the next Retsof? Nobody can say. We don't know how much water has come in, where it's from, or whether it can be sealed. Mines here have had scares and come back: in twenty thirteen, the Cleveland mine shut over a sagging roof and began reopening ten days later. This is as of early December, twenty twenty-six, and any news will go in the pinned comment.",
-    "Now ride back up. Out of the salt and four hundred and twenty million years. Through the old seas. Through that mile of ice, which came and went in the blink of an eye compared to what's below it.",
+    "Now ride back up. Out of the salt and four hundred and twenty million years. Past the monster in the shale. Through the old seas. Through that mile of ice, which came and went in the blink of an eye compared to what's below it. It was so heavy it pushed the land down, and around these lakes, the ground is still slowly springing back today.",
     "Is your town short of salt this winter? Tell me in the comments. And our trip under the Mackinaw Bridge is right here. Thanks for watching."
    ]
   }

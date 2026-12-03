@@ -86,7 +86,7 @@ const children = [];
 // ---------- Front page ----------
 children.push(new Paragraph({ heading: HeadingLevel.TITLE, children: [new TextRun({ text: "Voiceover script", font: FONT })] }));
 children.push(p([run(`Video ${meta.video}: `, { bold: true, size: 26, color: ACCENT }), run(meta.title, { size: 26, color: ACCENT })], { after: 80 }));
-children.push(p(`${sections.length} sections · ${totalWords.toLocaleString("en-US")} words · about ${Math.round(totalWords / 150)} minutes`, { color: MUTED, after: 240 }));
+children.push(p(`${sections.length} sections · ${totalWords.toLocaleString("en-US")} words · about ${Math.round(totalWords / 165)} minutes of voice (our narrator reads about 165 words a minute)`, { color: MUTED, after: 240 }));
 
 children.push(new Paragraph({ heading: HeadingLevel.HEADING_2, children: [new TextRun({ text: "How to use this script", font: FONT })] }));
 [
@@ -102,7 +102,7 @@ children.push(new Paragraph({ heading: HeadingLevel.HEADING_2, children: [new Te
 [
   ...(meta.voice ? [meta.voice] : []),
   "Voice: a calm, low, clear documentary narrator with an American accent.",
-  "Speed: slightly slower than normal. If your tool has a speed control, try about 0.9.",
+  "Speed: the channel uses 0.95 (Sawyer on ai33). Keep it the same for every section.",
   "Consistency: if your tool has a \"stability\" setting, set it fairly high so the voice does not change between sections.",
   "Emotion: keep it restrained. Turn down any \"style\" or \"exaggeration\" setting. The facts carry the drama.",
   "Format: MP3 at the highest quality your tool offers.",
