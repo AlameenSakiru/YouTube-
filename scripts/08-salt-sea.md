@@ -1,6 +1,6 @@
 # Video 8: the ancient sea of salt and the flooded mine
 
-The words to record are in [video-08/voiceover-script.docx](../video-08/voiceover-script.docx) (source: [voiceover-sections.json](../video-08/voiceover-sections.json)). 12 sections, 2,368 words, about 14 to 15 minutes (lengthened on 3 December at the user's request; the 9-minute version is in git history). Topic research: [research/video-08-topic-2026-12-03.md](../research/video-08-topic-2026-12-03.md).
+The words to record are in [video-08/voiceover-script.docx](../video-08/voiceover-script.docx) (source: [voiceover-sections.json](../video-08/voiceover-sections.json)). 12 sections, 2,360 words, about 14 to 15 minutes (lengthened on 3 December at the user's request; the 9-minute version is in git history). Topic research: [research/video-08-topic-2026-12-03.md](../research/video-08-topic-2026-12-03.md).
 
 ## Title
 
@@ -20,7 +20,7 @@ What is new compared with video 4:
 
 Rebuilt again on 3 December after video 4's retention graph arrived (95% to 43% in the first 70 seconds, then flat until the ending): the opening is cut to 90 words and the first depth reveal comes at about 0:35; the subscribe ask moves to after the salt reveal (about 3:30); the like ask sits in the flat middle; the ending is under a minute. 9 sections, 1,404 words, about 9 minutes.
 
-Lengthened again on 3 December to about 14 to 15 minutes, at the user's request. Nothing was padded: every addition is a new reveal with its own sources (below, under "Added for the long version"). The opening and the first reveal are unchanged. Two new open loops: "remember those pillars" (paid off in "What the water could do") and the brine caverns (paid off by the lawsuit claim in "The bottom").
+Lengthened again on 3 December to about 14 to 15 minutes, at the user's request. Nothing was padded: every addition is a new reveal with its own sources (below, under "Added for the long version"). The opening and the first reveal are unchanged. Retention pass the same day: the flood comes back three times in the middle (after the watertight layers, after the pillars, before the like ask), section 07 cut to one point, the monster trimmed. Two new open loops: "remember those pillars" (paid off in "What the water could do") and the brine caverns (paid off by the lawsuit claim in "The bottom").
 
 | Time (about) | File | Section |
 |---|---|---|
@@ -30,7 +30,7 @@ Lengthened again on 3 December to about 14 to 15 minutes, at the user's request.
 | 1:42 | 04 | The monster in the rock: Dunkleosteus; then limestone, dolomite, the watertight layers (open loop) |
 | 3:28 | 05 | The salt: 420 million years, the evaporating sea, seawater trapped in the crystals (subscribe ask) |
 | 5:03 | 06 | A city under the lake: Whiskey Island, how salt is mined, the pillars (open loop) |
-| 6:23 | 07 | Under the other lakes: Detroit, Goderich, found by accident, Syracuse, road salt (like ask) |
+| 6:23 | 07 | Under the other lakes: Detroit and Goderich in one line, found by accident, road salt, "this winter part of that supply has stopped" (like ask) |
 | 8:09 | 08 | Salt's one weakness: dissolving, creep, solution-mining caverns, the Retsof guess |
 | 9:24 | 09 | The last time: Retsof, 1994 to 1996, the earthquake, the fight, the aftermath |
 | 10:58 | 10 | The bottom: Fairport Harbor, what is known, the lawsuit's claims |
@@ -79,21 +79,23 @@ Lengthened again on 3 December to about 14 to 15 minutes, at the user's request.
 | Bite among the most powerful of any fish (a model estimate) | Anderson & Westneat, Biology Letters 2007 and Paleobiology 2009; phys.org; Science News |
 | Once thought up to about 30 ft; 2023 Case Western study (Engelman, Diversity): about 13 ft, stockier | Case Western news; EurekAlert; ScienceDaily; Columbus Dispatch |
 | Early sharks in the same rock (Cladoselache, Cleveland Shale) | Wikipedia "Cladoselache"; Ohio DNR GeoFacts 35 |
-| 1960s highway (I-71) dig along Big Creek by the Cleveland Museum of Natural History with ODOT; the museum's large collection | Ohio DNR GeoFacts 35; Wikipedia; CMNH curator via Case Western |
+| 1960s highway (I-71) dig along Big Creek by the Cleveland Museum of Natural History with ODOT; the museum's large collection | Ohio DNR GeoFacts 35; Wikipedia; CMNH curator via Case Western | **(cut in the retention pass)**
 | Fluid inclusions in Salina (F-1) halite from the Detroit mine come from Silurian seawater | Brennan & Lowenstein 2002 (USGS); SUNY F-1 paleobrine study; Das et al. 1990 (OSTI) |
 | Whiskey Island opened 1962 | Wikipedia "Whiskey Island mine"; WorldAtlas |
 | Undercut, drill and blast in room and pillar; pillars left to hold the roof | Compass Minerals "How we do it"; AP (Mar 2026: Cleveland salt extracted by drilling and blasting); Wikipedia "Room and pillar mining". Said as "in mines like this one" |
 | More than a quarter mile of rock above (1,793 ft deep, lake 56 ft) | Arithmetic from the Wikipedia figures |
 | Around the clock in hard winters; overtime since September last winter | CBS News (2014: three shifts, seven days); AP (Mar 2026, Cargill's Emily Tangeman) |
-| Detroit mine closed 1983, reopened 1997 to 1998 | Wikipedia "Detroit salt mine"; Click On Detroit; WDET |
-| Goderich expected to operate until 2094 | Ontario government lease page; CBC (Compass: "100 years" of salt) |
-| Syracuse: salt springs, largest US producer by the mid-1800s, "Salt City" | USGS Fact Sheet 139-00; Wikipedia "History of Syracuse"; Onondaga Historical Association |
+| Detroit mine closed 1983, reopened 1997 to 1998 | Wikipedia "Detroit salt mine"; Click On Detroit; WDET | **(cut in the retention pass)**
+| Goderich expected to operate until 2094 | Ontario government lease page; CBC (Compass: "100 years" of salt) | **(cut in the retention pass)**
+| Syracuse: salt springs, largest US producer by the mid-1800s, "Salt City" | USGS Fact Sheet 139-00; Wikipedia "History of Syracuse"; Onondaga Historical Association | **(cut in the retention pass)**
 | ODOT: about 630,000 tons a typical year (10-year average, 2014); about 1,008,000 in 2013 to 2014; more than 760,000 in 2024 to 2025 | Ideastream and WYSO (2014); Spectrum News (2025) |
 | Solution mining leaves brine-filled caverns | Wikipedia "Salt mining"; USGS Minerals Yearbook (salt). General, no site named |
 | Retsof collapse registered as magnitude 3.6, felt on seismographs 300 miles away | USGS (Kappel, Yager and Miller); AAPG abstract (Nottis 1995); Gowan and Trader |
 | Retsof: pumping and drilling from the surface to find and plug the inflow | Gowan (Akzo engineer, SMRI); The Clarion (grout plug considered). Said generally |
 | Retsof aftermath: subsidence, cracked structures, aquifers drained, salty wells, natural gas through water wells into homes; brine still migrating years later | USGS Fact Sheet 017-98; USGS Open-File Report 2013-1174 |
 | Fairport Harbor mine: production from about 1960, about 3 miles under Lake Erie, almost all road salt | 1960 Minerals Yearbook; Lake County History Center; Science Alert / Business Insider |
+| Unknowns so far: inflow rate, where it entered, fresh or brine | Alliance Chemical industry summary; Spectrum News; Cleveland 19 (none of the reports give them) |
+| Bill Yu: finding the cause and the long-term effects both matter | Spectrum News (19 Nov); Case Western news |
 | Colman: lake contamination unlikely (strong shale above); water could dissolve pillars; fresh water dissolves more salt; large inflows raise subsidence and collapse risk | Case Western news (two items, citing Ideastream and the Plain Dealer); Spectrum News (19 Nov) |
 | Bill Yu (Xiong Yu) urged regulators to review water-intrusion risks at Great Lakes salt mines | Case Western news (15 Nov); Spectrum News |
 | Ohio EMA 2019: no known subsidence from salt mining under Lake Erie | Ohio State Hazard Mitigation Plan 2019, section 2.14 (one official source; said as "wrote") |
