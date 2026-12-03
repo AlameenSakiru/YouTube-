@@ -46,3 +46,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-11-30 02:36 | No change | Passed 50,000 public views (50,209); channel subscribers 2,090 | Still climbing |
 | 2026-12-01 20:37 | No change | 79,350 public views; about 1,360 an hour, three times the rate two hours earlier (446), alongside video 4's surge | Climbing again |
 | 2026-12-02 20:37 | No change | Passed 90,000 public views (90,651); about 500 an hour, its best rate in a day | Climbing again |
+| 2026-12-03 22:36 | No change | 99,318 public views; 390 an hour, up from 117 two hours earlier (US afternoon). Close to 100,000 | Climbing again |
