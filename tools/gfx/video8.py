@@ -1133,7 +1133,7 @@ def g32(cr, t, d):
 
 @reg('G33')
 def g33(cr, t, d):
-    card_quote(cr, 'G33', t, d, ['"working overtime', 'since September"'], 'CARGILL, ON ITS CLEVELAND TEAMS · MARCH 2026', size=96)
+    evidence(cr, 'G33', t, d, 'CARGILL · ON ITS CLEVELAND MINE TEAMS · MARCH 2026', ['WORKING OVERTIME', 'SINCE SEPTEMBER'], None, size=96, y0=480)
 
 
 # ---- 7 Under the other lakes
@@ -1233,7 +1233,8 @@ def g42(cr, t, d):
 
 @reg('G43')
 def g43(cr, t, d):
-    card_quote(cr, 'G43', t, d, ['"the channels it flows', 'through get wider"'], 'U.S. GEOLOGICAL SURVEY · ON WATER FLOWING INTO A SALT MINE', size=96)
+    evidence(cr, 'G43', t, d, 'U.S. GEOLOGICAL SURVEY · WATER FLOWING INTO A SALT MINE', ['THE CHANNELS IT FLOWS', 'THROUGH GET WIDER'],
+             'As the salt around them dissolves', size=86, y0=480, col=BL)
 
 
 @reg('G44')
