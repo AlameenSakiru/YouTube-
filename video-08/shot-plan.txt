@@ -1,0 +1,203 @@
+# kind | style | cue (first words of the line it starts on) | description
+# kind: F = Flow image, G = graphic I make, R:<cue> = reuse the Flow image that starts at <cue>, F- = made but not shown
+# style: L = Lake Erie and Ohio today, I = the ice age (about 20,000 to 15,000 years ago), V = the Devonian sea (about 360
+#        million years ago), S = the evaporating Silurian sea (about 420 million years ago), M = a salt mine today,
+#        underground, H = the 1800s, Y = Retsof, New York, 1994 to 1996
+# No picture shows the inside of the real Fairport Harbor mine or the real flood: the mine pictures are illustrations of
+# salt mines in general, and the description says so.
+== 1
+F|M|two thousand feet below lake erie|THE SIGNATURE IMAGE: a vast dark salt-mine room, grey salt pillars, one lamp beam, a thin stream of water creeping across the salt floor
+F|M|the one thing a salt mine|Close: water trickling down a grey rock-salt wall, glistening in a lamp beam
+G|-|that was on the twenty second|Card: 22 OCTOBER 2026 · MINE SHUT · 77 JOBS LOST
+F|L|so we're going down there|Aerial looking straight down at the grey-green surface of Lake Erie, a small boat far below
+G|-|and the deeper we go the|THE DESCENT GRAPHIC: a cross-section (lake, rock, salt) with a depth counter and a time counter side by side
+F|S|by the bottom we'll be four|A blinding white salt flat with shallow brine pools under a hot hazy sun, a reef far off
+== 2
+F|L|we're on a boat a few|A small boat on Lake Erie in the morning, a city skyline low on the horizon
+G|-|lake erie is the shallowest of|Chart: the five lakes' depths, Erie the shallowest
+F|L|and here above one of the|Looking down from the boat into green water, sun rays fading into murk
+G|-|the floor is only fifty six|Counter: 56 FT · TODAY
+F|L|soft mud sand and clay|Under water: the soft silty bed of Lake Erie, murky green light, scattered mussel shells
+F|I|about twenty thousand years ago|An enormous ice sheet: a tall white ice cliff over barren rocky ground
+F|I|it scoured out the basins that|The ice grinding over bedrock, long deep grooves cut in the rock
+F|I|about fifteen thousand years ago it|The melting ice front, meltwater rivers pouring across gravel plains into muddy lakes
+G|-|remember that ice|Counter: 56 FT · 15,000 YEARS AGO, an ice symbol to remember
+== 3
+G|-|under the mud we hit solid|Cross-section: the mud ends, bedrock begins, and the time counter spins back: 15,000 → 360 MILLION YEARS
+F|L|first dark shale|Close: thin, flaky layers of dark grey-black shale in a cliff face
+G|-|in a period geologists call the|Card: DEVONIAN · 360 TO 400 MILLION YEARS AGO
+F|V|long before dinosaurs there was warm|A warm, shallow sea to the horizon under a hazy sky, no land in sight
+F|V|and that sea had a monster|Murky water, the dark silhouette of a huge armoured fish coming out of the gloom
+== 4
+F|H|in eighteen sixty seven an amateur|1867: a man in 1860s clothes, seen from behind, searching dark shale cliffs on a Lake Erie beach
+F|H|he found pieces of something huge|Close: large dark fossil bone plates in shale, an 1860s hand with a geologist's hammer
+G|-|today it's called dunkleosteus|Name card: DUNKLEOSTEUS · FOUND 1867 · LAKE ERIE SHORE
+F|V|it was a fish with its|THE MONSTER: Dunkleosteus swimming toward the camera, armoured head and chest
+F|V|no real teeth|Side close-up of its open jaws: blades of bone, no teeth
+F|V|and scientists who modeled its bite|Dunkleosteus lunging at a smaller fish, fast, no blood
+G|-|one of the most powerful of|Card: ITS BITE · AMONG THE MOST POWERFUL OF ANY FISH (MODEL ESTIMATE)
+G|-|it was once thought to reach|Size: the old estimate, almost 30 FT
+G|-|a study at case western reserve|Card: 2023 STUDY · CASE WESTERN RESERVE UNIVERSITY
+G|-|cut that to about thirteen but|Size comparison: 30 FT old estimate, 13 FT new, and a car
+F|V|still about the length of a|Dunkleosteus side-on, stocky, gliding over the sea floor
+F|V|it shared the water with some|A few slim early sharks swimming past
+F|L|its bones still come out of|A river valley today with tall dark shale cliff walls, autumn trees
+F|L|and the city's natural history museum|A huge armoured fossil fish skull on display in a dim museum hall, visitors seen from behind
+G|-|keep going down hundreds of feet|Counter runs down through the shale into limestone
+F|L|the shale gives way to limestone|Close: grey limestone and dolomite layers in a quarry wall, small fossil shells
+F|V|rock laid down in ancient seas|An ancient tropical reef in clear water
+G|-|some of these layers hold water|Cross-section: water-bearing layers in blue, a grey watertight layer stopping the water above it
+G|-|hold on to that|The seal layer glows: HOLD ON TO THAT
+R:the one thing a salt mine|-|and at the mine we're heading|Water trickling down the salt wall
+G|-|because at about eighteen hundred feet|Counter: 1,800 FT
+F|M|and if you touched it to|Close: a grey rock-salt wall, cubic crystals catching lamp light
+== 5
+F|M|we've reached it|A tall face of grey rock salt with faint horizontal bands, lamp light
+G|-|and we've gone back about four|Counter: 1,800 FT · 420 MILLION YEARS · SALT
+F|S|back then there were no great|A warm, shallow tropical sea, a barren rocky shore with no plants, hazy sun
+G|-|north america sat near the equator|Globe: North America near the equator about 420 million years ago (simplified)
+F|S|and a warm shallow sea covered|Aerial: endless shallow turquoise sea over flat land
+G|-|in what's now michigan the sea|Map: the Michigan Basin bowl over today's Great Lakes
+F|S|reefs grew around its edges and|Under water: a Silurian reef of corals, sponges and sea lilies in clear sunlit water
+F|S|seawater could still trickle in|Aerial: a narrow channel through a reef, seawater flowing into a lagoon
+F|S|then the water went away|The lagoon shrinking, white salt crust forming at the edges
+G|-|everything dissolved in it was|Diagram: evaporating seawater leaves gypsum, then anhydrite, then salt
+F|S|first gypsum|Close: clear gypsum crystals growing in shallow brine
+G|-|and last of all ordinary salt|Diagram complete: the salt layer on top
+F|S|it happened over and over for|A salt flat with layered crust as a thin sheet of seawater floods over it again
+G|-|in the middle of the michigan|Cross-section of the basin: salt 1,600 FT thick in the middle
+G|-|and michigan alone holds an estimated|Card: ABOUT 25,000 CUBIC KM OF ROCK SALT (ESTIMATE)
+G|-|it runs under michigan ohio ontario|Map: the salt under Michigan, Ohio, Ontario, New York and the lakes
+F|M|and here's the strangest part inside|Macro: a clear salt crystal with tiny trapped drops of liquid inside, backlit
+G|-|scientists have studied drops like these|Card: SALT FROM UNDER DETROIT · DROPS OF ANCIENT SEAWATER
+R:reefs grew around its edges and|-|seawater from four hundred and twenty|The Silurian reef
+G|-|that's the first stop on our|Counter recap: FIRST STOP · 1,800 FT · 420 MILLION YEARS, then the subscribe button and bell
+== 6
+F|L|and people are down here right|A lakeside salt mine today: a shaft building and a huge salt pile by the water, a city behind
+G|-|we've arrived in the whiskey island|Location card: WHISKEY ISLAND MINE · CLEVELAND · CARGILL · OPENED 1962 · 1,793 FT DOWN
+F|M|the elevator ride from the shore|Looking up a mine shaft from inside the cage, steel and lights streaking past
+F|M|in mines like this one a|An undercutting machine cutting a long slot along the bottom of a salt face
+F|M|then miners drill holes into the|A drill rig boring holes into the salt face, miners seen from behind
+F|M|load them with explosives and blast|Seen from far back: a cloud of salt dust filling a mine room after a blast
+F|M|the salt drops in broken chunks|A big loader scooping a pile of broken salt chunks, a haul truck waiting behind
+F|M|they work in a grid|SIGNATURE: a huge salt room with square pillars going back into the dark, a tiny miner for scale
+G|-|with thick pillars of salt left|Plan view: the room-and-pillar grid
+G|-|those pillars stay|Diagram: a pillar holding up the rock above
+G|-|more than a quarter of a|Cross-section: a quarter mile of rock and the lake on top of the pillars
+G|-|thirty miles east at fairport harbor|Map: Cleveland → Fairport Harbor, about 30 miles east
+F|M|pillars just like these are standing|A dim, empty salt room, a thin film of water on the floor reflecting the pillars (an illustration)
+F|M|a main tunnel runs about four|A long, straight main tunnel with a conveyor belt running into the distance
+F|M|the machines are lowered down in|An underground workshop: a big mining loader being put together under work lights
+F|M|it's dry down here and about|A miner seen from behind in a quiet, dry salt tunnel, warm light, fine dust
+F|L|and in winter it's busy in|Night: huge salt piles at a lakeside dock, loaders under floodlights, snow falling
+G|-|three shifts a day seven days|Card: 3 SHIFTS A DAY · 7 DAYS A WEEK
+G|-|last winter cargill said its teams|Quote card: "working overtime since September" · Cargill, March 2026
+== 7
+F|M|and it isn't the only one|A pickup truck driving along a wide road in a vast salt tunnel
+G|-|and eighteen hundred feet under lake|Map: Cleveland, Detroit and Goderich, Goderich highlighted: 1,800 FT UNDER LAKE HURON
+F|L|at goderich in ontario is what|A salt mine's shaft building and harbour on the shore of Lake Huron at sunset
+G|-|the largest underground salt mine in|Card: "THE LARGEST UNDERGROUND SALT MINE IN THE WORLD" · its owner
+F|H|long before anyone drilled native americans|A natural salt spring in an old forest: brine seeping over stones crusted white, a deer at the water
+F|H|then goderich's salt was hit by|1866: a wooden oil-drilling derrick on the Lake Huron shore, workers seen from behind
+F|H|cleveland's by a company drilling for|1886: a gas-well drilling rig by an industrial lakeshore, smoke from chimneys
+G|-|people went looking for oil and|Icons: an oil drop and a gas flame turn into a salt crystal
+F|L|and here's where most of it|A salt truck spreading salt on a snowy highway at night
+G|-|about eighty percent of what comes|Chart: about 80% ROADS
+G|-|in an ordinary winter ohio's highway|Chart: about 630,000 TONS in a typical winter
+G|-|in the record winter of twenty|Chart grows: about 1,000,000 TONS in 2013–14
+F|L|so if you've driven around these|Car headlights on a salted winter road, slush and salt spray, snowbanks
+F|L|and this winter part of that|A big salt storage dome, the salt pile inside low and nearly empty
+G|-|we'll get to why at the|Teaser: FAIRPORT HARBOR · 2,000 FT ↓
+G|-|if you're enjoying the trip so|Like button
+== 8
+G|-|remember how tight and dry that|Cross-section recap: the watertight layer highlighted
+F|M|because salt has one weakness|Macro: a chunk of rock salt dissolving in water, its edges rounding, swirls in the water
+G|-|government geologists at the u s|Quote card: U.S. GEOLOGICAL SURVEY · "the channels it flows through get wider"
+G|-|when water flows into a salt|Diagram: a water channel in salt widening as it dissolves
+R:because salt has one weakness|-|the hole makes itself bigger|The salt dissolving
+F|M|and salt does something most rock|Close: a salt pillar with slightly bulging sides and fine cracks, lamp light
+G|-|under all that weight it slowly|Diagram: salt creeping like thick putty, a room slowly closing
+G|-|if the roof and the pillars|Diagram: the roof sags, cracks open, water comes in
+F|L|there's a second way to get|A brine wellhead in a field, valves and pipes, today
+G|-|instead of digging companies pump water|Diagram: water down, brine up, a cavern forming
+G|-|but it leaves big caverns deep|Diagram: several brine caverns deep underground
+F|Y|it has happened before in this|A dark, flooded mine tunnel, black water reflecting a lamp
+G|-|the biggest salt mine in north|Card: THE BIGGEST SALT MINE IN NORTH AMERICA STARTED FLOODING
+G|-|how long did it take to|Quiz: HOW LONG TO FILL? A DAY · A MONTH · ALMOST TWO YEARS
+G|-|put your guess in the comments|The quiz with a comment icon
+== 9
+F|Y|in nineteen ninety four the retsof|1994: a salt mine's surface buildings in green farm valley country, early spring
+G|-|the largest salt mine in north|Location card: RETSOF, NEW YORK · LARGEST SALT MINE IN NORTH AMERICA · 1994
+F|Y|about three hundred people worked a|1990s miners with hard hats and cap lamps walking into a salt tunnel, seen from behind
+G|-|for a hundred and ten years|Card: DRY FOR 110 YEARS
+F|Y|on the twelfth of march nineteen|An illustration: huge slabs of fallen rock on a salt mine floor, dust hanging in the air
+G|-|it shook the ground like a|A seismograph trace spikes: 12 MARCH 1994 · MAGNITUDE 3.6 · RECORDED 300 MILES AWAY
+F|Y|water began pouring in at about|Water pouring from a crack in a salt-mine roof into a tunnel, lamp light
+G|-|three weeks later came a second|Counter: 5,500 GALLONS A MINUTE, climbing to 20,000
+F|Y|the company fought back|Big pumps and pipes in a salt tunnel, 1990s
+F|Y|and drilled holes down from the|A drilling rig in a snowy farm field, 1990s
+F|Y|meanwhile the miners raced to work|A loader working a salt face, water on the floor behind it
+G|-|it wasn't enough|Timeline: MARCH 1994 → JANUARY 1996 · MINE FULL
+R:it has happened before in this|-|the whole mine was full|The flooded tunnel
+F|Y|you were right|Abandoned mine buildings in the valley under a grey sky
+F|Y|above it the ground sank|A large sinkhole in a farm field, water at the bottom, a road nearby
+G|-|one about two hundred feet wide|Scale: 200 FT
+F|Y|buildings cracked|A long crack running up the wall of a rural building
+F|Y|some family wells went dry|A farmhouse with a well head in the yard, 1990s
+G|-|others turned salty and in some|Diagram: salt water rising into a well
+G|-|natural gas came up through the|Diagram: gas bubbling up through the well
+G|-|about sixteen billion gallons of it|Card: ABOUT 16 BILLION GALLONS OF BRINE
+F|Y|and years later scientists were still|Scientists seen from behind taking a water sample from a monitoring well in a field
+== 10
+G|-|now the bottom of our trip|Counter: 2,000 FT · FAIRPORT HARBOR, and the map: about 30 miles east of Cleveland
+F|L|morton salt mines the same layer|A grey winter Lake Erie shore with a salt mine plant, conveyor and salt pile (generic)
+G|-|it has been mining there since|Cross-section: the Fairport Harbor mine 2,000 FT under the lake · SINCE ABOUT 1960
+G|-|tunnels running roughly three miles out|Map: tunnels about 3 miles out under the lake
+F|M|on the twenty second of october|An empty salt tunnel, mine vehicles parked, lights on, nobody there
+G|-|found what it called a significant|Quote card: "a significant inflow of water" · Morton Salt
+F|M|it evacuated the mine stopped all|An empty mine cage at the bottom of a shaft, light far above
+G|-|seventy seven workers have been laid|Card: 77 WORKERS LAID OFF
+F|L|federal inspectors from the mine safety|A mine's shaft building at dusk, a few pickup trucks parked, overcast (generic)
+G|-|and the company hasn't said when|Card: REOPENING: NO DATE
+G|-|where is the water coming from|Cross-section with a question mark
+G|-|reports so far haven't said how|Checklist: HOW FAST? · WHERE IN THE MINE?
+G|-|or whether it's fresh water or|Checklist adds: FRESH OR SALTY?
+G|-|a geologist at case western reserve|Card: A CASE WESTERN RESERVE UNIVERSITY GEOLOGIST · TO IDEASTREAM PUBLIC MEDIA
+G|-|there are several possibilities a leak|Diagram: water around a shaft, then a failed seal
+G|-|or water rising along a fault|Diagram: the third path, up a fault in the rock
+G|-|he thinks deep groundwater is more|Diagram: deep groundwater highlighted, the lake faded
+F|L|some of the laid off workers|The steps of a county courthouse in winter, no signs
+G|-|it also claims miners had warned|Diagram: tunnels near old brine caverns, marked CLAIM, NOT PROVEN
+G|-|those are claims not findings|Card: CLAIMS, NOT FINDINGS
+== 11
+F|L|so how worried should people be|A university campus in autumn, old stone buildings (generic)
+G|-|that geologist albert colman says lake|Lower third: ALBERT COLMAN · GEOLOGIST · CASE WESTERN RESERVE UNIVERSITY
+G|-|the mine is two thousand feet|Cross-section: shale layers between the lake and the mine
+R:they work in a grid|-|but he also warned about the|The salt room and pillars
+G|-|water coming into the mine could|Diagram: a pillar thinning at its base as water dissolves it
+G|-|and fresh water dissolves far more|Comparison: fresh water dissolves more salt than salty water
+G|-|a large inflow he said could|Diagram: the ground sinking
+G|-|an engineer at the same university|Lower third: XIONG "BILL" YU · ENGINEER · CASE WESTERN RESERVE UNIVERSITY
+G|-|he's urged regulators to review the|Map: salt mines under the Great Lakes
+F|M|and he's said that finding the|A geologist seen from behind with a headlamp, examining a wet salt wall
+G|-|and for balance in twenty nineteen|Card: OHIO EMERGENCY MANAGEMENT AGENCY, 2019 · NO KNOWN SINKING FROM SALT MINING UNDER LAKE ERIE
+F|L|had not caused any known sinking|A quiet lakeside neighbourhood on the Lake Erie shore, houses and trees, a calm day
+G|-|none of these warnings mean a|Card: NOT A PREDICTION
+F|L|and up on the surface it's|An Ohio town street in winter, snow, a plough truck, overcast
+G|-|the mine supplied road salt to|Card: 6 OHIO COUNTIES
+G|-|the city of painesville has been|Chart: Painesville gets about a third of its order
+G|-|one township ordered eight hundred tons|Chart: 800 TONS ordered → 253 TONS
+== 12
+G|-|so is fairport harbor the next|Split: RETSOF 1994 | FAIRPORT HARBOR 2026 ?
+G|-|we don't know how much water|Checklist of the unknowns
+F|M|mines here have had scares and|A miner seen from behind shining a light up at a salt-mine roof with rock bolts
+G|-|in twenty thirteen the cleveland mine|Card: 2013 · CLEVELAND MINE SHUT · REOPENING BEGAN 10 DAYS LATER
+G|-|this is as of early december|Card: AS OF EARLY DECEMBER 2026 · UPDATES IN THE PINNED COMMENT
+G|-|now ride back up|The counters run back fast: 2,000 FT → 0, 420 MILLION YEARS → TODAY
+R:by the bottom we'll be four|-|out of the salt and four|The salt flat
+R:it was a fish with its|-|past the monster in the shale|Dunkleosteus
+R:reefs grew around its edges and|-|through the old seas|The reef
+R:about twenty thousand years ago|-|through that mile of ice which|The ice sheet
+F|L|it was so heavy it pushed|A Great Lakes shoreline from the air at golden hour, calm water, forest and towns
+G|-|is your town short of salt|Comment ask: IS YOUR TOWN SHORT OF SALT?
+G|-|and our trip under the mackinaw|End screen: video 4 on the right

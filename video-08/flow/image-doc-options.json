@@ -1,0 +1,15 @@
+{
+  "video": 8,
+  "title": "The Great Lakes Are Hiding an Ancient Sea of Salt, and Water Has Broken Into It",
+  "styleNames": {"L": "Lake Erie and Ohio today", "I": "the ice age", "V": "the Devonian sea, 360 million years ago", "S": "the drying Silurian sea, 420 million years ago", "M": "inside a salt mine today", "H": "the 1800s", "Y": "Retsof, New York, 1994 to 1996"},
+  "checks": [
+    "Any readable text, letters, numbers, logos or company names, on buildings, machines, trucks or signs.",
+    "White, sparkly salt walls in the mine pictures. The rock salt should be grey to light brownish-grey, rough and matte, with big square pillars and a flat roof.",
+    "Dunkleosteus drawn as a modern shark or with real teeth. It should have a heavy armoured head and chest, bony jaw blades and a stocky body.",
+    "Trees, grass, plants or land animals in the 420-million-year-old pictures (style S): the land was bare rock then. Fish or modern branching corals on the Silurian reef.",
+    "Modern things in the 1800s or 1994 pictures, or old things in the pictures of today.",
+    "Faces shown close up. People should be small, far away or seen from behind.",
+    "Anyone shown hurt or in danger in the mine pictures. The flood and collapse pictures should have nobody in them."
+  ],
+  "thumbText": "Make all three, two or three versions each. I will add the text and pick the one that reads best at phone size. Thumbnails 1 and 3 leave the left third dark for text; thumbnail 2 leaves the right third."
+}
