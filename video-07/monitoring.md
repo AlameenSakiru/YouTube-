@@ -32,3 +32,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-03 08:37 | No change | 4,198 public views after about 27 hours; only 47 an hour in the last two (down from 141), the US early morning | |
 | 2026-12-03 10:37 | No change | Public counter stuck at 4,198 for two hours while videos 3, 4 and 6 kept climbing: most likely YouTube's public counter pausing on a new video, not a real stop. Check Studio's real-time views | Counter lag? |
 | 2026-12-03 12:36 | No change | Counter moving again: 4,545 public views after about 31 hours (+347 in two hours, 174 an hour), so the freeze was counter lag. Now gaining faster per hour than video 4 (166) | |
+| 2026-12-03 18:37 | No change | 5,063 public views after about 37 hours (131 an hour, up from 49 in the US morning); back near its first-day pace, not a breakout | |
