@@ -26,3 +26,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-02 20:37 | No change | 2,588 public views after about 15 hours (186 an hour, down from 325) | |
 | 2026-12-02 22:37 | No change | 2,879 public views after about 17 hours (146 an hour, down from 186) | |
 | 2026-12-03 00:37 | No change | 3,208 public views after about 19 hours (164 an hour, steady; US evening) | |
+| 2026-12-03 02:36 | No change | 3,492 public views after about 21 hours (143 an hour, steady through the US evening) | |
