@@ -61,7 +61,7 @@ Left out on purpose: "footage", "collapse imminent", "disaster" (there is no rea
 ## Settings
 
 - **File:** upload `The Great Lakes Are Hiding an Ancient Sea of Salt.mp4` (already named, with the title and channel name in its details and no encoder tags)
-- **Thumbnail:** not made yet. The three thumbnail prompts are in `flow/flow-thumbnails.txt`
+- **Thumbnail:** `thumbnails/thumb-main.jpg` (yours: "2,000 FT BELOW" over the lake and the salt mine with water coming in, 1280×720)
 - **Audience:** No, it's not made for kids
 - **Altered or synthetic content:** Yes
 - **Subtitles:** upload `subtitles-en.srt` under Subtitles, English, Upload file, With timing
