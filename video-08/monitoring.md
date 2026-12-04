@@ -18,3 +18,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-03 about 20:08 | Published with the user's "2,000 FT BELOW" thumbnail, no burned-in captions, subtitles file for CC | | |
 | 2026-12-03 20:36 | No change | 16 public views in the first half hour | |
 | 2026-12-03 22:36 | No change | 72 public views after about 2.5 hours (28 an hour). Slower start than video 7 (321 after 3 hours) and video 6 (177 after 2.4 hours); the public counter often lags on new videos, so judge on Studio and the 48-hour numbers | |
+| 2026-12-04 00:37 | No change | 119 public views after about 4.5 hours (23 an hour). Well behind videos 6 and 7 at the same age; a new topic for the channel (not a shipwreck). Asked the user for the early impressions and click rate in Studio | |
