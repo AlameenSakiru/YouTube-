@@ -1,0 +1,216 @@
+{
+ "video": 9,
+ "title": "People Reached the Moon Before the Very Bottom of Lake Superior",
+ "folder": "video-09/voice",
+ "voice": "Use the same voice as videos 1 to 8 (Sawyer, Midnight Storyteller) with exactly the same settings, so the channel always sounds like one narrator.",
+ "pronNote": "These are the words an AI voice is most likely to say wrong. If a word comes out wrong, type it the way the last column shows and generate that section again. Listen to every section for these names before sending the files. The four marked as a best guess are people's or animals' names I could not hear said aloud: if you can, check them against the Great Lakes Now video of the dive.",
+ "pron": [
+  [
+   "Munising",
+   "MYOO-nis-ing",
+   "Myoo-nis-ing"
+  ],
+  [
+   "Klump",
+   "KLUMP, rhymes with jump",
+   "Klump"
+  ],
+  [
+   "Mysis",
+   "MY-sis",
+   "My-sis"
+  ],
+  [
+   "sculpin",
+   "SKUL-pin",
+   "Skull-pin"
+  ],
+  [
+   "burbot",
+   "BUR-but",
+   "Bur-but"
+  ],
+  [
+   "siscowet",
+   "SIS-ko-wet (best guess)",
+   "Sis-ko-wet"
+  ],
+  [
+   "kiyi / Kiyi",
+   "KY-yi, like \"kai-yai\" (best guess)",
+   "Kai-yai"
+  ],
+  [
+   "Sitar",
+   "SIT-ar (best guess)",
+   "Sit-ar"
+  ],
+  [
+   "Drebert",
+   "DREE-bert (best guess)",
+   "Dree-bert"
+  ],
+  [
+   "Melnick",
+   "MEL-nik",
+   "Mel-nik"
+  ],
+  [
+   "Blanchard",
+   "BLAN-cherd",
+   "Blan-cherd"
+  ],
+  [
+   "hydra",
+   "HY-druh",
+   "Hy-druh"
+  ]
+ ],
+ "done": [
+  "Every number, year and date is written out in words, so the AI reads them the way a person would.",
+  "Three dots are not used in this script; the pauses are in the directions for each section.",
+  "The subscribe, like and comment asks are part of the script on purpose, and each one is new for this video. There is no ask in the first three minutes.",
+  "Save each section as its own file, named 01.mp3 to 11.mp3, in the order of this script."
+ ],
+ "sections": [
+  {
+   "title": "The can",
+   "dir": "Quiet and close, like you're showing someone a secret. Leave one full beat before \"It's a beer can.\" and say it flat, almost amused. Speed up slightly through the Moon line. End on the two questions with real curiosity.",
+   "paras": [
+    "Thirteen hundred feet under Lake Superior, in water that has never seen the sun, a robot's lights catch something shining in the mud.",
+    "It's a beer can.",
+    "This is the deepest part of the Great Lakes. The very bottom. And when that robot arrived, in June of twenty twenty-six, nobody had laid eyes on this place for forty years.",
+    "People walked on the Moon before anyone came down here. Twelve of them.",
+    "And somewhere near that can, there is supposed to be something else. A time capsule, with a letter from a governor inside. It was left here in the nineteen eighties. And nobody can find it.",
+    "So what is really down here? And why did it take us so long to look?"
+   ]
+  },
+  {
+   "title": "Closer than the Moon",
+   "dir": "Clear and steady, building. Give each number room. Land hard on \"We reached this in nineteen eighty-five.\" The last three sentences are plain and firm: this is a correction, not a boast.",
+   "paras": [
+    "Lake Superior is the largest freshwater lake on Earth by area. It's about the size of South Carolina, and it holds enough water to cover all of North and South America a foot deep.",
+    "On average, it's less than five hundred feet deep. But about thirty-five miles off Munising, Michigan, the floor drops away into a long trench. At the bottom of that trench, the water is about thirteen hundred and thirty feet deep.",
+    "You could stand the Eiffel Tower down there, and its tip would still be under nearly two hundred and fifty feet of water. The lake floor here lies more than seven hundred feet below the level of the sea.",
+    "Now think about this. The Moon is about two hundred and forty thousand miles away. This place is a quarter of a mile away, straight down. We reached the Moon in nineteen sixty-nine. We reached this in nineteen eighty-five.",
+    "Here's why. Down there, the water presses on everything with about forty times the pressure at the surface. It's thirty-nine degrees, summer and winter. And below about three hundred feet, there is no sunlight at all.",
+    "In nineteen eighty-five, one newspaper noted that most divers had gone no deeper than three hundred feet. You may have seen videos saying that divers reached the bottom of Lake Superior. No diver ever has. To get here, you need a machine."
+   ]
+  },
+  {
+   "title": "Nineteen eighty-five",
+   "dir": "Storytelling, warm. A little wonder on the flight simulator and Challenger lines. Slow right down from \"Then its lights found the bottom.\" and let \"Sixteen years after the first footsteps on the Moon.\" sit.",
+   "paras": [
+    "In the summer of nineteen eighty-five, one arrived.",
+    "America's undersea research program had only ever worked in the oceans. That July, for the first time, it brought a research ship and a submarine into the Great Lakes.",
+    "The submarine was the Johnson Sea Link Two. It was twenty-two feet long and carried four people. The pilot and one passenger sat up front, inside a clear bubble five feet across. It was designed by Edwin Link, the man who invented the flight simulator. And the very next year, one of the two Sea Link submarines would find the piece of the space shuttle Challenger's rocket that had failed.",
+    "But fresh water is lighter than sea water, and it doesn't hold a submarine up as well. So before it could dive in a lake, the Sea Link had to be wrapped in blocks of foam.",
+    "For a month, scientists rode it down, day after day. They went to look at lost fishing nets that were still catching fish, and at strange grooves in the mud, like tire tracks, as much as three feet deep.",
+    "And on the thirtieth of July, it was the turn of a scientist named Val Klump. He studied the mud on the floors of lakes. And he was headed for the deepest floor there was.",
+    "The submarine sank through the dark. Then its lights found the bottom.",
+    "There were no monsters, and no shipwreck. There was a plain of sand, dotted with small boulders, and tiny shrimp darting out of the way.",
+    "Val Klump had become the first person to reach the deepest point of the Great Lakes. Sixteen years after the first footsteps on the Moon."
+   ]
+  },
+  {
+   "title": "The capsule",
+   "dir": "Lighter, a little playful at first. Read the governor's words slowly and sincerely. \"There's just one problem.\" is dry. Pause before \"And for forty years, nobody came back.\" The subscribe line is quick and friendly, then lift into the question.",
+   "paras": [
+    "Within two years, the submarine was back. This time it came to leave something behind.",
+    "Michigan was turning one hundred and fifty. To mark it, a slender cylinder was signed by the members of the Michigan Polar-Equator Club. That was the club that put up markers across the state along the forty-fifth parallel, the line halfway between the North Pole and the equator.",
+    "Inside the cylinder was a letter from the governor, James Blanchard, written to the people of the future. Part of it reads: \"We hope we have turned over to you the stewardship of our environmental resources in better condition than we received them.\"",
+    "The plan was to bring it back up in twenty thirty-seven, when Michigan turns two hundred.",
+    "There's just one problem. The deepest part of Lake Superior isn't a single spot. It's a trench, nearly twenty miles long. And today, nobody seems to have the exact place where the capsule was set down.",
+    "The submarine left. And for forty years, nobody came back.",
+    "If you want more true stories from the bottom of these lakes, subscribing takes one second. Now. Why is this lake so deep in the first place?"
+   ]
+  },
+  {
+   "title": "A crack in the continent",
+   "dir": "Big and slow, like a nature film. \"Then it stopped.\" is short and final. Hushed on the last line about one hundred and ninety-one years.",
+   "paras": [
+    "About one point one billion years ago, North America began to tear in half. A crack opened across the middle of the continent, twelve hundred miles long, and lava poured out of it.",
+    "Then it stopped. The continent held together. But the scar stayed. And Lake Superior sits right on top of it.",
+    "Much later came the ice. Sheets of it more than a mile thick ground across that scar, again and again, scraping the basin deeper. And rivers of meltwater, running underneath the ice, may have cut the deep trenches in the eastern floor of the lake.",
+    "When the ice finally melted, it left the basin full of cold, clear water. And it left a few animals behind.",
+    "The water down there hardly changes. Below about six hundred and sixty feet, it stays at thirty-nine degrees all year. And a drop of water that enters Lake Superior stays, on average, for one hundred and ninety-one years."
+   ]
+  },
+  {
+   "title": "What lives in the dark",
+   "dir": "Curious, like introducing characters. A small pause before each animal. Slow and a little sad on the kiyi. The last sentence is the hook: say it plainly and stop.",
+   "paras": [
+    "So what lives at the very bottom? For forty years, scientists could only guess, from whatever came up in their nets.",
+    "There is a shrimp-like animal called Mysis. It's less than an inch long, and almost see-through. Every night it rises toward the surface to feed. Every morning it sinks back into the dark.",
+    "There is the deepwater sculpin, a fish no longer than your hand, which spends its whole life on the bottom. Both of them are leftovers from the ice age.",
+    "There is the burbot, a freshwater cousin of the cod. And there is the siscowet, a fat lake trout built for the deep.",
+    "And there is the kiyi. A small, silvery fish with big eyes. It once lived in four of the Great Lakes. Today, it's believed to survive only in Lake Superior. And nobody had ever seen one alive in its own home."
+   ]
+  },
+  {
+   "title": "The zombie fish",
+   "dir": "Serious, lower. This is the mystery. Count the numbers out clearly. Three quick questions near the end, then a firm last line.",
+   "paras": [
+    "One man knows these depths better than almost anyone. Shawn Sitar is a fisheries biologist for the state of Michigan. He has studied the deepest part of Lake Superior for twenty years, by pulling up fish in nets. And in all that time, he had never once seen it.",
+    "Lately, his nets have been bringing up something troubling.",
+    "Since about twenty fifteen, more and more of those fat trout have been coming up thin. Wasted. By Michigan's figures, with only about a third of the fat a healthy one should have. Scientists started calling them zombie fish.",
+    "In twenty fifteen, about three in every hundred looked like this. By twenty twenty-four, it was twenty in every hundred. And at the deepest part of the lake, in twenty twenty-five, it was more than half.",
+    "Is it a famine? A disease? Something in the water? Nobody knew. Somebody had to go down and look."
+   ]
+  },
+  {
+   "title": "The robot",
+   "dir": "Pick up the pace: this is the expedition. Tension on the wind and the fog. \"And the robot went over the side.\" is the launch. The last paragraph is an honest aside, warm and quick.",
+   "paras": [
+    "In June of twenty twenty-six, somebody did.",
+    "Yvonne Drebert and Zach Melnick are filmmakers who explore the Great Lakes with an underwater robot. Working with Great Lakes Now, from Detroit's public television station, they brought it to Munising. Shawn Sitar came too.",
+    "The robot is named Kiyi, after the fish they hoped to meet. It has eight thrusters, and it's tied to the boat by a fiber-optic cable seven hundred and fifty meters long. That's about twenty-four hundred feet. Everything it saw would go out live.",
+    "On the sixth of June, they headed out. Thirty-five miles from shore, the wind rose to twenty knots, and they had to call it off.",
+    "On the seventh of June, in thick fog, they tried again. And the robot went over the side.",
+    "Nobody on the boat knew if it would survive the pressure at the bottom.",
+    "The real dive is on the Great Lakes Now channel, and it's worth your time. What you're seeing here are our own illustrations of it."
+   ]
+  },
+  {
+   "title": "Thirteen hundred feet",
+   "dir": "The heart of the video. Calm and precise, like a dive log, getting quieter as it goes deeper. Smile on \"Sorry, dudes.\" Slow down from \"And then, forty-five minutes in\". One beat before \"A beer can.\" The like line is light.",
+   "paras": [
+    "At three hundred and thirty feet, the last of the sunlight is gone. The robot's lights come on.",
+    "At nine hundred and twenty feet, it passes the deepest point of Lake Michigan. And it keeps going down.",
+    "At about eleven hundred and fifty feet, the bottom appears. A plain of sand and silt, with rocks scattered across it. Just what Val Klump saw in nineteen eighty-five.",
+    "And it's alive. Deepwater sculpins shoot away from the lights, leaving little trails in the silt. Zach Melnick, flying the robot, tells them: \"Sorry, dudes. I know this is not ideal.\"",
+    "Tiny Mysis drift past. Then comes a rock with a fringe of something pink. They're hydra, tiny animals like sea anemones, holding on to the stone and catching food from the water.",
+    "For Shawn Sitar, the rock itself is the news. It's the kind of rock that lake trout need to lay their eggs. And here it is, at the bottom of the lake.",
+    "The robot goes deeper. A large piece of sunken wood. More rocks.",
+    "And then, forty-five minutes in, at nearly thirteen hundred feet, there's a glint of metal. Half-buried in the silt, tucked against a boulder covered in pink hydra.",
+    "A beer can.",
+    "If that's not what you expected at the bottom of the Great Lakes, leave a like."
+   ]
+  },
+  {
+   "title": "What it didn't find",
+   "dir": "Thoughtful. \"It had not found the time capsule.\" is flat and clear. Read Sitar's words as a man thinking aloud. The Moon line at the end is the callback: give it weight.",
+   "paras": [
+    "After an hour and fifteen minutes, the robot reached the end of its cable. The dive was over.",
+    "It had not found the time capsule. It had not seen a single kiyi. And it had not seen one of the fat trout, healthy or starving.",
+    "But it did change one thing. Shawn Sitar had thought the zombie fish might simply be going hungry. Yet the bottom was busy with life. In his words: \"The food web is in pretty healthy condition, so it makes me wonder.\"",
+    "The team stayed for two more weeks, diving whenever the weather let them. On a steep slope at the edge of the trench, they found huge boulders, and burbot that had lived their whole lives in the dark, hiding from the lights.",
+    "As of early December, twenty twenty-six, there's been no report that the capsule has been found.",
+    "The scientists on that boat said this place is more like the surface of the Moon than the shore of the lake."
+   ]
+  },
+  {
+   "title": "Twenty thirty-seven",
+   "dir": "Simple and warm. Short lines, each one landing. \"There is a beer can.\" gets a small smile. Slow for the letter. The comment question is a real invitation. The last line points to the end screen: bright and quick.",
+   "paras": [
+    "So here is what we know about the very bottom of Lake Superior.",
+    "Three expeditions have looked at it. Two in the nineteen eighties, in a four-person submarine. And one in twenty twenty-six, through the eyes of a robot.",
+    "It is not empty. There are fish down there that have never seen the sun, and animals left behind by the ice.",
+    "There is a beer can.",
+    "And somewhere in a trench twenty miles long, there is a letter from a governor, hoping that we took care of this place. It's due back in twenty thirty-seven. So somebody has eleven years to find it.",
+    "Shawn Sitar put it this way: \"The more I look at Lake Superior, I find more questions than answers.\"",
+    "What would you put in a time capsule at the bottom of Lake Superior? Tell me in the comments. And there's a mountain hidden under this same lake. That story is right here."
+   ]
+  }
+ ]
+}
