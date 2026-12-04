@@ -49,13 +49,12 @@
  },
  {
   "sec": 1,
-  "kind": "F",
+  "kind": "V0",
   "style": "M",
   "cue": "people walked on the moon before",
-  "desc": "An astronaut's bootprints in grey Moon dust, the Earth small in a black sky",
+  "desc": "REAL PHOTOGRAPH (NASA, Apollo 11, 1969): an astronaut's bootprint in the Moon's dust",
   "optional": false,
-  "img": 4,
-  "prompt": "Close, low shot of a line of crisp astronaut bootprints in fine grey Moon dust leading away from the camera, the small blue-and-white Earth hanging in the black sky above a low grey horizon. Shot as a 1969 colour photograph taken on the surface of the Moon during an Apollo landing: harsh, low sunlight, long sharp shadows, fine grey dust, a deep black sky. The space suit and equipment are accurate for Apollo. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+  "img": 1
  },
  {
   "sec": 1,
@@ -73,7 +72,7 @@
   "cue": "and the big trout that live",
   "desc": "The three trout on the measuring board, the thin one in the middle",
   "optional": false,
-  "img": 52
+  "img": 50
  },
  {
   "sec": 1,
@@ -82,7 +81,7 @@
   "cue": "there's supposed to be something else",
   "desc": "A slender metal cylinder lying on the dark lake floor at the edge of a light beam (illustration: nobody has seen it since the 1980s)",
   "optional": false,
-  "img": 5,
+  "img": 4,
   "prompt": "Wide shot of the floor of a very deep lake, a flat plain of fine grey-brown silt and sand with a few small rounded boulders scattered across it, with a slender polished metal cylinder about two feet long and four inches wide, with rounded caps on both ends, lying on the silt right at the dim edge of a pool of light, small in the frame, most of the frame black water. Shot as a real underwater photograph taken by a small remotely operated vehicle about 1,300 feet down in a cold freshwater lake. The only light is the cold white light of the vehicle's own LED lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water like slow snow. Muted grey and brown colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -92,7 +91,7 @@
   "cue": "a time capsule with a letter",
   "desc": "1980s: a typed letter being rolled up beside an open metal cylinder on a desk",
   "optional": false,
-  "img": 6,
+  "img": 5,
   "prompt": "Close shot from above of a wooden desk where a pair of hands rolls up a typed letter beside a slender polished metal cylinder about two feet long and four inches wide, with rounded caps on both ends, standing open with its cap off, a desk lamp glowing at the edge of the frame. Shot as a mid-1980s colour photograph on 35mm film: slightly faded colour, fine grain, soft indoor light. Any handwriting or typing in the picture is small and blurred so that it cannot be read. People are seen from behind or only their hands are shown. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -120,7 +119,7 @@
   "cue": "we'll come back to that glint",
   "desc": "The lake floor fading into total blackness beyond the reach of the lights",
   "optional": false,
-  "img": 7,
+  "img": 6,
   "prompt": "Wide shot looking along the floor of a very deep lake, a flat plain of fine grey-brown silt and sand with a few small rounded boulders scattered across it, from just above it, the lit silt in the foreground fading into complete blackness a few yards ahead, particles drifting. Nothing else in frame. Shot as a real underwater photograph taken by a small remotely operated vehicle about 1,300 feet down in a cold freshwater lake. The only light is the cold white light of the vehicle's own LED lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water like slow snow. Muted grey and brown colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -130,7 +129,7 @@
   "cue": "lake superior is the largest freshwater",
   "desc": "Aerial: Lake Superior to the horizon, a rocky forested shore at the bottom of the frame",
   "optional": false,
-  "img": 8,
+  "img": 7,
   "prompt": "Aerial photograph from high above the south shore of Lake Superior on a clear day: deep blue water reaching all the way to a flat horizon, and at the bottom of the frame a rocky shoreline with dense green forest. Shot as a modern colour documentary photograph on Lake Superior near Munising, Michigan, in early June: cool natural light, true-to-life colour, sharp detail. People wear outdoor jackets and life vests and are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -185,7 +184,7 @@
   "cue": "now think about this the moon",
   "desc": "The full Moon rising over calm Lake Superior at night, seen from a rocky shore",
   "optional": false,
-  "img": 9,
+  "img": 8,
   "prompt": "Wide night shot from a rocky Lake Superior shore of a huge full Moon just above the flat horizon, a path of moonlight across calm black water, dark rounded rocks in the foreground, a clear starless sky, long exposure. A night photograph with no people. Shot as a modern colour documentary photograph on Lake Superior near Munising, Michigan, in early June: cool natural light, true-to-life colour, sharp detail. People wear outdoor jackets and life vests and are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -199,13 +198,12 @@
  },
  {
   "sec": 2,
-  "kind": "F",
+  "kind": "V0",
   "style": "M",
   "cue": "we reached the moon in nineteen",
-  "desc": "1969: an astronaut on the Moon beside the lunar lander",
+  "desc": "REAL PHOTOGRAPH (NASA, Apollo 11, 1969): the lunar module on the Moon, bootprints in front of it",
   "optional": false,
-  "img": 10,
-  "prompt": "Wide shot of one astronaut in a white Apollo space suit standing on the grey lunar surface beside the spidery gold-foil lunar lander, seen from behind and small in the frame, long shadows, the black sky above. Shot as a 1969 colour photograph taken on the surface of the Moon during an Apollo landing: harsh, low sunlight, long sharp shadows, fine grey dust, a deep black sky. The space suit and equipment are accurate for Apollo. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+  "img": 2
  },
  {
   "sec": 2,
@@ -241,7 +239,7 @@
   "cue": "and below about three hundred feet",
   "desc": "Looking up from deep water: the last dim blue-green glow of daylight far above, blackness below",
   "optional": false,
-  "img": 11,
+  "img": 9,
   "prompt": "Shot looking straight up from deep in a lake toward the surface: far above, a small dim circle of blue-green daylight, and all around and below it water darkening to pure black. No animals, no divers. Shot as a real underwater photograph taken by a small remotely operated vehicle about 1,300 feet down in a cold freshwater lake. The only light is the cold white light of the vehicle's own LED lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water like slow snow. Muted grey and brown colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -260,7 +258,7 @@
   "cue": "in nineteen eighty five one newspaper",
   "desc": "1985: a scuba diver in 1980s gear descending through green lake water",
   "optional": false,
-  "img": 12,
+  "img": 10,
   "prompt": "Medium-wide underwater shot of one scuba diver in a 1980s black wetsuit with a single yellow air tank, a round mask and long fins, swimming down and away from the camera through dim green lake water, bubbles rising, the water darker below. Shot as a mid-1980s colour photograph on 35mm film: slightly faded colour, fine grain, soft natural light. Every person, vessel, piece of equipment and item of clothing is accurate for 1985. People are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -279,7 +277,7 @@
   "cue": "to get here you need a",
   "desc": "1985, dusk: a small research submarine hanging from a ship's crane over the water, in silhouette",
   "optional": false,
-  "img": 13,
+  "img": 11,
   "prompt": "Wide shot at dusk from a low angle on the water: a small 1970s research submarine about twenty-two feet long: at its front a large clear acrylic sphere five feet across, held in a frame of white and yellow metal tubes with cylindrical tanks along the sides, small thrusters, and a jointed mechanical arm under the sphere, hanging in silhouette from the stern crane of a research ship, a few feet above calm water, an orange and violet sky behind. Shot as a mid-1980s colour photograph on 35mm film: slightly faded colour, fine grain, soft natural light. Every person, vessel, piece of equipment and item of clothing is accurate for 1985. People are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -289,7 +287,7 @@
   "cue": "in the summer of nineteen eighty",
   "desc": "1985: a research ship on Lake Superior on a summer day, seen from a distance",
   "optional": false,
-  "img": 14,
+  "img": 12,
   "prompt": "Wide shot from a distance of a 1980s oceanographic research ship about 175 feet long, with a white hull, a white superstructure and a large steel A-frame crane over its stern, lying still on calm blue Lake Superior on a bright summer day, a low forested shore faint on the horizon. Shot as a mid-1980s colour photograph on 35mm film: slightly faded colour, fine grain, soft natural light. Every person, vessel, piece of equipment and item of clothing is accurate for 1985. People are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -299,7 +297,7 @@
   "cue": "america's undersea research program had only",
   "desc": "1980s: the same ship at sea on the open ocean, the small submarine on its stern deck",
   "optional": false,
-  "img": 15,
+  "img": 13,
   "prompt": "Wide shot of a 1980s oceanographic research ship about 175 feet long, with a white hull, a white superstructure and a large steel A-frame crane over its stern, moving through deep blue open ocean swell under a hazy sky, a small research submarine with a clear sphere at its front secured on the stern deck. Shot as a mid-1980s colour photograph on 35mm film: slightly faded colour, fine grain, soft natural light. Every person, vessel, piece of equipment and item of clothing is accurate for 1985. People are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -318,7 +316,7 @@
   "cue": "the submarine was the johnson sea",
   "desc": "THE SUBMARINE: on the ship's deck, a big clear sphere at its front, a frame of tanks and thrusters behind",
   "optional": false,
-  "img": 16,
+  "img": 14,
   "prompt": "Three-quarter front view of a small 1970s research submarine about twenty-two feet long: at its front a large clear acrylic sphere five feet across, held in a frame of white and yellow metal tubes with cylindrical tanks along the sides, small thrusters, and a jointed mechanical arm under the sphere, sitting on the steel stern deck of a research ship, the clear sphere catching the daylight, two crew members in 1980s work clothes seen from behind beside it, lake water beyond the rail. Shot as a mid-1980s colour photograph on 35mm film: slightly faded colour, fine grain, soft natural light. Every person, vessel, piece of equipment and item of clothing is accurate for 1985. People are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -337,7 +335,7 @@
   "cue": "the pilot and one passenger sat",
   "desc": "Two people seated inside the clear sphere, seen from behind, instrument panels around them",
   "optional": false,
-  "img": 17,
+  "img": 15,
   "prompt": "Shot from behind and slightly above of two people seated side by side inside a large clear acrylic sphere at the front of a small submarine, seen from behind, with panels of switches and dials beside them and dark green water outside the sphere. Shot as a mid-1980s colour photograph on 35mm film: slightly faded colour, fine grain, soft natural light. Every person, vessel, piece of equipment and item of clothing is accurate for 1985. People are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -356,7 +354,7 @@
   "cue": "it was designed by edwin link",
   "desc": "A 1930s Link Trainer flight simulator: a small blue cockpit box with stubby wings on a pedestal, in a hangar",
   "optional": false,
-  "img": 18,
+  "img": 16,
   "prompt": "Medium-wide shot inside an aircraft hangar of a 1930s Link Trainer flight simulator: a small, stubby blue-painted wooden cockpit box shaped like a toy aeroplane, with short yellow wings and a small tail, a hinged hood over the cockpit, mounted on a round pedestal base on the floor. Shot as a black-and-white photograph from the late 1930s: fine grain, soft contrast, everything accurate for the period, nobody in the picture. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -384,7 +382,7 @@
   "cue": "so before it could dive in",
   "desc": "The submarine on deck with blocks of grey foam strapped to its frame, crew working around it, seen from behind",
   "optional": false,
-  "img": 19,
+  "img": 17,
   "prompt": "Medium shot on the stern deck of a research ship of a small 1970s research submarine about twenty-two feet long: at its front a large clear acrylic sphere five feet across, held in a frame of white and yellow metal tubes with cylindrical tanks along the sides, small thrusters, and a jointed mechanical arm under the sphere, with large rectangular blocks of light grey foam strapped along its frame and around its tanks, three crew members in 1980s work clothes seen from behind tightening the straps. Shot as a mid-1980s colour photograph on 35mm film: slightly faded colour, fine grain, soft natural light. Every person, vessel, piece of equipment and item of clothing is accurate for 1985. People are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -394,7 +392,7 @@
   "cue": "for a month scientists rode it",
   "desc": "The submarine being lowered by the ship's stern crane into Lake Superior",
   "optional": false,
-  "img": 20,
+  "img": 18,
   "prompt": "Wide shot from the ship's deck as a small 1970s research submarine about twenty-two feet long: at its front a large clear acrylic sphere five feet across, held in a frame of white and yellow metal tubes with cylindrical tanks along the sides, small thrusters, and a jointed mechanical arm under the sphere, is lowered by the big steel A-frame crane over the stern toward calm blue lake water, crew in orange life vests seen from behind holding guide ropes. Shot as a mid-1980s colour photograph on 35mm film: slightly faded colour, fine grain, soft natural light. Every person, vessel, piece of equipment and item of clothing is accurate for 1985. People are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -404,7 +402,7 @@
   "cue": "they went to look at lost",
   "desc": "Under water: an old fishing net draped over the lake floor in the submarine's floodlights",
   "optional": false,
-  "img": 21,
+  "img": 19,
   "prompt": "Wide shot of an old nylon fishing net lying draped in folds across the floor of a very deep lake, a flat plain of fine grey-brown silt and sand with a few small rounded boulders scattered across it, its mesh pale and coated in silt, one end rising a little off the bottom, lit from the left. Shot as a mid-1980s underwater photograph taken from a research submarine about 1,300 feet down in a cold freshwater lake: lit only by the submarine's warm yellowish floodlights, slightly soft and grainy, a pool of light fading into total blackness, tiny particles drifting in the water. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -414,7 +412,7 @@
   "cue": "and at strange grooves in the",
   "desc": "Under water: long parallel grooves in the mud, like giant tire tracks, running off into the dark",
   "optional": false,
-  "img": 22,
+  "img": 20,
   "prompt": "Wide shot of several long, straight, parallel grooves in soft lake mud, each about three feet deep with smooth rounded edges, running side by side away from the camera like giant tire tracks until they vanish into the dark. Shot as a mid-1980s underwater photograph taken from a research submarine about 1,300 feet down in a cold freshwater lake: lit only by the submarine's warm yellowish floodlights, slightly soft and grainy, a pool of light fading into total blackness, tiny particles drifting in the water. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -433,7 +431,7 @@
   "cue": "and on the thirtieth of july",
   "desc": "30 July 1985: a scientist in 1980s clothes climbing down into the submarine's hatch, seen from behind",
   "optional": false,
-  "img": 23,
+  "img": 21,
   "prompt": "Medium shot from behind of a man in a 1980s windbreaker and jeans climbing down through the round top hatch of a small white and yellow research submarine on a ship's deck, one hand on the hatch rim, a crew member steadying the hatch. Shot as a mid-1980s colour photograph on 35mm film: slightly faded colour, fine grain, soft natural light. Every person, vessel, piece of equipment and item of clothing is accurate for 1985. People are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -452,7 +450,7 @@
   "cue": "he studied the mud on the",
   "desc": "Under water: the submarine's robot arm pushing a clear sampling tube into soft lake mud",
   "optional": false,
-  "img": 24,
+  "img": 22,
   "prompt": "Close shot of a jointed metal mechanical arm with a simple claw pushing a clear plastic sampling tube straight down into soft, pale grey-brown lake mud, a small cloud of silt rising around it. Shot as a mid-1980s underwater photograph taken from a research submarine about 1,300 feet down in a cold freshwater lake: lit only by the submarine's warm yellowish floodlights, slightly soft and grainy, a pool of light fading into total blackness, tiny particles drifting in the water. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -471,7 +469,7 @@
   "cue": "the submarine sank through the dark",
   "desc": "Seen from above: the submarine sinking into dark green-black water, its lights shrinking",
   "optional": false,
-  "img": 25,
+  "img": 23,
   "prompt": "Shot looking straight down through dark green water at a small research submarine with a clear sphere at its front sinking away below the camera, its lamps glowing, growing smaller as the water turns black around it. Shot as a mid-1980s colour photograph on 35mm film: slightly faded colour, fine grain, soft natural light. Every person, vessel, piece of equipment and item of clothing is accurate for 1985. People are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -481,7 +479,7 @@
   "cue": "then its lights found the bottom",
   "desc": "THE 1985 ARRIVAL: floodlights reaching a flat sandy floor, seen past the curve of the clear sphere",
   "optional": false,
-  "img": 26,
+  "img": 24,
   "prompt": "Shot from inside a clear acrylic sphere at the front of a submarine, the curved edge of the sphere and part of a dark instrument panel in the foreground, looking out as floodlights reach a flat sandy lake floor a few yards below. Shot as a mid-1980s underwater photograph taken from a research submarine about 1,300 feet down in a cold freshwater lake: lit only by the submarine's warm yellowish floodlights, slightly soft and grainy, a pool of light fading into total blackness, tiny particles drifting in the water. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -491,7 +489,7 @@
   "cue": "there were no monsters and no",
   "desc": "A plain of sand dotted with small boulders in the floodlights, blackness beyond",
   "optional": false,
-  "img": 27,
+  "img": 25,
   "prompt": "Wide shot of a flat plain of pale sand and silt dotted with small rounded boulders, each casting a soft shadow in the floodlights, the plain running off into blackness on every side. Shot as a mid-1980s underwater photograph taken from a research submarine about 1,300 feet down in a cold freshwater lake: lit only by the submarine's warm yellowish floodlights, slightly soft and grainy, a pool of light fading into total blackness, tiny particles drifting in the water. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -501,7 +499,7 @@
   "cue": "and tiny shrimp darting out of",
   "desc": "Tiny see-through shrimp darting through a light beam just above the sand",
   "optional": false,
-  "img": 28,
+  "img": 26,
   "prompt": "Close shot just above pale sand of five or six examples of a tiny shrimp-like freshwater animal under an inch long, with an almost transparent glassy body, two large black eyes on short stalks, long thin feelers and a small fan tail, darting through a beam of light in different directions, black water behind them. Shot as a real underwater close-up photograph in a very deep, cold freshwater lake: one narrow beam of white light against black water, sharp detail, natural colours, tiny particles drifting. The animal is scientifically accurate. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -529,7 +527,7 @@
   "cue": "within two years the submarine was",
   "desc": "The submarine back on the ship's deck on a grey morning, crew getting it ready",
   "optional": false,
-  "img": 29,
+  "img": 27,
   "prompt": "Wide shot on a grey, overcast morning of a small 1970s research submarine about twenty-two feet long: at its front a large clear acrylic sphere five feet across, held in a frame of white and yellow metal tubes with cylindrical tanks along the sides, small thrusters, and a jointed mechanical arm under the sphere, on the wet steel stern deck of a research ship, four crew members in 1980s rain jackets seen from behind checking it over, flat grey lake water beyond. Shot as a mid-1980s colour photograph on 35mm film: slightly faded colour, fine grain, soft natural light. Every person, vessel, piece of equipment and item of clothing is accurate for 1985. People are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -539,7 +537,7 @@
   "cue": "this time it came to leave",
   "desc": "Close: gloved hands holding a slender metal cylinder",
   "optional": false,
-  "img": 30,
+  "img": 28,
   "prompt": "Close shot of two hands in grey work gloves holding a slender polished metal cylinder about two feet long and four inches wide, with rounded caps on both ends, level in front of the camera, a ship's steel deck and rail softly out of focus behind. Shot as a mid-1980s colour photograph on 35mm film: slightly faded colour, fine grain, soft indoor light. Any handwriting or typing in the picture is small and blurred so that it cannot be read. People are seen from behind or only their hands are shown. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -558,7 +556,7 @@
   "cue": "to mark it a slender cylinder",
   "desc": "1980s: people seen from behind signing the cylinder with marker pens on a table",
   "optional": false,
-  "img": 31,
+  "img": 29,
   "prompt": "Medium shot from behind of four people in 1980s jackets and sweaters leaning over a table to sign a slender polished metal cylinder about two feet long and four inches wide, with rounded caps on both ends, with marker pens, its surface already covered in small blurred signatures, a plain meeting room. Shot as a mid-1980s colour photograph on 35mm film: slightly faded colour, fine grain, soft indoor light. Any handwriting or typing in the picture is small and blurred so that it cannot be read. People are seen from behind or only their hands are shown. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -586,7 +584,7 @@
   "cue": "inside the cylinder was a letter",
   "desc": "1980s desk: a typed letter and a fountain pen beside the open cylinder",
   "optional": false,
-  "img": 32,
+  "img": 30,
   "prompt": "Close shot from above of a wooden office desk with one typed letter on cream paper, its text blurred and unreadable, a black fountain pen resting on it, and beside it a slender polished metal cylinder about two feet long and four inches wide, with rounded caps on both ends, with its cap off. Shot as a mid-1980s colour photograph on 35mm film: slightly faded colour, fine grain, soft indoor light. Any handwriting or typing in the picture is small and blurred so that it cannot be read. People are seen from behind or only their hands are shown. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -632,7 +630,7 @@
   "cue": "and today nobody seems to have",
   "desc": "The cylinder on the lake floor again, with a question mark",
   "optional": false,
-  "img": 5
+  "img": 4
  },
  {
   "sec": 4,
@@ -641,7 +639,7 @@
   "cue": "the submarine left",
   "desc": "The submarine's lights rising away into the dark, the floor left behind",
   "optional": false,
-  "img": 33,
+  "img": 31,
   "prompt": "Wide shot from the lake floor looking up as a small submarine's cluster of warm lamps rises away into black water above, already small, the pale sandy floor in the foreground growing dim. Shot as a mid-1980s underwater photograph taken from a research submarine about 1,300 feet down in a cold freshwater lake: lit only by the submarine's warm yellowish floodlights, slightly soft and grainy, a pool of light fading into total blackness, tiny particles drifting in the water. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -651,7 +649,7 @@
   "cue": "and for forty years nobody came",
   "desc": "The empty lake floor in near-total darkness, a few pale particles drifting",
   "optional": false,
-  "img": 34,
+  "img": 32,
   "prompt": "Wide shot of the floor of a very deep lake, a flat plain of fine grey-brown silt and sand with a few small rounded boulders scattered across it, in almost total darkness, the silt only just visible, a few pale particles drifting slowly down. Still and empty. Shot as a real underwater photograph taken by a small remotely operated vehicle about 1,300 feet down in a cold freshwater lake. The only light is the cold white light of the vehicle's own LED lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water like slow snow. Muted grey and brown colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -679,7 +677,7 @@
   "cue": "about one point one billion years",
   "desc": "1.1 billion years ago: a long crack opening across bare rock, fountains of lava along it, no plants anywhere",
   "optional": false,
-  "img": 35,
+  "img": 33,
   "prompt": "Wide aerial shot of a long, straight crack splitting a plain of bare dark rock from the foreground to the horizon, fountains of orange lava spurting along its whole length and smoke drifting sideways. Shot as a photorealistic natural history documentary reconstruction of the middle of North America about 1.1 billion years ago: bare dark rock and glowing lava, no plants, no animals, no people and no buildings anywhere, a hazy, smoky sky. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -698,7 +696,7 @@
   "cue": "and lava poured out of it",
   "desc": "Floods of glowing lava spreading across a barren plain under a dark sky",
   "optional": false,
-  "img": 36,
+  "img": 34,
   "prompt": "Wide shot of broad rivers and sheets of glowing orange lava spreading across a flat, barren plain of black rock, heat shimmer, a dark smoky sky. Shot as a photorealistic natural history documentary reconstruction of the middle of North America about 1.1 billion years ago: bare dark rock and glowing lava, no plants, no animals, no people and no buildings anywhere, a hazy, smoky sky. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -708,7 +706,7 @@
   "cue": "then it stopped the continent held",
   "desc": "A cooled plain of black lava rock, steam rising, grey light",
   "optional": false,
-  "img": 37,
+  "img": 35,
   "prompt": "Wide shot of an endless plain of cooled black basalt lava with a ropy, wrinkled surface and cracks, thin steam rising from it, flat grey daylight. Shot as a photorealistic natural history documentary reconstruction of the middle of North America about 1.1 billion years ago: bare dark rock and glowing lava, no plants, no animals, no people and no buildings anywhere, a hazy, smoky sky. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -745,7 +743,7 @@
   "cue": "and rivers of meltwater running underneath",
   "desc": "Under the ice: a torrent of meltwater rushing through a blue ice tunnel over bare rock",
   "optional": false,
-  "img": 38,
+  "img": 36,
   "prompt": "Wide shot inside a huge tunnel under a glacier: smooth walls and roof of glowing blue ice, and along the floor a fast, churning torrent of grey meltwater rushing over bare rock toward the camera. Shot as a photorealistic natural history documentary reconstruction of the last ice age in the Great Lakes region, about 20,000 years ago: cold blue-white light, vast scale, barren ground with no trees and no people. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -773,7 +771,7 @@
   "cue": "when the ice finally melted it",
   "desc": "Lake Superior's shore today: cold, clear water over rounded stones, a forested headland",
   "optional": false,
-  "img": 39,
+  "img": 37,
   "prompt": "Low shot at the water's edge on the Lake Superior shore on a calm clear day: cold, perfectly clear water over smooth rounded stones of red, grey and black, a forested rocky headland in the distance. Shot as a modern colour documentary photograph on Lake Superior near Munising, Michigan, in early June: cool natural light, true-to-life colour, sharp detail. People wear outdoor jackets and life vests and are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -792,7 +790,7 @@
   "cue": "and it left a few animals",
   "desc": "A small pale fish resting on the dark silt, just inside a pool of light",
   "optional": false,
-  "img": 40,
+  "img": 38,
   "prompt": "Close shot of one small, pale, flat-headed bottom fish about four inches long resting motionless on dark silt just inside the edge of a pool of light, half in shadow. Shot as a real underwater close-up photograph in a very deep, cold freshwater lake: one narrow beam of white light against black water, sharp detail, natural colours, tiny particles drifting. The animal is scientifically accurate. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -820,7 +818,7 @@
   "cue": "so what lives at the very",
   "desc": "The dark floor at the edge of the light, faint shapes just out of sight",
   "optional": false,
-  "img": 41,
+  "img": 39,
   "prompt": "Wide shot along the floor of a very deep lake, a flat plain of fine grey-brown silt and sand with a few small rounded boulders scattered across it, where the pool of light ends: two or three small pale shapes rest on the silt right at the limit of the light, too dim to make out clearly. Shot as a real underwater photograph taken by a small remotely operated vehicle about 1,300 feet down in a cold freshwater lake. The only light is the cold white light of the vehicle's own LED lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water like slow snow. Muted grey and brown colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -830,7 +828,7 @@
   "cue": "for forty years scientists could only",
   "desc": "A research boat hauling a long net out of Lake Superior, crew seen from behind",
   "optional": false,
-  "img": 42,
+  "img": 40,
   "prompt": "Wide shot on the working deck of a fisheries research boat on grey Lake Superior as a long green net is hauled up over a roller at the stern, water streaming from it, two crew members seen from behind guiding it in. Shot as a modern colour documentary photograph aboard a fisheries research boat on Lake Superior on a grey, cool day: natural light, true-to-life colour. The crew wear orange waterproof overalls, gloves and life vests and are seen from behind, with faces hidden. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -840,7 +838,7 @@
   "cue": "there is a shrimp like animal",
   "desc": "MYSIS: one see-through shrimp-like animal with long feelers and black eyes, lit against black water",
   "optional": false,
-  "img": 43,
+  "img": 41,
   "prompt": "Extreme close-up of a tiny shrimp-like freshwater animal under an inch long, with an almost transparent glassy body, two large black eyes on short stalks, long thin feelers and a small fan tail, hanging in black water, side on, lit so that its glassy body and the fine detail of its legs glow. Shot as a real underwater close-up photograph in a very deep, cold freshwater lake: one narrow beam of white light against black water, sharp detail, natural colours, tiny particles drifting. The animal is scientifically accurate. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -868,7 +866,7 @@
   "cue": "there is the deepwater sculpin a",
   "desc": "THE SCULPIN: a small flat-headed fish with wide fan fins resting on the silt",
   "optional": false,
-  "img": 44,
+  "img": 42,
   "prompt": "Close shot of a deepwater sculpin, a small slender bottom fish about four inches long with a broad flat head, eyes on top of its head, very large fan-shaped side fins and a tapering body, mottled pale brown and grey, resting on fine silt with its fan fins spread, seen from slightly above and to one side. Shot as a real underwater close-up photograph in a very deep, cold freshwater lake: one narrow beam of white light against black water, sharp detail, natural colours, tiny particles drifting. The animal is scientifically accurate. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -896,7 +894,7 @@
   "cue": "there is the burbot a freshwater",
   "desc": "THE BURBOT: a long, mottled, eel-like fish with one whisker on its chin, among boulders",
   "optional": false,
-  "img": 45,
+  "img": 43,
   "prompt": "Medium close shot of a burbot, a long eel-like freshwater fish about two feet long with a broad flat head, one small whisker under its chin, mottled olive-brown and yellowish skin, and long low fins running along its back and belly to a rounded tail, lying on the bottom between two large rounded boulders, its body curved around one of them. Shot as a real underwater close-up photograph in a very deep, cold freshwater lake: one narrow beam of white light against black water, sharp detail, natural colours, tiny particles drifting. The animal is scientifically accurate. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -906,7 +904,7 @@
   "cue": "and there is the siscowet a",
   "desc": "THE SISCOWET: a thick, fat lake trout gliding through dark water",
   "optional": false,
-  "img": 46,
+  "img": 44,
   "prompt": "Medium shot of a siscowet lake trout, a large, deep-bodied, very fat trout about thirty inches long, grey-green with many small pale spots, a rounded belly and a forked tail, gliding slowly from right to left through black water a little above a silty lake floor, lit from the front. Shot as a real underwater close-up photograph in a very deep, cold freshwater lake: one narrow beam of white light against black water, sharp detail, natural colours, tiny particles drifting. The animal is scientifically accurate. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -916,7 +914,7 @@
   "cue": "and there is the kiyi a",
   "desc": "THE KIYI: a small silvery fish with a large eye, in dark open water (illustration)",
   "optional": false,
-  "img": 47,
+  "img": 45,
   "prompt": "Medium close shot of a kiyi, a small slender deepwater whitefish about ten inches long, silvery with a faint pink-purple sheen and a darker back, a large head, a very large round eye, small scales and a forked tail, swimming alone in black open water, side on, its silver flank catching the light. Shot as a real underwater close-up photograph in a very deep, cold freshwater lake: one narrow beam of white light against black water, sharp detail, natural colours, tiny particles drifting. The animal is scientifically accurate. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -944,7 +942,7 @@
   "cue": "one man knows these depths better",
   "desc": "A fisheries scientist on the deck of a research boat, seen from behind, looking out over grey Lake Superior",
   "optional": false,
-  "img": 48,
+  "img": 46,
   "prompt": "Medium shot from behind of one fisheries scientist in orange waterproof overalls and a knit hat standing at the rail of a research boat, looking out over wide, grey, choppy Lake Superior. Shot as a modern colour documentary photograph aboard a fisheries research boat on Lake Superior on a grey, cool day: natural light, true-to-life colour. The crew wear orange waterproof overalls, gloves and life vests and are seen from behind, with faces hidden. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -963,7 +961,7 @@
   "cue": "he has studied the deepest part",
   "desc": "A long net coming over the boat's rail with lake trout in it",
   "optional": false,
-  "img": 49,
+  "img": 47,
   "prompt": "Medium shot of a section of wet green net coming over a steel rail onto a boat's deck with four large grey-green spotted lake trout caught in its mesh, gloved hands reaching in to free one. Shot as a modern colour documentary photograph aboard a fisheries research boat on Lake Superior on a grey, cool day: natural light, true-to-life colour. The crew wear orange waterproof overalls, gloves and life vests and are seen from behind, with faces hidden. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -973,7 +971,7 @@
   "cue": "and in all that time he",
   "desc": "Looking straight down from the rail into dark, deep water",
   "optional": false,
-  "img": 50,
+  "img": 48,
   "prompt": "Shot looking straight down over a boat's steel rail at dark, deep, grey-green lake water, small ripples on the surface, nothing visible below. Shot as a modern colour documentary photograph aboard a fisheries research boat on Lake Superior on a grey, cool day: natural light, true-to-life colour. The crew wear orange waterproof overalls, gloves and life vests and are seen from behind, with faces hidden. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -983,7 +981,7 @@
   "cue": "lately his nets have been bringing",
   "desc": "Gloved hands sorting fish in a grey plastic tray on deck",
   "optional": false,
-  "img": 51,
+  "img": 49,
   "prompt": "Close shot of hands in thick orange rubber gloves sorting several grey-green spotted lake trout in a grey plastic tray on a wet deck. Shot as a modern colour documentary photograph aboard a fisheries research boat on Lake Superior on a grey, cool day: natural light, true-to-life colour. The crew wear orange waterproof overalls, gloves and life vests and are seen from behind, with faces hidden. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -993,7 +991,7 @@
   "cue": "since about twenty fifteen more and",
   "desc": "Three lake trout on a measuring board, the middle one thin with a big head and a hollow belly",
   "optional": false,
-  "img": 52,
+  "img": 50,
   "prompt": "Shot from directly above of three grey-green spotted lake trout laid side by side on a plain white measuring board on a boat's deck: the top and bottom fish thick-bodied and fat, the middle fish the same length but very thin, with a large head, a hollow belly and a narrow body. Shot as a modern colour documentary photograph aboard a fisheries research boat on Lake Superior on a grey, cool day: natural light, true-to-life colour. The crew wear orange waterproof overalls, gloves and life vests and are seen from behind, with faces hidden. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1057,7 +1055,7 @@
   "cue": "nobody knew somebody had to go",
   "desc": "Looking down through dark water from just under the surface, the light dying below",
   "optional": false,
-  "img": 53,
+  "img": 51,
   "prompt": "Shot from just under the surface of a lake looking straight down: pale green light near the top of the frame darkening through deep green to black at the bottom, a few bubbles, nothing else. Shot as a real underwater photograph taken by a small remotely operated vehicle about 1,300 feet down in a cold freshwater lake. The only light is the cold white light of the vehicle's own LED lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water like slow snow. Muted grey and brown colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1067,7 +1065,7 @@
   "cue": "in june of twenty twenty six",
   "desc": "Munising, Michigan, at dawn: a small harbour, boats, sandstone cliffs along the shore",
   "optional": false,
-  "img": 54,
+  "img": 52,
   "prompt": "Wide shot at dawn of a small harbour on Lake Superior with a few work boats and fishing boats at a wooden dock, calm water, and a line of tall sandstone cliffs striped in orange, cream and brown along the shore in the distance. Shot as a modern colour documentary photograph on Lake Superior near Munising, Michigan, in early June: cool natural light, true-to-life colour, sharp detail. People wear outdoor jackets and life vests and are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1077,7 +1075,7 @@
   "cue": "yvonne drebert and zach melnick are",
   "desc": "Two filmmakers seen from behind at a bank of screens in a small boat's cabin, the robot on deck outside",
   "optional": false,
-  "img": 55,
+  "img": 53,
   "prompt": "Medium shot from behind of two people in dark jackets and headsets seated at a bank of glowing screens inside the small cabin of a work boat, the screens showing only dark blurred water, and through the open cabin door a small boxy underwater robot on the deck. Shot as a modern colour documentary photograph on Lake Superior near Munising, Michigan, in early June: cool natural light, true-to-life colour, sharp detail. People wear outdoor jackets and life vests and are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1096,7 +1094,7 @@
   "cue": "they brought it to munising shawn",
   "desc": "The robot on a dock beside a big coil of thin cable, a research boat tied up behind",
   "optional": false,
-  "img": 56,
+  "img": 54,
   "prompt": "Medium-wide shot on a wooden dock of a compact underwater robot about the size of a large suitcase, a boxy dark grey frame with eight small thrusters, a clear dome camera at the front and bright LED lamps, trailing one thin cable, resting on the planks beside a large neat coil of thin cable, a grey steel research boat tied up behind it, soft morning light. Shot as a modern colour documentary photograph on Lake Superior near Munising, Michigan, in early June: cool natural light, true-to-life colour, sharp detail. People wear outdoor jackets and life vests and are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1106,7 +1104,7 @@
   "cue": "the robot is named kiyi after",
   "desc": "THE ROBOT: a compact boxy underwater robot with a dome camera and lights, on the boat's deck",
   "optional": false,
-  "img": 57,
+  "img": 55,
   "prompt": "Three-quarter close view of a compact underwater robot about the size of a large suitcase, a boxy dark grey frame with eight small thrusters, a clear dome camera at the front and bright LED lamps, trailing one thin cable, sitting on the aluminium deck of a small work boat, water drops on its frame, calm grey lake behind. Shot as a modern colour documentary photograph on Lake Superior near Munising, Michigan, in early June: cool natural light, true-to-life colour, sharp detail. People wear outdoor jackets and life vests and are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1134,7 +1132,7 @@
   "cue": "everything it saw would go out",
   "desc": "A screen in the boat's cabin showing dark water and drifting particles, crew seen from behind",
   "optional": false,
-  "img": 58,
+  "img": 56,
   "prompt": "Over-the-shoulder shot of one screen in a boat's cabin showing dark blue-black water full of small drifting white particles, the shoulders and hoods of two crew members in the foreground, seen from behind. Shot as a modern colour documentary photograph on Lake Superior near Munising, Michigan, in early June: cool natural light, true-to-life colour, sharp detail. People wear outdoor jackets and life vests and are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1153,7 +1151,7 @@
   "cue": "thirty five miles from shore the",
   "desc": "A small aluminium work boat far out on the lake in rising wind and whitecaps",
   "optional": false,
-  "img": 59,
+  "img": 57,
   "prompt": "Wide shot from a distance of a small open aluminium work boat with a flat front ramp, alone far out on Lake Superior, rising wind raising steep grey waves and whitecaps around it, a low dark sky. Shot as a modern colour documentary photograph on Lake Superior near Munising, Michigan, in early June: cool natural light, true-to-life colour, sharp detail. People wear outdoor jackets and life vests and are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1172,7 +1170,7 @@
   "cue": "on the seventh of june in",
   "desc": "7 June: a research boat pushing through thick fog on flat grey water",
   "optional": false,
-  "img": 60,
+  "img": 58,
   "prompt": "Wide shot of a grey steel research boat about fifty feet long moving slowly through thick white fog on flat grey water, its shape half dissolved in the fog. Shot as a modern colour documentary photograph on Lake Superior near Munising, Michigan, in early June: cool natural light, true-to-life colour, sharp detail. People wear outdoor jackets and life vests and are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1182,7 +1180,7 @@
   "cue": "and the robot went over the",
   "desc": "THE LAUNCH: the robot lowered over the side into calm, foggy water, its cable paying out",
   "optional": false,
-  "img": 61,
+  "img": 59,
   "prompt": "Medium shot at water level beside a small work boat as a compact underwater robot about the size of a large suitcase, a boxy dark grey frame with eight small thrusters, a clear dome camera at the front and bright LED lamps, trailing one thin cable, is lowered into calm grey water and starts to sink, its cable running down from a reel on deck, thick fog all around. Shot as a modern colour documentary photograph on Lake Superior near Munising, Michigan, in early June: cool natural light, true-to-life colour, sharp detail. People wear outdoor jackets and life vests and are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1210,7 +1208,7 @@
   "cue": "at three hundred and thirty feet",
   "desc": "The robot sinking through deep blue-green water, the last daylight a faint glow above it",
   "optional": false,
-  "img": 62,
+  "img": 60,
   "prompt": "Wide underwater shot of a compact underwater robot about the size of a large suitcase, a boxy dark grey frame with eight small thrusters, a clear dome camera at the front and bright LED lamps, trailing one thin cable, seen from above and behind as it sinks through deep blue-green water, a faint glow of daylight far above it and darkness below. Shot as a real underwater photograph taken by a small remotely operated vehicle about 1,300 feet down in a cold freshwater lake. The only light is the cold white light of the vehicle's own LED lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water like slow snow. Muted grey and brown colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1229,7 +1227,7 @@
   "cue": "at nine hundred and twenty feet",
   "desc": "The robot small in black water, two beams of light, its thin cable rising out of frame",
   "optional": false,
-  "img": 63,
+  "img": 61,
   "prompt": "Wide shot of a compact underwater robot about the size of a large suitcase, a boxy dark grey frame with eight small thrusters, a clear dome camera at the front and bright LED lamps, trailing one thin cable, tiny in the middle of a frame of pure black water, two beams of white light shining downward from it, its thin cable rising straight up out of the top of the frame. Shot as a real underwater photograph taken by a small remotely operated vehicle about 1,300 feet down in a cold freshwater lake. The only light is the cold white light of the vehicle's own LED lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water like slow snow. Muted grey and brown colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1257,7 +1255,7 @@
   "cue": "a plain of sand and silt",
   "desc": "The floor arriving in the lights: a plain of sand and silt with rocks scattered across it",
   "optional": false,
-  "img": 64,
+  "img": 62,
   "prompt": "Shot looking down and forward from just above the bottom as the floor of a very deep lake, a flat plain of fine grey-brown silt and sand with a few small rounded boulders scattered across it, comes into view in the lamps, the nearest rocks bright and the far ones only just showing. Shot as a real underwater photograph taken by a small remotely operated vehicle about 1,300 feet down in a cold freshwater lake. The only light is the cold white light of the vehicle's own LED lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water like slow snow. Muted grey and brown colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1267,7 +1265,7 @@
   "cue": "just what val klump saw in",
   "desc": "The 1985 view again",
   "optional": false,
-  "img": 26
+  "img": 24
  },
  {
   "sec": 9,
@@ -1276,7 +1274,7 @@
   "cue": "and it's alive deepwater sculpins shoot",
   "desc": "Sculpins shooting away across the floor, each leaving a little trail in the silt",
   "optional": false,
-  "img": 65,
+  "img": 63,
   "prompt": "Medium shot of three examples of a deepwater sculpin, a small slender bottom fish about four inches long with a broad flat head, eyes on top of its head, very large fan-shaped side fins and a tapering body, mottled pale brown and grey, shooting away across fine silt in different directions, each leaving a thin wavy trail and a small puff of silt behind it. Shot as a real underwater close-up photograph in a very deep, cold freshwater lake: one narrow beam of white light against black water, sharp detail, natural colours, tiny particles drifting. The animal is scientifically accurate. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1295,7 +1293,7 @@
   "cue": "tiny mysis drift past",
   "desc": "A loose cloud of tiny see-through shrimp drifting through the light beams",
   "optional": false,
-  "img": 66,
+  "img": 64,
   "prompt": "Medium close shot of a loose cloud of dozens of examples of a tiny shrimp-like freshwater animal under an inch long, with an almost transparent glassy body, two large black eyes on short stalks, long thin feelers and a small fan tail, drifting through two crossing beams of white light, black water behind. Shot as a real underwater close-up photograph in a very deep, cold freshwater lake: one narrow beam of white light against black water, sharp detail, natural colours, tiny particles drifting. The animal is scientifically accurate. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1305,7 +1303,7 @@
   "cue": "then comes a rock with a",
   "desc": "A rock on the silt with a fringe of something pink along its top edge",
   "optional": false,
-  "img": 67,
+  "img": 65,
   "prompt": "Medium close shot of a single rounded dark rock about a foot across sitting on fine silt, with a soft fringe of tiny pale pink hydra, each one a thin stalk a few millimetres tall topped with a ring of hair-fine tentacles, along its upper edge. Shot as a real underwater close-up photograph in a very deep, cold freshwater lake: one narrow beam of white light against black water, sharp detail, natural colours, tiny particles drifting. The animal is scientifically accurate. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1315,7 +1313,7 @@
   "cue": "they're hydra tiny animals like sea",
   "desc": "Very close: tiny pink hydra, thin stalks with fine tentacles, on dark rock",
   "optional": false,
-  "img": 68,
+  "img": 66,
   "prompt": "Extreme close-up of a patch of dark rock covered with tiny pale pink hydra, each one a thin stalk a few millimetres tall topped with a ring of hair-fine tentacles, the tentacles spread and glowing against black water. Shot as a real underwater close-up photograph in a very deep, cold freshwater lake: one narrow beam of white light against black water, sharp detail, natural colours, tiny particles drifting. The animal is scientifically accurate. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1325,7 +1323,7 @@
   "cue": "for shawn sitar the rock itself",
   "desc": "A patch of clean, rounded rocks and cobbles on the lake floor in the lights",
   "optional": false,
-  "img": 69,
+  "img": 67,
   "prompt": "Medium shot of a patch of clean, rounded rocks and cobbles from fist size to football size lying close together on the lake floor, dark gaps between them, fine silt around the patch. Shot as a real underwater photograph taken by a small remotely operated vehicle about 1,300 feet down in a cold freshwater lake. The only light is the cold white light of the vehicle's own LED lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water like slow snow. Muted grey and brown colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1344,7 +1342,7 @@
   "cue": "the robot goes deeper a large",
   "desc": "A large waterlogged tree trunk lying on the silt, half sunk in",
   "optional": false,
-  "img": 70,
+  "img": 68,
   "prompt": "Wide shot of a large, bare, waterlogged tree trunk about fifteen feet long lying on the silt of a deep lake floor, half sunk into it, pale and smooth with no bark. Shot as a real underwater photograph taken by a small remotely operated vehicle about 1,300 feet down in a cold freshwater lake. The only light is the cold white light of the vehicle's own LED lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water like slow snow. Muted grey and brown colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1372,7 +1370,7 @@
   "cue": "the robot moves in",
   "desc": "Closer: the rounded end of a small metal object sticking out of the silt, still impossible to identify",
   "optional": false,
-  "img": 71,
+  "img": 69,
   "prompt": "Close shot at the edge of a pool of light on the floor of a very deep lake: the rounded end of a small metal object sticks out of fine grey-brown silt beside a rounded boulder and shines in the lamps, most of it still buried so that it is impossible to tell what it is, a fringe of tiny pale pink hydra, each one a thin stalk a few millimetres tall topped with a ring of hair-fine tentacles, on the boulder behind it. Shot as a real underwater photograph taken by a small remotely operated vehicle about 1,300 feet down in a cold freshwater lake. The only light is the cold white light of the vehicle's own LED lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water like slow snow. Muted grey and brown colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1382,7 +1380,7 @@
   "cue": "it's a beer can",
   "desc": "THE CAN: a plain crushed aluminium can half-buried in silt against a boulder fringed with tiny pink hydra",
   "optional": false,
-  "img": 72,
+  "img": 70,
   "prompt": "Close shot on the lake floor of a plain aluminium drink can, dull silver and pale blue with no label and no markings, slightly crushed, lying on its side half-buried in fine silt and tucked against a rounded boulder whose edge carries a fringe of tiny pale pink hydra, each one a thin stalk a few millimetres tall topped with a ring of hair-fine tentacles. Lit from the front by white lamps, shallow depth of field. Shot as a real underwater photograph taken by a small remotely operated vehicle about 1,300 feet down in a cold freshwater lake. The only light is the cold white light of the vehicle's own LED lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water like slow snow. Muted grey and brown colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1392,7 +1390,7 @@
   "cue": "at the deepest part of the",
   "desc": "The can from the other side, the robot's lights reflected in it",
   "optional": false,
-  "img": 73,
+  "img": 71,
   "prompt": "Very close shot on the lake floor of a plain aluminium drink can, dull silver and pale blue with no label and no markings, slightly crushed, half-buried in silt against a rounded boulder, seen from the other side, two bright points of light from the robot's lamps reflected in its curved metal. Shot as a real underwater photograph taken by a small remotely operated vehicle about 1,300 feet down in a cold freshwater lake. The only light is the cold white light of the vehicle's own LED lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water like slow snow. Muted grey and brown colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1411,7 +1409,7 @@
   "cue": "after an hour and fifteen minutes",
   "desc": "The robot at the end of its cable, the thin line pulled tight above it, the floor below",
   "optional": false,
-  "img": 74,
+  "img": 72,
   "prompt": "Wide shot of a compact underwater robot about the size of a large suitcase, a boxy dark grey frame with eight small thrusters, a clear dome camera at the front and bright LED lamps, trailing one thin cable, hovering a few feet above the floor of a deep lake, its thin cable stretched tight in a straight line up and away into the dark, the floor lit beneath it. Shot as a real underwater photograph taken by a small remotely operated vehicle about 1,300 feet down in a cold freshwater lake. The only light is the cold white light of the vehicle's own LED lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water like slow snow. Muted grey and brown colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1457,7 +1455,7 @@
   "cue": "but it did change one thing",
   "desc": "The scientist seen from behind in the boat's cabin, watching the lake floor on a screen",
   "optional": false,
-  "img": 75,
+  "img": 73,
   "prompt": "Medium shot from behind of one person in a dark knit hat and an orange waterproof jacket in the cabin of a research boat, leaning toward a screen that shows a pale silty lake floor with small rocks. Shot as a modern colour documentary photograph aboard a fisheries research boat on Lake Superior on a grey, cool day: natural light, true-to-life colour. The crew wear orange waterproof overalls, gloves and life vests and are seen from behind, with faces hidden. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1467,7 +1465,7 @@
   "cue": "yet the bottom was busy with",
   "desc": "Several sculpins resting on the silt in the lights, one swimming off",
   "optional": false,
-  "img": 76,
+  "img": 74,
   "prompt": "Medium shot of five examples of a deepwater sculpin, a small slender bottom fish about four inches long with a broad flat head, eyes on top of its head, very large fan-shaped side fins and a tapering body, mottled pale brown and grey, resting close together on fine silt in a pool of light, one of them lifting off and swimming away. Shot as a real underwater close-up photograph in a very deep, cold freshwater lake: one narrow beam of white light against black water, sharp detail, natural colours, tiny particles drifting. The animal is scientifically accurate. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1486,7 +1484,7 @@
   "cue": "the team stayed for two more",
   "desc": "Two boats heading out from Munising on a clear, calm morning",
   "optional": false,
-  "img": 77,
+  "img": 75,
   "prompt": "Wide shot on a clear, calm early morning of a small aluminium work boat and a larger grey research boat heading out side by side from a harbour onto glassy Lake Superior, sandstone cliffs behind them. Shot as a modern colour documentary photograph on Lake Superior near Munising, Michigan, in early June: cool natural light, true-to-life colour, sharp detail. People wear outdoor jackets and life vests and are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1496,7 +1494,7 @@
   "cue": "on a steep slope at the",
   "desc": "A steep underwater slope of huge boulders in the robot's lights",
   "optional": false,
-  "img": 78,
+  "img": 76,
   "prompt": "Wide shot looking up a steep underwater slope covered with huge angular boulders the size of cars and small houses, piled on one another, lit from below, black water above. Shot as a real underwater photograph taken by a small remotely operated vehicle about 1,300 feet down in a cold freshwater lake. The only light is the cold white light of the vehicle's own LED lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water like slow snow. Muted grey and brown colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1506,7 +1504,7 @@
   "cue": "and burbot that had lived their",
   "desc": "A burbot tucked under a boulder, turning away from the light",
   "optional": false,
-  "img": 79,
+  "img": 77,
   "prompt": "Medium close shot of a burbot, a long eel-like freshwater fish about two feet long with a broad flat head, one small whisker under its chin, mottled olive-brown and yellowish skin, and long low fins running along its back and belly to a rounded tail, pressed into the dark gap under a large boulder and turning its head away from the light. Shot as a real underwater close-up photograph in a very deep, cold freshwater lake: one narrow beam of white light against black water, sharp detail, natural colours, tiny particles drifting. The animal is scientifically accurate. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1525,17 +1523,17 @@
   "cue": "the scientists on that boat said",
   "desc": "The lake floor as a moonscape: a bare grey plain with scattered rocks under hard light, black above",
   "optional": false,
-  "img": 80,
+  "img": 78,
   "prompt": "Wide, low shot across a bare, flat plain of pale grey silt with small rocks scattered on it and sharp shadows from one hard light at the side, absolute blackness above the horizon line. It looks like the surface of the Moon. Shot as a real underwater photograph taken by a small remotely operated vehicle about 1,300 feet down in a cold freshwater lake. The only light is the cold white light of the vehicle's own LED lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water like slow snow. Muted grey and brown colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
   "sec": 10,
-  "kind": "R",
+  "kind": "V0",
   "style": "M",
   "cue": "more like the surface of the",
-  "desc": "The Moon's surface again",
+  "desc": "REAL PHOTOGRAPH (NASA): the bootprint again",
   "optional": false,
-  "img": 4
+  "img": 1
  },
  {
   "sec": 11,
@@ -1544,7 +1542,7 @@
   "cue": "so here is what we know",
   "desc": "Lake Superior at dusk, wide and calm, the last light on the water",
   "optional": false,
-  "img": 81,
+  "img": 79,
   "prompt": "Wide shot from the shore of Lake Superior at dusk, calm water reaching to the horizon, the last orange and pink light fading on the surface, a dark line of forest on one side. Shot as a modern colour documentary photograph on Lake Superior near Munising, Michigan, in early June: cool natural light, true-to-life colour, sharp detail. People wear outdoor jackets and life vests and are seen from behind or small in the frame. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -1563,7 +1561,7 @@
   "cue": "two in the nineteen eighties in",
   "desc": "The submarine again",
   "optional": false,
-  "img": 16
+  "img": 14
  },
  {
   "sec": 11,
@@ -1572,7 +1570,7 @@
   "cue": "and one in twenty twenty six",
   "desc": "The robot again",
   "optional": false,
-  "img": 57
+  "img": 55
  },
  {
   "sec": 11,
@@ -1581,7 +1579,7 @@
   "cue": "it is not empty there are",
   "desc": "The sculpins again",
   "optional": false,
-  "img": 65
+  "img": 63
  },
  {
   "sec": 11,
@@ -1590,7 +1588,7 @@
   "cue": "there is a beer can",
   "desc": "The can again",
   "optional": false,
-  "img": 72
+  "img": 70
  },
  {
   "sec": 11,
@@ -1599,7 +1597,7 @@
   "cue": "and somewhere in a trench twenty",
   "desc": "The cylinder far off on the lake floor, half covered in silt, a faint light just reaching it",
   "optional": false,
-  "img": 82,
+  "img": 80,
   "prompt": "Wide shot of the floor of a very deep lake, a flat plain of fine grey-brown silt and sand with a few small rounded boulders scattered across it, with a slender polished metal cylinder about two feet long and four inches wide, with rounded caps on both ends, lying far off, half covered in silt, a faint beam of light only just reaching it across the dark. Shot as a real underwater photograph taken by a small remotely operated vehicle about 1,300 feet down in a cold freshwater lake. The only light is the cold white light of the vehicle's own LED lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water like slow snow. Muted grey and brown colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked surfaces, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {

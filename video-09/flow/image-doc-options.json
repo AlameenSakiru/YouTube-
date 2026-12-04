@@ -1,7 +1,18 @@
 {
   "video": 9,
   "title": "People Reached the Moon Before the Very Bottom of Lake Superior",
-  "styleNames": {"D": "the bottom of Lake Superior, lit by the robot (2026)", "B": "Lake Superior and Munising today", "E": "1985 on film: the submarine and its ship", "U": "under water in 1985, lit by the submarine", "T": "the time capsule, 1980s", "A": "the animals of the deep, close up", "N": "fisheries scientists on the lake", "M": "the Moon, 1969", "R": "the rift, 1.1 billion years ago", "I": "the ice age", "O": "the 1930s"},
+  "styleNames": {
+    "D": "the bottom of Lake Superior, lit by the robot (2026)",
+    "B": "Lake Superior and Munising today",
+    "E": "1985 on film: the submarine and its ship",
+    "U": "under water in 1985, lit by the submarine",
+    "T": "the time capsule, 1980s",
+    "A": "the animals of the deep, close up",
+    "N": "fisheries scientists on the lake",
+    "R": "the rift, 1.1 billion years ago",
+    "I": "the ice age",
+    "O": "the 1930s"
+  },
   "checks": [
     "Any readable text, letters, numbers, logos or names, on boats, the robot, the submarine, the can, the cylinder or screens.",
     "Sea life on the lake floor: coral, seaweed, kelp, starfish, crabs or colourful fish. The bottom of Lake Superior is bare silt, sand and rocks in the dark.",

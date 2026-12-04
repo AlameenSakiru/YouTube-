@@ -1,9 +1,9 @@
 # kind | style | cue (first words of the line it starts on) | description
-# kind: F = Flow image, G = graphic I make, R:<cue> = reuse the Flow image that starts at <cue>, V8:<n> = reuse image n from video 8
+# kind: F = Flow image, G = graphic I make, R:<cue> = reuse the Flow image that starts at <cue>, V8:<n> = reuse image n from video 8, V0:<n> = a real archive photograph (video-00/images, see its README)
 # style: D = the bottom of Lake Superior in 2026, lit by the robot's lights, B = Lake Superior and Munising today (the 2026 expedition),
 #        E = 1985 to 1987 on 35mm colour film (the submarine and its ship), U = under water in 1985, lit by the submarine's floodlights,
 #        T = the time capsule, 1980s, A = the animals of the deep, close up, N = fisheries scientists at work on the lake today,
-#        M = the Moon, R = the rift, 1.1 billion years ago, I = the ice age, O = the 1930s (the flight simulator)
+#        M = the Moon (real NASA photographs, not Flow), R = the rift, 1.1 billion years ago, I = the ice age, O = the 1930s (the flight simulator)
 # No picture is a frame from the real dives. The 2026 expedition's footage belongs to Inspired Planet and Great Lakes Now and is not
 # used; every picture is our own illustration, and the video and description say so.
 == 1
@@ -12,7 +12,7 @@ F|D|a robot's lights catch something|THE GLINT: a gleam of metal in the silt bes
 G|-|this is the deepest part of|Map: Lake Superior, the deepest part marked: THE VERY BOTTOM OF THE GREAT LAKES
 F|B|and when that robot arrived in|June 2026: a small underwater robot being lowered from a boat into foggy Lake Superior
 G|-|nobody had laid eyes on this|Timeline: 1985 to 2026, FORTY YEARS
-F|M|people walked on the moon before|An astronaut's bootprints in grey Moon dust, the Earth small in a black sky
+V0:1|M|people walked on the moon before|REAL PHOTOGRAPH (NASA, Apollo 11, 1969): an astronaut's bootprint in the Moon's dust
 G|-|twelve of them|Card: 12 PEOPLE WALKED ON THE MOON, 1969 TO 1972 · NOBODY HAD SEEN THIS PLACE
 R:since about twenty fifteen more and|N|and the big trout that live|The three trout on the measuring board, the thin one in the middle
 F|D|there's supposed to be something else|A slender metal cylinder lying on the dark lake floor at the edge of a light beam (illustration: nobody has seen it since the 1980s)
@@ -29,7 +29,7 @@ G|-|at the bottom of that trench|Depth: ABOUT 1,330 FT
 G|-|you could stand the eiffel tower|The Eiffel Tower standing in the trench, 250 ft of water over its tip
 F|B|now think about this the moon|The full Moon rising over calm Lake Superior at night, seen from a rocky shore
 G|-|the moon is about two hundred|Comparison: THE MOON 240,000 MILES · THIS PLACE A QUARTER OF A MILE
-F|M|we reached the moon in nineteen|1969: an astronaut on the Moon beside the lunar lander
+V0:2|M|we reached the moon in nineteen|REAL PHOTOGRAPH (NASA, Apollo 11, 1969): the lunar module on the Moon, bootprints in front of it
 G|-|we reached this in nineteen eighty|Timeline: 1969 THE MOON · 1985 THE BOTTOM OF LAKE SUPERIOR · 16 YEARS
 G|-|here's why down there the water|Pressure gauge: 40 TIMES THE SURFACE
 G|-|it's thirty nine degrees summer and|Thermometer: 39°F, SUMMER AND WINTER
@@ -177,7 +177,7 @@ F|D|on a steep slope at the|A steep underwater slope of huge boulders in the rob
 F|A|and burbot that had lived their|A burbot tucked under a boulder, turning away from the light
 G|-|as of early december twenty twenty|Card: AS OF EARLY DECEMBER 2026 · NO REPORT THAT THE CAPSULE HAS BEEN FOUND
 F|D|the scientists on that boat said|The lake floor as a moonscape: a bare grey plain with scattered rocks under hard light, black above
-R:people walked on the moon before|M|more like the surface of the|The Moon's surface again
+V0:1|M|more like the surface of the|REAL PHOTOGRAPH (NASA): the bootprint again
 == 11
 F|B|so here is what we know|Lake Superior at dusk, wide and calm, the last light on the water
 G|-|three expeditions have looked at it|List: 1985 · 1986 TO 1987 · 2026

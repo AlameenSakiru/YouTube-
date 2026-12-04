@@ -94,6 +94,7 @@ Not used: the capsule's placement year as a number; "Superior Maximus" as a name
 ## Care
 
 - **Great Lakes Now's and Inspired Planet's footage is copyrighted and is not used.** The narration credits them by name and sends viewers to their channel. Everything on screen is our own illustration, map or diagram, labelled.
+- **The Moon pictures are real NASA photographs** from Apollo 11 (AS11-40-5878, the bootprint, and AS11-40-5915, the lunar module), chosen because they show no person and no NASA logo. They carry an on-screen credit, PHOTOGRAPH: NASA, and a credit in the description; they are not used in the thumbnail. Sources and NASA's rules are in [video-00/README.md](../video-00/README.md).
 - **Living people** (Klump, Sitar, Drebert, Melnick): only what they are reported to have said or done. Quotes are word for word from the sources above.
 - **No invented finds.** Before recording, search once more for news of the capsule or of a kiyi being filmed; if either has happened, sections 10 and 11 change.
 - **Pronunciations** of Sitar, Drebert, siscowet and kiyi are best guesses; check against the Great Lakes Now video.
