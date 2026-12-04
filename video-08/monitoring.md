@@ -27,3 +27,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-04 10:36 | No change | 915 public views after about 14.5 hours (34 an hour; US early morning) | |
 | 2026-12-04 12:37 | No change | Public counter unchanged at 915 for two hours (about 16.5 hours after publishing) while the others moved slowly: most likely the counter lagging, as on video 7 at the same age. The whole channel is at its daily low (US early morning) | Counter lag? |
 | 2026-12-04 14:36 | No change | 980 public views after about 18.5 hours (33 an hour); the counter is moving again after the two-hour freeze | |
+| 2026-12-04 16:36 | No change | Passed 1,000 public views (1,041) after about 20.5 hours; 30 an hour. Channel subscribers passed 4,000 (4,010) | Milestone |
