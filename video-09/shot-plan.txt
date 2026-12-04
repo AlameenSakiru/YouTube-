@@ -1,0 +1,191 @@
+# kind | style | cue (first words of the line it starts on) | description
+# kind: F = Flow image, G = graphic I make, R:<cue> = reuse the Flow image that starts at <cue>, V8:<n> = reuse image n from video 8
+# style: D = the bottom of Lake Superior in 2026, lit by the robot's lights, B = Lake Superior and Munising today (the 2026 expedition),
+#        E = 1985 to 1987 on 35mm colour film (the submarine and its ship), U = under water in 1985, lit by the submarine's floodlights,
+#        T = the time capsule, 1980s, A = the animals of the deep, close up, N = fisheries scientists at work on the lake today,
+#        M = the Moon, R = the rift, 1.1 billion years ago, I = the ice age, O = the 1930s (the flight simulator)
+# No picture is a frame from the real dives. The 2026 expedition's footage belongs to Inspired Planet and Great Lakes Now and is not
+# used; every picture is our own illustration, and the video and description say so.
+== 1
+F|D|thirteen hundred feet under lake superior|THE SIGNATURE IMAGE: two light beams from a small robot sweeping over a dark, silty lake floor, particles drifting like snow
+F|D|a robot's lights catch something|A glint of metal in the silt beside a boulder, half seen at the edge of the light
+F|D|it's a beer can|THE CAN: a plain crushed aluminium can half-buried in silt against a boulder fringed with tiny pink hydra
+G|-|this is the deepest part of|Map: Lake Superior, the deepest part marked: THE VERY BOTTOM OF THE GREAT LAKES
+F|B|and when that robot arrived in|June 2026: a small underwater robot being lowered from a boat into foggy Lake Superior
+G|-|nobody had laid eyes on this|Timeline: 1985 to 2026, FORTY YEARS
+F|M|people walked on the moon before|An astronaut's bootprints in grey Moon dust, the Earth small in a black sky
+G|-|twelve of them|Card: 12 PEOPLE WALKED ON THE MOON, 1969 TO 1972 · NOBODY HAD SEEN THIS PLACE
+F|D|and somewhere near that can there|A slender metal cylinder lying on the dark lake floor at the edge of a light beam (illustration: nobody has seen it since the 1980s)
+F|T|a time capsule with a letter|1980s: a typed letter being rolled up beside an open metal cylinder on a desk
+G|-|it was left here in the|Card: LEFT IN THE 1980S · NEVER FOUND
+F|D|so what is really down here|The lake floor fading into total blackness beyond the reach of the lights
+== 2
+F|B|lake superior is the largest freshwater|Aerial: Lake Superior to the horizon, a rocky forested shore at the bottom of the frame
+G|-|it's about the size of south|Map: Lake Superior's outline beside South Carolina's, the same size
+G|-|and it holds enough water to|Map: North and South America under one foot of water
+G|-|on average it's less than five|Side view of the lake: AVERAGE DEPTH 483 FT
+G|-|but about thirty five miles off|Map: Munising, Michigan, and a line 35 miles out to the deepest part
+G|-|the floor drops away into a|Side view: the floor drops into a long trench
+G|-|at the bottom of that trench|Depth: ABOUT 1,330 FT
+G|-|you could stand the eiffel tower|The Eiffel Tower standing in the trench, 250 ft of water over its tip
+G|-|the lake floor here lies more|Sea level line: THE FLOOR IS 733 FT BELOW SEA LEVEL
+F|B|now think about this the moon|The full Moon rising over calm Lake Superior at night, seen from a rocky shore
+G|-|the moon is about two hundred|Comparison: THE MOON 240,000 MILES · THIS PLACE A QUARTER OF A MILE
+F|M|we reached the moon in nineteen|1969: an astronaut on the Moon beside the lunar lander
+G|-|we reached this in nineteen eighty|Timeline: 1969 THE MOON · 1985 THE BOTTOM OF LAKE SUPERIOR · 16 YEARS
+G|-|here's why down there the water|Pressure gauge: 40 TIMES THE SURFACE
+G|-|it's thirty nine degrees summer and|Thermometer: 39°F, SUMMER AND WINTER
+F|D|and below about three hundred feet|Looking up from deep water: the last dim blue-green glow of daylight far above, blackness below
+F|E|in nineteen eighty five one newspaper|1985: a scuba diver in 1980s gear descending through green lake water
+G|-|most divers had gone no deeper|Depth bar: DIVERS 300 FT · THE BOTTOM 1,330 FT
+G|-|you may have seen videos saying|Card: "DIVERS REACHED THE BOTTOM" struck through: NO DIVER EVER HAS
+F|E|to get here you need a|1985, dusk: a small research submarine hanging from a ship's crane over the water, in silhouette
+== 3
+F|E|in the summer of nineteen eighty|1985: a research ship on Lake Superior on a summer day, seen from a distance
+F|E|america's undersea research program had only|1980s: the same ship at sea on the open ocean, the small submarine on its stern deck
+G|-|that july for the first time|Map: JULY 1985 · THE FIRST UNDERSEA RESEARCH DIVES IN THE GREAT LAKES
+F|E|the submarine was the johnson sea|THE SUBMARINE: on the ship's deck, a big clear sphere at its front, a frame of tanks and thrusters behind
+G|-|it was twenty two feet long|Diagram: the submarine, 22 FT LONG, 4 PEOPLE
+F|E|the pilot and one passenger sat|Two people seated inside the clear sphere, seen from behind, instrument panels around them
+G|-|inside a clear bubble five feet|Diagram: the clear sphere, 5 FT ACROSS
+F|O|it was designed by edwin link|A 1930s Link Trainer flight simulator: a small blue cockpit box with stubby wings on a pedestal, in a hangar
+G|-|and the very next year one|Card: 1986 · ONE OF THE TWO SEA LINK SUBMARINES FOUND THE PART OF CHALLENGER'S ROCKET THAT FAILED
+G|-|but fresh water is lighter than|Diagram: the same submarine floats higher in sea water than in fresh water
+F|E|so before it could dive in|The submarine on deck with blocks of grey foam strapped to its frame, crew working around it, seen from behind
+F|E|for a month scientists rode it|The submarine being lowered by the ship's stern crane into Lake Superior
+F|U|they went to look at lost|Under water: an old fishing net draped over the lake floor in the submarine's floodlights
+F|U|and at strange grooves in the|Under water: long parallel grooves in the mud, like giant tire tracks, running off into the dark
+G|-|as much as three feet deep|Diagram: a groove in the mud, 3 FT DEEP, with a person for scale
+F|E|and on the thirtieth of july|30 July 1985: a scientist in 1980s clothes climbing down into the submarine's hatch, seen from behind
+G|-|it was the turn of a|Name card: VAL KLUMP · LAKE SCIENTIST · UNIVERSITY OF WISCONSIN-MILWAUKEE · 30 JULY 1985
+F|U|he studied the mud on the|Under water: the submarine's robot arm pushing a clear sampling tube into soft lake mud
+G|-|and he was headed for the|Map: the dive site, THE DEEPEST FLOOR OF THE GREAT LAKES
+F|E|the submarine sank through the dark|Seen from above: the submarine sinking into dark green-black water, its lights shrinking
+F|U|then its lights found the bottom|THE 1985 ARRIVAL: floodlights reaching a flat sandy floor, seen past the curve of the clear sphere
+F|U|there were no monsters and no|A plain of sand dotted with small boulders in the floodlights, blackness beyond
+F|A|and tiny shrimp darting out of|Tiny see-through shrimp darting through a light beam just above the sand
+G|-|val klump had become the first|Card: THE FIRST PERSON TO REACH THE DEEPEST POINT OF THE GREAT LAKES
+G|-|sixteen years after the first footsteps|Timeline: 1969 to 1985
+== 4
+F|E|within two years the submarine was|The submarine back on the ship's deck on a grey morning, crew getting it ready
+F|T|this time it came to leave|Close: gloved hands holding a slender metal cylinder
+G|-|michigan was turning one hundred and|Card: MICHIGAN · 150 YEARS A STATE · 1837 TO 1987
+F|T|to mark it a slender cylinder|1980s: people seen from behind signing the cylinder with marker pens on a table
+G|-|that was the club that put|Map of Michigan: the 45th parallel drawn across it, with markers along the line
+G|-|the line halfway between the north|Globe: the North Pole, the 45th parallel, the equator
+F|T|inside the cylinder was a letter|1980s desk: a typed letter and a fountain pen beside the open cylinder
+G|-|part of it reads we hope|Quote: "We hope we have turned over to you the stewardship of our environmental resources in better condition than we received them." GOVERNOR JAMES BLANCHARD
+G|-|the plan was to bring it|Timeline: 1987 to 2037 · MICHIGAN TURNS 200
+G|-|there's just one problem the deepest|Map: the deepest part is not one spot
+G|-|it's a trench nearly twenty miles|Map: the trench outlined, NEARLY 20 MILES LONG, with a scale
+R:and somewhere near that can there|T|and today nobody seems to have|The cylinder on the lake floor again, with a question mark
+F|U|the submarine left|The submarine's lights rising away into the dark, the floor left behind
+F|D|and for forty years nobody came|The empty lake floor in near-total darkness, a few pale particles drifting
+G|-|if you want more true stories|Subscribe card
+G|-|now why is this lake so|Question card: WHY IS IT SO DEEP?
+== 5
+F|R|about one point one billion years|1.1 billion years ago: a long crack opening across bare rock, fountains of lava along it, no plants anywhere
+G|-|a crack opened across the middle|Map: the rift across the middle of North America, 1,200 MILES
+F|R|and lava poured out of it|Floods of glowing lava spreading across a barren plain under a dark sky
+F|R|then it stopped the continent held|A cooled plain of black lava rock, steam rising, grey light
+G|-|but the scar stayed and lake|Map: Lake Superior sitting on top of the old rift
+V8:8|I|much later came the ice sheets|The edge of the great ice sheet (from video 8)
+V8:9|I|ground across that scar again and|Ice grinding grooves into bedrock (from video 8)
+F|I|and rivers of meltwater running underneath|Under the ice: a torrent of meltwater rushing through a blue ice tunnel over bare rock
+G|-|may have cut the deep trenches|Map of the lake floor: the deep trenches in the east (MAY HAVE BEEN CUT BY MELTWATER)
+F|B|when the ice finally melted it|Lake Superior's shore today: cold, clear water over rounded stones, a forested headland
+F|A|and it left a few animals|A small pale fish resting on the dark silt, just inside a pool of light
+G|-|the water down there hardly changes|Card: BELOW 660 FT · 39°F ALL YEAR
+G|-|and a drop of water that|A drop of water: IT STAYS 191 YEARS
+== 6
+F|D|so what lives at the very|The dark floor at the edge of the light, faint shapes just out of sight
+F|N|for forty years scientists could only|A research boat hauling a long net out of Lake Superior, crew seen from behind
+F|A|there is a shrimp like animal|MYSIS: one see-through shrimp-like animal with long feelers and black eyes, lit against black water
+G|-|it's less than an inch long|Name card: MYSIS · LESS THAN AN INCH LONG
+G|-|every night it rises toward the|Diagram: up at night, down by day
+F|A|there is the deepwater sculpin a|THE SCULPIN: a small flat-headed fish with wide fan fins resting on the silt
+G|-|which spends its whole life on|Name card: DEEPWATER SCULPIN · NO LONGER THAN YOUR HAND
+V8:10|I|both of them are leftovers from|The melting ice front (from video 8)
+F|A|there is the burbot a freshwater|THE BURBOT: a long, mottled, eel-like fish with one whisker on its chin, among boulders
+F|A|and there is the siscowet a|THE SISCOWET: a thick, fat lake trout gliding through dark water
+F|A|and there is the kiyi a|THE KIYI: a small silvery fish with a large eye, in dark open water (illustration)
+G|-|it once lived in four of|Map: four lakes fade out, only Lake Superior stays lit
+G|-|and nobody had ever seen one|Card: NEVER SEEN ALIVE IN ITS OWN HOME
+== 7
+F|N|one man knows these depths better|A fisheries scientist on the deck of a research boat, seen from behind, looking out over grey Lake Superior
+G|-|shawn sitar is a fisheries biologist|Name card: SHAWN SITAR · FISHERIES BIOLOGIST · STATE OF MICHIGAN
+F|N|he has studied the deepest part|A long net coming over the boat's rail with lake trout in it
+F|N|and in all that time he|Looking straight down from the rail into dark, deep water
+F|N|lately his nets have been bringing|Gloved hands sorting fish in a grey plastic tray on deck
+F|N|since about twenty fifteen more and|Three lake trout on a measuring board, the middle one thin with a big head and a hollow belly
+G|-|by michigan's figures with only about|Diagram: a healthy fat trout and a thin one · ABOUT A THIRD OF THE FAT
+G|-|scientists started calling them zombie fish|Card: "ZOMBIE FISH"
+G|-|in twenty fifteen about three in|Chart: 2015 · 3 IN EVERY 100
+G|-|by twenty twenty four it was|Chart: 2024 · 20 IN EVERY 100
+G|-|and at the deepest part of|Chart: 2025, THE DEEPEST PART · MORE THAN HALF
+G|-|is it a famine a disease|Three questions: A FAMINE? A DISEASE? SOMETHING IN THE WATER?
+F|D|nobody knew somebody had to go|Looking down through dark water from just under the surface, the light dying below
+== 8
+F|B|in june of twenty twenty six|Munising, Michigan, at dawn: a small harbour, boats, sandstone cliffs along the shore
+F|B|yvonne drebert and zach melnick are|Two filmmakers seen from behind at a bank of screens in a small boat's cabin, the robot on deck outside
+G|-|working with great lakes now from|Credit: THE 2026 EXPEDITION · INSPIRED PLANET WITH GREAT LAKES NOW (DETROIT PBS)
+F|B|they brought it to munising shawn|The robot on a dock beside a big coil of thin cable, a research boat tied up behind
+F|B|the robot is named kiyi after|THE ROBOT: a compact boxy underwater robot with a dome camera and lights, on the boat's deck
+G|-|it has eight thrusters and it's|Diagram: the robot, 8 THRUSTERS
+G|-|a fiber optic cable seven hundred|Diagram: the cable, 750 METERS (ABOUT 2,400 FT), and the 1,330 ft of water
+F|B|everything it saw would go out|A screen in the boat's cabin showing dark water and drifting particles, crew seen from behind
+G|-|on the sixth of june they|Map: 6 JUNE · the track from Munising, 35 miles out
+F|B|thirty five miles from shore the|A small aluminium work boat far out on the lake in rising wind and whitecaps
+G|-|and they had to call it|Card: 6 JUNE · WIND 20 KNOTS · CALLED OFF
+F|B|on the seventh of june in|7 June: a research boat pushing through thick fog on flat grey water
+F|B|and the robot went over the|THE LAUNCH: the robot lowered over the side into calm, foggy water, its cable paying out
+G|-|nobody on the boat knew if|Pressure gauge climbing to 40 TIMES · WOULD IT SURVIVE?
+G|-|the real dive is on the|Credit: WATCH THE REAL DIVE ON THE GREAT LAKES NOW CHANNEL · THESE PICTURES ARE OUR ILLUSTRATIONS
+== 9
+F|D|at three hundred and thirty feet|The robot sinking through deep blue-green water, the last daylight a faint glow above it
+G|-|the robot's lights come on|Dive log: 330 FT · THE LAST SUNLIGHT · LIGHTS ON
+F|D|at nine hundred and twenty feet|The robot small in black water, two beams of light, its thin cable rising out of frame
+G|-|it passes the deepest point of|Dive log: 920 FT · DEEPER THAN ANY PART OF LAKE MICHIGAN
+G|-|at about eleven hundred and fifty|Dive log: 1,150 FT · THE BOTTOM
+F|D|a plain of sand and silt|The floor arriving in the lights: a plain of sand and silt with rocks scattered across it
+R:then its lights found the bottom|U|just what val klump saw in|The 1985 view again
+F|A|and it's alive deepwater sculpins shoot|Sculpins shooting away across the floor, each leaving a little trail in the silt
+G|-|zach melnick flying the robot tells|Quote: "Sorry, dudes. I know this is not ideal." ZACH MELNICK, FLYING THE ROBOT
+F|A|tiny mysis drift past|A loose cloud of tiny see-through shrimp drifting through the light beams
+F|A|then comes a rock with a|A rock on the silt with a fringe of something pink along its top edge
+F|A|they're hydra tiny animals like sea|Very close: tiny pink hydra, thin stalks with fine tentacles, on dark rock
+F|D|for shawn sitar the rock itself|A patch of clean, rounded rocks and cobbles on the lake floor in the lights
+G|-|it's the kind of rock that|Diagram: trout eggs in the gaps between rocks · A PLACE TO LAY EGGS, AT THE VERY BOTTOM
+F|D|the robot goes deeper a large|A large waterlogged tree trunk lying on the silt, half sunk in
+G|-|and then forty five minutes in|Dive log: 45 MINUTES · NEARLY 1,300 FT
+R:a robot's lights catch something|D|there's a glint of metal half|The glint beside the boulder again
+F|D|a beer can|The can, closer and from the other side, the robot's lights reflected in it
+G|-|if that's not what you expected|Like card
+== 10
+F|D|after an hour and fifteen minutes|The robot at the end of its cable, the thin line pulled tight above it, the floor below
+G|-|the dive was over|Dive log: 1 HOUR 15 MINUTES · THE END OF THE CABLE
+G|-|it had not found the time|Checklist: THE TIME CAPSULE, not found
+G|-|it had not seen a single|Checklist: A KIYI, not seen
+G|-|and it had not seen one|Checklist: THE FAT TROUT, not seen
+F|N|but it did change one thing|The scientist seen from behind in the boat's cabin, watching the lake floor on a screen
+F|A|yet the bottom was busy with|Several sculpins resting on the silt in the lights, one swimming off
+G|-|in his words the food web|Quote: "The food web is in pretty healthy condition, so it makes me wonder." SHAWN SITAR
+F|B|the team stayed for two more|Two boats heading out from Munising on a clear, calm morning
+F|D|on a steep slope at the|A steep underwater slope of huge boulders in the robot's lights
+F|A|and burbot that had lived their|A burbot tucked under a boulder, turning away from the light
+G|-|as of early december twenty twenty|Card: AS OF EARLY DECEMBER 2026 · NO REPORT THAT THE CAPSULE HAS BEEN FOUND
+F|D|the scientists on that boat said|The lake floor as a moonscape: a bare grey plain with scattered rocks under hard light, black above
+R:people walked on the moon before|M|more like the surface of the|The Moon's surface again
+== 11
+F|B|so here is what we know|Lake Superior at dusk, wide and calm, the last light on the water
+G|-|three expeditions have looked at it|List: 1985 · 1986 TO 1987 · 2026
+R:the submarine was the johnson sea|E|two in the nineteen eighties in|The submarine again
+R:the robot is named kiyi after|B|and one in twenty twenty six|The robot again
+R:and it's alive deepwater sculpins shoot|A|it is not empty there are|The sculpins again
+R:a beer can|D|there is a beer can|The can again
+F|D|and somewhere in a trench twenty|The cylinder far off on the lake floor, half covered in silt, a faint light just reaching it
+G|-|there is a letter from a|Quote again, short: "…in better condition than we received them."
+G|-|it's due back in twenty thirty|Countdown: 2026 to 2037 · ELEVEN YEARS TO FIND IT
+G|-|shawn sitar put it this way|Quote: "The more I look at Lake Superior, I find more questions than answers." SHAWN SITAR
+G|-|what would you put in a|Comment card: WHAT WOULD YOU PUT IN A TIME CAPSULE AT THE BOTTOM OF LAKE SUPERIOR?
+G|-|and there's a mountain hidden under|End card
