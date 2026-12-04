@@ -48,3 +48,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-02 20:37 | No change | Passed 90,000 public views (90,651); about 500 an hour, its best rate in a day | Climbing again |
 | 2026-12-03 22:36 | No change | 99,318 public views; 390 an hour, up from 117 two hours earlier (US afternoon). Close to 100,000 | Climbing again |
 | 2026-12-04 02:37 | No change | Passed 100,000 public views (100,084); 235 an hour | Milestone |
+| 2026-12-04 08:37 | No change | 102,596 public views; 515 an hour, up from 176, alongside video 4 | Climbing again |

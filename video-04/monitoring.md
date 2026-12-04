@@ -41,3 +41,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-03 20:36 | No change | 290,969 public views; 387 an hour, up sharply from 140 two hours earlier (US afternoon; video 8 also went live about 20:08 and its end screen points here) | Rising |
 | 2026-12-04 02:37 | No change | 292,680 public views; 367 an hour, up from 165 (US evening) | Rising |
 | 2026-12-04 06:36 | No change | 295,157 public views; 770 an hour, up from 469 (US night) | Rising |
+| 2026-12-04 08:37 | No change | 297,230 public views; 1,035 an hour, up from 770 and 469 at the two checks before: a third rise in a row, during the US night | Surging |
