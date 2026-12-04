@@ -17,7 +17,8 @@ ALLOWED_HOSTS = {
     'www.weather.gov', 'www.glerl.noaa.gov', 'oceanservice.noaa.gov', 'mrcc.purdue.edu',
     'www.seagrant.sunysb.edu', 'ijc.org',
     # news
-    'toledoblade.com',
+    'toledoblade.com', 'www.greatlakesnow.org', 'www.wpr.org', 'canadiangeographic.ca', 'www.mininggazette.com',
+    'www.csmonitor.com', 'www.pbs.org', 'wgrd.com',
 }
 UA = 'GreatLakesFilesResearch/1.0 (documentary fact-checking)'
 
