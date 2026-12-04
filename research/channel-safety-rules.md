@@ -63,9 +63,32 @@ The user asked to keep a note of repeated patterns. The two-in-a-row rule (rule 
 | 4 | "We Drained" (another channel's format, retired) | We Drained the Water Under the Mackinac Bridge. Here's What Was Hidden. | "We Drained X. Here's What Was Hidden." |
 | 5 | "We Drained" (retired) | We Drained the Edmund Fitzgerald's Graveyard. Here's What Was Hidden. | Same as video 4 |
 | 6 | Investigation (single-ship mystery) | A Ship Vanished in Lake Superior in 1913. It Was Found 100 Years Later. | Two sentences: "A ship [event] in [place]. [Twist]." |
-| 7 (planned) | Investigation (single-ship, with a verdict) | A Freighter Sank Near the Mackinac Bridge. Her Captain Took the Blame. | **Same as video 6** (second in a row) |
+| 7 | Investigation (single-ship, with a verdict) | A Freighter Sank Near the Mackinac Bridge. Her Captain Took the Blame. | **Same as video 6** (second in a row) |
+| 8 | Journey down (geology and a mine today, user's own voice) | The Great Lakes Are Hiding an Ancient Sea of Salt, and Water Has Broken Into It | "The [place] Are Hiding [X], and [twist]" |
 
 **Same-pattern warning for video 8:** videos 6 and 7 share both the format (investigation) and the title shape (two sentences: a ship, a place, then a twist). Video 8 must use a **different format** (for example a history explainer or a "how it works" story; the WWII carriers on Lake Michigan suit this) **and a different title shape** (not "A [ship] [verb] … . [Twist]."). Video 9 can return to an investigation.
+
+## Channel review lessons (added 4 December 2026)
+
+From a creator's video on how channels are reviewed for "inauthentic or repetitive content" (his theory, built from a Google patent; YouTube has not confirmed it). It matches YouTube's own wording that the review is of the **channel as a whole**, not one video. What a reviewer is said to see side by side: the channel overview and description, the account and country behind it, and a machine summary such as "titles follow one pattern", "scripts share structure and phrasing", "same narration voice and the same visual template throughout".
+
+11. **Vary the thumbnail format, not just the picture.** Videos 3 to 8 all use big bold text on the left over a scene ("21 FEET", "295 FT BELOW", "100 YEARS LOST", "HIS FAULT?", "2,000 FT BELOW"). From video 9, rotate formats: a before/after split, a single object with no text, a small boxed label in a corner, a close-up face or detail, a map with one mark. Keep a log (below).
+12. **Vary the script structure,** not just the topic: different openings (cold open, a question, a quote, the ending first), different chapter counts and lengths, different endings (verdict, open question, a return to the start, a quiet close). No fixed beat sheet reused from video to video.
+13. **Never turn the biggest video into a format.** Video 4 ("We Drained") is the most viewed; "We Drained" is retired (rule 1), including viewer requests such as "drain Lake Michigan". A Lake Michigan video must use a different format and title shape.
+14. **Write a specific channel description** (About): what the channel covers, how the research is done and sourced, and that the pictures are AI illustrations. Not a one-line generic "documentaries" blurb.
+15. **Keep proof of how each video was made,** for any appeal: this repository (scripts, research notes, sources, edit plans and the code that builds each edit, with dated commits), the user's raw voice recordings, and the Flow image history. Describe the process honestly: the user chooses stories, records narration and creates the pictures; editing is done with software tools and an AI assistant.
+
+### Thumbnail format log
+
+| Video | Thumbnail format |
+|---|---|
+| 3 | Big text left ("21 FEET") over the wreck scene |
+| 4 | Big text left ("295 FT BELOW") over the drained strait |
+| 5 | (check; likely big text left) |
+| 6 | Big text left ("100 YEARS LOST") over the wreck |
+| 7 | Big text left ("HIS FAULT?") over the ships in fog |
+| 8 | Big text left ("2,000 FT BELOW") over the lake and the mine (the same wording shape as video 4) |
+| 9 | **Must be a different format** |
 
 ## Sources
 
