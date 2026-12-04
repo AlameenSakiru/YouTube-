@@ -1,6 +1,6 @@
 # Video 9: the very bottom of Lake Superior
 
-The words to record are in [video-09/voiceover-script.docx](../video-09/voiceover-script.docx) (source: [voiceover-sections.json](../video-09/voiceover-sections.json)). 11 sections, 1,991 words, about 13 to 14 minutes. Topic research and the first fact-check: [research/video-09-topic-2026-12-04.md](../research/video-09-topic-2026-12-04.md).
+The words to record are in [video-09/voiceover-script.docx](../video-09/voiceover-script.docx) (source: [voiceover-sections.json](../video-09/voiceover-sections.json)). 11 sections, 2,023 words, about 13 to 14 minutes. Topic research and the first fact-check: [research/video-09-topic-2026-12-04.md](../research/video-09-topic-2026-12-04.md).
 
 ## Title
 
@@ -13,24 +13,26 @@ The words to record are in [video-09/voiceover-script.docx](../video-09/voiceove
 Not a descent with a counter (videos 4, 5 and 8) and not a single-ship investigation (6 and 7). A story with two timelines, 1985 to 1986 and 2026, and three open questions carried to the end: where is the time capsule, why are the trout starving, and what else is down there.
 
 Built on the retention graphs of videos 4 and 7 (most viewers leave in the first 70 to 90 seconds; those who stay, stay):
-- **The payoff comes first.** The beer can is in the first 10 seconds, the Moon line at about 0:25, the missing capsule at about 0:35. No channel introduction.
-- **No ask in the first three minutes.** Subscribe at about 5:30, after the capsule reveal; like at about 11:10, right after the can is found; one comment question at the end.
-- **A new question or reveal about every minute.**
+- **Three open questions in the first 45 seconds:** what is the glint of metal, why are the trout wasting away, where is the time capsule. One surprise is paid off at once (the Moon line, at about 0:25).
+- **The glint is not explained until the dive** (about 11:15). The viewer has been told a metal time capsule is down there, so the glint could be it. It is a beer can. (Rewritten on 4 December: the first draft gave the can away in the first ten seconds, which left the dive with no surprise.)
+- **Section 2 is short** (about 75 seconds): the first draft spent 93 seconds on numbers exactly where videos 4 and 7 lost half their viewers. Two scale facts moved to section 5.
+- **No ask in the first five minutes.** Subscribe at about 5:20, after the capsule story; like at about 11:25, right after the can; one comment question at the end.
 - **The ending is under a minute** after the last reveal.
+- The script never says the team thought the glint was the capsule. They did not.
 
 | Time (about) | File | Section |
 |---|---|---|
-| 0:00 | 01 | The can: the robot's lights, the beer can, the Moon, the missing capsule, two questions |
-| 0:50 | 02 | Closer than the Moon: the lake, the trench, the Eiffel Tower, why nobody could go; "No diver ever has" |
-| 2:25 | 03 | Nineteen eighty-five: the Sea Link submarine, the foam, Val Klump reaches the bottom |
-| 4:15 | 04 | The capsule: Michigan's 150th, the governor's letter, 2037, nobody has the spot (subscribe ask) |
-| 5:35 | 05 | A crack in the continent: the rift, the ice, the water that stays 191 years |
-| 6:40 | 06 | What lives in the dark: Mysis, sculpin, burbot, siscowet, the kiyi nobody has seen alive at home |
-| 7:40 | 07 | The zombie fish: Shawn Sitar, 20 years of nets, 3% to 20% to more than half |
-| 8:40 | 08 | The robot: Drebert and Melnick, the robot Kiyi, the wind, the fog, credit to Great Lakes Now |
-| 9:50 | 09 | Thirteen hundred feet: the dive in order; sculpins, hydra, the egg-laying rock, the can (like ask) |
-| 11:20 | 10 | What it didn't find: no capsule, no kiyi, no trout; the famine idea in doubt; "more like the Moon" |
-| 12:25 | 11 | Twenty thirty-seven: what we know, eleven years to find it, the comment question, end screen to video 3 |
+| 0:00 | 01 | The glint: the robot's lights, something metal, the Moon, the wasting trout, the missing capsule, "we'll come back to that glint" |
+| 1:00 | 02 | Closer than the Moon: the trench, the Eiffel Tower, the Moon comparison, why nobody could go; "No diver ever has" |
+| 2:15 | 03 | Nineteen eighty-five: the Sea Link submarine, the foam, Val Klump reaches the bottom |
+| 4:10 | 04 | The capsule: Michigan's 150th, the governor's letter, 2037, nobody has the spot (subscribe ask) |
+| 5:30 | 05 | A crack in the continent: the rift, the ice, 733 ft below sea level, the water that stays 191 years |
+| 6:45 | 06 | What lives in the dark: Mysis, sculpin, burbot, siscowet, the kiyi nobody has seen alive at home |
+| 7:45 | 07 | The zombie fish: Shawn Sitar, 20 years of nets, 3% to 20% to more than half |
+| 8:45 | 08 | The robot: Drebert and Melnick, the robot Kiyi, the wind, the fog, credit to Great Lakes Now |
+| 9:55 | 09 | Thirteen hundred feet: the dive in order; sculpins, hydra, the egg-laying rock, the glint, the can (like ask) |
+| 11:30 | 10 | What it didn't find: no capsule, no kiyi, no trout; the famine idea in doubt; "more like the Moon" |
+| 12:35 | 11 | Twenty thirty-seven: what we know, eleven years to find it, the comment question, end screen to video 3 |
 
 ## Fact check (two sources per claim unless marked)
 

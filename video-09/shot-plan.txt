@@ -8,27 +8,25 @@
 # used; every picture is our own illustration, and the video and description say so.
 == 1
 F|D|thirteen hundred feet under lake superior|THE SIGNATURE IMAGE: two light beams from a small robot sweeping over a dark, silty lake floor, particles drifting like snow
-F|D|a robot's lights catch something|A glint of metal in the silt beside a boulder, half seen at the edge of the light
-F|D|it's a beer can|THE CAN: a plain crushed aluminium can half-buried in silt against a boulder fringed with tiny pink hydra
+F|D|a robot's lights catch something|THE GLINT: a gleam of metal in the silt beside a boulder, half seen at the edge of the light. It must NOT be clear what it is
 G|-|this is the deepest part of|Map: Lake Superior, the deepest part marked: THE VERY BOTTOM OF THE GREAT LAKES
 F|B|and when that robot arrived in|June 2026: a small underwater robot being lowered from a boat into foggy Lake Superior
 G|-|nobody had laid eyes on this|Timeline: 1985 to 2026, FORTY YEARS
 F|M|people walked on the moon before|An astronaut's bootprints in grey Moon dust, the Earth small in a black sky
 G|-|twelve of them|Card: 12 PEOPLE WALKED ON THE MOON, 1969 TO 1972 · NOBODY HAD SEEN THIS PLACE
-F|D|and somewhere near that can there|A slender metal cylinder lying on the dark lake floor at the edge of a light beam (illustration: nobody has seen it since the 1980s)
+R:since about twenty fifteen more and|N|and the big trout that live|The three trout on the measuring board, the thin one in the middle
+F|D|there's supposed to be something else|A slender metal cylinder lying on the dark lake floor at the edge of a light beam (illustration: nobody has seen it since the 1980s)
 F|T|a time capsule with a letter|1980s: a typed letter being rolled up beside an open metal cylinder on a desk
-G|-|it was left here in the|Card: LEFT IN THE 1980S · NEVER FOUND
-F|D|so what is really down here|The lake floor fading into total blackness beyond the reach of the lights
+G|-|it was left in the nineteen|Card: LEFT IN THE 1980S · NOBODY KNOWS EXACTLY WHERE
+R:a robot's lights catch something|D|so is that what the robot|The glint again, with a question mark
+F|D|we'll come back to that glint|The lake floor fading into total blackness beyond the reach of the lights
 == 2
 F|B|lake superior is the largest freshwater|Aerial: Lake Superior to the horizon, a rocky forested shore at the bottom of the frame
-G|-|it's about the size of south|Map: Lake Superior's outline beside South Carolina's, the same size
-G|-|and it holds enough water to|Map: North and South America under one foot of water
 G|-|on average it's less than five|Side view of the lake: AVERAGE DEPTH 483 FT
 G|-|but about thirty five miles off|Map: Munising, Michigan, and a line 35 miles out to the deepest part
 G|-|the floor drops away into a|Side view: the floor drops into a long trench
 G|-|at the bottom of that trench|Depth: ABOUT 1,330 FT
 G|-|you could stand the eiffel tower|The Eiffel Tower standing in the trench, 250 ft of water over its tip
-G|-|the lake floor here lies more|Sea level line: THE FLOOR IS 733 FT BELOW SEA LEVEL
 F|B|now think about this the moon|The full Moon rising over calm Lake Superior at night, seen from a rocky shore
 G|-|the moon is about two hundred|Comparison: THE MOON 240,000 MILES · THIS PLACE A QUARTER OF A MILE
 F|M|we reached the moon in nineteen|1969: an astronaut on the Moon beside the lunar lander
@@ -36,9 +34,9 @@ G|-|we reached this in nineteen eighty|Timeline: 1969 THE MOON · 1985 THE BOTTO
 G|-|here's why down there the water|Pressure gauge: 40 TIMES THE SURFACE
 G|-|it's thirty nine degrees summer and|Thermometer: 39°F, SUMMER AND WINTER
 F|D|and below about three hundred feet|Looking up from deep water: the last dim blue-green glow of daylight far above, blackness below
+G|-|you may have seen videos saying|Card: "DIVERS REACHED THE BOTTOM" struck through: NO DIVER EVER HAS
 F|E|in nineteen eighty five one newspaper|1985: a scuba diver in 1980s gear descending through green lake water
 G|-|most divers had gone no deeper|Depth bar: DIVERS 300 FT · THE BOTTOM 1,330 FT
-G|-|you may have seen videos saying|Card: "DIVERS REACHED THE BOTTOM" struck through: NO DIVER EVER HAS
 F|E|to get here you need a|1985, dusk: a small research submarine hanging from a ship's crane over the water, in silhouette
 == 3
 F|E|in the summer of nineteen eighty|1985: a research ship on Lake Superior on a summer day, seen from a distance
@@ -78,7 +76,7 @@ G|-|part of it reads we hope|Quote: "We hope we have turned over to you the stew
 G|-|the plan was to bring it|Timeline: 1987 to 2037 · MICHIGAN TURNS 200
 G|-|there's just one problem the deepest|Map: the deepest part is not one spot
 G|-|it's a trench nearly twenty miles|Map: the trench outlined, NEARLY 20 MILES LONG, with a scale
-R:and somewhere near that can there|T|and today nobody seems to have|The cylinder on the lake floor again, with a question mark
+R:there's supposed to be something else|T|and today nobody seems to have|The cylinder on the lake floor again, with a question mark
 F|U|the submarine left|The submarine's lights rising away into the dark, the floor left behind
 F|D|and for forty years nobody came|The empty lake floor in near-total darkness, a few pale particles drifting
 G|-|if you want more true stories|Subscribe card
@@ -93,7 +91,9 @@ V8:8|I|much later came the ice sheets|The edge of the great ice sheet (from vide
 V8:9|I|ground across that scar again and|Ice grinding grooves into bedrock (from video 8)
 F|I|and rivers of meltwater running underneath|Under the ice: a torrent of meltwater rushing through a blue ice tunnel over bare rock
 G|-|may have cut the deep trenches|Map of the lake floor: the deep trenches in the east (MAY HAVE BEEN CUT BY MELTWATER)
+G|-|today the deepest part of that|Sea level line: THE DEEPEST FLOOR IS 733 FT BELOW SEA LEVEL
 F|B|when the ice finally melted it|Lake Superior's shore today: cold, clear water over rounded stones, a forested headland
+G|-|enough to cover all of north|Map: North and South America under one foot of water
 F|A|and it left a few animals|A small pale fish resting on the dark silt, just inside a pool of light
 G|-|the water down there hardly changes|Card: BELOW 660 FT · 39°F ALL YEAR
 G|-|and a drop of water that|A drop of water: IT STAYS 191 YEARS
@@ -159,7 +159,9 @@ G|-|it's the kind of rock that|Diagram: trout eggs in the gaps between rocks · 
 F|D|the robot goes deeper a large|A large waterlogged tree trunk lying on the silt, half sunk in
 G|-|and then forty five minutes in|Dive log: 45 MINUTES · NEARLY 1,300 FT
 R:a robot's lights catch something|D|there's a glint of metal half|The glint beside the boulder again
-F|D|a beer can|The can, closer and from the other side, the robot's lights reflected in it
+F|D|the robot moves in|Closer: the rounded end of a small metal object sticking out of the silt, still impossible to identify
+F|D|it's a beer can|THE CAN: a plain crushed aluminium can half-buried in silt against a boulder fringed with tiny pink hydra
+F|D|at the deepest part of the|The can from the other side, the robot's lights reflected in it
 G|-|if that's not what you expected|Like card
 == 10
 F|D|after an hour and fifteen minutes|The robot at the end of its cable, the thin line pulled tight above it, the floor below
@@ -182,7 +184,7 @@ G|-|three expeditions have looked at it|List: 1985 · 1986 TO 1987 · 2026
 R:the submarine was the johnson sea|E|two in the nineteen eighties in|The submarine again
 R:the robot is named kiyi after|B|and one in twenty twenty six|The robot again
 R:and it's alive deepwater sculpins shoot|A|it is not empty there are|The sculpins again
-R:a beer can|D|there is a beer can|The can again
+R:it's a beer can|D|there is a beer can|The can again
 F|D|and somewhere in a trench twenty|The cylinder far off on the lake floor, half covered in silt, a faint light just reaching it
 G|-|there is a letter from a|Quote again, short: "…in better condition than we received them."
 G|-|it's due back in twenty thirty|Countdown: 2026 to 2037 · ELEVEN YEARS TO FIND IT
