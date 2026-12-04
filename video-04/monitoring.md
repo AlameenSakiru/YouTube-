@@ -40,3 +40,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-03 (user's screenshot) | No change | Studio retention since publishing: average view 4:27 (33%) of 13:12. About 95% to 43% in the first 70 seconds (the setup, channel intro and subscribe ask, before the first reveal); then almost flat, about 43% to 30%, through the descent; a slide from about 11:00 (the like and subscribe ask and the wind-down) | Lesson applied to video 8 |
 | 2026-12-03 20:36 | No change | 290,969 public views; 387 an hour, up sharply from 140 two hours earlier (US afternoon; video 8 also went live about 20:08 and its end screen points here) | Rising |
 | 2026-12-04 02:37 | No change | 292,680 public views; 367 an hour, up from 165 (US evening) | Rising |
+| 2026-12-04 06:36 | No change | 295,157 public views; 770 an hour, up from 469 (US night) | Rising |

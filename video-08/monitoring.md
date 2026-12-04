@@ -22,3 +22,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-04 02:37 | No change | 352 public views after about 6.5 hours; 117 an hour, up from 23 as the US evening starts | Picking up |
 | 2026-12-04 about 04:00 (user screenshot) | No change | Studio since publishing (about 8 hours): 2.9K impressions, 5.1% click rate; 856 views (Browse 783, Channel pages 26, Other 47), against 504 on the public counter. The click rate is healthy; impressions are the limit, with no Suggested traffic yet. Asked the user to add video 8 to the end screens of videos 4 and 7 | |
 | 2026-12-04 04:36 | No change | 624 public views after about 8.5 hours (137 an hour, steady) | |
+| 2026-12-04 06:36 | No change | 717 public views after about 10.5 hours (46 an hour, down from 137 in the US night) | |
