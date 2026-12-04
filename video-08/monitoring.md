@@ -29,3 +29,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-04 14:36 | No change | 980 public views after about 18.5 hours (33 an hour); the counter is moving again after the two-hour freeze | |
 | 2026-12-04 16:36 | No change | Passed 1,000 public views (1,041) after about 20.5 hours; 30 an hour. Channel subscribers passed 4,000 (4,010) | Milestone |
 | 2026-12-04 18:36 | No change | 1,063 public views after about 22.5 hours (11 an hour, down from 30). The first day will end near 1,100: well below video 7 (about 4,000) and video 6 on their first days. Click rate was healthy at 8 hours (5.1%), so the limit is how widely YouTube is showing it | Slow |
+| 2026-12-04 20:36 | No change | 1,475 public views after 24.5 hours: +412 in two hours (206 an hour, up from 11), as the US afternoon starts. First full day: about 1,450 | Picking up |
