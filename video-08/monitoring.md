@@ -25,3 +25,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-04 06:36 | No change | 717 public views after about 10.5 hours (46 an hour, down from 137 in the US night) | |
 | 2026-12-04 08:37 | No change | 848 public views after about 12.5 hours (65 an hour; US night) | |
 | 2026-12-04 10:36 | No change | 915 public views after about 14.5 hours (34 an hour; US early morning) | |
+| 2026-12-04 12:37 | No change | Public counter unchanged at 915 for two hours (about 16.5 hours after publishing) while the others moved slowly: most likely the counter lagging, as on video 7 at the same age. The whole channel is at its daily low (US early morning) | Counter lag? |
