@@ -44,3 +44,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-04 08:37 | No change | 297,230 public views; 1,035 an hour, up from 770 and 469 at the two checks before: a third rise in a row, during the US night | Surging |
 | 2026-12-04 20:36 | No change | Passed 300,000 public views (300,300), ten days after publishing; 524 an hour; subscribers 4,030 | Milestone |
 | 2026-12-05 04:36 | No change | About 305,000 public views; about 750 an hour for a second check running, up from 457 at midnight UTC (US late evening) | Rising |
+| 2026-12-05 18:36 | No change | Passed 310,000 public views (310,588); 833 an hour, up from 219 two hours earlier (US afternoon) | Surging |
