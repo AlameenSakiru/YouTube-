@@ -89,7 +89,7 @@ From a creator's video on how channels are reviewed for "inauthentic or repetiti
 | 6 | Big text left ("100 YEARS LOST") over the wreck |
 | 7 | Big text left ("HIS FAULT?") over the ships in fog |
 | 8 | Big text left ("2,000 FT BELOW") over the lake and the mine (the same wording shape as video 4) |
-| 9 (planned) | A split (1985 submarine / 2026 robot), or one object in the dark, or a top-bottom split (Moon / lake floor); a small label only |
+| 9 | A left-right split: "1969" over an astronaut on the Moon, "1985" over the submarine at the bottom (years across the top, not big text on the left) |
 
 ## Sources
 

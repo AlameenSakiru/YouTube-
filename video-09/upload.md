@@ -58,7 +58,7 @@ Left out on purpose: "divers", "unbelievable", "footage" (no diver has been ther
 ## Settings
 
 - **File:** upload `People Reached the Moon Before the Very Bottom of Lake Superior.mp4` (named, with the title and channel name in its details and no encoder tags)
-- **Thumbnail:** waiting for the three Flow thumbnails (`flow/flow-thumbnails.txt`). New formats for the channel: a left-right split, one object in the dark, or a top-bottom split. No big text on the left
+- **Thumbnail:** `thumbnails/thumb-main.jpg` (yours: a split of "1969" over an astronaut on the Moon and "1985" over the yellow-framed submarine at the bottom, 1280×720)
 - **Audience:** No, it's not made for kids
 - **Altered or synthetic content:** Yes
 - **Subtitles:** upload `subtitles-en.srt` under Subtitles, English, Upload file, With timing
