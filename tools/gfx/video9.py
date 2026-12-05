@@ -466,7 +466,7 @@ def profile(cr, t, d, show_avg=0.0, show_trench=None, show_depth=None, eiffel=No
             yb = SURF_Y + 1330 * K_FT; xm = (X_TR0 + X_TR1) / 2
             ping(cr, xm, yb, t, YEL, 8, a)
             mono(cr, 'THE BOTTOM  ~1,330 FT', xm + 30, yb - 20, 28, YEL, 'left', t, diver + 0.5)
-    if label: kicker(cr, label, 200, 150, t, 0.0)
+    if label: kicker(cr, label, W - 200, 170, t, 0.0, 'right')
 
 
 # ---------------------------------------------------------------- maps
@@ -579,7 +579,7 @@ def g01(cr, t, d):
     lake_map(cr, SUP, t); corners(cr)
     site_area(cr, SUP, t, 0.3)
     x, y = SUP.xy(*SITE); ping(cr, x, y, t, YEL, 9, ramp(t, 0.3, 0.4))
-    kicker(cr, 'LAKE SUPERIOR', 200, 170, t, 0.0)
+    kicker(cr, 'LAKE SUPERIOR', 200, 220, t, 0.0)
     head(cr, 'The very bottom', x + 70, y - 120, 74, INKW, 'left', t, 0.6)
     mono(cr, 'OF THE GREAT LAKES', x + 74, y - 64, 30, YEL, 'left', t, 0.9)
     mono(cr, 'POSITION APPROXIMATE', W - 140, H - 120, 22, DIM, 'right', t, 1.0, bold=False)
@@ -955,9 +955,9 @@ def g37(cr, t, d):
         x, y = SUP.xy(la, lo)
         cr.save(); cr.translate(x, y); cr.rotate(rot - 1.3); cr.scale(L * km / 2, 3.2 * km); cr.new_sub_path(); cr.arc(0, 0, 1, 0, 2 * math.pi); cr.restore()
         cr.set_source_rgba(*YEL, 0.2 * a); cr.fill_preserve(); cr.set_source_rgba(*YEL, 0.9 * a); cr.set_line_width(2.5); cr.stroke()
-    kicker(cr, 'THE EASTERN LAKE FLOOR', 200, 170, t, 0.0)
-    head(cr, 'Deep trenches', 200, 270, 70, INKW, 'left', t, 0.5)
-    mono(cr, 'MAY HAVE BEEN CUT BY MELTWATER UNDER THE ICE', 204, 330, 26, YEL, 'left', t, 1.0)
+    kicker(cr, 'THE EASTERN LAKE FLOOR', 200, 220, t, 0.0)
+    head(cr, 'Deep trenches', 200, 310, 70, INKW, 'left', t, 0.5)
+    mono(cr, 'MAY HAVE BEEN CUT BY MELTWATER UNDER THE ICE', 204, 368, 26, YEL, 'left', t, 1.0)
     mono(cr, 'SIMPLIFIED, POSITIONS APPROXIMATE', W - 140, H - 120, 22, DIM, 'right', t, 1.0, bold=False)
 
 
