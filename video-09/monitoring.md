@@ -19,3 +19,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-05 about 15:30 | Published with the user's "1969 / 1985" thumbnail, no burned-in captions, subtitles file for CC, link to the real dive in the description | | |
 | 2026-12-05 16:37 | No change | 33 public views in about the first hour | |
 | 2026-12-05 18:36 | Tags, hashtags and the first line of the description updated from the tag research (if the user applied them) | 196 public views after about 3 hours (82 an hour). Video 8 had 119 after 4.5 hours, video 7 had 321 after 3 hours | |
+| 2026-12-05 20:37 | No change | 245 public views after about 5 hours (24 an hour, down from 82). A slow start, close to video 8 at the same age; the public counter often lags on new videos | |

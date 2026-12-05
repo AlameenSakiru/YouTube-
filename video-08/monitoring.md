@@ -31,3 +31,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-04 18:36 | No change | 1,063 public views after about 22.5 hours (11 an hour, down from 30). The first day will end near 1,100: well below video 7 (about 4,000) and video 6 on their first days. Click rate was healthy at 8 hours (5.1%), so the limit is how widely YouTube is showing it | Slow |
 | 2026-12-04 20:36 | No change | 1,475 public views after 24.5 hours: +412 in two hours (206 an hour, up from 11), as the US afternoon starts. First full day: about 1,450 | Picking up |
 | 2026-12-04 22:36 | No change | 1,861 public views after about 26.5 hours (193 an hour, holding near 200 for a second check): now the second-fastest video on the channel | Picking up |
+| 2026-12-05 20:37 | No change | Passed 3,000 public views (3,098) at 48 hours; 103 an hour. Asked the user for the 48-hour Reach and Engagement screenshots | 48-hour check |
