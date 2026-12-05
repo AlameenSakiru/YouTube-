@@ -1,0 +1,859 @@
+1
+00:00:00,530 --> 00:00:04,502
+1,300 feet under Lake Superior, in water that has never seen the sun,
+
+2
+00:00:04,522 --> 00:00:07,510
+a robot's lights catch something shining in the mud.
+
+3
+00:00:09,630 --> 00:00:11,850
+Something made of metal.
+
+4
+00:00:11,920 --> 00:00:14,330
+This is the deepest part of the Great Lakes.
+
+5
+00:00:14,400 --> 00:00:15,630
+The very bottom.
+
+6
+00:00:15,700 --> 00:00:18,947
+And when that robot arrived, in June 2026,
+
+7
+00:00:18,967 --> 00:00:22,680
+nobody had laid eyes on this place for 40 years.
+
+8
+00:00:22,970 --> 00:00:26,370
+People walked on the Moon before anyone came down here.
+
+9
+00:00:26,440 --> 00:00:28,020
+12 of them.
+
+10
+00:00:28,090 --> 00:00:31,270
+And the big trout that live down here are wasting away.
+
+11
+00:00:31,340 --> 00:00:32,490
+Nobody knows why.
+
+12
+00:00:32,560 --> 00:00:36,290
+There's supposed to be something else made of metal down here, too.
+
+13
+00:00:36,360 --> 00:00:39,840
+A time capsule, with a letter from a governor inside.
+
+14
+00:00:39,910 --> 00:00:44,720
+It was left in the 1980s, and nobody knows exactly where.
+
+15
+00:00:44,790 --> 00:00:46,690
+So is that what the robot has found?
+
+16
+00:00:46,760 --> 00:00:48,890
+We'll come back to that glint.
+
+17
+00:00:48,960 --> 00:00:54,065
+First, you need to know why almost nobody has ever been here.
+
+18
+00:00:54,135 --> 00:00:58,335
+Lake Superior is the largest freshwater lake on Earth by area.
+
+19
+00:00:58,405 --> 00:01:01,215
+On average, it's less than 500 feet deep.
+
+20
+00:01:01,285 --> 00:01:07,835
+But about 35 miles off Munising, Michigan, the floor drops away into a long trench.
+
+21
+00:01:07,905 --> 00:01:13,195
+At the bottom of that trench, the water is about 1,330 feet deep.
+
+22
+00:01:13,265 --> 00:01:16,083
+You could stand the Eiffel Tower down there,
+
+23
+00:01:16,103 --> 00:01:19,825
+and its tip would still be under nearly 250 feet of water.
+
+24
+00:01:19,895 --> 00:01:21,405
+Now think about this.
+
+25
+00:01:21,475 --> 00:01:25,175
+The Moon is about 240,000 miles away.
+
+26
+00:01:25,245 --> 00:01:28,605
+This place is a quarter of a mile away, straight down.
+
+27
+00:01:28,675 --> 00:01:31,485
+We reached the Moon in 1969.
+
+28
+00:01:31,555 --> 00:01:34,555
+We reached this in 1985.
+
+29
+00:01:34,625 --> 00:01:35,885
+Here's why.
+
+30
+00:01:35,955 --> 00:01:36,734
+Down there,
+
+31
+00:01:36,754 --> 00:01:42,545
+the water presses on everything with about 40 times the pressure at the surface.
+
+32
+00:01:42,615 --> 00:01:45,965
+It's 39 degrees, summer and winter.
+
+33
+00:01:46,035 --> 00:01:49,895
+And below about 300 feet, there is no sunlight at all.
+
+34
+00:01:49,965 --> 00:01:54,455
+You may have seen videos saying that divers reached the bottom of Lake Superior.
+
+35
+00:01:54,525 --> 00:01:57,315
+No diver ever has.
+
+36
+00:01:57,385 --> 00:02:03,975
+In 1985, one newspaper noted that most divers had gone no deeper than 300 feet.
+
+37
+00:02:04,045 --> 00:02:07,334
+To get here, you need a machine.
+
+38
+00:02:07,404 --> 00:02:10,854
+In the summer of 1985, one arrived.
+
+39
+00:02:10,924 --> 00:02:15,434
+America's undersea research program had only ever worked in the oceans.
+
+40
+00:02:15,504 --> 00:02:17,603
+That July, for the first time,
+
+41
+00:02:17,623 --> 00:02:22,124
+it brought a research ship and a submarine into the Great Lakes.
+
+42
+00:02:22,194 --> 00:02:24,964
+The submarine was the Johnson Sea Link Two.
+
+43
+00:02:25,034 --> 00:02:28,824
+It was 22 feet long and carried four people.
+
+44
+00:02:28,894 --> 00:02:34,784
+The pilot and one passenger sat up front, inside a clear bubble 5 feet across.
+
+45
+00:02:34,854 --> 00:02:40,104
+It was designed by Edwin Link, the man who invented the flight simulator.
+
+46
+00:02:40,174 --> 00:02:41,338
+And the very next year,
+
+47
+00:02:41,358 --> 00:02:47,154
+one of the two Sea Link submarines would find the piece of the space shuttle Challenger's rocket that had failed.
+
+48
+00:02:47,834 --> 00:02:50,319
+But fresh water is lighter than sea water,
+
+49
+00:02:50,339 --> 00:02:52,884
+and it doesn't hold a submarine up as well.
+
+50
+00:02:52,954 --> 00:02:58,154
+So before it could dive in a lake, the Sea Link had to be wrapped in blocks of foam.
+
+51
+00:02:58,224 --> 00:03:02,744
+For a month, scientists rode it down, day after day.
+
+52
+00:03:02,814 --> 00:03:06,125
+They went to look at lost fishing nets that were still catching fish,
+
+53
+00:03:06,145 --> 00:03:09,794
+and at strange grooves in the mud, like tire tracks, as much as 3 feet deep.
+
+54
+00:03:13,124 --> 00:03:18,494
+And on 30 July, it was the turn of a scientist named Val Klump.
+
+55
+00:03:18,564 --> 00:03:21,344
+He studied the mud on the floors of lakes.
+
+56
+00:03:21,414 --> 00:03:24,464
+And he was headed for the deepest floor there was.
+
+57
+00:03:24,534 --> 00:03:26,344
+The submarine sank through the dark.
+
+58
+00:03:26,414 --> 00:03:29,494
+Then its lights found the bottom.
+
+59
+00:03:29,564 --> 00:03:32,484
+There were no monsters, and no shipwreck.
+
+60
+00:03:32,554 --> 00:03:36,146
+There was a plain of sand, dotted with small boulders,
+
+61
+00:03:36,166 --> 00:03:38,754
+and tiny shrimp darting out of the way.
+
+62
+00:03:38,824 --> 00:03:44,134
+Val Klump had become the first person to reach the deepest point of the Great Lakes.
+
+63
+00:03:44,204 --> 00:03:49,074
+16 years after the first footsteps on the Moon.
+
+64
+00:03:49,144 --> 00:03:52,094
+Within two years, the submarine was back.
+
+65
+00:03:52,164 --> 00:03:55,214
+This time it came to leave something behind.
+
+66
+00:03:55,284 --> 00:03:57,854
+Michigan was turning 150.
+
+67
+00:03:57,924 --> 00:03:58,632
+To mark it,
+
+68
+00:03:58,652 --> 00:04:03,924
+a slender cylinder was signed by the members of the Michigan Polar-Equator Club.
+
+69
+00:04:03,994 --> 00:04:08,070
+That was the club that put up markers across the state along the 45th parallel,
+
+70
+00:04:08,090 --> 00:04:10,974
+the line halfway between the North Pole and the equator.
+
+71
+00:04:12,174 --> 00:04:16,169
+Inside the cylinder was a letter from the governor, James Blanchard,
+
+72
+00:04:16,189 --> 00:04:18,294
+written to the people of the future.
+
+73
+00:04:18,364 --> 00:04:25,344
+Part of it reads: "We hope we have turned over to you the stewardship of our environmental resources in better condition than we received them."
+
+74
+00:04:27,474 --> 00:04:32,744
+The plan was to bring it back up in 2037, when Michigan turns two hundred.
+
+75
+00:04:32,814 --> 00:04:34,834
+There's just one problem.
+
+76
+00:04:34,904 --> 00:04:37,934
+The deepest part of Lake Superior isn't a single spot.
+
+77
+00:04:38,004 --> 00:04:42,334
+It's a trench, nearly 20 miles long.
+
+78
+00:04:42,404 --> 00:04:47,854
+And today, nobody seems to have the exact place where the capsule was set down.
+
+79
+00:04:47,924 --> 00:04:49,304
+The submarine left.
+
+80
+00:04:49,374 --> 00:04:54,184
+And for 40 years, nobody came back.
+
+81
+00:04:54,254 --> 00:04:57,643
+If you want more true stories from the bottom of these lakes,
+
+82
+00:04:57,663 --> 00:04:59,264
+subscribing takes one second.
+
+83
+00:04:59,334 --> 00:05:00,034
+Now.
+
+84
+00:05:00,104 --> 00:05:04,162
+Why is this lake so deep in the first place?
+
+85
+00:05:04,232 --> 00:05:09,842
+About 1.1 billion years ago, North America began to tear in half.
+
+86
+00:05:09,912 --> 00:05:14,775
+A crack opened across the middle of the continent, 1,200 miles long,
+
+87
+00:05:14,795 --> 00:05:16,642
+and lava poured out of it.
+
+88
+00:05:16,712 --> 00:05:18,402
+Then it stopped.
+
+89
+00:05:18,472 --> 00:05:20,312
+The continent held together.
+
+90
+00:05:20,382 --> 00:05:22,182
+But the scar stayed.
+
+91
+00:05:22,252 --> 00:05:25,002
+And Lake Superior sits right on top of it.
+
+92
+00:05:25,072 --> 00:05:26,912
+Much later came the ice.
+
+93
+00:05:26,982 --> 00:05:32,195
+Sheets of it more than a mile thick ground across that scar, again and again,
+
+94
+00:05:32,215 --> 00:05:33,962
+scraping the basin deeper.
+
+95
+00:05:34,342 --> 00:05:37,460
+And rivers of meltwater, running underneath the ice,
+
+96
+00:05:37,480 --> 00:05:41,322
+may have cut the deep trenches in the eastern floor of the lake.
+
+97
+00:05:41,712 --> 00:05:42,152
+Today,
+
+98
+00:05:42,172 --> 00:05:48,442
+the deepest part of that floor lies more than 700 feet below the level of the sea.
+
+99
+00:05:48,512 --> 00:05:52,363
+When the ice finally melted, it left the basin full of cold, clear water,
+
+100
+00:05:52,383 --> 00:05:55,492
+enough to cover all of North and South America a foot deep.
+
+101
+00:05:57,712 --> 00:05:59,922
+And it left a few animals behind.
+
+102
+00:05:59,992 --> 00:06:02,552
+The water down there hardly changes.
+
+103
+00:06:02,622 --> 00:06:08,772
+Below about 660 feet, it stays at 39 degrees all year.
+
+104
+00:06:08,842 --> 00:06:15,822
+And a drop of water that enters Lake Superior stays, on average, for 191 years.
+
+105
+00:06:17,006 --> 00:06:19,086
+So what lives at the very bottom?
+
+106
+00:06:19,156 --> 00:06:24,486
+For 40 years, scientists could only guess, from whatever came up in their nets.
+
+107
+00:06:24,556 --> 00:06:27,756
+There is a shrimp-like animal called Mysis.
+
+108
+00:06:27,826 --> 00:06:31,386
+It's less than an inch long, and almost see-through.
+
+109
+00:06:31,456 --> 00:06:34,616
+Every night it rises toward the surface to feed.
+
+110
+00:06:34,686 --> 00:06:37,556
+Every morning it sinks back into the dark.
+
+111
+00:06:37,626 --> 00:06:41,766
+There is the deepwater sculpin, a fish no longer than your hand,
+
+112
+00:06:41,786 --> 00:06:44,496
+which spends its whole life on the bottom.
+
+113
+00:06:44,566 --> 00:06:47,256
+Both of them are leftovers from the ice age.
+
+114
+00:06:47,326 --> 00:06:51,016
+There is the burbot, a freshwater cousin of the cod.
+
+115
+00:06:51,086 --> 00:06:55,026
+And there is the siscowet, a fat lake trout built for the deep.
+
+116
+00:06:55,096 --> 00:06:56,676
+And there is the kiyi.
+
+117
+00:06:56,746 --> 00:06:59,756
+A small, silvery fish with big eyes.
+
+118
+00:06:59,826 --> 00:07:02,526
+It once lived in four of the Great Lakes.
+
+119
+00:07:02,596 --> 00:07:06,556
+Today, it's believed to survive only in Lake Superior.
+
+120
+00:07:06,626 --> 00:07:11,602
+And nobody had ever seen one alive in its own home.
+
+121
+00:07:11,672 --> 00:07:14,902
+One man knows these depths better than almost anyone.
+
+122
+00:07:14,972 --> 00:07:19,562
+Shawn Sitar is a fisheries biologist for the state of Michigan.
+
+123
+00:07:19,632 --> 00:07:24,488
+He has studied the deepest part of Lake Superior for 20 years,
+
+124
+00:07:24,508 --> 00:07:26,612
+by pulling up fish in nets.
+
+125
+00:07:26,692 --> 00:07:30,512
+And in all that time, he had never once seen it.
+
+126
+00:07:30,582 --> 00:07:34,352
+Lately, his nets have been bringing up something troubling.
+
+127
+00:07:34,422 --> 00:07:39,502
+Since about 2015, more and more of those fat trout have been coming up thin.
+
+128
+00:07:39,572 --> 00:07:40,942
+Wasted.
+
+129
+00:07:41,012 --> 00:07:46,142
+By Michigan's figures, with only about a third of the fat a healthy one should have.
+
+130
+00:07:46,212 --> 00:07:49,502
+Scientists started calling them zombie fish.
+
+131
+00:07:49,572 --> 00:07:53,902
+In 2015, about 3 in every 100 looked like this.
+
+132
+00:07:53,972 --> 00:07:57,562
+By 2024, it was 20 in every 100.
+
+133
+00:07:57,632 --> 00:08:02,742
+And at the deepest part of the lake, in 2025, it was more than half.
+
+134
+00:08:02,812 --> 00:08:03,652
+Is it a famine?
+
+135
+00:08:03,722 --> 00:08:05,442
+A disease?
+
+136
+00:08:05,512 --> 00:08:07,052
+Something in the water?
+
+137
+00:08:07,122 --> 00:08:08,292
+Nobody knew.
+
+138
+00:08:08,362 --> 00:08:12,161
+Somebody had to go down and look.
+
+139
+00:08:12,231 --> 00:08:15,141
+In June 2026, somebody did.
+
+140
+00:08:15,211 --> 00:08:21,721
+Yvonne Drebert and Zach Melnick are filmmakers who explore the Great Lakes with an underwater robot.
+
+141
+00:08:21,791 --> 00:08:25,730
+Working with Great Lakes Now, from Detroit's public television station,
+
+142
+00:08:25,750 --> 00:08:27,291
+they brought it to Munising.
+
+143
+00:08:27,361 --> 00:08:29,541
+Shawn Sitar came too.
+
+144
+00:08:29,611 --> 00:08:33,391
+The robot is named Kiyi, after the fish they hoped to meet.
+
+145
+00:08:33,461 --> 00:08:35,184
+It has eight thrusters,
+
+146
+00:08:35,204 --> 00:08:40,111
+and it's tied to the boat by a fiber-optic cable 750 meters long.
+
+147
+00:08:40,181 --> 00:08:42,271
+That's about 2,400 feet.
+
+148
+00:08:42,341 --> 00:08:44,661
+Everything it saw would go out live.
+
+149
+00:08:44,731 --> 00:08:47,721
+On 6 June, they headed out.
+
+150
+00:08:47,791 --> 00:08:54,081
+35 miles from shore, the wind rose to 20 knots, and they had to call it off.
+
+151
+00:08:54,151 --> 00:08:58,421
+On 7 June, in thick fog, they tried again.
+
+152
+00:08:58,491 --> 00:09:01,111
+And the robot went over the side.
+
+153
+00:09:01,181 --> 00:09:04,931
+Nobody on the boat knew if it would survive the pressure at the bottom.
+
+154
+00:09:05,001 --> 00:09:09,321
+The real dive is on the Great Lakes Now channel, and it's worth your time.
+
+155
+00:09:09,391 --> 00:09:13,395
+What you're seeing here are our own illustrations of it.
+
+156
+00:09:13,465 --> 00:09:17,345
+At 330 feet, the last of the sunlight is gone.
+
+157
+00:09:17,415 --> 00:09:19,185
+The robot's lights come on.
+
+158
+00:09:19,255 --> 00:09:23,785
+At 920 feet, it passes the deepest point of Lake Michigan.
+
+159
+00:09:23,855 --> 00:09:25,665
+And it keeps going down.
+
+160
+00:09:25,735 --> 00:09:29,175
+At about 1,150 feet, the bottom appears.
+
+161
+00:09:29,245 --> 00:09:34,625
+A plain of sand and silt, with rocks scattered across it.
+
+162
+00:09:34,695 --> 00:09:37,975
+Just what Val Klump saw in 1985.
+
+163
+00:09:38,045 --> 00:09:39,465
+And it's alive.
+
+164
+00:09:39,535 --> 00:09:44,675
+Deepwater sculpins shoot away from the lights, leaving little trails in the silt.
+
+165
+00:09:44,745 --> 00:09:49,395
+Zach Melnick, flying the robot, tells them: "Sorry, dudes.
+
+166
+00:09:49,465 --> 00:09:51,275
+I know this is not ideal."
+
+167
+00:09:51,345 --> 00:09:53,345
+Tiny Mysis drift past.
+
+168
+00:09:53,415 --> 00:09:55,865
+Then comes a rock with a fringe of something pink.
+
+169
+00:09:55,935 --> 00:09:59,019
+They're hydra, tiny animals like sea anemones,
+
+170
+00:09:59,039 --> 00:10:02,865
+holding on to the stone and catching food from the water.
+
+171
+00:10:02,935 --> 00:10:06,475
+For Shawn Sitar, the rock itself is the news.
+
+172
+00:10:06,545 --> 00:10:10,385
+It's the kind of rock that lake trout need to lay their eggs.
+
+173
+00:10:10,455 --> 00:10:13,305
+And here it is, at the bottom of the lake.
+
+174
+00:10:13,375 --> 00:10:14,675
+The robot goes deeper.
+
+175
+00:10:14,745 --> 00:10:17,505
+A large piece of sunken wood.
+
+176
+00:10:17,575 --> 00:10:19,105
+More rocks.
+
+177
+00:10:19,175 --> 00:10:25,775
+And then, 45 minutes in, at nearly 1,300 feet, there's a glint of metal.
+
+178
+00:10:25,845 --> 00:10:31,145
+Half-buried in the silt, tucked against a boulder covered in pink hydra.
+
+179
+00:10:31,215 --> 00:10:33,555
+The robot moves in.
+
+180
+00:10:33,625 --> 00:10:36,125
+It's a beer can.
+
+181
+00:10:36,195 --> 00:10:38,785
+At the deepest part of the Great Lakes,
+
+182
+00:10:38,805 --> 00:10:42,065
+a quarter of a mile down and 35 miles from shore.
+
+183
+00:10:42,135 --> 00:10:45,697
+If that's not what you expected, leave a like.
+
+184
+00:10:45,767 --> 00:10:49,777
+After an hour and 15 minutes, the robot reached the end of its cable.
+
+185
+00:10:49,847 --> 00:10:52,277
+The dive was over.
+
+186
+00:10:52,347 --> 00:10:54,527
+It had not found the time capsule.
+
+187
+00:10:54,597 --> 00:10:56,767
+It had not seen a single kiyi.
+
+188
+00:10:56,837 --> 00:11:00,637
+And it had not seen one of the fat trout, healthy or starving.
+
+189
+00:11:00,707 --> 00:11:02,417
+But it did change one thing.
+
+190
+00:11:02,487 --> 00:11:06,807
+Shawn Sitar had thought the zombie fish might simply be going hungry.
+
+191
+00:11:06,877 --> 00:11:09,067
+Yet the bottom was busy with life.
+
+192
+00:11:09,137 --> 00:11:15,357
+In his words: "The food web is in pretty healthy condition, so it makes me wonder."
+
+193
+00:11:15,427 --> 00:11:20,707
+The team stayed for two more weeks, diving whenever the weather let them.
+
+194
+00:11:20,777 --> 00:11:23,999
+On a steep slope at the edge of the trench, they found huge boulders,
+
+195
+00:11:24,019 --> 00:11:27,757
+and burbot that had lived their whole lives in the dark, hiding from the lights.
+
+196
+00:11:31,627 --> 00:11:37,797
+As of early December 2026, there's been no report that the capsule has been found.
+
+197
+00:11:37,867 --> 00:11:44,847
+The scientists on that boat said this place is more like the surface of the Moon than the shore of the lake.
+
+198
+00:11:45,592 --> 00:11:49,662
+So here is what we know about the very bottom of Lake Superior.
+
+199
+00:11:49,732 --> 00:11:51,882
+Three expeditions have looked at it.
+
+200
+00:11:51,952 --> 00:11:56,012
+Two in the 1980s, in a four-person submarine.
+
+201
+00:11:56,082 --> 00:11:59,602
+And one in 2026, through the eyes of a robot.
+
+202
+00:11:59,672 --> 00:12:01,492
+It is not empty.
+
+203
+00:12:01,562 --> 00:12:05,270
+There are fish down there that have never seen the sun,
+
+204
+00:12:05,290 --> 00:12:07,642
+and animals left behind by the ice.
+
+205
+00:12:07,712 --> 00:12:09,772
+There is a beer can.
+
+206
+00:12:09,842 --> 00:12:14,427
+And somewhere in a trench 20 miles long, there is a letter from a governor,
+
+207
+00:12:14,447 --> 00:12:16,822
+hoping that we took care of this place.
+
+208
+00:12:17,252 --> 00:12:19,682
+It's due back in 2037.
+
+209
+00:12:19,752 --> 00:12:22,472
+So somebody has 11 years to find it.
+
+210
+00:12:22,542 --> 00:12:26,977
+Shawn Sitar put it this way: "The more I look at Lake Superior,
+
+211
+00:12:26,997 --> 00:12:29,522
+I find more questions than answers."
+
+212
+00:12:29,952 --> 00:12:33,502
+What would you put in a time capsule at the bottom of Lake Superior?
+
+213
+00:12:33,572 --> 00:12:35,062
+Tell me in the comments.
+
+214
+00:12:35,132 --> 00:12:37,882
+And there's a mountain hidden under this same lake.
+
+215
+00:12:37,952 --> 00:12:38,912
+That story is right here.

@@ -258,6 +258,47 @@ def chapter_overlay(sec, title):
     return overlay(draw)
 
 
+def watermark_log(path):
+    """Video 9 (dive log): the channel name top left in serif italic, with a short yellow rule."""
+    import cairo
+    s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); cr = cairo.Context(s)
+    cr.select_font_face('Caladea', 1, 1); cr.set_font_size(30)
+    for dx, al in ((2, 0.5), (0, 0.8)):
+        cr.set_source_rgba(0, 0, 0, al) if dx else cr.set_source_rgba(1, 1, 1, al)
+        cr.move_to(108 + dx, 118 + dx); cr.show_text(CHANNEL)
+    w = cr.text_extents(CHANNEL).x_advance
+    cr.set_source_rgba(*ACC, 0.9); cr.rectangle(110, 132, min(w, 90), 3); cr.fill()
+    s.write_to_png(path)
+
+
+def lower_third_log(title, sub):
+    """Video 9: a small source tag bottom left (PHOTOGRAPH: NASA, ILLUSTRATION)."""
+    import cairo
+    def draw(cr):
+        g = cairo.LinearGradient(0, H, 0, H - 260); g.add_color_stop_rgba(0, 0.01, 0.03, 0.04, 0.7); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+        cr.set_source(g); cr.rectangle(0, H - 260, 1120, 260); cr.fill()
+        cr.set_source_rgba(*ACC, 1); cr.rectangle(108, H - 168, 12, 12); cr.fill()
+        cr.select_font_face('JetBrains Mono', 0, 1); cr.set_font_size(28); cr.set_source_rgba(*ACC, 1)
+        cr.move_to(134, H - 156); cr.show_text(title.upper())
+        cr.select_font_face('Caladea', 1, 0); cr.set_font_size(34); cr.set_source_rgba(0.93, 0.96, 0.97, 0.95)
+        cr.move_to(108, H - 108); cr.show_text(sub)
+    return overlay(draw)
+
+
+def chapter_overlay_log(sec, title):
+    """Video 9: the chapter as a dive-log entry, bottom left: LOG 03 and the title in serif."""
+    import cairo
+    def draw(cr):
+        g = cairo.LinearGradient(0, H, 0, H - 400); g.add_color_stop_rgba(0, 0.01, 0.03, 0.04, 0.78); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+        cr.set_source(g); cr.rectangle(0, H - 400, W, 400); cr.fill()
+        cr.select_font_face('JetBrains Mono', 0, 1); cr.set_font_size(26); cr.set_source_rgba(*ACC, 1)
+        cr.move_to(110, H - 236); cr.show_text('LOG %02d' % sec)
+        cr.rectangle(110, H - 220, 64, 3); cr.fill()
+        cr.select_font_face('Caladea', 0, 1); cr.set_font_size(84); cr.set_source_rgba(0.95, 0.97, 0.98, 1)
+        cr.move_to(104, H - 130); cr.show_text(title)
+    return overlay(draw)
+
+
 _GRAIN_IMG = None
 
 
@@ -336,7 +377,7 @@ def image_producer(g):
         fr = im.transform((W, H), Image.EXTENT, (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2), Image.BILINEAR)
         a = np.asarray(fr, np.float32) * vig
         if GRADE == 'bright': a = grade_bright(a, i)
-        elif FORMAT == 'casefile': a = grade(a, i)
+        elif FORMAT in ('casefile', 'log'): a = grade(a, i)
         return a
     return f
 
@@ -399,14 +440,17 @@ def render_shot(job):
     key = g['img'] if g['kind'] == 'F' and g.get('img') in LOWER_THIRDS else g.get('cue') if g.get('cue') in LOWER_THIRDS else None
     LT_Y = (40, 300) if LT_POS == 'top' else (H - 340, H - 90)
     if key is not None and g['kind'] != 'G':
-        lt = (lower_third_top if LT_POS == 'top' else lower_third_casefile if FORMAT == 'casefile' else lower_third)(*LOWER_THIRDS[key])
+        lt = (lower_third_log if FORMAT == 'log' else lower_third_top if LT_POS == 'top' else lower_third_casefile if FORMAT == 'casefile' else lower_third)(*LOWER_THIRDS[key])
         lt = (lt[0][LT_Y[0]:LT_Y[1], :1120], lt[1][LT_Y[0]:LT_Y[1], :1120])
-    lt0 = 4.0 if (g.get('chapter') and LT_POS == 'top') else 0.6
+    lt0 = 4.0 if (g.get('chapter') and (LT_POS == 'top' or FORMAT == 'log')) else 0.6
     cap, dep = overlays_for() if (CAPTIONS or DEPTH_KEYS) else (None, None)
     T0 = g['F0'] / FPS
     ch = None
     if g.get('chapter'):
-        ch = chapter_overlay(g['sec'], g['chapter']); ch = (ch[0][:340], ch[1][:340])
+        if FORMAT == 'log':
+            ch = chapter_overlay_log(g['sec'], g['chapter']); ch = (ch[0][H - 400:], ch[1][H - 400:])
+        else:
+            ch = chapter_overlay(g['sec'], g['chapter']); ch = (ch[0][:340], ch[1][:340])
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),
                           '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', out],
                          stdin=subprocess.PIPE)
@@ -421,8 +465,9 @@ def render_shot(job):
         if ch is not None:
             al = min(1, max(0, (t - 0.35) / 0.4)) * min(1, max(0, (min(g['dur_final'] - 0.3, 3.6) - t) / 0.4))
             if al > 0:
-                r = a[:340] / 255
-                a[:340] = (r * (1 - ch[1] * al) + ch[0] * al) * 255
+                cy = slice(H - 400, H) if FORMAT == 'log' else slice(0, 340)
+                r = a[cy] / 255
+                a[cy] = (r * (1 - ch[1] * al) + ch[0] * al) * 255
         if i < k:
             w = (i + 1) / (k + 1); w = w * w * (3 - 2 * w)
             a = pf(prev['n'] + i) * (1 - w) + a * w
@@ -623,7 +668,7 @@ def video(out, to=None):
             f.write("file '%s'\n" % os.path.join(BUILD, 'clips', 'S%04d.mp4' % g['F0']))
     vid = os.path.join(BUILD, 'video-only.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', vid], check=True)
-    wm = os.path.join(BUILD, 'watermark.png'); (watermark_casefile if FORMAT == 'casefile' else watermark_png)(wm)
+    wm = os.path.join(BUILD, 'watermark.png'); (watermark_log if FORMAT == 'log' else watermark_casefile if FORMAT == 'casefile' else watermark_png)(wm)
     aud = os.path.join(BUILD, 'mix.wav') if os.path.exists(os.path.join(BUILD, 'mix.wav')) else os.path.join(BUILD, 'voice.wav')
     end_card_start = tl['shots'][-1]['T']
     cmd = ['ffmpeg', '-v', 'error', '-y', '-i', vid, '-i', wm, '-i', aud,
