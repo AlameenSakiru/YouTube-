@@ -17,7 +17,7 @@ Thirteen hundred feet under Lake Superior lies the deepest point of the Great La
 
 This video is as of early December 2026. As far as we know, the time capsule has not been found.
 
-The 2026 dive was made by Inspired Planet with Great Lakes Now (Detroit PBS) for their documentary "Hidden Below: The Great Lakes". Their footage is not used here: watch the real dive on the Great Lakes Now channel.
+The 2026 dive was made by Inspired Planet with Great Lakes Now (Detroit PBS) for their documentary "Hidden Below: The Great Lakes". Their footage is not used here. Watch the real dive here: https://youtu.be/QCY1Olho52k
 
 The pictures in this video are AI illustrations, not photographs or footage of the real dives, except the two photographs of the Moon, which are NASA photographs from Apollo 11 (AS11-40-5878 and AS11-40-5915, courtesy of NASA). The maps and side views are simplified and not to scale, and the position of the deepest area is approximate.
 
