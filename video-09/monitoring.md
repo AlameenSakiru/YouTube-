@@ -1,0 +1,20 @@
+# Video 9 monitoring
+
+https://youtu.be/QX-s0dpUcSI
+
+Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thing at a time, judge after 48 hours, and if the click rate is under 4% after 1,000 impressions, change the title to the backup in [upload.md](upload.md) (keep the thumbnail) and wait another 48 hours.
+
+## What to watch on this video
+
+- **Click rate in the first 48 hours,** against videos 7 and 8. The topic is the strongest measured in the niche; the user's "1969 / 1985" split thumbnail is a new format for the channel.
+- **Retention in the first 90 seconds:** the opening was rebuilt from videos 4 and 7's graphs (the glint, the Moon line at about 0:25, three open questions, no ask before 5:00). Compare the drop at 1:30 with video 7 (about 33% left) and video 4 (about 43%).
+- **Retention at the reveal (about 10:20, the beer can)** and whether viewers stay through the slower middle (the rift, about 5:00 to 6:15).
+- **The new look:** the first video in the dive-log style, with the user's own female narrator. Watch comments about the voice and the pictures.
+- **Comments:** scientists and divers may correct details. Thank them and keep to the sources.
+
+## Log
+
+| Date (UTC) | Change | Why | Result after 48 hours |
+|---|---|---|---|
+| 2026-12-05 about 15:30 | Published with the user's "1969 / 1985" thumbnail, no burned-in captions, subtitles file for CC, link to the real dive in the description | | |
+| 2026-12-05 16:37 | No change | 33 public views in about the first hour | |
