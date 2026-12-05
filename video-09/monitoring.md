@@ -9,7 +9,7 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 - **Click rate in the first 48 hours,** against videos 7 and 8. The topic is the strongest measured in the niche; the user's "1969 / 1985" split thumbnail is a new format for the channel.
 - **Retention in the first 90 seconds:** the opening was rebuilt from videos 4 and 7's graphs (the glint, the Moon line at about 0:25, three open questions, no ask before 5:00). Compare the drop at 1:30 with video 7 (about 33% left) and video 4 (about 43%).
 - **Retention at the reveal (about 10:20, the beer can)** and whether viewers stay through the slower middle (the rift, about 5:00 to 6:15).
-- **The new look:** the first video in the dive-log style, with the user's own female narrator. Watch comments about the voice and the pictures.
+- **The new look:** the first video in the dive-log style, with a new female narrator voice. Watch comments about the voice and the pictures.
 - **Comments:** scientists and divers may correct details. Thank them and keep to the sources.
 
 ## Log
