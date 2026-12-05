@@ -13,7 +13,7 @@ Backup, if the click rate is under 4% after 48 hours (change the title only, kee
 ## Description
 
 ```
-Thirteen hundred feet under Lake Superior lies the deepest point of the Great Lakes, and people walked on the Moon before anyone reached it. In July 1985 scientist Val Klump rode the four-person submarine Johnson Sea Link II to the bottom. The submarine came back to leave a time capsule with a letter from Michigan's governor, to be brought up in 2037. Then nobody went back for forty years. In June 2026 a robot named Kiyi finally returned, live, looking for the capsule, for rare deepwater fish, and for clues to why the lake's big trout are wasting away. What it found at the very bottom was not what anyone expected.
+The very bottom of Lake Superior, thirteen hundred feet down, is the deepest point of the Great Lakes, and people walked on the Moon before anyone reached it. In July 1985 scientist Val Klump rode the four-person submarine Johnson Sea Link II to the bottom. The submarine came back to leave a time capsule with a letter from Michigan's governor, to be brought up in 2037. Then nobody went back for forty years. In June 2026 a robot named Kiyi finally returned, live, looking for the capsule, for rare deepwater fish, and for clues to why the lake's big trout are wasting away. What it found at the very bottom was not what anyone expected.
 
 This video is as of early December 2026. As far as we know, the time capsule has not been found.
 
@@ -44,16 +44,16 @@ NOAA Ocean Explorer, Johnson Sea Link submersibles
 NASA Image and Video Library: Apollo 11 photographs AS11-40-5878 and AS11-40-5915
 Wikipedia: J. Val Klump; Lake Superior; Midcontinent Rift System; Kiyi; Deepwater sculpin; Mysis diluviana
 
-#LakeSuperior #GreatLakes #DeepSea
+#LakeSuperior #GreatLakes #Documentary
 ```
 
 ## Tags
 
 ```
-lake superior, bottom of lake superior, deepest point of lake superior, superior maximus, lake superior time capsule, great lakes, great lakes now, hidden below, johnson sea link, val klump, kiyi, deepwater sculpin, zombie fish, siscowet, lake superior depth, apollo 11, munising, Great Lakes Files
+bottom of lake superior, what's at the bottom of lake superior, diving to the bottom of lake superior, deepest part of lake superior, lake superior deepest point, how deep is lake superior, superior maximus, lake superior underwater drone, lake superior submarine, lake superior zombie fish, lake superior time capsule, lake superior documentary, great lakes documentary, bottom of the great lakes, lake superior, Great Lakes Files
 ```
 
-Left out on purpose: "divers", "unbelievable", "footage" (no diver has been there, and there is no real dive footage in the video).
+Chosen from YouTube's own search suggestions on 5 December 2026 ([research/video-09-tags-2026-12-05.md](../research/video-09-tags-2026-12-05.md)): the phrases people really type, most-searched first. Left out on purpose: "footage" and "live stream" (there is no real dive footage in the video), "bodies at the bottom" and "never gives up her dead" (the dead), "deepest lake in the US" (Lake Superior is not), other channels' names, and "apollo 11" (the Moon is one line of the story).
 
 ## Settings
 
