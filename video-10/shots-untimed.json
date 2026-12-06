@@ -562,7 +562,7 @@
   "kind": "G",
   "style": "-",
   "cue": "at twelve thirty in the morning",
-  "desc": "Clock: 12:30 AM \u00b7 26 SEPTEMBER 1894",
+  "desc": "Clock: 12:30 AM \u00b7 26 SEPTEMBER 1894 \u00b7 A FEW MILES NORTH OF PRESQUE ISLE LIGHT",
   "optional": false,
   "gid": "G26",
   "word": 0
@@ -575,7 +575,7 @@
   "desc": "Night: a steamer's engine room by lantern light, steam leaking, the engine stopped, no faces",
   "optional": false,
   "img": 29,
-  "word": 6,
+  "word": 15,
   "prompt": "Medium shot in the engine room of a wooden steamer in 1894 at night, a large iron steam engine stopped, steam leaking from a pipe, lit by a single oil lantern, an engineer seen from behind. A photorealistic cinematic reconstruction of a night on Lake Huron in September 1894: a clear sky full of stars, a strong wind, rough dark water with whitecaps, lit only by the warm glow of oil lanterns and faint starlight. Every ship, rope, lantern and item of clothing is accurate for 1894, with no electric lights anywhere. People are seen from behind or in silhouette, with no faces. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -586,7 +586,7 @@
   "desc": "Night: the steamer adrift, her smoke thinning, waves slapping her side",
   "optional": false,
   "img": 30,
-  "word": 10,
+  "word": 19,
   "prompt": "Wide shot at night of a wooden steamer of the 1890s about 190 feet long, with a small pilothouse at the bow and one tall black smokestack at the stern, drifting without power in rough water, a thin wisp of smoke from her stack, her oil lanterns glowing white, red and green, waves slapping her side. A photorealistic cinematic reconstruction of a night on Lake Huron in September 1894: a clear sky full of stars, a strong wind, rough dark water with whitecaps, lit only by the warm glow of oil lanterns and faint starlight. Every ship, rope, lantern and item of clothing is accurate for 1894, with no electric lights anywhere. People are seen from behind or in silhouette, with no faces. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -597,7 +597,7 @@
   "desc": "Diagram: the wind pushing the two barges toward the stopped steamer",
   "optional": false,
   "gid": "G27",
-  "word": 19
+  "word": 28
  },
  {
   "sec": 4,
@@ -607,7 +607,7 @@
   "desc": "Night: a schooner barge's bow looming close behind a steamer's stern in lantern light",
   "optional": false,
   "img": 31,
-  "word": 32,
+  "word": 41,
   "prompt": "Shot at night from the stern of a wooden steamer looking back as the bow of a three-masted schooner barge looms very close behind it in the lantern light, the towline slack between them, rough water. A photorealistic cinematic reconstruction of a night on Lake Huron in September 1894: a clear sky full of stars, a strong wind, rough dark water with whitecaps, lit only by the warm glow of oil lanterns and faint starlight. Every ship, rope, lantern and item of clothing is accurate for 1894, with no electric lights anywhere. People are seen from behind or in silhouette, with no faces. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -618,7 +618,7 @@
   "desc": "Night: sailors at a schooner's bow by a lantern, seen from behind, a thick towline running forward",
   "optional": false,
   "img": 32,
-  "word": 42,
+  "word": 51,
   "prompt": "Medium shot at night from behind of three sailors in 1890s oilskins and caps at the bow of a wooden schooner beside an oil lantern, a thick towline running forward over the rail into the dark. A photorealistic cinematic reconstruction of a night on Lake Huron in September 1894: a clear sky full of stars, a strong wind, rough dark water with whitecaps, lit only by the warm glow of oil lanterns and faint starlight. Every ship, rope, lantern and item of clothing is accurate for 1894, with no electric lights anywhere. People are seen from behind or in silhouette, with no faces. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -629,7 +629,7 @@
   "desc": "Close: an axe raised over a thick hemp towline on a wet wooden deck, lantern light",
   "optional": false,
   "img": 33,
-  "word": 50,
+  "word": 59,
   "prompt": "Close shot at night of a sailor's hands raising a heavy axe over a thick hemp towline stretched across a wet wooden rail, lit by an oil lantern, rain-like spray in the air. The man's face is outside the frame. A photorealistic cinematic reconstruction of a night on Lake Huron in September 1894: a clear sky full of stars, a strong wind, rough dark water with whitecaps, lit only by the warm glow of oil lanterns and faint starlight. Every ship, rope, lantern and item of clothing is accurate for 1894, with no electric lights anywhere. People are seen from behind or in silhouette, with no faces. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -640,7 +640,7 @@
   "desc": "Card: SOME ACCOUNTS: THE LINE SNAPPED",
   "optional": false,
   "gid": "G28",
-  "word": 55
+  "word": 64
  },
  {
   "sec": 4,
@@ -650,7 +650,7 @@
   "desc": "Card: NOAA, FROM THE SURVIVORS: CUT, TO AVOID A COLLISION",
   "optional": false,
   "gid": "G29",
-  "word": 62
+  "word": 71
  },
  {
   "sec": 4,
@@ -660,7 +660,7 @@
   "desc": "Night: the Ironton alone, her masts against the stars, drifting in a rough sea",
   "optional": false,
   "img": 34,
-  "word": 80,
+  "word": 89,
   "prompt": "Wide shot at night of a three-masted wooden schooner barge about 190 feet long, with a plain dark wooden hull, a bluff bow with a long bowsprit, three wooden masts with gaff booms, a small wooden deckhouse near the stern and a row of cargo hatches along her deck, alone and drifting in a rough sea, her bare masts dark against a sky full of stars, one small lantern at her stern, no other ship in sight. A photorealistic cinematic reconstruction of a night on Lake Huron in September 1894: a clear sky full of stars, a strong wind, rough dark water with whitecaps, lit only by the warm glow of oil lanterns and faint starlight. Every ship, rope, lantern and item of clothing is accurate for 1894, with no electric lights anywhere. People are seen from behind or in silhouette, with no faces. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -671,7 +671,7 @@
   "desc": "Night: sailors hauling on lines on a pitching wooden deck, seen from behind, lantern light",
   "optional": false,
   "img": 35,
-  "word": 96,
+  "word": 105,
   "prompt": "Medium shot at night from behind of sailors in 1890s oilskins hauling hard on ropes on the pitching wooden deck of a schooner, lit by a swinging oil lantern, spray in the air. A photorealistic cinematic reconstruction of a night on Lake Huron in September 1894: a clear sky full of stars, a strong wind, rough dark water with whitecaps, lit only by the warm glow of oil lanterns and faint starlight. Every ship, rope, lantern and item of clothing is accurate for 1894, with no electric lights anywhere. People are seen from behind or in silhouette, with no faces. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -682,7 +682,7 @@
   "desc": "Night: a small steam boiler and winch on a schooner's deck, firelight glowing, steam rising",
   "optional": false,
   "img": 36,
-  "word": 106,
+  "word": 115,
   "prompt": "Medium shot at night of a small upright steam boiler and winch on the deck of a wooden schooner, firelight glowing through its open door, steam rising into the wind, a sailor's hands at a valve. A photorealistic cinematic reconstruction of a night on Lake Huron in September 1894: a clear sky full of stars, a strong wind, rough dark water with whitecaps, lit only by the warm glow of oil lanterns and faint starlight. Every ship, rope, lantern and item of clothing is accurate for 1894, with no electric lights anywhere. People are seen from behind or in silhouette, with no faces. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -693,7 +693,7 @@
   "desc": "Diagram: the Ironton running before the wind, off course",
   "optional": false,
   "gid": "G30",
-  "word": 119
+  "word": 128
  },
  {
   "sec": 4,
@@ -703,7 +703,7 @@
   "desc": "Night: a steamer's lights suddenly close ahead out of the dark",
   "optional": false,
   "img": 37,
-  "word": 130,
+  "word": 139,
   "prompt": "Shot at night from the deck of a schooner of the lights of a steamer suddenly close ahead out of the darkness, oil lanterns glowing white, red and green, a white bow wave, rough water between them. A photorealistic cinematic reconstruction of a night on Lake Huron in September 1894: a clear sky full of stars, a strong wind, rough dark water with whitecaps, lit only by the warm glow of oil lanterns and faint starlight. Every ship, rope, lantern and item of clothing is accurate for 1894, with no electric lights anywhere. People are seen from behind or in silhouette, with no faces. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -942,13 +942,23 @@
  },
  {
   "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "wooley was a short distance from",
+  "desc": "Quote card: \"Wooley was a short distance from me on a box. I swam to where he was.\" \u00b7 WILLIAM W. PARRY, IRONTON SAILOR, SURVIVOR",
+  "optional": false,
+  "gid": "G39",
+  "word": 78
+ },
+ {
+  "sec": 6,
   "kind": "F",
   "style": "Y",
   "cue": "within hours a passing steamer the",
   "desc": "Grey dawn: a wooden steamer slowing beside floating wreckage, a small boat being lowered, seen from far away",
   "optional": false,
   "img": 52,
-  "word": 78,
+  "word": 101,
   "prompt": "Wide shot at grey dawn from far away of a wooden steamer of the 1890s about 190 feet long, with a small pilothouse at the bow and one tall black smokestack at the stern, slowing on a lake littered with floating timbers, a small rowboat being lowered from her side. Shot as an 1890s black-and-white dry-plate photograph with a warm sepia tone, fine grain, soft contrast and slightly soft edges. Every ship, dock, building and item of clothing is accurate for the late nineteenth century on the Great Lakes. People are small in the frame or seen from behind. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -958,8 +968,8 @@
   "cue": "the charles hebard spotted them and",
   "desc": "Card: TWO RESCUED BY THE STEAMER CHARLES HEBARD",
   "optional": false,
-  "gid": "G39",
-  "word": 83
+  "gid": "G40",
+  "word": 106
  },
  {
   "sec": 6,
@@ -968,8 +978,8 @@
   "cue": "the other five were lost her",
   "desc": "Card: FIVE LOST (a quiet card)",
   "optional": false,
-  "gid": "G40",
-  "word": 95
+  "gid": "G41",
+  "word": 118
  },
  {
   "sec": 6,
@@ -979,7 +989,7 @@
   "desc": "1890s photograph: a newspaper office, a printing press and blank sheets, no faces",
   "optional": false,
   "img": 53,
-  "word": 104,
+  "word": 127,
   "prompt": "Wide shot inside an 1890s newspaper office: a large iron printing press, stacks of blank paper, type cases and hanging lamps, men small and seen from behind at the far end. Shot as an 1890s black-and-white dry-plate photograph with a warm sepia tone, fine grain, soft contrast and slightly soft edges. Every ship, dock, building and item of clothing is accurate for the late nineteenth century on the Great Lakes. People are small in the frame or seen from behind. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
@@ -989,608 +999,1231 @@
   "cue": "nobody knew where the ironton was",
   "desc": "Map: a wide area off Presque Isle: WHERE?",
   "optional": false,
-  "gid": "G41",
-  "word": 126
+  "gid": "G42",
+  "word": 149
  },
  {
   "sec": 7,
-  "kind": "G",
-  "style": "-",
-  "cue": "for a hundred and twenty three",
-  "desc": "Timeline: 1894 TO 2017 \u00b7 123 YEARS",
+  "kind": "R",
+  "style": "Y",
+  "cue": "and what about the moonlight the",
+  "desc": "The Moonlight under tow again",
   "optional": false,
-  "gid": "G42",
+  "img": 22,
   "word": 0
  },
  {
   "sec": 7,
-  "kind": "F",
-  "style": "L",
-  "cue": "ships passed over them",
-  "desc": "A modern lake freighter passing on grey Lake Huron",
-  "optional": false,
-  "img": 54,
-  "word": 14,
-  "prompt": "Wide shot of a long modern Great Lakes freighter passing on grey Lake Huron under an overcast sky, its plain hull and bridge at the stern. Shot as a modern colour landscape photograph of Lake Huron on the northeast Michigan shore: natural light, true-to-life colour, sharp detail, no people in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
- },
- {
-  "sec": 7,
   "kind": "G",
   "style": "-",
-  "cue": "nobody knew exactly where",
-  "desc": "Map: off Presque Isle, two question marks",
+  "cue": "she was launched in milwaukee in",
+  "desc": "Map: Milwaukee on Lake Michigan: THE MOONLIGHT, LAUNCHED 1874",
   "optional": false,
   "gid": "G43",
-  "word": 18
- },
- {
-  "sec": 7,
-  "kind": "G",
-  "style": "-",
-  "cue": "then in the summer of twenty",
-  "desc": "Card: SUMMER 2017",
-  "optional": false,
-  "gid": "G44",
-  "word": 22
+  "word": 12
  },
  {
   "sec": 7,
   "kind": "F",
-  "style": "M",
-  "cue": "the sanctuary's researchers teamed up with",
-  "desc": "2017: a small research boat on Lake Huron, crew seen from behind with equipment on deck",
+  "style": "Y",
+  "cue": "a big three masted schooner built",
+  "desc": "1874 photograph: a big new three-masted schooner afloat beside a Milwaukee shipyard, a crowd small on the shore",
+  "optional": false,
+  "img": 54,
+  "word": 21,
+  "prompt": "Wide shot of an elegant three-masted wooden schooner of the 1870s about 205 feet long, with a white hull, tall raked masts and a long bowsprit, newly launched and floating beside the wooden slipways of a Lake Michigan shipyard, her masts bare, a crowd of people in 1870s clothes small on the shore, wooden sheds behind. Shot as an 1890s black-and-white dry-plate photograph with a warm sepia tone, fine grain, soft contrast and slightly soft edges. Every ship, dock, building and item of clothing is accurate for the late nineteenth century on the Great Lakes. People are small in the frame or seen from behind. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 7,
+  "kind": "R",
+  "style": "Y",
+  "cue": "and she quickly became known across",
+  "desc": "The Moonlight under full sail again",
+  "optional": false,
+  "img": 20,
+  "word": 31
+ },
+ {
+  "sec": 7,
+  "kind": "F",
+  "style": "Y",
+  "cue": "in eighteen eighty she raced another",
+  "desc": "1880: two three-masted schooners racing side by side under full sail",
   "optional": false,
   "img": 55,
-  "word": 29,
-  "prompt": "Wide shot of a fifty-foot white aluminium research boat with a small cabin forward and an open work deck at the stern with an A-frame crane, on calm Lake Huron, two researchers in life vests seen from behind working on the open deck beside instrument cases. Shot as a modern colour documentary photograph of scientific work on Lake Huron off northeast Michigan in summer: natural light, true-to-life colour, sharp detail. People wear life vests and work clothes and are seen from behind or small in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+  "word": 46,
+  "prompt": "Wide shot of two elegant three-masted wooden schooners racing side by side across open water under full sail, every sail drawing, bow waves white, a bright breezy day. Shot as an 1890s black-and-white dry-plate photograph with a warm sepia tone, fine grain, soft contrast and slightly soft edges. Every ship, dock, building and item of clothing is accurate for the late nineteenth century on the Great Lakes. People are small in the frame or seen from behind. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "between buffalo and milwaukee",
+  "desc": "Map: Buffalo to Milwaukee across three lakes: THE RACE, 1880",
+  "optional": false,
+  "gid": "G44",
+  "word": 56
  },
  {
   "sec": 7,
   "kind": "F",
-  "style": "M",
-  "cue": "drones in the air",
-  "desc": "A small quadcopter drone flying over a research boat on the lake",
+  "style": "Y",
+  "cue": "a storm caught them on the",
+  "desc": "1880: storm clouds and rain sweeping over the lake, two schooners heeling far apart",
   "optional": false,
   "img": 56,
-  "word": 43,
-  "prompt": "Medium shot of a small white quadcopter drone in flight a few feet above the open deck of a research boat on the lake, a researcher seen from behind holding its controller. Shot as a modern colour documentary photograph of scientific work on Lake Huron off northeast Michigan in summer: natural light, true-to-life colour, sharp detail. People wear life vests and work clothes and are seen from behind or small in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+  "word": 60,
+  "prompt": "Very wide shot of dark storm clouds and grey curtains of rain sweeping across a wide lake, two three-masted schooners far apart heeling hard under shortened sail, whitecaps everywhere. Shot as an 1890s black-and-white dry-plate photograph with a warm sepia tone, fine grain, soft contrast and slightly soft edges. Every ship, dock, building and item of clothing is accurate for the late nineteenth century on the Great Lakes. People are small in the frame or seen from behind. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 7,
+  "kind": "F",
+  "style": "Y",
+  "cue": "the moonlight ran for shelter",
+  "desc": "A schooner with reefed sails running in between two harbour piers in a storm",
+  "optional": false,
+  "img": 57,
+  "word": 67,
+  "prompt": "Wide shot of a three-masted wooden schooner with reefed sails running in between two long wooden harbour piers during a storm, waves breaking over the pier ends, a small lighthouse on one pier, rain in the air. Shot as an 1890s black-and-white dry-plate photograph with a warm sepia tone, fine grain, soft contrast and slightly soft edges. Every ship, dock, building and item of clothing is accurate for the late nineteenth century on the Great Lakes. People are small in the frame or seen from behind. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 7,
+  "kind": "F",
+  "style": "Y",
+  "cue": "the porter kept going and lost",
+  "desc": "A schooner dismasted in heavy seas, broken masts and rigging hanging over her side, nobody in the water",
+  "optional": false,
+  "img": 58,
+  "word": 72,
+  "prompt": "Wide shot of a three-masted wooden schooner in heavy seas with two of her masts broken off, the wreckage of masts, sails and rigging hanging over her side into the waves, the deck awash. Nobody in the water. Shot as an 1890s black-and-white dry-plate photograph with a warm sepia tone, fine grain, soft contrast and slightly soft edges. Every ship, dock, building and item of clothing is accurate for the late nineteenth century on the Great Lakes. People are small in the frame or seen from behind. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "accounts still disagree about who really",
+  "desc": "Card: WHO WON? ACCOUNTS STILL DISAGREE",
+  "optional": false,
+  "gid": "G45",
+  "word": 80
  },
  {
   "sec": 7,
   "kind": "F",
   "style": "M",
-  "cue": "and robot submarines that map the",
-  "desc": "A yellow torpedo-shaped robot submarine being lowered into the lake from a boat",
-  "optional": false,
-  "img": 57,
-  "word": 47,
-  "prompt": "Medium shot of a bright yellow torpedo-shaped robot submarine about six feet long, hanging from a small crane at the stern of a research boat just above calm water, a researcher in a life vest guiding it, seen from behind. Shot as a modern colour documentary photograph of scientific work on Lake Huron off northeast Michigan in summer: natural light, true-to-life colour, sharp detail. People wear life vests and work clothes and are seen from behind or small in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
- },
- {
-  "sec": 7,
-  "kind": "G",
-  "style": "-",
-  "cue": "the plan was to survey a",
-  "desc": "Map: a survey area off Presque Isle: 100 SQUARE MILES \u00b7 NEVER MAPPED",
-  "optional": false,
-  "gid": "G45",
-  "word": 57
- },
- {
-  "sec": 7,
-  "kind": "G",
-  "style": "-",
-  "cue": "they found two lost ships",
-  "desc": "Card: TWO LOST SHIPS FOUND",
-  "optional": false,
-  "gid": "G46",
-  "word": 73
- },
- {
-  "sec": 7,
-  "kind": "F",
-  "style": "D",
-  "cue": "one was a steamer called the",
-  "desc": "Under water: the wreck of a steel steamer on the bottom in darkness",
-  "optional": false,
-  "img": 58,
-  "word": 78,
-  "prompt": "Wide shot of the wreck of a steel steamer lying upright on the floor of a deep lake, a flat plain of fine grey-brown silt, her rounded hull plates and a deckhouse lit by lamps against total blackness. Shot as a real underwater photograph taken by a remotely operated vehicle hundreds of feet down in cold, clear Lake Huron. The only light is the cold white light of the vehicle's own lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water. The old wood is dark brown and grey, sound and whole, with a thin dusting of fine silt. Muted, cold colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
- },
- {
-  "sec": 7,
-  "kind": "G",
-  "style": "-",
-  "cue": "sunk after a collision in fog",
-  "desc": "Name card: CHOCTAW \u00b7 STEEL STEAMER \u00b7 COLLISION IN FOG \u00b7 1915",
-  "optional": false,
-  "gid": "G47",
-  "word": 85
- },
- {
-  "sec": 7,
-  "kind": "G",
-  "style": "-",
-  "cue": "the other in about three hundred",
-  "desc": "Depth: ABOUT 300 FT \u00b7 THE OHIO",
-  "optional": false,
-  "gid": "G48",
-  "word": 94
- },
- {
-  "sec": 7,
-  "kind": "G",
-  "style": "-",
-  "cue": "on the robot's sonar picture two",
-  "desc": "Sonar picture, drawn: a long hull with two upright masts and their shadows: TWO MASTS STANDING",
-  "optional": false,
-  "gid": "G49",
-  "word": 106
- },
- {
-  "sec": 7,
-  "kind": "F",
-  "style": "D",
-  "cue": "fore and aft",
-  "desc": "Under water: the Ohio's pilothouse at her bow and a mast rising behind it, in the lights",
+  "cue": "she was so admired that according",
+  "desc": "Today: a modern three-masted wooden schooner under sail on Lake Michigan, plain hull",
   "optional": false,
   "img": 59,
-  "word": 118,
-  "prompt": "Medium shot of the wreck of an 1870s wooden steam freighter sitting upright on the floor of a deep lake, a flat plain of fine grey-brown silt, a small square wooden pilothouse at her bow and a wooden mast still standing behind it, seen from slightly above and in front, the lights of a robot on her pilothouse and the mast rising behind it into the dark. Shot as a real underwater photograph taken by a remotely operated vehicle hundreds of feet down in cold, clear Lake Huron. The only light is the cold white light of the vehicle's own lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water. The old wood is dark brown and grey, sound and whole, with a thin dusting of fine silt. Muted, cold colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+  "word": 87,
+  "prompt": "Wide shot of a modern three-masted wooden schooner built in the old style, sailing under full canvas on a sunny day on Lake Michigan, a city skyline faint on the far shore, people small on her deck. Shot as a modern colour documentary photograph of scientific work on Lake Huron off northeast Michigan in summer: natural light, true-to-life colour, sharp detail. People wear life vests and work clothes and are seen from behind or small in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
   "sec": 7,
   "kind": "G",
   "style": "-",
-  "cue": "a maritime historian charles labadie said",
-  "desc": "Quote card: \"Virtually all of their rigging and deck hardware is intact.\" \u00b7 CHARLES LABADIE, MARITIME HISTORIAN",
+  "cue": "the denis sullivan",
+  "desc": "Name card: THE DENIS SULLIVAN \u00b7 A MODERN SCHOONER \u00b7 CARRIES THE NAME OF THE MOONLIGHT'S CAPTAIN",
+  "optional": false,
+  "gid": "G46",
+  "word": 110
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "but by eighteen ninety four her",
+  "desc": "Card: 1894 \u00b7 A BARGE ON A TOWLINE",
+  "optional": false,
+  "gid": "G47",
+  "word": 113
+ },
+ {
+  "sec": 7,
+  "kind": "F",
+  "style": "Y",
+  "cue": "when a gale drove her ashore",
+  "desc": "1895: a three-masted schooner driven ashore on a rocky Lake Superior beach in a gale, waves breaking around her",
+  "optional": false,
+  "img": 60,
+  "word": 143,
+  "prompt": "Wide shot in a gale of an elegant three-masted wooden schooner of the 1870s about 205 feet long, with a white hull, tall raked masts and a long bowsprit, her paint worn and her sails furled, driven ashore on a rocky Lake Superior beach, big waves breaking white around her hull. Shot as an 1890s black-and-white dry-plate photograph with a warm sepia tone, fine grain, soft contrast and slightly soft edges. Every ship, dock, building and item of clothing is accurate for the late nineteenth century on the Great Lakes. People are small in the frame or seen from behind. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "she was pulled off the beach",
+  "desc": "Card: 29 SEPTEMBER 1895 \u00b7 ASHORE AT MARQUETTE \u00b7 PULLED OFF, BACK TO WORK",
+  "optional": false,
+  "gid": "G48",
+  "word": 149
+ },
+ {
+  "sec": 7,
+  "kind": "F",
+  "style": "Y",
+  "cue": "then in september of nineteen oh",
+  "desc": "1903: a schooner barge low in the water in a gale, a steamer close alongside, seen from far away",
+  "optional": false,
+  "img": 61,
+  "word": 158,
+  "prompt": "Very wide shot from far away in a gale of a three-masted schooner barge riding very low in the water, a steamer pulled close alongside her, rough grey waves, a dark island on the horizon. Shot as an 1890s black-and-white dry-plate photograph with a warm sepia tone, fine grain, soft contrast and slightly soft edges. Every ship, dock, building and item of clothing is accurate for the late nineteenth century on the Great Lakes. People are small in the frame or seen from behind. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "near the apostle islands in lake",
+  "desc": "Map: Lake Superior, the Apostle Islands and Michigan Island",
+  "optional": false,
+  "gid": "G49",
+  "word": 172
+ },
+ {
+  "sec": 7,
+  "kind": "F",
+  "style": "Y",
+  "cue": "she began taking on water faster",
+  "desc": "1903: men working a big hand pump on a schooner's deck in a gale, water across the deck, seen from behind",
+  "optional": false,
+  "img": 62,
+  "word": 179,
+  "prompt": "Medium shot from behind of sailors in oilskins working the long handles of a big wooden hand pump on the deck of a schooner barge in a gale, water washing across the deck, a grey stormy sky. Shot as an 1890s black-and-white dry-plate photograph with a warm sepia tone, fine grain, soft contrast and slightly soft edges. Every ship, dock, building and item of clothing is accurate for the late nineteenth century on the Great Lakes. People are small in the frame or seen from behind. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 7,
+  "kind": "F",
+  "style": "Y",
+  "cue": "her crew jumped across to the",
+  "desc": "1903, seen from far away: men small leaping from a low schooner barge onto a steamer's deck alongside in heavy seas",
+  "optional": false,
+  "img": 63,
+  "word": 191,
+  "prompt": "Very wide shot from far away of a wooden steamer pulled close alongside a three-masted schooner barge that is riding very low in heavy grey seas, tiny figures of sailors stepping and leaping across from the barge to the steamer's deck. Shot as an 1890s black-and-white dry-plate photograph with a warm sepia tone, fine grain, soft contrast and slightly soft edges. Every ship, dock, building and item of clothing is accurate for the late nineteenth century on the Great Lakes. People are small in the frame or seen from behind. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "every one of them was saved",
+  "desc": "Card: MOONLIGHT \u00b7 1903 \u00b7 EVERY ONE OF HER CREW SAVED",
   "optional": false,
   "gid": "G50",
-  "word": 121
+  "word": 202
+ },
+ {
+  "sec": 7,
+  "kind": "F",
+  "style": "D",
+  "cue": "today she lies about two hundred",
+  "desc": "Under water in Lake Superior: broken timbers of a big wooden hull and a small iron steam boiler on the bottom, in the lights",
+  "optional": false,
+  "img": 64,
+  "word": 208,
+  "prompt": "Wide shot on the floor of a deep lake, a flat plain of fine grey-brown silt, of the broken-up remains of a big wooden ship: long heavy timbers and planks spread across the silt, a small upright iron steam boiler lying among them, an iron windlass nearby, lit by lamps, black water beyond. Shot as a real underwater photograph taken by a remotely operated vehicle hundreds of feet down in cold, clear Lake Huron. The only light is the cold white light of the vehicle's own lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water. The old wood is dark brown and grey, sound and whole, with a thin dusting of fine silt. Muted, cold colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
   "sec": 7,
   "kind": "G",
   "style": "-",
-  "cue": "the ironton is number fifteen in",
-  "desc": "Atlas card: THE GREAT LAKES SHIPWRECK ATLAS \u00b7 No. 15 IRONTON \u00b7 LINK IN THE DESCRIPTION",
+  "cue": "seven miles east of michigan island",
+  "desc": "Depth and map: ABOUT 240 FT \u00b7 7 MILES EAST OF MICHIGAN ISLAND",
   "optional": false,
   "gid": "G51",
-  "word": 141
+  "word": 218
+ },
+ {
+  "sec": 7,
+  "kind": "F",
+  "style": "D",
+  "cue": "her name can still be read",
+  "desc": "Under water: an old wooden-stock anchor lying on the bottom of Lake Superior",
+  "optional": false,
+  "img": 65,
+  "word": 224,
+  "prompt": "Medium shot of a large old anchor with a wooden stock and iron arms lying on the floor of a deep lake, a flat plain of fine grey-brown silt, lit by lamps, plain and unmarked, black water beyond. Shot as a real underwater photograph taken by a remotely operated vehicle hundreds of feet down in cold, clear Lake Huron. The only light is the cold white light of the vehicle's own lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water. The old wood is dark brown and grey, sound and whole, with a thin dusting of fine silt. Muted, cold colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
   "sec": 7,
   "kind": "G",
   "style": "-",
-  "cue": "but in all those hundred square",
-  "desc": "The survey map, filled: NO IRONTON",
+  "cue": "so we know where the moonlight",
+  "desc": "Map: MOONLIGHT, FOUND (Lake Superior) \u00b7 IRONTON, ? (Lake Huron)",
   "optional": false,
   "gid": "G52",
-  "word": 183
+  "word": 235
  },
  {
   "sec": 8,
   "kind": "G",
   "style": "-",
-  "cue": "two years later in twenty nineteen",
-  "desc": "Card: 2019",
+  "cue": "for a hundred and twenty three",
+  "desc": "Timeline: 1894 TO 2017 \u00b7 123 YEARS",
   "optional": false,
   "gid": "G53",
   "word": 0
  },
  {
   "sec": 8,
+  "kind": "F",
+  "style": "L",
+  "cue": "ships passed over them",
+  "desc": "A modern lake freighter passing on grey Lake Huron",
+  "optional": false,
+  "img": 66,
+  "word": 14,
+  "prompt": "Wide shot of a long modern Great Lakes freighter passing on grey Lake Huron under an overcast sky, its plain hull and bridge at the stern. Shot as a modern colour landscape photograph of Lake Huron on the northeast Michigan shore: natural light, true-to-life colour, sharp detail, no people in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "nobody knew exactly where",
+  "desc": "Map: off Presque Isle, two question marks",
+  "optional": false,
+  "gid": "G54",
+  "word": 18
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "in the year two thousand the",
+  "desc": "Card: 2000 \u00b7 THE FIRST NATIONAL MARINE SANCTUARY IN THE GREAT LAKES",
+  "optional": false,
+  "gid": "G55",
+  "word": 22
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "and in twenty fourteen the sanctuary",
+  "desc": "Map: the sanctuary in 2000, then much bigger in 2014",
+  "optional": false,
+  "gid": "G56",
+  "word": 42
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "in the summer of twenty seventeen",
+  "desc": "Card: SUMMER 2017",
+  "optional": false,
+  "gid": "G57",
+  "word": 67
+ },
+ {
+  "sec": 8,
+  "kind": "F",
+  "style": "M",
+  "cue": "they teamed up with noaa's ocean",
+  "desc": "2017: a small research boat on Lake Huron, crew seen from behind with equipment on deck",
+  "optional": false,
+  "img": 67,
+  "word": 73,
+  "prompt": "Wide shot of a fifty-foot white aluminium research boat with a small cabin forward and an open work deck at the stern with an A-frame crane, on calm Lake Huron, two researchers in life vests seen from behind working on the open deck beside instrument cases. Shot as a modern colour documentary photograph of scientific work on Lake Huron off northeast Michigan in summer: natural light, true-to-life colour, sharp detail. People wear life vests and work clothes and are seen from behind or small in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 8,
+  "kind": "F",
+  "style": "M",
+  "cue": "drones in the air",
+  "desc": "A small quadcopter drone flying over a research boat on the lake",
+  "optional": false,
+  "img": 68,
+  "word": 85,
+  "prompt": "Medium shot of a small white quadcopter drone in flight a few feet above the open deck of a research boat on the lake, a researcher seen from behind holding its controller. Shot as a modern colour documentary photograph of scientific work on Lake Huron off northeast Michigan in summer: natural light, true-to-life colour, sharp detail. People wear life vests and work clothes and are seen from behind or small in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 8,
+  "kind": "F",
+  "style": "M",
+  "cue": "and robot submarines that map the",
+  "desc": "A yellow torpedo-shaped robot submarine being lowered into the lake from a boat",
+  "optional": false,
+  "img": 69,
+  "word": 89,
+  "prompt": "Medium shot of a bright yellow torpedo-shaped robot submarine about six feet long, hanging from a small crane at the stern of a research boat just above calm water, a researcher in a life vest guiding it, seen from behind. Shot as a modern colour documentary photograph of scientific work on Lake Huron off northeast Michigan in summer: natural light, true-to-life colour, sharp detail. People wear life vests and work clothes and are seen from behind or small in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the plan was to survey a",
+  "desc": "Map: a survey area off Presque Isle: 100 SQUARE MILES \u00b7 NEVER MAPPED",
+  "optional": false,
+  "gid": "G58",
+  "word": 99
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "they found two lost ships",
+  "desc": "Card: TWO LOST SHIPS FOUND",
+  "optional": false,
+  "gid": "G59",
+  "word": 115
+ },
+ {
+  "sec": 8,
+  "kind": "F",
+  "style": "D",
+  "cue": "one was a steamer called the",
+  "desc": "Under water: the wreck of a steel steamer on the bottom in darkness",
+  "optional": false,
+  "img": 70,
+  "word": 120,
+  "prompt": "Wide shot of the wreck of a steel steamer lying upright on the floor of a deep lake, a flat plain of fine grey-brown silt, her rounded hull plates and a deckhouse lit by lamps against total blackness. Shot as a real underwater photograph taken by a remotely operated vehicle hundreds of feet down in cold, clear Lake Huron. The only light is the cold white light of the vehicle's own lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water. The old wood is dark brown and grey, sound and whole, with a thin dusting of fine silt. Muted, cold colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "sunk after a collision in fog",
+  "desc": "Name card: CHOCTAW \u00b7 STEEL STEAMER \u00b7 COLLISION IN FOG \u00b7 1915",
+  "optional": false,
+  "gid": "G60",
+  "word": 127
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "her captain and his whole crew",
+  "desc": "Card: CHOCTAW \u00b7 THE CAPTAIN AND ALL 21 CREW RESCUED",
+  "optional": false,
+  "gid": "G61",
+  "word": 136
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "when they found the choctaw she",
+  "desc": "Quote card: \"When they found the Choctaw, I got so excited I got tears in my eyes.\" \u00b7 THE CAPTAIN'S GRANDDAUGHTER, 2017",
+  "optional": false,
+  "gid": "G62",
+  "word": 152
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the other in about three hundred",
+  "desc": "Depth: ABOUT 300 FT \u00b7 THE OHIO",
+  "optional": false,
+  "gid": "G63",
+  "word": 170
+ },
+ {
+  "sec": 8,
+  "kind": "F",
+  "style": "D",
+  "cue": "a robot submarine from michigan tech",
+  "desc": "Under water: a yellow torpedo-shaped robot submarine gliding just above a dark lake floor, a faint shipwreck shape ahead",
+  "optional": false,
+  "img": 71,
+  "word": 182,
+  "prompt": "Wide shot of a bright yellow torpedo-shaped robot submarine about six feet long, gliding a few feet above the floor of a deep lake, a flat plain of fine grey-brown silt, in dim blue-black water, its small light on, and far ahead in the gloom the faint outline of a sunken ship's masts. Shot as a real underwater photograph taken by a remotely operated vehicle hundreds of feet down in cold, clear Lake Huron. The only light is the cold white light of the vehicle's own lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water. The old wood is dark brown and grey, sound and whole, with a thin dusting of fine silt. Muted, cold colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 8,
+  "kind": "F",
+  "style": "M",
+  "cue": "and that summer a robot camera",
+  "desc": "A small underwater robot being lowered from the stern of a research boat",
+  "optional": false,
+  "img": 72,
+  "word": 193,
+  "prompt": "Medium shot of a compact underwater robot about the size of a large suitcase, a boxy dark frame with small thrusters, a dome camera and bright lamps, trailing one thin cable, being lowered on its cable from the stern of a research boat into calm water, two researchers in life vests seen from behind. Shot as a modern colour documentary photograph of scientific work on Lake Huron off northeast Michigan in summer: natural light, true-to-life colour, sharp detail. People wear life vests and work clothes and are seen from behind or small in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "on the robot's sonar picture two",
+  "desc": "Sonar picture, drawn: a long hull with two upright masts and their shadows: TWO MASTS STANDING",
+  "optional": false,
+  "gid": "G64",
+  "word": 210
+ },
+ {
+  "sec": 8,
+  "kind": "F",
+  "style": "D",
+  "cue": "her pilothouse was still there at",
+  "desc": "Under water: the Ohio's pilothouse at her bow and a mast rising behind it, in the lights",
+  "optional": false,
+  "img": 73,
+  "word": 225,
+  "prompt": "Medium shot of the wreck of an 1870s wooden steam freighter sitting upright on the floor of a deep lake, a flat plain of fine grey-brown silt, a small square wooden pilothouse at her bow and a wooden mast still standing behind it, seen from slightly above and in front, the lights of a robot on her pilothouse and the mast rising behind it into the dark. Shot as a real underwater photograph taken by a remotely operated vehicle hundreds of feet down in cold, clear Lake Huron. The only light is the cold white light of the vehicle's own lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water. The old wood is dark brown and grey, sound and whole, with a thin dusting of fine silt. Muted, cold colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "a maritime historian charles labadie said",
+  "desc": "Quote card: \"Virtually all of their rigging and deck hardware is intact.\" \u00b7 CHARLES LABADIE, MARITIME HISTORIAN",
+  "optional": false,
+  "gid": "G65",
+  "word": 233
+ },
+ {
+  "sec": 8,
+  "kind": "R",
+  "style": "D",
+  "cue": "a wooden ship a hundred and",
+  "desc": "The Ohio's mast again",
+  "optional": false,
+  "img": 9,
+  "word": 253
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "how is that even possible",
+  "desc": "Question: HOW IS THAT EVEN POSSIBLE?",
+  "optional": false,
+  "gid": "G66",
+  "word": 270
+ },
+ {
+  "sec": 9,
+  "kind": "F",
+  "style": "O",
+  "cue": "in the ocean wooden wrecks are",
+  "desc": "Under the sea: the timbers of an old wooden wreck riddled with holes and crusted with growth, fish around it",
+  "optional": false,
+  "img": 74,
+  "word": 0,
+  "prompt": "Close shot of the old wooden timbers of a shipwreck on a sandy sea floor, the wood riddled with small holes and crusted with marine growth, rusted iron fittings, small fish swimming around it. Shot as a real underwater photograph in a warm, salty sea for comparison: blue-green water, sunlight from above, sharp detail, natural colours. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "and salt water rusts metal fast",
+  "desc": "Diagram: SALT WATER: CREATURES EAT THE WOOD, METAL RUSTS FAST",
+  "optional": false,
+  "gid": "G67",
+  "word": 11
+ },
+ {
+  "sec": 9,
+  "kind": "R",
+  "style": "D",
+  "cue": "noaa says lake huron's cold fresh",
+  "desc": "The sharp old timbers in Lake Huron again",
+  "optional": false,
+  "img": 14,
+  "word": 17
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "holds back the creatures that harm",
+  "desc": "Card: COLD + FRESH = SLOWER DECAY (NOAA)",
+  "optional": false,
+  "gid": "G68",
+  "word": 24
+ },
+ {
+  "sec": 9,
+  "kind": "F",
+  "style": "L",
+  "cue": "depth matters too in shallow water",
+  "desc": "Winter: ice heaped along a rocky Lake Huron shore",
+  "optional": false,
+  "img": 75,
+  "word": 36,
+  "prompt": "Wide shot in winter of thick slabs of white and blue ice heaped and broken along a rocky Lake Huron shore, grey open water beyond, a cold pale sky. Shot as a modern colour landscape photograph of Lake Huron on the northeast Michigan shore: natural light, true-to-life colour, sharp detail, no people in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 9,
+  "kind": "F",
+  "style": "L",
+  "cue": "ice storms and waves pound a",
+  "desc": "Storm waves breaking white over a rocky shoal in Lake Huron",
+  "optional": false,
+  "img": 76,
+  "word": 42,
+  "prompt": "Wide shot of big storm waves breaking white over a shallow rocky shoal out in Lake Huron, spray blowing off the crests, a dark sky, a low island far off. Shot as a modern colour landscape photograph of Lake Huron on the northeast Michigan shore: natural light, true-to-life colour, sharp detail, no people in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "one ship in this sanctuary a",
+  "desc": "Name card: NORDMEER \u00b7 GERMAN FREIGHTER \u00b7 AGROUND 1966",
+  "optional": false,
+  "gid": "G69",
+  "word": 52
+ },
+ {
+  "sec": 9,
+  "kind": "F",
+  "style": "K",
+  "cue": "ran aground here in nineteen sixty",
+  "desc": "1966: a large steel cargo ship aground on a shoal in grey November water, upright, waves around her",
+  "optional": false,
+  "img": 77,
+  "word": 63,
+  "prompt": "Wide shot of a large 1950s steel ocean cargo ship, with a dark hull, a white superstructure and tall cargo masts with booms, stranded upright on a shallow shoal in grey November water, waves breaking against her hull, a low island behind. Shot as a colour photograph on 1960s to 1980s film: slightly faded warm colour, fine grain, soft natural light, everything accurate for the period, no people in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "in about thirty five feet of",
+  "desc": "Depth: ABOUT 35 FT",
+  "optional": false,
+  "gid": "G70",
+  "word": 70
+ },
+ {
+  "sec": 9,
+  "kind": "F",
+  "style": "K",
+  "cue": "for decades part of her stood",
+  "desc": "1980s: the rusting superstructure of a wrecked ship standing above the water on a shoal, gulls",
+  "optional": false,
+  "img": 78,
+  "word": 77,
+  "prompt": "Wide shot of the rusting steel superstructure and broken bow of a wrecked cargo ship standing above the water on a shallow shoal, streaked with rust, gulls perched on it, calm water around it. Shot as a colour photograph on 1960s to 1980s film: slightly faded warm colour, fine grain, soft natural light, everything accurate for the period, no people in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 9,
+  "kind": "F",
+  "style": "L",
+  "cue": "ice and waves have since knocked",
+  "desc": "Today: calm water over a shoal off an island, nothing above the surface, a faint dark shape below",
+  "optional": false,
+  "img": 79,
+  "word": 86,
+  "prompt": "Wide shot of calm, clear water over a shallow shoal off a low wooded island, nothing at all above the surface, only a faint dark shape visible under the water. Shot as a modern colour landscape photograph of Lake Huron on the northeast Michigan shore: natural light, true-to-life colour, sharp detail, no people in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "until nothing shows above the water",
+  "desc": "Diagram: NORDMEER 1966, 2010, TODAY (all below the surface)",
+  "optional": false,
+  "gid": "G71",
+  "word": 94
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "hundreds of feet down a wreck",
+  "desc": "Diagram: SURFACE: ICE AND WAVES \u00b7 35 FT: BATTERED \u00b7 HUNDREDS OF FEET: STILL",
+  "optional": false,
+  "gid": "G72",
+  "word": 102
+ },
+ {
+  "sec": 9,
+  "kind": "R",
+  "style": "D",
+  "cue": "and noaa says that is where",
+  "desc": "The Ohio's pilothouse again",
+  "optional": false,
+  "img": 8,
+  "word": 116
+ },
+ {
+  "sec": 9,
+  "kind": "F",
+  "style": "Q",
+  "cue": "but even down there something has",
+  "desc": "Under water: small striped mussels clustered thickly over old wooden planks, in a lamp's light",
+  "optional": false,
+  "img": 80,
+  "word": 129,
+  "prompt": "Close shot of old wooden ship planks under water completely carpeted with thousands of small pale striped mussels packed tightly together, in the white light of a lamp, black water beyond. Shot as a real underwater photograph taken by a remotely operated vehicle deep in cold, clear Lake Huron, lit only by the vehicle's cold white lamps fading into total blackness, tiny particles drifting, sharp detail, muted natural colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "in the late nineteen eighties mussels",
+  "desc": "Map: the Black and Caspian Seas to the Great Lakes: LATE 1980s \u00b7 SHIPS' BALLAST WATER",
+  "optional": false,
+  "gid": "G73",
+  "word": 136
+ },
+ {
+  "sec": 9,
+  "kind": "F",
+  "style": "L",
+  "cue": "most likely in the ballast water",
+  "desc": "A large ocean-going cargo ship on a wide river at the entrance to the Great Lakes, plain hull",
+  "optional": false,
+  "img": 81,
+  "word": 156,
+  "prompt": "Wide shot of a large modern ocean-going cargo ship with its bridge at the stern, sailing up a wide river between low green shores on a summer day, its hull plain. Shot as a modern colour landscape photograph of Lake Huron on the northeast Michigan shore: natural light, true-to-life colour, sharp detail, no people in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 9,
+  "kind": "F",
+  "style": "Q",
+  "cue": "one of them the quagga mussel",
+  "desc": "Close: a cluster of quagga mussels on a hard surface deep under water, pale striped shells, lamp light",
+  "optional": false,
+  "img": 82,
+  "word": 165,
+  "prompt": "Macro close shot of a cluster of quagga mussels, small rounded shells about an inch long with pale tan and brown stripes, clinging to a hard dark surface, their shells slightly open, lit by a lamp, particles drifting. Shot as a real underwater photograph taken by a remotely operated vehicle deep in cold, clear Lake Huron, lit only by the vehicle's cold white lamps fading into total blackness, tiny particles drifting, sharp detail, muted natural colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "noaa photographed an anchor on one",
+  "desc": "Drawing: THE SAME ANCHOR \u00b7 2003: A FEW MUSSELS \u00b7 2008: COMPLETELY COVERED",
+  "optional": false,
+  "gid": "G74",
+  "word": 176
+ },
+ {
+  "sec": 9,
+  "kind": "F",
+  "style": "Q",
+  "cue": "by two thousand eight it was",
+  "desc": "Under water: an old iron anchor on a wreck completely covered in mussels, in a lamp's light",
+  "optional": false,
+  "img": 83,
+  "word": 197,
+  "prompt": "Medium shot of an old iron anchor resting against the rail of a sunken wooden ship, so thickly covered in small striped mussels that its shape is blurred, lit by a lamp, black water beyond. Shot as a real underwater photograph taken by a remotely operated vehicle deep in cold, clear Lake Huron, lit only by the vehicle's cold white lamps fading into total blackness, tiny particles drifting, sharp detail, muted natural colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 9,
+  "kind": "F",
+  "style": "L",
+  "cue": "the mussels have made the water",
+  "desc": "Looking down through very clear water from a boat at the outline of an old wreck on the bottom",
+  "optional": false,
+  "img": 84,
+  "word": 205,
+  "prompt": "Shot looking straight down from a boat through very clear blue-green water at the long outline of an old wooden shipwreck lying on a pale sandy bottom far below, sunlight rippling over it. Shot as a modern colour landscape photograph of Lake Huron on the northeast Michigan shore: natural light, true-to-life colour, sharp detail, no people in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "but research on another cold lake",
+  "desc": "Card: RESEARCH IN ANOTHER COLD LAKE: MUSSELS MAY SPEED UP THE RUSTING OF IRON",
+  "optional": false,
+  "gid": "G75",
+  "word": 222
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "nobody knows yet what that will",
+  "desc": "Card: NOBODY KNOWS YET",
+  "optional": false,
+  "gid": "G76",
+  "word": 239
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "the ironton is number fifteen in",
+  "desc": "Atlas card: THE GREAT LAKES SHIPWRECK ATLAS \u00b7 No. 15 IRONTON \u00b7 IN THE DESCRIPTION AND THE PINNED COMMENT",
+  "optional": false,
+  "gid": "G77",
+  "word": 250
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "but in all those hundred square",
+  "desc": "The survey map, filled: NO IRONTON",
+  "optional": false,
+  "gid": "G78",
+  "word": 296
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "two years later in twenty nineteen",
+  "desc": "Card: 2019",
+  "optional": false,
+  "gid": "G79",
+  "word": 0
+ },
+ {
+  "sec": 10,
   "kind": "G",
   "style": "-",
   "cue": "the sanctuary came back with ocean",
   "desc": "Name card: OCEAN EXPLORATION TRUST \u00b7 FOUNDED BY ROBERT BALLARD",
   "optional": false,
-  "gid": "G54",
+  "gid": "G80",
   "word": 6
  },
  {
-  "sec": 8,
+  "sec": 10,
   "kind": "G",
   "style": "-",
   "cue": "the explorer best known for finding",
   "desc": "Card: ROBERT BALLARD \u00b7 FOUND THE TITANIC, 1985",
   "optional": false,
-  "gid": "G55",
+  "gid": "G81",
   "word": 21
  },
  {
-  "sec": 8,
+  "sec": 10,
   "kind": "F",
   "style": "M",
   "cue": "they brought a twelve foot boat",
   "desc": "A small uncrewed survey boat about twelve feet long on calm water, antennas on a short mast, nobody aboard",
   "optional": false,
-  "img": 60,
+  "img": 85,
   "word": 29,
   "prompt": "Wide shot of a small uncrewed survey boat about twelve feet long, with a squat, low hull, a short mast of antennas and sensors, and nobody on board, moving slowly across glassy Lake Huron in morning light, a faint wake behind it. Shot as a modern colour documentary photograph of scientific work on Lake Huron off northeast Michigan in summer: natural light, true-to-life colour, sharp detail. People wear life vests and work clothes and are seen from behind or small in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
-  "sec": 8,
+  "sec": 10,
   "kind": "G",
   "style": "-",
-  "cue": "called ben with a high resolution",
-  "desc": "Diagram: BEN \u00b7 12 FT \u00b7 DRIVES ITSELF \u00b7 a fan of sonar beneath it",
+  "cue": "called ben built at the university",
+  "desc": "Diagram: BEN \u00b7 12 FT \u00b7 DRIVES ITSELF \u00b7 BUILT AT THE UNIVERSITY OF NEW HAMPSHIRE \u00b7 a fan of sonar beneath it",
   "optional": false,
-  "gid": "G56",
+  "gid": "G82",
   "word": 38
  },
  {
-  "sec": 8,
+  "sec": 10,
   "kind": "F",
   "style": "M",
   "cue": "working alongside noaa's research boat the",
   "desc": "A fifty-foot white research boat on Lake Huron at dawn",
   "optional": false,
-  "img": 61,
-  "word": 47,
+  "img": 86,
+  "word": 54,
   "prompt": "Wide shot at dawn of a fifty-foot white aluminium research boat with a small cabin forward and an open work deck at the stern with an A-frame crane, lying still on calm Lake Huron, its deck lights on, a pale sky. Shot as a modern colour documentary photograph of scientific work on Lake Huron off northeast Michigan in summer: natural light, true-to-life colour, sharp detail. People wear life vests and work clothes and are seen from behind or small in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
-  "sec": 8,
+  "sec": 10,
   "kind": "G",
   "style": "-",
   "cue": "they knew exactly where the ohio",
   "desc": "Map: OHIO, marked",
   "optional": false,
-  "gid": "G57",
-  "word": 60
+  "gid": "G83",
+  "word": 67
  },
  {
-  "sec": 8,
+  "sec": 10,
   "kind": "G",
   "style": "-",
   "cue": "and they studied the wind and",
   "desc": "Map: the wind of that night and the Ironton's likely drift from the collision",
   "optional": false,
-  "gid": "G58",
-  "word": 67
+  "gid": "G84",
+  "word": 74
  },
  {
-  "sec": 8,
+  "sec": 10,
   "kind": "G",
   "style": "-",
   "cue": "from that they drew a box",
   "desc": "Map: a SEARCH BOX drawn on the lake",
   "optional": false,
-  "gid": "G59",
-  "word": 90
+  "gid": "G85",
+  "word": 97
  },
  {
-  "sec": 8,
+  "sec": 10,
   "kind": "G",
   "style": "-",
   "cue": "and started mowing it with sonar",
   "desc": "Map: survey lines filling the box, back and forth",
   "optional": false,
-  "gid": "G60",
-  "word": 99
+  "gid": "G86",
+  "word": 106
  },
  {
-  "sec": 8,
+  "sec": 10,
   "kind": "F",
   "style": "M",
   "cue": "day after day",
   "desc": "A boat cabin at dusk, a screen glowing with coloured stripes of a depth map, an operator seen from behind",
   "optional": false,
-  "img": 62,
-  "word": 108,
+  "img": 87,
+  "word": 115,
   "prompt": "Medium shot inside the small cabin of a research boat at dusk from behind a researcher looking at a computer screen filled with bands of colour like a depth map, red, yellow, green and blue, with no writing on the screen, the window dark blue. Shot as a modern colour documentary photograph of scientific work on Lake Huron off northeast Michigan in summer: natural light, true-to-life colour, sharp detail. People wear life vests and work clothes and are seen from behind or small in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
-  "sec": 8,
+  "sec": 10,
   "kind": "G",
   "style": "-",
   "cue": "as the project came to its",
   "desc": "Map: the box mostly filled: NOTHING",
   "optional": false,
-  "gid": "G61",
-  "word": 111
+  "gid": "G87",
+  "word": 118
  },
  {
-  "sec": 8,
+  "sec": 10,
   "kind": "G",
   "style": "-",
   "cue": "so they made the box bigger",
   "desc": "Map: the box grows",
   "optional": false,
-  "gid": "G62",
-  "word": 129
+  "gid": "G88",
+  "word": 136
  },
  {
-  "sec": 8,
+  "sec": 10,
   "kind": "G",
   "style": "-",
   "cue": "and the sonar came back with",
   "desc": "Sonar picture, drawn: the shape of a three-masted ship on the bottom",
   "optional": false,
-  "gid": "G63",
-  "word": 135
+  "gid": "G89",
+  "word": 142
  },
  {
-  "sec": 8,
+  "sec": 10,
   "kind": "G",
   "style": "-",
   "cue": "one that matched the ironton's description",
   "desc": "The sonar shape beside the Ironton diagram: ABOUT 190 FT \u00b7 THREE MASTS",
   "optional": false,
-  "gid": "G64",
-  "word": 146
+  "gid": "G90",
+  "word": 153
  },
  {
-  "sec": 8,
-  "kind": "F",
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "the sonar was so sharp that",
+  "desc": "Sonar picture, drawn as a cloud of points: THE SHIP AS SHE SITS ON THE BOTTOM",
+  "optional": false,
+  "gid": "G91",
+  "word": 159
+ },
+ {
+  "sec": 10,
+  "kind": "R",
   "style": "M",
   "cue": "the next month a team from",
-  "desc": "A small underwater robot being lowered from the stern of a research boat",
+  "desc": "The robot camera going down again",
   "optional": false,
-  "img": 63,
-  "word": 152,
-  "prompt": "Medium shot of a compact underwater robot about the size of a large suitcase, a boxy dark frame with small thrusters, a dome camera and bright lamps, trailing one thin cable, being lowered on its cable from the stern of a research boat into calm water, two researchers in life vests seen from behind. Shot as a modern colour documentary photograph of scientific work on Lake Huron off northeast Michigan in summer: natural light, true-to-life colour, sharp detail. People wear life vests and work clothes and are seen from behind or small in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+  "img": 72,
+  "word": 187
  },
  {
-  "sec": 8,
+  "sec": 10,
   "kind": "F",
   "style": "D",
   "cue": "in noaa's words there was no",
   "desc": "Under water: the robot's lights on the Ironton's bow and bowsprit, the anchor at her side",
   "optional": false,
-  "img": 64,
-  "word": 169,
+  "img": 88,
+  "word": 204,
   "prompt": "Medium shot of the bow of the wreck of a three-masted wooden schooner about 190 feet long, sitting perfectly upright on the floor of a deep lake, a flat plain of fine grey-brown silt, her three wooden masts still standing, old rope rigging hanging from the spars, her deck, hatches and fittings in place, lit by the twin lamps of a small robot just in front of it: the bowsprit reaching out and an iron anchor hanging at the bow, black water all around. Shot as a real underwater photograph taken by a remotely operated vehicle hundreds of feet down in cold, clear Lake Huron. The only light is the cold white light of the vehicle's own lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water. The old wood is dark brown and grey, sound and whole, with a thin dusting of fine silt. Muted, cold colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
-  "sec": 8,
+  "sec": 10,
   "kind": "G",
   "style": "-",
   "cue": "the ironton had been found",
   "desc": "Card: IRONTON \u00b7 FOUND \u00b7 2019",
   "optional": false,
-  "gid": "G65",
-  "word": 176
+  "gid": "G92",
+  "word": 211
  },
  {
-  "sec": 9,
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "we have not only located a",
+  "desc": "Quote card: \"We have not only located a pristine shipwreck lost for over a century.\" \u00b7 JEFF GRAY, SANCTUARY SUPERINTENDENT, 2023",
+  "optional": false,
+  "gid": "G93",
+  "word": 216
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "the ohio and the ironton were",
+  "desc": "Map: OHIO and IRONTON, both found",
+  "optional": false,
+  "gid": "G94",
+  "word": 235
+ },
+ {
+  "sec": 11,
   "kind": "G",
   "style": "-",
   "cue": "the real footage of the ironton",
   "desc": "Card: THE REAL FOOTAGE: NOAA AND PARTNERS, LINKED BELOW \u00b7 THESE PICTURES ARE ILLUSTRATIONS",
   "optional": false,
-  "gid": "G66",
+  "gid": "G95",
   "word": 0
  },
  {
-  "sec": 9,
+  "sec": 11,
   "kind": "F",
   "style": "M",
   "cue": "in june of twenty twenty one",
   "desc": "2021: a Coast Guard icebreaking tug on Lake Huron, dark hull and white superstructure, plain",
   "optional": false,
-  "img": 65,
+  "img": 89,
   "word": 27,
   "prompt": "Wide shot of a Coast Guard icebreaking tug about 140 feet long on calm Lake Huron, with a black hull and a white superstructure, plain and unmarked, a pale summer sky. Shot as a modern colour documentary photograph of scientific work on Lake Huron off northeast Michigan in summer: natural light, true-to-life colour, sharp detail. People wear life vests and work clothes and are seen from behind or small in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
-  "sec": 9,
+  "sec": 11,
   "kind": "F",
   "style": "M",
   "cue": "working from a coast guard ship",
   "desc": "A larger underwater robot being craned over a ship's side, crew in hard hats seen from behind",
   "optional": false,
-  "img": 66,
+  "img": 90,
   "word": 49,
   "prompt": "Medium shot of a large yellow and black underwater robot about the size of a small car hanging from a crane over the side of a ship, two crew members in hard hats and life vests seen from behind guiding it. Shot as a modern colour documentary photograph of scientific work on Lake Huron off northeast Michigan in summer: natural light, true-to-life colour, sharp detail. People wear life vests and work clothes and are seen from behind or small in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
-  "sec": 9,
+  "sec": 11,
+  "kind": "R",
+  "style": "Y",
+  "cue": "to archaeologists she is more than",
+  "desc": "A steamer towing schooner barges again",
+  "optional": false,
+  "img": 17,
+  "word": 55
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "hauling wheat coal corn lumber and",
+  "desc": "Card: THE WORKHORSES OF THE LAKES \u00b7 WHEAT \u00b7 COAL \u00b7 CORN \u00b7 LUMBER \u00b7 IRON ORE",
+  "optional": false,
+  "gid": "G96",
+  "word": 74
+ },
+ {
+  "sec": 11,
   "kind": "F",
   "style": "D",
   "cue": "the camera moved along her hull",
   "desc": "Under water: moving along the Ironton's wooden hull, planks and fastenings in the moving light",
   "optional": false,
-  "img": 67,
-  "word": 55,
+  "img": 91,
+  "word": 95,
   "prompt": "Close tracking shot along the side of a sunken wooden ship: thick planks, wooden pegs and iron fastenings passing through a moving pool of white light, black water beyond. Shot as a real underwater photograph taken by a remotely operated vehicle hundreds of feet down in cold, clear Lake Huron. The only light is the cold white light of the vehicle's own lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water. The old wood is dark brown and grey, sound and whole, with a thin dusting of fine silt. Muted, cold colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
-  "sec": 9,
+  "sec": 11,
   "kind": "F",
   "style": "D",
   "cue": "three masts standing",
   "desc": "Looking up: three masts standing in a row into the dark",
   "optional": false,
-  "img": 68,
-  "word": 61,
+  "img": 92,
+  "word": 101,
   "prompt": "Wide shot looking up from the deck of the wreck of a three-masted wooden schooner about 190 feet long, sitting perfectly upright on the floor of a deep lake, a flat plain of fine grey-brown silt, her three wooden masts still standing, old rope rigging hanging from the spars, her deck, hatches and fittings in place, at three wooden masts standing in a row and rising into black water, lit from below. Shot as a real underwater photograph taken by a remotely operated vehicle hundreds of feet down in cold, clear Lake Huron. The only light is the cold white light of the vehicle's own lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water. The old wood is dark brown and grey, sound and whole, with a thin dusting of fine silt. Muted, cold colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
-  "sec": 9,
+  "sec": 11,
   "kind": "R",
   "style": "D",
   "cue": "rigging still attached to the spars",
   "desc": "The rigging again",
   "optional": false,
   "img": 5,
-  "word": 64
+  "word": 104
  },
  {
-  "sec": 9,
+  "sec": 11,
   "kind": "R",
   "style": "D",
   "cue": "an anchor at the bow",
   "desc": "The anchor again",
   "optional": false,
   "img": 6,
-  "word": 70
+  "word": 110
  },
  {
-  "sec": 9,
+  "sec": 11,
   "kind": "F",
   "style": "D",
   "cue": "and then at her stern it",
   "desc": "The ship's stern and rudder, the light moving toward something beyond it",
   "optional": false,
-  "img": 69,
-  "word": 75,
+  "img": 93,
+  "word": 115,
   "prompt": "Medium shot of the rounded wooden stern and large wooden rudder of the wreck of a three-masted wooden schooner about 190 feet long, sitting perfectly upright on the floor of a deep lake, a flat plain of fine grey-brown silt, her three wooden masts still standing, old rope rigging hanging from the spars, her deck, hatches and fittings in place, a pool of light moving across it toward the dark silt beyond. Shot as a real underwater photograph taken by a remotely operated vehicle hundreds of feet down in cold, clear Lake Huron. The only light is the cold white light of the vehicle's own lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water. The old wood is dark brown and grey, sound and whole, with a thin dusting of fine silt. Muted, cold colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
-  "sec": 9,
+  "sec": 11,
   "kind": "F",
   "style": "D",
   "cue": "still there",
   "desc": "THE LIFEBOAT: a small wooden rowboat resting on the silt behind the ship's stern, a rope running from it up to the ship",
   "optional": false,
-  "img": 70,
-  "word": 84,
+  "img": 94,
+  "word": 124,
   "prompt": "Wide shot on the floor of a deep lake, a flat plain of fine grey-brown silt, of a small open wooden rowboat about sixteen feet long, resting upright on the silt close behind the stern of a sunken three-masted wooden ship, an old rope running from the rowboat's bow up to the ship's stern, lit by a robot's lamps, black water all around. Quiet and still. Shot as a real underwater photograph taken by a remotely operated vehicle hundreds of feet down in cold, clear Lake Huron. The only light is the cold white light of the vehicle's own lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water. The old wood is dark brown and grey, sound and whole, with a thin dusting of fine silt. Muted, cold colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
-  "sec": 9,
+  "sec": 11,
   "kind": "F",
   "style": "D",
   "cue": "still tied to the ship",
   "desc": "Close: the old rope from the rowboat's bow rising to the ship's stern rail",
   "optional": false,
-  "img": 71,
-  "word": 86,
+  "img": 95,
+  "word": 126,
   "prompt": "Close shot of an old rope rising from the bow of a small wooden rowboat on the lake floor up to the stern rail of a sunken wooden ship above it, lightly coated in silt, particles drifting in the light. Shot as a real underwater photograph taken by a remotely operated vehicle hundreds of feet down in cold, clear Lake Huron. The only light is the cold white light of the vehicle's own lamps: a pool of light that fades quickly into total blackness. Tiny white particles drift through the water. The old wood is dark brown and grey, sound and whole, with a thin dusting of fine silt. Muted, cold colours. This is a deep freshwater lake, so there is no coral, no seaweed, no kelp, no starfish, no crabs and no colourful fish. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
-  "sec": 9,
+  "sec": 11,
   "kind": "G",
   "style": "-",
-  "cue": "the other survivor william parry had",
-  "desc": "Name plate: WILLIAM W. PARRY \u00b7 IRONTON SAILOR \u00b7 SURVIVOR",
+  "cue": "william parry the survivor who swam",
+  "desc": "Card: WILLIAM W. PARRY, 1894: NOBODY UNTIED THE LIFEBOAT'S LINE",
   "optional": false,
-  "gid": "G67",
-  "word": 91
+  "gid": "G97",
+  "word": 131
  },
  {
-  "sec": 9,
+  "sec": 11,
   "kind": "G",
   "style": "-",
   "cue": "then the ironton sank he said",
   "desc": "Quote card: \"Then the Ironton sank, taking the yawl with her.\" \u00b7 DULUTH NEWS TRIBUNE, 27 SEPTEMBER 1894",
   "optional": false,
-  "gid": "G68",
-  "word": 118
+  "gid": "G98",
+  "word": 161
  },
  {
-  "sec": 9,
+  "sec": 11,
   "kind": "R",
   "style": "D",
   "cue": "a hundred and twenty five years",
   "desc": "The lifeboat again",
   "optional": false,
-  "img": 70,
-  "word": 129
+  "img": 94,
+  "word": 172
  },
  {
-  "sec": 9,
+  "sec": 11,
   "kind": "G",
   "style": "-",
   "cue": "noaa put it simply a lifeboat",
   "desc": "Quote card: \"A lifeboat that could have saved five men.\" \u00b7 NOAA",
   "optional": false,
-  "gid": "G69",
-  "word": 144
+  "gid": "G99",
+  "word": 187
  },
  {
-  "sec": 9,
+  "sec": 11,
   "kind": "F",
   "style": "L",
   "cue": "if this story stayed with you",
   "desc": "Calm Lake Huron at dawn, a pale sky",
   "optional": false,
-  "img": 72,
-  "word": 156,
+  "img": 96,
+  "word": 199,
   "prompt": "Wide shot of calm Lake Huron at dawn, the water like glass, a pale pink and blue sky, a low dark shoreline far away. Shot as a modern colour landscape photograph of Lake Huron on the northeast Michigan shore: natural light, true-to-life colour, sharp detail, no people in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
  },
  {
-  "sec": 10,
-  "kind": "F",
-  "style": "Y",
-  "cue": "and the moonlight a year after",
-  "desc": "1895: a three-masted schooner driven ashore on a rocky Lake Superior beach in a gale, waves breaking around her",
-  "optional": false,
-  "img": 73,
-  "word": 0,
-  "prompt": "Wide shot in a gale of an elegant three-masted wooden schooner of the 1870s about 205 feet long, with a white hull, tall raked masts and a long bowsprit, her paint worn and her sails furled, driven ashore on a rocky Lake Superior beach, big waves breaking white around her hull. Shot as an 1890s black-and-white dry-plate photograph with a warm sepia tone, fine grain, soft contrast and slightly soft edges. Every ship, dock, building and item of clothing is accurate for the late nineteenth century on the Great Lakes. People are small in the frame or seen from behind. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
- },
- {
-  "sec": 10,
+  "sec": 12,
   "kind": "G",
   "style": "-",
-  "cue": "still towed by the same kershaw",
-  "desc": "Card: 29 SEPTEMBER 1895 \u00b7 ASHORE AT MARQUETTE \u00b7 TOWED BY THE KERSHAW",
+  "cue": "thunder bay still hides around a",
+  "desc": "Map: Shipwreck Alley with faint dots: ABOUT 100 STILL LOST",
   "optional": false,
-  "gid": "G70",
+  "gid": "G100",
+  "word": 0
+ },
+ {
+  "sec": 12,
+  "kind": "F",
+  "style": "L",
+  "cue": "and the sanctuary is still looking",
+  "desc": "Aerial: Thunder Bay at sunset, the open lake beyond",
+  "optional": false,
+  "img": 97,
+  "word": 9,
+  "prompt": "Aerial photograph at sunset of Thunder Bay on Lake Huron, the bay glowing orange and gold, a wooded shoreline and small islands, the open lake reaching to the horizon. Shot as a modern colour landscape photograph of Lake Huron on the northeast Michigan shore: natural light, true-to-life colour, sharp detail, no people in the frame. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "as the director of michigan's state",
+  "desc": "Quote card: \"The more we discover, the more we understand the lives of the men and women who worked the Great Lakes.\" \u00b7 DIRECTOR, MICHIGAN HISTORY CENTER, 2023",
+  "optional": false,
+  "gid": "G101",
   "word": 17
  },
  {
-  "sec": 10,
-  "kind": "F",
-  "style": "Y",
-  "cue": "in nineteen oh three she sank",
-  "desc": "1903: a schooner barge low in the water in a gale, a steamer close alongside, seen from far away",
-  "optional": false,
-  "img": 74,
-  "word": 23,
-  "prompt": "Very wide shot from far away in a gale of a three-masted schooner barge riding very low in the water, a steamer pulled close alongside her, rough grey waves, a dark island on the horizon. Shot as an 1890s black-and-white dry-plate photograph with a warm sepia tone, fine grain, soft contrast and slightly soft edges. Every ship, dock, building and item of clothing is accurate for the late nineteenth century on the Great Lakes. People are small in the frame or seen from behind. A clean image with plain, unmarked hulls, vehicles, boats and equipment, and no lettering, logos, names or numbers anywhere. Cinematic 16:9 wide frame."
- },
- {
-  "sec": 10,
-  "kind": "G",
-  "style": "-",
-  "cue": "and this time every one of",
-  "desc": "Card: MOONLIGHT \u00b7 1903 \u00b7 EVERY ONE OF HER CREW SAVED",
-  "optional": false,
-  "gid": "G71",
-  "word": 32
- },
- {
-  "sec": 10,
+  "sec": 12,
   "kind": "G",
   "style": "-",
   "cue": "if you had been on the",
   "desc": "Card: WOULD YOU HAVE CUT THE ROPE?",
   "optional": false,
-  "gid": "G72",
-  "word": 43
+  "gid": "G102",
+  "word": 52
  },
  {
-  "sec": 10,
+  "sec": 12,
   "kind": "R",
   "style": "N",
   "cue": "with the wind pushing you toward",
   "desc": "The axe and the towline again",
   "optional": false,
   "img": 33,
-  "word": 52
+  "word": 61
  },
  {
-  "sec": 10,
+  "sec": 12,
+  "kind": "R",
+  "style": "L",
+  "cue": "tell us in the comments",
+  "desc": "Calm Lake Huron at dawn again",
+  "optional": false,
+  "img": 96,
+  "word": 75
+ },
+ {
+  "sec": 12,
   "kind": "G",
   "style": "-",
   "cue": "the ironton is in our shipwreck",
   "desc": "Atlas card: THE SHIPWRECK ATLAS \u00b7 IN THE DESCRIPTION AND THE PINNED COMMENT",
   "optional": false,
-  "gid": "G73",
-  "word": 71
+  "gid": "G103",
+  "word": 80
  },
  {
-  "sec": 10,
+  "sec": 12,
   "kind": "V7",
   "style": "-",
   "cue": "seventy one years after that night",
   "desc": "The Cedarville in fog (from video 7)",
   "optional": false,
   "img": 1,
-  "word": 88
+  "word": 97
  }
 ]

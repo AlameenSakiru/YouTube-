@@ -3,7 +3,8 @@
 # style: D = deep Lake Huron today, lit by a robot's lights (the wrecks of the Ironton and the Ohio),
 #        N = the night of 25 to 26 September 1894 on Lake Huron (a cinematic reconstruction: no photographs exist),
 #        Y = the 1870s to 1900s by day, as a photograph of the time, L = Lake Huron and Thunder Bay today,
-#        M = the modern search, 2017 to 2021 (research boats, robots, people seen from behind)
+#        M = the modern search, 2017 to 2021 (research boats, robots, people seen from behind),
+#        O = a wreck in the sea (for comparison), K = 1960s to 1980s colour film (the Nordmeer), Q = invasive mussels deep in Lake Huron
 # No picture is a frame of NOAA's real footage, which belongs to NOAA and its partners: the video and description say so and link it.
 # No dead are shown and no one is shown in the water: the survivors' story is told with the objects they held.
 == 1
@@ -63,7 +64,7 @@ F|N|and the lake was rough|Night: whitecaps breaking, spray lit by a ship's lant
 G|-|shortly after midnight the kershaw and|Map: off Presque Isle: KERSHAW AND BARGES heading north, OHIO heading south
 F|N|the ohio was heading south toward|Night: the lights of a steamer far off on dark, rough water
 == 4
-G|-|at twelve thirty in the morning|Clock: 12:30 AM · 26 SEPTEMBER 1894
+G|-|at twelve thirty in the morning|Clock: 12:30 AM · 26 SEPTEMBER 1894 · A FEW MILES NORTH OF PRESQUE ISLE LIGHT
 F|N|the kershaw's engine failed|Night: a steamer's engine room by lantern light, steam leaking, the engine stopped, no faces
 F|N|without power the steamer was dead|Night: the steamer adrift, her smoke thinning, waves slapping her side
 G|-|and the strong south wind began|Diagram: the wind pushing the two barges toward the stopped steamer
@@ -101,35 +102,93 @@ F|N|far out of sight of every|Night: open dark water to the horizon, no lights a
 F|N|when her captain realized she couldn't|Night: a small wooden rowboat hanging at a schooner's stern, sailors around it seen from behind
 F|N|then the ironton sank|Night: a schooner's masts slipping under dark water, a swirl of foam, nobody in the frame
 F|N|two men came up one held|Night: a canvas sailor's bag and a wooden box floating on dark waves in faint light, nobody in the frame
+G|-|wooley was a short distance from|Quote card: "Wooley was a short distance from me on a box. I swam to where he was." · WILLIAM W. PARRY, IRONTON SAILOR, SURVIVOR
 F|Y|within hours a passing steamer the|Grey dawn: a wooden steamer slowing beside floating wreckage, a small boat being lowered, seen from far away
 G|-|the charles hebard spotted them and|Card: TWO RESCUED BY THE STEAMER CHARLES HEBARD
 G|-|the other five were lost her|Card: FIVE LOST (a quiet card)
 F|Y|the two survivors told their story|1890s photograph: a newspaper office, a printing press and blank sheets, no faces
 G|-|nobody knew where the ironton was|Map: a wide area off Presque Isle: WHERE?
 == 7
+R:now she was a barge on|Y|and what about the moonlight the|The Moonlight under tow again
+G|-|she was launched in milwaukee in|Map: Milwaukee on Lake Michigan: THE MOONLIGHT, LAUNCHED 1874
+F|Y|a big three masted schooner built|1874 photograph: a big new three-masted schooner afloat beside a Milwaukee shipyard, a crowd small on the shore
+R:the other was the moonlight|Y|and she quickly became known across|The Moonlight under full sail again
+F|Y|in eighteen eighty she raced another|1880: two three-masted schooners racing side by side under full sail
+G|-|between buffalo and milwaukee|Map: Buffalo to Milwaukee across three lakes: THE RACE, 1880
+F|Y|a storm caught them on the|1880: storm clouds and rain sweeping over the lake, two schooners heeling far apart
+F|Y|the moonlight ran for shelter|A schooner with reefed sails running in between two harbour piers in a storm
+F|Y|the porter kept going and lost|A schooner dismasted in heavy seas, broken masts and rigging hanging over her side, nobody in the water
+G|-|accounts still disagree about who really|Card: WHO WON? ACCOUNTS STILL DISAGREE
+F|M|she was so admired that according|Today: a modern three-masted wooden schooner under sail on Lake Michigan, plain hull
+G|-|the denis sullivan|Name card: THE DENIS SULLIVAN · A MODERN SCHOONER · CARRIES THE NAME OF THE MOONLIGHT'S CAPTAIN
+G|-|but by eighteen ninety four her|Card: 1894 · A BARGE ON A TOWLINE
+F|Y|when a gale drove her ashore|1895: a three-masted schooner driven ashore on a rocky Lake Superior beach in a gale, waves breaking around her
+G|-|she was pulled off the beach|Card: 29 SEPTEMBER 1895 · ASHORE AT MARQUETTE · PULLED OFF, BACK TO WORK
+F|Y|then in september of nineteen oh|1903: a schooner barge low in the water in a gale, a steamer close alongside, seen from far away
+G|-|near the apostle islands in lake|Map: Lake Superior, the Apostle Islands and Michigan Island
+F|Y|she began taking on water faster|1903: men working a big hand pump on a schooner's deck in a gale, water across the deck, seen from behind
+F|Y|her crew jumped across to the|1903, seen from far away: men small leaping from a low schooner barge onto a steamer's deck alongside in heavy seas
+G|-|every one of them was saved|Card: MOONLIGHT · 1903 · EVERY ONE OF HER CREW SAVED
+F|D|today she lies about two hundred|Under water in Lake Superior: broken timbers of a big wooden hull and a small iron steam boiler on the bottom, in the lights
+G|-|seven miles east of michigan island|Depth and map: ABOUT 240 FT · 7 MILES EAST OF MICHIGAN ISLAND
+F|D|her name can still be read|Under water: an old wooden-stock anchor lying on the bottom of Lake Superior
+G|-|so we know where the moonlight|Map: MOONLIGHT, FOUND (Lake Superior) · IRONTON, ? (Lake Huron)
+== 8
 G|-|for a hundred and twenty three|Timeline: 1894 TO 2017 · 123 YEARS
 F|L|ships passed over them|A modern lake freighter passing on grey Lake Huron
 G|-|nobody knew exactly where|Map: off Presque Isle, two question marks
-G|-|then in the summer of twenty|Card: SUMMER 2017
-F|M|the sanctuary's researchers teamed up with|2017: a small research boat on Lake Huron, crew seen from behind with equipment on deck
+G|-|in the year two thousand the|Card: 2000 · THE FIRST NATIONAL MARINE SANCTUARY IN THE GREAT LAKES
+G|-|and in twenty fourteen the sanctuary|Map: the sanctuary in 2000, then much bigger in 2014
+G|-|in the summer of twenty seventeen|Card: SUMMER 2017
+F|M|they teamed up with noaa's ocean|2017: a small research boat on Lake Huron, crew seen from behind with equipment on deck
 F|M|drones in the air|A small quadcopter drone flying over a research boat on the lake
 F|M|and robot submarines that map the|A yellow torpedo-shaped robot submarine being lowered into the lake from a boat
 G|-|the plan was to survey a|Map: a survey area off Presque Isle: 100 SQUARE MILES · NEVER MAPPED
 G|-|they found two lost ships|Card: TWO LOST SHIPS FOUND
 F|D|one was a steamer called the|Under water: the wreck of a steel steamer on the bottom in darkness
 G|-|sunk after a collision in fog|Name card: CHOCTAW · STEEL STEAMER · COLLISION IN FOG · 1915
+G|-|her captain and his whole crew|Card: CHOCTAW · THE CAPTAIN AND ALL 21 CREW RESCUED
+G|-|when they found the choctaw she|Quote card: "When they found the Choctaw, I got so excited I got tears in my eyes." · THE CAPTAIN'S GRANDDAUGHTER, 2017
 G|-|the other in about three hundred|Depth: ABOUT 300 FT · THE OHIO
+F|D|a robot submarine from michigan tech|Under water: a yellow torpedo-shaped robot submarine gliding just above a dark lake floor, a faint shipwreck shape ahead
+F|M|and that summer a robot camera|A small underwater robot being lowered from the stern of a research boat
 G|-|on the robot's sonar picture two|Sonar picture, drawn: a long hull with two upright masts and their shadows: TWO MASTS STANDING
-F|D|fore and aft|Under water: the Ohio's pilothouse at her bow and a mast rising behind it, in the lights
+F|D|her pilothouse was still there at|Under water: the Ohio's pilothouse at her bow and a mast rising behind it, in the lights
 G|-|a maritime historian charles labadie said|Quote card: "Virtually all of their rigging and deck hardware is intact." · CHARLES LABADIE, MARITIME HISTORIAN
-G|-|the ironton is number fifteen in|Atlas card: THE GREAT LAKES SHIPWRECK ATLAS · No. 15 IRONTON · LINK IN THE DESCRIPTION
+R:was found standing too|D|a wooden ship a hundred and|The Ohio's mast again
+G|-|how is that even possible|Question: HOW IS THAT EVEN POSSIBLE?
+== 9
+F|O|in the ocean wooden wrecks are|Under the sea: the timbers of an old wooden wreck riddled with holes and crusted with growth, fish around it
+G|-|and salt water rusts metal fast|Diagram: SALT WATER: CREATURES EAT THE WOOD, METAL RUSTS FAST
+R:the water is cold and fresh|D|noaa says lake huron's cold fresh|The sharp old timbers in Lake Huron again
+G|-|holds back the creatures that harm|Card: COLD + FRESH = SLOWER DECAY (NOAA)
+F|L|depth matters too in shallow water|Winter: ice heaped along a rocky Lake Huron shore
+F|L|ice storms and waves pound a|Storm waves breaking white over a rocky shoal in Lake Huron
+G|-|one ship in this sanctuary a|Name card: NORDMEER · GERMAN FREIGHTER · AGROUND 1966
+F|K|ran aground here in nineteen sixty|1966: a large steel cargo ship aground on a shoal in grey November water, upright, waves around her
+G|-|in about thirty five feet of|Depth: ABOUT 35 FT
+F|K|for decades part of her stood|1980s: the rusting superstructure of a wrecked ship standing above the water on a shoal, gulls
+F|L|ice and waves have since knocked|Today: calm water over a shoal off an island, nothing above the surface, a faint dark shape below
+G|-|until nothing shows above the water|Diagram: NORDMEER 1966, 2010, TODAY (all below the surface)
+G|-|hundreds of feet down a wreck|Diagram: SURFACE: ICE AND WAVES · 35 FT: BATTERED · HUNDREDS OF FEET: STILL
+R:and she didn't go down alone|D|and noaa says that is where|The Ohio's pilothouse again
+F|Q|but even down there something has|Under water: small striped mussels clustered thickly over old wooden planks, in a lamp's light
+G|-|in the late nineteen eighties mussels|Map: the Black and Caspian Seas to the Great Lakes: LATE 1980s · SHIPS' BALLAST WATER
+F|L|most likely in the ballast water|A large ocean-going cargo ship on a wide river at the entrance to the Great Lakes, plain hull
+F|Q|one of them the quagga mussel|Close: a cluster of quagga mussels on a hard surface deep under water, pale striped shells, lamp light
+G|-|noaa photographed an anchor on one|Drawing: THE SAME ANCHOR · 2003: A FEW MUSSELS · 2008: COMPLETELY COVERED
+F|Q|by two thousand eight it was|Under water: an old iron anchor on a wreck completely covered in mussels, in a lamp's light
+F|L|the mussels have made the water|Looking down through very clear water from a boat at the outline of an old wreck on the bottom
+G|-|but research on another cold lake|Card: RESEARCH IN ANOTHER COLD LAKE: MUSSELS MAY SPEED UP THE RUSTING OF IRON
+G|-|nobody knows yet what that will|Card: NOBODY KNOWS YET
+G|-|the ironton is number fifteen in|Atlas card: THE GREAT LAKES SHIPWRECK ATLAS · No. 15 IRONTON · IN THE DESCRIPTION AND THE PINNED COMMENT
 G|-|but in all those hundred square|The survey map, filled: NO IRONTON
-== 8
+== 10
 G|-|two years later in twenty nineteen|Card: 2019
 G|-|the sanctuary came back with ocean|Name card: OCEAN EXPLORATION TRUST · FOUNDED BY ROBERT BALLARD
 G|-|the explorer best known for finding|Card: ROBERT BALLARD · FOUND THE TITANIC, 1985
 F|M|they brought a twelve foot boat|A small uncrewed survey boat about twelve feet long on calm water, antennas on a short mast, nobody aboard
-G|-|called ben with a high resolution|Diagram: BEN · 12 FT · DRIVES ITSELF · a fan of sonar beneath it
+G|-|called ben built at the university|Diagram: BEN · 12 FT · DRIVES ITSELF · BUILT AT THE UNIVERSITY OF NEW HAMPSHIRE · a fan of sonar beneath it
 F|M|working alongside noaa's research boat the|A fifty-foot white research boat on Lake Huron at dawn
 G|-|they knew exactly where the ohio|Map: OHIO, marked
 G|-|and they studied the wind and|Map: the wind of that night and the Ironton's likely drift from the collision
@@ -140,13 +199,18 @@ G|-|as the project came to its|Map: the box mostly filled: NOTHING
 G|-|so they made the box bigger|Map: the box grows
 G|-|and the sonar came back with|Sonar picture, drawn: the shape of a three-masted ship on the bottom
 G|-|one that matched the ironton's description|The sonar shape beside the Ironton diagram: ABOUT 190 FT · THREE MASTS
-F|M|the next month a team from|A small underwater robot being lowered from the stern of a research boat
+G|-|the sonar was so sharp that|Sonar picture, drawn as a cloud of points: THE SHIP AS SHE SITS ON THE BOTTOM
+R:and that summer a robot camera|M|the next month a team from|The robot camera going down again
 F|D|in noaa's words there was no|Under water: the robot's lights on the Ironton's bow and bowsprit, the anchor at her side
 G|-|the ironton had been found|Card: IRONTON · FOUND · 2019
-== 9
+G|-|we have not only located a|Quote card: "We have not only located a pristine shipwreck lost for over a century." · JEFF GRAY, SANCTUARY SUPERINTENDENT, 2023
+G|-|the ohio and the ironton were|Map: OHIO and IRONTON, both found
+== 11
 G|-|the real footage of the ironton|Card: THE REAL FOOTAGE: NOAA AND PARTNERS, LINKED BELOW · THESE PICTURES ARE ILLUSTRATIONS
 F|M|in june of twenty twenty one|2021: a Coast Guard icebreaking tug on Lake Huron, dark hull and white superstructure, plain
 F|M|working from a coast guard ship|A larger underwater robot being craned over a ship's side, crew in hard hats seen from behind
+R:like a locomotive pulling cars|Y|to archaeologists she is more than|A steamer towing schooner barges again
+G|-|hauling wheat coal corn lumber and|Card: THE WORKHORSES OF THE LAKES · WHEAT · COAL · CORN · LUMBER · IRON ORE
 F|D|the camera moved along her hull|Under water: moving along the Ironton's wooden hull, planks and fastenings in the moving light
 F|D|three masts standing|Looking up: three masts standing in a row into the dark
 R:her rigging still hangs from the|D|rigging still attached to the spars|The rigging again
@@ -154,17 +218,17 @@ R:and an anchor still hangs at|D|an anchor at the bow|The anchor again
 F|D|and then at her stern it|The ship's stern and rudder, the light moving toward something beyond it
 F|D|still there|THE LIFEBOAT: a small wooden rowboat resting on the silt behind the ship's stern, a rope running from it up to the ship
 F|D|still tied to the ship|Close: the old rope from the rowboat's bow rising to the ship's stern rail
-G|-|the other survivor william parry had|Name plate: WILLIAM W. PARRY · IRONTON SAILOR · SURVIVOR
+G|-|william parry the survivor who swam|Card: WILLIAM W. PARRY, 1894: NOBODY UNTIED THE LIFEBOAT'S LINE
 G|-|then the ironton sank he said|Quote card: "Then the Ironton sank, taking the yawl with her." · DULUTH NEWS TRIBUNE, 27 SEPTEMBER 1894
 R:still there|D|a hundred and twenty five years|The lifeboat again
 G|-|noaa put it simply a lifeboat|Quote card: "A lifeboat that could have saved five men." · NOAA
 F|L|if this story stayed with you|Calm Lake Huron at dawn, a pale sky
-== 10
-F|Y|and the moonlight a year after|1895: a three-masted schooner driven ashore on a rocky Lake Superior beach in a gale, waves breaking around her
-G|-|still towed by the same kershaw|Card: 29 SEPTEMBER 1895 · ASHORE AT MARQUETTE · TOWED BY THE KERSHAW
-F|Y|in nineteen oh three she sank|1903: a schooner barge low in the water in a gale, a steamer close alongside, seen from far away
-G|-|and this time every one of|Card: MOONLIGHT · 1903 · EVERY ONE OF HER CREW SAVED
+== 12
+G|-|thunder bay still hides around a|Map: Shipwreck Alley with faint dots: ABOUT 100 STILL LOST
+F|L|and the sanctuary is still looking|Aerial: Thunder Bay at sunset, the open lake beyond
+G|-|as the director of michigan's state|Quote card: "The more we discover, the more we understand the lives of the men and women who worked the Great Lakes." · DIRECTOR, MICHIGAN HISTORY CENTER, 2023
 G|-|if you had been on the|Card: WOULD YOU HAVE CUT THE ROPE?
 R:they cut the ironton loose|N|with the wind pushing you toward|The axe and the towline again
+R:if this story stayed with you|L|tell us in the comments|Calm Lake Huron at dawn again
 G|-|the ironton is in our shipwreck|Atlas card: THE SHIPWRECK ATLAS · IN THE DESCRIPTION AND THE PINNED COMMENT
 V7:1|-|seventy one years after that night|The Cedarville in fog (from video 7)
