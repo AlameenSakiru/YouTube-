@@ -1,0 +1,71 @@
+# Store listing: The Great Lakes Shipwreck Atlas
+
+Copy these into the selling site (Nestuge or Selar). Upload `out/Great-Lakes-Shipwreck-Atlas.zip` as the product file and `out/cover.jpg` as the cover.
+
+## Product name
+
+The Great Lakes Shipwreck Atlas (printable wall map, 5 lake maps, 62-page guidebook and 50 wreck cards)
+
+## Price
+
+- **$24** (US dollars).
+- Launch price, if you want one: **$19 until 31 December 2026**, then $24. Only say this if the price really goes up on that date.
+
+## Short description (one or two lines)
+
+Fifty shipwrecks of the five Great Lakes on one wall map, with a 62-page guidebook that tells each story and shows how you can see the wreck yourself. A digital download you print at home or at any print shop.
+
+## Full description
+
+```
+Fifty shipwrecks. Five lakes. One atlas.
+
+The Great Lakes hold thousands of wrecks. This atlas picks fifty of the most remarkable, from the Edmund Fitzgerald to a schooner whose hull still shows on a beach, and puts them on one map, with the facts checked against the people who look after them.
+
+WHAT YOU GET (a digital download, nothing is shipped)
+
+1. The wall map
+All five lakes with the fifty wrecks numbered and named. Print-ready at 36 x 24 inches and 24 x 18 inches (also A1 and A2), which fit standard frames. Sharp at any size. No print shop nearby? A tape-together version prints on ordinary letter or A4 pages.
+
+2. Five lake maps
+One map for each lake, made for a home printer (letter, A4, 11 x 17 and A3), with every wreck's year, depth and how to see it.
+
+3. The 62-page guidebook
+One page for every wreck: a map, the facts (built, lost, cause, length, depth, lives lost, when the wreck was found), the story, and how you can see it today: from shore, by kayak, on a glass-bottom boat, on a dive, or in a museum. Each page lists its sources.
+
+4. Fifty wreck cards
+Playing-card size, nine to a page, to print on card stock and cut out. Good for kids, classrooms and trips.
+
+WHY IT IS DIFFERENT
+
+- It tells you how to see them. Eight of these wrecks can be seen without diving, and many more have pieces on display in museums.
+- The facts were checked. Every figure was confirmed against a national marine sanctuary, a national park, a state or provincial preserve, a museum or another named source, and each page says where sources disagree.
+- It respects the sites. Wrecks that are graves or whose positions are withheld are shown as a general area only.
+
+GOOD TO KNOW
+
+- This is a digital product: PDF files in one zip (about 26 MB). You print them yourself or send them to a print shop.
+- It is not a chart and not a dive guide. Do not use it for navigation or dive planning.
+- It was researched and designed with the help of AI tools, then checked against the sources listed on each page.
+- For your own use: print it as often as you like for your home, classroom or trips. Please do not share the files or sell prints.
+- Information is as of December 2026.
+
+From Great Lakes Files, the YouTube channel that tells the stories of the lakes from the records.
+```
+
+## Refunds and support line (if the site asks)
+
+If a file will not open or print, message us and we will help or refund you.
+
+## Where to link it
+
+- In every video description: "Every wreck in this story is in our Great Lakes Shipwreck Atlas: [link]"
+- In the pinned comment of videos 3, 5, 6 and 7 (the shipwreck videos) and of video 10.
+- On the channel's About page, under Links.
+
+## Lines for video 10 (about 10 seconds each, said plainly, once after the first big moment and once at the end)
+
+- "Every wreck in this video is on our Great Lakes Shipwreck Atlas: a wall map, a guidebook and fifty wreck cards you can print at home. The link is in the description."
+- "If you want these stories on your wall, the Shipwreck Atlas is linked below."
+
+YouTube's rules: tick "Includes paid promotion" only for other people's products. Your own product does not need it, but the link must go to the real product page and the video must not promise anything the product does not contain.
