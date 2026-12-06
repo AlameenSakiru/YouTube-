@@ -28,7 +28,7 @@ GOLD = (0.80, 0.58, 0.12)
 AREA = {
     'GL01': (47.0, -85.1), 'GL02': (47.0, -87.4), 'GL06': (47.6, -87.6), 'GL12': (47.4, -85.9),
     'GL14': (44.2, -82.6), 'GL15': (45.5, -83.3), 'GL24': (45.6, -81.2), 'GL25': (45.5, -85.9),
-    'GL27': (42.2, -87.7), 'GL28': (45.3, -86.8), 'GL36': (42.3, -81.1), 'GL37': (42.5, -80.1),
+    'GL27': (42.2, -87.7), 'GL28': (45.3, -86.8), 'GL36': (42.3, -81.1), 'GL37': (41.6, -82.1),
     'GL38': (41.7, -81.5), 'GL43': (41.5, -82.9), 'GL44': (43.3, -79.3), 'GL45': (43.5, -78.3),
     'GL46': (43.3, -77.1),
 }
@@ -74,21 +74,22 @@ CAT = {'see': C_SEE, 'dive': C_DIVE, 'none': C_NONE, 'lost': C_LOST}
 
 
 class Sheet:
-    def __init__(self, cr, Wi, Hi, U):
-        self.cr, self.Wi, self.Hi, self.U = cr, Wi, Hi, U      # U = points (or px) per design unit; 100 units = 1 inch at 36 in wide
-        self.W, self.H = 3600.0, 3600.0 * Hi / Wi
-        self.foot = 62.0
-        self.mh = self.H - self.foot
-        k = math.cos(math.radians(45.15))
-        need_w, need_h = (93.1 - 75.5) * k, 49.35 - 40.95
-        self.s = min(self.W / need_w, self.mh / need_h)        # units per degree of latitude
-        self.k = k; self.lat0, self.lon0 = 45.15, -84.30
+    """A page in design units. rect = where the map goes; bounds = (lat0, lat1, lon0, lon1) that must fit inside it."""
+    def __init__(self, cr, W, H, rect, bounds):
+        self.cr, self.W, self.H = cr, float(W), float(H)
+        self.rx, self.ry, self.rw, self.rh = rect
+        la0, la1, lo0, lo1 = bounds
+        self.lat0, self.lon0 = (la0 + la1) / 2, (lo0 + lo1) / 2
+        self.k = math.cos(math.radians(self.lat0))
+        self.s = min(self.rw / ((lo1 - lo0) * self.k), self.rh / (la1 - la0))      # units per degree of latitude
+        self.cx, self.cy = self.rx + self.rw / 2, self.ry + self.rh / 2
+        self.mh = self.ry + self.rh
 
     def xy(self, lat, lon):
-        return self.W / 2 + (lon - self.lon0) * self.k * self.s, self.mh / 2 - (lat - self.lat0) * self.s
+        return self.cx + (lon - self.lon0) * self.k * self.s, self.cy - (lat - self.lat0) * self.s
 
     def pts(self, a):
-        return np.column_stack([self.W / 2 + (a[:, 0] - self.lon0) * self.k * self.s, self.mh / 2 - (a[:, 1] - self.lat0) * self.s])
+        return np.column_stack([self.cx + (a[:, 0] - self.lon0) * self.k * self.s, self.cy - (a[:, 1] - self.lat0) * self.s])
 
     def font(self, face, size, bold=False, italic=False):
         self.cr.select_font_face(face, cairo.FONT_SLANT_ITALIC if italic else cairo.FONT_SLANT_NORMAL,
@@ -131,51 +132,149 @@ def marker(S, x, y, r, cat, kind, num, star=False):
     S.text(str(num), x, y + r * 0.39, tc, 1, 'center')
 
 
-def build(out, Wi, Hi, px=None):
-    rows = list(csv.DictReader(open(os.path.join(HERE, 'wrecks.csv'), encoding='utf-8')))
-    if out.endswith('.pdf'):
-        U = Wi * 72 / 3600.0; surf = cairo.PDFSurface(out, Wi * 72, Hi * 72)
-    else:
-        px = px or 3600; U = px / 3600.0; surf = cairo.ImageSurface(cairo.FORMAT_RGB24, px, int(round(px * Hi / Wi)))
-    cr = cairo.Context(surf); cr.scale(U, U); S = Sheet(cr, Wi, Hi, U)
-    cr.set_line_join(cairo.LINE_JOIN_ROUND); cr.set_line_cap(cairo.LINE_CAP_ROUND)
+_CACHE = {}
 
-    # ---- base map
+
+def data():
+    if not _CACHE:
+        shores = load('gshhs')
+        _CACHE['lakes'] = [a for lvl, ar, a in shores if lvl == 2 and (np.ptp(a[:, 0]) * np.ptp(a[:, 1])) > 0.05]
+        _CACHE['isl'] = [a for lvl, ar, a in shores if lvl == 3]
+        _CACHE['states'] = [a for _, _, a in load('states')]; _CACHE['countries'] = [a for _, _, a in load('countries')]
+    return _CACHE
+
+
+def surface(out, Wi, Hi, W, px=None):
+    """A PDF page of Wi x Hi inches, or a PNG preview px wide, with W design units across."""
+    if out.endswith('.pdf'):
+        U = Wi * 72 / W; surf = out if isinstance(out, cairo.Surface) else cairo.PDFSurface(out, Wi * 72, Hi * 72)
+    else:
+        px = px or 3600; U = px / W; surf = cairo.ImageSurface(cairo.FORMAT_RGB24, px, int(round(px * Hi / Wi)))
+    cr = cairo.Context(surf); cr.scale(U, U)
+    cr.set_line_join(cairo.LINE_JOIN_ROUND); cr.set_line_cap(cairo.LINE_CAP_ROUND)
+    return surf, cr
+
+
+def base(S, z=1.0, regions=True, lake_labels=LAKE_LABELS, cities=CITIES, city_size=17, lake_size=62, region_size=22):
+    """Land, lakes with shore bands, borders and names, clipped to the sheet's map rectangle. z scales line widths."""
+    cr = S.cr; d = data(); lakes, isl = d['lakes'], d['isl']
+    cr.save(); cr.rectangle(S.rx, S.ry, S.rw, S.rh); cr.clip()
     cr.set_source_rgb(*LAND); cr.paint()
-    shores = load('gshhs'); lakes = [a for lvl, ar, a in shores if lvl == 2 and (np.ptp(a[:, 0]) * np.ptp(a[:, 1])) > 0.05]
-    isl = [a for lvl, ar, a in shores if lvl == 3]
-    cr.save(); cr.rectangle(0, 0, S.W, S.mh); cr.clip()
-    cr.set_line_width(1.3); cr.set_source_rgba(*BORDER, 0.55)
-    for _, _, a in load('states'):
+    cr.set_line_width(1.3 * z); cr.set_source_rgba(*BORDER, 0.55)
+    for a in d['states']:
         S.path(S.pts(a), False); cr.stroke()
-    cr.set_dash([14, 9]); cr.set_line_width(2.2); cr.set_source_rgba(*BORDER, 0.95)
-    for _, _, a in load('countries'):
+    cr.set_dash([14 * z, 9 * z]); cr.set_line_width(2.2 * z); cr.set_source_rgba(*BORDER, 0.95)
+    for a in d['countries']:
         S.path(S.pts(a), False); cr.stroke()
     cr.set_dash([])
     for a in lakes: S.path(S.pts(a))
     for a in isl: S.path(S.pts(a))
     cr.set_fill_rule(cairo.FILL_RULE_EVEN_ODD)
     cr.set_source_rgb(*DEEP); cr.fill_preserve(); cr.save(); cr.clip()
+    f0 = S.s / 278.0
     for w, f in ((150, 0.30), (104, 0.52), (64, 0.74), (30, 1.0)):     # paler toward the shore
         col = [DEEP[i] + (WATER[i] - DEEP[i]) * f for i in range(3)]
         for a in lakes + isl: S.path(S.pts(a))
-        cr.set_source_rgb(*col); cr.set_line_width(w); cr.stroke()
+        cr.set_source_rgb(*col); cr.set_line_width(w * f0); cr.stroke()
     cr.restore()
     for a in lakes + isl:
-        S.path(S.pts(a)); cr.set_source_rgba(*COAST, 0.95); cr.set_line_width(1.5); cr.stroke()
-    # names
-    S.font(SERIF, 22)
-    for n, la, lo in REGIONS:
-        x, y = S.xy(la, lo); S.text(n, x, y, BORDER, 0.9, 'center', tracking=9)
-    for n, la, lo, k, ang in LAKE_LABELS:
-        S.font(SERIF, 62 * k, italic=True); x, y = S.xy(la, lo)
-        S.text(n, x, y, COAST, 0.50, 'center', tracking=16 * k, angle=ang)
-    S.font(SANS, 17)
-    for n, la, lo, side in CITIES:
-        x, y = S.xy(la, lo); cr.new_path(); cr.arc(x, y, 3.6, 0, 2 * math.pi); cr.set_source_rgba(*INK, 0.75); cr.fill()
-        dx, dy, al = {'l': (-9, 6, 'right'), 'r': (9, 6, 'left'), 'b': (0, 24, 'center'), 't': (0, -11, 'center')}[side]
+        S.path(S.pts(a)); cr.set_source_rgba(*COAST, 0.95); cr.set_line_width(1.5 * z); cr.stroke()
+    if regions:
+        S.font(SERIF, region_size)
+        for n, la, lo in REGIONS:
+            x, y = S.xy(la, lo); S.text(n, x, y, BORDER, 0.9, 'center', tracking=region_size * 0.4)
+    for n, la, lo, k, ang in lake_labels:
+        S.font(SERIF, lake_size * k, italic=True); x, y = S.xy(la, lo)
+        S.text(n, x, y, COAST, 0.50, 'center', tracking=lake_size * 0.26 * k, angle=ang)
+    S.font(SANS, city_size)
+    for n, la, lo, side in cities_inside(S, cities, city_size):
+        x, y = S.xy(la, lo); cr.new_path(); cr.arc(x, y, city_size * 0.21, 0, 2 * math.pi); cr.set_source_rgba(*INK, 0.75); cr.fill()
+        dx, dy, al = city_off(side, city_size)
         S.text(n, x + dx, y + dy, INK, 0.72, al)
     cr.restore()
+
+
+def city_off(side, size):
+    q = size / 17.0
+    return {'l': (-9 * q, 6 * q, 'right'), 'r': (9 * q, 6 * q, 'left'), 'b': (0, 24 * q, 'center'), 't': (0, -11 * q, 'center')}[side]
+
+
+def cities_inside(S, cities, size):
+    S.font(SANS, size); out = []
+    for c in cities:
+        x, y = S.xy(c[1], c[2]); w = S.width(c[0]); dx, dy, al = city_off(c[3], size)
+        x0 = x + dx - {'left': 0, 'center': w / 2, 'right': w}[al]
+        if x0 > S.rx + 6 and x0 + w < S.rx + S.rw - 6 and S.ry + size * 1.3 < y + dy < S.ry + S.rh - 6: out.append(c)
+    return out
+
+
+def city_boxes(S, cities=CITIES, size=17):
+    out = []; S.font(SANS, size)
+    for n, la, lo, side in cities_inside(S, cities, size):
+        x, y = S.xy(la, lo); w = S.width(n); dx, dy, al = city_off(side, size)
+        x0 = x + dx - {'left': 0, 'center': w / 2, 'right': w}[al]; out.append((x0 - 2, y + dy - size * 0.95, x0 + w + 2, y + dy + size * 0.25))
+    return out
+
+
+def wreck_items(S, rows, first=1):
+    items = []
+    for i, r in enumerate(rows):
+        if r['lat'] and r['lon']: la, lo, kind = float(r['lat']), float(r['lon']), 'exact'
+        else:
+            la, lo = AREA[r['id']]; kind = 'lost' if r['status'].startswith('not found') else 'area'
+        x, y = S.xy(la, lo); items.append(dict(r=r, n=int(r['id'][2:]), x=x, y=y, kind=kind, cat=category(r)))
+    return items
+
+
+def place(S, items, boxes, R=17.0, name_size=16.5, sub_size=13.5, nfixed=3):
+    """Put a numbered badge and a name beside every wreck, moving badges off crowded spots on a leader line."""
+    cr = S.cr; q = R / 17.0
+    x0, y0, x1, y1 = S.rx, S.ry, S.rx + S.rw, S.ry + S.rh
+    pts = [(it['x'], it['y']) for it in items]
+    order = sorted(items, key=lambda it: -sum(1 for p in pts if math.hypot(p[0] - it['x'], p[1] - it['y']) < 150 * q))
+    placed = []
+    for it in order:
+        cands = [(0, 0)] + [(d * math.cos(a), d * math.sin(a)) for d in (2.7 * R, 3.8 * R, 5.2 * R, 7 * R, 9 * R)
+                            for a in [math.radians(t) for t in (-30, 30, 150, 210, -90, 90, 0, 180, -60, 60, 120, 240)]]
+        for dx, dy in cands:
+            bx, by = it['x'] + dx, it['y'] + dy; b = (bx - R - 3, by - R - 3, bx + R + 3, by + R + 3)
+            if hit(b, boxes[:nfixed]) or by > y1 - R - 6 or by < y0 + R + 6 or bx < x0 + R + 6 or bx > x1 - R - 6: continue
+            if any(math.hypot(bx - p['bx'], by - p['by']) < 2 * R + 5 * q for p in placed): continue
+            if (dx or dy) and any(math.hypot(bx - p[0], by - p[1]) < R + 7 * q for p in pts): continue
+            if not (dx or dy) and any(p is not it and math.hypot(bx - p['x'], by - p['y']) < R + 7 * q for p in items): continue
+            it['bx'], it['by'] = bx, by; placed.append(it); break
+        else:
+            it['bx'], it['by'] = it['x'], it['y']; placed.append(it); print('   could not place', it['n'], it['r']['name'])
+    boxes = list(boxes)
+    for it in items: boxes.append((it['bx'] - R - 2 * q, it['by'] - R - 2 * q, it['bx'] + R + 2 * q, it['by'] + R + 2 * q))
+    for it in items:
+        if (it['bx'], it['by']) != (it['x'], it['y']):
+            cr.new_path(); cr.move_to(it['x'], it['y']); cr.line_to(it['bx'], it['by']); cr.set_source_rgba(*INK, 0.75); cr.set_line_width(1.5 * q); cr.stroke()
+            cr.new_path(); cr.arc(it['x'], it['y'], 4.2 * q, 0, 2 * math.pi); cr.set_source_rgb(*CAT[it['cat']]); cr.fill_preserve()
+            cr.set_source_rgb(*PAPER); cr.set_line_width(1.0 * q); cr.stroke()
+    for it in sorted(items, key=lambda it: it['n']):
+        name = it['r']['name']; S.font(SANS, name_size, bold=True); w = S.width(name)
+        S.font(SANS, sub_size); sub = year(it['r']); w2 = S.width(sub)
+        bx, by = it['bx'], it['by']; g = R + 6 * q; lh = name_size
+        for (tx, ty, al) in ((bx + g, by - 2 * q, 'left'), (bx - g, by - 2 * q, 'right'), (bx, by - g - lh * 1.2, 'center'), (bx, by + g + lh, 'center'),
+                             (bx + g * 0.8, by - g * 0.9, 'left'), (bx + g * 0.8, by + g * 0.9 + lh * 0.7, 'left'),
+                             (bx - g * 0.8, by - g * 0.9, 'right'), (bx - g * 0.8, by + g * 0.9 + lh * 0.7, 'right')):
+            ww = max(w, w2); xl = tx - {'left': 0, 'center': ww / 2, 'right': ww}[al]
+            b = (xl - 3 * q, ty - lh, xl + ww + 3 * q, ty + lh * 1.2)
+            if hit(b, boxes) or b[0] < x0 + 4 or b[2] > x1 - 4 or b[3] > y1 - 3 or b[1] < y0 + 3: continue
+            if any(b[0] < p[0] < b[2] and b[1] < p[1] < b[3] for p in pts): continue
+            boxes.append(b); S.font(SANS, name_size, bold=True); halo(S, name, tx, ty, INK, al, 5.5 * q)
+            S.font(SANS, sub_size); halo(S, sub, tx, ty + lh * 0.97, MUTED, al, 5.5 * q); break
+    for it in items:
+        marker(S, it['bx'], it['by'], R, it['cat'], it['kind'], it['n'], it['r']['id'] in VIDEOS)
+
+
+def build(out, Wi, Hi, px=None):
+    rows = list(csv.DictReader(open(os.path.join(HERE, 'wrecks.csv'), encoding='utf-8')))
+    W = 3600.0; H = W * Hi / Wi; foot = 62.0
+    surf, cr = surface(out, Wi, Hi, W, px)
+    S = Sheet(cr, W, H, (0, 0, W, H - foot), (40.95, 49.35, -93.1, -75.5)); S.foot = foot
+    base(S)
     return S, surf, rows
 
 
@@ -190,9 +289,9 @@ def panel(S, x, y, w, h):
     rrect(cr, x + 9, y + 9, w - 18, h - 18, 5); cr.set_source_rgba(*INK, 0.55); cr.set_line_width(0.9); cr.stroke()
 
 
-def halo(S, s, x, y, col, align='left'):
+def halo(S, s, x, y, col, align='left', lw=5.5):
     cr = S.cr; w = S.width(s); ox = {'left': 0, 'center': -w / 2, 'right': -w}[align]
-    cr.new_path(); cr.move_to(x + ox, y); cr.text_path(s); cr.set_source_rgba(*PAPER, 0.92); cr.set_line_width(5.5); cr.stroke_preserve()
+    cr.new_path(); cr.move_to(x + ox, y); cr.text_path(s); cr.set_source_rgba(*PAPER, 0.92); cr.set_line_width(lw); cr.stroke_preserve()
     cr.set_source_rgb(*col); cr.fill()
 
 
@@ -216,56 +315,9 @@ def overlay(S, rows, title=True):
     tw, th = 1040, 372; tx, ty = W - tw - 46, 46
     lw, lh = 860, 262; lx, ly = W - lw - 46, mh - lh - 40
     boxes = [(ix, iy, ix + iw, iy + ih), (tx, ty, tx + tw, ty + th), (lx, ly, lx + lw, ly + lh)]
-    S.font(SANS, 17)
-    for n, la, lo, side in CITIES:
-        x, y = S.xy(la, lo); w = S.width(n)
-        dx, dy, al = {'l': (-9, 6, 'right'), 'r': (9, 6, 'left'), 'b': (0, 24, 'center'), 't': (0, -11, 'center')}[side]
-        x0 = x + dx - {'left': 0, 'center': w / 2, 'right': w}[al]; boxes.append((x0 - 2, y + dy - 16, x0 + w + 2, y + dy + 4))
-    # ---- wrecks
-    items = []
-    for i, r in enumerate(rows):
-        if r['lat'] and r['lon']: la, lo, kind = float(r['lat']), float(r['lon']), 'exact'
-        else:
-            la, lo = AREA[r['id']]; kind = 'lost' if r['status'].startswith('not found') else 'area'
-        x, y = S.xy(la, lo); items.append(dict(r=r, n=i + 1, x=x, y=y, kind=kind, cat=category(r)))
-    pts = [(it['x'], it['y']) for it in items]
-    order = sorted(items, key=lambda it: -sum(1 for q in pts if math.hypot(q[0] - it['x'], q[1] - it['y']) < 150))
-    placed = []
-    for it in order:
-        cands = [(0, 0)] + [(d * math.cos(a), d * math.sin(a)) for d in (2.7 * R, 3.8 * R, 5.2 * R, 7 * R, 9 * R)
-                            for a in [math.radians(t) for t in (-30, 30, 150, 210, -90, 90, 0, 180, -60, 60, 120, 240)]]
-        for dx, dy in cands:
-            bx, by = it['x'] + dx, it['y'] + dy; b = (bx - R - 3, by - R - 3, bx + R + 3, by + R + 3)
-            if hit(b, boxes[:3]) or by > mh - R - 6 or by < R + 6: continue
-            if any(math.hypot(bx - q['bx'], by - q['by']) < 2 * R + 5 for q in placed): continue
-            if (dx or dy) and any(math.hypot(bx - q[0], by - q[1]) < R + 7 for q in pts): continue
-            if not (dx or dy) and any(q is not it and math.hypot(bx - q['x'], by - q['y']) < R + 7 for q in items): continue
-            it['bx'], it['by'] = bx, by; placed.append(it); break
-        else:
-            it['bx'], it['by'] = it['x'], it['y']; placed.append(it); print('   could not place', it['n'], it['r']['name'])
-    for it in items: boxes.append((it['bx'] - R - 2, it['by'] - R - 2, it['bx'] + R + 2, it['by'] + R + 2))
-    # leaders
-    for it in items:
-        if (it['bx'], it['by']) != (it['x'], it['y']):
-            cr.move_to(it['x'], it['y']); cr.line_to(it['bx'], it['by']); cr.set_source_rgba(*INK, 0.75); cr.set_line_width(1.5); cr.stroke()
-            cr.new_path(); cr.arc(it['x'], it['y'], 4.2, 0, 2 * math.pi); cr.set_source_rgb(*CAT[it['cat']]); cr.fill_preserve()
-            cr.set_source_rgb(*PAPER); cr.set_line_width(1.0); cr.stroke()
-    # names
-    for it in sorted(items, key=lambda it: it['n']):
-        name = it['r']['name']; S.font(SANS, 16.5, bold=True); w = S.width(name)
-        S.font(SANS, 13.5); sub = year(it['r']); w2 = S.width(sub)
-        bx, by = it['bx'], it['by']; g = R + 6
-        for (x0, y0, al) in ((bx + g, by - 2, 'left'), (bx - g, by - 2, 'right'), (bx, by - g - 20, 'center'), (bx, by + g + 16, 'center'),
-                             (bx + g * 0.8, by - g * 0.9, 'left'), (bx + g * 0.8, by + g * 0.9 + 12, 'left'),
-                             (bx - g * 0.8, by - g * 0.9, 'right'), (bx - g * 0.8, by + g * 0.9 + 12, 'right')):
-            ww = max(w, w2); xl = x0 - {'left': 0, 'center': ww / 2, 'right': ww}[al]
-            b = (xl - 3, y0 - 16, xl + ww + 3, y0 + 20)
-            if hit(b, boxes) or b[0] < 8 or b[2] > W - 8 or b[3] > mh - 4 or b[1] < 4: continue
-            if any(b[0] < q[0] < b[2] and b[1] < q[1] < b[3] for q in pts): continue
-            boxes.append(b); S.font(SANS, 16.5, bold=True); halo(S, name, x0, y0, INK, al)
-            S.font(SANS, 13.5); halo(S, sub, x0, y0 + 16, MUTED, al); break
-    for it in items:
-        marker(S, it['bx'], it['by'], R, it['cat'], it['kind'], it['n'], it['r']['id'] in VIDEOS)
+    boxes += city_boxes(S)
+    items = wreck_items(S, rows)
+    place(S, items, boxes, R)
 
     # ---- title
     panel(S, tx, ty, tw, th); cx = tx + tw / 2
