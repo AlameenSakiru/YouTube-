@@ -1,0 +1,342 @@
+[
+ {
+  "id": "GL35",
+  "field": "story",
+  "current": "A fisherman found the Minch that winter, broken in two off Pentwater.",
+  "problem": "wrong",
+  "evidence": "MSRA: 'On November 15, four days after the storm, Pentwater commercial fisherman Clyde Cross ... spotted a wind vane protruding from approximately 40 feet of water'",
+  "source_url": "https://www.michiganshipwrecks.org/shipwrecks-2/shipwreck-categories/shipwrecks-found/anna-c-minch",
+  "fix": "Four days after the storm a Pentwater fisherman spotted her wreck, broken in two, off Pentwater.",
+  "confidence": "high"
+ },
+ {
+  "id": "GL35",
+  "field": "story",
+  "current": "For years people thought the two ships had collided.",
+  "problem": "overstated",
+  "evidence": "MSRA: 'For years, historians considered the possibility that the Anna C. Minch and William B. Davock had collided during the storm.'",
+  "source_url": "https://www.michiganshipwrecks.org/shipwrecks-2/shipwreck-categories/shipwrecks-found/anna-c-minch",
+  "fix": "For years historians considered whether the two ships might have collided.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL36",
+  "field": "lives_lost",
+  "current": "unknown",
+  "problem": "imprecise",
+  "evidence": "Wikipedia: 'sank with the loss of between 30 and 38 lives'; PBS documentary: 'Of the 33 reported onboard, 14 bodies were recovered.'",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Marquette_%26_Bessemer_No._2",
+  "fix": "30-38 (sources differ; about 33 reported aboard)",
+  "confidence": "high"
+ },
+ {
+  "id": "GL36",
+  "field": "story",
+  "current": "She carried railroad cars loaded with coal across Lake Erie from Conneaut, Ohio, to Port Stanley, Ontario, a trip of about five hours.",
+  "problem": "copied",
+  "evidence": "Wikipedia: 'to transport railway cars across Lake Erie from Conneaut, Ohio, to Port Stanley, Ontario' (10-word identical run)",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Marquette_%26_Bessemer_No._2",
+  "fix": "Her daily run, about five hours each way, took loaded coal cars from Conneaut, Ohio, over to Port Stanley, Ontario.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL37",
+  "field": "vessel_type",
+  "current": "bark (three-masted, wooden)",
+  "problem": "imprecise",
+  "evidence": "CLUE data card: 'Construction: Barkentine'; CLUE 2005 dive report: 'a 170'-long barkentine'. Wikipedia and CLUE's bell page say bark. The conflict is not recorded.",
+  "source_url": "https://clueshipwrecks.org/cortland_sw.htm",
+  "fix": "bark or barkentine (sources differ; three-masted, wooden); also add the rig conflict to the 'unsure' text",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL37",
+  "field": "how_to_see",
+  "current": "recreational dive; museum artifact [Great Lakes Historical Society (now the National Museum of the Great Lakes): the ship's bell, raised in 2006; current display not confirmed]",
+  "problem": "imprecise",
+  "evidence": "The Society was not renamed. Wikipedia: the National Museum of the Great Lakes, opened in Toledo in 2014, is 'Operated by the Great Lakes Historical Society'. CLUE: the bell went 'to the Great Lakes Historical Society in Vermilion, Ohio, for preservation and display'.",
+  "source_url": "https://en.wikipedia.org/wiki/National_Museum_of_the_Great_Lakes",
+  "fix": "recreational dive; museum artifact [the ship's bell, raised in 2006 for the Great Lakes Historical Society, which now runs the National Museum of the Great Lakes in Toledo; current display not confirmed]",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL38",
+  "field": "hook",
+  "current": "She caught fire with more than 300 passengers aboard and grounded on a sandbar less than half a mile from the beach, the heaviest loss of life Lake Erie has seen.",
+  "problem": "unsupported",
+  "evidence": "No source read ranks it for Lake Erie. Wikipedia: 'the greatest loss of life on the Great Lakes up to that point, and remains the third-greatest today, after the Eastland in 1915 and the Lady Elgin in 1860.' (The hook also repeats an 8-word run from Wikipedia.)",
+  "source_url": "https://en.wikipedia.org/wiki/SS_G._P._Griffith",
+  "fix": "She caught fire with more than 300 passengers aboard and ran onto a sandbar within half a mile of shore; it was the worst loss of life the Great Lakes had yet seen.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL38",
+  "field": "story",
+  "current": "On June 17, 1850, she was crossing Lake Erie with more than 300 passengers, many of them recent immigrants.",
+  "problem": "imprecise",
+  "evidence": "Wikipedia: she 'departed Buffalo, New York, heading for Toledo, Ohio with stops along the way', calling at Erie and Fairport. She was running along the south shore, not crossing the lake.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_G._P._Griffith",
+  "fix": "On June 17, 1850, she was steaming west along Lake Erie's south shore from Buffalo toward Toledo with more than 300 passengers, many of them recent immigrants.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL38",
+  "field": "see",
+  "current": "There is no wreck to see. She burned in shallow water off what is now Willowick, Ohio, and no remains have been confirmed.",
+  "problem": "unsupported",
+  "evidence": "No source read says anything about remains (Wikipedia only places the 2000 monument 'near the site of the wreck'). A web search turns up a 2024 Lake Erie Living report that a local diver found a debris field believed to be the Griffith. I could not read that page (host not reachable), so it is unverified either way.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_G._P._Griffith",
+  "fix": "There is no wreck to visit. She burned in shallow water off what is now Willowick, Ohio; no wreck site has been confirmed by a published survey.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL40",
+  "field": "nearest_place",
+  "current": "about 13 miles from Cleveland, Ohio",
+  "problem": "unsupported",
+  "evidence": "The only source for the distance is Great Lakes Now, which could not be read (Cloudflare challenge page, HTTP 403). The Wikipedia list gives only the coordinate.",
+  "source_url": "https://www.greatlakesnow.org/2017/08/03/divers-chronicle-great-lakes-shipwreck-left-32-dead/",
+  "fix": "off Cleveland, Ohio (distance to be confirmed from a readable source)",
+  "confidence": "high"
+ },
+ {
+  "id": "GL40",
+  "field": "story",
+  "current": "The tug lies about 13 miles from Cleveland. In 2017 volunteer divers working with the National Museum of the Great Lakes surveyed the wreck and found a large hole in her starboard side.",
+  "problem": "unsupported",
+  "evidence": "Both sentences rest only on Great Lakes Now, which could not be read (Cloudflare challenge page, HTTP 403). Neither appears on Wikipedia (Cleveco), the Wikipedia list or the Encyclopedia of Cleveland History.",
+  "source_url": "https://www.greatlakesnow.org/2017/08/03/divers-chronicle-great-lakes-shipwreck-left-32-dead/",
+  "fix": "Delete both sentences, or keep them only after the article (or another readable source) is checked.",
+  "confidence": "high"
+ },
+ {
+  "id": "GL40",
+  "field": "see",
+  "current": "Divers visit the wreck, which is covered in silt. No source read for this guide gives its depth. Items taken from the tug before Ohio law protected wrecks are on display at the National Museum of the Great Lakes in Toledo.",
+  "problem": "unsupported",
+  "evidence": "The silt, the museum display and the Ohio-law history rest only on Great Lakes Now, which could not be read (HTTP 403). The Wikipedia list says only 'Wreck located by a commercial diver in 1969.'",
+  "source_url": "https://www.greatlakesnow.org/2017/08/03/divers-chronicle-great-lakes-shipwreck-left-32-dead/",
+  "fix": "The wreck was located by a commercial diver in 1969. No source read for this guide gives its depth or condition, so check with a local dive operator before planning a dive.",
+  "confidence": "high"
+ },
+ {
+  "id": "GL40",
+  "field": "how_to_see",
+  "current": "recreational dive; museum artifact [National Museum of the Great Lakes, Toledo, Ohio: items from the wreck]",
+  "problem": "unsupported",
+  "evidence": "The museum claim rests only on Great Lakes Now, which could not be read (HTTP 403).",
+  "source_url": "https://www.greatlakesnow.org/2017/08/03/divers-chronicle-great-lakes-shipwreck-left-32-dead/",
+  "fix": "recreational dive",
+  "confidence": "high"
+ },
+ {
+  "id": "GL41",
+  "field": "lives_lost",
+  "current": "40",
+  "problem": "imprecise",
+  "evidence": "The sources disagree. Encyclopedia of Cleveland History: 'killing ... 40'. CLUE 2007 report: 'estimated at 38 passengers and crew'. Wikipedia list: 'An estimated 70 lives were lost'. Wikipedia article: 80 to 100 aboard, about 30 survived.",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_shipwrecks_in_the_Great_Lakes",
+  "fix": "38-70 (estimates differ)",
+  "confidence": "high"
+ },
+ {
+  "id": "GL41",
+  "field": "survivors",
+  "current": "30",
+  "problem": "imprecise",
+  "evidence": "Wikipedia: 'The ship's clerk reported that there were 80 to 100 people on board ... with about 30 of them surviving.'",
+  "source_url": "https://en.wikipedia.org/wiki/Anthony_Wayne_(steamboat)",
+  "fix": "about 30",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL41",
+  "field": "unsure",
+  "current": "The Encyclopedia counts 40 killed; Wikipedia's figures imply more.",
+  "problem": "imprecise",
+  "evidence": "CLUE's 2007 report estimates 38 dead and the Wikipedia list says 'An estimated 70 lives were lost'; neither is mentioned.",
+  "source_url": "https://clueshipwrecks.org/PDFs/Anthony_Wayne_2007-05-20_and_28.pdf",
+  "fix": "Estimates of the dead range from 38 (Cleveland Underwater Explorers) and 40 (Encyclopedia of Cleveland History) to about 70 (a Wikipedia list).",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL42",
+  "field": "nearest_place",
+  "current": "about 12 miles southwest of Erieau, Ontario",
+  "problem": "contradiction",
+  "evidence": "NOAA: 'some 12 miles southwest of Erieau, ON'. But the CSV's own coordinate (Wikipedia, 42.0896 N, 81.7380 W) plots about 15 miles south-southeast of Erieau (42.26 N, 81.91 W), not southwest.",
+  "source_url": "https://vos.noaa.gov/MWL/spring_03/colgate.shtml",
+  "fix": "about 12-15 miles off Erieau, Ontario (NOAA says southwest; the published coordinate plots south-southeast). Record the conflict in conflicts/unsure.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL43",
+  "field": "story",
+  "current": "In 2005 a volunteer survey team mapped the wreck using sonar images from Cleveland Underwater Explorers, who rate her among the best wrecks off Cleveland.",
+  "problem": "overstated",
+  "evidence": "CLUE page: CLUE 'provided sidescan imaging services to MAST ... in 2005 for their non-disturbance underwater survey'. The image 'was used by MAST for diver orientation'. The June 2005 report: 'This summer MAST plans to survey'. No source read says a map was completed.",
+  "source_url": "https://clueshipwrecks.org/dundee_sw.htm",
+  "fix": "In 2005 a volunteer archaeology team surveyed the wreck with help from sonar images by Cleveland Underwater Explorers, who rate her among the best wrecks off Cleveland.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL44",
+  "field": "lives_lost",
+  "current": "unknown",
+  "problem": "imprecise",
+  "evidence": "Parks Canada: 'a loss of over 50 lives'. Wikipedia: 'the sinkings took more than 80 men to their deaths'.",
+  "source_url": "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=411",
+  "fix": "over 50 to more than 80 (sources differ)",
+  "confidence": "high"
+ },
+ {
+  "id": "GL44",
+  "field": "hook",
+  "current": "Two merchant schooners armed for the War of 1812, they capsized together in a night squall and sit upright about 300 feet down with their masts still standing.",
+  "problem": "overstated",
+  "evidence": "The masts claim dates from 1982. Wikipedia (survey expedition): 'The wrecks were well-preserved, with masts and topmasts intact' (May 1982 survey). No source read describes their condition today.",
+  "source_url": "https://en.wikipedia.org/wiki/Hamilton%E2%80%93Scourge_survey_expedition",
+  "fix": "Two merchant schooners armed for the War of 1812, they capsized together in a night squall; a 1982 survey filmed them upright about 300 feet down with their masts still standing.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL45",
+  "field": "hook",
+  "current": "A British warship lost in a storm during the American Revolution, she was found in 2008 almost intact with both masts standing, the oldest wreck yet confirmed in the Great Lakes.",
+  "problem": "overstated",
+  "evidence": "The superlative is attributed in both sources. New York Sea Grant (2010) calls her 'the Great Lakes' oldest confirmed shipwreck'. Wikipedia: 'The wreck discoverers asserted that ... [she] is the oldest shipwreck'. The hook states it as a current fact.",
+  "source_url": "https://www.seagrant.sunysb.edu/articles/1393/great-lakes-shipwrecks-pr-glu-10",
+  "fix": "A British warship lost in a storm during the American Revolution, she was found in 2008 almost intact with both masts standing, and was hailed as the oldest confirmed shipwreck in the Great Lakes.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL45",
+  "field": "lives_lost",
+  "current": "unknown",
+  "problem": "imprecise",
+  "evidence": "Wikipedia: 'Approximately 80 men perished with the ship'; infobox: '130 believed lost'.",
+  "source_url": "https://en.wikipedia.org/wiki/HMS_Ontario_(1780)",
+  "fix": "about 80 (some sources give 130)",
+  "confidence": "high"
+ },
+ {
+  "id": "GL45",
+  "field": "story",
+  "current": "She remains the property of the British Admiralty.",
+  "problem": "imprecise",
+  "evidence": "Sea Grant: 'considered property of the British Admiralty'. Wikipedia: 'The wreck is still property of the United Kingdom and is a war grave.' (The Admiralty no longer exists.)",
+  "source_url": "https://en.wikipedia.org/wiki/HMS_Ontario_(1780)",
+  "fix": "She is considered the property of the United Kingdom and a war grave.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL46",
+  "field": "lives_lost",
+  "current": "5",
+  "problem": "imprecise",
+  "evidence": "NOAA data box says '5 of 6', but its text says: 'Among those lost were Josephine Griffin, and at least four crew, though this later number could not be confirmed in the days following the loss.'",
+  "source_url": "https://sanctuaries.noaa.gov/lake-ontario/heritage/shipwrecks/st-peter.html",
+  "fix": "at least 5",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL46",
+  "field": "see",
+  "current": "The ship's wheel, steering gear and an anchor, raised in the 1970s, are displayed by the Williamson-Pultneyville Historical Society.",
+  "problem": "overstated",
+  "evidence": "NOAA: 'Among the artifacts are the ship's steering gear and wheel, raised in 1971, and an anchor, raised in 1972. Many of these artifacts are presently displayed by the Williamson-Pultneyville Historical Society.' It does not say these three items are among those on display.",
+  "source_url": "https://sanctuaries.noaa.gov/lake-ontario/heritage/shipwrecks/st-peter.html",
+  "fix": "Divers raised nearly 200 artifacts in the 1970s and 1980s, including the wheel, steering gear and an anchor; many of the recovered artifacts are displayed by the Williamson-Pultneyville Historical Society.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL46",
+  "field": "how_to_see",
+  "current": "recreational dive (advanced); museum artifact [Williamson-Pultneyville Historical Society, New York: the ship's wheel, steering gear and an anchor]",
+  "problem": "overstated",
+  "evidence": "NOAA says only that 'Many of these artifacts' (from nearly 200 recovered) are displayed; it does not name the wheel, gear or anchor as on display.",
+  "source_url": "https://sanctuaries.noaa.gov/lake-ontario/heritage/shipwrecks/st-peter.html",
+  "fix": "recreational dive (advanced); museum artifact [Williamson-Pultneyville Historical Society, New York: artifacts recovered from the wreck]",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL47",
+  "field": "hook",
+  "current": "She ran onto Ford Shoal when smoke from Canadian forest fires hid the Oswego light, and her remains are now a marked shallow-water dive preserve.",
+  "problem": "unsupported",
+  "evidence": "No source read says the site is marked or buoyed. Wikipedia list: 'listed as a New York State Submerged Cultural Preserve and Dive Site'. NOAA warns that 'the boiler is a hazard to navigation'.",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_shipwrecks_in_Lake_Ontario",
+  "fix": "She ran onto Ford Shoal when smoke from Canadian forest fires hid the Oswego light, and her remains are now a New York State shallow-water dive preserve.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL47",
+  "field": "see",
+  "current": "NOAA says paddlers, boaters, snorkelers and divers can all visit. The boiler comes within 2 feet of the surface.",
+  "problem": "access",
+  "evidence": "NOAA: 'When approaching the site, the boiler is a hazard to navigation, rising to within 2 feet of the surface. Approach the site slowly and maintain a careful lookout to identify and avoid the boiler.'",
+  "source_url": "https://sanctuaries.noaa.gov/lake-ontario/heritage/shipwrecks/david-w-mills.html",
+  "fix": "NOAA says paddlers, boaters, snorkelers and divers can all visit. Boaters should approach slowly: the boiler is a hazard to navigation and rises to within 2 feet of the surface.",
+  "confidence": "high"
+ },
+ {
+  "id": "GL48",
+  "field": "story",
+  "current": "George A. Marsh was a three-masted schooner built at Michigan City, Indiana, in 1882.",
+  "problem": "copied",
+  "evidence": "Wikipedia: 'George A. Marsh was a three-masted schooner built in Michigan City Indiana in 1882 as a lumber carrier.' Only one word differs.",
+  "source_url": "https://en.wikipedia.org/wiki/George_A._Marsh",
+  "fix": "Launched at Michigan City, Indiana, in 1882, the three-masted George A. Marsh spent her first three decades hauling lumber.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL49",
+  "field": "story",
+  "current": "She was the only Royal Navy ship of her class ever launched and sailed entirely on fresh water. Parks Canada calls her the largest and most heavily armed warship of her time on the lakes.",
+  "problem": "imprecise",
+  "evidence": "Wikipedia: 'the only Royal Navy ship of the line ever to be launched and operated entirely in fresh water'. Parks Canada: 'the largest and most heavily-armed warship of its time serving on fresh water'.",
+  "source_url": "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=14212",
+  "fix": "She was the only Royal Navy ship of the line ever launched and operated entirely in fresh water. Parks Canada calls her the largest and most heavily armed warship of her time on fresh water.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL49",
+  "field": "cause",
+  "current": "abandoned hulk (sank or was scuttled)",
+  "problem": "imprecise",
+  "evidence": "Wikipedia: after the 1832 sale the hull 'formed the end of a pier attached to Morton's Brewery in Kingston and was used as a storage facility ... Later, it sank, or was scuttled to prevent its timbers from further decay'. It was in use, not abandoned.",
+  "source_url": "https://en.wikipedia.org/wiki/HMS_St_Lawrence_(1814)",
+  "fix": "hulk (sold 1832, used as a brewery pier and storehouse; later sank or was scuttled)",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL49",
+  "field": "status",
+  "current": "never lost from view",
+  "problem": "unsupported",
+  "evidence": "Neither source says so. Wikipedia says only that the hulk 'sank, or was scuttled ... in 30 feet of water close to shore' and 'is now a recreational dive spot'.",
+  "source_url": "https://en.wikipedia.org/wiki/HMS_St_Lawrence_(1814)",
+  "fix": "known site (sank close to shore at Kingston)",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL50",
+  "field": "hook",
+  "current": "A grain schooner lost with all seven aboard in Mexico Bay; in 2020 a large section of her hull appeared on the beach at Sandy Island, where the lake still uncovers it from time to time.",
+  "problem": "overstated",
+  "evidence": "NOAA caption: 'Wreckage, believed to be from Hartford'. The guide's own 'unsure' says the beach wreckage is 'believed, not proven, to be from the Hartford'.",
+  "source_url": "https://sanctuaries.noaa.gov/lake-ontario/heritage/shipwrecks/hartford.html",
+  "fix": "A grain schooner lost with all seven aboard in Mexico Bay; in 2020 a large hull section believed to be hers appeared on the beach at Sandy Island, where the lake still uncovers it from time to time.",
+  "confidence": "high"
+ },
+ {
+  "id": "GL50",
+  "field": "see",
+  "current": "It is protected by state and federal law, so look without touching and report anything newly uncovered to park staff.",
+  "problem": "access",
+  "evidence": "NOAA: 'do not touch, remove, walk on, disturb or attempt to uncover the wreckage further and please report your find to sanctuary or state park staff.'",
+  "source_url": "https://sanctuaries.noaa.gov/lake-ontario/heritage/shipwrecks/hartford.html",
+  "fix": "It belongs to the State of New York and is protected by state and federal law: do not touch it, walk on it, dig it out or take anything, and report anything newly uncovered to sanctuary or park staff.",
+  "confidence": "medium"
+ }
+]

@@ -1,7 +1,7 @@
 {
  "GL01": {
-  "story": "Launched in 1958, the Edmund Fitzgerald was 729 feet long and for 13 years the largest ship on the Great Lakes. She left Superior, Wisconsin, on November 9, 1975, with iron ore for Detroit, sailing in company with the freighter Arthur M. Anderson. A storm crossed Lake Superior the next day. The Anderson's captain reported steady winds of 58 knots and seas of 18 to 25 feet. That evening the Fitzgerald sank with all 29 crew, 17 miles north-northwest of Whitefish Point. A Navy aircraft located the wreck on November 14, and sonar showed two large pieces more than 500 feet down. She is still the largest ship lost on the lakes. Her bronze bell was raised on July 4, 1995.",
-  "see": "The wreck cannot be visited. It lies in Ontario waters, it is the resting place of the crew, and Ontario requires a license for any dive or survey there. The ship's bell is on display at the Great Lakes Shipwreck Museum at Whitefish Point, Michigan, as a memorial to the 29 men.",
+  "story": "Launched in 1958, the Edmund Fitzgerald was 729 feet long and the largest ship on the Great Lakes when she entered service. She left Superior, Wisconsin, on November 9, 1975, with iron ore for Detroit, sailing in company with the freighter Arthur M. Anderson. A storm crossed Lake Superior the next day. The Anderson's captain reported steady winds of 58 knots and seas of 18 to 25 feet. That evening the Fitzgerald sank with all 29 crew, 17 miles north-northwest of Whitefish Point. A Navy aircraft located the wreck on November 14, and sonar showed two large pieces more than 500 feet down. She is still the largest ship lost on the lakes. Her bronze bell was raised on July 4, 1995.",
+  "see": "The wreck cannot be visited. It lies in Ontario waters, it is the resting place of the crew, and Ontario requires a license for any dive or survey there. The ship's bell is on display at the Great Lakes Shipwreck Museum at Whitefish Point, Michigan (open May 1 to October 31), as a memorial to the 29 men.",
   "unsure": "Depth is given as 530 feet by Wikipedia and 535 feet by the Great Lakes Shipwreck Historical Society.",
   "sources": [
    {
@@ -23,9 +23,9 @@
   ]
  },
  "GL02": {
-  "story": "The Henry B. Smith was a 545-foot steel freighter built at Lorain, Ohio, in 1906. On the morning of November 9, 1913, she left Marquette with a load of iron ore, bound for the Soo, as the storm later called the White Hurricane was building over the lakes. She was never seen again. All 25 crew were lost, and wreckage came ashore on nearby beaches in the days that followed. For a century nobody knew where she lay. Shipwreck hunters located her in May 2013, about 30 miles north of Marquette in 535 feet of water. According to Wikipedia she sits upright and mostly intact, broken in two near the middle, with ore spilled across the bottom.",
-  "see": "There is nothing to visit. The wreck lies about 30 miles offshore in 535 feet of water, far beyond any diver without specialist equipment, and it is the resting place of her crew. The finders have described the site only in general terms.",
-  "unsure": "The National Weather Service says she sank about 6 pm on November 9; Wikipedia says November 9 or 10. Her dimensions, depth and condition rest on Wikipedia alone.",
+  "story": "The Henry B. Smith was a 545-foot steel freighter built at Lorain, Ohio, in 1906. On November 9, 1913, she left Marquette with a load of iron ore, bound for the Soo, as the storm later called the White Hurricane was building over the lakes. She was never seen again. All 25 crew were lost, and wreckage came ashore on nearby beaches in the days that followed. For a century nobody knew where she lay. Shipwreck hunters located her in May 2013, about 30 miles north of Marquette in 535 feet of water. According to Wikipedia she sits upright and largely whole, though split in two amidships, with her ore spread over the lakebed.",
+  "see": "There is nothing to visit. The wreck lies about 30 miles offshore in 535 feet of water, far beyond any diver without specialist equipment, and it is the resting place of her crew.",
+  "unsure": "The National Weather Service says she left Marquette around 10 am and sank about 6 pm on November 9; Wikipedia says she left at about 5 pm and sank on November 9 or 10. Her dimensions, depth and condition rest on Wikipedia alone.",
   "sources": [
    {
     "name": "Wikipedia: SS Henry B. Smith",
@@ -38,9 +38,9 @@
   ]
  },
  "GL03": {
-  "story": "Kamloops was a 250-foot package freighter built in England in 1924 for Canada Steamship Lines, sized to fit the old canal locks. In early December 1927 she was on Lake Superior with a cargo that included papermaking machinery when a storm overtook her near Isle Royale. She disappeared with all 22 people aboard, and a search that month found nothing. Her resting place stayed unknown for almost 50 years. On August 21, 1977, sport divers making a planned search off the north side of Isle Royale found her at the foot of an underwater cliff. The National Park Service describes the wreck as intact and undisturbed. Her engine telegraph was found set at \"Finished With Engines.\"",
-  "see": "Visitors cannot see this wreck. It lies 175 to 260 feet down off Kamloops Point, inside Isle Royale National Park. The National Park Service says diving is not advised because of the extreme depth, and the site is not buoyed. The park's shipwreck pages show a site map.",
-  "unsure": "Nobody knows exactly why she sank, and Wikipedia dates the loss only to \"on or about\" December 7, 1927.",
+  "story": "Kamloops was a 250-foot package freighter built in England in 1924 for Steamships Ltd., a subsidiary of Canada Steamship Lines, and sized to fit the old canal locks. In early December 1927 she was on Lake Superior with a cargo that included papermaking machinery when a storm overtook her near Isle Royale. She disappeared with all 22 people aboard, and a search that month found nothing. Her resting place stayed unknown for almost 50 years. On August 21, 1977, sport divers making a planned search off the north side of Isle Royale found her at the foot of an underwater cliff. The National Park Service describes the wreck as intact and undisturbed. Her engine telegraph was found set at \"Finished With Engines.\"",
+  "see": "Most visitors cannot see this wreck. It is very deep, and it is the grave of her crew. It lies 175 to 260 feet down off Kamloops Point, inside Isle Royale National Park. The National Park Service says diving is not advised because of the extreme depth, the site is not buoyed, and any diver in the park must first register for a permit at a park visitor center. The park's shipwreck pages show a site map.",
+  "unsure": "Nobody knows exactly why she sank. She was last seen on the night of December 6, 1927, and the National Park Service and Wikipedia date the loss to on or about December 7.",
   "sources": [
    {
     "name": "National Park Service: SS Kamloops, Isle Royale National Park",
@@ -53,8 +53,8 @@
   ]
  },
  "GL04": {
-  "story": "America was built at Wyandotte, Michigan, in 1898 as an excursion steamer. In 1902 the Booth company bought her and moved her to Lake Superior, where she carried passengers, mail and freight between Duluth, Isle Royale and Thunder Bay. She was lengthened to 182.6 feet in 1910 and 1911. Early on June 7, 1928, after landing passengers at Washington Harbor, she struck a reef on the way out. The engineer ran her aground in the North Gap, five lifeboats were launched, and every person aboard got off. Her bow stayed above water into 1929, and fruit from her cargo washed ashore for weeks. Several attempts to raise her failed. She is now the most visited dive site at Isle Royale.",
-  "see": "The wreck lies in the North Gap of Washington Harbor in Isle Royale National Park, with a marker buoy on the bow in 2 feet of water, so the bow can be seen from a boat. Divers work from 2 to 80 feet, a recreational depth judged from those figures. The park warns of silt inside the hull.",
+  "story": "America was built at Wyandotte, Michigan, in 1898 as an excursion steamer. In 1902 the Booth company bought her and moved her to Lake Superior, where she carried passengers, mail and freight between Duluth, Isle Royale and Thunder Bay. She was lengthened to 182.6 feet in 1910 and 1911. Early on June 7, 1928, after landing passengers at Washington Harbor, she struck a reef on the way out. The engineer ran her aground in the North Gap, five lifeboats were launched, and every person aboard got off. Her bow stayed above water into 1929, and fruit from her cargo washed ashore for weeks. Several attempts to raise her failed. The National Park Service calls her the most popular dive site at Isle Royale.",
+  "see": "The wreck lies in the North Gap of Washington Harbor in Isle Royale National Park, with a marker buoy on the bow, which lies only a few feet down, so the bow can be seen from a boat. Divers work from 2 to 80 feet, a recreational depth judged from those figures. Every diver must register for a park dive permit at a visitor center first, and the wreck is closed to diving from 10 am to noon Eastern time so ferry passengers can view it. The park warns of silt inside the hull.",
   "unsure": "Her length after rebuilding is 182.6 feet in the National Park Service data and 183 or 184 feet on Wikipedia.",
   "sources": [
    {
@@ -110,8 +110,8 @@
  },
  "GL08": {
   "story": "Gunilda was a 195-foot steel steam yacht built at Leith, Scotland, in 1897. In 1903 she was bought by William L. Harkness, a Cleveland oil millionaire, and she became the flagship of the New York Yacht Club. In August 1911 Harkness took her along the north shore of Lake Superior toward Rossport on a fishing trip. Running at full speed, she went hard aground on McGarvey Shoal. Harkness and his party were taken off and a tug was hired to free her. When the tug pulled her clear she rolled onto her side, filled and sank. She was found in 1967, upright and complete, with her masts, fittings and even the gilding on her hull in place. Jacques Cousteau's team filmed her in 1980.",
-  "see": "Only technical divers can reach her. Wikipedia puts the wreck in 270 feet of water at the foot of McGarvey Shoal near Rossport, Ontario, far below recreational limits judged from that depth. Nothing from the yacht is known to be on public display.",
-  "unsure": "Wikipedia dates the sinking to August 11, 1911, and notes that other accounts say August 29 or 31. Apart from the year, every detail here rests on Wikipedia alone.",
+  "see": "Only technical divers can reach her. Wikipedia puts the wreck in 270 feet of water at the foot of McGarvey Shoal near Rossport, Ontario, far below recreational limits judged from that depth.",
+  "unsure": "Wikipedia dates the sinking to August 11, 1911, and notes that other accounts say August 29 or 31. It gives her length as 195 feet but notes sources that say 177 feet. Apart from the year, every detail here rests on Wikipedia alone.",
   "sources": [
    {
     "name": "Wikipedia: Gunilda",
@@ -124,8 +124,8 @@
   ]
  },
  "GL09": {
-  "story": "Emperor was a 525-foot Canadian steel freighter built at Collingwood, Ontario, in 1910. She spent her working life carrying bulk cargo, mostly iron ore, for Canada Steamship Lines. Before dawn on June 4, 1947, loaded with 10,429 tons of ore, she ran hard onto Canoe Rocks at the northeast end of Isle Royale and broke in two. Twelve of her crew were lost. The Coast Guard cutter Kimball picked up the 21 survivors. Newspapers at the time called it the worst accident on the lakes in five years. The National Park Service notes that she was the last large ship wrecked on Isle Royale. Her bow lies broken in shallow water, while her stern is intact, with cabins and engine room, in deeper water.",
-  "see": "Emperor is a buoyed dive site on the north side of Canoe Rocks in Isle Royale National Park, reached only by boat. One buoy is fixed at the bow in 25 feet and one on the stern deck at 100 feet. Judged from depth, the bow is a recreational dive and the stern, down to 175 feet, is not.",
+  "story": "Emperor was a 525-foot Canadian steel freighter built at Collingwood, Ontario, in 1910. She was built for James Playfair's Inland Lines and later carried bulk cargo, mostly iron ore, for Canada Steamship Lines. Before dawn on June 4, 1947, loaded with 10,429 tons of ore, she ran hard onto Canoe Rocks at the northeast end of Isle Royale and broke in two. Twelve of her crew were lost. The Coast Guard cutter Kimball picked up the 21 survivors. Newspapers at the time called it the worst accident on the lakes in five years. The National Park Service notes that she was the last large ship wrecked on Isle Royale. The shallow bow section is badly damaged; the deeper stern, with its cabins and engine room, is largely whole.",
+  "see": "Emperor is a buoyed dive site on the north side of Canoe Rocks in Isle Royale National Park, reached only by boat. Every diver must first register for a park dive permit at a visitor center, and the wreck is the resting place of crew members. One buoy is fixed at the bow in 25 feet and one on the stern deck at 100 feet. Judged from depth, the bow is a recreational dive and the stern, down to 175 feet, is not.",
   "unsure": "",
   "sources": [
    {
@@ -140,7 +140,7 @@
  },
  "GL10": {
   "story": "Samuel P. Ely was a three-masted schooner built near Detroit in 1869 and later used as a tow barge in the iron ore trade. Wikipedia gives her length as 200 feet. On October 29, 1896, she was being towed into Two Harbors, Minnesota, when a gale forced the steamer to cast her off. Her anchors would not hold. She drifted across the harbor, struck the stone breakwater around midnight and sank in the early hours. Her crew climbed the rigging and held on. In the morning, with much of the town watching, a tug floated a small sailboat out to the wreck on a long line. It took three trips to bring off all 10 men. Divers later braced her hull with steel rods to hold it together.",
-  "see": "The wreck lies beside the harbor breakwater at Two Harbors, Minnesota, and is known as a dive site. No source read for this guide gives its depth. According to Wikipedia, one of her deck winches is at the SS Meteor museum in Superior, Wisconsin.",
+  "see": "The wreck lies beside the harbor breakwater at Two Harbors, Minnesota, and is known as a dive site. No source read for this guide gives its depth. According to Wikipedia, one of her deck winches was taken to the SS Meteor museum in Superior, Wisconsin, in 1978.",
   "unsure": "The Minnesota Historical Society dates the wreck to October 29, 1896, and Wikipedia to October 30. Her length, the rescue details and the museum winch rest on Wikipedia alone.",
   "sources": [
    {
@@ -154,7 +154,7 @@
   ]
  },
  "GL11": {
-  "story": "Bermuda was a wooden canal schooner, built in 1860 and about 150 feet long according to the National Park Service. On October 15, 1870, she was carrying 488 tons of iron ore when she sank in Munising Bay, on the south shore of Lake Superior, with the loss of three of her crew. The sources read for this guide do not say why she went down. Today she rests in Murray Bay, off Grand Island, in about 20 feet of water. For years local people knew the wreck as the Dreadnaught, the Arnold or the Granada, until research settled her real name. The Park Service describes her as intact and a favorite with underwater photographers. She lies within the Alger Underwater Preserve.",
+  "story": "Bermuda was a wooden canal schooner, 150 feet long according to the National Park Service; a Wikipedia list gives her build year as 1860. On October 15, 1870, she was carrying 488 tons of iron ore when she sank in Munising Bay, on the south shore of Lake Superior, with the loss of three of her crew. The sources read for this guide do not say why she went down. Today she rests in Murray Bay, off Grand Island, in about 20 feet of water. Research has proven her real name, but locally she is still called the Dreadnaught, the Arnold or the Granada. The Park Service describes her as intact and a favorite with underwater photographers. She lies within the Alger Underwater Preserve.",
   "see": "The wreck is buoyed in Murray Bay on Grand Island, near Munising, Michigan, in about 20 feet of water, a shallow dive judged from that depth. The National Park Service says wrecks in this area can also be seen from a glass-bottom cruise boat; its page does not name the Bermuda.",
   "unsure": "Her build year and position come from a Wikipedia list, which also gives a second date, 1883, without explanation. Length, depth and the three lives lost rest on the National Park Service page alone.",
   "sources": [
@@ -175,7 +175,7 @@
  "GL12": {
   "story": "Western Reserve was a 300-foot steel steamer built at Cleveland in 1890, one of the first all-steel freighters on the lakes. She was built to set cargo records and was thought to be among the safest ships afloat. In August 1892 her owner took his family aboard for a summer trip up the lakes. On the evening of August 30 a gale caught her on Lake Superior and at about 9 pm she began to break up. Everyone got into two lifeboats. By the next morning only one of the 28 people had reached shore alive, near Deer Park. The Great Lakes Shipwreck Historical Society found the wreck in July 2024 after a two-year search. She lies broken in two, the bow resting on top of the stern.",
   "see": "The wreck cannot be visited. It lies about 60 miles northwest of Whitefish Point in roughly 600 feet of water, and its exact position has not been published. The Great Lakes Shipwreck Historical Society, which found it, has released sonar images and underwater video.",
-  "unsure": "Wikipedia gives her length as 301 feet; the Historical Society and Wisconsin Public Radio say 300.",
+  "unsure": "Wikipedia gives her length as 301 feet; the Historical Society and Wisconsin Public Radio say 300. Those two also say 28 people were aboard, while Wikipedia lists 21 crew and six passengers.",
   "sources": [
    {
     "name": "Great Lakes Shipwreck Historical Society: Wreck of the Western Reserve",
@@ -193,8 +193,8 @@
  },
  "GL13": {
   "story": "Cedarville was launched at River Rouge, Michigan, in 1927 as the A.F. Harvey and was 604 feet long. In the winter of 1957 to 1958 she was converted to a self-unloader for the limestone trade. On May 7, 1965, she left Port Calcite, near Rogers City, with 14,411 tons of limestone and a crew of 35. In thick fog in the Straits of Mackinac the Norwegian ship Topdalsfjord struck her port side. Her captain tried to reach shallow water near Mackinaw City. At 10:25 am, still several miles out, she rolled over and sank. Twenty-five men were rescued and 10 were lost. According to the Straits of Mackinac Shipwreck Preserve she lies intact on her starboard side, rolled most of the way over.",
-  "see": "The wreck lies about 3.5 miles southeast of the Mackinac Bridge in 40 to 110 feet of water. The Straits of Mackinac Shipwreck Preserve rates it an intermediate to advanced dive and warns that her size and upside-down position can confuse divers. Nothing shows at the surface.",
-  "unsure": "Wikipedia says the wreck lies in two halves; the preserve, which manages the site, says she is intact. Wikipedia gives her length as 588 feet, which the preserve identifies as her keel length.",
+  "see": "The wreck lies about 3.5 miles southeast of the Mackinac Bridge in 40 to 110 feet of water. The Straits of Mackinac Shipwreck Preserve rates it an intermediate to advanced dive and warns that her size and upside-down position can confuse divers. The preserve marks the site with mooring buoys from about late May to mid-September; three divers have died on this wreck.",
+  "unsure": "Wikipedia says the wreck lies in two halves; the preserve, which manages the site, says she is intact. Wikipedia gives her length as 588 feet, which the preserve identifies as her keel length, and dates her conversion to 1956 rather than the winter of 1957 to 1958.",
   "sources": [
    {
     "name": "Straits of Mackinac Shipwreck Preserve: Cedarville",
@@ -208,16 +208,12 @@
  },
  "GL14": {
   "story": "Daniel J. Morrell was a steel freighter launched at West Bay City, Michigan, in 1906. Wikipedia gives her length as 603 feet. On November 26, 1966, she left Buffalo empty for Taconite Harbor, Minnesota, on her last run of the season, in company with her sister ship Edward Y. Townsend. On the night of November 28 both ships met north winds near 60 knots and 25-foot waves on Lake Huron. At about 2 am on November 29 the Morrell broke in two. Of 29 men aboard, one survived; he was found on a life raft after about 38 hours. According to Wikipedia the two halves lie about 5 miles apart in 220 feet of water, and investigators put the break down to brittle steel.",
-  "see": "The wreck lies off Michigan's Thumb at a depth Wikipedia gives as 220 feet, which puts it beyond recreational diving judged from that figure. The Great Lakes Shipwreck Museum at Whitefish Point has an exhibit of items from the survivor's rescue, and the Great Lakes Lore Maritime Museum in Rogers City honors her crew.",
-  "unsure": "Depth, length and the distance between the two halves rest on Wikipedia; a radio-station article says the halves are 6 miles apart. No source read gives the year either half was found.",
+  "see": "The wreck lies off Michigan's Thumb at a depth Wikipedia gives as 220 feet, which puts it beyond recreational diving judged from that figure.",
+  "unsure": "Depth, length and the distance between the two halves rest on Wikipedia alone. No source read gives the year either half was found.",
   "sources": [
    {
     "name": "Wikipedia: SS Daniel J. Morrell",
     "url": "https://en.wikipedia.org/wiki/SS_Daniel_J._Morrell"
-   },
-   {
-    "name": "Great Lakes Now: Rogers City museum inducts Lake Huron shipwreck victims",
-    "url": "https://www.greatlakesnow.org/2021/08/11/rogers-city-museum-lake-huron-shipwreck/"
    },
    {
     "name": "National Weather Service: Great Storms of the Great Lakes",
@@ -243,7 +239,7 @@
  "GL16": {
   "story": "Cornelia B. Windiate was a three-masted wooden schooner, 138 feet long, launched at Manitowoc, Wisconsin, in 1874. In late November 1875 she left Milwaukee for Buffalo with 21,000 bushels of wheat, although she was designed to carry 16,000. Her crew of nine sailed into extreme cold and high winds and were never seen again. For more than a century most people assumed she had gone down in Lake Michigan. Then, in 1986, divers found her in Lake Huron off Presque Isle. She sits upright in about 185 feet of water with her masts still standing and her lifeboat lying beside the hull. What happened is not known. NOAA suggests ice from freezing spray may have weighed the overloaded ship down.",
   "see": "The wreck is a moored dive site in Thunder Bay National Marine Sanctuary, but at 180 to 185 feet it is for technical divers only, judged from depth. Everyone else can explore it through the sanctuary's online fly-through video, photomosaic and 3D model.",
-  "unsure": "NOAA lists November 27, 1875, as the wreck date; Wikipedia gives that as the day she left Milwaukee. The published positions on NOAA and Wikipedia differ; this guide uses NOAA's.",
+  "unsure": "NOAA lists November 27, 1875, as the wreck date; Wikipedia gives that as the day she left Milwaukee. The published positions on NOAA and Wikipedia differ; this guide uses NOAA's. She left Milwaukee on November 27, 1875; the day she sank is not known.",
   "sources": [
    {
     "name": "NOAA Thunder Bay National Marine Sanctuary: Cornelia B. Windiate",
@@ -271,8 +267,8 @@
   ]
  },
  "GL18": {
-  "story": "Regina was a steel package freighter built in Scotland in 1907 and based at Montreal. Wikipedia gives her length as 250 feet and her crew as 20. She was on Lake Huron on November 9, 1913, when the worst storm in the lakes' recorded history reached its height. The National Weather Service estimates that she went down near Port Sanilac at about 11 pm. Nobody aboard survived. She was one of eight large freighters lost on Lake Huron in that storm. A life preserver from the Regina was later found on a crewman of the Charles S. Price, which led to theories that the two ships had met. Her wreck was not found until 1986. According to Wikipedia it lies upside down and largely intact.",
-  "see": "The wreck lies between Lexington and Port Sanilac, Michigan. Wikipedia gives the depth as 77 to 80 feet, a recreational depth judged from that figure, and says it is an active dive site within Michigan's underwater preserve system. Nothing can be seen from shore.",
+  "story": "Regina was a steel package freighter built in Scotland in 1907 and based at Montreal. Wikipedia gives her length as 250 feet and her crew as 20. She was on Lake Huron on November 9, 1913, when what is likely the worst storm in the lakes' recorded history reached its height. The National Weather Service estimates that she went down near Port Sanilac at about 11 pm. Nobody aboard survived. She was one of eight large freighters lost on Lake Huron in that storm. A life preserver from the Regina was later found on a crewman of the Charles S. Price, which led to theories that the two ships had met. Her wreck was not found until 1986. According to Wikipedia it lies upside down and largely intact.",
+  "see": "The wreck lies between Lexington and Port Sanilac, Michigan. Wikipedia gives the depth as 77 to 80 feet, a recreational depth judged from that figure, and lists the wreck as a site in the Sanilac Shores Underwater Preserve, where removing anything from a wreck is against Michigan law. Nothing can be seen from shore.",
   "unsure": "Her length, depth, crew of 20 and the 1986 discovery rest on Wikipedia alone. The preserve's own page could not be read for this guide.",
   "sources": [
    {
@@ -290,9 +286,9 @@
   ]
  },
  "GL19": {
-  "story": "Charles S. Price was a 504-foot steel freighter launched in 1910. She left Ashtabula, Ohio, on November 8, 1913, with 9,000 tons of coal and a crew of 28, and was last seen heading north on Lake Huron the next day as the great storm built. On November 10 a large steel ship was found floating upside down with only her bow above water. For days nobody could tell which ship it was, and newspapers called her the mystery ship. A diver finally went down on November 15 and read her name. She sank two days later. All 28 crew were lost. According to Wikipedia the wreck still rests upside down, about 11 miles south of Lexington, Michigan.",
-  "see": "The wreck is a dive site in southern Lake Huron off Michigan's Thumb. Wikipedia gives the depth as 94 feet, which is within recreational limits judged from that figure. Check the depth with the local preserve before planning a dive, since other published figures are shallower.",
-  "unsure": "Depth is the weak point: Wikipedia's text says 94 feet, and other published figures that could not be read in full for this guide run from 47 to 75 feet.",
+  "story": "Charles S. Price was a 504-foot steel freighter launched in 1910. She left Ashtabula, Ohio, on November 8, 1913, with 9,000 tons of coal and a crew of 28, and was last seen heading north on Lake Huron the next day as the great storm built. On November 10 a large steel ship was found floating upside down with only her bow above water. For days nobody could tell which ship it was, and newspapers called her the mystery ship. A diver finally went down on November 15 and identified her. She sank two days later. All 28 crew were lost. According to Wikipedia the wreck still rests upside down, about 11 miles south of Lexington, Michigan.",
+  "see": "The wreck is a dive site in the Sanilac Shores Underwater Preserve, in southern Lake Huron off Michigan's Thumb. Published depths vary: Wikipedia's list of preserve sites gives 75 feet and the ship's own Wikipedia article 94 feet, and a state preserve page that could not be read for this guide gives 47 to 64 feet. Check with a local dive operator before planning a dive.",
+  "unsure": "Depth is the weak point: Wikipedia's list of Sanilac Shores preserve sites gives 75 feet, the ship's own Wikipedia article 94 feet, and its article on the 1913 storm about 60 feet. A state preserve page that could not be read for this guide gives 47 to 64 feet.",
   "sources": [
    {
     "name": "Wikipedia: SS Charles S. Price",
@@ -309,7 +305,7 @@
   ]
  },
  "GL20": {
-  "story": "Joseph S. Fay was a wooden bulk freighter, 216 feet long, launched at Cleveland in 1871. According to Wikipedia she was the largest ship built in Cleveland up to that time. On October 19, 1905, she left Escanaba, Michigan, in calm weather, loaded with iron ore and towing the barge D.P. Rhodes. On Lake Huron the wind rose past 60 miles per hour. The towline was cut and the barge went ashore. A wave swept the Fay's mate overboard and he was lost. The rest of the crew got away in a lifeboat as she went down close to Forty Mile Point. Most of the wreck now lies in clear, shallow water about 300 yards out. A large section of her hull rests on the beach.",
+  "story": "Joseph S. Fay was a wooden bulk freighter, 216 feet long, launched at Cleveland in 1871. According to Wikipedia she was the largest ship built in Cleveland up to that time. In October 1905 she left Escanaba, Michigan, in calm weather, loaded with iron ore and towing the barge D.P. Rhodes. On Lake Huron the wind rose past 60 miles per hour. The towline was cut and the barge went ashore. A wave swept the Fay's mate overboard and he was lost. She was driven onto the rocks close to Forty Mile Point and broke up, and the rest of the crew reached shore (by lifeboat, according to NOAA). Most of the wreck now lies in clear, shallow water about 300 yards out. A large section of her hull rests on the beach.",
   "see": "Walk the beach at Forty Mile Point Lighthouse, near Rogers City, Michigan, to see the hull section on shore. The rest lies about 300 yards out in 17 to 19 feet of water, which NOAA describes as ideal for paddlers, snorkelers and divers.",
   "unsure": "",
   "sources": [
@@ -320,15 +316,11 @@
    {
     "name": "Wikipedia: Joseph S. Fay Shipwreck Site",
     "url": "https://en.wikipedia.org/wiki/Joseph_S._Fay_Shipwreck_Site"
-   },
-   {
-    "name": "Great Lakes Now: Get up close to a shipwreck",
-    "url": "https://www.greatlakesnow.org/2025/10/16/get-up-close-to-a-shipwreck/"
    }
   ]
  },
  "GL21": {
-  "story": "Pewabic was a wooden passenger and freight steamer, 200 feet long, launched at Cleveland in 1863. She ran between Lake Superior and Lake Erie with her sister ship Meteor, and the two often passed close to exchange news and mail. On the calm evening of August 9, 1865, they met a few miles south of Thunder Bay Island. Pewabic turned into Meteor's path, and Meteor's bow cut deep into her side. She sank within minutes. Meteor rescued many of the people aboard. NOAA calls it the worst maritime disaster in Thunder Bay. Pewabic was carrying copper and iron ore, and according to Wikipedia salvors worked on the cargo in 1917 and again in 1974. The wreck is on the National Register of Historic Places.",
+  "story": "Pewabic was a wooden passenger and freight steamer, 200 feet long, launched at Cleveland in 1863. She ran between Lake Superior and Lake Erie with her sister ship Meteor, and when the two met they often came close enough to swap mail and the latest news. They met again on a calm August evening in 1865, a few miles below Thunder Bay Island. Pewabic turned into Meteor's path, and Meteor's bow cut deep into her side. She sank within minutes. Meteor rescued many of the people aboard. NOAA calls it the worst maritime disaster in Thunder Bay. Pewabic was carrying copper and iron ore, and according to Wikipedia salvors worked on the cargo in 1917 and again in 1974. The wreck is on the National Register of Historic Places.",
   "see": "The wreck lies in 165 feet of water off Thunder Bay Island, near Alpena, Michigan. That is a technical dive, judged from depth. NOAA describes the site as a gravesite. The sanctuary offers a 360-degree virtual dive, a photomosaic and a 3D model online.",
   "unsure": "The death toll is disputed: NOAA says at least 35 of an estimated 150 passengers; Wikipedia says 100 to 125.",
   "sources": [
@@ -344,7 +336,7 @@
  },
  "GL22": {
   "story": "Monohansett was a wooden steam barge, 160 feet long, launched at Gibraltar, Michigan, in 1872. On the night of November 23, 1907, she was sheltering behind Thunder Bay Island from a gale on Lake Huron, loaded with 900 tons of coal. Shortly after 10 pm a crewman raised the alarm. An oil lantern had tipped over and the fire spread fast through the old timbers. The crew had to abandon ship. Because she lay close to the Thunder Bay Island Life-Saving Station, the lifesavers reached her quickly and took off all 12 men. NOAA notes that her one small boat could not have held them all. She burned to the waterline and sank. Her hull, boilers and machinery remain in clear, shallow water.",
-  "see": "This is one of the easiest wrecks on the lakes to see. It lies in 18 feet of clear water just off Thunder Bay Island, near Alpena, Michigan, and NOAA says it is visited by a glass-bottom boat as well as by paddlers, swimmers, snorkelers and divers.",
+  "see": "NOAA calls it one of the sanctuary's most popular wreck sites. It lies off an island in open Lake Huron, so paddlers need a boat or open-water experience to reach it. It lies in 18 feet of clear water just off Thunder Bay Island, near Alpena, Michigan, and NOAA says it is visited by a glass-bottom boat as well as by paddlers, swimmers, snorkelers and divers.",
   "unsure": "",
   "sources": [
    {
@@ -373,7 +365,7 @@
   ]
  },
  "GL24": {
-  "story": "Asia was a wooden passenger and freight steamer, about 136 feet long, launched at St. Catharines, Ontario, in 1873. She was built as a canaller, a narrow vessel meant for the Welland Canal and sheltered waters, and was later put to work on the open lakes. On September 14, 1882, heavily loaded and top-heavy with freight according to Wikipedia, she was caught by a storm in Georgian Bay and sank near Lonely Island. One lifeboat got away with 18 people, but it capsized again and again in the heavy seas. When it reached land near Parry Sound, only two passengers were alive. Wikipedia puts the loss at 123 lives. The wreck of the Asia has never been located.",
+  "story": "Asia was a passenger and freight steamer about 136 feet long. She came off the ways at St. Catharines, Ontario, in 1873 as a canaller, a narrow ship sized for the Welland Canal and sheltered water, and her owners later put her to work on the open lakes. On September 14, 1882, heavily loaded and top-heavy with freight according to Wikipedia, she was caught by a storm in Georgian Bay and sank near Lonely Island. One lifeboat got away with 18 people, but it capsized again and again in the heavy seas. When it reached land near Parry Sound, only two passengers were alive. Wikipedia puts the loss at 123 lives. No wreck site has been published.",
   "see": "There is nothing to visit. The Asia has never been found, and the search area in northern Georgian Bay, between Lonely Island and the eastern shore, is wide. No museum display could be confirmed for this guide.",
   "unsure": "Everything on this page rests on Wikipedia alone; no second source could be read.",
   "sources": [
@@ -385,8 +377,8 @@
  },
  "GL25": {
   "story": "Carl D. Bradley was a self-unloading limestone carrier built at Lorain, Ohio, in 1927. Wikipedia gives her length as 639 feet. On the night of November 17, 1958, she left Gary, Indiana, heading home to Rogers City, Michigan, near the end of the season. The next afternoon she turned northeast across Lake Michigan into 60-knot winds and waves of 20 to 30 feet. At about 5:30 pm her hull cracked. A mayday went out twice before the power failed, and within minutes she broke in two and sank. Of 35 crew, four reached a life raft and two survived. Twenty-three of the 33 men lost came from Rogers City. Army engineers located the wreck with sonar in the spring of 1959.",
-  "see": "The wreck lies south of Gull Island in 360 to 372 feet of water, reachable only by expert technical divers, judged from depth. According to Wikipedia, divers recovered her bell in 2007 and it was returned to Rogers City, where the Great Lakes Lore Maritime Museum honors the crew. Whether the bell is on display today was not confirmed.",
-  "unsure": "Wikipedia gives her length as 639 feet and a National Weather Service talk as 623. Depth is 360 to 372 feet on Wikipedia and 375 feet in a radio-station article.",
+  "see": "The wreck lies south of Gull Island in 360 to 372 feet of water, reachable only by expert technical divers, judged from depth. Fifteen of the crew were never recovered, so treat the wreck as a grave; Michigan permission is needed to remove anything. According to Wikipedia, divers recovered her bell in 2007 and it was returned to Rogers City, where the Great Lakes Lore Maritime Museum honors the crew. Whether the bell is on display today was not confirmed.",
+  "unsure": "Wikipedia gives her length as 639 feet and a National Weather Service talk as 623. Her depth, 360 to 372 feet, rests on Wikipedia.",
   "sources": [
    {
     "name": "Wikipedia: SS Carl D. Bradley",
@@ -399,17 +391,13 @@
    {
     "name": "WGRD: Underwater images of the wreck of the Carl D. Bradley",
     "url": "https://wgrd.com/ixp/691/p/wreck-of-the-carl-d-bradley/"
-   },
-   {
-    "name": "Great Lakes Now: Rogers City museum inducts Lake Huron shipwreck victims",
-    "url": "https://www.greatlakesnow.org/2021/08/11/rogers-city-museum-lake-huron-shipwreck/"
    }
   ]
  },
  "GL26": {
   "story": "Rouse Simmons was a three-masted schooner, 123.5 feet long, built at Milwaukee in 1868 for the lumber trade. By 1912 she was old and worn, and each November her captain loaded her with evergreens at Thompson, Michigan, and sold them from the dock in Chicago. People called her the Christmas Tree Ship. She left Thompson on November 22, 1912, with the barometer falling. The next day the Kewaunee Life-Saving Station saw her flying a distress flag. A lifeboat from Two Rivers went out and found nothing. She was lost with everyone aboard. A Milwaukee diver found the wreck in 1971, northeast of Two Rivers. State archaeologists later found signs that the crew had been preparing to anchor when she went down.",
   "see": "The wreck lies about 6 miles northeast of Rawley Point in 165 to 172 feet of water, a technical dive judged from depth. According to Wikipedia, items recovered from her, including the ship's wheel, are at the Rogers Street Fishing Village museum in Two Rivers, Wisconsin.",
-  "unsure": "Wisconsin Shipwrecks counts 16 lives lost and Wikipedia 17. Depth is 165 feet on Wisconsin Shipwrecks and 172 on Wikipedia.",
+  "unsure": "The number aboard is an estimate: Wisconsin Shipwrecks gives the captain and about 16 others, and Wikipedia 17 in all. Depth is 165 feet on Wisconsin Shipwrecks and 172 on Wikipedia.",
   "sources": [
    {
     "name": "Wisconsin Shipwrecks (Wisconsin Historical Society and Wisconsin Sea Grant): Rouse Simmons",
@@ -457,7 +445,7 @@
  },
  "GL29": {
   "story": "Francisco Morazan was a steel cargo ship built at Hamburg in 1922. In 38 years she sailed for 11 owners under six flags and eight names. On November 27, 1960, she left Chicago with 1,118 tons of general cargo for the Netherlands and Germany, hurrying to clear the St. Lawrence Seaway before it closed. Fog and a failed boiler pump cost her hours. On the evening of November 28 she passed Point Betsie in a blinding snowstorm, was pushed off course and ran aground about 300 yards off South Manitou Island. Three Coast Guard vessels and a tug answered her call. The captain, his wife and 12 crew were taken off, and the ship was abandoned. Much of her hull still stands above the water.",
-  "see": "On South Manitou Island, in Sleeping Bear Dunes National Lakeshore, a 2.5-mile round-trip hike from the village leads to a view of the wreck. The National Park Service says the hull lies in 15 feet of water and suits beginning wreck divers, but asks them to stay off the superstructure, where cormorants and gulls nest.",
+  "see": "South Manitou Island, in Sleeping Bear Dunes National Lakeshore, is reached by private boat or by the seasonal passenger ferry from Leland (reservations recommended). From the island village a 2.5-mile round-trip hike leads to a view of the wreck. The National Park Service says the hull lies in 15 feet of water and suits beginning wreck divers, but asks them to stay off the superstructure, where cormorants and gulls nest.",
   "unsure": "The National Park Service dates the grounding to the night of November 28, 1960, and Wikipedia to November 29. Her length is 234 feet on Wikipedia and 246 feet on a Park Service diving page.",
   "sources": [
    {
@@ -536,8 +524,8 @@
  },
  "GL34": {
   "story": "Niagara was a wooden sidewheel passenger steamer built at Buffalo in 1845, one of the large \"palace steamers\" of her day. On September 24, 1856, she was on Lake Michigan with between 285 and 300 people aboard, many of them emigrants heading west. Fire broke out. Passengers and crew jumped overboard or crowded into the lifeboats, and two schooners and another steamer picked up survivors. She sank about a mile offshore, south of Belgium, Wisconsin. About 60 people were lost. The cause of the fire was never established. The wreck was forgotten until scuba divers took an interest in the 1950s and 1960s. Her engine, walking beam, boilers and the hubs of her paddlewheels are still there.",
-  "see": "The wreck lies in 55 feet of water about a mile off the Wisconsin shore, a recreational depth judged from that figure. The Wisconsin Historical Society publishes a dive guide for the site. There is nothing to see from shore.",
-  "unsure": "Wisconsin Shipwrecks counts 60 lives lost; Wikipedia says more than 60. Her length is given as 225, 230 and 245 feet, and Wikipedia's position for the wreck is about 17 miles south of the Wisconsin Shipwrecks position used here.",
+  "see": "The wreck lies in 55 feet of water about a mile off the Wisconsin shore, a recreational depth judged from that figure. There is nothing to see from shore.",
+  "unsure": "Wisconsin Shipwrecks counts 60 lives lost; Wikipedia says more than 60. Wisconsin Shipwrecks dates the fire to September 24 and puts 285 to 300 people aboard; Wikipedia's text says September 23 and 170 passengers. Her length is given as 225, 230 and 245 feet, and Wikipedia's position for the wreck is about 17 miles south of the Wisconsin Shipwrecks position used here.",
   "sources": [
    {
     "name": "Wisconsin Shipwrecks (Wisconsin Historical Society and Wisconsin Sea Grant): Niagara",
@@ -550,7 +538,7 @@
   ]
  },
  "GL35": {
-  "story": "Anna C. Minch was a 380-foot steel freighter built at Cleveland in 1903 and owned in Canada from 1926. In November 1940 she loaded at Fort William, Ontario, for Chicago, with a crew of 24. On November 11 the Armistice Day storm crossed Lake Michigan. She was heading south along the Michigan shore, on the same course as the freighter William B. Davock, when the wind swung to the southwest and rose to a violent gale. Both ships were lost with everyone aboard. A fisherman found the Minch that winter, broken in two off Pentwater. For years people thought the two ships had collided. When divers found the Davock in 1972 with no collision damage, that idea was set aside.",
+  "story": "Anna C. Minch was a 380-foot steel freighter built at Cleveland in 1903 and owned in Canada from 1926. In November 1940 she loaded at Fort William, Ontario, for Chicago, with a crew of 24. On November 11 the Armistice Day storm crossed Lake Michigan. She was heading south along the Michigan shore, on the same course as the freighter William B. Davock, when the wind swung to the southwest and rose to a violent gale. Both ships were lost with everyone aboard. Four days after the storm a Pentwater fisherman spotted her wreck, broken in two, off Pentwater. For years historians considered whether the two ships might have collided. When divers found the Davock in 1972 with no collision damage, that idea was set aside.",
   "see": "The wreck lies about 1.5 miles south of Pentwater, Michigan, in 35 to 45 feet of water, a recreational depth judged from those figures. Bow and stern sit about 600 feet apart. The Michigan Shipwreck Research Association publishes the positions of both pieces.",
   "unsure": "",
   "sources": [
@@ -569,7 +557,7 @@
   ]
  },
  "GL36": {
-  "story": "Marquette & Bessemer No. 2 was a steel car ferry, 338 feet long, built at Cleveland in 1905. She carried railroad cars loaded with coal across Lake Erie from Conneaut, Ohio, to Port Stanley, Ontario, a trip of about five hours. On December 7, 1909, she left Conneaut in winds of 50 miles per hour with about 32 crew and one passenger. She never arrived. Wreckage and a lifeboat were found in the days after. The ship herself has never been located, although searchers say a hull that size should show clearly on sonar in a lake this shallow. A replacement ferry was built at once and given the same name.",
+  "story": "Marquette & Bessemer No. 2 was a steel car ferry, 338 feet long, built at Cleveland in 1905. Her daily run, about five hours each way, took loaded coal cars from Conneaut, Ohio, over to Port Stanley, Ontario. On December 7, 1909, she left Conneaut in winds of 50 miles per hour with about 32 crew and one passenger. She never arrived. Wreckage and a lifeboat were found in the days after. The ship herself has never been located, although searchers say a hull that size should show clearly on sonar in a lake this shallow. A replacement ferry was built at once and given the same name.",
   "see": "There is nothing to visit. The ferry has never been found, and nobody knows where in Lake Erie she lies. A descendant of one of her officers has said he hopes the site, when found, will be respected as a grave.",
   "unsure": "Wikipedia puts the loss on December 8, 1909, and the number lost between 30 and 38; a public-television documentary describes about 32 crew and one passenger leaving on December 7.",
   "sources": [
@@ -586,7 +574,7 @@
  "GL37": {
   "story": "Cortland was a three-masted wooden bark, 174 feet long, built at Sheboygan, Wisconsin, in 1867. She was the largest sailing vessel built there up to that time. In June 1868, less than a year old, she was carrying iron ore from Escanaba to Cleveland. On the night of June 20 to 21, off Lorain, Ohio, she collided with the passenger steamer Morning Star. The steamer sank in about 15 minutes with heavy loss of life. Cortland drifted away and went down about 90 minutes later. According to Wikipedia two people from the Cortland died. Her wreck was sought for generations. Cleveland Underwater Explorers found it on July 30, 2005, and raised the ship's bell the following summer under a state permit.",
   "see": "The wreck lies off Avon Point in 60 to 70 feet of water, in two parts about 100 feet apart, a recreational depth judged from those figures. The bell went to the Great Lakes Historical Society for preservation and display; whether it is on show today was not confirmed.",
-  "unsure": "Sources date the collision to June 20 or June 21, 1868, and give the depth as 60 or 70 feet. Morning Star's losses are given as 23 or at least 30.",
+  "unsure": "Sources date the collision to June 20 or June 21, 1868, and give the depth as 60 or 70 feet. Morning Star's losses are given as 23 or at least 30. Cleveland Underwater Explorers call her a barkentine; Wikipedia calls her a bark.",
   "sources": [
    {
     "name": "Cleveland Underwater Explorers: Cortland",
@@ -603,8 +591,8 @@
   ]
  },
  "GL38": {
-  "story": "G. P. Griffith was a wooden sidewheel passenger steamer, 193 feet long, completed in 1848. On June 17, 1850, she was crossing Lake Erie with more than 300 passengers, many of them recent immigrants. Fire broke out. According to the Encyclopedia of Cleveland History it started in paint stored near the firebox. The captain turned for shore, several miles away, at full speed. About half a mile from the beach she struck a shoal and stuck fast, and she burned to the waterline. Between 241 and 289 people died, and only 37 survivors were ever counted. It was the heaviest loss of life the lakes had seen to that time. The disasters of 1850 led to new steamboat safety laws.",
-  "see": "There is no wreck to see. She burned in shallow water off what is now Willowick, Ohio, and no remains have been confirmed. According to Wikipedia a monument to the people lost was put up in Willowick in 2000, near the site.",
+  "story": "G. P. Griffith was a wooden sidewheel passenger steamer, 193 feet long, completed in 1848. On June 17, 1850, she was steaming west along Lake Erie's south shore from Buffalo toward Toledo with more than 300 passengers, many of them recent immigrants. Fire broke out. According to the Encyclopedia of Cleveland History it started in paint stored near the firebox. The captain turned for shore, several miles away, at full speed. About half a mile from the beach she struck a shoal and stuck fast, and she burned to the waterline. Between 241 and 289 people died, and only 37 survivors were ever counted. It was the heaviest loss of life the lakes had seen to that time. The disasters of 1850 led to new steamboat safety laws.",
+  "see": "There is no wreck to visit. She burned in shallow water off what is now Willowick, Ohio; no wreck site has been confirmed by a published survey. According to Wikipedia a monument to the people lost was put up in Willowick in 2000, near the site.",
   "unsure": "The toll is given as 241 to 289 on Wikipedia and 250 by the Encyclopedia of Cleveland History; the ship's records burned with her.",
   "sources": [
    {
@@ -637,14 +625,10 @@
   ]
  },
  "GL40": {
-  "story": "Admiral was a tug with a crew of 14. In December 1942 she was towing the tank barge Cleveco, with 18 men aboard, across Lake Erie. In the early hours of December 2, in a rising gale and only a few miles from shelter, the tug sank so suddenly that the barge crew found themselves adrift. Cleveco radioed for help but went down as well. All 32 men on the two vessels were lost. According to Wikipedia a court later held the owner partly liable. The tug lies about 13 miles from Cleveland. In 2017 volunteer divers working with the National Museum of the Great Lakes surveyed the wreck and found a large hole in her starboard side.",
-  "see": "Divers visit the wreck, which is covered in silt. No source read for this guide gives its depth. Items taken from the tug before Ohio law protected wrecks are on display at the National Museum of the Great Lakes in Toledo.",
+  "story": "Admiral was a tug with a crew of 14. In December 1942 she was towing the tank barge Cleveco, with 18 men aboard, across Lake Erie. In the early hours of December 2, in a rising gale and only a few miles from shelter, the tug sank so suddenly that the barge crew found themselves adrift. Cleveco radioed for help but went down as well. All 32 men on the two vessels were lost. According to Wikipedia a court later held the owner partly liable.",
+  "see": "The wreck was located by a commercial diver in 1969. No source read for this guide gives its depth or condition, so check with a local dive operator before planning a dive.",
   "unsure": "Sources date the loss to December 2 or 3, 1942, and the discovery to 1969 or the 1970s. Her build year, length and depth could not be confirmed.",
   "sources": [
-   {
-    "name": "Great Lakes Now: Divers chronicle Great Lakes shipwreck that left 32 dead",
-    "url": "https://www.greatlakesnow.org/2017/08/03/divers-chronicle-great-lakes-shipwreck-left-32-dead/"
-   },
    {
     "name": "Wikipedia: Cleveco",
     "url": "https://en.wikipedia.org/wiki/Cleveco"
@@ -658,7 +642,7 @@
  "GL41": {
   "story": "Anthony Wayne was a wooden sidewheel steamboat, about 155 feet long, built at Perrysburg, Ohio, in 1837. In late April 1850 she left Toledo, called at Sandusky and set out around midnight for Buffalo with passengers, wine, whiskey and cattle. Off Vermilion, Ohio, two of her boilers exploded and she sank. Between 80 and 100 people were aboard, according to the ship's clerk, and about 30 survived. A member of Cleveland Underwater Explorers found the wreck with sonar in 2006, in about 50 feet of water. Surveys in 2008 and 2009 uncovered her engine, possibly one of the earliest marine engines on the lakes, and then reburied it. She was added to the National Register of Historic Places in 2018.",
   "see": "The wreck lies about 8 miles north of Vermilion, Ohio, in 50 feet of water, a recreational depth judged from that figure. Divers reported only about 3 feet of visibility on their first visit. The sidewheels and their shaft are the main things to see; the engine has been reburied to protect it.",
-  "unsure": "Three dates appear for the explosion: April 28 (Wikipedia), April 27 (Cleveland Underwater Explorers) and April 18 (Encyclopedia of Cleveland History). The Encyclopedia counts 40 killed; Wikipedia's figures imply more.",
+  "unsure": "Three dates appear for the explosion: April 28 (Wikipedia), April 27 (Cleveland Underwater Explorers) and April 18 (Encyclopedia of Cleveland History). Estimates of the dead range from 38 (Cleveland Underwater Explorers) and 40 (Encyclopedia of Cleveland History) to about 70 (a Wikipedia list).",
   "sources": [
    {
     "name": "Cleveland Underwater Explorers: Anthony Wayne",
@@ -681,7 +665,7 @@
  "GL42": {
   "story": "James B. Colgate was a whaleback freighter launched at West Superior, Wisconsin, on September 21, 1892. She left Buffalo shortly after midnight on October 20, 1916, with hard coal for Fort William, Ontario, as the wind was already rising. The storm that crossed Lake Erie that day sank several ships and became known as Black Friday. By evening the Colgate had taken a list, and within hours she went down bow first. She had no radio, and the crew could not launch the boats. Three men reached a small raft, and by morning only the captain was left. He drifted another day and night before a car ferry picked him up. Divers found the hull in 1991, resting upside down.",
   "see": "The wreck lies in Canadian waters about 12 miles southwest of Erieau, Ontario, and is visited by divers. No source read for this guide gives its depth, so confirm it locally before planning a dive. There is nothing to see from shore.",
-  "unsure": "Her length is 308 feet on Wikipedia and 320 feet in NOAA's Mariners Weather Log. The crew size, and so the number lost, rests on Wikipedia alone.",
+  "unsure": "Her length is 308 feet on Wikipedia and 320 feet in NOAA's Mariners Weather Log. The crew size, and so the number lost, rests on Wikipedia alone. NOAA puts the wreck about 12 miles southwest of Erieau; the position published on Wikipedia lies about 15 miles south-southeast of it.",
   "sources": [
    {
     "name": "NOAA Mariners Weather Log: James B. Colgate wrecked on Black Friday",
@@ -694,7 +678,7 @@
   ]
  },
  "GL43": {
-  "story": "Dundee was a three-masted wooden schooner barge, 211 feet long, built at West Bay City, Michigan, in 1893. She came late in the age of sail, and her rigging used metal turnbuckles in place of the older wooden deadeyes. In September 1900 a gale swept Lake Erie. Dundee, under tow west of Cleveland, foundered with the loss of one life. The same storm sank the steamer John B. Lyon. Dundee came to rest about 14 miles off Rocky River, Ohio. Her bow has collapsed, but most of the hull still stands, with its sides, deck and railings and a row of large cargo hatches. In 2005 a volunteer survey team mapped the wreck using sonar images from Cleveland Underwater Explorers, who rate her among the best wrecks off Cleveland.",
+  "story": "Dundee was a three-masted wooden schooner barge, 211 feet long, built at West Bay City, Michigan, in 1893. She came late in the age of sail, and her rigging used metal turnbuckles in place of the older wooden deadeyes. In September 1900 a gale swept Lake Erie. Dundee, under tow west of Cleveland, foundered with the loss of one life. The same storm sank the steamer John B. Lyon. Dundee came to rest about 14 miles off Rocky River, Ohio. Her bow has collapsed, but most of the hull still stands, with its sides, deck and railings and a row of large cargo hatches. In 2005 a volunteer archaeology team surveyed the wreck with help from sonar images by Cleveland Underwater Explorers, who rate her among the best wrecks off Cleveland.",
   "see": "Dundee is a popular dive about 14 miles off Rocky River, Ohio, in 68 to 70 feet of water, a recreational depth judged from those figures. Divers describe an intact hull standing about 6 feet off the bottom, with the windlass and a small boiler near the bow.",
   "unsure": "Cleveland Underwater Explorers dates the loss to September 11, 1900, and the Encyclopedia of Cleveland History to a storm on September 10. A Wikipedia list says November 9, which neither supports.",
   "sources": [
@@ -740,7 +724,7 @@
   ]
  },
  "GL45": {
-  "story": "HMS Ontario was a 22-gun British warship, 80 feet long, built in 1780 at Carleton Island during the American Revolution. On October 31, 1780, she was sailing from Fort Niagara toward Oswego and Carleton Island when a gale struck Lake Ontario. She sank with everyone aboard, including soldiers being carried as passengers. Searchers looked for her for decades. In 2008 two explorers using deep-water sonar and a remotely operated vehicle found her in about 500 feet of water. She rests upright, with both masts standing and her crow's nests, carved bow and stern galleries still in place. New York Sea Grant calls her the oldest confirmed shipwreck in the Great Lakes. She remains the property of the British Admiralty.",
+  "story": "HMS Ontario was a 22-gun British warship, 80 feet long, built in 1780 at Carleton Island during the American Revolution. On October 31, 1780, she was sailing from Fort Niagara toward Oswego and Carleton Island when a gale struck Lake Ontario. She sank with everyone aboard, including soldiers being carried as passengers. Searchers looked for her for decades. In 2008 two explorers using deep-water sonar and a remotely operated vehicle found her in about 500 feet of water. She rests upright, with both masts standing and her crow's nests, carved bow and stern galleries still in place. New York Sea Grant calls her the oldest confirmed shipwreck in the Great Lakes. She is considered the property of the United Kingdom and a war grave.",
   "see": "The wreck cannot be visited. It lies about 500 feet down between the Niagara River and Rochester, New York. Its finders have kept the position private, and the site is treated as a war grave that is to be left undisturbed.",
   "unsure": "The number lost is uncertain: Wikipedia gives about 80 in its text and 130 in its summary box. New York Sea Grant dates the find to May 2008 and Wikipedia to June.",
   "sources": [
@@ -756,7 +740,7 @@
  },
  "GL46": {
   "story": "St. Peter was a three-masted wooden schooner, 135.7 feet long, built at Toledo, Ohio, in 1873 and sized to fit the old Welland Canal locks. On October 26, 1898, she left Oswego with 607 tons of coal for Toledo. That night, near the Niagara River, a westerly gale with winds reported near 70 knots struck her. The crew shortened sail and ran east before it. Lifesavers at Charlotte sighted her at 4 am, and a tug went out twice to find her. Shortly after 11 am on October 27, with the tug about 4 miles off, she foundered. Her captain was the only survivor of six aboard. Two divers found the wreck in August 1970 after a three-year search.",
-  "see": "St. Peter lies in 120 feet of water off Pultneyville, New York, in Lake Ontario National Marine Sanctuary. NOAA calls it an advanced dive and has not yet published the coordinates. The ship's wheel, steering gear and an anchor, raised in the 1970s, are displayed by the Williamson-Pultneyville Historical Society.",
+  "see": "St. Peter lies in 120 feet of water off Pultneyville, New York, in Lake Ontario National Marine Sanctuary. NOAA calls it an advanced dive and has not yet published the coordinates. Divers raised nearly 200 artifacts in the 1970s and 1980s, including the wheel, steering gear and an anchor; many of the recovered artifacts are displayed by the Williamson-Pultneyville Historical Society.",
   "unsure": "NOAA dates the discovery to August 1970 and Wikipedia to 1971. NOAA gives the depth as 120 feet and Wikipedia as 117.",
   "sources": [
    {
@@ -771,7 +755,7 @@
  },
  "GL47": {
   "story": "David W. Mills was a wooden steam freighter, 202 feet long, built at Cleveland in 1874 as the Sparta. For years she hauled iron ore down from Lake Superior with a schooner barge in tow. A fire at Toledo in 1904 nearly ended her career. She was rebuilt and in 1907 took the name David W. Mills. On August 11, 1919, she was running light from Montreal to Sodus, New York, in smoke drifting from forest fires in Canada. At 4:45 am, while her crew searched for a shore light, she struck Ford Shoals and stuck hard. Nobody was lost. Plans were made to salvage her, but storms broke her apart by early October. Her remains are scattered across the shoal.",
-  "see": "This is one of the most accessible wrecks in Lake Ontario National Marine Sanctuary. It lies in 11 to 17 feet of water about 4 miles west of Oswego, New York, and NOAA says paddlers, boaters, snorkelers and divers can all visit. The boiler comes within 2 feet of the surface.",
+  "see": "This is one of the most accessible wrecks in Lake Ontario National Marine Sanctuary. It lies in 11 to 17 feet of water about 4 miles west of Oswego, New York, and NOAA says paddlers, boaters, snorkelers and divers can all visit. Boaters should approach slowly: the boiler is a hazard to navigation and rises to within 2 feet of the surface.",
   "unsure": "NOAA's data box gives her build year as 1866, but its own text and Wikipedia say 1874.",
   "sources": [
    {
@@ -785,7 +769,7 @@
   ]
  },
  "GL48": {
-  "story": "George A. Marsh was a three-masted schooner built at Michigan City, Indiana, in 1882. She carried lumber until 1914, when she was sold to an owner in Belleville, Ontario, and put into the coal trade. On the night of August 8, 1917, she was caught by a summer gale on Lake Ontario near Kingston. According to Canadian Geographic she fought the storm for close to 10 hours before her hull timbers gave way and she filled. Fourteen men, women and children were aboard, and 12 were lost. The wreck rests upright off Amherst Island in about 80 feet of water. It is nearly complete, with the ship's wheel, deadeyes, tools and a stove still to be seen.",
+  "story": "Launched at Michigan City, Indiana, in 1882, the three-masted George A. Marsh spent her first three decades hauling lumber. She carried lumber until 1914, when she was sold to an owner in Belleville, Ontario, and put into the coal trade. On the night of August 8, 1917, she was caught by a summer gale on Lake Ontario near Kingston. According to Canadian Geographic she fought the storm for close to 10 hours before her hull timbers gave way and she filled. Fourteen men, women and children were aboard, and 12 were lost. The wreck rests upright off Amherst Island in about 80 feet of water. It is nearly complete, with the ship's wheel, deadeyes, tools and a stove still to be seen.",
   "see": "The Marsh is one of the most popular dives in the Kingston, Ontario, area. She lies about 80 feet down, a recreational depth judged from that figure, with a buoy and mooring line. Divers reach her by boat from Kingston.",
   "unsure": "Her length is about 118 feet on Wikipedia and about 130 feet in Canadian Geographic. No source read gives the year the wreck was found.",
   "sources": [
@@ -800,7 +784,7 @@
   ]
  },
  "GL49": {
-  "story": "HMS St Lawrence was a 112-gun ship of the line built at the Kingston dockyard and launched on September 10, 1814. She was the only Royal Navy ship of her class ever launched and sailed entirely on fresh water. Parks Canada calls her the largest and most heavily armed warship of her time on the lakes. Her arrival gave Britain command of Lake Ontario, and she finished the War of 1812 without firing a shot in battle. After the Rush-Bagot Agreement of 1817 she was no longer needed. She was sold in 1832. According to Wikipedia the hulk later sank or was scuttled close to shore at Kingston, and by 2009 only her keel and frames remained.",
+  "story": "HMS St Lawrence was a 112-gun ship of the line built at the Kingston dockyard and launched on September 10, 1814. She was the only Royal Navy ship of the line ever launched and operated entirely in fresh water. Parks Canada calls her the largest and most heavily armed warship of her time on fresh water. Her arrival gave Britain command of Lake Ontario, and she finished the War of 1812 without firing a shot in battle. After the Rush-Bagot Agreement of 1817 she was no longer needed. She was sold in 1832. According to Wikipedia the hulk later sank or was scuttled close to shore at Kingston, and by 2009 only her keel and frames remained.",
   "see": "Her remains lie in a bay near Morton Street in Kingston, Ontario, part of the War of 1812 Shipwrecks National Historic Site. Wikipedia describes the site as a dive spot in about 30 feet of water. According to Wikipedia a scale model is at the Royal Military College of Canada Museum in Kingston.",
   "unsure": "Depth, position, condition and the 1832 sale rest on Wikipedia alone. When the hulk sank is not recorded in the sources read.",
   "sources": [
@@ -816,7 +800,7 @@
  },
  "GL50": {
   "story": "Hartford was a three-masted schooner, 137 feet long, built at Gibraltar, Michigan, in 1873. She was a canaller, as large as the Welland Canal locks of her day allowed, and spent 20 years carrying grain from the upper lakes to Kingston and Oswego. On October 11, 1894, loaded with 24,000 bushels of wheat, she was caught by a storm in Mexico Bay, near Oswego, New York. She broke up, and all seven people aboard were lost. Divers reported the wreck offshore in 1971, but it has not been found again. Then, in 2020, a large section of hull came ashore or washed out of the sand at Sandy Island Beach State Park. NOAA believes it is from the Hartford.",
-  "see": "Walk the beach at Sandy Island Beach State Park, New York, about half a mile south of Sandy Pond Inlet. The hull section is sometimes exposed and sometimes buried by the lake. It is protected by state and federal law, so look without touching and report anything newly uncovered to park staff.",
+  "see": "Walk the beach at Sandy Island Beach State Park, New York, about half a mile south of Sandy Pond Inlet. The hull section is sometimes exposed and sometimes buried by the lake. It belongs to the State of New York and is protected by state and federal law: do not touch it, walk on it, dig it out or take anything, and report anything newly uncovered to sanctuary or park staff.",
   "unsure": "NOAA dates the loss to October 11, 1894, and a Wikipedia list to October 12. NOAA describes the beach wreckage as believed, not proven, to be from the Hartford.",
   "sources": [
    {

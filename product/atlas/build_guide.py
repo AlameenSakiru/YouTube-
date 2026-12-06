@@ -22,9 +22,16 @@ CHANNEL = 'https://www.youtube.com/@GreatLakesFiles'
 
 
 def date(d):
+    """1902-11-21 -> November 21, 1902; 1885-09 -> September 1885; a note in brackets is kept: (last seen)."""
+    note = ''
+    if ' (' in d: d, note = d.split(' (', 1); note = ' (' + note
     p = d.split('-')
-    if len(p) == 3 and all(x.isdigit() for x in p): return '%s %d, %s' % (MONTHS[int(p[1]) - 1], int(p[2]), p[0])
-    return d
+    if len(p) == 3 and all(x.isdigit() for x in p): return '%s %d, %s' % (MONTHS[int(p[1]) - 1], int(p[2]), p[0]) + note
+    if len(p) == 2 and all(x.isdigit() for x in p): return '%s %s' % (MONTHS[int(p[1]) - 1], p[0]) + note
+    return d + note
+
+
+def cap(s): return s[:1].upper() + s[1:]
 
 
 def wrap(S, t, width):
@@ -83,7 +90,9 @@ def wreck_page(S, r, g, rows, pageno, lake):
     marker(S, M + 24, 122, 24, cat, kind, n)
     S.font(SERIF, 46, bold=True); S.text(r['name'], M + 62, 138, INK)
     S.font(SERIF, 19, italic=True)
-    S.text(r['vessel_type'].split('(')[0].strip().capitalize() + '  ·  lost ' + date(r['date_lost']), M + 62, 168, INK, 0.85)
+    dl = date(r['date_lost'])
+    lost_txt = ('last seen ' + dl.replace(' (last seen)', '')) if '(last seen)' in dl else ('lost ' + dl)
+    S.text(r['vessel_type'].split('(')[0].strip().capitalize() + '  ·  ' + lost_txt, M + 62, 168, INK, 0.85)
     # map and facts
     top = 194; mw, mh = 340, 262
     mine = [x for x in rows if x['lake'].startswith(lake[0])]
@@ -92,12 +101,13 @@ def wreck_page(S, r, g, rows, pageno, lake):
     S.text(note, M, top + mh + 16, MUTED)
     fx = M + mw + 28; fw = W - M - fx; y = top + 12; lab = 104
     lost = r['lives_lost'].strip()
-    facts = [('Built', r['year_built']), ('Lost', date(r['date_lost'])), ('Cause', r['cause'].capitalize()),
+    facts = [('Built', r['year_built']), ('Lost', cap(date(r['date_lost']))), ('Cause', cap(r['cause'])),
              ('Length', (r['length_ft'] + ' ft') if r['length_ft'].strip() else ''),
              ('Depth', (r['depth_ft'].replace('-', '–') + ' ft of water') if r['depth_ft'].strip() else ''),
              ('Where', r['nearest_place'][:1].upper() + r['nearest_place'][1:]), ('Protected', r['protected_area']),
-             ('Lives lost', {'none': 'None'}.get(lost, lost.capitalize() if lost == 'unknown' else lost)),
-             ('The wreck', {'not found': 'Never found', 'never lost from view': 'Never lost from view'}.get(r['status'], r['status'].capitalize()))]
+             ('Lives lost', 'Unknown' if lost in ('unknown', 'not recorded') else cap(lost)),
+             ('Survivors', cap(r['survivors'].strip()) if r['survivors'].strip() not in ('', '0', 'unknown') else ''),
+             ('The wreck', {'not found': 'Never found'}.get(r['status'], cap(r['status'])))]
     for k, v in facts:
         v = v.strip()
         if k == 'Depth' and not v and kind == 'lost': continue

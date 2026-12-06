@@ -25,24 +25,28 @@ def card(S, x, y, r, lake, mine):
     for line in wrap(S, r['name'], CW - 32)[:2]:
         S.text(line, x + 16, yy, INK); yy += 25
     S.font(SERIF, 11.5, italic=True); S.text(r['vessel_type'].split('(')[0].strip().capitalize(), x + 16, yy - 6, INK, 0.85); yy += 6
-    rect = (x + 16, yy, CW - 32, 104); Sm = Sheet(cr, W, H, rect, lake[2])
+    S.font(SERIF, 23, bold=True); mh_ = 84 if len(wrap(S, r['name'], CW - 32)) > 1 else 104     # a two-line name leaves less room
+    rect = (x + 16, yy, CW - 32, mh_); Sm = Sheet(cr, W, H, rect, lake[2])
     base(Sm, z=0.4, regions=False, lake_labels=[], cities=[], thin=7)
     for it in wreck_items(Sm, [r]):
         if kind != 'exact':
             cr.new_path(); cr.arc(it['x'], it['y'], 15, 0, 2 * math.pi); cr.set_source_rgba(*col, 0.2); cr.fill()
         marker(Sm, it['x'], it['y'], 7.5, cat, kind, n)
-    cr.new_path(); cr.rectangle(*rect); cr.set_source_rgba(*INK, 0.8); cr.set_line_width(0.8); cr.stroke(); yy += 104 + 18
-    lost = r['lives_lost'].strip()
-    facts = [('LOST', date(r['date_lost'])), ('DEPTH', (r['depth_ft'].replace('-', '–') + ' ft') if r['depth_ft'].strip() else ('never found' if kind == 'lost' else '')),
-             ('LENGTH', (r['length_ft'] + ' ft') if r['length_ft'].strip() else ''), ('LIVES LOST', '' if lost == 'unknown' else lost)]
+    cr.new_path(); cr.rectangle(*rect); cr.set_source_rgba(*INK, 0.8); cr.set_line_width(0.8); cr.stroke(); yy += mh_ + 18
+    lost = r['lives_lost'].split(' (')[0].strip()
+    dl = date(r['date_lost'])
+    facts = [(('LAST SEEN', dl.replace(' (last seen)', '')) if '(last seen)' in dl else ('LOST', dl)), ('DEPTH', (r['depth_ft'].replace('-', '–') + ' ft') if r['depth_ft'].strip() else ('never found' if kind == 'lost' else '')),
+             ('LENGTH', (r['length_ft'] + ' ft') if r['length_ft'].strip() else ''), ('LIVES LOST', '' if lost in ('unknown', 'not recorded') else lost)]
     facts = [(k, v) for k, v in facts if v]; fw = (CW - 32) / 2
     for i, (k, v) in enumerate(facts):
         fx = x + 16 + (i % 2) * fw; fy = yy + (i // 2) * 27
-        S.font(SANS, 10.4, bold=True)
+        fs_ = 10.4
+        S.font(SANS, fs_, bold=True)
+        while S.width(v) > fw - 6 and fs_ > 7.4: fs_ -= 0.3; S.font(SANS, fs_, bold=True)
         if S.width(v) > fw - 6: print('   card %s: %s value too wide: %r' % (r['id'], k, v))
-        S.font(SANS, 6.8); S.text(k, fx, fy, COAST, 1, tracking=1.3); S.font(SANS, 10.4, bold=True); S.text(v, fx, fy + 12.5, INK)
+        S.font(SANS, 6.8); S.text(k, fx, fy, COAST, 1, tracking=1.3); S.font(SANS, fs_, bold=True); S.text(v, fx, fy + 12.5, INK)
     yy += math.ceil(len(facts) / 2) * 27 + 8
-    for fs in (9.6, 9.0, 8.4, 7.8):
+    for fs in (9.6, 9.0, 8.4, 7.8, 7.4):
         S.font(SANS, fs); lines = wrap(S, r['hook'], CW - 32)
         if yy + len(lines) * fs * 1.3 < y + CH - 22: break
     if yy + len(lines) * fs * 1.3 >= y + CH - 22: print('   card %s: story does not fit' % r['id'])

@@ -1,0 +1,392 @@
+[
+ {
+  "id": "GL18",
+  "field": "story",
+  "current": "She was on Lake Huron on November 9, 1913, when the worst storm in the lakes' recorded history reached its height.",
+  "problem": "overstated",
+  "evidence": "NWS retrospective: 'Likely the worst natural disaster to hit the Great Lakes'; Wikipedia (Regina): 'one of the worst storms in Great Lakes history'. Neither states it as settled fact.",
+  "source_url": "https://www.weather.gov/media/greatlakes/1913Retrospective.pdf",
+  "fix": "She was on Lake Huron on November 9, 1913, when what is likely the worst storm in the lakes' recorded history reached its height.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL18",
+  "field": "protected_area",
+  "current": "Michigan underwater preserve system (Wikipedia; the preserve is not named on a page read in full)",
+  "problem": "imprecise",
+  "evidence": "Buyer-visible field carries a researcher note. Wikipedia's Sanilac Shores Underwater Preserve article lists 'Regina, Steel Canaler, November 9, 1913, 77'' among the preserve's sites, at 43°20.434'N 82°26.787'W.",
+  "source_url": "https://en.wikipedia.org/wiki/Sanilac_Shores_Underwater_Preserve",
+  "fix": "Sanilac Shores Underwater Preserve (Michigan)",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL18",
+  "field": "see",
+  "current": "Wikipedia gives the depth as 77 to 80 feet, a recreational depth judged from that figure, and says it is an active dive site within Michigan's underwater preserve system.",
+  "problem": "imprecise",
+  "evidence": "The preserve can be named: Wikipedia's Sanilac Shores Underwater Preserve article lists Regina at 77 ft.",
+  "source_url": "https://en.wikipedia.org/wiki/Sanilac_Shores_Underwater_Preserve",
+  "fix": "Wikipedia gives the depth as 77 to 80 feet, a recreational depth judged from that figure, and lists the wreck as a site in the Sanilac Shores Underwater Preserve, where removing anything from a wreck is against Michigan law.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL19",
+  "field": "depth_ft",
+  "current": "94",
+  "problem": "wrong",
+  "evidence": "The 94 ft (28.6 m) in the ship's Wikipedia article is the outlier. Wikipedia's own Sanilac Shores preserve list gives 75' for the same coordinates; Wikipedia's Great Lakes storm of 1913 article says she floated capsized 'in about 60 feet (18 m) of water'. The state preserve page's 47-64 ft (seen only in a search snippet) probably runs from the top of the upturned hull down. Nothing supports 94 ft except the one article.",
+  "source_url": "https://en.wikipedia.org/wiki/Sanilac_Shores_Underwater_Preserve",
+  "fix": "75 (with a note that published figures run from about 47 ft at the hull to 75 ft at the bottom)",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL19",
+  "field": "status",
+  "current": "never lost from view",
+  "problem": "wrong",
+  "evidence": "Wikipedia: 'The wreck of Charles S. Price was rediscovered in 1916, roughly three years after the ship's sinking.' She sank on 17 November 1913 and was not seen again until then.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Charles_S._Price",
+  "fix": "found 1916",
+  "confidence": "high"
+ },
+ {
+  "id": "GL19",
+  "field": "protected_area",
+  "current": "",
+  "problem": "wrong",
+  "evidence": "Wikipedia: 'The wreck of Charles S. Price is protected as a part of the Sanilac Shores Underwater Preserve.' Also listed in the preserve's Wikipedia article.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Charles_S._Price",
+  "fix": "Sanilac Shores Underwater Preserve (Michigan)",
+  "confidence": "high"
+ },
+ {
+  "id": "GL19",
+  "field": "see",
+  "current": "Wikipedia gives the depth as 94 feet, which is within recreational limits judged from that figure. Check the depth with the local preserve before planning a dive, since other published figures are shallower.",
+  "problem": "wrong",
+  "evidence": "94 ft conflicts with Wikipedia's Sanilac Shores preserve list (75') and its 1913 storm article (about 60 ft). The wreck is in a named preserve.",
+  "source_url": "https://en.wikipedia.org/wiki/Sanilac_Shores_Underwater_Preserve",
+  "fix": "The wreck is a dive site in the Sanilac Shores Underwater Preserve, off Michigan's Thumb. Published depths vary: Wikipedia's list of preserve sites gives 75 feet, the state preserve page about 47 to 64 feet (the upturned hull lies well above the bottom), and the ship's Wikipedia article 94 feet. Check with a local dive operator before planning a dive.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL19",
+  "field": "unsure",
+  "current": "Depth is the weak point: Wikipedia's text says 94 feet, and other published figures that could not be read in full for this guide run from 47 to 75 feet.",
+  "problem": "imprecise",
+  "evidence": "The 75 ft figure is readable (Wikipedia, Sanilac Shores Underwater Preserve site list), and Wikipedia's 1913 storm article says about 60 ft; 94 ft is the outlier.",
+  "source_url": "https://en.wikipedia.org/wiki/Sanilac_Shores_Underwater_Preserve",
+  "fix": "Depth is the weak point. Wikipedia's list of Sanilac Shores preserve sites gives 75 feet and its article on the 1913 storm about 60 feet; the ship's own Wikipedia article says 94 feet, and the state preserve page, which could not be read in full, gives 47 to 64 feet.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL19",
+  "field": "story",
+  "current": "A diver finally went down on November 15 and read her name.",
+  "problem": "unsupported",
+  "evidence": "Wikipedia: a diver 'was able to identify the vessel as Charles S. Price'. No source read says he read the name.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Charles_S._Price",
+  "fix": "A diver finally went down on November 15 and identified her.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL20",
+  "field": "story",
+  "current": "On October 19, 1905, she left Escanaba, Michigan, in calm weather, loaded with iron ore and towing the barge D.P. Rhodes.",
+  "problem": "contradiction",
+  "evidence": "NOAA says she set sail on October 19; Wikipedia: 'On October 17, 1905, the two ships departed from Escanaba... On October 19, 1905, the Fay encountered a strong gale in northern Lake Huron.' The sources disagree on the departure date; the wreck date (19th) is not in dispute.",
+  "source_url": "https://en.wikipedia.org/wiki/Joseph_S._Fay_Shipwreck_Site",
+  "fix": "In October 1905 she left Escanaba, Michigan, in calm weather, loaded with iron ore and towing the barge D.P. Rhodes.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL20",
+  "field": "story",
+  "current": "The rest of the crew got away in a lifeboat as she went down close to Forty Mile Point.",
+  "problem": "contradiction",
+  "evidence": "NOAA: crew 'escaped in a lifeboat as the freighter quickly sank'. Wikipedia: 'the captain drove the ship ashore, grounding only 200 yards from the Forty Mile Point Light... the wheelhouse, deck, mate's and captain's rooms were ripped from the deck and carried... to shore with the captain and 10 crewmen safe inside.' The CSV cause is 'storm (driven ashore)'.",
+  "source_url": "https://en.wikipedia.org/wiki/Joseph_S._Fay_Shipwreck_Site",
+  "fix": "She was driven onto the rocks close to Forty Mile Point and broke up, and the rest of the crew reached shore (by lifeboat, according to NOAA).",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL21",
+  "field": "lives_lost",
+  "current": "35",
+  "problem": "imprecise",
+  "evidence": "NOAA: 'at least 35 drowned'; Wikipedia: 'a number variously estimated at 100 to 125'. A bare 35 reads as an exact count.",
+  "source_url": "https://thunderbay.noaa.gov/shipwrecks/pewabic.html",
+  "fix": "at least 35 (estimates up to 125)",
+  "confidence": "high"
+ },
+ {
+  "id": "GL21",
+  "field": "hook",
+  "current": "She sank within minutes of a collision with her own sister ship Meteor on a calm evening in 1865, and salvors went after her cargo of Lake Superior copper in 1917 and again in 1974.",
+  "problem": "imprecise",
+  "evidence": "NOAA says 'within minutes'; Wikipedia says she sank 'no more than 30-45 minutes after the collision'. Wikipedia also records salvage in the 1860s and in 1917 and 1918, not only 1917 and 1974.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Pewabic",
+  "fix": "She sank soon after a collision with her own sister ship Meteor on a calm evening in 1865, and salvors went after her cargo of Lake Superior copper for more than a century, as late as 1974.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL21",
+  "field": "status",
+  "current": "found (year not confirmed)",
+  "problem": "imprecise",
+  "evidence": "Wikipedia: her copper cargo 'was extensively salvaged in 1917 and 1918 by Benjamin Franklin Leavitt', and mentions salvage work in the 1860s, so the site was known by 1917 at the latest.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Pewabic",
+  "fix": "found by 1917 (salvaged 1917-18)",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL21",
+  "field": "story",
+  "current": "She ran between Lake Superior and Lake Erie with her sister ship Meteor, and the two often passed close to exchange news and mail. On the calm evening of August 9, 1865, they met a few miles south of Thunder Bay Island.",
+  "problem": "copied",
+  "evidence": "NOAA: '...often exchanging news and mail. On the calm evening of August 9, 1865, this meeting proved tragic. A few miles south of Thunder Bay Island' - an 11-word run plus a second 9-word run.",
+  "source_url": "https://thunderbay.noaa.gov/shipwrecks/pewabic.html",
+  "fix": "She ran between Lake Superior and Lake Erie with her sister ship Meteor, and when the two met they often came close enough to swap mail and the latest news. They met again on a calm August evening in 1865, a few miles below Thunder Bay Island.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL22",
+  "field": "see",
+  "current": "This is one of the easiest wrecks on the lakes to see.",
+  "problem": "overstated",
+  "evidence": "NOAA says only that it is 'one of Thunder Bay National Marine Sanctuary's most popular shipwreck sites to visit'. The site is off an island in open Lake Huron, reached by boat.",
+  "source_url": "https://thunderbay.noaa.gov/shipwrecks/monohansett.html",
+  "fix": "NOAA calls it one of the sanctuary's most popular wreck sites. It lies off an island in open Lake Huron, so paddlers need a boat or open-water experience to reach it.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL24",
+  "field": "story",
+  "current": "Asia was a wooden passenger and freight steamer, about 136 feet long, launched at St. Catharines, Ontario, in 1873. She was built as a canaller, a narrow vessel meant for the Welland Canal and sheltered waters, and was later put to work on the open lakes.",
+  "problem": "copied",
+  "evidence": "Wikipedia: 'Launched at St. Catharines, Ontario in 1873, she was built as a canaller, a vessel designed for use in the Welland Canal' - a 14-word run is identical.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Asia_(1873)",
+  "fix": "Asia was a passenger and freight steamer about 136 feet long. She came off the ways at St. Catharines, Ontario, in 1873 as a canaller, a narrow ship sized for the Welland Canal and sheltered water, and her owners later put her to work on the open lakes.",
+  "confidence": "high"
+ },
+ {
+  "id": "GL24",
+  "field": "story",
+  "current": "The wreck of the Asia has never been located.",
+  "problem": "unsupported",
+  "evidence": "The only source read (Wikipedia, SS Asia (1873)) says nothing about whether the wreck has been found or searched for. The same claim is in the hook, see and status fields.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Asia_(1873)",
+  "fix": "Cite a source that states it, or change to: No wreck site has been published.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL24",
+  "field": "hook",
+  "current": "Built for canal work and heavily loaded when she met a Georgian Bay gale, she went down with all but two of those aboard and has never been located.",
+  "problem": "unsupported",
+  "evidence": "Wikipedia, the only source read, does not say the wreck is unlocated.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Asia_(1873)",
+  "fix": "Built for canal work and heavily loaded when she met a Georgian Bay gale, she went down with all but two of those aboard, and no wreck site has been published.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL24",
+  "field": "nearest_place",
+  "current": "Georgian Bay, between Lonely Island and Byng Inlet, Ontario",
+  "problem": "unsupported",
+  "evidence": "Wikipedia says only that she 'sank near Lonely Island in Georgian Bay'. Byng Inlet is not on any page read.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Asia_(1873)",
+  "fix": "Georgian Bay, near Lonely Island, Ontario",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL24",
+  "field": "vessel_type",
+  "current": "passenger and package steamer (wooden)",
+  "problem": "unsupported",
+  "evidence": "Wikipedia gives 'passenger-cargo ship' and 'canaller' but never says the hull was wood. The story also opens 'Asia was a wooden...'.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Asia_(1873)",
+  "fix": "passenger and package steamer (canaller)",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL25",
+  "field": "how_to_see",
+  "current": "museum artifact [Great Lakes Lore Maritime Museum, Rogers City, Michigan: the ship's bell, recovered 2007]; wreck itself reachable only by technical dive",
+  "problem": "contradiction",
+  "evidence": "Wikipedia: the bell 'was returned to Rogers City in 2007... restored and unveiled', and in 2008 'a 50th Anniversary Memorial was held at the Great Lakes Lore Maritime Museum... when the bell was tolled'. No page read says the bell is on display there; the guide's own see text says this 'was not confirmed'. The Great Lakes Now museum article could not be read (Cloudflare block).",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Carl_D._Bradley",
+  "fix": "museum artifact [Rogers City, Michigan: the ship's bell, recovered 2007; check where it is shown]; wreck itself reachable only by technical dive",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL25",
+  "field": "see",
+  "current": "The wreck lies south of Gull Island in 360 to 372 feet of water, reachable only by expert technical divers, judged from depth.",
+  "problem": "sensitive",
+  "evidence": "Wikipedia: 'The bodies of the fifteen men not recovered remain missing to this day'; removing the bell needed 'the required permission from Michigan government agencies'. The see text does not say the wreck is a grave.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Carl_D._Bradley",
+  "fix": "The wreck lies south of Gull Island in 360 to 372 feet of water, reachable only by expert technical divers, judged from depth. Fifteen of the crew were never recovered, so treat the wreck as a grave; Michigan permission is needed to remove anything.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL26",
+  "field": "lives_lost",
+  "current": "16",
+  "problem": "wrong",
+  "evidence": "Wisconsin Shipwrecks text: 'Captain Schuenemann, the Rouse Simmons, and her estimated 16 crew and passengers never arrived' - the captain plus about 16 others, about 17 in all (its figure box shows 16). Wikipedia: '17 persons lost'.",
+  "source_url": "https://wisconsinshipwrecks.org/Vessel/Details/541",
+  "fix": "about 17 (estimated)",
+  "confidence": "high"
+ },
+ {
+  "id": "GL26",
+  "field": "unsure",
+  "current": "Wisconsin Shipwrecks counts 16 lives lost and Wikipedia 17. Depth is 165 feet on Wisconsin Shipwrecks and 172 on Wikipedia.",
+  "problem": "imprecise",
+  "evidence": "Wisconsin Shipwrecks' own text gives the captain plus an estimated 16 others (about 17); only its figure box shows 16. The count is an estimate, because it is not known exactly who was aboard.",
+  "source_url": "https://wisconsinshipwrecks.org/Vessel/Details/541",
+  "fix": "The number aboard is an estimate: Wisconsin Shipwrecks gives the captain and about 16 others, and Wikipedia 17 in all. Depth is 165 feet on Wisconsin Shipwrecks and 172 on Wikipedia.",
+  "confidence": "high"
+ },
+ {
+  "id": "GL27",
+  "field": "lives_lost",
+  "current": "300",
+  "problem": "imprecise",
+  "evidence": "Wikipedia: 'about 300'; WPR: 'At least 300'; Illinois history journal: 'about 339'. WPR: 'The Lady Elgin had no passenger manifest.' A bare 300 reads as a count. It also clashes with the story's 'At least 300'.",
+  "source_url": "https://www.wpr.org/history/conflicts-disasters/lady-elgin-155-years-later-recalling-one-lake-michigans-worst-maritime-disasters",
+  "fix": "about 300 or more (estimates to about 339)",
+  "confidence": "high"
+ },
+ {
+  "id": "GL27",
+  "field": "survivors",
+  "current": "98",
+  "problem": "imprecise",
+  "evidence": "Wikipedia gives '98 were saved', but with no passenger manifest every count is an estimate.",
+  "source_url": "https://en.wikipedia.org/wiki/PS_Lady_Elgin",
+  "fix": "about 98",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL28",
+  "field": "lives_lost",
+  "current": "6",
+  "problem": "overstated",
+  "evidence": "Wikipedia: 'it vanished with all six crew members', but the same article quotes La Salle, who was told the pilot and a sailor had been seen alive on the Mississippi, and his belief that the pilot sank her. The crew's fate is unknown.",
+  "source_url": "https://en.wikipedia.org/wiki/Le_Griffon",
+  "fix": "6 presumed (fate unknown)",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL28",
+  "field": "survivors",
+  "current": "0",
+  "problem": "overstated",
+  "evidence": "Wikipedia quotes La Salle's report that the pilot and one sailor had been seen alive after the loss. Survivors are unknown, not zero.",
+  "source_url": "https://en.wikipedia.org/wiki/Le_Griffon",
+  "fix": "unknown",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL29",
+  "field": "see",
+  "current": "On South Manitou Island, in Sleeping Bear Dunes National Lakeshore, a 2.5-mile round-trip hike from the village leads to a view of the wreck.",
+  "problem": "access",
+  "evidence": "NPS: the island 'can be accessed by private boat or by passenger ferry service operated by Manitou Island Transit... from the Fishtown Dock located in Leland'; ferries run daily between June and August and 'reservations are recommended'. The page does not mention how to get to the island.",
+  "source_url": "https://www.nps.gov/slbe/planyourvisit/scubadiving.htm",
+  "fix": "South Manitou Island, in Sleeping Bear Dunes National Lakeshore, is reached by private boat or by the seasonal passenger ferry from Leland (reservations recommended). From the island village a 2.5-mile round-trip hike leads to a view of the wreck.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL30",
+  "field": "lives_lost",
+  "current": "46",
+  "problem": "imprecise",
+  "evidence": "Wisconsin Shipwrecks figure box: 46. Wikipedia: 'Fifty-two men were lost' and 'All 52 people on board were lost'. A bare 46 hides the disagreement, which the guide's unsure text records.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Milwaukee_(1902)",
+  "fix": "46-52 (sources differ)",
+  "confidence": "high"
+ },
+ {
+  "id": "GL32",
+  "field": "hook",
+  "current": "The oldest wreck regularly dived in the Straits of Mackinac, she carries a replica of her carved figurehead; the original was recovered and put on museum display.",
+  "problem": "overstated",
+  "evidence": "Preserve: 'the oldest know[n] shipwreck in the Preserve frequented by divers'. The hook drops 'known' and widens the Preserve to the whole Straits.",
+  "source_url": "https://www.straitspreserve.com/shipwrecks/sandusky/",
+  "fix": "The oldest known wreck in the Straits of Mackinac Shipwreck Preserve that divers visit regularly, she carries a replica of her carved figurehead; the original was recovered and put on museum display.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL33",
+  "field": "hook",
+  "current": "Her captain took Garrett Bay for the Death's Door passage on a dark night and ran her onto the beach; the remains lie off the boat landing in 5 to 25 feet of water.",
+  "problem": "imprecise",
+  "evidence": "Wisconsin Shipwrecks: the captain 'reportedly mistook another bluff'; 'The accounts of the wreck are conflicting'; 'There is some speculation that the Fleetwing was a casualty of insurance fraud'. The hook states the navigational error as fact.",
+  "source_url": "https://wisconsinshipwrecks.org/Vessel/Details/201",
+  "fix": "Her captain reportedly took Garrett Bay for the Death's Door passage on a dark night and ran her onto the beach; the remains lie off the boat landing in 5 to 25 feet of water.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL33",
+  "field": "status",
+  "current": "never lost from view",
+  "problem": "contradiction",
+  "evidence": "Wisconsin Shipwrecks: 'Scuba divers first found the Fleetwing in the mid-1950s.'",
+  "source_url": "https://wisconsinshipwrecks.org/Vessel/Details/201",
+  "fix": "found mid-1950s (by scuba divers)",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL33",
+  "field": "how_to_see",
+  "current": "shore (shore entry from the public boat landing; wreckage 110 to 500 ft out); recreational dive",
+  "problem": "imprecise",
+  "evidence": "Wisconsin Shipwrecks describes a shore-entry dive to wreckage 5 to 25 ft deep. No source says anything can be seen from land, so 'shore' suggests a view that may not exist.",
+  "source_url": "https://wisconsinshipwrecks.org/Vessel/Details/201",
+  "fix": "recreational dive (shore entry from the public boat landing; wreckage 110 to 500 ft out)",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL34",
+  "field": "lives_lost",
+  "current": "60",
+  "problem": "imprecise",
+  "evidence": "Wisconsin Shipwrecks figure box: 60, and its text says accidents 'caused dozens of deaths'; Wikipedia: 'more than 60 on board perished'. A bare 60 understates the Wikipedia figure.",
+  "source_url": "https://en.wikipedia.org/wiki/Niagara_(steamboat)",
+  "fix": "60 or more",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL34",
+  "field": "hook",
+  "current": "One of the big passenger \"palace steamers\" of the 1840s, she caught fire off Port Washington in 1856 in one of Wisconsin's deadliest transport disasters.",
+  "problem": "imprecise",
+  "evidence": "Wikipedia: she was headed for Port Washington, and the wreck 'lies... one mile off Belgium, Wisconsin'. Wisconsin Shipwrecks: 'sank approximately one mile offshore south of Belgium'. The CSV nearest_place says south of Belgium, about 9 miles north of Port Washington.",
+  "source_url": "https://wisconsinshipwrecks.org/Vessel/Details/455",
+  "fix": "One of the big passenger \"palace steamers\" of the 1840s, she caught fire off Belgium, Wisconsin, north of Port Washington, in 1856 in one of Wisconsin's deadliest transport disasters.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL34",
+  "field": "see",
+  "current": "The Wisconsin Historical Society publishes a dive guide for the site.",
+  "problem": "unsupported",
+  "evidence": "Neither source read (Wisconsin Shipwrecks Niagara page, Wikipedia) mentions a dive guide.",
+  "source_url": "https://wisconsinshipwrecks.org/Vessel/Details/455",
+  "fix": "Delete the sentence, or cite the guide.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL34",
+  "field": "unsure",
+  "current": "Wisconsin Shipwrecks counts 60 lives lost; Wikipedia says more than 60. Her length is given as 225, 230 and 245 feet, and Wikipedia's position for the wreck is about 17 miles south of the Wisconsin Shipwrecks position used here.",
+  "problem": "imprecise",
+  "evidence": "The story states September 24 and '285 and 300 people aboard' as fact, but Wikipedia's text says she left Sheboygan 'On September 23, 1856' with 'fire... at around 6:00 pm' and '170 passengers'. Wisconsin Shipwrecks gives 24 September and 285-300 aboard. These conflicts are missing from unsure.",
+  "source_url": "https://en.wikipedia.org/wiki/Niagara_(steamboat)",
+  "fix": "Wisconsin Shipwrecks counts 60 lives lost; Wikipedia says more than 60. Wisconsin Shipwrecks dates the fire to September 24 and puts 285 to 300 people aboard; Wikipedia's text says September 23 and 170 passengers. Her length is given as 225, 230 and 245 feet, and Wikipedia's position for the wreck is about 17 miles south of the Wisconsin Shipwrecks position used here.",
+  "confidence": "medium"
+ }
+]

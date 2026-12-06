@@ -38,7 +38,7 @@ Playing-card size, nine to a page, to print on card stock and cut out. Good for 
 
 WHY IT IS DIFFERENT
 
-- It tells you how to see them. Eight of these wrecks can be seen without diving, and about a dozen have pieces on display in museums.
+- It tells you how to see them. Seven of these wrecks can be seen without diving, and about a dozen have pieces on display in museums.
 - The facts were checked. Every figure was checked against named sources (national marine sanctuaries, national parks, state and provincial preserves, museums, research groups and Wikipedia), and each page lists them and says where they disagree.
 - It respects the sites. Wrecks that are graves or whose positions are withheld are shown as a general area only.
 

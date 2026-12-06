@@ -1,0 +1,362 @@
+[
+ {
+  "id": "GL01",
+  "field": "story",
+  "current": "Launched in 1958, the Edmund Fitzgerald was 729 feet long and for 13 years the largest ship on the Great Lakes.",
+  "problem": "contradiction",
+  "evidence": "GLSHS: 'At 729 feet and 13,632 gross tons she was the largest ship on the Great Lakes, for thirteen years, until 1971.' Wikipedia: she was 'the longest ship on the Great Lakes ... until September 17, 1959, when the 730-foot SS Murray Bay was launched.' The sources disagree, and the story states the GLSHS version as fact.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Edmund_Fitzgerald",
+  "fix": "Launched in 1958, the Edmund Fitzgerald was 729 feet long and the largest ship on the Great Lakes when she entered service.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL01",
+  "field": "see",
+  "current": "The ship's bell is on display at the Great Lakes Shipwreck Museum at Whitefish Point, Michigan, as a memorial to the 29 men.",
+  "problem": "access",
+  "evidence": "The GLSHS page header says the museum is 'Open May 1 – Oct 31 Daily 9AM-5PM'. Readers are not told it is closed half the year.",
+  "source_url": "https://shipwreckmuseum.com/edmund-fitzgerald/",
+  "fix": "The ship's bell is on display at the Great Lakes Shipwreck Museum at Whitefish Point, Michigan (open May 1 to October 31), as a memorial to the 29 men.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL02",
+  "field": "story",
+  "current": "On the morning of November 9, 1913, she left Marquette with a load of iron ore, bound for the Soo,",
+  "problem": "contradiction",
+  "evidence": "Wikipedia: 'At approximately 5 p.m. on November 9, Smith was loaded with the final car of iron ore. Immediately afterwards, Smith backed away from the loading dock and headed out.' NWS retrospective puts the departure at about 10 am. The sources disagree and the story gives only one version.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Henry_B._Smith",
+  "fix": "On November 9, 1913, she left Marquette with a load of iron ore, bound for the Soo,",
+  "confidence": "high"
+ },
+ {
+  "id": "GL02",
+  "field": "unsure",
+  "current": "The National Weather Service says she sank about 6 pm on November 9; Wikipedia says November 9 or 10. Her dimensions, depth and condition rest on Wikipedia alone.",
+  "problem": "imprecise",
+  "evidence": "NWS: left Marquette at about 10 am on 9 November; Wikipedia: left at about 5 pm after the last ore car was loaded. This disagreement is not recorded.",
+  "source_url": "https://www.weather.gov/media/greatlakes/1913Retrospective.pdf",
+  "fix": "The National Weather Service says she left Marquette around 10 am and sank about 6 pm on November 9; Wikipedia says she left at about 5 pm and sank on November 9 or 10. Her dimensions, depth and condition rest on Wikipedia alone.",
+  "confidence": "high"
+ },
+ {
+  "id": "GL02",
+  "field": "see",
+  "current": "The finders have described the site only in general terms.",
+  "problem": "unsupported",
+  "evidence": "No source read says this. The Wikipedia article itself publishes coordinates (46.914 N, 87.333 W) for the wreck.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Henry_B._Smith",
+  "fix": "(delete the sentence)",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL02",
+  "field": "story",
+  "current": "According to Wikipedia she sits upright and mostly intact, broken in two near the middle, with ore spilled across the bottom.",
+  "problem": "copied",
+  "evidence": "Wikipedia: 'The Smith is upright and mostly intact, broken in two near the middle and her cargo scattered on the lake bottom.' (10 consecutive words identical)",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Henry_B._Smith",
+  "fix": "According to Wikipedia she sits upright and largely whole, though split in two amidships, with her ore spread over the lakebed.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL03",
+  "field": "story",
+  "current": "Kamloops was a 250-foot package freighter built in England in 1924 for Canada Steamship Lines, sized to fit the old canal locks.",
+  "problem": "wrong",
+  "evidence": "NPS construction page: 'Built for Steamships, Ltd. of Montreal ... a subsidiary of Canada Steamship Lines'; NPS operational history: 'On October 11 [1926], Canada Steamship Lines bought the vessel from Steamships, Ltd.' Wikipedia agrees.",
+  "source_url": "https://www.nps.gov/articles/000/ss-kamloops-construction.htm",
+  "fix": "Kamloops was a 250-foot package freighter built in England in 1924 for Steamships Ltd., a subsidiary of Canada Steamship Lines, and sized to fit the old canal locks.",
+  "confidence": "high"
+ },
+ {
+  "id": "GL03",
+  "field": "see",
+  "current": "Visitors cannot see this wreck.",
+  "problem": "contradiction",
+  "evidence": "CSV how_to_see says 'technical dive'. Wikipedia: 'Isle Royale National Park permits public dives' and about fifty dives were made to Kamloops in 2009. NPS: 'Diving not advised because of extreme depth. Not buoyed.' Its quick facts list '22 (All hands) and 1 diver (2013)' lost. Wikipedia also says human remains are still aboard, so it is a grave site.",
+  "source_url": "https://www.nps.gov/isro/learn/historyculture/ss-kamloops.htm",
+  "fix": "Most visitors cannot see this wreck. It is a grave site with crew remains still aboard, and a diver died there in 2013.",
+  "confidence": "high"
+ },
+ {
+  "id": "GL03",
+  "field": "see",
+  "current": "The National Park Service says diving is not advised because of the extreme depth, and the site is not buoyed.",
+  "problem": "access",
+  "evidence": "Isle Royale scuba page: 'Dive Permits: Each diver must register at the Rock Harbor, Windigo, or Houghton Visitor Center before diving, and return completed permit after the trip.'",
+  "source_url": "https://www.nps.gov/isro/planyourvisit/scuba-diving.htm",
+  "fix": "The National Park Service says diving is not advised because of the extreme depth, the site is not buoyed, and any diver in the park must first register for a permit at a park visitor center.",
+  "confidence": "high"
+ },
+ {
+  "id": "GL03",
+  "field": "unsure",
+  "current": "Nobody knows exactly why she sank, and Wikipedia dates the loss only to \"on or about\" December 7, 1927.",
+  "problem": "imprecise",
+  "evidence": "Wikipedia: 'last seen steaming towards the southeastern shore of Isle Royale at dusk on ... 6 December.' NPS: the Quedoc last saw her at 10 pm on Tuesday, December 6. The CSV date 1927-12-07 is an estimate, and the page does not say she was last seen on the 6th.",
+  "source_url": "https://www.nps.gov/articles/000/ss-kamloops-wreck-event.htm",
+  "fix": "Nobody knows exactly why she sank. She was last seen on the night of December 6, 1927, and the National Park Service and Wikipedia date the loss to on or about December 7.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL04",
+  "field": "story",
+  "current": "She is now the most visited dive site at Isle Royale.",
+  "problem": "contradiction",
+  "evidence": "NPS: 'This is the most popular dive site at Isle Royale.' Wikipedia (SS Emperor): 'as of 2009, she [Emperor] is Isle Royale's most frequently visited shipwreck, accounting for over 350 of the 1062 dives'. Wikipedia (America): 'one of the most popular wrecks ... over 210 dives in 2009'.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Emperor",
+  "fix": "The National Park Service calls her the most popular dive site at Isle Royale.",
+  "confidence": "high"
+ },
+ {
+  "id": "GL04",
+  "field": "see",
+  "current": "with a marker buoy on the bow in 2 feet of water, so the bow can be seen from a boat.",
+  "problem": "contradiction",
+  "evidence": "NPS America page: 'a marker buoy on the bow in 2 feet'. NPS Isle Royale scuba page: 'a marker buoy on the bow at 9' feet', mooring on a sinker in 25 ft (America page says 20 ft). The park's own pages disagree.",
+  "source_url": "https://www.nps.gov/isro/planyourvisit/scuba-diving.htm",
+  "fix": "with a marker buoy on the bow, which lies only a few feet down, so the bow can be seen from a boat.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL04",
+  "field": "see",
+  "current": "Divers work from 2 to 80 feet, a recreational depth judged from those figures. The park warns of silt inside the hull.",
+  "problem": "access",
+  "evidence": "Isle Royale scuba page: 'Each diver must register at the Rock Harbor, Windigo, or Houghton Visitor Center before diving'; 'America is closed to diving between 10:00 a.m. and 12:00 p.m. eastern time, to allow ferry passengers to view the wreck.'",
+  "source_url": "https://www.nps.gov/isro/planyourvisit/scuba-diving.htm",
+  "fix": "Divers work from 2 to 80 feet, a recreational depth judged from those figures. Every diver must register for a park dive permit at a visitor center first, and the wreck is closed to diving from 10 am to noon Eastern time so ferry passengers can view it. The park warns of silt inside the hull.",
+  "confidence": "high"
+ },
+ {
+  "id": "GL05",
+  "field": "depth_ft",
+  "current": "40-65",
+  "problem": "imprecise",
+  "evidence": "Wikipedia: bow 'in 40 to 50 feet', stern 'at 65 feet', and 'A small, roofless pilot house is at 75 feet.'",
+  "source_url": "https://en.wikipedia.org/wiki/Madeira_(ship)",
+  "fix": "40-75",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL06",
+  "field": "hook",
+  "current": "She disappeared in 1902 with her whole crew and has never been found, earning the nickname \"the Flying Dutchman of Lake Superior\".",
+  "problem": "wrong",
+  "evidence": "Wikipedia: 'became known as \"The Flying Dutchman of the Great Lakes\"'. The story on the same page also says 'Flying Dutchman of the Great Lakes'.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Bannockburn",
+  "fix": "She disappeared in 1902 with her whole crew and has never been found, earning the nickname \"the Flying Dutchman of the Great Lakes\".",
+  "confidence": "high"
+ },
+ {
+  "id": "GL06",
+  "field": "date_lost",
+  "current": "1902-11-21",
+  "problem": "imprecise",
+  "evidence": "Wikipedia: the date is when the Algonquin last saw her ('around noon of that day but minutes later disappeared'). The Huronic may have seen her lights that night, and the loss date is unknown. A bare date on the card reads as a known date of loss.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Bannockburn",
+  "fix": "1902-11-21 (last sighted; date of loss unknown)",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL08",
+  "field": "lives_lost",
+  "current": "unknown",
+  "problem": "imprecise",
+  "evidence": "Wikipedia: Harkness's party went ashore after the grounding, and 'After Gunilda sank, the people who remained on her were picked up by James Whalen.' The article reports no deaths.",
+  "source_url": "https://en.wikipedia.org/wiki/Gunilda",
+  "fix": "none reported",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL08",
+  "field": "see",
+  "current": "Nothing from the yacht is known to be on public display.",
+  "problem": "unsupported",
+  "evidence": "No source read says this. Wikipedia says salvagers raised 'a piece of her mast' and 'a brass grate from one of the skylights', and shows a model of Gunilda in the Art Gallery of Ontario.",
+  "source_url": "https://en.wikipedia.org/wiki/Gunilda",
+  "fix": "(delete the sentence)",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL08",
+  "field": "unsure",
+  "current": "Wikipedia dates the sinking to August 11, 1911, and notes that other accounts say August 29 or 31. Apart from the year, every detail here rests on Wikipedia alone.",
+  "problem": "imprecise",
+  "evidence": "Wikipedia: 'Her steel hull was 195 feet long; one source states she had a length of 177 feet, another source states she had an overall length of 177.6 feet'. The CSV and story give 195 ft without noting the disagreement.",
+  "source_url": "https://en.wikipedia.org/wiki/Gunilda",
+  "fix": "Wikipedia dates the sinking to August 11, 1911, and notes that other accounts say August 29 or 31. It gives her length as 195 feet but notes sources that say 177 feet. Apart from the year, every detail here rests on Wikipedia alone.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL09",
+  "field": "story",
+  "current": "She spent her working life carrying bulk cargo, mostly iron ore, for Canada Steamship Lines.",
+  "problem": "wrong",
+  "evidence": "NPS construction page: built 'for James Playfair's company, the Inland Lines Ltd.'; NPS operational history: 'In May 1916, James Playfair sold Emperor to the Canada Steamship Lines'. Wikipedia: Inland Lines operator 1911-1913.",
+  "source_url": "https://www.nps.gov/articles/000/ss-emperor-operational-history.htm",
+  "fix": "She was built for James Playfair's Inland Lines and later carried bulk cargo, mostly iron ore, for Canada Steamship Lines.",
+  "confidence": "high"
+ },
+ {
+  "id": "GL09",
+  "field": "story",
+  "current": "Her bow lies broken in shallow water, while her stern is intact, with cabins and engine room, in deeper water.",
+  "problem": "copied",
+  "evidence": "Wikipedia: 'Her bow lies partially broken up in shallow water, while her stern is intact and in deeper water.' (same sentence structure; 8-word identical run)",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Emperor",
+  "fix": "The shallow bow section is badly damaged; the deeper stern, with its cabins and engine room, is largely whole.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL09",
+  "field": "see",
+  "current": "Emperor is a buoyed dive site on the north side of Canoe Rocks in Isle Royale National Park, reached only by boat.",
+  "problem": "access",
+  "evidence": "Isle Royale scuba page: 'Each diver must register at the Rock Harbor, Windigo, or Houghton Visitor Center before diving'. Wikipedia: crew remains were found near the engine room in 1975, and a diver died in the stern section in 2024.",
+  "source_url": "https://www.nps.gov/isro/planyourvisit/scuba-diving.htm",
+  "fix": "Emperor is a buoyed dive site on the north side of Canoe Rocks in Isle Royale National Park, reached only by boat. Every diver must first register for a park dive permit at a visitor center, and the wreck is the resting place of crew members.",
+  "confidence": "high"
+ },
+ {
+  "id": "GL10",
+  "field": "hook",
+  "current": "She broke away from her tug in a gale and was blown across Two Harbors harbor into the stone breakwater while townspeople watched; her crew clung to the rigging until all ten were brought off.",
+  "problem": "contradiction",
+  "evidence": "Wikipedia: 'Hesper had to cast off the towline'. The story says 'a gale forced the steamer to cast her off'. The hook says she 'broke away' from a 'tug'. Wikipedia also says the townspeople watched the next morning's rescue, not the drift around midnight.",
+  "source_url": "https://en.wikipedia.org/wiki/Samuel_P._Ely_(shipwreck)",
+  "fix": "Cast off by her towing steamer in a gale, she was blown across Two Harbors harbor into the stone breakwater; next morning, with townspeople watching, all ten of her crew were brought off the rigging.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL10",
+  "field": "see",
+  "current": "According to Wikipedia, one of her deck winches is at the SS Meteor museum in Superior, Wisconsin.",
+  "problem": "imprecise",
+  "evidence": "Wikipedia: 'One of the deck winches was removed in 1978 and brought to the SS Meteor Marine Museum in Superior'. It does not say the winch is on display now.",
+  "source_url": "https://en.wikipedia.org/wiki/Samuel_P._Ely_(shipwreck)",
+  "fix": "According to Wikipedia, one of her deck winches was taken to the SS Meteor museum in Superior, Wisconsin, in 1978.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL11",
+  "field": "story",
+  "current": "Bermuda was a wooden canal schooner, built in 1860 and about 150 feet long according to the National Park Service.",
+  "problem": "unsupported",
+  "evidence": "NPS: 'The 150-foot wooden canal schooner'. It gives no build year. 1860 comes only from the Wikipedia shipwreck list, and the page's own 'unsure' says so.",
+  "source_url": "https://www.nps.gov/articles/000/shipwrecks-of-pictured-rocks.htm",
+  "fix": "Bermuda was a wooden canal schooner, 150 feet long according to the National Park Service; a Wikipedia list gives her build year as 1860.",
+  "confidence": "high"
+ },
+ {
+  "id": "GL11",
+  "field": "story",
+  "current": "For years local people knew the wreck as the Dreadnaught, the Arnold or the Granada, until research settled her real name.",
+  "problem": "imprecise",
+  "evidence": "NPS: 'Shipwreck research has proven her actual name, yet she is still known locally as the Dreadnaught, Arnold, or Granada.'",
+  "source_url": "https://www.nps.gov/articles/000/shipwrecks-of-pictured-rocks.htm",
+  "fix": "Research has proven her real name, but locally she is still called the Dreadnaught, the Arnold or the Granada.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL12",
+  "field": "lives_lost",
+  "current": "27",
+  "problem": "imprecise",
+  "evidence": "GLSHS: 'Twenty-Seven Gone, One Survivor'; WPR: '28 souls aboard'. Wikipedia: 'All 21 crew and six passengers were able to get off in two lifeboats' (17 + 10 = 27 aboard, so 26 lost). This disagreement is not recorded in 'unsure'.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Western_Reserve",
+  "fix": "27 (GLSHS and WPR; Wikipedia's figures give 26). Add to unsure: \"The Historical Society and Wisconsin Public Radio say 28 people were aboard; Wikipedia lists 21 crew and six passengers.\"",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL13",
+  "field": "see",
+  "current": "Nothing shows at the surface.",
+  "problem": "imprecise",
+  "evidence": "Preserve page: 'All 3 buoys reinstalled May 16, 2026' and 'The Straits of Mackinac Shipwreck Preserve maintains moorings at this site generally from late-May to mid-September.' Wikipedia adds that 'three divers have lost their lives at the site'.",
+  "source_url": "https://www.straitspreserve.com/shipwrecks/cedarville/",
+  "fix": "The preserve marks the site with mooring buoys from about late May to mid-September; three divers have died on this wreck.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL13",
+  "field": "unsure",
+  "current": "Wikipedia says the wreck lies in two halves; the preserve, which manages the site, says she is intact. Wikipedia gives her length as 588 feet, which the preserve identifies as her keel length.",
+  "problem": "imprecise",
+  "evidence": "Preserve: converted to a self-unloader 'over the winter of 1957-58'. Wikipedia: 'In 1956 ... the ship was converted to be a self-unloading vessel and was renamed Cedarville'. The story gives 1957-58 as fact.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Cedarville",
+  "fix": "Wikipedia says the wreck lies in two halves; the preserve, which manages the site, says she is intact. Wikipedia gives her length as 588 feet, which the preserve identifies as her keel length, and dates her conversion to 1956 rather than the winter of 1957 to 1958.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL14",
+  "field": "see",
+  "current": "The Great Lakes Shipwreck Museum at Whitefish Point has an exhibit of items from the survivor's rescue, and the Great Lakes Lore Maritime Museum in Rogers City honors her crew.",
+  "problem": "unsupported",
+  "evidence": "Neither Wikipedia nor the NWS Great Storms talk mentions a Whitefish Point exhibit. The only source for the Rogers City museum is the Great Lakes Now article, and it could not be read (403, Cloudflare block). The CSV how_to_see museum entry rests on the same nothing.",
+  "source_url": "https://www.greatlakesnow.org/2021/08/11/rogers-city-museum-lake-huron-shipwreck/",
+  "fix": "(delete the sentence, and the museum entry in how_to_see, until a readable source confirms them)",
+  "confidence": "high"
+ },
+ {
+  "id": "GL14",
+  "field": "how_to_see",
+  "current": "technical dive; museum artifact [Great Lakes Shipwreck Museum, Whitefish Point, Michigan: items from the survivor's rescue]",
+  "problem": "unsupported",
+  "evidence": "No source read mentions this exhibit (see the GL14 'see' entry).",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Daniel_J._Morrell",
+  "fix": "technical dive",
+  "confidence": "high"
+ },
+ {
+  "id": "GL14",
+  "field": "unsure",
+  "current": "Depth, length and the distance between the two halves rest on Wikipedia; a radio-station article says the halves are 6 miles apart. No source read gives the year either half was found.",
+  "problem": "unsupported",
+  "evidence": "The 'radio-station article' is not in the sources list or the CSV, so it cannot be checked. Wikipedia says 5 miles apart.",
+  "source_url": "https://en.wikipedia.org/wiki/SS_Daniel_J._Morrell",
+  "fix": "Depth, length and the distance between the two halves rest on Wikipedia alone. No source read gives the year either half was found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL15",
+  "field": "hook",
+  "current": "Found in 2019 and announced in 2023, she sits upright with all three masts standing and her lifeboat still tied to the stern.",
+  "problem": "overstated",
+  "evidence": "NOAA caption: 'A lifeboat rests at Ironton's stern.' No source says it is tied.",
+  "source_url": "https://thunderbay.noaa.gov/shipwrecks/ironton.html",
+  "fix": "Found in 2019 and announced in 2023, she sits upright with all three masts standing and a lifeboat resting at her stern.",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL16",
+  "field": "date_lost",
+  "current": "1875-11-27",
+  "problem": "imprecise",
+  "evidence": "Wikipedia: 'she departed November 27'. NOAA lists 'Wrecked: November 27, 1875', but its text says only that she left Milwaukee 'in late November'. She sank in Lake Huron, hundreds of miles from Milwaukee, so the 27th is the departure date, and the date of loss is unknown.",
+  "source_url": "https://en.wikipedia.org/wiki/Cornelia_B._Windiate",
+  "fix": "1875-11 (left Milwaukee 27 Nov 1875; date of loss unknown)",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL17",
+  "field": "lives_lost",
+  "current": "none",
+  "problem": "unsupported",
+  "evidence": "Neither Parks Canada nor Wikipedia says anything about casualties. The CSV's own notes say the value was 'inferred from the account, not stated', and the guide's 'unsure' says no source says it outright.",
+  "source_url": "https://parks.canada.ca/amnc-nmca/on/fathomfive/activ/plong-dive/activ2a",
+  "fix": "not recorded",
+  "confidence": "medium"
+ },
+ {
+  "id": "GL17",
+  "field": "date_lost",
+  "current": "1885",
+  "problem": "imprecise",
+  "evidence": "Parks Canada: 'towed to Big Tub Harbour where it sank in September 1885.' Wikipedia agrees.",
+  "source_url": "https://parks.canada.ca/amnc-nmca/on/fathomfive/activ/plong-dive/activ2a",
+  "fix": "1885-09",
+  "confidence": "medium"
+ }
+]
