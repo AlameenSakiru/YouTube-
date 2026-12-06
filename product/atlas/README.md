@@ -5,6 +5,7 @@ A digital download to sell at $24: a wall map of about 50 wrecks, five single-la
 ## Status (6 December 2026)
 
 - `wrecks-draft.csv`: the first list of 50 wrecks (Superior 12, Huron 12, Michigan 11, Erie 8, Ontario 7; four of them never found). **Draft, not yet checked.** Most second sources were read only as search summaries because the preserve, sanctuary and museum sites were blocked in this environment. Every row has to be checked against its second source before anything is drawn or written from it.
+- **First check (6 December):** the official sanctuary, preserve, park and museum sites were opened up and 30 source pages were read. Findings: shotlinediving.com (used for 7 wrecks) is a machine-compiled database and does not count as a source; hmdb.org and michiganpreserves.org refuse automated reading; a few numbers were wrong (for example the David W. Mills lies in 11 to 17 feet according to NOAA, not 12 to 25). A second pass is checking every row against a page read in full and replacing wrecks that cannot be backed by one.
 - `research-notes.md`: how the list was chosen, every fact with only one source, every conflict between sources, and the wrecks that were dropped.
 
 ## Rules for this product
