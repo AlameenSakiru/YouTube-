@@ -1,0 +1,70 @@
+{{short description|Aquatic protected area in Michigan, USA}}
+{{Use American English|date=July 2025}}
+{{Use mdy dates|date=February 2025}}
+{{Infobox protected area
+| name = Thunder Bay National Marine Sanctuary and Underwater Preserve
+| iucn_category = 
+| image = Great Lakes Maritime Heritage Center.jpg
+| image_alt = 
+| image_caption = Great Lakes Maritime Heritage Center
+| image_size = 283
+| pushpin_map = USA Michigan
+| pushpin_relief = 1
+| map_alt = 
+| map_caption = Location among Michigan's [[Michigan Underwater Preserve|Underwater Preserves]]
+| map_size = 283
+| location = [[Lake Huron]] ([[Alcona County, Michigan|Alcona]], [[Alpena County, Michigan|Alpena]], and [[Presque Isle County, Michigan|Presque Isle]] counties, [[Michigan]], United States)
+| nearest_city = [[Alpena, Michigan]]
+| coordinates = {{coord|45.0034|-83.253|display=inline, title}}
+| area_sqmi = 4,300
+| established = {{start date and age|2000|6|22}}
+| visitation_num = 
+| visitation_year = 
+| governing_body = [[Michigan Department of Natural Resources]], [[National Oceanic and Atmospheric Administration]]
+| website = 
+}}
+
+'''Thunder Bay National Marine Sanctuary and Underwater Preserve''' is a [[United States National Marine Sanctuary]] on [[Lake Huron]]'s [[Thunder Bay (Michigan)|Thunder Bay]], within the [[Northern Michigan|northeastern region]] of the [[U.S. state]] of [[Michigan]]. It protects an estimated 116 [[List of shipwrecks in the Great Lakes|historically significant shipwrecks]] ranging from nineteenth-century wooden side-wheeler [[paddle steamer]]s to twentieth-century [[steel]]-[[Hull (watercraft)|hulled]] [[Steamship|steamers]]. There are a great many wrecks in the sanctuary, and their preservation and protection is a concern for [[United States government]] policymakers. The landward boundary of the sanctuary extends from the western boundary of [[Presque Isle County, Michigan|Presque Isle County]] to the southern boundary of [[Alcona County, Michigan|Alcona County]]. The sanctuary extends east from the lakeshore to the [[Canada–United States border|international border]]. [[Alpena, Michigan|Alpena]] is the largest city in the area.
+
+==History==
+[[Image:Thunder Bay NMS map.jpg|thumb|left|Map of Thunder Bay sanctuary showing original boundaries]]
+The [[National Oceanic and Atmospheric Administration]] established Thunder Bay National Marine Sanctuary and Underwater Preserve on June&nbsp;22, 2000. It became the thirteenth [[National Marine Sanctuary|national marine sanctuary]] overall and first on the [[Great Lakes]]. Original boundaries followed that of [[Alpena County, Michigan|Alpena County]] to [[83 degrees west]] [[longitude]] totaling {{convert|448|sqmi|sqnmi km2|0}}. In 2014 it was expanded to {{convert|4300|sqmi|km2|0}}.  The marine sanctuary contains many [[shipwreck]]s, such as the hull of package freighter [[SS Pewabic|SS ''Pewabic'']].
+{{clear left}}
+
+==Great Lakes Maritime Heritage Center==
+[[File:Buoy operations Thunder Bay National Marine Sanctuary.PNG|thumb|Resource Protection Specialist Cassandra Sadler prepares to deploy a lift bag to take the midwater buoy line to the surface during [[buoy]] operations in the sanctuary.]]
+[[File:Diver over wreck of SS New Orleans Thunder Bay National Marine Sanctuary 2016.png|thumb|A [[Underwater diving|diver]] over the wreck of {{SS|New Orleans}}.]]
+Tied to the sanctuary is the '''Great Lakes Maritime Heritage Center'''. The museum, located in Alpena on the [[Thunder Bay River]], features exhibits about local shipwrecks and the Great Lakes, an auditorium, an [[archaeological conservation]] laboratory, and education areas.
+
+==See also==
+*[[List of shipwrecks in the Thunder Bay National Marine Sanctuary]]
+*[[Michigan Underwater Preserves]]
+*[[Rockport State Park (Michigan)|Rockport State Park]]
+
+==References==
+{{reflist}}
+
+==External links==
+*[http://thunderbay.noaa.gov/ Thunder Bay National Marine Sanctuary and Underwater Preserve] NOAA
+*[http://thunderbay.noaa.gov/visit/welcome.html Great Lakes Maritime Heritage Center] NOAA
+*[http://www.michiganpreserves.org/thunder.htm Michigan Underwater Preserve Council]
+*[https://www.nytimes.com/2021/07/29/travel/thunder-bay-national-marine-sanctuary.html "In Michigan, a Park Made of Water"] – New York Times
+
+{{Commons category}}
+
+{{Protected Areas of Michigan}}
+{{National marine sanctuaries of the United States}}
+{{Recreational dive sites|wrereg}}
+
+{{authority control}}
+
+[[Category:Archaeological sites in Michigan]]
+[[Category:Landmarks in Michigan]]
+[[Category:Marine parks of Michigan]]
+[[Category:Maritime museums in Michigan]]
+[[Category:Museums in Alpena County, Michigan]]
+[[Category:National Marine Sanctuaries of the United States]]
+[[Category:Protected areas of Alpena County, Michigan]]
+[[Category:Protected areas established in 2000]]
+[[Category:2000 establishments in Michigan]]
+[[Category:Thunder Bay National Marine Sanctuary|*]]

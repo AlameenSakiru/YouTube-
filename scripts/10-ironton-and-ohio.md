@@ -1,6 +1,6 @@
 # Video 10: the Ironton and the Ohio
 
-The words to record are in [video-10/voiceover-script.docx](../video-10/voiceover-script.docx) (source: [voiceover-sections.json](../video-10/voiceover-sections.json)). 10 sections, 1,586 words, about 11 minutes. Topic choice and its recheck: [research/video-10-topic-2026-12-06.md](../research/video-10-topic-2026-12-06.md).
+The words to record are in [video-10/voiceover-script.docx](../video-10/voiceover-script.docx) (source: [voiceover-sections.json](../video-10/voiceover-sections.json)). 12 sections, 2,376 words, about 15 to 16 minutes (the user asked for at least 15; past videos run 147 to 157 words a minute overall). Topic choice and its recheck: [research/video-10-topic-2026-12-06.md](../research/video-10-topic-2026-12-06.md).
 
 ## Title
 
@@ -14,24 +14,46 @@ Not a descent with a counter (videos 4, 5, 8), not a single-ship investigation w
 
 - **First 40 seconds:** the picture paid off at once (a ship from 1894 standing upright, "almost ready to load cargo"), the second ship found standing too, then three open questions: how two ships sank together and stayed upright, why it took 125 years, and what the robot found at the stern.
 - **Setup kept short (revised 6 December, "is this the best script?"):** the first draft spent about three minutes on the place, the ship type, the Moonlight and the Ohio's route, so the engine did not fail until after 4:00, exactly where videos 4 and 7 lost most viewers. Sections 2 and 3 were merged and cut, the route shortened: the engine now fails at about 3:10.
-- **The biggest reveal is held back:** the lifeboat still tied to the stern, at about 9:10 (87% in). The opening only says the robot found "one more thing".
-- **No ask in the first three minutes.** Subscribe at about 5:20 after the collision; the Atlas line at about 7:30 after the Ohio is found; like at about 9:40 after the lifeboat; at the end one comment question and a second short Atlas mention, both pointing to the description and the pinned comment.
-- **Ending under a minute** after the last reveal (revised: the first draft ran about 1:45), with one twist (the Moonlight's own fate) and an end screen to video 7 (Cedarville, another Lake Huron collision).
+- **Lengthened to 15 minutes (6 December) without slowing the start:** the first three minutes are unchanged (the engine still fails at about 3:15). The added time is all new, sourced material in the middle:
+  - a section on the Moonlight's own story (the race with the Porter, the 1895 stranding, the 1903 sinking, her wreck today);
+  - a section that properly answers the opening question of why the ships still stand (cold fresh water, depth, the Nordmeer as the shallow-water contrast, and the invasive mussels now covering many wrecks);
+  - the sanctuary's history, the Choctaw captain's granddaughter, how the Ohio was confirmed, how BEN's sonar pictured the Ironton, what the Ironton means to archaeologists, and two quotes from the 2023 announcement.
+- **The biggest reveal is held back:** the lifeboat still tied to the stern, at about 14:25 (91% in). In a 15-minute video, "under a minute after the last reveal" puts the reveal past 90%. The opening only says the robot found "one more thing".
+- **No ask in the first three minutes.** Subscribe at about 5:05 after the collision; the Atlas line at about 11:50, inside the section on why the wrecks survive (the Nordmeer is in the Atlas too); like at about 14:55 after the lifeboat; at the end one comment question and a second short Atlas mention, both pointing to the description and the pinned comment.
+- **Ending under a minute** after the last reveal (about 57 seconds), with an end screen to video 7 (Cedarville, another Lake Huron collision).
 - **Comment question anyone can answer:** "If you had been on the Moonlight that night ... would you have cut the rope?" It is a question, not a verdict: the script says the cut was made to avoid a collision.
 - **No detail about the dead:** five lost, as a count. The captain is not named (NOAA names him and two sailors; the script does not). The two survivors are named because their words are the record.
 
 | Time (about) | Section |
 |---|---|
 | 0:00 | 01 Still standing: the robot's lights, upright with masts, 1894, "ready to load cargo", the second ship, three questions |
-| 1:00 | 02 Shipwreck Alley: Thunder Bay, 100 known and 100 lost, "begins with a rope"; the schooner barge, the Kershaw, the Moonlight (once queen of the lake schooners), the order of the tow |
+| 1:00 | 02 Shipwreck Alley: Thunder Bay, 100 known and 100 lost, "begins with a rope"; the schooner barge, the Kershaw, the Moonlight, the order of the tow |
 | 2:35 | 03 The Ohio: early bulk carrier, grain from Duluth to Ogdensburg, crew of 16, clear sky and a strong south wind |
-| 3:10 | 04 Twelve thirty: the engine fails, the wind, the Moonlight's crew cut the Ironton loose, adrift |
-| 4:10 | 05 The collision: Wooley's words, the twelve-foot hole, the Ohio sinks, the Moonlight rescues her crew, the mate on the ladder, all saved (subscribe) |
-| 5:20 | 06 Out of sight: the Ironton drifts over an hour, sinks; two survivors, the Charles Hebard; five lost |
-| 6:15 | 07 A hundred square miles: 2017 survey, the Choctaw and the Ohio found, masts standing on sonar, Labadie (Atlas line) |
-| 7:35 | 08 The search box: 2019, Ocean Exploration Trust and Ballard, the boat BEN, the box from the wind, widened, found, confirmed |
-| 8:50 | 09 The stern: footage credit, 2021 return, masts and anchor, the lifeboat still tied, Parry's words, NOAA's line (like) |
-| 9:50 | 10 The rope: the Moonlight's fate, the comment question, the Atlas, video 7 |
+| 3:15 | 04 Twelve thirty: the engine fails, the wind, the Moonlight's crew cut the Ironton loose, adrift |
+| 4:15 | 05 The collision: Wooley's words, the twelve-foot hole, the Ohio sinks, the Moonlight rescues her crew, the mate on the ladder, all saved (subscribe) |
+| 5:25 | 06 Out of sight: the Ironton drifts over an hour, sinks; Parry swims to Wooley; the Charles Hebard; five lost |
+| 6:30 | 07 The queen of the lake schooners: launch and fame, the race with the Porter, the Denis Sullivan, ashore in 1895, sunk in 1903 with all saved, her wreck today |
+| 8:10 | 08 A hundred square miles: the sanctuary (2000, 2014), the 2017 survey, the Choctaw and her captain's granddaughter, the Ohio found and confirmed, masts on sonar, Labadie; "how is that even possible?" |
+| 10:00 | 09 Why they stand: cold fresh water, depth, the Nordmeer in 35 feet, the invasive mussels, the anchor in 2003 and 2008, clearer water and a risk to iron (Atlas line) |
+| 12:05 | 10 The search box: 2019, Ocean Exploration Trust and Ballard, BEN from New Hampshire, the box from the wind, widened, found, the sonar picture, confirmed, Jeff Gray |
+| 13:45 | 11 The stern: footage credit, 2021 return, the workhorses of the lakes, masts and anchor, the lifeboat still tied, Parry's words, NOAA's line (like) |
+| 15:00 | 12 The rope: a hundred still lost, Michigan's history director, the comment question, the Atlas, video 7 |
+
+## Pictures
+
+- **Shot plan:** [video-10/shot-plan.txt](../video-10/shot-plan.txt), 213 shots. That is 97 Flow images, 103 graphics, 12 reuses and the Cedarville picture from video 7 for the end line. Every cue is checked against the script by `tools/shotplan.py`.
+- **Prompts:** [video-10/prompts.py](../video-10/prompts.py), eight looks:
+  - D: deep Lake Huron today, lit by a robot;
+  - N: the 1894 night, a lantern-lit reconstruction;
+  - Y: the 1870s to 1900s as an old photograph;
+  - L: Lake Huron today;
+  - M: the modern search;
+  - O: a sea wreck for comparison;
+  - K: 1960s to 1980s colour film (the Nordmeer);
+  - Q: the invasive mussels.
+- **Documents for the user:** [video-10/image-prompts.docx](../video-10/image-prompts.docx), and the Flow paste files in [video-10/flow/](../video-10/flow/).
+- **What the pictures never show:** a frame copied from NOAA's real footage, anyone in the water, or any dead. The survivors' story is told with the bag, the box and the ladder they held on to.
+- **Thumbnail:** a new format. One dark full-frame picture, the wreck low in the frame, empty black water above for one short line. Option 3 shows the lifeboat, which gives away the biggest reveal.
 
 ## Fact check (two sources per claim unless marked)
 
@@ -96,8 +118,36 @@ Survivors' quotes are from the Duluth News Tribune of 27 September 1894, as quot
 | Sanctuary thinks about 100 more ships are lost | NOAA 2017; Earth Is Blue vol. 3 |
 | Cedarville: 1965, collision in fog, near the Mackinac Bridge (71 years later) | Atlas research (Straits of Mackinac Shipwreck Preserve; Wikipedia) |
 
+| Parry: "Wooley was a short distance from me on a box. I swam to where he was." | NOAA 2023 quoting the Duluth News Tribune (single) |
+| Moonlight launched in Milwaukee in 1874, a big three-masted schooner for the grain trade, known for speed and looks | Wikipedia Moonlight; Wisconsin Shipwrecks |
+| 1880 race with the Porter between Buffalo and Milwaukee; storm; the Porter lost her masts; accounts disagree on the winner | Wikipedia (1880; Moonlight sheltered; lost); Wisconsin Shipwrecks (Porter dismasted; "some said the race ended in a draw") |
+| The Moonlight ran for shelter | Wikipedia (Port Washington) (single) |
+| Inspired the modern schooner Denis Sullivan, which carries her captain's name | Wisconsin Shipwrecks (inspiration); Wikipedia (Captain Denis Sullivan) |
+| Pulled off the beach after 1895 and kept working | Wikipedia (pulled off May 1896); Wisconsin Shipwrecks (final voyage 1903) |
+| 1903: iron ore, gale near the Apostle Islands, pumps could not keep up, crew jumped to the towing steamer, all saved | Wisconsin Shipwrecks; Wikipedia Moonlight |
+| Wreck today about 240 ft down, seven miles east of Michigan Island; her name on an anchor | Wisconsin Shipwrecks; Wikipedia Moonlight |
+| Sanctuary designated in 2000, the first in the Great Lakes; expanded in 2014 | NOAA Thunder Bay "About" (7 October 2000); Wikipedia sanctuary article (22 June 2000). The script says "the year two thousand" |
+| The sanctuary searches for lost wrecks | NOAA 2017 ("to search for some of these lost wrecks"); NOAA condition report (five discoveries 2002 to 2011) |
+| Choctaw's captain and all 21 crew rescued; granddaughter in Michigan; her quote | NOAA 2017 (single for the quote) |
+| A Michigan Tech robot submarine scanned the Ohio; a Northwestern Michigan College robot camera confirmed her that summer | NOAA 2017 (sonar image credit Michigan Technological University/NOAA; ROV photo caption); Wikipedia Ohio (identities confirmed June to August) |
+| Ohio's pilothouse still at the bow | NOAA 2017 (sonar caption); NOAA Ohio (photo caption); Wikipedia |
+| Cold fresh water holds back organisms harmful to wrecks and slows corrosion | NOAA Thunder Bay condition report, "Pressures" (sanctuaries.noaa.gov/science/condition/tbnms/pressures.html) (single, official) |
+| Nordmeer, German freighter, aground 1966 in about 35 ft; partly above water for decades; now collapsed below the surface | NOAA condition report; Atlas research (NOAA Thunder Bay Nordmeer page) |
+| Deep wrecks (130 to 300 ft) more intact, less dynamic environment | NOAA condition report |
+| Mussels from the Black and Caspian Sea region, first reported in the Great Lakes in 1988, most likely in ballast water; quagga mussels thrive deep and cold | NOAA condition report (single, official) |
+| An anchor on one wreck (the Kyle Spangler): few mussels in 2003, completely covered in 2008 | NOAA condition report (photo pair) |
+| Mussels made the water clearer (visibility from under 20 ft to 50 ft or more) | NOAA condition report |
+| Research on another cold lake (Lake Champlain) suggests mussels speed up corrosion of iron; long-term effects not clear | NOAA condition report |
+| BEN built at the University of New Hampshire | NOAA 2023 (single) |
+| Sonar picture of the ship built from the water-column echoes | NOAA 2023 (point-cloud image and caption); NOAA Ironton (same image) |
+| Jeff Gray: "we have not only located a pristine shipwreck lost for over a century" | NOAA 2023 (single) |
+| Schooner barges: workhorses of the wheat, coal, corn, lumber and iron ore trades; a link from sail to steam | NOAA 2023 (single) |
+| Sandra Clark (director, Michigan History Center): "The more we discover, the more we understand the lives of the men and women who worked the Great Lakes." | NOAA 2023 (single) |
+| Kershaw's engine failed "a few miles north of the Presque Isle Lighthouse" | NOAA 2023 (NOAA Ohio, NOAA Ironton and Wikipedia say about 10 miles north of Presque Isle) |
+
 Left out on purpose:
 - **"The Ohio was found twice in 2017"** (independent hunters on 15 July). Only Wikipedia says so, and NOAA's account does not.
+- **The Moonlight's discovery year (2004) and the sailors' song about the race:** each on one page only.
 - **The names of the dead.**
 - **NOAA's exact Ohio coordinates.**
 
