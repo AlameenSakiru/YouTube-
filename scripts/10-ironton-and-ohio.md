@@ -4,9 +4,16 @@ The words to record are in [video-10/voiceover-script.docx](../video-10/voiceove
 
 ## Title
 
-**The Two Ships That Sank Together in Lake Huron and Were Found Still Standing** (77 characters). Backup: **Lake Huron's Two Ghost Ships Were Found Still Standing, 125 Years Later**.
+**A Ship From 1894, Perfectly Preserved at the Bottom of Lake Huron** (64 characters). Backup for the 48-hour check: **125 Years at the Bottom of Lake Huron, and She's Still Standing** (62 characters).
 
-Literally true: the Ironton and the Ohio sank in the same collision on the same night (the Ohio quickly, the Ironton after drifting for over an hour, per NOAA), and both were found upright with masts standing (Ironton: NOAA 2023 release and NOAA wreck page; Ohio: NOAA 2017 article's sonar caption and Wikipedia).
+Changed on 6 December after the user asked "you sure of this title?" with video 9 doing poorly. The first title ("The Two Ships That Sank Together in Lake Huron and Were Found Still Standing", 77 characters) explained the whole premise, was long enough to be cut off on phones, and used none of the phrases that are proven in this niche.
+
+Why this one:
+- **Built on proven words, not one channel's success.** "Perfectly preserved", "found" and "at the bottom of" recur across many channels' top shipwreck videos: "Perfectly Preserved Shipwreck Found in Lake Superior" (310,613), "Found After 80 Years at the Bottom of Lake Superior" (360,265), and several "perfectly preserved" titles above 300,000. The search phrases "standing upright" or "still standing" have no search demand, so this video will live on the home feed, where a concrete picture works best.
+- **Concrete, not clever.** Video 9's comparison title ("People Reached the Moon Before...") drew a 3.3% click rate; video 6's plain "It Was Found 100 Years Later" is the best of the recent five.
+- **True:** NOAA calls the Ironton "magnificently preserved" and "incredibly well preserved", and its superintendent "a pristine shipwreck". She lies on the bottom of Lake Huron. The script says "on the bottom" in the first ten seconds.
+- **A new title shape for the channel:** a phrase with a year and a place, not two sentences (videos 6, 7, 9) and not "We Drained" (retired).
+- The thumbnail should then not repeat "1894": a short line such as "STILL STANDING" over the dark wreck.
 
 ## Format: one night by the clock, then the search by the map (new for the channel)
 
