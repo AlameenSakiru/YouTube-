@@ -26,9 +26,9 @@ GOLD = (0.80, 0.58, 0.12)
 # Where to draw wrecks that have no published position. Rounded, from the place description in
 # wrecks.csv. These are for placing a ring on the map only: they are NOT positions.
 AREA = {
-    'GL01': (47.0, -85.1), 'GL02': (47.0, -87.4), 'GL06': (47.6, -87.6), 'GL12': (47.4, -85.9),
-    'GL14': (44.2, -82.6), 'GL15': (45.5, -83.3), 'GL24': (45.6, -81.2), 'GL25': (45.5, -85.9),
-    'GL27': (42.2, -87.7), 'GL28': (45.3, -86.8), 'GL36': (42.3, -81.1), 'GL37': (41.6, -82.1),
+    'GL01': (47.0, -85.1), 'GL02': (47.0, -87.4), 'GL06': (48.0, -87.5), 'GL12': (47.4, -85.9),
+    'GL14': (44.2, -82.6), 'GL15': (45.5, -83.45), 'GL24': (45.6, -81.2), 'GL25': (45.5, -85.9),
+    'GL27': (42.2, -87.7), 'GL28': (45.3, -86.8), 'GL36': (42.3, -80.95), 'GL37': (41.6, -82.1),
     'GL38': (41.7, -81.5), 'GL43': (41.5, -82.9), 'GL44': (43.3, -79.3), 'GL45': (43.5, -78.3),
     'GL46': (43.3, -77.1),
 }
@@ -155,16 +155,29 @@ def surface(out, Wi, Hi, W, px=None):
     return surf, cr
 
 
-def base(S, z=1.0, regions=True, lake_labels=LAKE_LABELS, cities=CITIES, city_size=17, lake_size=62, region_size=22):
+def visible(S, polys, thin=1):
+    """Only the shapes that touch the sheet's window, optionally keeping every thin-th point (for small maps)."""
+    dx = S.rw / 2 / (S.k * S.s); dy = S.rh / 2 / S.s
+    lo0, lo1, la0, la1 = S.lon0 - dx, S.lon0 + dx, S.lat0 - dy, S.lat0 + dy; out = []
+    for a in polys:
+        if a[:, 0].max() < lo0 or a[:, 0].min() > lo1 or a[:, 1].max() < la0 or a[:, 1].min() > la1: continue
+        if thin > 1 and len(a) > 40:
+            if np.ptp(a[:, 0]) * S.k * S.s < 3 and np.ptp(a[:, 1]) * S.s < 3: continue       # too small to see
+            a = np.vstack([a[::thin], a[-1:]])
+        out.append(a)
+    return out
+
+
+def base(S, z=1.0, regions=True, lake_labels=LAKE_LABELS, cities=CITIES, city_size=17, lake_size=62, region_size=22, thin=1):
     """Land, lakes with shore bands, borders and names, clipped to the sheet's map rectangle. z scales line widths."""
-    cr = S.cr; d = data(); lakes, isl = d['lakes'], d['isl']
+    cr = S.cr; d = data(); lakes, isl = visible(S, d['lakes'], thin), visible(S, d['isl'], thin)
     cr.save(); cr.rectangle(S.rx, S.ry, S.rw, S.rh); cr.clip()
     cr.set_source_rgb(*LAND); cr.paint()
     cr.set_line_width(1.3 * z); cr.set_source_rgba(*BORDER, 0.55)
-    for a in d['states']:
+    for a in visible(S, d['states'], thin):
         S.path(S.pts(a), False); cr.stroke()
     cr.set_dash([14 * z, 9 * z]); cr.set_line_width(2.2 * z); cr.set_source_rgba(*BORDER, 0.95)
-    for a in d['countries']:
+    for a in visible(S, d['countries'], thin):
         S.path(S.pts(a), False); cr.stroke()
     cr.set_dash([])
     for a in lakes: S.path(S.pts(a))
@@ -252,7 +265,7 @@ def place(S, items, boxes, R=17.0, name_size=16.5, sub_size=13.5, nfixed=3):
             cr.new_path(); cr.move_to(it['x'], it['y']); cr.line_to(it['bx'], it['by']); cr.set_source_rgba(*INK, 0.75); cr.set_line_width(1.5 * q); cr.stroke()
             cr.new_path(); cr.arc(it['x'], it['y'], 4.2 * q, 0, 2 * math.pi); cr.set_source_rgb(*CAT[it['cat']]); cr.fill_preserve()
             cr.set_source_rgb(*PAPER); cr.set_line_width(1.0 * q); cr.stroke()
-    for it in sorted(items, key=lambda it: it['n']):
+    for it in (sorted(items, key=lambda it: it['n']) if name_size else []):
         name = it['r']['name']; S.font(SANS, name_size, bold=True); w = S.width(name)
         S.font(SANS, sub_size); sub = year(it['r']); w2 = S.width(sub)
         bx, by = it['bx'], it['by']; g = R + 6 * q; lh = name_size

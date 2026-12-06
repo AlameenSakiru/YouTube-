@@ -31,7 +31,7 @@ def ways(r):
 
 def page(cr, W, H, rows, lake, title, bounds, where, lab):
     mine = [r for r in rows if r['lake'].startswith(lake)]
-    cr.set_source_rgb(*PAPER); cr.paint()
+    cr.set_source_rgb(1, 1, 1); cr.paint()
     M, top = 34.0, 92.0
     if where == 'below':
         nrow = math.ceil(len(mine) / 3); lh = 26 + nrow * 33 + 12
