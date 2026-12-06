@@ -12,7 +12,8 @@ Great Lakes Files (true stories from the Great Lakes, told from records and sour
 
 TOPIC: [one sentence]
 TITLE: [the exact title]
-LENGTH: [for example 13 to 14 minutes, about 2,000 words]
+LENGTH: [at least 15 minutes: about 2,300 to 2,400 words (the channel's videos run 147 to 157
+  words a minute overall). Keep the first three minutes tight and add length in the middle.]
 FORMAT THIS TIME: [how this video is told, and how that differs from the last two videos.
   For example: "three visits and a missing object, told on two timelines" or "a single
   day, hour by hour" or "a question answered by five pieces of evidence"]
@@ -77,6 +78,9 @@ E. Three things about this script that are weaker than you would like, so I can 
 ```
 
 ## What the rules come from
+
+Standing choice (user, 6 December 2026): videos should not be shorter than 15 minutes.
+
 
 | Rule | Where it was learned |
 |---|---|
