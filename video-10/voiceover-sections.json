@@ -2,7 +2,7 @@
  "video": 10,
  "title": "The Two Ships That Sank Together in Lake Huron and Were Found Still Standing",
  "folder": "video-10/voice",
- "voice": "Use the same voice and exactly the same settings as video 9, so the newest videos sound like one narrator.",
+ "voice": "A male narrator: the voice made from the prompt in docs/10-voice-design-prompt.md (calm, deep, Upper Midwest). Use exactly the same voice and settings for the whole video, and keep this voice for future videos.",
  "pronNote": "These are the words an AI voice is most likely to say wrong. If a word comes out wrong, type it the way the last column shows and generate that section again. The two marked as a best guess are surnames I could not hear said aloud.",
  "pron": [
   [
