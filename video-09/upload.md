@@ -4,11 +4,12 @@ Copy these into YouTube Studio when you upload `People Reached the Moon Before t
 
 ## Title
 
-People Reached the Moon Before the Very Bottom of Lake Superior
+A Robot Reached the Very Bottom of Lake Superior. Nobody Had Been There in 40 Years
 
-Backup, if the click rate is under 4% after 48 hours (change the title only, keep the thumbnail, then wait another 48 hours):
+Live since 6 December 2026 (changed about 17 hours after publishing; see [monitoring.md](monitoring.md)). Judge it 48 hours after the change, about 8 December 08:00 UTC.
 
-- What a Robot Found at the Very Bottom of Lake Superior, 40 Years After the Last Visit
+- First title, 5 to 6 December: People Reached the Moon Before the Very Bottom of Lake Superior (3.3% click rate at 15 hours)
+- Unused backup: What a Robot Found at the Very Bottom of Lake Superior, 40 Years After the Last Visit
 
 ## Description
 
