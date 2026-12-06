@@ -1,0 +1,22 @@
+{
+  "video": 10,
+  "title": "The Two Ships That Sank Together in Lake Huron and Were Found Still Standing",
+  "styleNames": {
+    "D": "deep Lake Huron today, lit by a robot (the two wrecks)",
+    "N": "the night of 25 to 26 September 1894 (a reconstruction)",
+    "Y": "the 1870s to 1900s by day, as an old photograph",
+    "L": "Lake Huron and Thunder Bay today",
+    "M": "the modern search, 2017 to 2021"
+  },
+  "checks": [
+    "Any readable text, letters, numbers, logos or names: on ship hulls, the Coast Guard tug, the research boats, the robots, the anchor or screens.",
+    "Sea life on the lake floor: coral, seaweed, kelp, starfish, crabs or colourful fish. Lake Huron's deep floor is bare grey-brown silt in the dark.",
+    "Electric lights or floodlights in the 1894 night pictures. Ships of 1894 only have oil lanterns (white, red and green).",
+    "The Ohio and the Kershaw drawn with the pilothouse in the middle or at the stern. These wooden steamers have a small pilothouse right at the bow and one tall smokestack at the stern.",
+    "The Ironton drawn as a sleek yacht, a pirate ship or with square sails. She is a plain, sturdy three-masted wooden schooner barge with fore-and-aft (gaff) sails.",
+    "Anyone in the water, anyone hurt, or any body. None of the pictures may show this: the survivors' story is told with the bag, the box and the ladder.",
+    "Faces shown close up. People should be small, far away or seen from behind.",
+    "Modern things in the 1894 pictures, or wooden sailing ships in the modern search pictures."
+  ],
+  "thumbText": "Make all three, two or three versions each. This is a new thumbnail format for the channel: one dark, full-frame picture with the ships low in the frame and empty dark water above for a short line of text. Option 3 shows the lifeboat, which is the video's biggest reveal: use it only if you are happy to give that away in the thumbnail."
+}

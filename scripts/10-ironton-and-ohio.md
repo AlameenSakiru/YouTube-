@@ -32,6 +32,19 @@ Not a descent with a counter (videos 4, 5, 8), not a single-ship investigation w
 | 9:40 | 10 | The stern: footage credit, 2021 return, masts and anchor, the lifeboat still tied, Parry's words, NOAA's line (like) |
 | 10:45 | 11 | Still out there: announced 2023, too deep, position withheld; the Moonlight's fate; a hundred more lost; comment question; Atlas; video 7 |
 
+## Pictures
+
+- **Shot plan:** [video-10/shot-plan.txt](../video-10/shot-plan.txt), 164 shots. That is 79 Flow images, 81 graphics, 3 reuses and the Cedarville picture from video 7 for the end line. Every cue is checked against the script by `tools/shotplan.py`.
+- **Prompts:** [video-10/prompts.py](../video-10/prompts.py), five looks:
+  - D: deep Lake Huron today, lit by a robot;
+  - N: the 1894 night, a lantern-lit reconstruction;
+  - Y: the 1870s to 1900s as an old photograph;
+  - L: Lake Huron today;
+  - M: the modern search.
+- **Documents for the user:** [video-10/image-prompts.docx](../video-10/image-prompts.docx), and the Flow paste files in [video-10/flow/](../video-10/flow/).
+- **What the pictures never show:** a frame copied from NOAA's real footage, anyone in the water, or any dead. The survivors' story is told with the bag, the box and the ladder they held on to.
+- **Thumbnail:** a new format. One dark full-frame picture, the wreck low in the frame, empty black water above for one short line. Option 3 shows the lifeboat, which gives away the biggest reveal.
+
 ## Fact check (two sources per claim unless marked)
 
 Pages read in full on 6 December 2026:
