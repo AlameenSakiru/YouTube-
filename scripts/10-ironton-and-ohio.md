@@ -1,6 +1,6 @@
 # Video 10: the Ironton and the Ohio
 
-The words to record are in [video-10/voiceover-script.docx](../video-10/voiceover-script.docx) (source: [voiceover-sections.json](../video-10/voiceover-sections.json)). 11 sections, 1,758 words, about 12 to 13 minutes. Topic choice and its recheck: [research/video-10-topic-2026-12-06.md](../research/video-10-topic-2026-12-06.md).
+The words to record are in [video-10/voiceover-script.docx](../video-10/voiceover-script.docx) (source: [voiceover-sections.json](../video-10/voiceover-sections.json)). 11 sections, 1,770 words, about 12 to 13 minutes. Topic choice and its recheck: [research/video-10-topic-2026-12-06.md](../research/video-10-topic-2026-12-06.md).
 
 ## Title
 

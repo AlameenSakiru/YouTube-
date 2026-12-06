@@ -1229,7 +1229,7 @@
   "desc": "The survey map, filled: NO IRONTON",
   "optional": false,
   "gid": "G55",
-  "word": 179
+  "word": 183
  },
  {
   "sec": 9,
@@ -1716,6 +1716,6 @@
   "desc": "The Cedarville in fog (from video 7)",
   "optional": false,
   "img": 1,
-  "word": 155
+  "word": 163
  }
 ]
