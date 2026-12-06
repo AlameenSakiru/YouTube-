@@ -20,7 +20,7 @@ Fifty shipwrecks of the five Great Lakes on one wall map, with a 62-page guidebo
 ```
 Fifty shipwrecks. Five lakes. One atlas.
 
-The Great Lakes hold thousands of wrecks. This atlas picks fifty of the most remarkable, from the Edmund Fitzgerald to a wooden freighter whose hull lies on a Lake Huron beach, and puts them on one map, with the facts checked against the people who look after them.
+The Great Lakes hold thousands of wrecks. This atlas picks fifty of the most remarkable, from the Edmund Fitzgerald to a wooden freighter whose hull lies on a Lake Huron beach, and puts them on one map, with every fact checked against named sources.
 
 WHAT YOU GET (a digital download, nothing is shipped)
 
@@ -38,7 +38,7 @@ Playing-card size, nine to a page, to print on card stock and cut out. Good for 
 
 WHY IT IS DIFFERENT
 
-- It tells you how to see them. Eight of these wrecks can be seen without diving, and many more have pieces on display in museums.
+- It tells you how to see them. Eight of these wrecks can be seen without diving, and about a dozen have pieces on display in museums.
 - The facts were checked. Every figure was checked against named sources (national marine sanctuaries, national parks, state and provincial preserves, museums, research groups and Wikipedia), and each page lists them and says where they disagree.
 - It respects the sites. Wrecks that are graves or whose positions are withheld are shown as a general area only.
 
@@ -65,7 +65,7 @@ If a file will not open or print, message us and we will help or refund you.
 
 ## Lines for video 10 (about 10 seconds each, said plainly, once after the first big moment and once at the end)
 
-- "Every wreck in this video is on our Great Lakes Shipwreck Atlas: a wall map, a guidebook and fifty wreck cards you can print at home. The link is in the description."
+- "Every wreck in this video is on our Great Lakes Shipwreck Atlas: a wall map, a guidebook and fifty wreck cards you can print at home. The link is in the description." (Say "every wreck in this video" only if each wreck the video names is one of the fifty; otherwise say "This wreck and forty-nine others are in our Great Lakes Shipwreck Atlas", or the number that is true.)
 - "If you want these stories on your wall, the Shipwreck Atlas is linked below."
 
 Keep it honest: the link must go to the real product page, and the video must not promise anything the product does not contain. As far as I know, YouTube's "Includes paid promotion" box is for being paid by someone else, not for your own product; check the wording in YouTube Studio when you upload.

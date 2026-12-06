@@ -381,7 +381,7 @@ def overlay(S, rows, title=True):
     leg = [('see', 'exact', 'Can be seen without diving (shore, kayak, snorkel or tour boat)'),
            ('dive', 'exact', 'For divers only'),
            ('none', 'area', 'Ring: general area only (no public position, a grave, or withheld)'),
-           ('lost', 'lost', 'Never found: the ring marks where she was last seen')]
+           ('lost', 'lost', 'Never found: the ring marks roughly where she was last seen')]
     for cat, kind, t in leg:
         marker(S, x + 13, y - 6, 12.5, cat, kind, ''); S.font(SANS, 15.5); S.text(t, x + 36, y, INK, 0.92); y += 31
     cr.new_path(); cr.arc(x + 13, y - 6, 15, 0, 2 * math.pi); cr.set_source_rgb(*GOLD); cr.set_line_width(3); cr.stroke()
@@ -400,9 +400,7 @@ def overlay(S, rows, title=True):
     S.text('Not for navigation or dive planning. Positions are those published by NOAA, the National Park Service, state and provincial preserves, research groups '
            'or Wikipedia; rings are general areas only. Wrecks are protected by law: look, do not take. Check local rules before visiting.', 46, mh + 27, INK, 0.85)
     S.text('Every wreck has its own page, with sources, in the Atlas guidebook.  Shorelines: GSHHG.  © 2026 Great Lakes Files', 46, mh + 49, MUTED, 1)
-    # frame
-    ins = 0.3 * S.W / S.Wi                     # 0.3 inch inside the trim edge, so a print shop's cut cannot clip it
-    cr.new_path(); cr.rectangle(ins, ins, W - 2 * ins, S.H - 2 * ins); cr.set_source_rgb(*INK); cr.set_line_width(3); cr.stroke()
+    # no outer frame: the poster has no bleed, and a frame at the edge would be trimmed unevenly
 
 
 
