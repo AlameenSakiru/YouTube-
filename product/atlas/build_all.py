@@ -42,7 +42,7 @@ def start_here(path):
     y = h2(S, 'Good to know', y)
     y = bullets(S, ['The number of each wreck is the same on every map, on the cards and in the guidebook.',
                     'This atlas is not for navigation or dive planning. Wrecks are protected by law: look, do not take.',
-                    'This copy is for you and your household. Please do not share the files or sell prints.',
+                    'This copy is for you and your household, or for one teacher\'s classroom. Please do not share the files or sell prints.',
                     'Found a mistake? Tell us in the comments on the Great Lakes Files channel and we will correct the next edition.'], y, 14.2)
     S.font(SANS, 11.5); S.text('© 2026 GREAT LAKES FILES  ·  2026 EDITION', M, H - 60, MUTED, 1, tracking=2.2)
     cr.show_page(); surf.finish()

@@ -78,6 +78,10 @@ def page(cr, W, H, rows, lake, title, bounds, where, lab):
         nw = S.width(r['name']); S.font(SANS, 10.2)
         S.text('  ·  '.join(t for t in (year(r), short(r)) if t), x + 26 + nw + 7, y, MUTED)
         S.font(SANS, 10.2); S.text(r['vessel_type'].split('(')[0].strip().capitalize() + '.  ' + ways(r), x + 26, y + 13.5, MUTED)
+        lim = (cw if where == 'below' else lw_) - 30
+        if S.width(r['vessel_type'].split('(')[0].strip().capitalize() + '.  ' + ways(r)) > lim: print('   lake list %s: line too long' % r['id'])
+        S.font(SANS, 12.2, bold=True); w1 = S.width(r['name']); S.font(SANS, 10.2)
+        if w1 + 7 + S.width('  ·  '.join(t for t in (year(r), short(r)) if t)) > lim: print('   lake list %s: name line too long' % r['id'])
         for j, line in enumerate(hooks.get(it['n'], [])):
             S.font(SANS, fs); S.text(line, x + 26, y + 13.5 + (j + 1) * fs * 1.24 + 1.5, INK, 0.9)
     # key and footer

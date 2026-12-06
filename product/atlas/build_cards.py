@@ -21,6 +21,7 @@ def card(S, x, y, r, lake, mine):
     S.font(SANS, 9.4, bold=True); S.text(lake[1].upper(), x + 16, y + 22, PAPER, 1, tracking=2)
     S.text('No. %d' % n, x + CW - 16, y + 22, PAPER, 1, 'right')
     S.font(SERIF, 23, bold=True); yy = y + 64
+    if len(wrap(S, r['name'], CW - 32)) > 2: print('   card %s: name cut' % r['id'])
     for line in wrap(S, r['name'], CW - 32)[:2]:
         S.text(line, x + 16, yy, INK); yy += 25
     S.font(SERIF, 11.5, italic=True); S.text(r['vessel_type'].split('(')[0].strip().capitalize(), x + 16, yy - 6, INK, 0.85); yy += 6
@@ -37,11 +38,14 @@ def card(S, x, y, r, lake, mine):
     facts = [(k, v) for k, v in facts if v]; fw = (CW - 32) / 2
     for i, (k, v) in enumerate(facts):
         fx = x + 16 + (i % 2) * fw; fy = yy + (i // 2) * 27
+        S.font(SANS, 10.4, bold=True)
+        if S.width(v) > fw - 6: print('   card %s: %s value too wide: %r' % (r['id'], k, v))
         S.font(SANS, 6.8); S.text(k, fx, fy, COAST, 1, tracking=1.3); S.font(SANS, 10.4, bold=True); S.text(v, fx, fy + 12.5, INK)
     yy += math.ceil(len(facts) / 2) * 27 + 8
     for fs in (9.6, 9.0, 8.4, 7.8):
         S.font(SANS, fs); lines = wrap(S, r['hook'], CW - 32)
         if yy + len(lines) * fs * 1.3 < y + CH - 22: break
+    if yy + len(lines) * fs * 1.3 >= y + CH - 22: print('   card %s: story does not fit' % r['id'])
     for line in lines:
         S.text(line, x + 16, yy, INK, 0.92); yy += fs * 1.3
     S.font(SANS, 6.6); S.text('THE GREAT LAKES SHIPWRECK ATLAS', x + CW / 2, y + CH - 10, MUTED, 1, 'center', tracking=1.2)

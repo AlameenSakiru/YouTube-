@@ -191,9 +191,10 @@ def bullets(S, items, y, size=14.6, width=None):
 def key(S, x, y, size=13.5, gap=27):
     for cat, kind, t in (('see', 'exact', 'Can be seen without diving: from shore, by kayak, snorkel or tour boat'),
                          ('dive', 'exact', 'For divers only'),
-                         ('none', 'area', 'A ring: general area only. The site is a grave, protected, withheld or not open'),
-                         ('lost', 'lost', 'A dashed ring: never found. It marks where she was last seen')):
+                         ('none', 'area', 'A ring: general area only. There is no public position, or the site is a grave or withheld'),
+                         ('lost', 'lost', 'A dashed ring: never found. It marks roughly where she was last seen')):
         marker(S, x + 11, y - 5, 10.5, cat, kind, ''); S.font(SANS, size); S.text(t, x + 32, y, INK, 0.92); y += gap
+    S.font(SANS, size * 0.92); S.text('The color of a dot or ring shows how the wreck can be seen.', x, y + 2, MUTED); y += gap
     return y
 
 
@@ -229,12 +230,12 @@ def use(S, rows, n, num):
                     'What the sources do not agree on, when they disagree.',
                     'The sources, so you can read more and check us.'], y) + 12
     y = h2(S, 'How the facts were checked', y)
-    y = bullets(S, ['Every figure in this book was confirmed on a page we read in full: a national marine sanctuary, a national park, a state or '
+    y = bullets(S, ['Every figure in this book was checked against the sources listed on its page: a national marine sanctuary, a national park, a state or '
                     'provincial preserve, a museum, a research group, a news report or Wikipedia. Wherever we could, we used two.',
                     'When two sources disagree, the page says so. When no source gives a figure, the page says "not recorded in the sources read" '
                     'instead of guessing.',
-                    'Positions on the maps are the ones published by the body that looks after the wreck, or by Wikipedia. A ring instead of a dot '
-                    'means we show only the general area, because the site is a grave, is protected, or has not been made public.',
+                    'Positions on the maps are the ones published by the body that looks after the wreck, a research group, or Wikipedia. A ring instead of a dot '
+                    'means we show only the general area: no position has been made public, or the site is a grave or its position is withheld.',
                     'Dive levels are judged from the depth of water (deeper than about 130 feet is called technical). They are not official ratings.',
                     'Information is as of December 2026. Wrecks are still being found, and access rules change.'], y)
 
@@ -355,8 +356,8 @@ def credits(S, rows, n, num):
              'sources, and anything that could not be confirmed was left out. If you find a mistake, tell us in the comments on the channel and '
              'we will correct the next edition.', M, y, W - 2 * M, 15.4) + 16
     y = h2(S, 'Your copy', y)
-    y = para(S, 'This copy is for you and your household. Print it as often as you like for your own walls, classroom or trips. Please do not share '
-             'the files or sell prints.', M, y, W - 2 * M, 15.4) + 22
+    y = para(S, 'This copy is for you and your household, or for one teacher\'s classroom. Print it as often as you like for those uses. Please do not '
+             'share the files or sell prints.', M, y, W - 2 * M, 15.4) + 22
     S.font(SANS, 11.5); S.text('© 2026 GREAT LAKES FILES  ·  2026 EDITION, DECEMBER 2026', M, y, MUTED, 1, tracking=2.2)
 
 

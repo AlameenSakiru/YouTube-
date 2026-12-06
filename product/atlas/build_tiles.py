@@ -14,11 +14,12 @@ def build(out, Wi, Hi, cols, rows_, pw=11.0, ph=8.5):
     tw, th = Wi * 72 / cols, Hi * 72 / rows_; ox, oy = (pw * 72 - tw) / 2, (ph * 72 - th) / 2
     assert ox >= 18 and oy >= 18, 'tiles do not fit on the page with a quarter-inch margin'
     surf = cairo.PDFSurface(out, pw * 72, ph * 72); cr = cairo.Context(surf)
+    surf.set_metadata(cairo.PDFMetadata.TITLE, 'The Great Lakes Shipwreck Atlas: wall map to tape together'); surf.set_metadata(cairo.PDFMetadata.AUTHOR, 'Great Lakes Files')
     for j in range(rows_):
         for i in range(cols):
             cr.save(); cr.rectangle(ox, oy, tw, th); cr.clip(); cr.translate(ox - i * tw, oy - j * th); cr.scale(U, U)
             cr.set_line_join(cairo.LINE_JOIN_ROUND); cr.set_line_cap(cairo.LINE_CAP_ROUND)
-            S = Sheet(cr, W, Hh, (0, 0, W, Hh - foot), (40.95, 49.35, -93.1, -75.5)); S.foot = foot
+            S = Sheet(cr, W, Hh, (0, 0, W, Hh - foot), (40.95, 49.35, -93.1, -75.5)); S.foot = foot; S.Wi = Wi
             base(S); overlay(S, rows); cr.restore()
             cr.set_source_rgba(0, 0, 0, 0.5); cr.set_line_width(0.4)            # trim marks at the corners
             for (x, y) in ((ox, oy), (ox + tw, oy), (ox, oy + th), (ox + tw, oy + th)):

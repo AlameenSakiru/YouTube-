@@ -20,7 +20,7 @@ Fifty shipwrecks of the five Great Lakes on one wall map, with a 62-page guidebo
 ```
 Fifty shipwrecks. Five lakes. One atlas.
 
-The Great Lakes hold thousands of wrecks. This atlas picks fifty of the most remarkable, from the Edmund Fitzgerald to a schooner whose hull still shows on a beach, and puts them on one map, with the facts checked against the people who look after them.
+The Great Lakes hold thousands of wrecks. This atlas picks fifty of the most remarkable, from the Edmund Fitzgerald to a wooden freighter whose hull lies on a Lake Huron beach, and puts them on one map, with the facts checked against the people who look after them.
 
 WHAT YOU GET (a digital download, nothing is shipped)
 
@@ -39,7 +39,7 @@ Playing-card size, nine to a page, to print on card stock and cut out. Good for 
 WHY IT IS DIFFERENT
 
 - It tells you how to see them. Eight of these wrecks can be seen without diving, and many more have pieces on display in museums.
-- The facts were checked. Every figure was confirmed against a national marine sanctuary, a national park, a state or provincial preserve, a museum or another named source, and each page says where sources disagree.
+- The facts were checked. Every figure was checked against named sources (national marine sanctuaries, national parks, state and provincial preserves, museums, research groups and Wikipedia), and each page lists them and says where they disagree.
 - It respects the sites. Wrecks that are graves or whose positions are withheld are shown as a general area only.
 
 GOOD TO KNOW
@@ -47,7 +47,7 @@ GOOD TO KNOW
 - This is a digital product: PDF files in one zip (about 26 MB). You print them yourself or send them to a print shop.
 - It is not a chart and not a dive guide. Do not use it for navigation or dive planning.
 - It was researched and designed with the help of AI tools, then checked against the sources listed on each page.
-- For your own use: print it as often as you like for your home, classroom or trips. Please do not share the files or sell prints.
+- For your own use: print it as often as you like for your home, or for one teacher's classroom. Please do not share the files or sell prints.
 - Information is as of December 2026.
 
 From Great Lakes Files, the YouTube channel that tells the stories of the lakes from the records.

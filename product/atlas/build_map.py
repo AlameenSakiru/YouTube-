@@ -132,7 +132,9 @@ def marker(S, x, y, r, cat, kind, num, star=False):
     S.text(str(num), x, y + r * 0.39, tc, 1, 'center')
 
 
+TITLE = 'The Great Lakes Shipwreck Atlas'
 _CACHE = {}
+UNLABELED = []      # names that found no room on the last map drawn (checked by check_maps.py)
 
 
 def data():
@@ -148,6 +150,7 @@ def surface(out, Wi, Hi, W, px=None):
     """A PDF page of Wi x Hi inches, or a PNG preview px wide, with W design units across."""
     if out.endswith('.pdf'):
         U = Wi * 72 / W; surf = out if isinstance(out, cairo.Surface) else cairo.PDFSurface(out, Wi * 72, Hi * 72)
+        surf.set_metadata(cairo.PDFMetadata.TITLE, TITLE); surf.set_metadata(cairo.PDFMetadata.AUTHOR, 'Great Lakes Files')
     else:
         px = px or 3600; U = px / W; surf = cairo.ImageSurface(cairo.FORMAT_RGB24, px, int(round(px * Hi / Wi)))
     cr = cairo.Context(surf); cr.scale(U, U)
@@ -268,16 +271,27 @@ def place(S, items, boxes, R=17.0, name_size=16.5, sub_size=13.5, nfixed=3):
     for it in (sorted(items, key=lambda it: it['n']) if name_size else []):
         name = it['r']['name']; S.font(SANS, name_size, bold=True); w = S.width(name)
         S.font(SANS, sub_size); sub = year(it['r']); w2 = S.width(sub)
-        bx, by = it['bx'], it['by']; g = R + 6 * q; lh = name_size
-        for (tx, ty, al) in ((bx + g, by - 2 * q, 'left'), (bx - g, by - 2 * q, 'right'), (bx, by - g - lh * 1.2, 'center'), (bx, by + g + lh, 'center'),
-                             (bx + g * 0.8, by - g * 0.9, 'left'), (bx + g * 0.8, by + g * 0.9 + lh * 0.7, 'left'),
-                             (bx - g * 0.8, by - g * 0.9, 'right'), (bx - g * 0.8, by + g * 0.9 + lh * 0.7, 'right')):
+        bx, by = it['bx'], it['by']; lh = name_size
+        cands = []
+        for f in (1.0, 1.6, 2.4, 3.4):            # farther out only when nothing nearer fits
+            g = (R + 6 * q) * f
+            cands += [(bx + g, by - 2 * q, 'left', f), (bx - g, by - 2 * q, 'right', f), (bx, by - g - lh * 1.2, 'center', f), (bx, by + g + lh, 'center', f),
+                      (bx + g * 0.8, by - g * 0.9, 'left', f), (bx + g * 0.8, by + g * 0.9 + lh * 0.7, 'left', f),
+                      (bx - g * 0.8, by - g * 0.9, 'right', f), (bx - g * 0.8, by + g * 0.9 + lh * 0.7, 'right', f)]
+        for (tx, ty, al, f) in cands:
             ww = max(w, w2); xl = tx - {'left': 0, 'center': ww / 2, 'right': ww}[al]
             b = (xl - 3 * q, ty - lh, xl + ww + 3 * q, ty + lh * 1.2)
             if hit(b, boxes) or b[0] < x0 + 4 or b[2] > x1 - 4 or b[3] > y1 - 3 or b[1] < y0 + 3: continue
             if any(b[0] < p[0] < b[2] and b[1] < p[1] < b[3] for p in pts): continue
-            boxes.append(b); S.font(SANS, name_size, bold=True); halo(S, name, tx, ty, INK, al, 5.5 * q)
+            boxes.append(b)
+            if f > 1:                               # a label moved away from its badge gets a thin line back to it
+                ax = min(max(bx, b[0] + 2 * q), b[2] - 2 * q); ay = min(max(by, b[1] + 2 * q), b[3] - 2 * q)
+                d = math.hypot(ax - bx, ay - by) or 1; sx, sy = bx + (ax - bx) / d * (R + 1.5 * q), by + (ay - by) / d * (R + 1.5 * q)
+                cr.new_path(); cr.move_to(sx, sy); cr.line_to(ax, ay); cr.set_source_rgba(*INK, 0.6); cr.set_line_width(1.2 * q); cr.stroke()
+            S.font(SANS, name_size, bold=True); halo(S, name, tx, ty, INK, al, 5.5 * q)
             S.font(SANS, sub_size); halo(S, sub, tx, ty + lh * 0.97, MUTED, al, 5.5 * q); break
+        else:
+            UNLABELED.append(name)
     for it in items:
         marker(S, it['bx'], it['by'], R, it['cat'], it['kind'], it['n'], it['r']['id'] in VIDEOS)
 
@@ -286,7 +300,7 @@ def build(out, Wi, Hi, px=None):
     rows = list(csv.DictReader(open(os.path.join(HERE, 'wrecks.csv'), encoding='utf-8')))
     W = 3600.0; H = W * Hi / Wi; foot = 62.0
     surf, cr = surface(out, Wi, Hi, W, px)
-    S = Sheet(cr, W, H, (0, 0, W, H - foot), (40.95, 49.35, -93.1, -75.5)); S.foot = foot
+    S = Sheet(cr, W, H, (0, 0, W, H - foot), (40.95, 49.35, -93.1, -75.5)); S.foot = foot; S.Wi = Wi
     base(S)
     return S, surf, rows
 
@@ -326,7 +340,7 @@ def overlay(S, rows, title=True):
     # ---- panels (fixed obstacles)
     ix, iw = 46, 900; ih = 1188; iy = mh - ih - 40
     tw, th = 1040, 372; tx, ty = W - tw - 46, 46
-    lw, lh = 860, 262; lx, ly = W - lw - 46, mh - lh - 40
+    lw, lh = 860, 286; lx, ly = W - lw - 46, mh - lh - 40
     boxes = [(ix, iy, ix + iw, iy + ih), (tx, ty, tx + tw, ty + th), (lx, ly, lx + lw, ly + lh)]
     boxes += city_boxes(S)
     items = wreck_items(S, rows)
@@ -366,12 +380,13 @@ def overlay(S, rows, title=True):
     S.font(SERIF, 24, bold=True); S.text('How to read the map', x, y, INK); y += 40
     leg = [('see', 'exact', 'Can be seen without diving (shore, kayak, snorkel or tour boat)'),
            ('dive', 'exact', 'For divers only'),
-           ('none', 'area', 'Ring: general area only. The site is a grave, protected or withheld'),
+           ('none', 'area', 'Ring: general area only (no public position, a grave, or withheld)'),
            ('lost', 'lost', 'Never found: the ring marks where she was last seen')]
     for cat, kind, t in leg:
         marker(S, x + 13, y - 6, 12.5, cat, kind, ''); S.font(SANS, 15.5); S.text(t, x + 36, y, INK, 0.92); y += 31
     cr.new_path(); cr.arc(x + 13, y - 6, 15, 0, 2 * math.pi); cr.set_source_rgb(*GOLD); cr.set_line_width(3); cr.stroke()
     S.font(SANS, 15.5); S.text('Gold ring: the story is told in a Great Lakes Files video', x + 36, y, INK, 0.92); y += 34
+    S.font(SANS, 13); S.text('The color of a dot or ring shows how the wreck can be seen.', x, y - 4, MUTED)
     mi = 100 / 69.0 * S.s; bx0 = lx + lw - 36 - mi; by0 = ly + 54
     cr.set_source_rgb(*INK); cr.set_line_width(2)
     cr.move_to(bx0, by0); cr.line_to(bx0 + mi, by0); cr.stroke()
@@ -382,11 +397,12 @@ def overlay(S, rows, title=True):
     cr.rectangle(0, mh, W, S.foot); cr.set_source_rgb(*PAPER); cr.fill()
     cr.move_to(0, mh); cr.line_to(W, mh); cr.set_source_rgb(*INK); cr.set_line_width(2.4); cr.stroke()
     S.font(SANS, 14.5)
-    S.text('Not for navigation or dive planning. Positions are those published by NOAA, the National Park Service, state and provincial preserves, or Wikipedia; '
-           'rings are general areas only. Wrecks are protected by law: look, do not take. Check local rules before visiting.', 46, mh + 27, INK, 0.85)
+    S.text('Not for navigation or dive planning. Positions are those published by NOAA, the National Park Service, state and provincial preserves, research groups '
+           'or Wikipedia; rings are general areas only. Wrecks are protected by law: look, do not take. Check local rules before visiting.', 46, mh + 27, INK, 0.85)
     S.text('Every wreck has its own page, with sources, in the Atlas guidebook.  Shorelines: GSHHG.  © 2026 Great Lakes Files', 46, mh + 49, MUTED, 1)
     # frame
-    cr.rectangle(1.5, 1.5, W - 3, S.H - 3); cr.set_source_rgb(*INK); cr.set_line_width(3); cr.stroke()
+    ins = 0.3 * S.W / S.Wi                     # 0.3 inch inside the trim edge, so a print shop's cut cannot clip it
+    cr.new_path(); cr.rectangle(ins, ins, W - 2 * ins, S.H - 2 * ins); cr.set_source_rgb(*INK); cr.set_line_width(3); cr.stroke()
 
 
 
