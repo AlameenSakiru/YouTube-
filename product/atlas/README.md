@@ -4,9 +4,16 @@ A digital download to sell at $24: a wall map of about 50 wrecks, five single-la
 
 ## Status (6 December 2026)
 
-- `wrecks-draft.csv`: the first list of 50 wrecks (Superior 12, Huron 12, Michigan 11, Erie 8, Ontario 7; four of them never found). **Draft, not yet checked.** Most second sources were read only as search summaries because the preserve, sanctuary and museum sites were blocked in this environment. Every row has to be checked against its second source before anything is drawn or written from it.
-- **First check (6 December):** the official sanctuary, preserve, park and museum sites were opened up and 30 source pages were read. Findings: shotlinediving.com (used for 7 wrecks) is a machine-compiled database and does not count as a source; hmdb.org and michiganpreserves.org refuse automated reading; a few numbers were wrong (for example the David W. Mills lies in 11 to 17 feet according to NOAA, not 12 to 25). A second pass is checking every row against a page read in full and replacing wrecks that cannot be backed by one.
-- `research-notes.md`: how the list was chosen, every fact with only one source, every conflict between sources, and the wrecks that were dropped.
+- `wrecks.csv`: **the checked list of 50** (Superior 12, Huron 12, Michigan 11, Erie 8, Ontario 7; four never found). Every figure in it was confirmed on a page read in full, replaced by what that page says, or left blank. 42 rows have two sources read in full and 31 have an official page (sanctuary, park, preserve or museum). The column `single_source_fields` names what still rests on one source.
+- `research-notes-v2.md`: the change log from the draft (31 corrections, 5 replacements), remaining conflicts, and the weak rows.
+- `wrecks-draft.csv` and `research-notes.md`: the first draft, kept for the record. Do not build from it.
+
+### Still weak (fix or flag before selling)
+
+- **Lake Erie:** 5 of 8 rows rest on Wikipedia alone (Atlantic, G. P. Griffith, Anthony Wayne, James B. Colgate, Success). The Ohio shipwrecks site now serves an unrelated site and could not be used.
+- Bannockburn, Gunilda and Asia: Wikipedia only.
+- Charles S. Price depth (94 ft on Wikipedia against 47 to 64 ft from a preserve page that could not be read).
+- Sources that could not be used: shotlinediving.com (machine-compiled), hmdb.org and michiganpreserves.org (refuse automated reading), maritimehistoryofthegreatlakes.ca (refused), ohioshipwrecks.org.
 
 ## Rules for this product
 
