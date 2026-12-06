@@ -1,0 +1,218 @@
+{
+ "video": 10,
+ "title": "The Two Ships That Sank Together in Lake Huron and Were Found Still Standing",
+ "folder": "video-10/voice",
+ "voice": "Use the same voice and exactly the same settings as video 9, so the newest videos sound like one narrator.",
+ "pronNote": "These are the words an AI voice is most likely to say wrong. If a word comes out wrong, type it the way the last column shows and generate that section again. The two marked as a best guess are surnames I could not hear said aloud.",
+ "pron": [
+  [
+   "Ironton",
+   "EYE-urn-tun",
+   "Eye-urn-tun"
+  ],
+  [
+   "Kershaw",
+   "KUR-shaw",
+   "Kur-shaw"
+  ],
+  [
+   "Presque Isle",
+   "presk EEL",
+   "Presk Eel"
+  ],
+  [
+   "Ogdensburg",
+   "OG-denz-burg",
+   "Ogdens-burg"
+  ],
+  [
+   "Marquette",
+   "mar-KET",
+   "Mar-ket"
+  ],
+  [
+   "Alpena",
+   "al-PEE-nuh",
+   "Al-pee-nuh"
+  ],
+  [
+   "Duluth",
+   "duh-LOOTH",
+   "Duh-looth"
+  ],
+  [
+   "Soo Locks",
+   "SOO locks",
+   "Soo Locks"
+  ],
+  [
+   "Choctaw",
+   "CHOK-taw",
+   "Chock-taw"
+  ],
+  [
+   "Hebard",
+   "HEE-bard (best guess)",
+   "Hee-bard"
+  ],
+  [
+   "Wooley",
+   "WOO-lee",
+   "Woo-lee"
+  ],
+  [
+   "Labadie",
+   "LAB-uh-dee (best guess)",
+   "Lab-uh-dee"
+  ],
+  [
+   "Ballard",
+   "BAL-erd",
+   "Bal-erd"
+  ],
+  [
+   "yawl",
+   "YAWL, rhymes with call",
+   "yawl"
+  ]
+ ],
+ "done": [
+  "Every number, year and date is written out in words, so the AI reads them the way a person would.",
+  "Three dots are not used in this script; the pauses are in the directions for each section.",
+  "The subscribe, like and comment asks and the two Atlas lines are part of the script on purpose, and each is new for this video. There is no ask in the first three minutes.",
+  "Save each section as its own file, named 01.mp3 to 11.mp3, in the order of this script. One long recording also works: say so and it will be cut into sections."
+ ],
+ "sections": [
+  {
+   "title": "Still standing",
+   "dir": "Hushed and slow, like the camera light is moving in front of you. Leave a beat after \"She sank in eighteen ninety-four.\" Lift a little on \"And she didn't go down alone.\" The last line is a quiet promise, not a cliffhanger shout.",
+   "paras": [
+    "Hundreds of feet under Lake Huron, a robot's lights reach a ship that should not look like this.",
+    "She is sitting upright on the bottom. Her three masts are still standing. Her rigging still hangs from the spars, and an anchor still hangs at her bow.",
+    "She sank in eighteen ninety-four.",
+    "The scientists who filmed her say she looks almost ready to load cargo. Her name is Ironton, and for a hundred and twenty-five years, nobody knew where she was.",
+    "And she didn't go down alone. Somewhere in the same stretch of water lies a second ship, sunk in the same collision, on the same night. She was found standing too.",
+    "How do two ships sink together and stay upright for more than a century? Why did it take so long to find them? And at the Ironton's stern, the robot found one more thing. It explains why five of her seven men never came home.",
+    "We'll get there."
+   ]
+  },
+  {
+   "title": "Shipwreck Alley",
+   "dir": "Calm and clear, a short scene-setter. Don't rush the place names. \"Shipwreck Alley\" with a little weight. End on the turn into the next section.",
+   "paras": [
+    "This is Thunder Bay, off the town of Alpena, on the Michigan side of Lake Huron. Sailors had a name for this stretch of water. They called it Shipwreck Alley.",
+    "Nearly a hundred wrecks are known here. The scientists who look after these waters think there may be around a hundred more that have never been found. Today it's a national marine sanctuary, and everything on the bottom is protected.",
+    "The water here is cold and fresh, and that is what keeps these ships in such remarkable shape.",
+    "For more than a century, the Ironton was one of the lost ones. To understand how she got there, you have to know what kind of ship she was. Because the Ironton was a sailing ship that was built to be towed."
+   ]
+  },
+  {
+   "title": "At the end of the line",
+   "dir": "Storytelling pace, a little warmth for the Moonlight. \"Three ships. Two ropes.\" is short and clipped. Slow down on the order of the ships, so the listener can picture the line.",
+   "paras": [
+    "She was built in eighteen seventy-three, a three-masted wooden ship about a hundred and ninety feet long. But she was a schooner barge. She was meant to be towed.",
+    "In those days a steamer would pull one or more of these barges behind it, like a locomotive pulling cars. The barges kept their masts and sails to save the steamer fuel, and in case they ever had to sail on their own. The Ironton carried iron ore, grain and coal across the lakes for more than twenty years.",
+    "In September of eighteen ninety-four, the steamer Charles J. Kershaw left Lake Erie with two barges in tow, both of them empty, bound for Marquette on Lake Superior. One was the Ironton.",
+    "The other was the Moonlight. Twenty years earlier, the Moonlight had been one of the most admired sailing ships on the Great Lakes, famous for her speed. Many people called her the queen of the lake schooners. Now she was a barge on a towline too.",
+    "Three ships. Two ropes. The Kershaw in front. The Moonlight behind her. And the Ironton at the very end of the line."
+   ]
+  },
+  {
+   "title": "The Ohio",
+   "dir": "Steady and matter-of-fact. Let the route breathe, it's a long way. The weather line is the turn: slower on \"the lake was rough.\" End with a sense of the ships closing in.",
+   "paras": [
+    "Coming the other way was a ship called the Ohio.",
+    "She was a wooden steamer, about two hundred feet long, and an early version of what would become the classic Great Lakes freighter. She had left Duluth, Minnesota, loaded with grain for Ogdensburg, New York. That meant crossing all of Lake Superior, passing through the Soo Locks, and then running the whole length of Lake Huron.",
+    "She had a crew of sixteen.",
+    "On the night of the twenty-fifth of September, the sky over Lake Huron was clear. But a strong wind was blowing from the south, and the lake was rough.",
+    "Shortly after midnight, the Kershaw and her two barges were heading north, past Presque Isle. The Ohio was heading south, toward them."
+   ]
+  },
+  {
+   "title": "Twelve thirty",
+   "dir": "This is the tense one. Short sentences, short pauses. A real beat after \"They cut the Ironton loose.\" Read the line about the accounts plainly, it's a footnote. Slow right down for the last sentence.",
+   "paras": [
+    "At twelve thirty in the morning, the Kershaw's engine failed.",
+    "Without power, the steamer was dead in the water. And the strong south wind began pushing her two barges straight toward her. The ships could collide, or tangle in each other's lines.",
+    "The crew of the Moonlight made a decision. They cut the Ironton loose.",
+    "Some accounts say the line simply snapped. But the account NOAA later pieced together from the survivors says it was cut, to avoid a collision.",
+    "Either way, the Ironton was suddenly on her own, in the dark, in a rough sea. Her captain and crew fought to get her under control. They fired up her small steam engine to help them raise the sails.",
+    "But with the wind behind her, she was running off course. And out of the darkness ahead came another ship."
+   ]
+  },
+  {
+   "title": "The collision",
+   "dir": "Read the survivor's words as a plain, quiet quote, not acted. The line about the Moonlight picking them up has a small irony; let it land. The subscribe line is friendly and quick, then straight back into the story with \"But.\"",
+   "paras": [
+    "It was the Ohio. By the time the Ironton's crew saw her, it was too late.",
+    "One of the Ironton's sailors, William Wooley, told a newspaper the next day what happened. \"We sighted a steamer on our starboard bow. She came up across our bow and we struck her on the quarter about aft of the boiler house.\"",
+    "According to NOAA, the Ironton's bow tore a hole about twelve feet across in the Ohio's wooden side. Heavy with grain, the Ohio went down fast.",
+    "Her crew got away in their lifeboats. And the ship that picked them up was the Moonlight, the same ship that had cut the Ironton loose. The Ohio's first mate ended up in the water, holding on to a floating ladder for nearly two hours, until the Kershaw found him.",
+    "Everyone on the Ohio survived.",
+    "If you like true stories like this, told from the records, subscribing is free, and for a small channel it really helps.",
+    "But the Ironton had drifted away into the dark."
+   ]
+  },
+  {
+   "title": "Out of sight",
+   "dir": "Gentle and respectful. No drama in the voice for the losses, just say them. Leave space after \"The other five were lost.\" The last paragraph is a slow handover to the search.",
+   "paras": [
+    "She was badly damaged too. When the crew lowered a light over her bow, they saw a hole in it and her stem splintered.",
+    "According to NOAA's account, she drifted for more than an hour, far out of sight of every other ship. When her captain realized she couldn't be saved, her seven men went for their lifeboat.",
+    "Then the Ironton sank.",
+    "Two men came up. One held on to a sailor's bag, the other to a box. Within hours, a passing steamer, the Charles Hebard, spotted them and pulled them out of the water.",
+    "The other five were lost, her captain among them.",
+    "The two survivors told their story to the newspapers. But for more than a century, nobody could see what they had seen. Nobody knew where the Ironton was."
+   ]
+  },
+  {
+   "title": "A hundred square miles",
+   "dir": "A lift in energy: this is the discovery half. Curious and bright, but don't oversell. Read the historian's quote warmly. The product line is plain and short, then a clear turn on \"But.\"",
+   "paras": [
+    "For a hundred and twenty-three years, both wrecks lay somewhere off Presque Isle. Ships passed over them. Nobody knew exactly where.",
+    "Then, in the summer of twenty seventeen, the sanctuary's researchers teamed up with NOAA's ocean exploration office to test new tools: drones in the air, and robot submarines that map the bottom on their own. The plan was to survey a hundred square miles of lakebed that had never been mapped.",
+    "They found two lost ships. One was a steamer called the Choctaw, sunk after a collision in fog in nineteen fifteen. The other, in about three hundred feet of water, was the Ohio.",
+    "On the robot's sonar picture, two of her masts were still standing, fore and aft. A maritime historian, Charles Labadie, said of the two wrecks, \"Virtually all of their rigging and deck hardware is intact.\"",
+    "The Ironton is number fifteen in our Great Lakes Shipwreck Atlas, along with five more wrecks from Shipwreck Alley. It's a wall map and a guidebook you can print at home, and the link is in the description.",
+    "But in all those hundred square miles, there was no sign of the Ironton."
+   ]
+  },
+  {
+   "title": "The search box",
+   "dir": "Methodical, like you're following the clues with them. Speed up slightly through the mapping, then slow down hard for \"Nothing.\" Leave a beat before \"There was no mistake.\"",
+   "paras": [
+    "Two years later, in twenty nineteen, the sanctuary came back with Ocean Exploration Trust, the exploration group founded by Robert Ballard, the explorer best known for finding the Titanic.",
+    "They brought a twelve-foot boat that drives itself, called BEN, with a high-resolution sonar underneath it, working alongside NOAA's research boat, the Storm.",
+    "This time they had a clue. They knew exactly where the Ohio was. And they studied the wind and weather from the night of the collision, to work out where a drifting Ironton could have gone. From that, they drew a box on the map, and started mowing it with sonar, line by line.",
+    "Day after day. As the project came to its final days, they had mapped a large part of the box. Nothing.",
+    "So they made the box bigger.",
+    "And the sonar came back with the shape of a shipwreck. One that matched the Ironton's description.",
+    "The next month, a team from Northwestern Michigan College sent a robot camera down from the Storm. In NOAA's words, there was no mistake. The Ironton had been found."
+   ]
+  },
+  {
+   "title": "The stern",
+   "dir": "The emotional center. Slow, quiet, close. Read the footage credit plainly. A long pause after \"Still tied to the ship.\" Read Parry's words simply. The like line is gentle, never pushy.",
+   "paras": [
+    "The real footage of the Ironton belongs to NOAA and its partners, and it's linked in the description. The pictures you're seeing in this video are illustrations.",
+    "In June of twenty twenty-one, the team returned with a high-definition robot camera from the University of North Carolina Wilmington, working from a Coast Guard ship.",
+    "The camera moved along her hull. Three masts, standing. Rigging still attached to the spars. An anchor at the bow. And then, at her stern, it found her lifeboat.",
+    "Still there. Still tied to the ship.",
+    "The other survivor, William Parry, had described this in eighteen ninety-four. In the confusion, nobody had untied the line that held the lifeboat to the Ironton. \"Then the Ironton sank,\" he said, \"taking the yawl with her.\"",
+    "A hundred and twenty-five years later, the camera showed exactly what he had described. NOAA put it simply: a lifeboat that could have saved five men.",
+    "If this story stayed with you, a like helps it reach more people."
+   ]
+  },
+  {
+   "title": "Still out there",
+   "dir": "Reflective, and lighter by the end. The Moonlight paragraph is a small twist; let it land. The question is warm and real. The last line is a friendly handoff.",
+   "paras": [
+    "The discovery was announced in March of twenty twenty-three. Both ships lie inside the sanctuary today, far too deep for ordinary divers, and the Ironton's exact position has not been made public.",
+    "And the Moonlight? A year after that night, she was driven ashore in a gale at Marquette, still being towed by the same Kershaw. She worked on for years. In nineteen oh three she sank in Lake Superior, and this time every one of her crew got off safely. Her name can still be read on one of her anchors.",
+    "As for Shipwreck Alley, the sanctuary still thinks around a hundred ships are waiting down there. As its superintendent put it after the Ohio was found, there are still shipwrecks to find.",
+    "Which lost Great Lakes ship would you most like to see found next? Tell us in the comments. The Ironton and her neighbors are in the Shipwreck Atlas, linked below.",
+    "Seventy-one years after that night, another collision on Lake Huron sank a freighter called the Cedarville, in fog, near the Mackinac Bridge. That story is right here."
+   ]
+  }
+ ]
+}
