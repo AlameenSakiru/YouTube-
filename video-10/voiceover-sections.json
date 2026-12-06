@@ -80,7 +80,7 @@
   "Every number, year and date is written out in words, so the AI reads them the way a person would.",
   "Three dots are not used in this script; the pauses are in the directions for each section.",
   "The subscribe, like and comment asks and the two Atlas lines are part of the script on purpose, and each is new for this video. There is no ask in the first three minutes.",
-  "Save each section as its own file, named 01.mp3 to 11.mp3, in the order of this script. One long recording also works: say so and it will be cut into sections."
+  "Save each section as its own file, named 01.mp3 to 10.mp3, in the order of this script. One long recording also works: say so and it will be cut into sections."
  ],
  "sections": [
   {
@@ -91,39 +91,30 @@
     "She is sitting upright on the bottom. Her three masts are still standing. Her rigging still hangs from the spars, and an anchor still hangs at her bow.",
     "She sank in eighteen ninety-four.",
     "The scientists who filmed her say she looks almost ready to load cargo. Her name is Ironton, and for a hundred and twenty-five years, nobody knew where she was.",
-    "And she didn't go down alone. Somewhere in the same stretch of water lies a second ship, sunk in the same collision, on the same night. She was found standing too.",
+    "And she didn't go down alone. A second ship, sunk in the same collision on the same night, was found standing too.",
     "How do two ships sink together and stay upright for more than a century? Why did it take so long to find them? And at the Ironton's stern, the robot found one more thing. It explains why five of her seven men never came home.",
     "We'll get there."
    ]
   },
   {
    "title": "Shipwreck Alley",
-   "dir": "Calm and clear, a short scene-setter. Don't rush the place names. \"Shipwreck Alley\" with a little weight. End on the turn into the next section.",
+   "dir": "Calm and clear, then a little lift on \"begins with a rope.\" Warmth for the Moonlight. \"Three ships. Two ropes.\" is short and clipped; slow down on the order of the ships so the listener can picture the line.",
    "paras": [
-    "This is Thunder Bay, off the town of Alpena, on the Michigan side of Lake Huron. Sailors had a name for this stretch of water. They called it Shipwreck Alley.",
-    "Nearly a hundred wrecks are known here. The scientists who look after these waters think there may be around a hundred more that have never been found. Today it's a national marine sanctuary, and everything on the bottom is protected.",
-    "The water here is cold and fresh, and that is what keeps these ships in such remarkable shape.",
-    "For more than a century, the Ironton was one of the lost ones. To understand how she got there, you have to know what kind of ship she was. Because the Ironton was a sailing ship that was built to be towed."
-   ]
-  },
-  {
-   "title": "At the end of the line",
-   "dir": "Storytelling pace, a little warmth for the Moonlight. \"Three ships. Two ropes.\" is short and clipped. Slow down on the order of the ships, so the listener can picture the line.",
-   "paras": [
-    "She was built in eighteen seventy-three, a three-masted wooden ship about a hundred and ninety feet long. But she was a schooner barge. She was meant to be towed.",
-    "In those days a steamer would pull one or more of these barges behind it, like a locomotive pulling cars. The barges kept their masts and sails to save the steamer fuel, and in case they ever had to sail on their own. The Ironton carried iron ore, grain and coal across the lakes for more than twenty years.",
+    "This is Thunder Bay, off the town of Alpena, on the Michigan side of Lake Huron. Sailors called this stretch of water Shipwreck Alley.",
+    "Nearly a hundred wrecks are known here, and the sanctuary that protects them thinks there may be around a hundred more that have never been found. The water is cold and fresh, and it keeps these ships in remarkable shape.",
+    "For more than a century, the Ironton was one of the lost ones. And the reason she was lost begins with a rope.",
+    "She was built in eighteen seventy-three, a three-masted wooden ship about a hundred and ninety feet long. She carried sails, but she was a schooner barge, built to be towed. A steamer would pull one or more barges behind it, like a locomotive pulling cars.",
     "In September of eighteen ninety-four, the steamer Charles J. Kershaw left Lake Erie with two barges in tow, both of them empty, bound for Marquette on Lake Superior. One was the Ironton.",
-    "The other was the Moonlight. Twenty years earlier, the Moonlight had been one of the most admired sailing ships on the Great Lakes, famous for her speed. Many people called her the queen of the lake schooners. Now she was a barge on a towline too.",
+    "The other was the Moonlight. Twenty years earlier, she had been one of the most admired sailing ships on the Great Lakes, famous for her speed. Many people called her the queen of the lake schooners. Now she was a barge on a towline too.",
     "Three ships. Two ropes. The Kershaw in front. The Moonlight behind her. And the Ironton at the very end of the line."
    ]
   },
   {
    "title": "The Ohio",
-   "dir": "Steady and matter-of-fact. Let the route breathe, it's a long way. The weather line is the turn: slower on \"the lake was rough.\" End with a sense of the ships closing in.",
+   "dir": "Steady and matter-of-fact. The weather line is the turn: slower on \"the lake was rough.\" End with a sense of the ships closing in.",
    "paras": [
     "Coming the other way was a ship called the Ohio.",
-    "She was a wooden steamer, about two hundred feet long, and an early version of what would become the classic Great Lakes freighter. She had left Duluth, Minnesota, loaded with grain for Ogdensburg, New York. That meant crossing all of Lake Superior, passing through the Soo Locks, and then running the whole length of Lake Huron.",
-    "She had a crew of sixteen.",
+    "She was a wooden steamer, about two hundred feet long, and an early version of what would become the classic Great Lakes freighter. She was carrying grain from Duluth, at the far end of Lake Superior, to Ogdensburg, New York, with a crew of sixteen.",
     "On the night of the twenty-fifth of September, the sky over Lake Huron was clear. But a strong wind was blowing from the south, and the lake was rough.",
     "Shortly after midnight, the Kershaw and her two barges were heading north, past Presque Isle. The Ohio was heading south, toward them."
    ]
@@ -145,7 +136,7 @@
    "dir": "Read the survivor's words as a plain, quiet quote, not acted. The line about the Moonlight picking them up has a small irony; let it land. The subscribe line is friendly and quick, then straight back into the story with \"But.\"",
    "paras": [
     "It was the Ohio. By the time the Ironton's crew saw her, it was too late.",
-    "One of the Ironton's sailors, William Wooley, told a newspaper the next day what happened. \"We sighted a steamer on our starboard bow. She came up across our bow and we struck her on the quarter about aft of the boiler house.\"",
+    "One of the Ironton's sailors, William Wooley, told a newspaper the next day what happened. \"At this time we sighted a steamer on our starboard bow. She came up across our bow and we struck her on the quarter about aft of the boiler house.\"",
     "According to NOAA, the Ironton's bow tore a hole about twelve feet across in the Ohio's wooden side. Heavy with grain, the Ohio went down fast.",
     "Her crew got away in their lifeboats. And the ship that picked them up was the Moonlight, the same ship that had cut the Ironton loose. The Ohio's first mate ended up in the water, holding on to a floating ladder for nearly two hours, until the Kershaw found him.",
     "Everyone on the Ohio survived.",
@@ -204,13 +195,12 @@
    ]
   },
   {
-   "title": "Still out there",
-   "dir": "Reflective, and lighter by the end. The Moonlight paragraph is a small twist; let it land. The question is warm and real. The last line is a friendly handoff.",
+   "title": "The rope",
+   "dir": "Reflective. The Moonlight's fate is a small twist; let it land. Ask the question warmly and simply, as a real question. The Atlas line is plain. The last line is a friendly handoff.",
    "paras": [
-    "The discovery was announced in March of twenty twenty-three. Both ships lie inside the sanctuary today, far too deep for ordinary divers, and the Ironton's exact position has not been made public.",
-    "And the Moonlight? A year after that night, she was driven ashore in a gale at Marquette, still being towed by the same Kershaw. She worked on for years. In nineteen oh three she sank in Lake Superior, and this time every one of her crew got off safely. Her name can still be read on one of her anchors.",
-    "As for Shipwreck Alley, the sanctuary still thinks around a hundred ships are waiting down there. As its superintendent put it after the Ohio was found, there are still shipwrecks to find.",
-    "Which lost Great Lakes ship would you most like to see found next? Tell us in the comments. The Ironton and her neighbors are in the Shipwreck Atlas. You'll find it in the description and the pinned comment.",
+    "And the Moonlight? A year after that night, she was driven ashore in a gale at Marquette, still towed by the same Kershaw. In nineteen oh three she sank in Lake Superior, and this time every one of her crew got off safely.",
+    "If you had been on the Moonlight that night, with the wind pushing you toward the Kershaw, would you have cut the rope? Tell us in the comments.",
+    "The Ironton is in our Shipwreck Atlas. You'll find it in the description and the pinned comment.",
     "Seventy-one years after that night, another collision on Lake Huron sank a freighter called the Cedarville, in fog, near the Mackinac Bridge. That story is right here."
    ]
   }

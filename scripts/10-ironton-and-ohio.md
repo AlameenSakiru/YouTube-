@@ -1,6 +1,6 @@
 # Video 10: the Ironton and the Ohio
 
-The words to record are in [video-10/voiceover-script.docx](../video-10/voiceover-script.docx) (source: [voiceover-sections.json](../video-10/voiceover-sections.json)). 11 sections, 1,770 words, about 12 to 13 minutes. Topic choice and its recheck: [research/video-10-topic-2026-12-06.md](../research/video-10-topic-2026-12-06.md).
+The words to record are in [video-10/voiceover-script.docx](../video-10/voiceover-script.docx) (source: [voiceover-sections.json](../video-10/voiceover-sections.json)). 10 sections, 1,585 words, about 11 minutes. Topic choice and its recheck: [research/video-10-topic-2026-12-06.md](../research/video-10-topic-2026-12-06.md).
 
 ## Title
 
@@ -10,40 +10,28 @@ Literally true: the Ironton and the Ohio sank in the same collision on the same 
 
 ## Format: one night by the clock, then the search by the map (new for the channel)
 
-Not a descent with a counter (videos 4, 5, 8), not a single-ship investigation with a verdict (6, 7), not two timelines and a missing object (9). Two halves: the night of 25 to 26 September 1894 told in order, ship by ship, around one decision (the Moonlight's crew cutting the Ironton loose); then 2017 to 2021 told as a search that narrows, a box drawn on the map and widened.
+Not a descent with a counter (videos 4, 5, 8), not a single-ship investigation with a verdict (6, 7), not two timelines and a missing object (9). Two halves: the night of 25 to 26 September 1894 told in order around one decision (the Moonlight's crew cutting the Ironton loose); then 2017 to 2021 told as a search that narrows, a box drawn on the map and widened.
 
-- **First 45 seconds:** the picture paid off at once (a ship from 1894 standing upright, "almost ready to load cargo"), then three open questions: how two ships sank together and stayed upright, why it took 125 years, and what the robot found at the stern.
-- **The biggest reveal is held back:** the lifeboat still tied to the stern, at about 9:50 (four fifths in). The opening only says the robot found "one more thing".
-- **No ask in the first three minutes.** Subscribe at about 6:00 after the collision; the Atlas line at about 7:50 after the Ohio is found; like at about 10:15 after the lifeboat; one comment question and a second short Atlas mention at the end.
-- **Ending under a minute** after the last reveal, with one twist (the Moonlight's own fate) and an end screen to video 7 (Cedarville, another Lake Huron collision).
+- **First 40 seconds:** the picture paid off at once (a ship from 1894 standing upright, "almost ready to load cargo"), the second ship found standing too, then three open questions: how two ships sank together and stayed upright, why it took 125 years, and what the robot found at the stern.
+- **Setup kept short (revised 6 December, "is this the best script?"):** the first draft spent about three minutes on the place, the ship type, the Moonlight and the Ohio's route, so the engine did not fail until after 4:00, exactly where videos 4 and 7 lost most viewers. Sections 2 and 3 were merged and cut, the route shortened: the engine now fails at about 3:10.
+- **The biggest reveal is held back:** the lifeboat still tied to the stern, at about 9:10 (87% in). The opening only says the robot found "one more thing".
+- **No ask in the first three minutes.** Subscribe at about 5:20 after the collision; the Atlas line at about 7:30 after the Ohio is found; like at about 9:40 after the lifeboat; at the end one comment question and a second short Atlas mention, both pointing to the description and the pinned comment.
+- **Ending under a minute** after the last reveal (revised: the first draft ran about 1:45), with one twist (the Moonlight's own fate) and an end screen to video 7 (Cedarville, another Lake Huron collision).
+- **Comment question anyone can answer:** "If you had been on the Moonlight that night ... would you have cut the rope?" It is a question, not a verdict: the script says the cut was made to avoid a collision.
 - **No detail about the dead:** five lost, as a count. The captain is not named (NOAA names him and two sailors; the script does not). The two survivors are named because their words are the record.
 
-| Time (about) | File | Section |
-|---|---|---|
-| 0:00 | 01 | Still standing: the robot's lights, upright with masts, 1894, "ready to load cargo", the second ship, three questions |
-| 1:05 | 02 | Shipwreck Alley: Thunder Bay, about 100 known and 100 lost, cold fresh water, the Ironton one of the lost |
-| 2:00 | 03 | At the end of the line: schooner barges, the Kershaw, the Moonlight (once queen of the lake schooners), the order of the tow |
-| 3:15 | 04 | The Ohio: early bulk carrier, Duluth to Ogdensburg with grain, crew of 16, clear sky and a strong south wind |
-| 4:05 | 05 | Twelve thirty: the Kershaw's engine fails, the wind, the Moonlight's crew cut the Ironton loose, adrift |
-| 5:05 | 06 | The collision: Wooley's words, the twelve-foot hole, the Ohio sinks, the Moonlight rescues her crew, the mate on the ladder, all saved (subscribe) |
-| 6:15 | 07 | Out of sight: the Ironton drifts over an hour, sinks; two survivors, the Charles Hebard; five lost |
-| 7:10 | 08 | A hundred square miles: 2017 survey, the Choctaw and the Ohio found, masts standing on sonar, Labadie (Atlas line) |
-| 8:25 | 09 | The search box: 2019, Ocean Exploration Trust and Ballard, the boat BEN, the box from the wind, widened, found, confirmed |
-| 9:40 | 10 | The stern: footage credit, 2021 return, masts and anchor, the lifeboat still tied, Parry's words, NOAA's line (like) |
-| 10:45 | 11 | Still out there: announced 2023, too deep, position withheld; the Moonlight's fate; a hundred more lost; comment question; Atlas; video 7 |
-
-## Pictures
-
-- **Shot plan:** [video-10/shot-plan.txt](../video-10/shot-plan.txt), 164 shots. That is 79 Flow images, 81 graphics, 3 reuses and the Cedarville picture from video 7 for the end line. Every cue is checked against the script by `tools/shotplan.py`.
-- **Prompts:** [video-10/prompts.py](../video-10/prompts.py), five looks:
-  - D: deep Lake Huron today, lit by a robot;
-  - N: the 1894 night, a lantern-lit reconstruction;
-  - Y: the 1870s to 1900s as an old photograph;
-  - L: Lake Huron today;
-  - M: the modern search.
-- **Documents for the user:** [video-10/image-prompts.docx](../video-10/image-prompts.docx), and the Flow paste files in [video-10/flow/](../video-10/flow/).
-- **What the pictures never show:** a frame copied from NOAA's real footage, anyone in the water, or any dead. The survivors' story is told with the bag, the box and the ladder they held on to.
-- **Thumbnail:** a new format. One dark full-frame picture, the wreck low in the frame, empty black water above for one short line. Option 3 shows the lifeboat, which gives away the biggest reveal.
+| Time (about) | Section |
+|---|---|
+| 0:00 | 01 Still standing: the robot's lights, upright with masts, 1894, "ready to load cargo", the second ship, three questions |
+| 1:00 | 02 Shipwreck Alley: Thunder Bay, 100 known and 100 lost, "begins with a rope"; the schooner barge, the Kershaw, the Moonlight (once queen of the lake schooners), the order of the tow |
+| 2:35 | 03 The Ohio: early bulk carrier, grain from Duluth to Ogdensburg, crew of 16, clear sky and a strong south wind |
+| 3:10 | 04 Twelve thirty: the engine fails, the wind, the Moonlight's crew cut the Ironton loose, adrift |
+| 4:10 | 05 The collision: Wooley's words, the twelve-foot hole, the Ohio sinks, the Moonlight rescues her crew, the mate on the ladder, all saved (subscribe) |
+| 5:20 | 06 Out of sight: the Ironton drifts over an hour, sinks; two survivors, the Charles Hebard; five lost |
+| 6:15 | 07 A hundred square miles: 2017 survey, the Choctaw and the Ohio found, masts standing on sonar, Labadie (Atlas line) |
+| 7:35 | 08 The search box: 2019, Ocean Exploration Trust and Ballard, the boat BEN, the box from the wind, widened, found, confirmed |
+| 8:50 | 09 The stern: footage credit, 2021 return, masts and anchor, the lifeboat still tied, Parry's words, NOAA's line (like) |
+| 9:50 | 10 The rope: the Moonlight's fate, the comment question, the Atlas, video 7 |
 
 ## Fact check (two sources per claim unless marked)
 
@@ -66,13 +54,12 @@ Survivors' quotes are from the Duluth News Tribune of 27 September 1894, as quot
 | Thunder Bay off Alpena, "Shipwreck Alley", nearly 100 known wrecks, about 100 more lost, protected | NOAA 2017; Earth Is Blue vol. 3 |
 | Cold fresh water preserves the wrecks | NOAA 2023; NOAA 2017 |
 | Ironton built 1873, about 190 ft, three-masted wooden schooner barge, built to be towed | NOAA 2023 (190 ft 9 in); NOAA Ironton (190.9 ft, launched 1873) |
-| Consort system: steamers towed one or more barges; barges kept sails to save fuel and for emergencies | NOAA 2023 (single source; description of the system) |
-| Carried iron ore, grain and coal for more than 20 years | NOAA 2023 ("nearly 22-year career") (single) |
+| Schooner barges carried sails but were built to be towed; steamers towed one or more | NOAA 2023 (single source; description of the consort system) |
 | Kershaw left Lake Erie with Ironton and Moonlight, empty, for Marquette | NOAA 2023 (Ashtabula); NOAA Ironton ("traveling light from Cleveland to Marquette"); Wikipedia Moonlight (bound for Marquette). Departure port differs; the script says "Lake Erie" |
 | Moonlight famous for speed, "queen of the lake schooners", later a barge | Wisconsin Shipwrecks; Wikipedia Moonlight |
 | Order of the tow: Kershaw, Moonlight, Ironton | Wikipedia Ohio (hawser between Ironton and Moonlight); NOAA 2023 (Moonlight's crew cut Ironton's line) |
 | Ohio: wooden, about 200 ft, early bulk carrier design | NOAA Ohio (202 ft); NOAA 2017 ("an early version of what later became an iconic Great Lakes bulk carrier design"); Wikipedia (202.2 ft) |
-| Ohio, Duluth to Ogdensburg with grain, via Lake Superior, Soo Locks, Lake Huron | NOAA Ohio; Wikipedia Ohio; NOAA 2023 |
+| Ohio carrying grain from Duluth to Ogdensburg | NOAA Ohio; Wikipedia Ohio; NOAA 2023 |
 | Ohio crew of 16 | NOAA 2023 ("all 16 crew"); Wikipedia infobox |
 | Clear sky, strong south wind | NOAA 2023 (single source) |
 | Rough water | NOAA Ohio; NOAA Ironton; Wikipedia Ohio |
@@ -80,7 +67,7 @@ Survivors' quotes are from the Duluth News Tribune of 27 September 1894, as quot
 | Wind pushed the barges toward the steamer; Moonlight's crew cut the Ironton's line to avoid collision or entanglement | NOAA 2023; Wikipedia Moonlight. **Conflict:** NOAA Ironton and Wikipedia Ohio say the line "parted" or "snapped"; the script says so |
 | Ironton's crew fired up her auxiliary steam engine to help set sails; wind astern, veered off course | NOAA 2023 (single source; from the survivors) |
 | Too late when they saw the Ohio | NOAA 2023 |
-| Wooley's quote; told a newspaper the next day | NOAA 2023 quoting Duluth News Tribune, 27 Sept 1894 (single) |
+| Wooley's quote, word for word ("At this time we sighted ..."); told a newspaper the next day | NOAA 2023 quoting Duluth News Tribune, 27 Sept 1894 (single) |
 | 12-foot hole in the Ohio | NOAA 2023 (attributed: "according to NOAA") (single) |
 | Ohio went down fast, crew escaped in lifeboats, picked up by the Moonlight | NOAA Ohio; Wikipedia Ohio; NOAA 2023 ("Ohio sank quickly ... all 16 crew escaping on lifeboats") |
 | First mate clung to a floating ladder nearly two hours, picked up by the Kershaw | NOAA Ohio ("nearly two hours"); Wikipedia Ohio (ladder, Kershaw) |
@@ -104,12 +91,9 @@ Survivors' quotes are from the Duluth News Tribune of 27 September 1894, as quot
 | Lifeboat at the stern, still tied | NOAA 2023 ("still lashed to the sunken ship's stern"); NOAA Ironton ("A lifeboat rests at Ironton's stern") |
 | Nobody untied the painter; Parry: "Then the Ironton sank, taking the yawl with her." | NOAA 2023 quoting the Duluth News Tribune (single) |
 | "A lifeboat that could have saved five men" | NOAA 2023 (attributed) |
-| Announced March 2023 | Wikipedia Ohio; NOAA 2023 |
-| Too deep for ordinary divers | NOAA 2017 (Ohio and Choctaw "too deep for recreational diving"); NOAA 2023 ("hundreds of feet") |
-| Ironton's position not public | NOAA Ironton ("GPS Location: TBA") |
 | Moonlight driven ashore at Marquette in a gale on 29 Sept 1895, towed by the Kershaw | Wisconsin Shipwrecks; Wikipedia Moonlight |
-| Moonlight sank 1903 in Lake Superior; all crew saved; name on an anchor | Wisconsin Shipwrecks; Wikipedia Moonlight |
-| Sanctuary thinks about 100 more ships are lost; "there are still shipwrecks to find" (superintendent, 2017) | NOAA 2017; Wikipedia Ohio (quote) |
+| Moonlight sank 1903 in Lake Superior; all crew saved | Wisconsin Shipwrecks; Wikipedia Moonlight |
+| Sanctuary thinks about 100 more ships are lost | NOAA 2017; Earth Is Blue vol. 3 |
 | Cedarville: 1965, collision in fog, near the Mackinac Bridge (71 years later) | Atlas research (Straits of Mackinac Shipwreck Preserve; Wikipedia) |
 
 Left out on purpose:

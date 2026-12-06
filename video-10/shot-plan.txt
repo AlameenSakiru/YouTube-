@@ -18,8 +18,8 @@ F|D|the scientists who filmed her say|Along her deck: hatches, a capstan and fit
 G|-|her name is ironton and for|Name card: IRONTON · SCHOONER BARGE · 1873 TO 1894
 G|-|a hundred and twenty five years|Timeline: 1894 TO 2019 · 125 YEARS
 F|D|and she didn't go down alone|A second wreck in darkness: the small wooden pilothouse at the bow of an old steamer
-G|-|somewhere in the same stretch of|Map: Lake Huron off Presque Isle, two markers: SAME COLLISION · SAME NIGHT
-F|D|she was found standing too|The old steamer's mast still standing, seen from below against black water
+G|-|a second ship sunk in the same|Map: Lake Huron off Presque Isle, two markers: SAME COLLISION · SAME NIGHT
+F|D|was found standing too|The old steamer's mast still standing, seen from below against black water
 G|-|how do two ships sink together|Question: HOW DID TWO SHIPS SINK TOGETHER, AND STAY STANDING?
 G|-|why did it take so long|Question: WHY DID IT TAKE 125 YEARS TO FIND THEM?
 F|D|and at the ironton's stern the|The schooner's stern at the very edge of the light, something small and dark beyond it that cannot be made out
@@ -28,48 +28,41 @@ F|D|we'll get there|The lights pulling back from the ship, her masts fading into
 == 2
 F|L|this is thunder bay off the|Aerial: Thunder Bay and the shore near Alpena, Lake Huron, early morning
 G|-|on the michigan side of lake|Map: Michigan, Lake Huron: THUNDER BAY · ALPENA
-F|L|sailors had a name for this|Grey, choppy Lake Huron off a low forested point, a white lighthouse far away
-G|-|they called it shipwreck alley|Title card: SHIPWRECK ALLEY
+F|L|sailors called this stretch of water|Grey, choppy Lake Huron off a low forested point, a white lighthouse far away
+G|-|shipwreck alley|Title card: SHIPWRECK ALLEY
 G|-|nearly a hundred wrecks are known|Map: dots for the known wrecks in and around Thunder Bay: ABOUT 100 KNOWN
-G|-|the scientists who look after these|The same map with faint dots: ABOUT 100 MORE NEVER FOUND
-F|L|today it's a national marine sanctuary|Clear, shallow green water over the ribs of an old wooden wreck, seen from a small boat
-G|-|and everything on the bottom is|Card: NATIONAL MARINE SANCTUARY · EVERY WRECK PROTECTED
-F|D|the water here is cold and|Under water: old wooden hull timbers, sharp and whole, in cold clear water lit by a lamp
+G|-|and the sanctuary that protects them|The same map with faint dots: ABOUT 100 MORE NEVER FOUND
+F|D|the water is cold and fresh|Under water: old wooden hull timbers, sharp and whole, in cold clear water lit by a lamp
 G|-|for more than a century the|Map: off Presque Isle, a question mark: IRONTON?
-F|Y|to understand how she got there|1890s photograph: a three-masted wooden schooner barge moored at a wooden dock, sails furled
-F|Y|because the ironton was a sailing|1890s photograph: a wooden steamer towing a schooner barge on a calm lake, the towline between them
-== 3
+F|Y|and the reason she was lost|1890s photograph: a wooden steamer towing a schooner barge on a calm lake, the towline between them
 G|-|she was built in eighteen seventy|Ship diagram: IRONTON · BUILT 1873 · ABOUT 190 FT · THREE MASTS
-F|Y|but she was a schooner barge|1880s photograph: a schooner barge loaded deep at an ore dock, men small on the dock
-G|-|she was meant to be towed|Diagram: the barge on a towline: BUILT TO BE TOWED
-F|Y|in those days a steamer would|1890s photograph: a wooden steamer towing two schooner barges in a line, smoke from her stack
-G|-|like a locomotive pulling cars|Diagram: steamer and barges drawn like a train
-F|Y|the barges kept their masts and|1890s photograph: a schooner barge under tow with a few sails set to help
-G|-|the ironton carried iron ore grain|Card: IRON ORE · GRAIN · COAL · MORE THAN 20 YEARS
+F|Y|she carried sails but she was|1890s photograph: a schooner barge under tow with a few sails set to help
+G|-|a steamer would pull one or|Diagram: the barge on a towline: BUILT TO BE TOWED
+F|Y|like a locomotive pulling cars|1890s photograph: a wooden steamer towing two schooner barges in a line, smoke from her stack
 F|Y|in september of eighteen ninety four|1894: a wooden steamer leaving a Lake Erie harbor with two empty barges behind her
 G|-|the steamer charles j kershaw left|Name card: CHARLES J. KERSHAW · WOODEN STEAMER
 G|-|bound for marquette on lake superior|Map: Lake Erie to Marquette, the route north through Lake Huron: SAILING EMPTY
 F|Y|one was the ironton|1894: the Ironton under tow, riding high and empty, her three masts bare
 F|Y|the other was the moonlight|1870s photograph: an elegant three-masted schooner under full sail on a bright lake
-G|-|twenty years earlier the moonlight had|Name card: MOONLIGHT · BUILT 1874 · MILWAUKEE
+G|-|twenty years earlier she had been|Name card: MOONLIGHT · BUILT 1874 · MILWAUKEE
 F|Y|famous for her speed|1870s: the same schooner heeling in a fresh breeze, every sail full, spray at her bow
 G|-|many people called her the queen|Quote card: "THE QUEEN OF THE LAKE SCHOONERS"
 F|Y|now she was a barge on|1890s photograph: the same schooner, older and worn, under tow behind a steamer, sails furled
 G|-|three ships two ropes|Diagram: THE TOW: KERSHAW · MOONLIGHT · IRONTON
 G|-|and the ironton at the very|The diagram with the Ironton lit: AT THE END OF THE LINE
-== 4
+== 3
 F|Y|coming the other way was a|1890s photograph: a wooden steam freighter, pilothouse at the bow and stack at the stern, coming toward the camera
 G|-|she was a wooden steamer about|Ship diagram: OHIO · WOODEN BULK FREIGHTER · ABOUT 200 FT · PILOTHOUSE AT THE BOW
 F|Y|and an early version of what|1890s: looking along the long low deck of the wooden freighter, hatches, the pilothouse at the bow
-F|Y|she had left duluth minnesota loaded|1890s photograph: grain pouring from a tall elevator's spout into a wooden ship's hold
-G|-|that meant crossing all of lake|Map: Duluth across Lake Superior, the Soo Locks, down Lake Huron, toward Ogdensburg
-G|-|she had a crew of sixteen|Card: CREW OF 16
+F|Y|she was carrying grain from duluth|1890s photograph: grain pouring from a tall elevator's spout into a wooden ship's hold
+G|-|at the far end of lake|Map: Duluth across Lake Superior, the Soo Locks, down Lake Huron, toward Ogdensburg
+G|-|with a crew of sixteen|Card: CREW OF 16
 F|N|on the night of the twenty|1894, night: a clear starry sky over a rough, dark Lake Huron
 G|-|but a strong wind was blowing|Map: STRONG WIND FROM THE SOUTH, arrows over Lake Huron
 F|N|and the lake was rough|Night: whitecaps breaking, spray lit by a ship's lantern
 G|-|shortly after midnight the kershaw and|Map: off Presque Isle: KERSHAW AND BARGES heading north, OHIO heading south
 F|N|the ohio was heading south toward|Night: the lights of a steamer far off on dark, rough water
-== 5
+== 4
 G|-|at twelve thirty in the morning|Clock: 12:30 AM · 26 SEPTEMBER 1894
 F|N|the kershaw's engine failed|Night: a steamer's engine room by lantern light, steam leaking, the engine stopped, no faces
 F|N|without power the steamer was dead|Night: the steamer adrift, her smoke thinning, waves slapping her side
@@ -84,11 +77,11 @@ F|N|her captain and crew fought to|Night: sailors hauling on lines on a pitching
 F|N|they fired up her small steam|Night: a small steam boiler and winch on a schooner's deck, firelight glowing, steam rising
 G|-|but with the wind behind her|Diagram: the Ironton running before the wind, off course
 F|N|and out of the darkness ahead|Night: a steamer's lights suddenly close ahead out of the dark
-== 6
+== 5
 F|N|it was the ohio by the|Night: the wooden steam freighter crossing close in front of a schooner's bow, her lights glaring
 F|N|by the time the ironton's crew|Night: from the schooner's deck, the steamer's dark side filling the frame, far too close
 G|-|one of the ironton's sailors william|Name plate: WILLIAM WOOLEY · IRONTON SAILOR · SURVIVOR
-G|-|we sighted a steamer on our|Quote card: "She came up across our bow and we struck her on the quarter" · DULUTH NEWS TRIBUNE, 27 SEPTEMBER 1894
+G|-|at this time we sighted a|Quote card: "She came up across our bow and we struck her on the quarter" · DULUTH NEWS TRIBUNE, 27 SEPTEMBER 1894
 F|N|she came up across our bow|Night: a wooden bow striking a steamer's side, timbers splintering, spray, no people
 G|-|according to noaa the ironton's bow|Diagram: the Ohio's side: A HOLE ABOUT 12 FT ACROSS (ACCORDING TO NOAA)
 F|N|heavy with grain the ohio went|Night: the wooden freighter low in the water, her stern settling, waves washing over her deck
@@ -100,7 +93,7 @@ G|-|until the kershaw found him|Card: NEARLY TWO HOURS · PICKED UP BY THE KERSH
 G|-|everyone on the ohio survived|Card: OHIO · EVERYONE SAVED
 F|L|if you like true stories like|A tall white lighthouse on the Lake Huron shore at dawn
 F|N|but the ironton had drifted away|Night: the Ironton's dark shape drifting away alone into the black
-== 7
+== 6
 F|N|she was badly damaged too when|Night: a lantern lowered on a rope over a schooner's bow, the splintered stem below it
 G|-|they saw a hole in it|Diagram: the Ironton's bow: A HOLE IN THE PORT BOW · STEM SPLINTERED
 G|-|according to noaa's account she drifted|Map: MORE THAN AN HOUR ADRIFT · OUT OF SIGHT (ACCORDING TO NOAA)
@@ -113,7 +106,7 @@ G|-|the charles hebard spotted them and|Card: TWO RESCUED BY THE STEAMER CHARLES
 G|-|the other five were lost her|Card: FIVE LOST (a quiet card)
 F|Y|the two survivors told their story|1890s photograph: a newspaper office, a printing press and blank sheets, no faces
 G|-|nobody knew where the ironton was|Map: a wide area off Presque Isle: WHERE?
-== 8
+== 7
 G|-|for a hundred and twenty three|Timeline: 1894 TO 2017 · 123 YEARS
 F|L|ships passed over them|A modern lake freighter passing on grey Lake Huron
 G|-|nobody knew exactly where|Map: off Presque Isle, two question marks
@@ -131,7 +124,7 @@ F|D|fore and aft|Under water: the Ohio's pilothouse at her bow and a mast rising
 G|-|a maritime historian charles labadie said|Quote card: "Virtually all of their rigging and deck hardware is intact." · CHARLES LABADIE, MARITIME HISTORIAN
 G|-|the ironton is number fifteen in|Atlas card: THE GREAT LAKES SHIPWRECK ATLAS · No. 15 IRONTON · LINK IN THE DESCRIPTION
 G|-|but in all those hundred square|The survey map, filled: NO IRONTON
-== 9
+== 8
 G|-|two years later in twenty nineteen|Card: 2019
 G|-|the sanctuary came back with ocean|Name card: OCEAN EXPLORATION TRUST · FOUNDED BY ROBERT BALLARD
 G|-|the explorer best known for finding|Card: ROBERT BALLARD · FOUND THE TITANIC, 1985
@@ -150,7 +143,7 @@ G|-|one that matched the ironton's description|The sonar shape beside the Ironto
 F|M|the next month a team from|A small underwater robot being lowered from the stern of a research boat
 F|D|in noaa's words there was no|Under water: the robot's lights on the Ironton's bow and bowsprit, the anchor at her side
 G|-|the ironton had been found|Card: IRONTON · FOUND · 2019
-== 10
+== 9
 G|-|the real footage of the ironton|Card: THE REAL FOOTAGE: NOAA AND PARTNERS, LINKED BELOW · THESE PICTURES ARE ILLUSTRATIONS
 F|M|in june of twenty twenty one|2021: a Coast Guard icebreaking tug on Lake Huron, dark hull and white superstructure, plain
 F|M|working from a coast guard ship|A larger underwater robot being craned over a ship's side, crew in hard hats seen from behind
@@ -166,18 +159,12 @@ G|-|then the ironton sank he said|Quote card: "Then the Ironton sank, taking the
 R:still there|D|a hundred and twenty five years|The lifeboat again
 G|-|noaa put it simply a lifeboat|Quote card: "A lifeboat that could have saved five men." · NOAA
 F|L|if this story stayed with you|Calm Lake Huron at dawn, a pale sky
-== 11
-G|-|the discovery was announced in march|Card: ANNOUNCED MARCH 2023
-G|-|both ships lie inside the sanctuary|Map: the sanctuary: OHIO · IRONTON (EXACT POSITION NOT PUBLIC)
-G|-|far too deep for ordinary divers|Depth bar: RECREATIONAL DIVERS ABOUT 130 FT · THE OHIO ABOUT 300 FT
+== 10
 F|Y|and the moonlight a year after|1895: a three-masted schooner driven ashore on a rocky Lake Superior beach in a gale, waves breaking around her
-G|-|still being towed by the same|Card: 29 SEPTEMBER 1895 · ASHORE AT MARQUETTE · TOWED BY THE KERSHAW
+G|-|still towed by the same kershaw|Card: 29 SEPTEMBER 1895 · ASHORE AT MARQUETTE · TOWED BY THE KERSHAW
 F|Y|in nineteen oh three she sank|1903: a schooner barge low in the water in a gale, a steamer close alongside, seen from far away
 G|-|and this time every one of|Card: MOONLIGHT · 1903 · EVERY ONE OF HER CREW SAVED
-F|D|her name can still be read|Under water: an old wooden-stock anchor lying on the bottom of Lake Superior
-F|L|as for shipwreck alley the sanctuary|Aerial: Thunder Bay at sunset, the open lake beyond
-G|-|around a hundred ships are waiting|Map: Shipwreck Alley with faint dots: ABOUT 100 STILL LOST
-G|-|there are still shipwrecks to find|Quote card: "There are still shipwrecks to find." · JEFF GRAY, SANCTUARY SUPERINTENDENT, 2017
-G|-|which lost great lakes ship would|Card: WHICH LOST SHIP SHOULD BE FOUND NEXT?
-G|-|the ironton and her neighbors are|Atlas card: THE SHIPWRECK ATLAS · LINKED BELOW
+G|-|if you had been on the|Card: WOULD YOU HAVE CUT THE ROPE?
+R:they cut the ironton loose|N|with the wind pushing you toward|The axe and the towline again
+G|-|the ironton is in our shipwreck|Atlas card: THE SHIPWRECK ATLAS · IN THE DESCRIPTION AND THE PINNED COMMENT
 V7:1|-|seventy one years after that night|The Cedarville in fog (from video 7)
