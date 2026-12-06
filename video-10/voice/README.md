@@ -17,3 +17,13 @@ If the replacements do not come, the fallback is to cut both stretches: the firs
 ## Length
 
 At 168 words a minute the voice is faster than past videos. Video 10 must be at least 15:00, so the edit adds a little more pause at the big moments and, if needed, slows the voice by 2 to 3 percent (not noticeable).
+
+## Fixed (6 December 2026)
+
+The user sent the two replacement clips (`fix-a.mp3`, 6.8 s; `fix-b.mp3`, 10.0 s), same voice, same loudness (mean -17 dB against -16.7 dB). Both transcribe as the script.
+
+Spliced: full.mp3 0 to 621.5 s, then fix-a, then full.mp3 630.8 to 782.4 s, then fix-b, then full.mp3 from 803.4 s. The result (`fixed.wav`, not kept in git; rebuild with the ffmpeg command in the session log) is 834.13 s (13:54). Both joins were transcribed again and read cleanly.
+
+Sections, cut in the silences before each section's first word (s): 0, 51.91, 131.57, 167.03, 217.40, 278.26, 328.42, 415.99, 515.06, 628.29, 716.36, 793.63, 834.13. Files `01.mp3` to `12.mp3` (192 kb/s). Word timings: `word-timings.json` (`tools/align-voice.py`, 83 to 89 percent of words aligned per section; the rest are filled in between).
+
+Length: 13:54 of voice. To reach at least 15:00 the edit needs about 50 to 60 extra seconds: the usual dramatic pauses and end screen (about 30 s in video 9) plus longer pauses at the big moments and a slowdown of about 2 to 3 percent.
