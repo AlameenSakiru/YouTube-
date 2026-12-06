@@ -68,4 +68,4 @@ If a file will not open or print, message us and we will help or refund you.
 - "Every wreck in this video is on our Great Lakes Shipwreck Atlas: a wall map, a guidebook and fifty wreck cards you can print at home. The link is in the description."
 - "If you want these stories on your wall, the Shipwreck Atlas is linked below."
 
-YouTube's rules: tick "Includes paid promotion" only for other people's products. Your own product does not need it, but the link must go to the real product page and the video must not promise anything the product does not contain.
+Keep it honest: the link must go to the real product page, and the video must not promise anything the product does not contain. As far as I know, YouTube's "Includes paid promotion" box is for being paid by someone else, not for your own product; check the wording in YouTube Studio when you upload.

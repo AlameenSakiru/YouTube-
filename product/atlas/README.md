@@ -2,19 +2,35 @@
 
 A digital download to sell at $24: a wall map of about 50 wrecks, five single-lake maps, a guidebook PDF with one page per wreck, printable cards, and QR codes to the channel's videos.
 
-## Status (6 December 2026)
+## Status (6 December 2026): built, ready to upload
 
-**Done**
+Build everything with `python3 build_all.py` and then `python3 build_cover.py`. Output goes to `out/` (not kept in git):
+
+- `out/Great-Lakes-Shipwreck-Atlas.zip` (about 26 MB): the product file to upload.
+- `out/cover.jpg` (1600 x 1000) and `out/cover-square.jpg` (1200 x 1200): the store cover.
+
+What is in the zip:
+
+| Folder | Files | Built by |
+|---|---|---|
+| (top) | START HERE.pdf: what is in each folder and how to print it | `build_all.py` |
+| 1 Wall map | 36x24 in, 24x18 in, A1, A2; tape-together versions on 9 or 16 letter pages and 9 A4 pages | `build_map.py`, `build_tiles.py` |
+| 2 Lake maps | five maps at letter, 11x17 in, A4, A3 | `build_lake_maps.py` |
+| 3 Guidebook | 62 pages: cover, how to use, before you visit, overview, contents, five lake pages, 50 wreck pages, videos (QR codes), sources and credits | `build_guide.py` |
+| 4 Wreck cards | 50 cards and 4 extras, nine to a page | `build_cards.py` |
+
+Data:
 
 - `wrecks.csv`: the checked list of 50 (Superior 12, Huron 12, Michigan 11, Erie 8, Ontario 7; four never found). Three passes: every figure was confirmed on a page read in full, replaced by what that page says, or left blank. The column `single_source_fields` names what still rests on one source.
-- `build_map.py`: the wall map (any size). `python3 build_map.py out/wall-map/wall-map-36x24in.pdf 36 24`
-- `build_lake_maps.py`: five single-lake maps for a home printer. `python3 build_lake_maps.py out/lake-maps/lake-maps-letter.pdf 11 8.5`
-- Print files are written to `out/` (not kept in git; rebuild with the two commands above): wall map at 36x24 in, 24x18 in, A1, A2; lake maps at letter, 11x17 in, A4, A3.
+- `guide.json`: for each wreck, the story (111 to 129 words), how to see it, what the sources do not agree on, and the sources read in full.
+- `listing.md`: the store name, price, description, and the lines to say in video 10.
+
+To change a fact: edit `wrecks.csv` or `guide.json`, then run the two build commands again. The wreck number comes from the id (GL07 is number 7) and is the same on every map, card and page.
 
 **To do**
 
-- Guidebook PDF (one page per wreck: facts, story, how to see it, sources), wreck cards, QR codes to the videos, cover image, product description, and the zip to upload.
-- A page for the selling site.
+- Upload to the selling site (the user), then put the link in `listing.md`, the video descriptions and pinned comments.
+- Before a second edition: open the two sites that refuse automated reading (hmdb.org, michiganpreserves.org) by hand to settle the Charles S. Price depth and confirm the Sanilac Shores preserve rows.
 
 **Research record**
 

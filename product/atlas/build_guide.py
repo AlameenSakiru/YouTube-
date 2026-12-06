@@ -85,44 +85,49 @@ def wreck_page(S, r, g, rows, pageno, lake):
     S.font(SERIF, 19, italic=True)
     S.text(r['vessel_type'].split('(')[0].strip().capitalize() + '  ·  lost ' + date(r['date_lost']), M + 62, 168, INK, 0.85)
     # map and facts
-    top = 200; mw, mh = 372, 300
+    top = 194; mw, mh = 340, 262
     mine = [x for x in rows if x['lake'].startswith(lake[0])]
     small_map(S, (M, top, mw, mh), lake[2], mine, focus=r['id'])
     S.font(SANS, 10); note = {'exact': 'Shown at the published position', 'area': 'General area only: not a position', 'lost': 'Never found: where she was last seen'}[kind]
     S.text(note, M, top + mh + 16, MUTED)
-    fx = M + mw + 30; fw = W - M - fx; y = top + 14
+    fx = M + mw + 28; fw = W - M - fx; y = top + 12; lab = 104
     lost = r['lives_lost'].strip()
     facts = [('Built', r['year_built']), ('Lost', date(r['date_lost'])), ('Cause', r['cause'].capitalize()),
              ('Length', (r['length_ft'] + ' ft') if r['length_ft'].strip() else ''),
-             ('Depth of water', (r['depth_ft'].replace('-', '–') + ' ft') if r['depth_ft'].strip() else ''),
-             ('Where', r['nearest_place'][:1].upper() + r['nearest_place'][1:]), ('Protected as', r['protected_area']),
+             ('Depth', (r['depth_ft'].replace('-', '–') + ' ft of water') if r['depth_ft'].strip() else ''),
+             ('Where', r['nearest_place'][:1].upper() + r['nearest_place'][1:]), ('Protected', r['protected_area']),
              ('Lives lost', {'none': 'None'}.get(lost, lost.capitalize() if lost == 'unknown' else lost)),
              ('The wreck', {'not found': 'Never found', 'never lost from view': 'Never lost from view'}.get(r['status'], r['status'].capitalize()))]
     for k, v in facts:
         v = v.strip()
-        if not v or (k == 'Lives lost' and v == 'Unknown'): v = 'Not recorded in the sources read' if k in ('Lives lost', 'Length', 'Depth of water', 'Built') else ''
+        if k == 'Depth' and not v and kind == 'lost': continue
+        if not v or (k == 'Lives lost' and v == 'Unknown'): v = 'Not recorded in the sources read' if k in ('Lives lost', 'Length', 'Depth', 'Built') else ''
         if not v: continue
-        S.font(SANS, 10.5); S.text(k.upper(), fx, y, COAST, 1, tracking=1.8)
-        y = para(S, v, fx, y + 17, fw, 13.6, SANS, INK, 0.95, 1.3) + 9
-    # text
-    y = max(top + mh + 52, y + 8)
-
-    def head(t, y):
-        S.font(SERIF, 21, bold=True); S.text(t, M, y, INK)
-        cr.new_path(); cr.move_to(M, y + 9); cr.line_to(W - M, y + 9); cr.set_source_rgba(*COAST, 0.7); cr.set_line_width(1); cr.stroke()
-        return y + 36
-
-    tw = W - 2 * M
-    y = head('The story', y); y = para(S, g.get('story') or r['hook'], M, y, tw, 15.4) + 14
-    y = head('How to see it', y); y = para(S, g.get('see') or ways(r), M, y, tw, 15.4) + 14
-    if g.get('unsure'):
-        y = head('What the sources do not agree on', y); y = para(S, g['unsure'], M, y, tw, 14.6, italic=True, a=0.9) + 14
-    # sources (and a video link) at the foot
+        S.font(SANS, 9.6); S.text(k.upper(), fx, y, COAST, 1, tracking=1.6)
+        y = para(S, v, fx + lab, y, fw - lab, 12.6, SANS, INK, 0.95, 1.28) + 7.5
+        cr.new_path(); cr.move_to(fx, y - 15); cr.line_to(fx + fw, y - 15); cr.set_source_rgba(*COAST, 0.22); cr.set_line_width(0.8); cr.stroke()
+    y = max(top + mh + 46, y + 14)
+    # sources block height is known first, so the text can be fitted above it
     src = g.get('sources') or [{'name': u.split('/')[2], 'url': u} for u in (r['source1_url'], r['source2_url']) if u.startswith('http')]
-    vid = VIDEO_LINKS.get(r['id']); fy = H - 86 - len(src) * 15 - (0 if not vid else 0)
-    qs = 84
+    vid = VIDEO_LINKS.get(r['id']); qs = 84
+    fy = H - 84 - len(src) * 15
+    if vid: fy = min(fy, H - 84 - qs)
+    blocks = [('The story', g.get('story') or r['hook'], False), ('How to see it', g.get('see') or ways(r), False)]
+    if g.get('unsure'): blocks.append(('What the sources do not agree on', g['unsure'], True))
+    tw = W - 2 * M; avail = fy - 26 - y
+    for size in (17.0, 16.3, 15.6, 15.0, 14.4, 13.8, 13.2, 12.6, 12.0):
+        need = 0
+        for h_, t, it_ in blocks:
+            S.font(SERIF, size * (0.95 if it_ else 1), italic=it_); need += 32 + len(wrap(S, t, tw)) * size * (0.95 if it_ else 1) * 1.4 + 12
+        if need <= avail: break
+    for h_, t, it_ in blocks:
+        S.font(SERIF, 20, bold=True); S.text(h_, M, y, INK)
+        cr.new_path(); cr.move_to(M, y + 8); cr.line_to(W - M, y + 8); cr.set_source_rgba(*COAST, 0.7); cr.set_line_width(1); cr.stroke()
+        y = para(S, t, M, y + 32, tw, size * (0.95 if it_ else 1), italic=it_, a=0.9 if it_ else 1, lead=1.4) + 12
+    if need > avail: print('   page %d (%s): text does not fit even at the smallest size' % (pageno, r['name']))
+    wreck_page.size = size
+    # sources (and a video link) at the foot
     if vid:
-        fy = min(fy, H - 86 - qs)
         qr(S, vid[1], W - M - qs, H - 80 - qs, qs)
         S.font(SANS, 10.5); S.text('WATCH THE STORY', W - M - qs - 16, H - 80 - qs + 14, COAST, 1, 'right', tracking=1.8)
         yy = H - 80 - qs + 32; S.font(SANS, 11.5)
@@ -132,10 +137,11 @@ def wreck_page(S, r, g, rows, pageno, lake):
     for s_ in src:
         S.font(SANS, 10.8, bold=True); S.text(s_['name'], M, fy, INK, 0.9); nw = S.width(s_['name'])
         S.font(SANS, 9.6); u = s_['url'].replace('https://', '').replace('http://', '')
-        maxw = (W - 2 * M - (qs + 290 if vid else 0)) - nw - 10
+        maxw = (W - 2 * M - (qs + 300 if vid else 0)) - nw - 10
         while S.width(u) > maxw and len(u) > 12: u = u[:-2]
         if u != s_['url'].replace('https://', '').replace('http://', ''): u += '…'
-        S.text(u, M + nw + 10, fy, MUTED); fy += 15
+        if maxw > 90: S.text(u, M + nw + 10, fy, MUTED)
+        fy += 15
     return y
 
 
@@ -153,17 +159,17 @@ def build(out, page=None, px=None):
         if p[0] == 'lake': num[p[1][0]] = i + 1
         if p[0] in ('videos', 'credits'): num[p[0]] = i + 1
     surf, cr = surface(out, 8.5, 11, W, px)
-    S = Sheet(cr, W, H, (0, 0, W, H), (41, 49.3, -93, -75.5)); worst = 0
+    S = Sheet(cr, W, H, (0, 0, W, H), (41, 49.3, -93, -75.5)); worst = 0; sizes = []
     for i, p in enumerate(pages):
         if page and i + 1 != page: continue
         if p[0] == 'wreck':
             y = wreck_page(S, p[1], guide.get(p[1]['id'], {}), rows, i + 1, p[2]); worst = max(worst, y)
-            if y > H - 190: print('   page %d (%s): text ends at %d, close to the sources block' % (i + 1, p[1]['name'], y))
+            sizes.append(wreck_page.size)
         else:
             FRONT[p[0]](S, rows, i + 1, num, *p[1:])
         if out.endswith('.pdf'): cr.show_page()
     if out.endswith('.png'): surf.write_to_png(out)
-    surf.finish(); print('pages', len(pages), 'lowest text', int(worst))
+    surf.finish(); print('pages', len(pages), 'lowest text', int(worst), 'body sizes', sorted(set(sizes)), 'smallest on', sizes.count(min(sizes)) if sizes else 0, 'pages')
 
 
 def h1(S, t, y, size=40):
