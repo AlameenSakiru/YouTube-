@@ -299,6 +299,71 @@ def chapter_overlay_log(sec, title):
     return overlay(draw)
 
 
+def watermark_survey(path):
+    """Video 10 (survey chart): the channel name top right in light caps, with a small sonar ping."""
+    import cairo, math
+    s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); cr = cairo.Context(s)
+    cr.select_font_face('Inter Display Light', 0, 0); cr.set_font_size(28)
+    label = CHANNEL.upper(); tr = 5
+    w = sum(cr.text_extents(ch).x_advance for ch in label) + tr * (len(label) - 1)
+    x0 = W - 112 - w; y = 112
+    for dx, col in ((2, (0, 0, 0, 0.5)), (0, (1, 1, 1, 0.82))):
+        cr.set_source_rgba(*col); x = x0
+        for ch in label:
+            cr.move_to(x + dx, y + dx); cr.show_text(ch); x += cr.text_extents(ch).x_advance + tr
+    cx, cy = x0 - 30, y - 10
+    cr.set_source_rgba(*ACC, 0.95); cr.arc(cx, cy, 5, 0, 2 * math.pi); cr.fill()
+    cr.set_line_width(2); cr.arc(cx, cy, 13, -0.9, 0.9); cr.stroke(); cr.arc(cx, cy, 13, math.pi - 0.9, math.pi + 0.9); cr.stroke()
+    s.write_to_png(path)
+
+
+def lower_third_survey(title, sub):
+    """Video 10: a source tag bottom right, like a chart's source note: ILLUSTRATION over a short line of text."""
+    import cairo
+    def draw(cr):
+        g = cairo.LinearGradient(W, H, W - 300, H - 300); g.add_color_stop_rgba(0, 0.02, 0.05, 0.08, 0.72); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+        cr.set_source(g); cr.rectangle(W - 1120, H - 260, 1120, 260); cr.fill()
+        cr.select_font_face('Bitstream Charter', 1, 0); cr.set_font_size(34)
+        sw = cr.text_extents(sub).x_advance
+        cr.set_source_rgba(0, 0, 0, 0.5); cr.move_to(W - 110 - sw + 2, H - 106); cr.show_text(sub)
+        cr.set_source_rgba(0.94, 0.95, 0.95, 0.96); cr.move_to(W - 110 - sw, H - 108); cr.show_text(sub)
+        cr.select_font_face('JetBrains Mono', 0, 1); cr.set_font_size(26)
+        lab = title.upper(); tr = 3
+        lw = sum(cr.text_extents(ch).x_advance for ch in lab) + tr * (len(lab) - 1)
+        x = W - 110 - lw; cr.set_source_rgba(*ACC, 1)
+        for ch in lab:
+            cr.move_to(x, H - 158); cr.show_text(ch); x += cr.text_extents(ch).x_advance + tr
+        cr.set_line_width(2); cr.move_to(W - 110 - lw - 70, H - 167); cr.line_to(W - 110 - lw - 18, H - 167); cr.stroke()
+    return overlay(draw)
+
+
+def chapter_overlay_survey(sec, title):
+    """Video 10: the chapter low in the middle, over a sounding line with depth ticks: CHART 03 OF 12."""
+    import cairo
+    def draw(cr):
+        g = cairo.LinearGradient(0, H, 0, H - 400); g.add_color_stop_rgba(0, 0.02, 0.05, 0.08, 0.78); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+        cr.set_source(g); cr.rectangle(0, H - 400, W, 400); cr.fill()
+        cr.select_font_face('JetBrains Mono', 0, 1); cr.set_font_size(24)
+        lab = 'CHART %02d OF 12' % sec; tr = 4
+        lw = sum(cr.text_extents(ch).x_advance for ch in lab) + tr * (len(lab) - 1)
+        x = W / 2 - lw / 2; cr.set_source_rgba(*ACC, 1)
+        for ch in lab:
+            cr.move_to(x, H - 250); cr.show_text(ch); x += cr.text_extents(ch).x_advance + tr
+        cr.select_font_face('Inter Display Light', 0, 0); cr.set_font_size(88)
+        tw = cr.text_extents(title).x_advance
+        cr.set_source_rgba(0, 0, 0, 0.45); cr.move_to(W / 2 - tw / 2 + 2, H - 148); cr.show_text(title)
+        cr.set_source_rgba(0.95, 0.96, 0.96, 1); cr.move_to(W / 2 - tw / 2, H - 150); cr.show_text(title)
+        L = max(tw, 520) / 2 + 60; y = H - 112
+        cr.set_source_rgba(*ACC2, 0.75); cr.set_line_width(2); cr.move_to(W / 2 - L, y); cr.line_to(W / 2 + L, y); cr.stroke()
+        k = 0
+        xx = W / 2 - L
+        while xx <= W / 2 + L + 0.1:
+            h_ = 14 if k % 5 == 0 else 7
+            cr.move_to(xx, y); cr.line_to(xx, y + h_); cr.stroke(); xx += 24; k += 1
+        cr.set_source_rgba(*ACC, 1); cr.arc(W / 2, y, 6, 0, 6.2832); cr.fill()
+    return overlay(draw)
+
+
 _GRAIN_IMG = None
 
 
@@ -377,7 +442,7 @@ def image_producer(g):
         fr = im.transform((W, H), Image.EXTENT, (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2), Image.BILINEAR)
         a = np.asarray(fr, np.float32) * vig
         if GRADE == 'bright': a = grade_bright(a, i)
-        elif FORMAT in ('casefile', 'log'): a = grade(a, i)
+        elif FORMAT in ('casefile', 'log', 'survey'): a = grade(a, i)
         return a
     return f
 
@@ -439,16 +504,19 @@ def render_shot(job):
     lt = None
     key = g['img'] if g['kind'] == 'F' and g.get('img') in LOWER_THIRDS else g.get('cue') if g.get('cue') in LOWER_THIRDS else None
     LT_Y = (40, 300) if LT_POS == 'top' else (H - 340, H - 90)
+    LT_X = slice(W - 1120, W) if FORMAT == 'survey' else slice(0, 1120)
     if key is not None and g['kind'] != 'G':
-        lt = (lower_third_log if FORMAT == 'log' else lower_third_top if LT_POS == 'top' else lower_third_casefile if FORMAT == 'casefile' else lower_third)(*LOWER_THIRDS[key])
-        lt = (lt[0][LT_Y[0]:LT_Y[1], :1120], lt[1][LT_Y[0]:LT_Y[1], :1120])
-    lt0 = 4.0 if (g.get('chapter') and (LT_POS == 'top' or FORMAT == 'log')) else 0.6
+        lt = (lower_third_survey if FORMAT == 'survey' else lower_third_log if FORMAT == 'log' else lower_third_top if LT_POS == 'top'
+              else lower_third_casefile if FORMAT == 'casefile' else lower_third)(*LOWER_THIRDS[key])
+        lt = (lt[0][LT_Y[0]:LT_Y[1], LT_X], lt[1][LT_Y[0]:LT_Y[1], LT_X])
+    lt0 = 4.0 if (g.get('chapter') and (LT_POS == 'top' or FORMAT in ('log', 'survey'))) else 0.6
     cap, dep = overlays_for() if (CAPTIONS or DEPTH_KEYS) else (None, None)
     T0 = g['F0'] / FPS
     ch = None
     if g.get('chapter'):
-        if FORMAT == 'log':
-            ch = chapter_overlay_log(g['sec'], g['chapter']); ch = (ch[0][H - 400:], ch[1][H - 400:])
+        if FORMAT in ('log', 'survey'):
+            ch = (chapter_overlay_survey if FORMAT == 'survey' else chapter_overlay_log)(g['sec'], g['chapter'])
+            ch = (ch[0][H - 400:], ch[1][H - 400:])
         else:
             ch = chapter_overlay(g['sec'], g['chapter']); ch = (ch[0][:340], ch[1][:340])
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),
@@ -460,12 +528,12 @@ def render_shot(job):
         if lt is not None:
             al = min(1, max(0, (t - lt0) / 0.4)) * min(1, max(0, (min(g['dur_final'], lt0 + 4.9) - t) / 0.4))
             if al > 0:
-                r = a[LT_Y[0]:LT_Y[1], :1120] / 255
-                a[LT_Y[0]:LT_Y[1], :1120] = (r * (1 - lt[1] * al) + lt[0] * al) * 255
+                r = a[LT_Y[0]:LT_Y[1], LT_X] / 255
+                a[LT_Y[0]:LT_Y[1], LT_X] = (r * (1 - lt[1] * al) + lt[0] * al) * 255
         if ch is not None:
             al = min(1, max(0, (t - 0.35) / 0.4)) * min(1, max(0, (min(g['dur_final'] - 0.3, 3.6) - t) / 0.4))
             if al > 0:
-                cy = slice(H - 400, H) if FORMAT == 'log' else slice(0, 340)
+                cy = slice(H - 400, H) if FORMAT in ('log', 'survey') else slice(0, 340)
                 r = a[cy] / 255
                 a[cy] = (r * (1 - ch[1] * al) + ch[0] * al) * 255
         if i < k:
@@ -668,7 +736,8 @@ def video(out, to=None):
             f.write("file '%s'\n" % os.path.join(BUILD, 'clips', 'S%04d.mp4' % g['F0']))
     vid = os.path.join(BUILD, 'video-only.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', vid], check=True)
-    wm = os.path.join(BUILD, 'watermark.png'); (watermark_log if FORMAT == 'log' else watermark_casefile if FORMAT == 'casefile' else watermark_png)(wm)
+    wm = os.path.join(BUILD, 'watermark.png'); (watermark_survey if FORMAT == 'survey' else watermark_log if FORMAT == 'log'
+                                              else watermark_casefile if FORMAT == 'casefile' else watermark_png)(wm)
     aud = os.path.join(BUILD, 'mix.wav') if os.path.exists(os.path.join(BUILD, 'mix.wav')) else os.path.join(BUILD, 'voice.wav')
     end_card_start = tl['shots'][-1]['T']
     cmd = ['ffmpeg', '-v', 'error', '-y', '-i', vid, '-i', wm, '-i', aud,

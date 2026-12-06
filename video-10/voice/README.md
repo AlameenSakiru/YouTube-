@@ -27,3 +27,11 @@ Spliced: full.mp3 0 to 621.5 s, then fix-a, then full.mp3 630.8 to 782.4 s, then
 Sections, cut in the silences before each section's first word (s): 0, 51.91, 131.57, 167.03, 217.40, 278.26, 328.42, 415.99, 515.06, 628.29, 716.36, 793.63, 834.13. Files `01.mp3` to `12.mp3` (192 kb/s). Word timings: `word-timings.json` (`tools/align-voice.py`, 83 to 89 percent of words aligned per section; the rest are filled in between).
 
 Length: 13:54 of voice. To reach at least 15:00 the edit needs about 50 to 60 extra seconds: the usual dramatic pauses and end screen (about 30 s in video 9) plus longer pauses at the big moments and a slowdown of about 2 to 3 percent.
+
+## Slowed by 4% for the edit (6 December 2026)
+
+`01.mp3` to `12.mp3` are now the sections slowed by 4% (ffmpeg `rubberband=tempo=0.96:pitchq=quality`, pitch unchanged), cut from `fixed.wav` at the same points. The voice runs 869.3 s (14:29), about 161 words a minute, close to past videos (147 to 157). The section files at the original speed are in `original/`, with their word timings; `word-timings.json` is the same alignment with every time divided by 0.96.
+
+Rebuild a section (n from 1 to 12, cut points above): `ffmpeg -i fixed.wav -af "atrim=START:END,asetpts=N/SR/TB,rubberband=tempo=0.96:pitchq=quality" -ar 48000 -c:a libmp3lame -b:a 192k NN.mp3`. Put the trim inside the filter, before the slowdown: an `-ss`/`-to` on the output trims after it and undoes the slowdown.
+
+With the pauses in `../edit_config.py` (about 42 s, the longest at the lifeboat) and a 20 s end screen, the edit is 15:26.
