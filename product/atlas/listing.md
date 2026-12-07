@@ -6,6 +6,10 @@ Copy these into Selar (the selling site chosen on 7 December 2026). Upload `out/
 
 The Great Lakes Shipwreck Atlas (printable wall map, 5 lake maps, 62-page guidebook and 50 wreck cards)
 
+## Product images (Selar: up to 6, square, the first is the cover)
+
+In `store-images/`, in this order: `1-cover.jpg`, `2-wall-map.jpg`, `3-guidebook.jpg`, `4-lake-maps.jpg`, `5-wreck-cards.jpg` (all 1200 x 1200).
+
 ## Price
 
 - **$24** (US dollars).
