@@ -2,7 +2,7 @@
 
 Copy these into YouTube Studio when you upload `A Ship From 1894, Perfectly Preserved at the Bottom of Lake Huron.mp4`. Chapter times match the final cut (15:26 long).
 
-**Before you publish:** the video says the Shipwreck Atlas link is in the description and the pinned comment, at about 11:00 and at the end. Publish only once the Atlas is on sale on Nestuge, with its real link in place of `[ATLAS LINK]` below.
+**Before you publish:** the video says the Shipwreck Atlas link is in the description and the pinned comment, at about 11:00 and at the end. Publish only once the Atlas is on sale on Selar, with its real link in place of `[ATLAS LINK]` below.
 
 ## Title
 

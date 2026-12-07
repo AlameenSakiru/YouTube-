@@ -45,4 +45,4 @@ To change a fact: edit `wrecks.csv` or `guide.json`, then run the two build comm
 - Positions only where a public source publishes them. Grave sites and withheld positions (for example the Edmund Fitzgerald, Hamilton and Scourge) are shown as a general area only.
 - Deaths: a count only. No names and no detail.
 - "Recreational dive" and "technical dive" in the draft are sorted by depth (about 130 ft), not statements from a preserve. The guidebook must say so, and must tell readers to check local rules before visiting any wreck.
-- Selling site: Selar or Nestuge (Gumroad's payout to Nigeria is not sure).
+- Selling site: Selar (chosen 7 December 2026; Gumroad's payout to Nigeria is not sure, and Nestuge was tried first).

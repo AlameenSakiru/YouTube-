@@ -1,6 +1,6 @@
 # Store listing: The Great Lakes Shipwreck Atlas
 
-Copy these into the selling site (Nestuge or Selar). Upload `out/Great-Lakes-Shipwreck-Atlas.zip` as the product file and `out/cover.jpg` as the cover.
+Copy these into Selar (the selling site chosen on 7 December 2026). Upload `out/Great-Lakes-Shipwreck-Atlas.zip` as the product file and `out/cover.jpg` as the cover.
 
 ## Product name
 
@@ -70,7 +70,7 @@ If a file will not open or print, message us and we will help or refund you.
 
 Keep it honest: the link must go to the real product page, and the video must not promise anything the product does not contain. As far as I know, YouTube's "Includes paid promotion" box is for being paid by someone else, not for your own product; check the wording in YouTube Studio when you upload.
 
-## Nestuge brand form ("Tell us about your brand")
+## Nestuge brand form ("Tell us about your brand"; not used: the Atlas is sold on Selar)
 
 - **Brand name:** your own name, as on your payout bank account (the form requires it). Not "Great Lakes Files".
 - **Brand description:**
