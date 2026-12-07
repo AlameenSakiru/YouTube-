@@ -69,3 +69,17 @@ If a file will not open or print, message us and we will help or refund you.
 - "If you want these stories on your wall, the Shipwreck Atlas is linked below."
 
 Keep it honest: the link must go to the real product page, and the video must not promise anything the product does not contain. As far as I know, YouTube's "Includes paid promotion" box is for being paid by someone else, not for your own product; check the wording in YouTube Studio when you upload.
+
+## Nestuge brand form ("Tell us about your brand")
+
+- **Brand name:** your own name, as on your payout bank account (the form requires it). Not "Great Lakes Files".
+- **Brand description:**
+
+```
+I run Great Lakes Files, a YouTube documentary channel about the history, shipwrecks and science of the North American Great Lakes. The channel has over 4,400 subscribers and more than 480,000 views.
+
+I will use Nestuge to sell digital products to the channel's viewers. The first product is The Great Lakes Shipwreck Atlas: a set of printable maps and a PDF guidebook covering 50 shipwrecks across the five lakes. My customers are mainly in the United States and Canada and will pay in US dollars. Products will be linked from my video descriptions and pinned comments.
+```
+
+- **Primary website or social media profile:** https://www.youtube.com/@GreatLakesFiles
+- If they ask for proof that the channel is yours, a screenshot of your YouTube Studio dashboard is enough. Once verified, set a store or display name of "Great Lakes Files" if the settings allow it.
