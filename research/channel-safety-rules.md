@@ -90,7 +90,7 @@ From a creator's video on how channels are reviewed for "inauthentic or repetiti
 | 7 | Big text left ("HIS FAULT?") over the ships in fog |
 | 8 | Big text left ("2,000 FT BELOW") over the lake and the mine (the same wording shape as video 4) |
 | 9 | A left-right split: "1969" over an astronaut on the Moon, "1985" over the submarine at the bottom (years across the top, not big text on the left) |
-| 10 | (planned) One dark full-frame picture, the wreck low in the frame and empty black water above for one short line of text. Not big text on the left and not a split |
+| 10 | Big two-colour text across the top ("STILL STANDING", white and yellow, red underline) over a full-frame wreck lit by a robot's lights. A first try, "125 YEARS LOST", was dropped because it repeated video 6's "100 YEARS LOST". Video 11 should not use big text across the top: pick a split, no text, a small boxed label, a close-up detail or a map with one mark |
 
 ## Sources
 
