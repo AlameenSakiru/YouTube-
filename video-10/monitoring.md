@@ -1,0 +1,21 @@
+# Video 10 monitoring
+
+https://youtu.be/_dqsqXgBJXs
+
+Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thing at a time, judge after 48 hours, and if the click rate is under 4% after 1,000 impressions, change the title to the backup in [upload.md](upload.md) (keep the thumbnail) and wait another 48 hours.
+
+## What to watch on this video
+
+- **Riding the wave:** another channel's Ironton video ("NOAA Found a Schooner Standing Upright After 129 Years. Masts Still Up.", Last Known Depth TV) had 61K views in its first 9 days ([research/video-10-competition-2026-12-07.md](../research/video-10-competition-2026-12-07.md)). Watch for "Suggested videos" in the traffic sources: that is where viewers of that video would find this one.
+- **Click rate in the first 48 hours,** against videos 7 (strong) and 9 (3.3% at 15 hours). Thumbnail: "STILL STANDING" in big two-colour text over the wreck lit by a robot.
+- **Retention:** the opening (the standing wreck, two questions and the promise of "one more thing" at the stern), the Moonlight side story (6:07 to 7:41), and the lifeboat reveal (about 13:55).
+- **The Atlas:** the first video with the Atlas link (description, pinned comment, at 11:03 and 15:00). Watch Selar for sales and the comments for reactions to the plug.
+- **The length:** the first video built to 15 minutes or more (15:26, voice slowed 4%). Watch average view duration against videos 7 and 9.
+- **Comments:** divers, historians and sanctuary staff may correct details. Thank them and keep to the sources (the towline "snapped" in some accounts; the video gives NOAA's account and says the accounts differ).
+
+## Log
+
+| Date (UTC) | Change | Why | Result after 48 hours |
+|---|---|---|---|
+| 2026-12-07 about 21:30 | Published (time from the public "1h ago" at 22:37) with the "STILL STANDING" thumbnail, subtitles file, NOAA footage link and Atlas link in the description | | |
+| 2026-12-07 22:37 | No change | 54 public views in about the first hour (video 9 had 33 in its first hour) | |
