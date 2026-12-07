@@ -8,7 +8,8 @@ Copy these into YouTube Studio when you upload `A Ship From 1894, Perfectly Pres
 
 A Ship From 1894, Perfectly Preserved at the Bottom of Lake Huron
 
-- Backup: 125 Years at the Bottom of Lake Huron, and She's Still Standing
+- Backup: She Sank in 1894. NOAA Found Her Still Standing, 125 Years Later (closest to the Ironton video that is doing well right now; see [research/video-10-competition-2026-12-07.md](../research/video-10-competition-2026-12-07.md))
+- Second backup: 125 Years at the Bottom of Lake Huron, and She's Still Standing
 - "Perfectly preserved shipwreck" and "bottom of lake huron" are both phrases YouTube suggests as people type (checked 6 December 2026). NOAA's own words are "magnificently preserved", "pristine" and "almost ready to load cargo".
 
 ## Description
