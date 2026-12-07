@@ -43,26 +43,27 @@ def build():
     sans = '/usr/share/fonts/opentype/inter/Inter-SemiBold.otf'
     for name, (W, H) in (('cover.jpg', (1600, 1000)), ('cover-square.jpg', (1200, 1200))):
         c = table(W, H); sq = W == H
-        mw = 1040 if not sq else 1010; m = wall.resize((mw, int(mw * wall.height / wall.width)), Image.LANCZOS)
-        drop(c, m, 46 if not sq else 60, 60 if not sq else 70, angle=2.2, border=14)
+        mw = 1040 if not sq else 980; m = wall.resize((mw, int(mw * wall.height / wall.width)), Image.LANCZOS)
+        drop(c, m, 46 if not sq else 84, 60 if not sq else 46, angle=2.2, border=14)
         gw = 300 if not sq else 290
         a = g1.resize((gw, int(gw * g1.height / g1.width)), Image.LANCZOS); b = g2.resize((gw, int(gw * g2.height / g2.width)), Image.LANCZOS)
         if not sq:
             drop(c, b, 1232, 250, angle=-7, border=0); drop(c, a, 1060, 200, angle=4)
-            for i, (k, x, y, ang) in enumerate(((1, 1030, 700, 9), (4, 1180, 712, 1), (5, 1330, 700, -8))):
-                cd = card(k).resize((178, 249), Image.LANCZOS); drop(c, cd, x, y, angle=ang, blur=12, off=(6, 9))
+            for i, (k, x, y, ang) in enumerate(((1, 1036, 690, 6), (4, 1206, 700, 1), (5, 1376, 690, -6))):
+                cd = card(k).resize((162, 227), Image.LANCZOS); drop(c, cd, x, y, angle=ang, blur=12, off=(6, 9))
         else:
-            drop(c, b, 620, 690, angle=-6); drop(c, a, 420, 660, angle=4)
-            for i, (k, x, y, ang) in enumerate(((1, 60, 800, 8), (4, 190, 815, 0), (5, 320, 800, -8))):
-                cd = card(k).resize((178, 249), Image.LANCZOS); drop(c, cd, x, y, angle=ang, blur=12, off=(6, 9))
+            # the square cover: map on top, cards on the left, the guidebook on the right, and a clear band at the bottom for the text
+            drop(c, b, 800, 640, angle=-6); drop(c, a, 610, 618, angle=4)
+            for i, (k, x, y, ang) in enumerate(((1, 74, 780, 6), (4, 243, 790, 0), (5, 412, 780, -6))):
+                cd = card(k).resize((162, 227), Image.LANCZOS); drop(c, cd, x, y, angle=ang, blur=12, off=(6, 9))
         d = ImageDraw.Draw(c); f = ImageFont.truetype(sans, 30 if not sq else 27); f2 = ImageFont.truetype(sans, 21)
         t = 'Wall map  ·  5 lake maps  ·  62-page guidebook  ·  50 wreck cards'
         if not sq:
             d.text((60, H - 96), t, font=f, fill=(244, 238, 224)); d.text((60, H - 52), 'PRINTABLE DIGITAL DOWNLOAD', font=f2, fill=(160, 190, 200))
         else:
-            d.text((W - 60, 796), 'Wall map', font=f, fill=(244, 238, 224), anchor='ra'); d.text((W - 60, 838), '5 lake maps', font=f, fill=(244, 238, 224), anchor='ra')
-            d.text((W - 60, 880), '62-page guidebook', font=f, fill=(244, 238, 224), anchor='ra'); d.text((W - 60, 922), '50 wreck cards', font=f, fill=(244, 238, 224), anchor='ra')
-            d.text((W - 60, 1010), 'PRINTABLE DIGITAL DOWNLOAD', font=f2, fill=(160, 190, 200), anchor='ra')
+            f = ImageFont.truetype(sans, 30)
+            d.text((W / 2, 1112), t, font=f, fill=(244, 238, 224), anchor='ms')
+            d.text((W / 2, 1156), 'PRINTABLE DIGITAL DOWNLOAD', font=f2, fill=(160, 190, 200), anchor='ms')
         c.convert('RGB').save(os.path.join(HERE, 'out', name), quality=92); print(name, c.size)
 
 
