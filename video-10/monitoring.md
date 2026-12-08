@@ -29,3 +29,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-08 14:36 | No change | 3,740 public views after about 17 hours, 122 an hour (9:30 AM in New York; videos 4 and 3 at 141 and 20 an hour). Steady through the US morning | |
 | 2026-12-08 16:36 | No change | 4,191 public views after about 19 hours, 225 an hour (up from 122 as the US afternoon starts). Second climb of the day | Rising again |
 | 2026-12-08 18:36 | No change | 4,529 public views after about 21 hours, 169 an hour (down a little from 225; 1:30 PM in New York). On course for about 5,000 at 24 hours, ahead of video 7 (about 4,000) | |
+| 2026-12-08 20:36 | No change | First-day check: 4,907 public views after about 23 hours, 189 an hour. Best first day since video 4: video 7 had about 4,000 at 24 hours, video 8 about 1,900 and video 9 about 474. Subscribers 4,520 at launch to 4,630 (+110 in 23 hours, channel-wide) | Best first day since video 4 |
