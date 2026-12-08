@@ -26,3 +26,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-08 08:36 | No change | Passed 3,000: 3,054 public views after about 11 hours, 473 an hour (down from 563 at 3:30 AM in New York, still strong) | |
 | 2026-12-08 10:36 | No change | 3,291 public views after about 13 hours, 118 an hour. The drop is the US overnight low (5:30 AM in New York): videos 4 and 3 fell even more (to 97 and 14 an hour). Judge the morning rise at the next checks | Overnight low |
 | 2026-12-08 12:36 | No change | 3,497 public views after about 15 hours, 103 an hour (7:30 AM in New York, still the morning low; videos 4 and 3 are at 84 and 45 an hour) | |
+| 2026-12-08 14:36 | No change | 3,740 public views after about 17 hours, 122 an hour (9:30 AM in New York; videos 4 and 3 at 141 and 20 an hour). Steady through the US morning | |
