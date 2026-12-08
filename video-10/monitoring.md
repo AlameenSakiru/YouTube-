@@ -20,3 +20,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-07 about 21:30 | Published (time from the public "1h ago" at 22:37) with the "STILL STANDING" thumbnail, subtitles file, NOAA footage link and Atlas link in the description | | |
 | 2026-12-07 22:37 | No change | 54 public views in about the first hour (video 9 had 33 in its first hour) | |
 | 2026-12-08 00:37 | No change | 241 public views after about 3 hours (94 an hour). Video 9 had 196 at 3 hours, video 7 had 321 | |
+| 2026-12-08 02:37 | No change | 530 public views after about 5 hours, 144 an hour (up from 94). Video 9 had 245 at 5 hours, video 8 about 119 at 4.5 hours. Subscribers +30 in 2 hours | Rising |
