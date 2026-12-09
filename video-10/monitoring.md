@@ -33,3 +33,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-08 22:36 | No change | Passed 5,000: 5,288 public views at about 25 hours, steady at 190 an hour | Milestone |
 | 2026-12-09 04:38 | No change | Passed 7,000: 7,115 public views at about 31 hours, 393 an hour (up from 225 and 291 earlier in the US evening): a second, bigger climb than the first night (563 at the peak) is possible | Rising again |
 | 2026-12-09 06:36 | No change | 7,986 public views at about 33 hours, 441 an hour (225, 291, 393, now 441 through the US night): still climbing, close to 8,000 | Rising |
+| 2026-12-09 10:36 | No change | Passed 9,000: 9,050 views at about 37 hours (exact count), about 200 an hour in the US early morning | Milestone |
