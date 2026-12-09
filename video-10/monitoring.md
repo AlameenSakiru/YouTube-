@@ -31,3 +31,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-08 18:36 | No change | 4,529 public views after about 21 hours, 169 an hour (down a little from 225; 1:30 PM in New York). On course for about 5,000 at 24 hours, ahead of video 7 (about 4,000) | |
 | 2026-12-08 20:36 | No change | First-day check: 4,907 public views after about 23 hours, 189 an hour. Best first day since video 4: video 7 had about 4,000 at 24 hours, video 8 1,861 at 26.5 hours and video 9 474 at 24 hours. Subscribers 4,520 at launch to 4,630 (+110 in 23 hours, channel-wide) | Best first day since video 4 |
 | 2026-12-08 22:36 | No change | Passed 5,000: 5,288 public views at about 25 hours, steady at 190 an hour | Milestone |
+| 2026-12-09 04:38 | No change | Passed 7,000: 7,115 public views at about 31 hours, 393 an hour (up from 225 and 291 earlier in the US evening): a second, bigger climb than the first night (563 at the peak) is possible | Rising again |
