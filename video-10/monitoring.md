@@ -35,3 +35,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-09 06:36 | No change | 7,986 public views at about 33 hours, 441 an hour (225, 291, 393, now 441 through the US night): still climbing, close to 8,000 | Rising |
 | 2026-12-09 10:36 | No change | Passed 9,000: 9,050 views at about 37 hours (exact count), about 200 an hour in the US early morning | Milestone |
 | 2026-12-09 14:36 | No change | Passed 10,000: 10,243 public views at about 41 hours, 394 an hour at 9:30 AM in New York (the same hour yesterday it was 122). Subscribers 4,720 (+200 since launch, channel-wide) | Milestone |
+| 2026-12-09 18:36 | No change | 11,974 public views at about 45 hours, 473 an hour at 1:30 PM in New York (392, 394, now 473; the same hour yesterday it was 169). Climbing in the US daytime for the first time, near the first-night peak (563) | Rising |
