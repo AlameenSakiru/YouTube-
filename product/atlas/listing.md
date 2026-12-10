@@ -88,6 +88,30 @@ I will use Nestuge to sell digital products to the channel's viewers. The first 
 - **Primary website or social media profile:** https://www.youtube.com/@GreatLakesFiles
 - If they ask for proof that the channel is yours, a screenshot of your YouTube Studio dashboard is enough. Once verified, set a store or display name of "Great Lakes Files" if the settings allow it.
 
+## Gumroad (added 10 December 2026, as a second store beside Selar)
+
+Check the payout first: in Gumroad, Settings, Payments, make sure your country and a bank account or PayPal account you can actually receive money in are accepted. If Gumroad cannot pay you out, do not publish there (this was the reason Selar was chosen).
+
+| Gumroad field | What to put |
+|---|---|
+| Product type | Digital product |
+| Name | The Great Lakes Shipwreck Atlas |
+| URL | `shipwreck-atlas` |
+| Price | $24, the same as on Selar. Leave "pay what you want" off |
+| Cover | `out/cover.jpg` (1600 x 1000), then `store-images/2-wall-map.jpg` to `5-wreck-cards.jpg` |
+| Thumbnail (square) | `out/cover-square.jpg` (1200 x 1200) |
+| Description | The full description above, unchanged |
+| Call to action | "I want this!" |
+| Summary ("You'll get...") | A printable wall map, five lake maps, a 62-page guidebook and 50 wreck cards (PDF, about 26 MB) |
+| Additional details | Format: PDF (zip) / Wrecks: 50 / Guidebook: 62 pages / Wall map: up to 36 x 24 in / Information as of: December 2026 |
+| Content (the file) | `out/Great-Lakes-Shipwreck-Atlas.zip` |
+| Receipt message | Thank you! Open "START HERE.pdf" first: it says what is in each folder and how to print it. If a file will not open or print, reply to this email and we will help or refund you. |
+| Refund policy | Refunds within 30 days if a file will not open or print |
+| Category | Education (or the closest history or maps category offered) |
+| Tags | great lakes, shipwrecks, printable map, maritime history, wall art |
+
+After publishing, test it once: buy it with a 100% discount code, check the download opens, then delete the code. Use one link in the videos (Selar or Gumroad), not both.
+
 ## Live on Selar (7 December 2026)
 
 https://selar.com/p659765511?currency=USD (the `?currency=USD` part makes the page show dollars, whoever opens it).
