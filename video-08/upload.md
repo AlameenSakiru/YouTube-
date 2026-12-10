@@ -4,7 +4,7 @@ Copy these into YouTube Studio when you upload `The Great Lakes Are Hiding an An
 
 ## Title
 
-The Great Lakes Are Hiding an Ancient Sea of Salt, and Water Has Broken Into It
+Water Has Broken Into Ohio's Salt Mine Under Lake Erie (live from 10 December 2026; first published as "The Great Lakes Are Hiding an Ancient Sea of Salt, and Water Has Broken Into It")
 
 Backup, if the click rate is under 4% after 48 hours (change the title only, keep the thumbnail, then wait another 48 hours):
 

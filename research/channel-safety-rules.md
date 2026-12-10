@@ -64,7 +64,7 @@ The user asked to keep a note of repeated patterns. The two-in-a-row rule (rule 
 | 5 | "We Drained" (retired) | We Drained the Edmund Fitzgerald's Graveyard. Here's What Was Hidden. | Same as video 4 |
 | 6 | Investigation (single-ship mystery) | A Ship Vanished in Lake Superior in 1913. It Was Found 100 Years Later. | Two sentences: "A ship [event] in [place]. [Twist]." |
 | 7 | Investigation (single-ship, with a verdict) | A Freighter Sank Near the Mackinac Bridge. Her Captain Took the Blame. | **Same as video 6** (second in a row) |
-| 8 | Journey down (geology and a mine today) | The Great Lakes Are Hiding an Ancient Sea of Salt, and Water Has Broken Into It | "The [place] Are Hiding [X], and [twist]" |
+| 8 | Journey down (geology and a mine today) | Water Has Broken Into Ohio's Salt Mine Under Lake Erie (retitled 10 Dec; first "The Great Lakes Are Hiding an Ancient Sea of Salt, and Water Has Broken Into It") | Plain statement of a news event with a named place (first: "The [place] Are Hiding [X], and [twist]") |
 | 9 (planned) | Three visits and a missing time capsule (two timelines, 1985 to 1987 and 2026) | People Reached the Moon Before the Very Bottom of Lake Superior | "[A] happened before [B]" |
 
 **Same-pattern warning for video 8:** videos 6 and 7 share both the format (investigation) and the title shape (two sentences: a ship, a place, then a twist). Video 8 must use a **different format** (for example a history explainer or a "how it works" story; the WWII carriers on Lake Michigan suit this) **and a different title shape** (not "A [ship] [verb] … . [Twist]."). Video 9 can return to an investigation.
