@@ -52,3 +52,19 @@ The studies disagree on the day but agree on the method: publish a few hours bef
 - Recheck this once Studio's "When your viewers are on YouTube" card appears for the channel.
 
 Sources: Buffer and RecurPost via Mubert and RecurPost (https://mubert.com/blog/best-time-to-post-on-youtube, https://recurpost.com/blog/best-time-to-post-on-youtube/), PostEverywhere (https://posteverywhere.ai/blog/best-time-to-post-on-youtube), YouTube Help, Understand your audience (https://support.google.com/youtube/answer/9314416), YouTube Help, Tips to learn what viewers are watching (https://support.google.com/youtube/answer/13616337).
+
+## Recheck with Studio's own card (10 December 2026)
+
+The user sent Studio's "When your viewers are on YouTube" card (last 28 days, shown in the user's time, GMT+1). In the dark theme the palest cells are the busiest hours and the darkest the quietest.
+
+| Your time (GMT+1) | UTC | New York | Viewers online |
+|---|---|---|---|
+| 12 am to 4 am | 23:00 to 03:00 | 6 pm to 10 pm | Most (every night) |
+| 4 am to 6 am | 03:00 to 05:00 | 10 pm to midnight | Falling |
+| 6 am to about 2 pm | 05:00 to 13:00 | midnight to 8 am | Fewest |
+| 2 pm to 7 pm (weekdays to about 9 pm) | 13:00 to 18:00 | 8 am to 1 pm | Rising |
+| 7 pm to midnight (weekends from 5 pm) | 18:00 to 23:00 | 1 pm to 6 pm | High |
+
+Weekends rise earlier (from about 5 pm GMT+1, 11 am in New York) and Sunday afternoon in New York is already near the peak. Monday and Tuesday start later (about 3 pm GMT+1).
+
+The card confirms the decision above: weekdays at 19:00 UTC (8 pm in the user's time, 2 pm in New York), about four hours before the nightly peak; weekends at 15:00 UTC (4 pm in the user's time, 10 am in New York), just before the earlier weekend rise. Video 11: a weekday, 19:00 UTC.
