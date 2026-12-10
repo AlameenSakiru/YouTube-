@@ -2,7 +2,7 @@
 
 Copy these into YouTube Studio when you upload `A Ship From 1894, Perfectly Preserved at the Bottom of Lake Huron.mp4`. Chapter times match the final cut (15:26 long).
 
-**The Atlas is on sale** (since 7 December 2026): https://selar.com/p659765511?currency=USD. The video says the link is in the description and the pinned comment, at 11:03 and 15:00; both are filled in below.
+**The Atlas is on sale** (Selar since 7 December 2026; Gumroad since 10 December, the link used from then on): https://greatlakesfiles.gumroad.com/l/shipwreck-atlas. The video says the link is in the description and the pinned comment, at 11:03 and 15:00; both are filled in below.
 
 ## Title
 
@@ -22,7 +22,7 @@ NOAA's announcement: https://sanctuaries.noaa.gov/news/mar23/ironton-discovery.h
 
 The pictures in this video are AI illustrations, not photographs or footage of the real wrecks. The night scenes from 1894 are reconstructions: no photographs of that night exist. The maps, ship drawings, sonar pictures and point cloud are simplified drawings, and the wreck positions on the maps are approximate, because NOAA does not publish them.
 
-The Ironton is No. 15 in our Great Lakes Shipwreck Atlas, a wall map and guidebook you can print at home: https://selar.com/p659765511?currency=USD
+The Ironton is No. 15 in our Great Lakes Shipwreck Atlas, a wall map and guidebook you can print at home: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas
 
 0:00 Still standing
 1:00 Shipwreck Alley
@@ -76,7 +76,7 @@ From YouTube's own search suggestions on 6 December 2026, most-searched first, t
 
 > If you had been on the Moonlight that night, with the wind pushing you toward the Kershaw, would you have cut the rope?
 >
-> The Ironton is No. 15 in our Great Lakes Shipwreck Atlas, a wall map and guidebook you can print at home: https://selar.com/p659765511?currency=USD
+> The Ironton is No. 15 in our Great Lakes Shipwreck Atlas, a wall map and guidebook you can print at home: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas
 >
 > NOAA's real footage of the Ironton and her lifeboat: https://www.youtube.com/watch?v=jPpXqfApYw4
 

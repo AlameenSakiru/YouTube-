@@ -112,15 +112,21 @@ Check the payout first: in Gumroad, Settings, Payments, make sure your country a
 
 After publishing, test it once: buy it with a 100% discount code, check the download opens, then delete the code. Use one link in the videos (Selar or Gumroad), not both.
 
+## Live on Gumroad (10 December 2026): the link to use in videos
+
+https://greatlakesfiles.gumroad.com/l/shipwreck-atlas
+
+Selar stays live as a second store (https://selar.com/p659765511?currency=USD), but the videos, pinned comments and the About page use the Gumroad link only.
+
 ## Live on Selar (7 December 2026)
 
 https://selar.com/p659765511?currency=USD (the `?currency=USD` part makes the page show dollars, whoever opens it).
 
-Lines to add to the older videos (description, and the pinned comment where there is one). Each names only wrecks that are in the Atlas:
+Lines to add to the older videos (description, and the pinned comment where there is one). Each names only wrecks that are in the Atlas (switched to the Gumroad link on 10 December 2026):
 
-- **Video 3** (the Edmund Fitzgerald): "The Edmund Fitzgerald is No. 1 in our Great Lakes Shipwreck Atlas, a wall map and guidebook of 50 wrecks you can print at home: https://selar.com/p659765511?currency=USD"
+- **Video 3** (the Edmund Fitzgerald): "The Edmund Fitzgerald is No. 1 in our Great Lakes Shipwreck Atlas, a wall map and guidebook of 50 wrecks you can print at home: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas"
 - **Video 5** (the Edmund Fitzgerald's graveyard): the same line as video 3.
-- **Video 6** (the Henry B. Smith): "The Henry B. Smith is No. 2 in our Great Lakes Shipwreck Atlas, a wall map and guidebook of 50 wrecks you can print at home: https://selar.com/p659765511?currency=USD"
-- **Video 7** (the Cedarville): "The Cedarville (No. 13) and the Carl D. Bradley (No. 25) are both in our Great Lakes Shipwreck Atlas, a wall map and guidebook of 50 wrecks you can print at home: https://selar.com/p659765511?currency=USD"
-- **Video 4** (the Straits of Mackinac): "The Cedarville and other wrecks of the Straits are in our Great Lakes Shipwreck Atlas, a wall map and guidebook of 50 wrecks you can print at home: https://selar.com/p659765511?currency=USD"
+- **Video 6** (the Henry B. Smith): "The Henry B. Smith is No. 2 in our Great Lakes Shipwreck Atlas, a wall map and guidebook of 50 wrecks you can print at home: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas"
+- **Video 7** (the Cedarville): "The Cedarville (No. 13) and the Carl D. Bradley (No. 25) are both in our Great Lakes Shipwreck Atlas, a wall map and guidebook of 50 wrecks you can print at home: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas"
+- **Video 4** (the Straits of Mackinac): "The Cedarville and other wrecks of the Straits are in our Great Lakes Shipwreck Atlas, a wall map and guidebook of 50 wrecks you can print at home: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas"
 - **Channel About page, Links:** title "Great Lakes Shipwreck Atlas", the same link.
