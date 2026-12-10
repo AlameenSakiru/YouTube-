@@ -1,6 +1,6 @@
 # Fact file: SS Arthur M. Anderson (history, the night of 10 November 1975, and December 2026)
 
-Research date: 9 December 2026. Purpose: script source for a "Great Lakes Files" video.
+Research dates: 9 and 10 December 2026. Purpose: script source for a "Great Lakes Files" video.
 
 **How to read the tags**
 - **[O]** = I opened and read the source page myself in this session.
@@ -122,3 +122,250 @@ The Coast Guard Marine Board report, read in full for the Anderson passages, giv
 - Cooper's sworn testimony transcript and the full radio tape transcript were not opened.
 - The names of the Anderson's wheelsman and other unlicensed crew are not in the report narrative.
 - The exact time the Anderson anchored or stopped in Whitefish Bay is not given (only "abeam of Whitefish Point at 2059" and "had reached Whitefish Bay" by about 2100).
+
+---
+
+## 3. December 2026 and the lay-up from early 2025 (checked again on 10 December 2026)
+
+### Takeaway
+Reported by at least two outlets, but seen by me only as search summaries: tugs towed her from her Toledo lay-up berth to the Toledo shipyard (Ironhead Marine) on Tuesday 1 December 2026, and she was in the dry dock by Thursday 3 December for a five-year survey expected to take about a month. A return to service in 2027 is described everywhere as "possible" or "potential"; no owner statement, date or decision was found, and the Toledo Blade is summarised as saying no timeline has been announced. No report of a decision to scrap her was found at any point; the scrapping talk is fan speculation.
+
+### Cited Findings
+
+**What I could see directly [O]**
+- WTVG 13 Action News (Toledo) has three uploads on YouTube, seen in search listings: "Famous Great Lakes freighter begins a new chapter at Toledo Shipyard" (0:55; 53,841 views, "7 days ago" on 9 Dec); "Inside the new chapter for SS Arthur M. Anderson in Toledo" (3:24; 84,906 views at "1 day ago" on 9 Dec, 92,174 at "2 days ago" on 10 Dec); "Watch the SS Arthur Anderson move to dry dock for repairs | 13+ RAW VIDEO" (21:21; 13,069 then 16,049 views). [O, listing only; the videos themselves were not watched] — [video 1](https://www.youtube.com/watch?v=unXyj9WbNiU), [video 2](https://www.youtube.com/watch?v=UUHHyv39vfA), [video 3](https://www.youtube.com/watch?v=77YBZQLcYgQ).
+- Wikipedia: "She operated regular services from 2019 to 2024, and was laid up at the Torco dock in Toledo, Ohio on January 17, 2025. As of December 3, 2026, she is in dry dock at Ironhead Marine in Toledo, Ohio for a possible return to service in the 2027 shipping season." Infobox status: "In dry dock in Toledo, Ohio". [O] — [Wikipedia](https://en.wikipedia.org/wiki/SS_Arthur_M._Anderson). WARNING: these sentences carry no citation; the December wording was added by an anonymous editor on 9 December 2026 (08:29 to 08:36 UTC) with the summary "Updated status" [O] — [edit history](https://en.wikipedia.org/w/index.php?title=SS_Arthur_M._Anderson&action=history). It is not an independent source.
+
+**The tow, Tuesday 1 December 2026 [S]**
+- Boatnerd: an AIS report at 11:15 a.m. on 1 December showed "the tugs Minnesota and Michigan towing the steamer Arthur M. Anderson from her layup dock to Ironhead Shipyard in Toledo"; "the G-tugs Minnesota and Michigan towed [her] ... the morning of Dec. 1". [S] — [Boatnerd, "Arthur M. Anderson Towed to Toledo Shipyard"](https://www.boatnerd.com/news/arthur-m-anderson-towed-to-toledo-shipyard/). Second source [S]: WTVG says she was moved "with a little help from tugboats Minnesota and Michigan" to a dock at Ironhead Marine — [13abc, 1 Dec 2026](https://www.13abc.com/2026/12/01/famous-great-lakes-freighter-begins-new-chapter-toledo-shipyard/). Third [S]: the Toledo Blade says she "was towed Tuesday to a wharf next to the Toledo Shipyard" — [Toledo Blade, 1 Dec 2026, "Historic freighter moved toward Toledo drydock"](https://www.toledoblade.com/local/transportation/2026/12/01/historic-freighter-moved-toward-toledo-drydock/stories/20261201101).
+- The Great Lakes Commission's daily news (2 Dec) relayed WTVG: "This week the ship was moved to a dock at Ironhead Marine and will be moved to dry dock for inspection and regular maintenance later this week." [S] — [GLC](https://www.glc.org/dailynews/20261202-freighter-movement).
+- Ironhead Marine is on the Maumee River [S] — WTVG as summarised.
+
+**The dry dock, Thursday 3 December 2026 [S]**
+- Boatnerd (item dated 4 December): "The self-unloading bulk carrier Arthur M. Anderson was winched into the drydock at Ironhead Marine on Thursday. ... she will undergo her required five-year-inspection and repairs prior to a possible return to service in 2027." [S] — [Boatnerd, "Arthur M. Anderson Moved Into Drydock"](https://www.boatnerd.com/news/arthur-m-anderson-moved-into-drydock/). Second source [S]: WTVG, 7 December: she "has been towed to dry dock at Ironhead Marine and may soon sail on the Great Lakes again" — [13abc, 7 Dec 2026, "New chapter for famous Great Lakes freighter"](https://www.13abc.com/2026/12/07/new-chapter-famous-great-lakes-freighter/). Wikipedia's unsourced "As of December 3" agrees [O].
+- DISAGREEMENTS in the wording of the move: "to Ironhead Shipyard" (Boatnerd) / "to a dock at Ironhead Marine" (WTVG, 1 Dec) / "to a wharf next to the Toledo Shipyard" (Blade); one summary of the 7 December WTVG story says she was "moved to the Interlake dock at the Toledo Shipyard last week before going to dry dock" (unclear, unverified). Boatnerd's "Lake Erie Ports" column for 1 December is summarised as already saying she "has been moved to dry dock", two days before the winching. All agree on the sequence: tow on 1 December, dry dock later that week. Whether she was pulled into the dock by winches, tugs or both is single-source (Boatnerd: "winched").
+
+**The work, and who said what [S]**
+- WTVG: she "will undergo a five-year inspection, regular maintenance and Coast Guard inspections"; "According to Ironhead, that work is expected to take about a month." — [13abc, 1 Dec](https://www.13abc.com/2026/12/01/famous-great-lakes-freighter-begins-new-chapter-toledo-shipyard/).
+- Tony LaMantia, named as president and owner of Ironhead Marine, said the dry dock lets crews reach parts that are usually under water; the work covers the bow and stern thrusters, propellers, hull, rudders and tail shafts. — [13abc, 7 Dec](https://www.13abc.com/2026/12/07/new-chapter-famous-great-lakes-freighter/). (Paraphrase from a summary; no verbatim quote available.)
+- Toledo Blade: she is "slated to be dry-docked for at least 30 days while inspection and repair required to maintain its insurance certificate, known as a five-year survey, are performed"; laid up "near Toledo's coal and iron ore docks since early 2025"; "the timeline for its return to active service has not been announced" (the last phrase is a summary's wording). — [Toledo Blade](https://www.toledoblade.com/local/transportation/2026/12/01/historic-freighter-moved-toward-toledo-drydock/stories/20261201101). DISAGREEMENT: "about a month" (WTVG) versus "at least 30 days" (Blade).
+- Boatnerd: "She will be put in the Ironhead Drydock and evaluated for a potential return to service in 2027. Philip R. Clarke may be drydocked after the Anderson. Both have been idle the past two seasons." Headline: "Arthur M. Anderson Towed to Drydock, May Return to Service in 2027". — [Boatnerd, 2 Dec](https://www.boatnerd.com/news/arthur-m-anderson-towed-to-drydock-may-return-to-service/).
+- The operator, before the tow: Capt. Richard A. Laskey, fleet manager for Key Lakes Inc./Great Lakes Fleet, told the Detroit Free Press in November 2026 that she had been in long-term lay-up in Toledo since 17 January 2025, "awaiting a return to service based on economic demand". [S, second-hand: an aggregator quoting the Free Press] — [NewsForce247](https://newsforce247.com/fitzgerald-witness-ship-arthur-m-anderson-towed-to-toledo-drydock-for-2027-evaluation/); the Free Press story is syndicated as "Arthur Anderson trailed Fitzgerald into fateful storm. Where is it now?" — [Yahoo/Detroit Free Press](https://www.yahoo.com/news/weather-news/articles/arthur-anderson-trailed-fitzgerald-fateful-110125310.html).
+- Not found (searched again 10 December): any December 2026 statement from Canadian National, Great Lakes Fleet, Key Lakes, the Toledo-Lucas County Port Authority or the U.S. Coast Guard; any survey result; any cost; any report dated 9 or 10 December. Boatnerd's 8 December Lake Erie column does not mention her [S].
+
+**What "five-year survey" means**
+- A cargo ship that spends at least six months of each year in fresh water goes into dry dock for a Coast Guard hull examination every five years; a single-hull ship in salt water every two and a half years. [S] — [WorldAtlas](https://www.worldatlas.com/lakes/how-long-a-great-lakes-freighter-lasts-before-it-is-scrapped.html). The matching rule text for passenger vessels (46 CFR 71.50-3: fresh water at least six months in every 12, dry-dock and internal structural examinations "at intervals not to exceed five years") was seen in a summary [S] — [46 CFR 71.50-3](https://www.law.cornell.edu/cfr/text/46/71.50-3); the cargo-vessel section is [46 CFR 91.40-3](https://www.law.cornell.edu/cfr/text/46/91.40-3) (text not seen).
+- Her previous one: "In April 2019, she was transferred to the nearby Fraser Shipyards for a five-year survey and refitting to prepare for her return to service." [O] — [Wikipedia](https://en.wikipedia.org/wiki/SS_Arthur_M._Anderson).
+
+**The lay-up from January 2025 and the scrapping talk**
+- Laid up at Toledo on Friday 17 January 2025 and not sailed since. [O, uncited sentence] — [Wikipedia](https://en.wikipedia.org/wiki/SS_Arthur_M._Anderson); [S] — [Boatnerd](https://www.boatnerd.com/news/arthur-m-anderson-towed-to-toledo-shipyard/). That is 683 days before the tow: "nearly two years" is accurate; "two years" is not.
+- Berth: "the Torco dock" [O, Wikipedia, uncited]; "near Toledo's coal and iron ore docks" [S, Blade].
+- Late 2024: she was unloading sand at Buffalo, N.Y., on 9 and 10 November 2024 (photo captions by Commons user WSRower) [O] — [Commons category](https://commons.wikimedia.org/wiki/Category:Arthur_M._Anderson_(ship,_1952)).
+- A shipkeeper stayed aboard: YouTube title "Interview aboard the Arthur M Anderson with Capt Sam Buchanan her Shipkeeper - Toledo, OH 04.13.25" [O, title only] — [video](https://www.youtube.com/watch?v=uJmFAk-cQAY).
+- November 2025 (50th anniversary of the Fitzgerald): Detroit TV reported she had sailed earlier and gone to Toledo for winter lay-up and "has not been out for the 2025 season". [S] — [WXYZ, 7 Nov 2025](https://www.wxyz.com/news/the-last-ship-to-have-contact-with-the-edmund-fitzgerald-was-still-sailing-earlier-this-year) (also cited by Wikipedia [O]). A Fox 17 headline says she "missed its first shipping season in 2025" [S] — [Fox 17](https://www.fox17online.com/news/local-news/michigan/the-last-ship-to-contact-the-edmund-fitzgerald-missed-its-first-shipping-season-in-2025). That headline is WRONG: she also sat out 2017, 2018 and half of 2019 (section 4).
+- 2026 season: laid up, as was the Cason J. Callaway. [S] — [WorldAtlas](https://www.worldatlas.com/lakes/the-oldest-freighter-still-working-the-great-lakes.html).
+- 31 August 2026: an article "Will the Historic Arthur M. Anderson Ever Sail Again?" is summarised as saying she "remains an active unit of the Great Lakes Fleet", that Key Lakes was carrying out an internal audit before any official action, and that no public statement had been made. [S, low-reliability outlet] — [The Scuba News](https://www.thescubanews.com/2026/08/31/will-the-historic-arthur-m-anderson-ever-sail-again/).
+- Scrapping: I found NO report that the owners decided or announced to scrap her. What exists is speculation: an undated change.org petition "Turn The Arthur M Anderson Into A Museum Ship Instead Of Scrapping Her", which itself only guesses the fleet "will probably within the next 10-20 years scrap her" [S] — [change.org](https://www.change.org/p/turn-the-arthur-m-anderson-into-a-museum-ship-instead-of-scrapping-her); and boatwatcher videos with question-mark titles: "Will the Anderson Return for the 2025-26 Season?" (TheP51Podcast, 31,650 views) and "The Last Departure for the Arthur M Anderson?" (Show me the Boats!, 5,471 views) [O, titles only].
+
+### Inferences
+- What the script can state as reported: "On 1 December 2026 two tugs moved her to the Toledo shipyard, and by 3 December she was in dry dock for her five-year survey, which the yard expects to take about a month." What it must hedge: "She may return in 2027; her owners have not said so." Do not say she "will" return, is "saved", or is "coming back".
+- Paying for a dry-docking and survey after 22 months idle shows the owners are keeping the option to sail her; it is not a commitment. The operator's last on-record position (November 2026) ties any return to "economic demand".
+- The 2019 survey followed by the 2026 one suggests her five-year certificate ran out around 2024, which fits the January 2025 lay-up. This is my inference; no source says it.
+- The Philip R. Clarke, her 1952 sister, "may" follow her into the dock (Boatnerd only): a possible second news hook, not confirmed.
+
+### Gaps
+- Every December 2026 detail is [S]. The reporters' names, the exact WTVG and Blade wording, LaMantia's verbatim words and any Ironhead or port authority quotes need the original pages.
+- Who owns the Toledo shipyard, and what "G-tugs" means (I believe Great Lakes Towing Co. tugs and a port-authority-owned yard, from background knowledge) were not sourced.
+- The Free Press article with Laskey's words was not opened; the quote reached me through an aggregator.
+
+---
+
+## 4. Later career: incidents, the 2017 to 2019 lay-up, the salute, honours
+
+### Takeaway
+Her documented later career has one well-sourced drama (five days beset in Lake Erie ice, February 2015) and one earlier long lay-up at Duluth (January 2017 to July 2019) from which she did return, the best precedent for 2027. The "salute" is real but is documented at Duluth on the 45th anniversary (10 November 2020), not as a standing Whitefish Point tradition.
+
+### Cited Findings
+- **February 2015, Lake Erie ice.** She "became stuck and stranded in several feet of ice in Lake Erie near Conneaut Harbor, Ohio", was "freed from the ice on February 21, 2015, after five days with the help of the Canadian Coast Guard vessel CCGS Griffon"; CCGS Samuel Risley was to escort her to Detroit; "USCGC Bristol Bay had also become stranded while attempting to free the ship from the up to 10-foot thick ice." [O] — [Wikipedia](https://en.wikipedia.org/wiki/SS_Arthur_M._Anderson). Second source [O]: U.S. Coast Guard caption, "The motor vessel Arthur M. Anderson is beset in ice near Ashtabula, Ohio, Feb. 19, 2015. The Canadian Coast Guard Ship Griffon, a 234-foot multi-mission medium icebreaker, and the U.S. Coast Guard Cutter Bristol Bay, a 140-foot ice-breaking tug, are coordinating assists efforts." — [Commons file](https://commons.wikimedia.org/wiki/File:Great_Lakes_laker_beset_in_ice_near_Ashtabula,_Ohio_150219-G-ZZ999-004.jpg). Press [S]: freed about 8:30 p.m. Saturday; bound for winter lay-up at Sturgeon Bay, Wisconsin — [gCaptain](https://gcaptain.com/canadian-coast-guard-frees-trapped-freighter-on-lake-erie/), [Maritime Executive](https://maritime-executive.com/article/famous-arthur-m-anderson-finally-reaches-wisconsin). DISAGREEMENT: "near Conneaut" (Wikipedia) versus "near Ashtabula" (Coast Guard); the two harbours are neighbours, so "off the Ohio shore of Lake Erie" is safe.
+- **April 1999, grounding.** She hit a rock in the channel leaving Rogers City, Michigan, after loading stone; part of the cargo was lightered into the Wolverine; repairs at Bay Shipbuilding, Sturgeon Bay. [S] — [Toronto Marine Historical Society "Scanner", 1999](https://images.maritimehistoryofthegreatlakes.ca/115936/page/5); the date 6 April 1999 comes from an aggregator [S, weak].
+- **Unverified:** a collision with the icebreaker USCGC Westwind off Ashtabula (undated, one low-quality aggregator) [S]. Do not use.
+- **Storm damage, 1975:** one lifeboat damaged by the seas (section 2) [O] — [Wikipedia: Fitzgerald](https://en.wikipedia.org/wiki/SS_Edmund_Fitzgerald), [Mining Gazette](https://www.mininggazette.com/news/local-news/2016/11/remembering-the-edmund-fitzgerald/).
+- **Lay-up 2017 to 2019.** "Put on long-term lay-up in Duluth, Minnesota on January 15, 2017, at the end of the 2016 shipping season"; April 2019 to Fraser Shipyards for a five-year survey and refit; "returned to service on July 25, 2019" (citing the Duluth News Tribune, 19 and 25 July 2019). [O] — [Wikipedia](https://en.wikipedia.org/wiki/SS_Arthur_M._Anderson). Second sources [S]: docked two seasons because of a slow iron ore market, moved in early April 2019 from the CN ore docks in Duluth to Fraser Shipyards in Superior — [Duluth Harbor Cam blog, 3 Apr 2019](https://www.duluthharborcam.com/2019/04/arthur-m-anderson-returning-to-service.html); "On July 25th, the Anderson departed Fraser Shipyards, Inc., and set sail for Two Harbors, MN to load flux pellets", the reactivation work being "quite extensive as a result of the long period of inactivity" — [Keystone "Safety Line", Fall 2019](https://www.keyship.com/wp-content/uploads/2024/03/2019-Fall-Safety-Line.pdf). A "$4 million refit" figure comes from one blog [S, weak].
+- **The salute.** On the 45th anniversary she gave "what's known as a Master's Salute (3 long and two short whistle blasts) to the lost vessel" at Duluth. [O] — [WGRD, 15 Aug 2021](https://wgrd.com/arthur-m-anderson-fans/). Second source [O, title and views only]: "Arthur M Anderson Master Salute to the Edmund Fitzgerald 11/10/2020", Duluth Harbor Cam, 1.23 million views — [YouTube](https://www.youtube.com/watch?v=ZDA8nF02Xy0); a blog adds that she arrived in a snowstorm and saluted again when leaving on 12 November [S] — [Titanic News Channel](https://titanicnewschannel.com/blog/arthur-anderson-master-salute-to-edmund-fitzgerald/). I found NO source for a regular salute at Whitefish Point; two searches returned nothing.
+- **Following.** A Facebook fan group "with more than 5 thousand members" (2021). [O] — [WGRD](https://wgrd.com/arthur-m-anderson-fans/). The Corps of Engineers calls her "a crowd favorite for her clean lines and connection with the Edmund Fitzgerald" [O] — [Commons file caption](https://commons.wikimedia.org/wiki/File:Arthur_M._Anderson.jpg).
+- **Honours.** The only formal recognition found is the Marine Board's own words: the response of the Anderson and the William Clay Ford "is considered exemplary and worthy of special note". [O] — [USCG report](https://archive.org/stream/DTIC_ADA049806/DTIC_ADA049806_djvu.txt). The William Clay Ford's crew received a plaque from the Great Lakes Maritime Institute [S] — [Michigan Public, 2015](https://www.michiganpublic.org/post/40-years-later-were-still-captivated-edmund-fitzgerald); nothing equivalent was found for the Anderson's crew.
+
+### Inferences
+- The 2017 to 2019 episode is the model for today's story: 30 months idle, a five-year survey in dry dock, then a return. It makes "may return in 2027" plausible without making it certain.
+
+### Gaps
+- No medal, award or plaque to the Anderson or her crew was found (one search). No Whitefish Point salute tradition was found. Boatnerd's incident list could not be opened.
+
+---
+
+## 5. People
+
+### Takeaway
+Captain Jesse Bernard "Bernie" Cooper commanded her that night and argued until his death in 1993 that the Fitzgerald was mortally damaged near the Caribou Island shoal hours before she sank; First Mate Morgan Clark was the last person to speak to the Fitzgerald. Biographical detail on both is thin in the sources that opened.
+
+### Cited Findings
+- Name: "Captain Jesse B. 'Bernie' Cooper" [O] — [Wikipedia: Fitzgerald](https://en.wikipedia.org/wiki/SS_Edmund_Fitzgerald); "Captain Jesse 'Bernie' Cooper, who was also one of the most experienced and respected captains on the Lakes" [O] — [Mining Gazette](https://www.mininggazette.com/news/local-news/2016/11/remembering-the-edmund-fitzgerald/); archive heading "Cooper, Jesse Bernard, Captain" [S] — [Bowling Green State University finding aid](https://lib-2023.bgsu.edu/findingaids/repositories/4/resources/2006).
+- Career: he "had commanded the Anderson for the past three seasons and was a thirty-eight-year veteran of Great Lakes shipping" [S; the summary did not say which page this came from]. Treat as unverified.
+- Later years: a speech on the sinking to the Wisconsin Marine Historical Society, Milwaukee, 7 November 1986 [S] — [BGSU](https://lib-2023.bgsu.edu/findingaids/repositories/4/resources/2006); an interview "from his retirement home in Florida" in which he said the memory still haunted him [S] — [Michigan Public](https://www.michiganpublic.org/post/listen-radio-transmission-night-edmund-fitzgeralds-sinking); filmed interview "Through the eyes of Capt. Cooper: The night the Edmund Fitzgerald went down" (Great Lakes Shipwreck Historical Society, 1.29 million views) [O, title only] — [YouTube](https://www.youtube.com/watch?v=3VXY6tuZ5eU).
+- Death: he "disagreed with that theory [hatch covers] until the day he died in 1993." [O] — [Mining Gazette](https://www.mininggazette.com/news/local-news/2016/11/remembering-the-edmund-fitzgerald/). Single source; no date, place or age found in three searches.
+- His view, in his words: "I don't care what anybody says. At 3:10 in the afternoon, she had either bottomed out or had a stress fracture in the hull. That's the only two possibilities. She was sinking from that time on." and "My theory is the water just finally built up on her, piling up on her bow." [O] — [Mining Gazette](https://www.mininggazette.com/news/local-news/2016/11/remembering-the-edmund-fitzgerald/). Note his "3:10" against the report's 1530 to 1535.
+- First Mate Morgan Clark: came on watch at 0400; took the "radars weren't working" call (1610 to 1615); gave the Fitzgerald her bearings; made the last call at about 1910. Second Mate Roy Anderson (1200 to 1600 watch) and Third Mate Bernard Dorobek (0800 to 1200 watch) are also named. [O] — [USCG report](https://archive.org/stream/DTIC_ADA049806/DTIC_ADA049806_djvu.txt). Second source for Clark's role [S]: Great Lakes Shipwreck Museum, "The Fateful Journey" — [shipwreckmuseum.com](https://www.shipwreckmuseum.com/edmund-fitzgerald/the-fateful-journey/). A letter to a newspaper claims Clark called again at 7:22 p.m. [S, weak].
+- Crew who have spoken publicly: deckhand Joe Warren, quoted in Karl Bohnak's weather history: "After that, trust me, when a gale came up we dropped the hook [anchor]. We dropped the hook because they found out the big ones could sink." [O] — [Wikipedia: Fitzgerald](https://en.wikipedia.org/wiki/SS_Edmund_Fitzgerald). An Anderson engineer named Barthuli (first name not in the excerpt), in John U. Bacon's 2025 book: once the crew saw the ship heading north "we knew it was going to be [bad] ... Cooper never would have gone that way otherwise." [O, paraphrased in part] — [Canadian Geographic excerpt](https://canadiangeographic.ca/articles/the-fateful-decision-that-led-to-the-sinking-of-the-ss-edmund-fitzgerald/).
+- The other searching captain: Don Erickson of the William Clay Ford [S] — [Michigan Public, 2015](https://www.michiganpublic.org/post/40-years-later-were-still-captivated-edmund-fitzgerald).
+- **Sensitive.** "The twenty-nine crewmen on board FITZGERALD are missing and presumed dead"; "no survivors were found, nor were any bodies recovered." [O] — [USCG report](https://archive.org/stream/DTIC_ADA049806/DTIC_ADA049806_djvu.txt). Ontario law treats such wrecks as "watery graves" and requires a licence for dives or cameras near protected sites [O] — [Wikipedia: Fitzgerald](https://en.wikipedia.org/wiki/SS_Edmund_Fitzgerald). Some sources I opened describe what later dives saw at the wreck; that material is deliberately left out and should stay out of the script.
+
+### Gaps
+- Cooper's birth date, home town, career before the Anderson, retirement year and exact death date; Morgan Clark's biography and later life. None found.
+
+---
+
+## 6. Pictures
+
+### Takeaway
+Wikimedia Commons has more than 30 usable photographs in "Category:Arthur M. Anderson (ship, 1952)", including CC0 photographs of her returning to Duluth in November 1975 just after the sinking. News footage of the December 2026 move (WTVG, Toledo Blade) and museum or Boatnerd photographs are not free.
+
+### Cited Findings (all [O] from Commons file metadata read through the Commons API on 9 December 2026 — [category page](https://commons.wikimedia.org/wiki/Category:Arthur_M._Anderson_(ship,_1952)); the image files themselves were not downloaded, so check each picture by eye before use)
+- **CC0 (no attribution required), author Gary Todd:** `ARTHUR M. ANDERSON - 1.jpg`, `- 2.jpg`, `- 3.jpg`, `- 4.jpg` (all captioned "Return to Duluth, Minnesota, Nov, 1975, after following EDMUND FITZGERALD just before it sank. digital copy of print."); `ARTHUR M. ANDERSON - 5.jpg` (Duluth, 27 April 1978); `- 6.jpg`, `- 7.jpg` (Duluth, 1976–79); `ARTHUR M. ANDERSON at CN (DM&IR) Ore Dock.jpg` and `ARTHUR M. ANDERSON at CN Ore Docks, View from Enger Tower, Duluth.jpg` (2017, during the Duluth lay-up).
+- **CC0, author WSRower (2024, her last season):** `Arthur M Anderson in Buffalo, Nov 2024.jpg`, `Arthur M. Anderson Drone Photo Buffalo.jpg`, `Arthur M. Anderson arrives in Buffalo.jpg`, `Arthur M. Anderson unloading sand.jpg`.
+- **Public domain (released by uploader):** `ArthurAnderson.jpg` and `ArthurAndersonSm.JPG` (Ebhenders, Escanaba, 4 July 2008); `ArthurMAnderson2002.jpg` (Patterovski, Duluth ore dock, August 2002, only 347 x 192 pixels).
+- **CC BY 2.0 (credit required):** ten scans titled `The SS Arthur M. Anderson in Two Harbors Sep 1988 (4505017619).jpg` and similar numbers (author Steve Moses); `Arthur M Anderson downbound, Belle Isle.jpg` (jodelli, 2013).
+- **CC BY-SA (credit and share-alike):** `AMAnderson.jpg` (Zars, unloading at Huron, Ohio, 29 November 2008, CC BY-SA 3.0; the Wikipedia lead image); `Arthur M. Anderson.jpg`, `Athrur M. Anderson.jpg` and `Walking her in.jpg` (U.S. Army Corps of Engineers Detroit District, Poe Lock, 2011, photos by Michelle Hill, marked CC BY-SA 2.0 on Commons).
+- **U.S. Coast Guard, public domain:** `Coast Guard Cutter Mackinaw breaks ice 140110-G-ZZ999-003.jpg` (photo by Lt. David Lieberman, 10 January 2014; the caption does not name the Anderson, so confirm she is in frame). `Great Lakes laker beset in ice near Ashtabula, Ohio 150219-G-ZZ999-004.jpg` (19 February 2015) is tagged public domain but credited "Photo courtesy of Canadian Coast Guard": a RISK, since a Canadian government photo is not a U.S. government work.
+- **Use with care:** `Det Grand prix 2012-06-03 ... ©MikeBoening 2012 ... .jpg` is tagged CC BY 2.0 but its own description mentions a non-commercial licence. Avoid.
+- **Related free images:** `Edmund Fitzgerald Trackline.jpg` (NTSB, 1978, public domain: the chart of both ships' probable courses); `EDMUND FITZGERALD Lifeboat Displayed on VALLEY CAMP (Museum).jpg` (Gary Todd, CC0); `PilotHouse.jpg` (William Clay Ford pilothouse at the Dossin museum, Annebethmi, CC BY-SA 3.0); `CASON J. CALLAWAY (1979).jpg` and `CASON J. CALLOWAY (1975).jpg` (Gary Todd, CC0); `Philip R Clarke.jpg` (Chris Light, CC BY-SA 4.0); `Whitefish Point Light 2026.jpg` (TCP04, CC BY 4.0); Library of Congress portrait of the namesake, `Morgan partner testifies. Washington, D.C., Dec. 18. ... Arthur M. Anderson, Partner in J.P. Morgan & Co. ... LCCN2016870995.jpg` (Harris & Ewing, 1936, public domain).
+- **Audio:** the Coast Guard radio recordings of the night are described as public domain by Michigan State University's archive [S] — [historicalvoices.org](https://historicalvoices.org/amvoices/view_audio.php/kid=63-246-352/).
+- **Not free:** WTVG/13abc video and stills; Toledo Blade photographs; Boatnerd and Duluth Harbor Cam material; Great Lakes Shipwreck Historical Society photographs (for example the Anderson photo credited "Roger LeLievre, courtesy Great Lakes Shipwreck Historical Society" in Canadian Geographic, and the Bob Campbell photo of the Fitzgerald used by WPR) [O, credit lines seen]. The 1951 plans booklet on archive.org states no licence [O] — [archive.org](https://archive.org/details/yn868bogp1951); treat as not cleared.
+
+### Gaps
+- No free photograph of the December 2026 tow or dry-docking was found. No NOAA photograph of the Anderson was found (NOAA images on Commons show the Cason J. Callaway). The Library of Congress and DVIDS were not searched directly.
+
+---
+
+## 7. Competition on YouTube (12 searches; listings read 9 and 10 December 2026; ages are YouTube's own labels)
+
+### Takeaway
+There is no strong, recent, mid-length documentary on the Anderson herself: the big numbers belong to short primary-source clips (Cooper's interview, the search tapes, the 2020 salute) and to ship-spotting footage. Three small channels used the "ship that went back out / turned back" title within the last five weeks, so that wording is taken; the December 2026 news hook is what is drawing views now.
+
+### Cited Findings ([O] = seen in YouTube search listings; links are to the videos)
+| Views | Age | Length | Channel | Title |
+|---|---|---|---|---|
+| 1,294,933 | 15 y | 3:53 | Great Lakes Shipwreck Historical Society | [Through the eyes of Capt. Cooper: The night the Edmund Fitzgerald went down](https://www.youtube.com/watch?v=3VXY6tuZ5eU) |
+| 1,230,990 | 6 y | 3:50 | Duluth Harbor Cam | [Arthur M Anderson Master Salute to the Edmund Fitzgerald 11/10/2020](https://www.youtube.com/watch?v=ZDA8nF02Xy0) |
+| 1,114,849 | 16 y | 5:43 | Great Lakes Shipwreck Historical Society | [The Lost Fitzgerald Search Tapes](https://www.youtube.com/watch?v=oyaEDWf_dG8) |
+| 1,070,384 | 4 y | 5:32 | Show me the Boats! | [Look at the Bow Closely! Once you see it you can't unsee it! The Arthur M Anderson's Duluth Arrival!](https://www.youtube.com/watch?v=DCueeScQbJ8) |
+| 435,371 | 5 y | 6:38 | Gary Cihlar | [Arthur M Anderson coming into Sturgeon Bay for repairs.](https://www.youtube.com/watch?v=TuIlTFr7s1E) |
+| 400,296 | 2 y | 14:26 | 1 Long 2 Short | [Arthur M. Anderson - Winter Layup Arrival in Extreme Cold](https://www.youtube.com/watch?v=eIQw9tvD4bU) |
+| 331,443 | 10 y | 2:49 | alaricdogface | [ARTHUR M ANDERSON and the Wrath of Lake Superior](https://www.youtube.com/watch?v=mDGzQEHZYjo) |
+| 305,579 | 3 y | 14:51 | Vibe with Mike | [Caught off guard! Ship Arthur M. Anderson ARRIVING Duluth, MN from Lake Superior](https://www.youtube.com/watch?v=UlN4QIrKjV0) |
+| 287,418 | 14 y | 19:03 | IntoWisOutdoors | [Arthur M Anderson, Edmund Fitzgerald,...A Night to Remember!](https://www.youtube.com/watch?v=cnoZlZU2Mqs) |
+| 269,168 | 2 y | 22:30 | Thomas Salwoski, Off Grid Photographer | [Invitation aboard the Arthur M Anderson Great Lakes Freighter, Part 2: Full Video Walkthrough](https://www.youtube.com/watch?v=aClyrUXbw5Q) |
+| 214,470 | 6 mo | 15:47 | The Salvage Room | [The Last 17 Minutes of the Edmund Fitzgerald (Real Time, 1975)](https://www.youtube.com/watch?v=PrWzJAfta-0) |
+| 185,565 | 7 y | 32:13 | Exploring America | [After the Edmund Fitzgerald sank, Arthur M Anderson, Coast Guard Radio Transmissions!](https://www.youtube.com/watch?v=C0Nk7Ou6YUg) |
+| 157,318 | 4 y | 7:58 | Duluth Harbor Cam | [Gale Force Arrival - Arthur M Anderson arrived in Duluth 12/26/2021](https://www.youtube.com/watch?v=UiAWH4uJGPg) |
+| 98,170 | 11 y | 32:38 | BoatNerd | [Arthur M. Anderson Reports the Edmund Fitzgerald is missing November 10, 1975](https://www.youtube.com/watch?v=Zp9sYD7Jx1U) |
+| 92,174 | 2 d | 3:24 | WTVG 13 Action News | [Inside the new chapter for SS Arthur M. Anderson in Toledo](https://www.youtube.com/watch?v=UUHHyv39vfA) |
+| 77,535 | 1 mo | 15:23 | History Mystery Man | [Season 6-Big News on SS Anderson, Did Superior Shoal Sink the Fitzgerald? Hainault Theory Examined](https://www.youtube.com/watch?v=RXVugPFEMgo) |
+| 53,841 | 7 d | 0:55 | WTVG 13 Action News | [Famous Great Lakes freighter begins a new chapter at Toledo Shipyard](https://www.youtube.com/watch?v=unXyj9WbNiU) |
+| 35,440 | 6 y | 9:04 | 1 Long 2 Short | [Arthur M. Anderson - The Legend Returns](https://www.youtube.com/watch?v=vWi32eIMMBg) |
+| 31,650 | 1 y | 9:02 | TheP51Podcast | [Will the Anderson Return for the 2025-26 Season?](https://www.youtube.com/watch?v=Q_rExX6HAkc) |
+| 21,133 | 1 mo | 27:45 | The Keeper's Logbook | [The Arthur M. Anderson: The Ship That Went Back Out](https://www.youtube.com/watch?v=tO9mBgkJDrQ) |
+| 18,893 | 1 y | 12:32 | Andrea Guerriero | [Interview aboard the Arthur M Anderson with Capt Sam Buchanan her Shipkeeper - Toledo, OH 04.13.25](https://www.youtube.com/watch?v=uJmFAk-cQAY) |
+| 16,529 | 4 y | 11:05 | W. Wes Oleszewski | [ARTHUR M ANDERSON an up-close look at her shipyard plans from 1951](https://www.youtube.com/watch?v=DnABnQrMp70) |
+| 16,049 | 1 d | 21:21 | WTVG 13 Action News | [Watch the SS Arthur Anderson move to dry dock for repairs, 13+ RAW VIDEO](https://www.youtube.com/watch?v=77YBZQLcYgQ) |
+| 14,078 | 1 mo | 12:26 | 28 Days Out | [The Fitzgerald's Twin Was Hit Head-On, 3 Years Before the Storm](https://www.youtube.com/watch?v=nkU5xgo219g) (not about the Anderson; shows the format's ceiling) |
+| 9,243 | 4 wk | 16:44 | Floopfisht | [Survivor's Story, The INCREDIBLE Career of the Arthur M. Anderson](https://www.youtube.com/watch?v=2UBPY469HGw) |
+| 5,471 | 4 mo | 6:03 | Show me the Boats! | [The Last Departure for the Arthur M Anderson? Heading to Indiana Harbor loaded with ore.](https://www.youtube.com/watch?v=fomJ1uG5F40) |
+| 4,770 | 7 d | 1:07 | Connor Tenold | [Arthur M. Anderson May Come Back Into Service!](https://www.youtube.com/watch?v=7DHB1ef0YzE) |
+| 3,196 | 1 mo | 2:59 | Floopfisht | ["Holding His Own", Arthur M. Anderson Reports Fitzgerald Missing (NO AI)](https://www.youtube.com/watch?v=Nqk3FapprU0) |
+| 1,250 | 3 y | 3:54 | EverythingLakeFreighters | [The Entire History of the Arthur M. Anderson.](https://www.youtube.com/watch?v=uJ2U81cg2pI) |
+| 776 | 1 y | 37:09 | TheP51Podcast | [The Legendary Arthur M. Anderson, #007](https://www.youtube.com/watch?v=quLG7YBJieQ) |
+| 106 | 5 d | 36:26 | Engine Order | [Why Is the 1952 Steamer That Went Back Out for the Edmund Fitzgerald Still Afloat?](https://www.youtube.com/watch?v=-mjNu8ihpVE) |
+| 30 | 4 d | 11:37 | The Midwest That Was | [The Ship That Turned Back for the Edmund Fitzgerald](https://www.youtube.com/watch?v=9lUpamqk_gg) |
+
+### Inferences
+- Wordings that drew the most views with the Anderson in the frame: an eyewitness or primary-audio promise ("Through the eyes of Capt. Cooper", "Search Tapes", "Radio Transmissions", "Reports the Edmund Fitzgerald is missing"); the salute; a curiosity hook ("Look at the Bow Closely! Once you see it you can't unsee it!"); and weather drama in arrivals ("Extreme Cold", "Wrath of Lake Superior", "Gale Force"). Titles almost always carry both names, Anderson and Edmund Fitzgerald.
+- Documentary-style videos about the Anderson alone are few and small: best is "The Ship That Went Back Out" (21,133 in a month). "Entire history" and "legendary" titles did poorly.
+- News beats history right now: WTVG's 3-minute piece passed 92,000 views in two days; a one-minute fan upload "May Come Back Into Service!" drew 4,770 in a week; "Big News on SS Anderson" drew 77,535 in a month.
+- Open angles for a different title: the December 2026 dry-docking and the question of 2027; "the last ship to see the Fitzgerald is in dry dock"; the first mate who heard the last words; "74 years old and not finished". Avoid "the ship that went back out / turned back" (used three times since November) and avoid promising a return.
+
+### Gaps
+- View counts are single snapshots; no video was watched, so the content and accuracy of the competing videos are unknown. YouTube Shorts and TikTok were not searched.
+
+---
+
+## 8. Closing lists
+
+Short source names used below: **USCG** = [Coast Guard Marine Board report, 1977](https://archive.org/stream/DTIC_ADA049806/DTIC_ADA049806_djvu.txt); **WP-A** = [Wikipedia, SS Arthur M. Anderson](https://en.wikipedia.org/wiki/SS_Arthur_M._Anderson); **WP-F** = [Wikipedia, SS Edmund Fitzgerald](https://en.wikipedia.org/wiki/SS_Edmund_Fitzgerald); **MG** = [Mining Gazette, 2016](https://www.mininggazette.com/news/local-news/2016/11/remembering-the-edmund-fitzgerald/); **KL** = [Key Lakes vessel page](https://www.keyship.com/s-s-arthur-anderson/); **BN** = Boatnerd news items of 2 and 4 December 2026 ([tow](https://www.boatnerd.com/news/arthur-m-anderson-towed-to-toledo-shipyard/), [dry dock](https://www.boatnerd.com/news/arthur-m-anderson-moved-into-drydock/)); **WTVG** = 13abc stories of [1 December](https://www.13abc.com/2026/12/01/famous-great-lakes-freighter-begins-new-chapter-toledo-shipyard/) and [7 December 2026](https://www.13abc.com/2026/12/07/new-chapter-famous-great-lakes-freighter/); **Blade** = [Toledo Blade, 1 December 2026](https://www.toledoblade.com/local/transportation/2026/12/01/historic-freighter-moved-toward-toledo-drydock/stories/20261201101).
+
+### (1) The most important facts, each with two sources
+
+| # | Fact | Source 1 | Source 2 |
+|---|---|---|---|
+| 1 | Built by American Ship Building Co., Lorain, Ohio, hull 868 | WP-A [O] | KL [S] |
+| 2 | Launched 16 February 1952 | WP-A [O] | KL [S] |
+| 3 | Second of eight AAA-class lakers; sisters include Philip R. Clarke, Cason J. Callaway and William Clay Ford | WP-A [O] | [Wikipedia, MV Kaye E. Barker](https://en.wikipedia.org/wiki/MV_Kaye_E._Barker) [O] |
+| 4 | Built for U.S. Steel's Pittsburgh Steamship Division; a U.S. Steel ship in 1975 | WP-A [O] | USCG [O] |
+| 5 | As built: 647 ft long, 70 ft beam, 36 ft depth | WP-A [O] | [Great Lakes Vessel History](https://greatlakesvesselhistory.com/?p=2715) [S] |
+| 6 | Lengthened by 120 ft to 767 ft (winter 1974–75, Fraser Shipyards, Superior) | WP-A [O] | KL [S] ("1975") |
+| 7 | Self-unloading boom fitted 1981 | WP-A [O] | [Maritime Reporter, Apr 1981](https://magazines.marinelink.com/Magazines/MaritimeReporter/198104/content/shipyard-convert-selfunloaders-205635) [S, headline] |
+| 8 | Steam turbine, 7,700 shaft horsepower | WP-A [O] | [Wikipedia, William Clay Ford](https://en.wikipedia.org/wiki/SS_William_Clay_Ford) [O] (same class) |
+| 9 | Named for Arthur Marvin Anderson, U.S. Steel director and J.P. Morgan vice chairman | WP-A [O] | KL [S] |
+| 10 | Owned by Great Lakes Fleet, a Canadian National subsidiary since 2004 | [Wikipedia, Great Lakes Fleet](https://en.wikipedia.org/wiki/Great_Lakes_Fleet) and [Great Lakes Transportation](https://en.wikipedia.org/wiki/Great_Lakes_Transportation) [O] | Blade [S] |
+| 11 | 9 Nov 1975: left Two Harbors for Gary, Indiana, and joined the Fitzgerald about 5 p.m. | USCG [O] | WP-F [O] |
+| 12 | Cooper and McSorley agreed by radio to take the northern route for shelter | USCG [O] (after 2 a.m. on the 10th) | MG [O] |
+| 13 | The Anderson lost sight of the Fitzgerald in snow about 2:45 p.m., 16 miles ahead, and never saw her again | USCG [O] | WP-F [O] |
+| 14 | About 3:30 p.m. the Fitzgerald reported a fence rail down, two vents lost or damaged and a list; pumps going: "Yes, both of them." | USCG [O] | MG [O], WP-F [O] |
+| 15 | Soon after 4:10 p.m. the Fitzgerald's radars failed and the Anderson agreed to navigate for her | USCG [O] | WP-F [O] |
+| 16 | Highest wind the Anderson logged: 58 knots at 4:52 p.m. | USCG [O] | WP-F [O] |
+| 17 | About 6 p.m. the Anderson met waves up to 25 feet | USCG [O] | [WPR, 2025](https://www.wpr.org/news/sinking-edmund-fitzgerald-lasting-effects-50-years) [O] |
+| 18 | Cooper later described two seas of 30 to 35 feet that buried the after cabins, damaged a lifeboat and rolled on toward the Fitzgerald | WP-F [O] | MG [O]; [PBS](https://www.pbs.org/newshour/show/the-gales-of-november-explores-the-edmund-fitzgerald-tragedy-and-the-legend-it-inspired) [O] |
+| 19 | About 7:10 p.m.: "We are holding our own", the last words, said to the Anderson's first mate | USCG [O] | WP-F [O] |
+| 20 | First Mate Morgan Clark was the officer on that call | USCG [O] | [Great Lakes Shipwreck Museum](https://www.shipwreckmuseum.com/edmund-fitzgerald/the-fateful-journey/) [S] |
+| 21 | By 7:20 p.m. the radar showed three targets, none the Fitzgerald, and she did not answer the radio | USCG [O] | WP-F [O] |
+| 22 | The Anderson reported the Fitzgerald missing at about 9:03 p.m. | USCG [O] (2103) | WP-F [O] |
+| 23 | About 9 p.m. the Coast Guard asked the Anderson, by then in Whitefish Bay, to go back out; she was on scene about 2 a.m. | USCG [O] | WP-F [O] |
+| 24 | Of seven anchored ships asked, only the William Clay Ford joined her (the Hilda Marjanne turned back) | USCG [O] | WP-F [O] |
+| 25 | Debris including lifeboats and rafts was found; no one from the crew of 29 | USCG [O] | WP-F [O] |
+| 26 | The wreck lies about 17 miles from the entrance to Whitefish Bay | USCG [O] | WP-F [O] |
+| 27 | February 2015: beset in Lake Erie ice for five days, freed 21 February by CCGS Griffon | WP-A [O] | [U.S. Coast Guard caption](https://commons.wikimedia.org/wiki/File:Great_Lakes_laker_beset_in_ice_near_Ashtabula,_Ohio_150219-G-ZZ999-004.jpg) [O] |
+| 28 | Laid up at Duluth 15 January 2017; back in service 25 July 2019 after a survey at Fraser Shipyards | WP-A [O] | [Keystone Safety Line, 2019](https://www.keyship.com/wp-content/uploads/2024/03/2019-Fall-Safety-Line.pdf) [S] |
+| 29 | Master's salute to the Fitzgerald at Duluth on 10 November 2020 | [WGRD](https://wgrd.com/arthur-m-anderson-fans/) [O] | [YouTube listing](https://www.youtube.com/watch?v=ZDA8nF02Xy0) [O] |
+| 30 | Laid up at Toledo on 17 January 2025 and not sailed since | WP-A [O, uncited] | BN [S] |
+| 31 | 1 December 2026: tugs Minnesota and Michigan towed her to the Toledo shipyard (Ironhead Marine) | BN [S] | WTVG [S]; Blade [S] |
+| 32 | By 3 December 2026 she was in the dry dock at Ironhead Marine | BN [S] | WTVG, 7 Dec [S] |
+| 33 | The work is a five-year survey with maintenance, expected to take about a month | WTVG [S] | Blade [S] ("at least 30 days") |
+| 34 | A 2027 return is only "possible"; no timeline announced | BN [S] | Blade [S] |
+| 35 | WTVG's 3-minute report drew about 85,000 views in a day (92,174 after two) | YouTube listing, 9 Dec [O] | YouTube listing, 10 Dec [O] |
+
+### (2) Still single-source or unverified
+- **All December 2026 details** (rows 31 to 34): two or three outlets agree, but none was opened. Also single-outlet: "winched" into the dock (Boatnerd); Tony LaMantia's name, title and remarks (WTVG); Philip R. Clarke may follow (Boatnerd); the 11:15 a.m. AIS time (Boatnerd).
+- Captain Laskey's "economic demand" remark (Free Press, November 2026): second-hand through an aggregator.
+- Lay-up berth "Torco dock" and the 17 January 2025 date in Wikipedia are uncited there.
+- The Scuba News claim of an "internal audit" (August 2026): one low-reliability outlet.
+- Cooper: death in 1993 (Mining Gazette only); "38-year veteran, three seasons in the Anderson" (unattributed); Florida retirement; full middle name "Bernard" (archive catalogue, [S]).
+- Cooper's reply to the Coast Guard's request to go back ("That sea out there is tremendously large ...") is [S]; transcribe it from the public tape before quoting.
+- The Anderson's own lifeboat sightings at 0807 and 0905, the 2032 logged call ("I just hope he didn't take a nose dive") and the Board's "exemplary" verdict rest on the Coast Guard report alone: a primary document, but one source.
+- Times of the great waves (5:20, 6:30 or 6:55 p.m.) and of Cooper's first calls (7:39 and 7:54 p.m. in books; about 8:25 p.m. in the Board's finding) disagree between sources.
+- Anderson's departure time from Two Harbors (1630 in the report; about 5:15 p.m. in Bacon).
+- First cargo on 12 August 1952 (Wikipedia only); cargo capacity (25,300 or 26,525 tons); exact year of the self-unloader conversion (1981 or 1981–82); Transtar date (1981 or 1988); when Key Lakes became operator.
+- Namesake's birth and death dates (one blog).
+- April 1999 Rogers City grounding ([S]); "$4 million" 2019 refit (one blog); Westwind collision (unverified, do not use).
+- A regular salute at Whitefish Point: not found. Any formal honour to the Anderson or her crew: not found.
+- NTSB report (1978): not opened; nothing in this file is taken from it.
+
+### (3) Web hosts that must be opened to verify the December 2026 news on the original pages
+- `www.boatnerd.com` (news items "Arthur M. Anderson Towed to Toledo Shipyard", "... Towed to Drydock, May Return to Service in 2027", "... Moved Into Drydock"; Lake Erie Ports columns for 1 to 8 December)
+- `www.13abc.com` (WTVG stories of 1 and 7 December and the 8 December raw video page)
+- `www.toledoblade.com` (1 December, "Historic freighter moved toward Toledo drydock")
+- `www.glc.org` (Great Lakes Commission daily news, 2 December)
+- `www.freep.com` or `www.yahoo.com` (Detroit Free Press, November 2026, the Laskey statement)
+- `www.youtube.com` video pages for the three WTVG uploads (search listings open; the video pages showed a sign-in check, which I did not try to pass)
+- `www.keyship.com` (operator Key Lakes: vessel page and any statement) and `www.cn.ca` (owner)
+- `www.toledoport.org` (Toledo-Lucas County Port Authority) and Ironhead Marine's own site (address not confirmed)
+- For the lay-up background: `www.wxyz.com`, `www.fox17online.com`, `www.thescubanews.com`
+- Not needed for the news but needed to close other gaps: `www.ntsb.gov` (NTSB report), `www.michiganpublic.org` (radio tape page), `www.duluthnewstribune.com` (2019 return), `lib.bgsu.edu` (Cooper's 1986 speech)
