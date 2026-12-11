@@ -1,6 +1,6 @@
 # Video 11: two freighters from 1952 (the Arthur M. Anderson and the Michipicoten)
 
-The words to record are in [video-11/voiceover-script.docx](../video-11/voiceover-script.docx) (source: [voiceover-sections.json](../video-11/voiceover-sections.json)). 10 sections, 2,467 words. The narrator reads about 165 words a minute, so this is about 15 minutes of raw voice; with the same 4% slowdown and pauses as video 10 the finished video runs about 16 to 16.5 minutes (the user's minimum is 15).
+The words to record are in [video-11/voiceover-script.docx](../video-11/voiceover-script.docx) (source: [voiceover-sections.json](../video-11/voiceover-sections.json)). 10 sections, 2,486 words. The narrator reads about 165 words a minute, so this is about 15 minutes of raw voice; with the same 4% slowdown and pauses as video 10 the finished video runs about 16 to 16.5 minutes (the user's minimum is 15).
 
 Topic choice: [reports/Video 11 topic research 2.md](../reports/Video%2011%20topic%20research%202.md) (an independent redo; the first report, [reports/Video 11 topic research.md](../reports/Video%2011%20topic%20research.md), pointed at the same ships). Every fact below was checked on 11 December 2026 in [research_notes/Video 11 topic research 2/verification.md](../research_notes/Video%2011%20topic%20research%202/verification.md), which has the links and quotes.
 
@@ -18,25 +18,25 @@ Backup (the one swap allowed after launch, or if the Anderson has left the dock 
 
 Video 9 was three visits and a missing capsule on two timelines; video 10 was one night by the clock, then a search by the map. Video 11 opens on **the ending first** (the scrapyard and the dry dock in the same week), tells the two ships' stories cut together, and closes by **returning to the opening picture**, with the Anderson's future left open.
 
-- **First 40 seconds:** the salute in the snow at the scrapyard, the dry dock in Toledo, "one has gone to be cut up, the other is being inspected" at about 0:34, and "the last ship to talk to the Edmund Fitzgerald" at about 0:40. Then three questions: what broke the first ship, what happens to the second, and why the inspection she is getting is the one the first ship put off.
-- **Drama straight away:** the Michipicoten's bang in section 2, at about 1:05. Background on the two ships waits until section 4 (about 4:20).
+- **First 40 seconds:** the salute in the snow at the scrapyard, the dry dock in Toledo, "one has gone to be cut up, the other is being inspected" at about 0:34, and "the last ship to talk to the Edmund Fitzgerald" at about 0:40. Then three questions: what that ship heard on the Fitzgerald's last night, what broke the other one, and why the inspection in Toledo is the one the ship in the snow put off.
+- **The title's promise comes early (revised 11 December, "is this the best script you can do?"):** the first draft spent the first six minutes on the Michipicoten's crack and a background section, so the Fitzgerald night did not start until about 6:20. The order is now: the Anderson in Toledo (1:00), the Fitzgerald night (2:45 to 6:40), then a bridge section ("Fifty more years") that carries both ships from 1952 to 2024, and the Michipicoten's bang at about 8:30 as a mid-video re-hook. The list of rebuild dates is no longer early in the video, and the ending now returns to the opening picture of the salute in the snow.
 - **The Fitzgerald night (sections 5 and 6) is told from the Coast Guard record only:** times, radio calls, the search and the board's praise. No theory of the sinking, the 29 crew given once as a number, the Fitzgerald's captain not named.
 - **The biggest reveal sits at about 85%:** the Michipicoten's own regular dry-docking had been put off for a year two months before she cracked, which ties the two ships together. It is reported fairly: the report's main finding is about loading, and the script says so.
-- **Asks:** none in the first three minutes. Subscribe at about 4:15 (end of section 3); like at about 15:05 (after the biggest reveal); one comment question at the end; one Atlas line (the Fitzgerald is number 1 in the Atlas); the last line points to video 3.
-- **Ending:** under a minute after the biggest reveal (section 10, about 58 seconds), end screen to video 3.
+- **Asks:** none in the first three minutes. Subscribe at about 6:35 (after the Fitzgerald night, the first big payoff); like at about 14:30 (after the biggest reveal); one comment question at the end; one Atlas line (the Fitzgerald is number 1 in the Atlas); the last line points to video 3.
+- **Ending:** under a minute after the biggest reveal (section 10, about 58 seconds): the Anderson's status with the date it was checked, then back to the snow at the Soo ("sounded her salute for the last time"), then the asks. End screen to video 3.
 
 | Time (about) | Section | What happens | Opening question it sets up or pays off |
 |---|---|---|---|
 | 0:00 | 01 Two horns in the snow | Scrapyard salute, the dry dock, both 1952, the Fitzgerald link, three questions | Sets up all three |
-| 1:05 | 02 A bang on a calm morning | 8 June 2024: the bang, the list, half the crew off, the Gott, Thunder Bay, the cracks, "fatigue or structural failure" | Starts "what broke her" |
-| 2:35 | 03 Toledo, the first of December | Lay-up, the tow, the dry dock, LaMantia, the five-year survey, a 2027 return only possible (subscribe) | "What happens to the second" |
-| 4:20 | 04 Built in 1952 | Not sisters; Lorain and U.S. Steel; the Elton Hoyt 2nd and Interlake; why lakers last; rebuilds; the new name; the diesel | Background, after minute 4 |
-| 6:20 | 05 Two ships, one storm | 9 to 10 November 1975 from the record: the north route, snow, "never seen again", the damage call, the radars, the beacon, 58 knots, 25-foot seas | The famous name |
-| 8:15 | 06 Holding our own | The last call, the empty radar, Cooper alerts the Coast Guard, "tremendously large", the search, the lifeboats, "exemplary" | Pays off "the last ship to talk to the Fitzgerald" |
-| 10:15 | 07 Never cleared to sail | Laid up at Superior, never cleared, sold for scrap; the tow, the salutes, the snow, the Tregurtha, LeLievre; footage credit | Shows the ending again, in full |
-| 12:20 | 08 Too much, in the wrong place | The Coast Guard report via gCaptain and the Star Tribune: overloading, the beam, 113%, 600 tons, "may have been avoided" | Pays off "what broke her" |
-| 13:50 | 09 The dry dock she put off | The earlier grounding, the deferred dry-docking, the report's wider warning, the tie to the Anderson (like) | Pays off "the very thing the first ship had put off" (biggest reveal) |
-| 15:10 | 10 On the blocks | Date-stamped status, two ships one week, comment question, Atlas, video 3 | Leaves the 2027 question open, honestly |
+| 1:00 | 02 Toledo, the first of December | The Anderson: lay-up, the tow, the dry dock, LaMantia, the five-year survey, a 2027 return only possible; "that goes back fifty-one years" | The title's first half |
+| 2:45 | 03 Two ships, one storm | 9 to 10 November 1975 from the record: the north route, snow, "never seen again", the damage call, the radars, the beacon, 58 knots, 25-foot seas | The famous name |
+| 4:35 | 04 Holding our own | The last call, the empty radar, Cooper alerts the Coast Guard, "tremendously large", the search, the lifeboats, "exemplary" (subscribe) | Pays off "what did that ship hear" |
+| 6:40 | 05 Fifty more years | The Anderson back at work; the ship in the snow was the Elton Hoyt 2nd, not a sister; why lakers last; rebuilds; the new name; the diesel | Bridge from 1975 to 2024 |
+| 8:30 | 06 A bang on a calm morning | 8 June 2024: the bang, the list, half the crew off, the Gott, Thunder Bay, the cracks, "fatigue or structural failure" | Starts "what broke the other one" (mid-video re-hook) |
+| 9:55 | 07 Never cleared to sail | Laid up at Superior, never cleared, sold for scrap; the tow, the salutes, the snow, the Tregurtha, LeLievre; footage credit | Shows the opening scene in full |
+| 11:45 | 08 Too much, in the wrong place | The Coast Guard report via gCaptain and the Star Tribune: overloading, the beam, 113%, 600 tons, "may have been avoided" | Pays off "what broke the other one" |
+| 13:15 | 09 The dry dock she put off | The earlier grounding, the deferred dry-docking, the report's wider warning, the tie to the Anderson (like) | Pays off the third question (biggest reveal, about 85%) |
+| 14:35 | 10 On the blocks | Date-stamped status, back to the snow at the Soo, comment question, Atlas, video 3 | Leaves the 2027 question open, honestly |
 
 Chapters for the description follow these section titles; set the exact times after the edit.
 
@@ -75,7 +75,7 @@ Source keys (all opened and read on 11 December 2026 unless marked): **MBI** = U
 | Five-year survey: inspection and repair to keep her insurance certificate; Coast Guard inspections; about a month | Blade; 13abc |
 | A 2027 return is possible; not announced | BN; 13abc; Blade; nothing found announcing it |
 | Not sisters: different companies and places | 13abc (built in Lorain); BN (built by Bethlehem Steel) |
-| Anderson sailed for U.S. Steel, mostly carrying iron ore; now Great Lakes Fleet, part of Canadian National | MBI and Blade (U.S. Steel); 13abc (LaMantia: "primarily been an ore boat"); Blade (owner, one source) |
+| Anderson went back to work and sailed, on and off, for almost fifty more years (to the 2024 season); sailed for U.S. Steel, mostly carrying iron ore; now Great Lakes Fleet, part of Canadian National | MBI and Blade (U.S. Steel); 13abc (LaMantia: "primarily been an ore boat"); Blade (owner, one source) |
 | Elton Hoyt 2nd: Bethlehem Steel, Interlake, oil-fired steam turbine, 14 years, sold 1966 | BN; ST (Interlake, 1952) |
 | Lakers built only for the Great Lakes, long and narrow for the locks; fresh water kinder to steel; 50+ years against 25 to 30 for many ocean ships | WP (Lake freighter; Bulk carrier; Ship breaking), read in the first research round. **Wikipedia only: see weak points** |
 | The Hoyt was lengthened; both became self-unloaders; grain certification in the 1990s | ST (lengthened); BN, 13abc (Anderson a self-unloader); BN (Hoyt 1980, grain) |
@@ -108,6 +108,8 @@ Source keys (all opened and read on 11 December 2026 unless marked): **MBI** = U
 | Earlier grounding, about 115 ft of bottom plating; repairs recommended for the April 2024 dry-docking; a one-year deferral requested and approved | ST only, quoting the report (attributed) |
 | The report's wider warning about lakers; a call for maximum loading-stress limits | BN only, quoting the report (attributed to Boatnerd) |
 | Status on 11 Dec: still in dry dock, about a month of work | 13abc 7 Dec (latest report); Blade (30 days) |
+| Closing line: the Michipicoten sounded her salute for the last time at the Soo | Soo; BN (both report her salute; who sounded first differs, so the line says only that she sounded hers) |
+| "Nearly two years" from the crack to the report (June 2024 to February 2026) | Arithmetic from the dates above |
 
 Not used, because they failed the check: "chronic overstressing" (not on any opened page), the cargo-trimming finding, the report's exact date, "Algoma's new electric furnaces", "the only freighter dry dock on Lake Erie", the Anderson's launch date and AAA class, her lengthening year and 1981 conversion, the 2015 ice and the 2017 to 2019 lay-up (all Wikipedia only), and Captain Cooper's later speculation about the Fitzgerald's condition.
 
