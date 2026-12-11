@@ -7,12 +7,12 @@ Started 11 December 2026, when the user asked to start using real footage. The r
 | Item | Licence | Where it goes |
 |---|---|---|
 | `photos/` (see `credits.json` for each file's author, licence and Commons page) | CC0, public domain, or CC BY 2.0 (credit required) | Throughout |
-| Four photos by Gary Todd of the Anderson **returning to Duluth in November 1975, after following the Edmund Fitzgerald** (`arthur-m-anderson-1.jpg` to `-4.jpg`) | CC0 | Section 4, right after the search: the real ship that came back |
+| Three photos by Gary Todd of the Anderson **returning to Duluth in November 1975, after following the Edmund Fitzgerald** (`arthur-m-anderson-1.jpg` to `-3.jpg`) | CC0 | Sections 1, 4 and 5 (see `../shot-plan.txt`) |
 | Gary Todd, the Anderson at Duluth 1976 to 1979 and 2017 | CC0 | Section 5, "Fifty more years" |
 | WSRower, the Anderson at Buffalo, November 2024 (her last season) | CC0 | Section 2 (laid up after 2024) |
 | U.S. Coast Guard, Mackinaw breaking ice on the St. Marys River, 10 January 2014 (Lt. David Lieberman) | Public domain | Section 10 (winter on the lakes); check which ships are in frame before captioning |
-| Michipicoten photos (p.Gordon 2009 at Marquette; Tony Hisgett 2012; jodelli 2010) | CC BY 2.0 | Sections 5 to 7 |
-| `audio/uscg-radio-1975-11-10.mp3`: the Coast Guard radio recordings of 10 November 1975, 32.5 minutes, from Michigan State University's Vincent Voice Library ([page](https://historicalvoices.org/amvoices/view_audio.php/kid=63-246-352/)) | "Holder: Public Domain" on the archive page (a U.S. government recording) | Section 4: Captain Cooper's own voice for "That sea out there is tremendously large", with the words on screen. Keyword search puts the Anderson exchanges at about 17:30 to 22:00 of the file; the exact moment still has to be found by ear |
+| Michipicoten photos (p.Gordon 2009 at Marquette; Tony Hisgett 2012; jodelli 2010) | CC BY 2.0 | **Not downloaded** (see below). Section 5 has one slot for one of them; a Flow image covers it otherwise |
+| `audio/uscg-radio-1975-11-10.mp3`: the Coast Guard radio recordings of 10 November 1975, 32.5 minutes, from Michigan State University's Vincent Voice Library ([page](https://historicalvoices.org/amvoices/view_audio.php/kid=63-246-352/)) | "Holder: Public Domain" on the archive page (a U.S. government recording) | Section 4. **Captain Cooper's line was not found** (11 Dec): speech recognition over the whole file, cleaned of hiss, gave no match for "tremendously large". The video shows his words as a transcript card. A few seconds of genuine radio may play under it, labelled only "Coast Guard radio, 10 November 1975", never as his voice. If the user finds the moment by ear, his real voice replaces that |
 
 Not used: Commons files under CC BY-SA (share-alike terms are awkward for a video), and the Commons ice photo of the Anderson credited "courtesy of Canadian Coast Guard" (not a U.S. government work).
 
@@ -40,3 +40,20 @@ The full radio recording (47 MB) is not kept in git; re-download it from the arc
 - **Match cuts:** an illustration of a scene cuts to the real photo of the same ship (for example the storm illustration to the November 1975 Duluth photo).
 - **Maps and diagrams stay ours** (routes of both ships, the beam diagram, the dry dock cutaway), so most of every minute is still original work, which keeps the video clear of YouTube's reused-content rule.
 - **Description credits:** every photo, clip and recording, with its author, licence and link.
+
+## Commons downloads stopped (11 December 2026)
+
+Wikimedia Commons now answers automated downloads with "Your request does not comply with our robot policy" (HTTP 429), so I stopped rather than work around it. These licensed photos are listed on Commons and can be saved in a normal browser (choose the 1920px size) and dropped into `photos/`:
+
+| File on Commons | Licence | Author | Use |
+|---|---|---|---|
+| Lake freighter Michipicoten at the ore dock in Marquette, Michigan - Nov. 2009.jpg | CC BY 2.0 | p.Gordon | Section 5, "72 years old, still working" |
+| Michipicoten (8032208422).jpg | CC BY 2.0 | Tony Hisgett | Spare for sections 5 to 7 |
+| Michipicoten at Belle Isle.jpg | CC BY 2.0 | jodelli | Spare for sections 5 to 7 |
+| The SS Arthur M. Anderson in Two Harbors Sep 1988 (ten files) | CC BY 2.0 | Steve Moses | Section 5, "fifty more years" |
+| Arthur M. Anderson Drone Photo Buffalo.jpg | CC0 | WSRower | Section 2 or 10 |
+| ArthurAnderson.jpg (Escanaba, 2008) and ArthurMAnderson2002.jpg (Duluth) | Public domain (released by their authors) | Ebhenders; Patterovski | Spares |
+
+Not to use: "Great Lakes laker beset in ice near Ashtabula" (a Canadian Coast Guard photo, not a U.S. government work) and the Mike Boening Detroit photo (its Flickr page says CC BY-NC-SA). Anything CC BY-SA is also left out.
+
+Colours for the illustrations were checked against two small news photos of the tow on Boatnerd (Jim Lehocky). They are a reference only: they are not in this repository and are never shown in the video.

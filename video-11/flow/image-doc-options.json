@@ -1,0 +1,23 @@
+{
+  "video": 11,
+  "title": "The Last Ship to Talk to the Edmund Fitzgerald Is in Dry Dock",
+  "styleNames": {
+    "T": "the last tow, 27 to 30 November 2026 (snow)",
+    "M": "the lakes today and in 2024",
+    "S": "the night of 10 November 1975 (a reconstruction)",
+    "K": "November 1975 by day, 1970s colour film",
+    "Y": "1952, as a black-and-white photograph",
+    "U": "under water in a harbour"
+  },
+  "checks": [
+    "Any readable text, letters, numbers, logos or names: on hulls, tugs, cranes, screens or anywhere else.",
+    "A freighter drawn like an ocean ship: bridge in the middle, cranes on deck, or a pointed yacht bow. Every laker has her pilothouse and white cabins at the bow and her funnel at the stern (image 32's long escort ship is the one with all cabins at the stern).",
+    "The Michipicoten (images 1 to 3, 30 to 42) with a dark hull. She is pale grey, almost white, and weathered, with a long boom on deck and no smoke.",
+    "The Anderson (images 4, 6, 7, 11, 48, 49) without her painted bow: a dark red point at the stem, a black diagonal band each side, then pale grey, with a dark red hull behind.",
+    "Modern things in the 1975 or 1952 pictures: flat screens, modern jackets, phones.",
+    "Anyone in the water, anyone hurt, or a lifeboat with people in it. Image 23's lifeboat is broken, empty and far away.",
+    "Faces shown close up. People should be small, far away or seen from behind.",
+    "Sea life under water in images 33 and 45: coral, seaweed, starfish, crabs or bright fish. This is a murky freshwater harbour."
+  ],
+  "thumbText": "Make all three, two or three versions each. Thumbnail 1 is my first choice: the bow towering over you in the dry dock. I will add a small boxed label in the plain corner, so leave that corner empty. Thumbnail 3 is the storm night, for a later test if the first one underperforms."
+}
