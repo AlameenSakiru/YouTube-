@@ -1,0 +1,241 @@
+{
+ "video": 11,
+ "title": "The Last Ship to Talk to the Edmund Fitzgerald Is in Dry Dock",
+ "folder": "video-11/voice",
+ "voice": "A male narrator: the voice made from the prompt in docs/10-voice-design-prompt.md (calm, deep, Upper Midwest), the same voice as videos 9 and 10. Use exactly the same voice and settings for the whole video.",
+ "pronNote": "These are the words an AI voice is most likely to say wrong. If a word comes out wrong, type it the way the last column shows and generate that section again. Sault Ste. Marie is already written \"Soo Saint Marie\" in the script, and the Saint Marys River is written out. Names marked as a best guess are surnames I could not hear said aloud; Michipicoten comes from a dictionary-style source, not a local speaker.",
+ "pron": [
+  [
+   "Michipicoten",
+   "MITCH-ip-ih-KAH-tin",
+   "Mitch-ip-ih-kah-tin"
+  ],
+  [
+   "Soo Saint Marie (Sault Ste. Marie)",
+   "SOO saint muh-REE",
+   "Already spelled for the ear"
+  ],
+  [
+   "Isle Royale",
+   "eyel ROY-ul",
+   "Isle Royal"
+  ],
+  [
+   "taconite",
+   "TAK-uh-nite",
+   "tack-uh-nite"
+  ],
+  [
+   "Lorain",
+   "lor-AYN",
+   "Lor-rain"
+  ],
+  [
+   "Toledo",
+   "tuh-LEE-doh",
+   "Tuh-lee-doh"
+  ],
+  [
+   "Keweenaw",
+   "KEE-wuh-naw",
+   "Kee-wuh-naw"
+  ],
+  [
+   "Marquette",
+   "mar-KET",
+   "Mar-ket"
+  ],
+  [
+   "Algoma",
+   "al-GO-muh",
+   "Al-go-muh"
+  ],
+  [
+   "Adanac",
+   "AD-uh-nak (Canada spelled backwards)",
+   "Add-uh-nack"
+  ],
+  [
+   "Anglian Lady",
+   "ANG-lee-un LAY-dee",
+   "Ang-lee-un Lady"
+  ],
+  [
+   "Tregurtha",
+   "treh-GUR-thuh (best guess)",
+   "Treh-gur-thuh"
+  ],
+  [
+   "LaMantia",
+   "luh-MAN-tee-uh (best guess)",
+   "Luh-man-tee-uh"
+  ],
+  [
+   "LeLievre",
+   "luh-LEEV (best guess)",
+   "Luh-leev"
+  ],
+  [
+   "Hoyt",
+   "HOYT, one syllable, like \"boy\" with a T",
+   "Hoit"
+  ],
+  [
+   "Gott",
+   "GOT",
+   "Got"
+  ],
+  [
+   "WTVG",
+   "the four letters, W T V G",
+   "W T V G"
+  ],
+  [
+   "gCaptain",
+   "GEE-captain",
+   "Gee Captain"
+  ]
+ ],
+ "done": [
+  "Every number, year and date is written out in words, so the AI reads them the way a person would.",
+  "Three dots are not used in this script; the pauses are in the directions for each section.",
+  "The subscribe, like and comment asks and the one Atlas line are part of the script on purpose, and each is new for this video. There is no ask in the first three minutes.",
+  "Quotes are word for word from the sources named in the script. Read them as quotes, a little slower, without acting them.",
+  "Save each section as its own file, named 01.mp3 to 10.mp3, in the order of this script. One long recording also works: say so and it will be cut into sections."
+ ],
+ "sections": [
+  {
+   "title": "Two horns in the snow",
+   "dir": "Quiet and steady, like standing on a cold shore. Leave a beat after \"and two short.\" Lift slightly on the Edmund Fitzgerald line, then ask the three questions plainly.",
+   "paras": [
+    "On the last day of November, in snow squalls on the Saint Marys River, tugs pull a dead freighter toward a scrapyard in Soo Saint Marie, Ontario.",
+    "As she nears the dock, she and a passing freighter exchange the master's salute. Three long blasts, and two short.",
+    "Three days later, in Toledo, Ohio, another freighter is winched into a dry dock.",
+    "Both were built in nineteen fifty-two. One has gone to be cut up for steel. The other is being inspected, in case she sails again.",
+    "And that second ship was the last ship to talk to the Edmund Fitzgerald. On the night of the tenth of November, nineteen seventy-five, the last words anyone heard from the Fitzgerald were spoken to her.",
+    "So what broke the first ship, on a calm morning? What happens to the second, up on those blocks? And why is the inspection she is getting now the very thing the first ship had put off?",
+    "It starts with a bang."
+   ]
+  },
+  {
+   "title": "A bang on a calm morning",
+   "dir": "Brisk and factual, with a little tension. Slow down on \"Nobody was hurt.\" Read the Coast Guard quote evenly, like a statement read aloud.",
+   "paras": [
+    "The first ship is the Michipicoten. Early on Saturday, the eighth of June, twenty twenty-four, she was crossing western Lake Superior, southwest of Isle Royale, loaded with taconite, the iron ore pellets these ships carry, from Two Harbors, Minnesota, to Soo Saint Marie.",
+    "The lake was calm. Then the watch on the bridge heard a sudden bang on the right-hand side of the ship.",
+    "Water was coming in. A ballast tank, one of the big tanks a freighter fills or empties to sit right in the water, was flooding. The ship began to lean. By one account the list reached fifteen degrees.",
+    "Half of her crew of twenty-two were taken off to a rescue boat. Another freighter, the Edwin H. Gott, stayed beside her, and the Michipicoten made it to Thunder Bay, Ontario.",
+    "Nobody was hurt.",
+    "When divers went down, the Coast Guard said they found a crack in her hull about thirteen feet long, and inside, a second crack, fifty-five inches long, in one of the steel walls that divide the ship.",
+    "The first guess was that she had hit something. But that June the Coast Guard said this: \"Although a collision with a submerged object has not been ruled out, the current cause of the crack is suspected to be fatigue or structural failure.\"",
+    "In other words, the ship might have cracked on her own. Hold on to that. First, the other ship."
+   ]
+  },
+  {
+   "title": "Toledo, the first of December",
+   "dir": "Lighter and curious. Let the shipyard owner's words sound practical and warm. Stress \"Could.\" The subscribe line is plain and short, not a pitch.",
+   "paras": [
+    "The Arthur M. Anderson sailed the twenty twenty-four season. Then, in January twenty twenty-five, she was laid up in Toledo, near the city's coal and iron ore docks, and for nearly two years she did not move.",
+    "On Tuesday, the first of December, twenty twenty-six, two tugs, the Minnesota and the Michigan, moved her to the Toledo Shipyard, run by a company called Ironhead Marine. Two days later, she was winched into its dry dock.",
+    "A dry dock is a basin. The ship floats in, the gate closes, and the water is pumped out, until she is sitting on blocks in the open air.",
+    "The yard's president and owner, Tony LaMantia, told Toledo's WTVG what that makes possible: \"That allows us to get the vessel completely out of the water and dry so we can get under it and do repairs.\" Propellers, rudders, the hull. In his words, \"all the pieces of the vessel that are normally submerged.\"",
+    "She is seven hundred and sixty-seven feet long. He says the dock can take a ship up to eight hundred and six.",
+    "This is her five-year survey. The Toledo Blade describes it as the inspection and repair she needs to keep her insurance certificate, and WTVG reports that the Coast Guard inspects her too. The work is expected to take about a month.",
+    "And after that? News reports say she could return to service in twenty twenty-seven. Could. Her owner has not announced that she will.",
+    "We tell these stories from the records, not the rumours. If that's what you want from a channel, subscribe, and stay for the rest of this one."
+   ]
+  },
+  {
+   "title": "Built in nineteen fifty-two",
+   "dir": "Warm and steady, a little nostalgic. Clear pause after \"in the same year.\" Brisk through the list of changes. Slow and serious on the last sentence.",
+   "paras": [
+    "These two ships were not sisters. They were built by different companies, in different places, in the same year.",
+    "The Anderson was built in Lorain, Ohio, on Lake Erie, and launched in nineteen fifty-two. She sailed for United States Steel, mostly carrying iron ore. Today she belongs to Great Lakes Fleet, part of Canadian National.",
+    "The other ship began life that same year as the Elton Hoyt the Second, built by Bethlehem Steel for the Interlake Steamship Company, and driven by an oil-fired steam turbine. She sailed for Interlake for fourteen years before she was sold, in nineteen sixty-six.",
+    "Ships like these are called lakers. They are built only for the Great Lakes, long and narrow, to fit the locks and rivers that join the lakes together. And lakers can live a very long time. Fresh water is much kinder to steel than salt. A laker can work for fifty years or more, where many ocean-going ships are scrapped at twenty-five or thirty.",
+    "But a ship that lives that long does not stay the same ship. The Hoyt was made longer, to carry more cargo. Both ships became self-unloaders, with their own long conveyor arm on deck, so they can empty their holds with no help from shore. In the nineteen nineties the Hoyt was even certified to carry grain.",
+    "In two thousand and three, the Hoyt was sold to a Canadian company, Lower Lakes Towing, and given a new name, Michipicoten, a name she shares with an island and a river on Lake Superior. In twenty eleven her steam turbine came out and a diesel engine went in, to give her years more life.",
+    "Seventy years of work, rebuilds and new owners. But only one of these ships has a night that people still talk about."
+   ]
+  },
+  {
+   "title": "Two ships, one storm",
+   "dir": "Lower and serious. No drama in the voice: let the times and the plain words carry it. Long pause after \"it was never seen again.\"",
+   "paras": [
+    "On the ninth of November, nineteen seventy-five, the Anderson left Two Harbors, Minnesota, loaded with iron ore for Gary, Indiana. At about five that afternoon she fell in with another loaded ore boat heading the same way: the Edmund Fitzgerald.",
+    "Gale warnings came that evening. A little after two the next morning, with storm warnings now in force, the two captains talked by radio. They agreed to leave the usual shipping lanes along the south shore and steer north, for the shelter of the Canadian shore.",
+    "Through the tenth, the faster Fitzgerald pulled ahead. At about a quarter to three that afternoon it started to snow. The Fitzgerald was some sixteen miles ahead. In the words of the Coast Guard's report, the Anderson lost sight of the Fitzgerald, \"and it was never seen again.\"",
+    "From then on, the Fitzgerald was a dot on the Anderson's radar, and a voice on the radio.",
+    "At about half past three, the Fitzgerald called. Reports of that call varied, the report says, but it was generally agreed she reported a fence rail down, two vents lost or damaged, and a list. Asked whether her pumps were going, the reply was: \"Yes, both of them.\"",
+    "At about ten past four came another call. The Fitzgerald's radars were not working. Would the Anderson keep track of her, and help her navigate? The Anderson's first mate said yes.",
+    "For the next three hours, one ship was the other's eyes. It was dark by half past four. The Fitzgerald asked the Coast Guard whether the radio beacon at Whitefish Point was working. It was not. Just before five, the Anderson logged winds of fifty-eight knots, the strongest of her whole voyage. By six that evening, she was meeting waves as high as twenty-five feet."
+   ]
+  },
+  {
+   "title": "Holding our own",
+   "dir": "Very quiet and slow through the radio exchange. A long pause after \"the last transmission heard from the Fitzgerald.\" Firm and plain on Captain Cooper's reply. Respectful, never tearful.",
+   "paras": [
+    "A little after seven that evening, the Anderson's first mate called the Fitzgerald about another ship ahead of them. As he was signing off, he asked one more thing.",
+    "\"Oh, by the way, how are you making out with your problems?\"",
+    "The Fitzgerald replied: \"We are holding our own.\"",
+    "\"Okay, fine,\" the mate said. \"I will be talking to you later.\"",
+    "This was the last transmission heard from the Fitzgerald.",
+    "The Anderson's captain, Jesse Cooper, came back into the pilothouse just as that call ended. Soon the snow stopped. The Anderson's crew could see the lights of other ships, seventeen or eighteen miles ahead, but not the Fitzgerald, which should have been closer. The radar showed three targets ahead. None of them was her. She did not answer the radio.",
+    "The Fitzgerald never sent a distress call. It was Captain Cooper who first told the Coast Guard something was wrong.",
+    "The Anderson reached the shelter of Whitefish Bay. At about nine o'clock, the Coast Guard asked her to turn around and go back out to search. Its recording of that night has Captain Cooper's answer: \"Oh God, I don't know. That sea out there is tremendously large. If you want me to, I can but I'm not going to be making any time.\"",
+    "She turned around, and she was back on the scene at about two in the morning. Of the seven ships asked to help, only one other freighter, the William Clay Ford, stayed out searching through the night.",
+    "At seven minutes past eight the next morning, the Anderson's crew sighted part of one of the Fitzgerald's lifeboats, and just after nine, the other. None of her twenty-nine crew was found.",
+    "The Coast Guard's board later called the response of the Anderson and the William Clay Ford \"exemplary and worthy of special note.\""
+   ]
+  },
+  {
+   "title": "Never cleared to sail",
+   "dir": "Back to the present, matter-of-fact at first. Then gentle and warm through the tow, a respectful farewell. Slow down through the salute, with a beat between \"Three long.\" and \"Two short.\"",
+   "paras": [
+    "Forty-nine years later, the Michipicoten's crack was a very different kind of story. Nobody was lost. But a seventy-two-year-old ship had broken open on a calm lake.",
+    "From Thunder Bay she went to Fraser Shipyards in Superior, Wisconsin, and there she stayed. Transport Canada, which oversees Canadian ships, never cleared her to go back to work. A company called Purvis Marine bought her for scrap, and her steel is to be recycled by Algoma Steel, in Soo Saint Marie.",
+    "On Friday, the twenty-seventh of November, two tugs, the Anglian Lady and the Massachusetts, towed her out of Superior, Wisconsin, and the tugs and the Michipicoten traded salutes as they left.",
+    "The Anglian Lady pulled her most of the way across Lake Superior, about four hundred and fifty miles, past the Keweenaw Peninsula and along the shore near Marquette. A Coast Guard helicopter crew filmed her from the air. Someone in her four-person towing crew switched on her tracking signal, so anyone online could watch her go.",
+    "On Monday, the thirtieth, in wind, cold and snow, ship fans gathered at Sherman Park in Soo Saint Marie, Michigan, to watch her come down the Saint Marys River. Two more tugs, the Wilfred M. Cohen and the Adanac, joined for the last few miles.",
+    "Near the end, the upbound freighter Lee A. Tregurtha passed her, and the two ships exchanged the master's salute. Three long. Two short.",
+    "Late that morning, between snow squalls, the tugs pushed her bow first into her last berth.",
+    "Roger LeLievre, who publishes the guidebook Know Your Ships, summed up her seventy-four years for the Star Tribune: \"In the end, she brought her crew home safely.\"",
+    "The real footage of both these moves belongs to the Coast Guard, to Toledo's WTVG and to the ship watchers who filmed them. The pictures in this video are illustrations, and their links are in the description."
+   ]
+  },
+  {
+   "title": "Too much, in the wrong place",
+   "dir": "Clear and deliberate, like reading findings aloud. Slow on the beam comparison so it lands. Pause after \"may have been avoided.\"",
+   "paras": [
+    "In February twenty twenty-six, the United States Coast Guard released its report on why she cracked. What follows is that report as two news outlets, gCaptain and the Minnesota Star Tribune, have reported and quoted it.",
+    "Remember the first guess, that she had hit something. According to both outlets, the report found that the hull failed after being overloaded and overstressed, again and again, through poor loading practice.",
+    "Think of a ship nearly seven hundred feet long as a long steel beam, floating on the water. Load it evenly, and it carries the weight. Load too much, or too much in the wrong place, and the beam bends a little, every trip. Bend steel often enough, and it can crack.",
+    "The Star Tribune quotes the report on how much. On her last five voyages she had been filled beyond her capacity, at most by a hundred and thirteen percent. She was designed to carry no more than twenty-two thousand tons.",
+    "And on that final trip, about six hundred tons of cargo were put in the wrong hold. The report calls it an \"unsafe distribution of cargo\" that caused \"excessive stress\" near the spot where the hull fractured. It says the mistake was noticed, but not fixed.",
+    "Its conclusion: \"Had the ship adhered to proper loading practices, the stress on the hull would have remained within design specifications and this casualty may have been avoided.\""
+   ]
+  },
+  {
+   "title": "The dry dock she put off",
+   "dir": "Measured and fair: this is a record, not an accusation. Slow on \"put off for a year.\" Keep the like line light and quick.",
+   "paras": [
+    "There is one more line in that report, and it ties the two ships together.",
+    "More than three years before the crack, the report says, the Michipicoten ran aground in Canadian waters, damaging about a hundred and fifteen feet of her bottom plating. Permanent repairs were recommended for her next dry-dock period, scheduled for April twenty twenty-four.",
+    "Her owner asked for that regular inspection to be put off for a year. The request was approved. She cracked that June.",
+    "The report's main finding is about how she was loaded, not about that grounding. But it also looked beyond one ship. According to Boatnerd, it described lakers like her as \"characterized by high use, with substantial cargo loads, and older vessel construction design,\" factors that \"may contribute to an increased likelihood of hull failure.\" It called for limits on how much stress each ship may be loaded to.",
+    "So the dry-docking the Anderson is going through right now, with her hull out of the water and people working underneath it, is the same kind of inspection the Michipicoten had put off.",
+    "If that is something you didn't know about these ships, a like helps this story reach more of the people who sail them and watch them."
+   ]
+  },
+  {
+   "title": "On the blocks",
+   "dir": "Thoughtful and open. Say the date clearly. The question friendly and conversational. Finish crisply, no lingering.",
+   "paras": [
+    "When we checked, on the eleventh of December, the latest reports still had the Anderson on her blocks in Toledo, with the work expected to take about a month. News reports say she could sail in twenty twenty-seven. Her owners have not said she will.",
+    "Two ships, built the same year. Seventy-four years later, in the same week, one went to the scrapyard, and one went into the dry dock, in case she has more seasons left.",
+    "Have you ever stood on a shore and watched one of these big freighters go by? Tell us where, in the comments.",
+    "The Edmund Fitzgerald is number one in our Great Lakes Shipwreck Atlas, and the link is below. And for the other side of that November night, what happened to the Fitzgerald herself, watch our video on what no longer makes sense about her wreck. It's right here."
+   ]
+  }
+ ]
+}
