@@ -16,6 +16,7 @@ Written 26 November 2026, after the user asked how to avoid YouTube flagging the
 3. **Every video is its own researched story,** with sources in the description and a fact-check table in its script notes.
 4. **Change the look a little each time** (graphics set, colours, title cards), as videos 3, 4 and 5 already do.
 5. **Reuse our own images sparingly** (about 10% of shots or less), only where it is genuinely the same ship, place or moment. Never reuse other people's footage or images.
+   - **Updated 11 December 2026 (the user asked to start using real footage):** real photographs, film and recordings are welcome when we are allowed to use them: U.S. government works (public domain: Coast Guard, NOAA, Library of Congress, National Archives), Creative Commons CC0 and CC BY material (credited; avoid CC BY-SA), and anything a creator has given written permission for. Never use TV, newspaper or other channels' footage without written permission, and never rely on "fair use". Every real item is labelled on screen and credited in the description, and our own narration, maps and diagrams remain most of each video.
 6. **Honest metadata.** Tags only for what is in the video; no copied descriptions; hypothetical titles ("We Drained…") explained in the first minute.
 7. **Always tick "Altered or synthetic content: Yes"** while the pictures are AI illustrations, and say so in the description.
 8. **Keep the human side visible:** reply to comments, and bring viewers' knowledge into scripts (with permission when naming anyone).
