@@ -115,3 +115,7 @@ The user decided to keep the AI narrator (the channel is an automation). Viewers
 - listen to every section for mispronounced names before editing;
 - keep the "Altered or synthetic content: Yes" disclosure and the AI line in each description;
 - the value has to come from the research, the story and the original graphics, which the inauthentic-content and unsatisfying-content rules look at.
+
+## Video length (updated 11 December 2026)
+
+The user set the minimum length: 15 minutes for videos 10 and 11, and **18 minutes or longer from video 12 on**. Plan about 2,900 to 3,000 words of narration (the narrator reads about 165 words a minute before pauses), with the extra time spent on new reveals in the middle of each story.

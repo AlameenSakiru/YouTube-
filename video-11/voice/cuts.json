@@ -1,0 +1,16 @@
+{
+ "source": "original/full-take.mp3",
+ "cuts_seconds": [
+  0.0,
+  58.163,
+  141.171,
+  247.579,
+  364.953,
+  474.5,
+  554.282,
+  663.298,
+  752.473,
+  826.37
+ ],
+ "note": "One take from the user (11 Dec 2026), cut at the pause before each section, found by matching the recognised words to voiceover-sections.json"
+}
