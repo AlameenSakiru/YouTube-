@@ -40,3 +40,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-10 04:37 | No change | Passed 15,000: 15,438 public views at about 55 hours, 350 an hour over the last 6 hours (two checks were missed overnight). Third US evening in a row above 300 an hour. Subscribers 4,800 (+280 since launch, channel-wide) | Milestone |
 | 2026-12-10 16:36 | No change | Passed 18,000 (18,230) at about 67 hours, 223 an hour: now ahead of video 6 (18,202), so the third most-viewed video on the channel after videos 4 and 3 | Milestone |
 | 2026-12-11 02:36 | No change | Passed 20,000 (20,282 exact) at about 77 hours; about 150 an hour in the US evening | Milestone |
+| 2026-12-12 08:36 | No change | Passed 25,000 (25,203) at about 4.5 days (107 hours); 120 an hour this morning after 220 to 230 overnight. About 5,000 in the last 30 hours | Milestone |
