@@ -17,3 +17,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | When (UTC) | Change | Result | Note |
 |---|---|---|---|
 | 2026-12-12 about 22:03 | **Published by the user**, on Saturday night (earlier than the planned Tuesday 15 December, 19:00 UTC). Thumbnail: the user's "WILL SHE SAIL AGAIN?" | 23 public views at about 33 minutes | Launched |
+| 2026-12-12 about 23:24 (user screenshot, 1 h 21 min) | No change | Studio: 228 views, ranked 4 of the last 10 videos at the same age; click rate and view duration not shown yet. First comment (@yooperlooper): "It's pronounced Isle Royal, not Isle Royaaaal". Reply suggested: thanks, you're right; heart it | Early |
