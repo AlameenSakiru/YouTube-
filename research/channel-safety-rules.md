@@ -94,7 +94,7 @@ From a creator's video on how channels are reviewed for "inauthentic or repetiti
 | 8 | Big text left ("2,000 FT BELOW") over the lake and the mine (the same wording shape as video 4) |
 | 9 | A left-right split: "1969" over an astronaut on the Moon, "1985" over the submarine at the bottom (years across the top, not big text on the left) |
 | 10 | Big two-colour text across the top ("STILL STANDING", white and yellow, red underline) over a full-frame wreck lit by a robot's lights. A first try, "125 YEARS LOST", was dropped because it repeated video 6's "100 YEARS LOST". Video 11 should not use big text across the top: pick a split, no text, a small boxed label, a close-up detail or a map with one mark |
-| 11 (planned) | A real photo full-frame (her bow, Buffalo 2024, CC0) with one small boxed label in the bottom-right corner: "WE ARE HOLDING OUR OWN" / SHE HEARD IT · 10 NOV 1975. Video 12 should not use a boxed corner label: pick no text, a close-up detail, a map with one mark, or a split |
+| 11 (planned) | The user's own design: the Anderson's bow (the Buffalo 2024 photo, CC0, AI-enhanced: stormy sky, open water) on the left, and big two-colour text on the right, "WILL SHE / SAIL AGAIN?" (white, then yellow). Test & Compare against thumb-1 (bow photo with a small corner label) and thumb-3 (the radar with one dot). Video 12 should avoid big text in any position: pick no text, a close-up detail, a map with one mark, or a split |
 
 ## Sources
 

@@ -70,7 +70,7 @@ arthur m anderson, edmund fitzgerald, edmund fitzgerald last transmission, we ar
 ## Settings
 
 - **File:** upload `The Last Ship to Talk to the Edmund Fitzgerald Is in Dry Dock.mp4`
-- **Thumbnail:** `video-11/thumbnails/thumb-1-bow.jpg` (first choice): her bow today, a real photo with her name on it, and one small boxed label in the corner: "WE ARE HOLDING OUR OWN" / SHE HEARD IT · 10 NOV 1975. The backup is `thumb-2-1975.jpg` (the 1975 print). This follows the thumbnail log: no big text across the top or on the left, no split.
+- **Thumbnail:** `video-11/thumbnails/thumb-5-will-she-sail-again-right.jpg` (the user's design, first choice). Use Test & Compare with `thumb-1-bow.jpg` and `thumb-3-radar.jpg`. Earlier first choice: `video-11/thumbnails/thumb-1-bow.jpg`: her bow today, a real photo with her name on it, and one small boxed label in the corner: "WE ARE HOLDING OUR OWN" / SHE HEARD IT · 10 NOV 1975. The backup is `thumb-2-1975.jpg` (the 1975 print). This follows the thumbnail log: no big text across the top or on the left, no split.
 - **Audience:** No, it's not made for kids
 - **Altered or synthetic content:** Yes (the AI illustrations from earlier films)
 - **Subtitles:** upload `video-11/subtitles-en.srt` under Subtitles, English, Upload file, With timing. It spells Sault Ste. Marie correctly.
