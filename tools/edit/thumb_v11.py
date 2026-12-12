@@ -42,12 +42,13 @@ def vignette(cr, a=0.45):
 
 def make(name, im, lines, out):
     s, buf = to_cairo(im)
-    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); cr = cairo.Context(surf)
-    cr.set_source_surface(s, 0, 0); cr.paint(); vignette(cr)
-    label(cr, lines, W - 40, H - 40)
-    p = os.path.join(OUT, out); surf.write_to_png(p + '.png')
-    Image.open(p + '.png').convert('RGB').save(p + '.jpg', quality=92); os.remove(p + '.png')
-    print('wrote', p + '.jpg', os.path.getsize(p + '.jpg'))
+    for clean in (False, True):
+        surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); cr = cairo.Context(surf)
+        cr.set_source_surface(s, 0, 0); cr.paint(); vignette(cr)
+        if not clean: label(cr, lines, W - 40, H - 40)
+        p = os.path.join(OUT, out + ('-no-text' if clean else '')); surf.write_to_png(p + '.png')
+        Image.open(p + '.png').convert('RGB').save(p + '.jpg', quality=92); os.remove(p + '.png')
+        print('wrote', p + '.jpg', os.path.getsize(p + '.jpg'))
 
 
 # 1: her bow today, with her name on it (Buffalo, November 2024, WSRower, CC0)
@@ -90,6 +91,8 @@ bx, by = cx + 1.2 / 24 * R, cy - 9 / 24 * R
 for rr, aa in ((34, 0.10), (20, 0.25), (11, 1.0)):
     cr.new_sub_path(); cr.arc(bx, by, rr, 0, 2 * math.pi); cr.set_source_rgba(*PH_, aa); cr.fill()
 cr.new_sub_path(); cr.arc(cx, cy, 8, 0, 2 * math.pi); cr.set_source_rgba(1, 1, 1, 0.95); cr.fill()
+pc = os.path.join(OUT, 'thumb-3-radar-no-text'); surf.write_to_png(pc + '.png')
+Image.open(pc + '.png').convert('RGB').save(pc + '.jpg', quality=92); os.remove(pc + '.png'); print('wrote', pc + '.jpg')
 cr.select_font_face('Inter Display ExtraBold', 0, 0); cr.set_font_size(54); cr.set_source_rgba(*PH_, 1)
 cr.move_to(bx + 34, by + 18); cr.show_text('FITZGERALD')
 cr.select_font_face('JetBrains Mono', 0, 1); cr.set_font_size(26); cr.set_source_rgba(*PH_, 0.85)
