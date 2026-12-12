@@ -47,3 +47,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-05 18:36 | No change | Passed 310,000 public views (310,588); 833 an hour, up from 219 two hours earlier (US afternoon) | Surging |
 | 2026-12-10 06:36 | No change | Passed 350,000 public views (351,076), about 16 days after publishing; 669 an hour over the last 2 hours, up from about 420 (1:30 AM in New York) | Milestone, rising |
 | 2026-12-11 06:36 | No change | 359,132 public views; 773 an hour (429, 678, now 773 through the US night), the fastest since 5 December (833). Videos 10 and 3 rose with it | Rising |
+| 2026-12-12 06:36 | No change | The channel passed 5,000 subscribers (public counter "5K", up from 4,990 two hours earlier), 13 days after passing 1,000. This video is at 367,165 public views, 673 an hour | Milestone |
