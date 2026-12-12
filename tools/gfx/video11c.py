@@ -31,6 +31,16 @@ def sub(gid, have):
 
 has_tow = lambda: K.find_video(A.TOW) is not None
 has = lambda name: (lambda: K.find_photo(name) is not None)
+STILL = 'uscg-tow-still-2026-11-29'      # one frame of the Coast Guard's video, via gCaptain (public domain)
+STILL_TAG = 'U.S. COAST GUARD VIDEO STILL · LAKE SUPERIOR, 29 NOV 2026 · PUBLIC DOMAIN'
+has_still = lambda: K.find_photo(STILL) is not None
+
+
+def still(cr, t, d, fx, fy, z0, z1, credit=None, fade_out=False, tagline=STILL_TAG):
+    """The Coast Guard's own picture of the tow, framed differently for each slot. Nothing is painted onto it."""
+    photo(cr, t, d, STILL, tagline, fx=fx, fy=fy, z0=z0, z1=z1)
+    if credit: tag(cr, credit, t, 0.8, MUTED, W - 60, H - 80, 'right')
+    if fade_out: cr.set_source_rgba(0, 0, 0, 0.6 * ramp(t, d - 1.5, 1.4)); cr.paint()
 
 
 # ---------------------------------------------------------------- the tow, drawn
@@ -97,15 +107,21 @@ def tow_scene(cr, t, d, variant='wide', fade_out=False):
 
 
 @sub('G01', has_tow)
-def g01(cr, t, d): tow_scene(cr, t, d, 'wide')
+def g01(cr, t, d):
+    if has_still(): return still(cr, t, d, 0.47, 0.45, 1.0, 1.12, 'COURTESY OF AIR STATION TRAVERSE CITY')
+    tow_scene(cr, t, d, 'wide')
 
 
 @sub('G02', has_tow)
-def g02(cr, t, d): tow_scene(cr, t, d, 'tug')
+def g02(cr, t, d):
+    if has_still(): return still(cr, t, d, 0.45, 0.30, 1.9, 2.15)
+    tow_scene(cr, t, d, 'tug')
 
 
 @sub('G65', has_tow)
-def g65(cr, t, d): tow_scene(cr, t, d, 'again')
+def g65(cr, t, d):
+    if has_still(): return still(cr, t, d, 0.48, 0.52, 1.55, 1.35)
+    tow_scene(cr, t, d, 'again')
 
 
 @sub('G98', has_tow)
@@ -116,26 +132,32 @@ def g98(cr, t, d):
 
 @sub('G101', has_tow)
 def g101(cr, t, d):
+    if has_still():
+        still(cr, t, d, 0.47, 0.45, 1.3, 1.05)
+        mono(cr, 'LAKE SUPERIOR · ABOUT 450 MILES UNDER TOW', 90, 120, 30, INK, t=t, start=0.3); return
     tow_scene(cr, t, d, 'open')
     mono(cr, 'LAKE SUPERIOR · ABOUT 450 MILES UNDER TOW', 90, 120, 30, INK, t=t, start=0.3)
 
 
 @sub('G102', has_tow)
 def g102(cr, t, d):
+    if has_still(): return still(cr, t, d, 0.48, 0.48, 1.05, 1.2, tagline='U.S. COAST GUARD VIDEO STILL, COURTESY OF AIR STATION TRAVERSE CITY · 29 NOV 2026 · PUBLIC DOMAIN')
     card(cr, t, d, [('eyebrow', 'U.S. COAST GUARD · AIR STATION TRAVERSE CITY', 0.0), ('title', 'FILMED FROM THE AIR', 0.1),
                     ('line', 'by a helicopter crew, 29 November', 0.3), ('note', 'their video: link in the description', 0.6)])
 
 
 @sub('G139', has_tow)
-def g139(cr, t, d): tow_scene(cr, t, d, 'last', fade_out=True)
+def g139(cr, t, d):
+    if has_still(): return still(cr, t, d, 0.47, 0.45, 1.15, 1.0, fade_out=True)
+    tow_scene(cr, t, d, 'last', fade_out=True)
 
 
 @sub('G110', has_tow)
 def g110(cr, t, d):
     card(cr, t, d, [('eyebrow', 'THE REAL FOOTAGE OF BOTH MOVES', 0.0), ('line', 'U.S. Coast Guard · WTVG · ship watchers', 0.2),
                     ('note', 'links in the description', 0.4), ('gap', '', 0),
-                    ('line', 'The tow and dry-dock scenes here are drawings.', TT('G110', 0, 2.5) + 0.6),
-                    ('note', 'Real photos are labelled.', TT('G110', 0, 2.5) + 0.9)])
+                    ('line', 'Some tow and dry-dock scenes here are drawings.', TT('G110', 0, 2.5) + 0.6),
+                    ('note', 'Real pictures are labelled.', TT('G110', 0, 2.5) + 0.9)])
 
 
 # ---------------------------------------------------------------- photos that did not arrive

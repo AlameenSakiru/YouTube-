@@ -81,3 +81,8 @@ Six changes to the plan the other chat sent, and why:
 6. **One sentence was cut from the recording** (section 7): "The pictures in this video are illustrations, and their links are in the description." With real footage and photos in the video it was no longer true. The uncut file is kept in `../voice/original/`.
 
 **Thumbnail:** not a side-by-side split (video 9 used a split two videos ago; the research report says skip it). Instead: one frame of the Coast Guard tow video full-frame, with the November 1975 Gary Todd photo of the Anderson as a small framed inset in a corner, and a small boxed label.
+
+## 12 December 2026, for publishing
+
+- **The Coast Guard's tow video itself could not be fetched** (DVIDS blocks automated downloads, and the gCaptain article does not embed it). gCaptain's article does carry a full-size still from it ("Screenshot from U.S. Coast Guard video, courtesy of Air Station Traverse City"), with no watermark. A frame of a U.S. Coast Guard video is a U.S. government work, so it is public domain. It is saved as `photos/uscg-tow-still-2026-11-29.jpg`, credited in `credits.json`, and used for the opening and the tow shots (G01, G02, G65, G101, G102, G139), labelled U.S. COAST GUARD VIDEO STILL with its true place and date. Nothing is painted onto it.
+- **Commons still refuses automated downloads** (HTTP 429, robot policy, retried once politely on 12 December). The Michipicoten photos need saving in a browser; until then their slots use drawings.

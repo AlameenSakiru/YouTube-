@@ -18,7 +18,7 @@ The Last Ship to Talk to the Edmund Fitzgerald Is in Dry Dock
 ```
 On the last day of November 2026, in the snow at Sault Ste. Marie, tugs brought the 74-year-old freighter Michipicoten to a scrapyard, and she traded her last master's salute with a passing ship. Three days later in Toledo, Ohio, another freighter built in 1952 was winched into a dry dock: the Arthur M. Anderson, the last ship to talk to the Edmund Fitzgerald on the night of 10 November 1975. This is the story of both ships, told from the record: what the Anderson heard that night, why the Michipicoten's hull cracked on a calm Lake Superior in 2024, and why the inspection in Toledo is the very thing the Michipicoten had put off.
 
-The pictures: real photographs where they exist (credited below and labelled on screen), our own maps and drawings, and AI illustrations from our earlier films, labelled ILLUSTRATION. The scenes of the tow and of the dry dock are drawings. The real footage of both moves belongs to the U.S. Coast Guard, to WTVG and to the ship watchers who filmed them:
+The pictures: real photographs where they exist (credited below and labelled on screen), our own maps and drawings, and AI illustrations from our earlier films, labelled ILLUSTRATION. The aerial picture of the tow is a still from the U.S. Coast Guard's own video; some scenes of the tow and of the dry dock are drawings. The real footage of both moves belongs to the U.S. Coast Guard, to WTVG and to the ship watchers who filmed them:
 The U.S. Coast Guard's helicopter video of the tow (29 November 2026), as published by gCaptain: https://gcaptain.com/historic-great-lakes-freighter-michipicoten-under-tow-to-scrapyard-after-2024-hull-failure/
 WTVG (13abc), the Anderson in Toledo: https://www.13abc.com/2026/12/01/famous-great-lakes-freighter-begins-new-chapter-toledo-shipyard/ and https://www.13abc.com/2026/12/07/new-chapter-famous-great-lakes-freighter/
 Ship watchers at the Soo (Boatnerd): https://www.boatnerd.com/news/michipicotens-last-port-of-call-the-scrapyard/
@@ -40,6 +40,7 @@ Photographs:
 Arthur M. Anderson returning to Duluth, November 1975, and at the Duluth ore docks, 2017: Gary Todd, CC0 (Wikimedia Commons)
 Arthur M. Anderson at Buffalo, November 2024, and unloading sand: WSRower, CC0 (Wikimedia Commons)
 Lakers behind the icebreaker Mackinaw on the St. Marys River, January 2014: U.S. Coast Guard photo by Lt. David Lieberman, public domain
+The Michipicoten under tow over Lake Superior, 29 November 2026: still from U.S. Coast Guard video, courtesy of Air Station Traverse City, public domain (as published by gCaptain)
 
 Sources:
 U.S. Coast Guard Marine Board of Investigation, SS Edmund Fitzgerald report (1977): https://archive.org/details/DTIC_ADA049806

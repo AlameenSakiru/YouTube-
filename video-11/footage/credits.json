@@ -15,7 +15,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:ARTHUR_M._ANDERSON_-_1.jpg",
   "license": "CC0",
   "author": "Gary Todd",
-  "date": "Taken in November 1975",
+  "date": "Taken in\u00a0November 1975",
   "description": "Return to Duluth, Minnesota, Nov, 1975, after following EDMUND FITZGERALD just before it sank. digital copy of print. Complete indexed photo collection at WorldHistoryPics.com.",
   "source_credit": "https://www.flickr.com/photos/101561334@N08/10508354046/"
  },
@@ -25,7 +25,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:ARTHUR_M._ANDERSON_-_2.jpg",
   "license": "CC0",
   "author": "Gary Todd",
-  "date": "Taken in November 1975",
+  "date": "Taken in\u00a0November 1975",
   "description": "Return to Duluth, Minnesota, Nov, 1975, after following EDMUND FITZGERALD just before it sank. digital copy of print. Complete indexed photo collection at WorldHistoryPics.com.",
   "source_credit": "https://www.flickr.com/photos/101561334@N08/10508347675/"
  },
@@ -35,7 +35,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:ARTHUR_M._ANDERSON_-_3.jpg",
   "license": "CC0",
   "author": "Gary Todd",
-  "date": "Taken in November 1975",
+  "date": "Taken in\u00a0November 1975",
   "description": "Return to Duluth, Minnesota, Nov, 1975, after following EDMUND FITZGERALD just before it sank. digital copy of print. Complete indexed photo collection at WorldHistoryPics.com.",
   "source_credit": "https://www.flickr.com/photos/101561334@N08/10508349506/"
  },
@@ -75,8 +75,18 @@
   "page": "https://commons.wikimedia.org/wiki/File:Coast_Guard_Cutter_Mackinaw_breaks_ice_140110-G-ZZ999-003.jpg",
   "license": "Public domain",
   "author": "U.S. Coast Guard photo by Lt. David Lieberman",
-  "date": "Taken on 10 January 2014",
-  "description": "Coast Guard Cutter Mackinaw, home-ported in Cheboygan, Mich., stages vessels for an up-bound transit of the St. Mary’s River Jan. 10, 2014. The crew of the Mackinaw had been breaking ice and escorting vessels up and down the river all day.",
+  "date": "Taken on\u00a010 January 2014",
+  "description": "Coast Guard Cutter Mackinaw, home-ported in Cheboygan, Mich., stages vessels for an up-bound transit of the St. Mary\u2019s River Jan. 10, 2014. The crew of the Mackinaw had been breaking ice and escorting vessels up and down the river all day.",
   "source_credit": "https://www.dvidshub.net/image/1149254"
+ },
+ {
+  "file": "photos/uscg-tow-still-2026-11-29.jpg",
+  "commons_title": null,
+  "page": "https://gcaptain.com/historic-great-lakes-freighter-michipicoten-under-tow-to-scrapyard-after-2024-hull-failure/",
+  "license": "Public domain (a still from a U.S. Coast Guard video; U.S. government work)",
+  "author": "U.S. Coast Guard, Air Station Traverse City",
+  "date": "2026-11-29",
+  "description": "The Michipicoten under tow across Lake Superior from Superior, Wisconsin, to Sault Ste. Marie, Ontario. gCaptain's caption: 'Screenshot from U.S. Coast Guard video, courtesy of Air Station Traverse City.'",
+  "source_credit": "Downloaded 12 Dec 2026 from the gCaptain article above (the image file only; no watermark)"
  }
 ]
