@@ -214,7 +214,7 @@ def g70(cr, t, d):
     tag(cr, 'DRAWING · A LOCK SEEN FROM ABOVE · NOT TO SCALE', t, 0.4)
 
 
-@sub('G79', has('michipicoten-8032208422'))
+@sub('G79', has('michipicoten-at-anchor-2017'))
 def g79(cr, t, d):
     g = cairo.LinearGradient(0, 0, 0, H); g.add_color_stop_rgb(0, 0.30, 0.38, 0.46); g.add_color_stop_rgb(0.6, 0.62, 0.66, 0.70)
     g.add_color_stop_rgb(0.61, 0.32, 0.42, 0.50); g.add_color_stop_rgb(1, 0.12, 0.18, 0.23); cr.set_source(g); cr.paint()
@@ -226,7 +226,7 @@ def g79(cr, t, d):
     tag(cr, 'DRAWING · NOT TO SCALE', t, 0.4)
 
 
-@sub('G82', has('michipicoten-at-belle-isle'))
+@sub('G82', has('michipicoten-8032208422'))
 def g82(cr, t, d):
     fr = K.reuse_image('video-03', 75, t / max(d, 0.1), 0.45, 0.4, 1.05, 1.15)
     if fr is not None: cr.set_source_surface(K.to_surface(fr), 0, 0); cr.paint()
@@ -261,7 +261,7 @@ def g92(cr, t, d):
     head(cr, 'ON HER OWN', W / 2, H / 2 + 90, 80, AMBER, 'center', t, 0.4)
 
 
-@sub('G95', has('michipicoten-8032208422'))
+@sub('G95', has('michipicoten-laid-up'))   # no photo of her laid up: the drawing shows the years passing
 def g95(cr, t, d):
     bg(cr, (0.05, 0.06, 0.07))
     cr.rectangle(0, 720, W, 40); cr.set_source_rgba(*STEEL, 0.35); cr.fill()            # the pier

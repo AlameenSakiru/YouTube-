@@ -305,7 +305,7 @@ def g78(cr, t, d): stern(cr, t, d, 'MICHIPICOTEN · 2011', 'THE STEAM TURBINE OU
 
 @reg('G79')
 def g79(cr, t, d):
-    photo(cr, t, d, 'michipicoten-8032208422', 'REAL PHOTO · THE MICHIPICOTEN, 2012 · TONY HISGETT · CC BY 2.0', z0=1.0, z1=1.12)
+    photo(cr, t, d, 'michipicoten-at-anchor-2017', 'REAL PHOTO · THE MICHIPICOTEN AT ANCHOR, NOV 2017 · MIKE STEELE · CC BY 2.0', fx=0.55, fy=0.55, z0=1.05, z1=1.18)
     head(cr, '72 YEARS OLD,', W - 120, 170, 60, INK, 'right', t, 0.5)
     head(cr, 'STILL WORKING', W - 120, 245, 60, AMBER, 'right', t, 0.8)
 
@@ -336,7 +336,7 @@ def g81(cr, t, d):
 
 @reg('G82')
 def g82(cr, t, d):
-    photo(cr, t, d, 'michipicoten-at-belle-isle', 'REAL PHOTO · THE MICHIPICOTEN, 2010 · JODELLI · CC BY 2.0', z0=1.0, z1=1.12)
+    photo(cr, t, d, 'michipicoten-8032208422', 'REAL PHOTO · THE MICHIPICOTEN, 2012 · TONY HISGETT · CC BY 2.0', fx=0.4, fy=0.6, z0=1.12, z1=1.0)
 
 
 @reg('G83')
