@@ -40,8 +40,8 @@ Photographs:
 Arthur M. Anderson returning to Duluth, November 1975, and at the Duluth ore docks, 2017: Gary Todd, CC0 (Wikimedia Commons)
 Arthur M. Anderson at Buffalo, November 2024, and unloading sand: WSRower, CC0 (Wikimedia Commons)
 Lakers behind the icebreaker Mackinaw on the St. Marys River, January 2014: U.S. Coast Guard photo by Lt. David Lieberman, public domain
-The Michipicoten in 2012: Tony Hisgett, CC BY 2.0, https://www.flickr.com/photos/hisgett/8032208422/
-The Michipicoten at anchor, November 2017: Mike Steele, CC BY 2.0, https://www.flickr.com/photos/21022123@N04/26868389639/
+The Michipicoten in 2012: Tony Hisgett, CC BY 2.0 (cropped, with a slow zoom and text added), https://www.flickr.com/photos/hisgett/8032208422/
+The Michipicoten at anchor, November 2017: Mike Steele, CC BY 2.0 (cropped, with a slow zoom and text added), https://www.flickr.com/photos/21022123@N04/26868389639/
 (CC BY 2.0: https://creativecommons.org/licenses/by/2.0/)
 The Michipicoten under tow over Lake Superior, 29 November 2026: still from U.S. Coast Guard video, courtesy of Air Station Traverse City, public domain (as published by gCaptain)
 
