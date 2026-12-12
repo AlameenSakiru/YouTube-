@@ -1,0 +1,19 @@
+# Video 11 monitoring
+
+https://youtu.be/FBBcBHwg0to
+
+Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thing at a time, judge after 48 hours, and if the click rate is under 4% after 1,000 impressions, try the next thumbnail or the backup title in [upload.md](upload.md) (one change at a time) and wait another 48 hours.
+
+## What to watch on this video
+
+- **The news wave:** WTVG's Anderson clip had 120,639 views in 4 days and the Michipicoten tow videos 60K to 150K each (YouTube search, 12 December). Watch "Suggested videos" and "YouTube search" in the traffic sources: that is where those viewers would find this one.
+- **The closest competitor:** Inland Giants, "Will the Ship That Searched for the Fitzgerald Sail Again?" (5,797 views in 2 days on 12 December), the same question as the thumbnail.
+- **Click rate:** the thumbnail is the user's "WILL SHE SAIL AGAIN?" (big two-colour text on the right, a new format for the channel). Test & Compare with thumb-1 (the bow with "WE ARE HOLDING OUR OWN") and thumb-3 (the radar) if available.
+- **Retention:** the opening (the Coast Guard's still of the tow, the salute), the Fitzgerald night (2:26 to 6:21), the Michipicoten's bang (8:13) and the report's findings (11:23).
+- **Video 3:** its end screen should get video 11, and video 11's end screen points to video 3; both share the Fitzgerald audience.
+
+## Log
+
+| When (UTC) | Change | Result | Note |
+|---|---|---|---|
+| 2026-12-12 about 22:03 | **Published by the user**, on Saturday night (earlier than the planned Tuesday 15 December, 19:00 UTC). Thumbnail: the user's "WILL SHE SAIL AGAIN?" | 23 public views at about 33 minutes | Launched |
