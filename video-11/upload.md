@@ -64,10 +64,10 @@ The Coast Guard's 2026 report on the Michipicoten could not be opened directly: 
 ## Tags
 
 ```
-arthur m anderson, arthur m anderson edmund fitzgerald, arthur m anderson edmund fitzgerald radio, arthur m anderson captain cooper, arthur m anderson 2026, edmund fitzgerald last radio transmission, edmund fitzgerald last words, edmund fitzgerald radio transmissions, edmund fitzgerald last voyage, michipicoten, michipicoten ship, michipicoten scrap tow, michipicoten ship accident, great lakes freighters, great lakes freighters documentary, great lakes freighters salutes, toledo shipyard, dry dock, lake superior, sault ste marie, captain jesse cooper, we are holding our own, great lakes files
+arthur m anderson, arthur m anderson edmund fitzgerald, arthur m anderson edmund fitzgerald radio, arthur m anderson captain cooper, edmund fitzgerald last radio transmission, edmund fitzgerald last words, edmund fitzgerald radio transmissions, michipicoten, michipicoten ship, michipicoten scrap tow, great lakes freighters, great lakes freighters documentary, toledo shipyard, lake superior, sault ste marie, captain jesse cooper, we are holding our own
 ```
 
-From YouTube's own search suggestions on 12 December 2026 (for "arthur m anderson", "michipicoten", "edmund fitzgerald last" and "great lakes freighter"), then the names in the story. Left out on purpose: "horn", "tour", "song" and "footage" (not in this video).
+From YouTube's own search suggestions on 12 December 2026 (for "arthur m anderson", "michipicoten", "edmund fitzgerald last" and "great lakes freighter"), then the names in the story. Left out on purpose: "horn", "tour", "song" and "footage" (not in this video). Kept under YouTube's 500-character limit (it counts the quotes round each multi-word tag).
 
 ## What is doing well on this subject (YouTube search, 12 December 2026)
 
