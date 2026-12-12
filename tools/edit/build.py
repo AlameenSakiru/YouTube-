@@ -337,6 +337,59 @@ def lower_third_survey(title, sub):
     return overlay(draw)
 
 
+def chapter_overlay_record(sec, title):
+    """Video 11 (the record): the chapter low in the middle, PART 03 OF 10 in amber mono over heavy capitals."""
+    import cairo
+    def draw(cr):
+        g = cairo.LinearGradient(0, H, 0, H - 400); g.add_color_stop_rgba(0, 0.01, 0.02, 0.03, 0.80); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+        cr.set_source(g); cr.rectangle(0, H - 400, W, 400); cr.fill()
+        cr.select_font_face('JetBrains Mono', 0, 1); cr.set_font_size(24)
+        lab = 'PART %02d OF 10' % sec; tr = 4
+        lw = sum(cr.text_extents(ch).x_advance for ch in lab) + tr * (len(lab) - 1)
+        x = W / 2 - lw / 2; cr.set_source_rgba(*ACC, 1)
+        for ch in lab:
+            cr.move_to(x, H - 250); cr.show_text(ch); x += cr.text_extents(ch).x_advance + tr
+        cr.select_font_face('Inter Display ExtraBold', 0, 0); cr.set_font_size(78)
+        t_ = title.upper(); tw = cr.text_extents(t_).x_advance
+        cr.set_source_rgba(0, 0, 0, 0.5); cr.move_to(W / 2 - tw / 2 + 2, H - 148); cr.show_text(t_)
+        cr.set_source_rgba(0.95, 0.94, 0.91, 1); cr.move_to(W / 2 - tw / 2, H - 150); cr.show_text(t_)
+        cr.set_source_rgba(*ACC, 1); cr.rectangle(W / 2 - 40, H - 118, 80, 4); cr.fill()
+    return overlay(draw)
+
+
+def lower_third_record(title, sub):
+    """Video 11: the same small source tag as the graphics, bottom left: ILLUSTRATION · FROM VIDEO 3."""
+    import cairo
+    def draw(cr):
+        s_ = (title + ' · ' + sub).upper() if sub else title.upper()
+        cr.select_font_face('Inter', 0, 1); cr.set_font_size(22); tr = 1.5
+        w = sum(cr.text_extents(ch).x_advance for ch in s_) + tr * (len(s_) - 1) + 28
+        x, y, r = 60, H - 260 + 180, 6
+        cr.new_sub_path(); cr.arc(x + w - r, y + r, r, -1.5708, 0); cr.arc(x + w - r, y + 40 - r, r, 0, 1.5708)
+        cr.arc(x + r, y + 40 - r, r, 1.5708, 3.1416); cr.arc(x + r, y + r, r, 3.1416, 4.7124); cr.close_path()
+        cr.set_source_rgba(0, 0, 0, 0.62); cr.fill()
+        cr.set_source_rgba(0.93, 0.91, 0.87, 1); xx = x + 14
+        for ch in s_:
+            cr.move_to(xx, y + 28); cr.show_text(ch); xx += cr.text_extents(ch).x_advance + tr
+    return overlay(draw)
+
+
+def watermark_record(path):
+    """Video 11: the channel name top right in small heavy capitals, with an amber dot."""
+    import cairo, math
+    s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); cr = cairo.Context(s)
+    cr.select_font_face('Inter Display SemiBold', 0, 0); cr.set_font_size(24)
+    label = CHANNEL.upper(); tr = 4
+    w = sum(cr.text_extents(ch).x_advance for ch in label) + tr * (len(label) - 1)
+    x0 = W - 90 - w; y = 84
+    for dx, col in ((2, (0, 0, 0, 0.5)), (0, (1, 1, 1, 0.8))):
+        cr.set_source_rgba(*col); x = x0
+        for ch in label:
+            cr.move_to(x + dx, y + dx); cr.show_text(ch); x += cr.text_extents(ch).x_advance + tr
+    cr.set_source_rgba(*ACC, 0.95); cr.arc(x0 - 22, y - 8, 6, 0, 2 * math.pi); cr.fill()
+    s.write_to_png(path)
+
+
 def chapter_overlay_survey(sec, title):
     """Video 10: the chapter low in the middle, over a sounding line with depth ticks: CHART 03 OF 12."""
     import cairo
@@ -442,7 +495,10 @@ def image_producer(g):
         fr = im.transform((W, H), Image.EXTENT, (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2), Image.BILINEAR)
         a = np.asarray(fr, np.float32) * vig
         if GRADE == 'bright': a = grade_bright(a, i)
-        elif FORMAT in ('casefile', 'log', 'survey'): a = grade(a, i)
+        elif FORMAT in ('casefile', 'log', 'survey', 'record'): a = grade(a, i)
+        if g.get('cue') in BW_CUES:
+            lum = a[..., :1] * 0.3 + a[..., 1:2] * 0.59 + a[..., 2:] * 0.11
+            a = np.repeat(lum, 3, axis=2) * np.array([1.0, 0.98, 0.93], np.float32)
         return a
     return f
 
@@ -505,17 +561,18 @@ def render_shot(job):
     key = g['img'] if g['kind'] == 'F' and g.get('img') in LOWER_THIRDS else g.get('cue') if g.get('cue') in LOWER_THIRDS else None
     LT_Y = (40, 300) if LT_POS == 'top' else (H - 340, H - 90)
     LT_X = slice(W - 1120, W) if FORMAT == 'survey' else slice(0, 1120)
+    if FORMAT == 'record': LT_Y = (H - 260, H)
     if key is not None and g['kind'] != 'G':
-        lt = (lower_third_survey if FORMAT == 'survey' else lower_third_log if FORMAT == 'log' else lower_third_top if LT_POS == 'top'
+        lt = (lower_third_record if FORMAT == 'record' else lower_third_survey if FORMAT == 'survey' else lower_third_log if FORMAT == 'log' else lower_third_top if LT_POS == 'top'
               else lower_third_casefile if FORMAT == 'casefile' else lower_third)(*LOWER_THIRDS[key])
         lt = (lt[0][LT_Y[0]:LT_Y[1], LT_X], lt[1][LT_Y[0]:LT_Y[1], LT_X])
-    lt0 = 4.0 if (g.get('chapter') and (LT_POS == 'top' or FORMAT in ('log', 'survey'))) else 0.6
+    lt0 = 4.0 if (g.get('chapter') and (LT_POS == 'top' or FORMAT in ('log', 'survey', 'record'))) else 0.6
     cap, dep = overlays_for() if (CAPTIONS or DEPTH_KEYS) else (None, None)
     T0 = g['F0'] / FPS
     ch = None
     if g.get('chapter'):
-        if FORMAT in ('log', 'survey'):
-            ch = (chapter_overlay_survey if FORMAT == 'survey' else chapter_overlay_log)(g['sec'], g['chapter'])
+        if FORMAT in ('log', 'survey', 'record'):
+            ch = (chapter_overlay_record if FORMAT == 'record' else chapter_overlay_survey if FORMAT == 'survey' else chapter_overlay_log)(g['sec'], g['chapter'])
             ch = (ch[0][H - 400:], ch[1][H - 400:])
         else:
             ch = chapter_overlay(g['sec'], g['chapter']); ch = (ch[0][:340], ch[1][:340])
@@ -533,7 +590,7 @@ def render_shot(job):
         if ch is not None:
             al = min(1, max(0, (t - 0.35) / 0.4)) * min(1, max(0, (min(g['dur_final'] - 0.3, 3.6) - t) / 0.4))
             if al > 0:
-                cy = slice(H - 400, H) if FORMAT in ('log', 'survey') else slice(0, 340)
+                cy = slice(H - 400, H) if FORMAT in ('log', 'survey', 'record') else slice(0, 340)
                 r = a[cy] / 255
                 a[cy] = (r * (1 - ch[1] * al) + ch[0] * al) * 255
         if i < k:
@@ -575,11 +632,11 @@ def shots(only=None):
     seq = tl['shots']
     first = {}
     for g in seq:
-        if g['kind'] != 'G': first.setdefault(g['sec'], g['F0'])
+        if g['kind'] != 'G' or FORMAT == 'record': first.setdefault(g['sec'], g['F0'])
     jobs = []
     for k, g in enumerate(seq):
         g = dict(g)
-        if first.get(g['sec']) == g['F0'] and g['sec'] in CHAPTERS and g['sec'] not in CHAPTER_SKIP and g['kind'] != 'G':
+        if first.get(g['sec']) == g['F0'] and g['sec'] in CHAPTERS and g['sec'] not in CHAPTER_SKIP and (g['kind'] != 'G' or FORMAT == 'record'):
             g['chapter'] = CHAPTERS[g['sec']]
         g['last'] = k == len(seq) - 1
         prev = seq[k - 1] if k > 0 else None
@@ -678,6 +735,7 @@ DEPTH_HIDE = set()
 DEPTH_MAX = 295
 SOUND = None
 AMB_RULES = {}          # per-video ambience: style -> [(keywords or None, (wind, waves, rumble)), ...]
+BW_CUES = set()         # reused pictures shown in black and white, by cue
 _cfg = os.path.join(V, 'edit_config.py')
 if os.path.exists(_cfg):
     exec(open(_cfg).read())
@@ -736,7 +794,7 @@ def video(out, to=None):
             f.write("file '%s'\n" % os.path.join(BUILD, 'clips', 'S%04d.mp4' % g['F0']))
     vid = os.path.join(BUILD, 'video-only.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', vid], check=True)
-    wm = os.path.join(BUILD, 'watermark.png'); (watermark_survey if FORMAT == 'survey' else watermark_log if FORMAT == 'log'
+    wm = os.path.join(BUILD, 'watermark.png'); (watermark_record if FORMAT == 'record' else watermark_survey if FORMAT == 'survey' else watermark_log if FORMAT == 'log'
                                               else watermark_casefile if FORMAT == 'casefile' else watermark_png)(wm)
     aud = os.path.join(BUILD, 'mix.wav') if os.path.exists(os.path.join(BUILD, 'mix.wav')) else os.path.join(BUILD, 'voice.wav')
     end_card_start = tl['shots'][-1]['T']

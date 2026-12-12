@@ -107,10 +107,25 @@ def amb(style, desc):
     return (0.18, 0.5, 0.0)
 
 
+def horn(dur, gain=1.0):
+    """A ship's horn, synthesised: a low reedy tone with a slow swell and release (not a recording)."""
+    n = int((dur + 0.6) * SR); t = np.arange(n) / SR
+    f0 = 110.0
+    s = sum(a * np.sin(2 * np.pi * f0 * k * t + 0.3 * k) for k, a in ((1, 1.0), (2, 0.55), (3, 0.35), (4, 0.2), (5, 0.12)))
+    s += 0.6 * sum(a * np.sin(2 * np.pi * 155.0 * k * t) for k, a in ((1, 1.0), (2, 0.4), (3, 0.2)))
+    env = np.minimum(1, t / 0.12) * np.clip((dur + 0.5 - t) / 0.5, 0, 1)
+    return (np.tanh(s * 0.6) * env * gain).astype(np.float32)
+
+
 def events(g, cfg=None):
     """Effects for a graphic: list of (seconds after its start, kind)."""
     gid, d, desc = g['gid'], g['dur_final'], g['desc'].lower()
     ev = []
+    if 'salute drawn as sound' in desc:        # video 11: the horn plays the bars as they light (see video11.salute)
+        k = max(0.6, min(1.0, (d - 0.6) / 7.4)); sp = max(1.0, 3.0 / max(d, 0.5))
+        quiet = any(w in desc for w in ('quiet', 'fading', 'last time'))
+        for s0, ln in ((0.0, 1.6), (2.0, 1.6), (4.0, 1.6), (6.0, 0.5), (6.8, 0.5)):
+            if s0 * k / sp < d - 0.2: ev.append((s0 * k / sp, 'horn:%.2f:%s' % (ln * k / sp, 'q' if quiet else 'n')))
     if cfg:
         if any(w in desc for w in ('map', 'cross-section', 'diagram')): ev.append((0.25, 'ping'))
         for kind, table in cfg.items():
@@ -184,6 +199,8 @@ def make(tl, V, BUILD, cfg=None, depth_T=()):
     for g in shots:
         if g['kind'] == 'G':
             for dt, kind in events(g, cfg):
+                if kind.startswith('horn:'):
+                    _, ln, q = kind.split(':'); place(fx, horn(float(ln)), g['T'] + dt, 0.05 if q == 'q' else 0.09); continue
                 place(fx, {'ping': P, 'boom': B, 'bell': BL, 'click': C, 'tick': TK}[kind], g['T'] + dt,
                       {'ping': 0.05, 'boom': 0.16, 'bell': 0.08, 'click': 0.12, 'tick': 0.03}[kind])
         elif g['kind'] == 'F' and 'church' in g['desc'].lower():
