@@ -51,3 +51,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-04 08:37 | No change | 102,596 public views; 515 an hour, up from 176, alongside video 4 | Climbing again |
 | 2026-12-04 20:36 | No change | 104,568 public views; 406 an hour, up from 93, alongside video 4 | Climbing again |
 | 2026-12-06 05:54 | No change | Passed 110,000 public views (110,677); about 250 an hour overnight | Milestone |
+| 2026-12-12 20:36 | No change | Passed 120,000 public views (120,014); 47 an hour, rising with the US evening. Video 11 (the Arthur M. Anderson, the last ship to talk to the Fitzgerald) is due 15 December and its end screen points here | Milestone |
