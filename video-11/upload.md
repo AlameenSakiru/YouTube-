@@ -64,8 +64,19 @@ The Coast Guard's 2026 report on the Michipicoten could not be opened directly: 
 ## Tags
 
 ```
-arthur m anderson, edmund fitzgerald, edmund fitzgerald last transmission, we are holding our own, michipicoten, michipicoten scrapped, great lakes freighter, lake freighter, laker, toledo shipyard, dry dock, lake superior, sault ste marie, soo locks, great lakes ships, great lakes shipwrecks, great lakes history, freighter salute, master's salute, ship tow, captain jesse cooper, william clay ford, ironhead marine, great lakes files
+arthur m anderson, arthur m anderson edmund fitzgerald, arthur m anderson edmund fitzgerald radio, arthur m anderson captain cooper, arthur m anderson 2026, edmund fitzgerald last radio transmission, edmund fitzgerald last words, edmund fitzgerald radio transmissions, edmund fitzgerald last voyage, michipicoten, michipicoten ship, michipicoten scrap tow, michipicoten ship accident, great lakes freighters, great lakes freighters documentary, great lakes freighters salutes, toledo shipyard, dry dock, lake superior, sault ste marie, captain jesse cooper, we are holding our own, great lakes files
 ```
+
+From YouTube's own search suggestions on 12 December 2026 (for "arthur m anderson", "michipicoten", "edmund fitzgerald last" and "great lakes freighter"), then the names in the story. Left out on purpose: "horn", "tour", "song" and "footage" (not in this video).
+
+## What is doing well on this subject (YouTube search, 12 December 2026)
+
+- WTVG (13abc), "Inside the new chapter for SS Arthur M. Anderson in Toledo": 120,639 views in 4 days (3:24 news clip). Their 21-minute raw video of the move: 31,686.
+- The Michipicoten's last tow (ship watchers): 147,822 (Vibe with Mike), 70,663 (1 Long 2 Short), 69,444 (Jonathan Ellsworth), 63,910 (Top Economy 4K), all in the last 2 to 3 weeks.
+- Fitzgerald documentaries this week: 29,335 (MERIDIAN, 3D reconstruction, 2 days), 14,888 (History Mystery Man), 10,746 (Chapters Remembered, "The Last Radio Call").
+- Freighters in general: Shaft Alley, 136,653 in 4 days; Top Economy 4K, 39,303 in 1 day.
+- **Closest competitor:** Inland Giants, "Will the Ship That Searched for the Fitzgerald Sail Again?" (8:43), 5,797 views in 2 days. Its title is the same question as the user's thumbnail ("WILL SHE SAIL AGAIN?"). Ours is longer, sourced from the Coast Guard report, and tells both ships' stories; consider Test & Compare against thumb-1 so the thumbnail does not look like a copy.
+- Also new: History of the 906, "Michipicoten: 74 Years of Great Lakes History and One Final Tow" (22:39, 8 hours old).
 
 ## Settings
 
