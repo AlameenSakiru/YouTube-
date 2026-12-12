@@ -2,6 +2,10 @@
 # 12 Dec: Google Flow is not available to the user, so no Flow images are made. The 50 Flow slots became reused images,
 # the Coast Guard's public-domain video of the tow, licensed photos and graphics (the plan sent from the user's other chat,
 # with six changes). The Flow version of this plan is kept in git history (commit with the 50 Flow prompts).
+# 12 Dec, for publishing: the Coast Guard video and the photos still to come were not available, so those slots
+# (G01, G02, G20, G22, G65, G70, G79, G82, G86, G92, G95, G98, G101, G102, G110, G120, G126, G139) use stand-ins drawn in
+# tools/gfx/video11c.py: the tow drawn in the snow, dry-dock and lock drawings, and two labelled illustrations from
+# videos 3 and 7. If a file arrives later, its slot switches back to it on the next render.
 # kind: F = Flow image, G = graphic I make (real photos are G too, so their labels and film look are drawn by the module),
 #       R:<cue> = reuse the Flow image that starts at <cue>, V3:<n> / V5:<n> = reuse image n from video 3 or 5
 # style: S = the night of 9 to 10 November 1975 on Lake Superior (a cinematic reconstruction: no photographs exist),

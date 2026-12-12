@@ -731,7 +731,7 @@ def g124(cr, t, d):
 @reg('G125')
 def g125(cr, t, d):
     quote(cr, t, d, 'Had the ship adhered to proper loading practices, the stress on the hull would have remained within design specifications '
-          'and this casualty may have been avoided.', 'U.S. COAST GUARD REPORT, FEBRUARY 2026', 'AS QUOTED BY GCAPTAIN AND THE STAR TRIBUNE',
+          'and this casualty may have been avoided.', 'U.S. COAST GUARD REPORT, FEBRUARY 2026', 'AS QUOTED BY THE MINNESOTA STAR TRIBUNE',
           t0=TT('G125', 0, 0.6), t1=d * 0.82, hl='may have been avoided.', size=58, eyebrow='ITS CONCLUSION')
 
 

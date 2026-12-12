@@ -66,7 +66,9 @@ The user asked to keep a note of repeated patterns. The two-in-a-row rule (rule 
 | 6 | Investigation (single-ship mystery) | A Ship Vanished in Lake Superior in 1913. It Was Found 100 Years Later. | Two sentences: "A ship [event] in [place]. [Twist]." |
 | 7 | Investigation (single-ship, with a verdict) | A Freighter Sank Near the Mackinac Bridge. Her Captain Took the Blame. | **Same as video 6** (second in a row) |
 | 8 | Journey down (geology and a mine today) | Water Has Broken Into Ohio's Salt Mine Under Lake Erie (retitled 10 Dec; first "The Great Lakes Are Hiding an Ancient Sea of Salt, and Water Has Broken Into It") | Plain statement of a news event with a named place (first: "The [place] Are Hiding [X], and [twist]") |
-| 9 (planned) | Three visits and a missing time capsule (two timelines, 1985 to 1987 and 2026) | People Reached the Moon Before the Very Bottom of Lake Superior | "[A] happened before [B]" |
+| 9 | Three visits and a missing time capsule (two timelines, 1985 to 1987 and 2026) | A Robot Reached the Very Bottom of Lake Superior. Nobody Had Been There in 40 Years (first published as "People Reached the Moon Before the Very Bottom of Lake Superior") | Two sentences (first: "[A] happened before [B]") |
+| 10 | A wreck found standing, with a reveal at the stern (the rope and the lifeboat) | A Ship From 1894, Perfectly Preserved at the Bottom of Lake Huron | "A [thing] from [year], [state] at [place]" |
+| 11 (planned, 15 Dec) | Two ships, one week: the ending first, then both stories, back to the start | The Last Ship to Talk to the Edmund Fitzgerald Is in Dry Dock | "The last [ship] to [do X] is [where she is now]" |
 
 **Same-pattern warning for video 8:** videos 6 and 7 share both the format (investigation) and the title shape (two sentences: a ship, a place, then a twist). Video 8 must use a **different format** (for example a history explainer or a "how it works" story; the WWII carriers on Lake Michigan suit this) **and a different title shape** (not "A [ship] [verb] … . [Twist]."). Video 9 can return to an investigation.
 
@@ -92,6 +94,7 @@ From a creator's video on how channels are reviewed for "inauthentic or repetiti
 | 8 | Big text left ("2,000 FT BELOW") over the lake and the mine (the same wording shape as video 4) |
 | 9 | A left-right split: "1969" over an astronaut on the Moon, "1985" over the submarine at the bottom (years across the top, not big text on the left) |
 | 10 | Big two-colour text across the top ("STILL STANDING", white and yellow, red underline) over a full-frame wreck lit by a robot's lights. A first try, "125 YEARS LOST", was dropped because it repeated video 6's "100 YEARS LOST". Video 11 should not use big text across the top: pick a split, no text, a small boxed label, a close-up detail or a map with one mark |
+| 11 (planned) | A real photo full-frame (her bow, Buffalo 2024, CC0) with one small boxed label in the bottom-right corner: "WE ARE HOLDING OUR OWN" / SHE HEARD IT · 10 NOV 1975. Video 12 should not use a boxed corner label: pick no text, a close-up detail, a map with one mark, or a split |
 
 ## Sources
 
