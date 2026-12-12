@@ -57,3 +57,27 @@ Wikimedia Commons now answers automated downloads with "Your request does not co
 Not to use: "Great Lakes laker beset in ice near Ashtabula" (a Canadian Coast Guard photo, not a U.S. government work) and the Mike Boening Detroit photo (its Flickr page says CC BY-NC-SA). Anything CC BY-SA is also left out.
 
 Colours for the illustrations were checked against two small news photos of the tow on Boatnerd (Jim Lehocky). They are a reference only: they are not in this repository and are never shown in the video.
+
+## Files the user is sending (plan of 12 December 2026)
+
+Flow is not available, so real material and reused images carry the shots (see `../shot-plan.txt`). The user is downloading these in a browser:
+
+| File | Source and licence | Shots |
+|---|---|---|
+| Coast Guard video of the tow, 29 November 2026, Air Station Traverse City | DVIDS, U.S. Coast Guard, public domain. Keep the credit line exactly as DVIDS gives it | Sections 1, 5, 7 and 10. Always labelled LAKE SUPERIOR, 29 NOV 2026, including where the narration describes the 27th or the 30th |
+| DVIDS 8461010 and 8461009 | U.S. Coast Guard, 8 June 2024, public domain | Section 6 (the crew taken off; the ship in Thunder Bay) |
+| Two Commons photos of the Michipicoten | CC BY 2.0 (Tony Hisgett 2012, jodelli 2010) | Sections 6 and 7, labelled with their year |
+| Michipicoten at the Marquette ore dock, November 2009 | CC BY 2.0, p.Gordon | Section 8, the loading line |
+| Arthur M. Anderson Drone Photo Buffalo | CC0, WSRower | Section 2 |
+| A Soo Locks photo | U.S. Army Corps of Engineers, public domain | Section 5 |
+| Two dry-dock photos | Public domain (check each page before use) | Section 2 |
+
+Six changes to the plan the other chat sent, and why:
+1. **Section 8's loading line uses the Michipicoten at Marquette, not the Anderson at Duluth.** That line is about the Michipicoten's overloading; showing the Anderson there could suggest she was overloaded.
+2. **The Coast Guard video stays honest about its date and place.** It was filmed over Lake Superior on 29 November. Where the narration describes the 27th or the St. Marys River on the 30th, the label still says 29 NOV and LAKE SUPERIOR. The two tugs joining and the push into the scrap dock are maps instead, because that footage does not show them.
+3. **The Anderson's Buffalo photo is not shown twice in a row** in section 2: the drone photo, or the same shot held, follows it. Its waterline is hidden by plants, so section 5's hull shot is a crop of the red plating.
+4. **The crack is a drawing**, not video 7's diver image: that image shows a mussel-covered wreck, which would suggest a sunken ship rather than a working freighter in harbour.
+5. **The cargo-hold image (video 3, image 57) is framed on its dry side**, away from water pouring down the walls; the Michipicoten's hold never flooded.
+6. **One sentence was cut from the recording** (section 7): "The pictures in this video are illustrations, and their links are in the description." With real footage and photos in the video it was no longer true. The uncut file is kept in `../voice/original/`.
+
+**Thumbnail:** not a side-by-side split (video 9 used a split two videos ago; the research report says skip it). Instead: one frame of the Coast Guard tow video full-frame, with the November 1975 Gary Todd photo of the Anderson as a small framed inset in a corner, and a small boxed label.
