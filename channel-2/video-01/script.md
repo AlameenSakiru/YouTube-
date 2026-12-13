@@ -174,9 +174,9 @@ Her crew were mostly Coast Guardsmen. Eleven of them were Black, at a time when 
 
 The work was relentless. Convoy after convoy, through the Bay of Biscay and up into the approaches to Britain, then back to Gibraltar for the next one.
 
-> VISUAL: Quote card, paraphrase only until the wording is confirmed: REAR ADMIRAL ALBERT P. NIBLACK · SEPTEMBER 1918 · PRAISED THE SHIP'S "EFFICIENCY" AND "SPIRIT" ⚠.
+> VISUAL: Card (paraphrase, no quote marks): REAR ADMIRAL ALBERT P. NIBLACK · SEPTEMBER 1918 · A SPECIAL COMMENDATION FOR TAMPA AND HER CREW.
 
-In early September 1918, Rear Admiral Albert Niblack, the American commander at Gibraltar, formally commended Captain Satterlee and his crew for the efficiency of the ship and the spirit of the men aboard.
+In early September 1918, Rear Admiral Albert Niblack, the American commander at Gibraltar, gave Tampa and her crew a special commendation, praising her war service and the high morale of the men aboard.
 
 It was about three weeks before her last convoy ended.
 
@@ -196,7 +196,7 @@ On the afternoon of the twenty-sixth of September, with the convoy nearing the B
 
 That is the answer to the first question. She had not strayed. She was alone because she had been ordered away from the convoy, on her own, to refuel.
 
-There were 131 people aboard: 111 Coast Guardsmen, four men of the U.S. Navy, and sixteen British passengers. Eleven were Royal Navy, and five were civilian employees. ⚠
+There were 131 people aboard: 111 Coast Guardsmen, four men of the U.S. Navy, and sixteen British passengers. Eleven were Royal Navy, and five were civilian employees.
 
 She steamed on with no lights showing, as warships did at night in a war zone. No other ship was near enough to see her.
 
@@ -286,9 +286,9 @@ If you want more stories like this, of lost ships told from the records and not 
 
 ## 06 · LOG ENTRY · 21 NOVEMBER 1918
 
-> VISUAL: Chart: UB-91's patrol area; four small markers appear with dates. Card: UB-91 · PATROL OF 14 SEPTEMBER – 15 OCTOBER 1918.
+> VISUAL: Chart: UB-91's patrol area; four small markers appear with dates. Card: UB-91 · FOUR SHIPS IN TEN DAYS · 25 SEPTEMBER – 4 OCTOBER 1918.
 
-Tampa was not UB-91's only victim on that patrol. Over three weeks the submarine sank four ships. The last was the Japanese passenger liner Hirano Maru, on the fourth of October. Of the 320 people aboard her, 292 were lost.
+Tampa was not UB-91's only victim on that patrol. In ten days, between the twenty-fifth of September and the fourth of October, the submarine sank four ships. The last was the Japanese passenger liner Hirano Maru. On board her, 292 people were lost.
 
 Five weeks later, the war was over. The German submarine fleet was ordered to surrender.
 
@@ -352,13 +352,13 @@ They are volunteers. They are technical divers, trained to go far deeper than or
 
 > VISUAL: Card: 2023 · THE TEAM CONTACTS THE U.S. COAST GUARD HISTORIAN'S OFFICE.
 
-In 2023, they contacted the U.S. Coast Guard's Historian's Office. Tampa had become their project. The Coast Guard's historian for the Atlantic Area, William Thiesen, would help them with the ship's records. ⚠
+In 2023, they contacted the U.S. Coast Guard's Historian's Office. Tampa had become their project. The Coast Guard's historian for the Atlantic Area, William Thiesen, would help them with the ship's records.
 
 > VISUAL: Archive document textures: NARA catalogue cards, 1918 deck-log page styles (federal, public domain once a NAID is found). Label each "ILLUSTRATIVE RECORD" unless it is a Tampa document.
 
 [PAUSE]
 
-Let's take stock of what they had to work with. A ship last seen by her convoy in the late afternoon. A course toward Milford Haven. A German log that gives a time, but only a rough place. ⚠ And a sea that, in the century since, had been fished, trawled and charted over and over.
+Let's take stock of what they had to work with. A ship last seen by her convoy in the late afternoon. A course toward Milford Haven. A German log that gives a time, but only a rough place. And a sea that, in the century since, had been fished, trawled and charted over and over.
 
 > VISUAL: Channel-made chart: a starting point near the convoy route, a heading line drawn out toward the coast. Card: AN ARCHIVE RECORD: POSITION AND HEADING · ILLUSTRATION, NOT THE REAL POSITION.
 
@@ -368,9 +368,9 @@ That gave them a line on the chart. Somewhere along it, or near it, was Tampa.
 
 > VISUAL: Chart: dozens of small wreck symbols scattered along the line, then most fading out until about ten remain, numbered 1 to 10.
 
-The seabed off Cornwall is crowded with wrecks from two world wars and centuries of trade. Many of them are already on charts, as obstructions marked by survey ships, with a rough size but often no name. ⚠
+The seabed off Cornwall is crowded with wrecks from two world wars and centuries of trade. Many of them are already on charts, as obstructions marked by survey ships, with a rough size but often no name.
 
-So the team went through the charted wrecks near that line. For each one, they asked a simple question: is it the right length and the right width to be a 190-foot cutter? ⚠ Most were not. In the end they narrowed the list down to about ten that might match.
+So the team went through the charted wrecks near that line. For each one, they asked a simple question: is it the right length and the right width to be a 190-foot cutter? Most were not. In the end they narrowed the list down to about ten that might match.
 
 Then they had to go and look.
 
@@ -392,23 +392,23 @@ By the spring of 2026, the tenth was meant to be the last.
 
 On Sunday the twenty-sixth of April, 2026, the team went down on target number ten.
 
-At the bottom was a broken, collapsed steel hull, with boilers standing up out of the wreckage. ⚠
+At the bottom was the broken wreck of a steel ship. Her stern had been blown apart.
 
 Then the details started to match.
 
-> VISUAL: Evidence cards appear one at a time beside archive photos of Tampa for comparison: ANCHOR · WATER-TUBE BOILER · HELM · BRASS PORTHOLES · SHELLS · CROCKERY MARKED "NEW JERSEY" · FIRE EXTINGUISHERS.
+> VISUAL: Evidence cards appear one at a time beside archive photos of Tampa for comparison: ANCHOR · WATER-TUBE BOILER · HELM · BRASS PORTHOLES · SHELLS · A PLATE MARKED "TRENTON, NEW JERSEY" · FIRE EXTINGUISHERS.
 
-They found an anchor, and a water-tube boiler of the type Tampa carried. The helm. Brass portholes. Shells scattered across the seabed. Crockery marked "New Jersey." And fire extinguishers. On one of them, a diver believes he saw the word "Tampa," though that has not been confirmed. ⚠
+They found an anchor, and a water-tube boiler of the type Tampa carried. The helm. Brass portholes. Shells scattered across the seabed. A plate marked "Trenton, New Jersey." And fire extinguishers. On one of them, a diver believes he saw the word "Tampa," though that has not been confirmed.
 
-What they did not find matters too. No ship's bell has been reported. No nameplate. Nothing on the seabed spells out her name. ⚠
+What they did not find matters too. There was no nameplate on the stern. Nothing on the seabed spells out her name.
 
-> VISUAL: Quote card: "THE WEIGHT OF EVIDENCE SAYS IT HAS TO BE TAMPA" · STEVE MORTIMER, GASPERADOS ⚠ (confirm the source and wording).
+> VISUAL: Quote card: "WEIGHT OF EVIDENCE SAYS THAT HAS TO BE TAMPA" · STEVE MORTIMER, GASPERADOS, 2026.
 
-So the identification rests on the evidence taken together: the right size, in the right place, on the right line, with the right kind of fittings. In Steve Mortimer's words, the weight of evidence says it has to be Tampa. ⚠
+So the identification rests on the evidence taken together: the right size, in the right place, on the right line, with the right kind of fittings. In Steve Mortimer's words: "Weight of evidence says that has to be Tampa."
 
 > VISUAL: Card: 26 APRIL · THE TEAM POSTS THE FIND · 27–28 APRIL · BRITISH NEWS REPORTS · U.S. COAST GUARD "ASSESSING" ⚠.
 
-That same day, Mortimer shared the news online. British newspapers and the BBC picked it up within days, and at first the Coast Guard said only that it was assessing the evidence. ⚠ At the Coast Guard, the divers' photographs and descriptions were set against what the archives held: plans, photographs and the records of what Tampa carried. ⚠
+That same day, Mortimer shared the news online. British newspapers and the BBC picked it up within days, and at first the Coast Guard said only that it was assessing the evidence. ⚠ The Coast Guard's historians had given the team the ship's records and technical data, including archive photographs of her deck fittings, wheel, bell and guns. What the divers saw was checked against them, point by point.
 
 > VISUAL: Card: 29 APRIL 2026 · U.S. COAST GUARD ANNOUNCES THE DISCOVERY. Quote card of the official location wording.
 
@@ -416,7 +416,7 @@ Three days later, on Wednesday the twenty-ninth of April, the U.S. Coast Guard a
 
 The exact position has not been published. We won't show it either.
 
-Even then, the work was not finished. Through the summer of 2026, efforts were still under way to confirm her identity beyond doubt. The Coast Guard says it plans a survey of its own with robotic systems. ⚠
+Even then, the work was not finished. Through the summer of 2026, efforts were still under way to confirm her identity beyond doubt. The Coast Guard says it plans a survey of its own with robotic systems.
 
 > VISUAL: Lower third: LIKE THE FILM IF YOU THINK THE DIVERS DESERVE THE CREDIT.
 
@@ -430,9 +430,9 @@ But there is one more detail in this story, and it is the one almost nobody repo
 
 > VISUAL: legislation.gov.uk page (UK Crown copyright, published under the Open Government Licence ⚠; check that OGL is acceptable under the channel's rules, or retype the line as a card instead). Card: PROTECTION OF MILITARY REMAINS ACT 1986 · ORDER 2026 · "USCG TAMPA, 26TH SEPTEMBER 1918".
 
-On the thirtieth of March, 2026, a new British order came into force under the Protection of Military Remains Act. It added a list of wrecks to those protected as military graves.
+On the thirtieth of March, 2026, a new British order came into force under the Protection of Military Remains Act. It renewed Britain's list of protected military wrecks, and it added twenty new names.
 
-One of the names on that list was "U.S.C.G. Tampa, 26th September 1918."
+One of the new names was "USCG Tampa, 26th September 1918."
 
 That was four weeks before anyone found her.
 
@@ -506,6 +506,12 @@ Corrections and notes: every fact in this film comes from at least two independe
 - **CB:** Chepstow Beacon.
 - **WUP:** Wales U-boat Project.
 - **PCW:** People's Collection Wales (as a text source only).
+- **Divernet:** Divernet, report of the find, April 2026.
+- **CBS:** CBS News, 2026.
+- **GB News / Yahoo:** news reports quoting Steve Mortimer, April 2026.
+- **Smithsonian:** Smithsonian Magazine, 2026.
+
+✓ live = read on the live page on 13 December 2026. The Coast Guard, Navy history, Library of Congress, USNI and RCAHMW sites block automated access, so their lines still need checking by hand in a browser.
 
 Full links are in the research report.
 
@@ -532,11 +538,11 @@ Full links are in the research report.
 | U-boats sinking ships faster than they could be built, 1917 | Background | ⚠ Add two sources or soften to "sinking Allied ships at a terrible rate" |
 | Armed with 3-inch guns, machine guns, depth charges (no count) | DANFS; NavSource | Gun count conflicts, so no number is given |
 | Eleven Black Coast Guardsmen aboard | National Geographic; RtT | 2 sources; ⚠ confirm the "segregated services" context line or cut it |
-| Niblack commendation, early September 1918 | LBL; ME; American Legion Post 5 | Date conflicts (5, 6 or 15 Sept): "early September" |
+| Niblack special commendation, early September 1918; praised war service and high morale | LBL; ME ✓ live (6 Sept; "exceptional war service, high morale"); American Legion Post 5 | Date conflicts (5, 6 or 15 Sept): "early September". Old "efficiency/spirit" wording replaced |
 | HG 107; detached afternoon of 26 Sept; ordered to Milford Haven to coal | HG21; DANFS; Roads; USNI; RCAHMW | ⚠ "to take on coal": some say refuel or land passengers |
-| 131 aboard: 111 CG, 4 Navy, 16 British (11 RN, 5 civilian) | CGPR; TBHC; DANFS total; Atlantic Area history | ⚠ 130 in CGH, RtT, USNI |
+| 131 aboard: 111 CG, 4 Navy, 16 British (11 RN, 5 civilian) | CGPR; TBHC; DANFS total; Divernet ✓ live; MIL ✓ live (131, 111 CG) | Confirmed. The 130 variant (CGH, RtT, USNI) is covered in the narration |
 | Blacked out, alone | USNI; CBS | 2 sources |
-| UB-91: UB III, built Hamburg (AG Vulcan), commissioned 11 April 1918, Kptlt. Wolf Hans Hertwig | UBN; WP | WP may copy UBN; ⚠ add a third source |
+| UB-91: UB III, built Hamburg (AG Vulcan), commissioned 11 April 1918, Kptlt. Wolf Hans Hertwig | UBN ✓ live; WP | WP may copy UBN; ⚠ add a third source |
 | 19:30 "single small steamer" at dusk; dived | DANFS (war diary); Last Stand on Zombie Island (NARA transcript) | 2 sources, both from the German log |
 | About 20:15, one torpedo, stern tube | DANFS; JPHS; HG21 | 2 or more sources |
 | Hit amidships; second explosion about 2 min later, probably depth charges | DANFS; Roads; CG Enlisted Memorial | ⚠ A minority account says a stern hit |
@@ -546,39 +552,39 @@ Full links are in the research report.
 | Search found wreckage; very few recovered | WP; Divernet; Smithsonian | 2 or more sources |
 | Telegrams 3 Oct 1918, just before the papers | LBL; RtT | 2 sources |
 | "U-Boat Sinks U.S.S. Tampa; 118 Lives Lost" | EPL (Chronicling America); Houston Post 4 Oct (118) | Primary sources |
-| Admiralty to Sims, "deep regret"; 18 convoys, about 350 ships, 2 lost | WWIN; ME; Roads/TWS (same author) | ⚠ Confirm the wording in WWIN |
+| Admiralty to Sims, "deep regret"; 18 convoys, about 350 ships, 2 lost | WWIN; ME ✓ live (18 convoys Gibraltar–Milford Haven); Roads/TWS (same author) | 18 convoys confirmed. ⚠ Confirm the Admiralty wording in WWIN |
 | 46 days to the Armistice | Date arithmetic | ✓ |
 | Coast Guard's greatest loss of WWI | CGH; Shipwrecks and Sea Dogs | 2 sources |
 | Ticonderoga sunk by U-152, 30 Sept 1918, 213 lost | NHHC American Ship Casualties; WP; Navy Memorial | 2 or more sources |
 | Navy's largest WWI loss of life: Cyclops | NHHC H-Gram 013 | ⚠ Confirm the wording on H-Gram 013 |
 | Coast Guard's greatest loss: Serpens, 1945 | USCG LBL Serpens; H-Gram 039 | 2 sources |
-| UB-91 sank 4 ships on that patrol; Hirano Maru 4 Oct, 292 of 320 lost | UBN; Coflein; WP | 2 or more sources |
+| UB-91 sank 4 ships in ten days, 25 Sept to 4 Oct (Hebburn, Tampa, Baldersby, Hirano Maru); Hirano Maru 292 lost | UBN ✓ live; Coflein; WP | Corrected from "three weeks". "320 aboard" cut: not on UBN |
 | Surrendered at Harwich 21 Nov 1918 | WP; UBN; CB | 2 or more sources |
 | 1919 tour: Newport, Cardiff, Swansea; money for seafarers' charities | PCW; WUP | 2 sources |
-| Broken up at Briton Ferry 1921; gun in Chepstow war memorial, January 1922 | WP; PCW; CB; WUP | ⚠ Confirm the gun is still on the memorial before saying anything about today |
+| Broken up at Briton Ferry 1921; gun in Chepstow war memorial, January 1922 | UBN ✓ live (Briton Ferry 1921); WP; PCW; CB; WUP | ⚠ Confirm the gun is still on the memorial before saying anything about today |
 | Hertwig survived the war | UBN; Last Stand on Zombie Island | ⚠ Second source may copy UBN |
 | Lamphey "unknown shipmate" grave; American Legion headstone; "torpedoed in the Bristol Channel" | RCAHMW; USCG photo; WUP | ⚠ Confirm the headstone wording |
 | Coast Guard plaque at Lamphey, September 2018 | Tenby Today; HSToday | 2 sources |
-| Arlington Coast Guard Memorial dedicated 23 May 1928, names the crew | Arlington National Cemetery; HMDB | 2 sources |
+| Arlington Coast Guard Memorial dedicated 23 May 1928, names the crew | Arlington National Cemetery ✓ live; HMDB | Confirmed |
 | Purple Hearts 1999; more to descendants of ten men in 2019 | DOT 1999; ME; Military.com; Stars and Stripes | 2 or more sources |
 | Later cutters: 1921 (WPG-48) and WMEC-902 (1984) | Ship-and-crew notes | ⚠ Confirm the dates |
 | Riverwalk mural 2018 | TBHC; FOX 13 | 2 sources |
 | Gasperados: volunteer technical divers; Steve Mortimer leads; Barbara Mortimer led the research | USNI; ME; MIL; Tavistock Today; Cornish Times | 2 or more sources |
-| "Already found deep wrecks off the British coast" | Divernet (HMS Jason, Hawke) | ⚠ Single source; confirm with the team or cut |
+| "Already found deep wrecks off the British coast" | Divernet ✓ live (HMS Jason, Hawke) | ⚠ Single source; confirm with the team or cut |
 | Contacted the CG Historian's Office in 2023; about three years | USNI; MIL; Tavistock Today; TP; Daily Beast | 2 or more sources |
-| William Thiesen, Atlantic Area historian, helped with records | CGPR; discovery notes | ⚠ Confirm his role in the press release |
-| Wrecks charted as obstructions with a size but often no name; matched on length and width | Tavistock Today (UKHO data, single); discovery notes (length and beam) | ⚠ Confirm |
+| William Thiesen, Atlantic Area historian, helped with records | MIL ✓ live; ME ✓ live; Divernet ✓ live | Confirmed |
+| Wrecks charted as obstructions with a size but often no name; matched on length and width | MIL ✓ live (UKHO survey data, length and beam; target listed as a sunk wooden vessel); Tavistock Today | Confirmed |
 | Archive document gave departure position and heading (per Mortimer) | MIL; Cornish Times | ⚠ Attributed to Mortimer |
 | Matched charted wrecks by size; about ten targets; earlier ones were fishing vessels or other wrecks | MIL; Cornish Times; ME | 2 or more sources |
 | Gas mixtures; long ascent | Background | ⚠ Add a diving-training source or keep it general |
-| Collapsed hull, boilers protruding | Discovery notes | ⚠ Confirm the wording |
-| Evidence list; extinguisher "Tampa" unconfirmed; no bell or nameplate | Past; TP; Tavistock Today; Daily Beast; MIL; WFLA | 2 or more sources |
-| "The weight of evidence says it has to be Tampa" | Discovery notes | ⚠ Find the outlet and confirm the quote |
+| Broken steel wreck; stern blown apart; no nameplate on the stern | WFA ✓ live ("steel deck"; depth charges "blew the back off the ship"); GB News / Yahoo (no stern nameplate) | Rewritten; "boilers protruding" cut |
+| Evidence list; plate marked "Trenton, New Jersey"; extinguisher "Tampa" unconfirmed | Smithsonian; Past; TP; Tavistock Today; Daily Beast; MIL; WFLA | 2 or more sources. "No bell" cut (not reported either way) |
+| "Weight of evidence says that has to be Tampa" (Mortimer) | GB News; Yahoo News | Wording corrected to match the reports |
 | Mortimer posted on 26 April; UK press and BBC first; CG "assessing" | Daily Beast; SWNS; discovery notes | ⚠ Confirm |
-| Evidence compared with archive plans, photos and records | Discovery notes (Thiesen supplied records) | ⚠ Confirm the wording or soften |
+| CG historians gave the team records and technical data, incl. archive images of deck fittings, wheel, bell and weapons | MIL ✓ live (Thiesen); GB News / Yahoo (200-page CG specification document) | Confirmed |
 | CG announcement Wed 29 April 2026; official location wording | CGPR; MIL; CNN | 2 or more sources |
-| Identity still being confirmed in summer 2026; CG robotic survey planned | WFA; TP | ⚠ Re-check for any news before recording |
-| UK order SI 2026/286 in force 30 March 2026, lists "USCG Tampa, 26th September 1918" | SI; Legislation Tracker | Confirm the exact list wording on legislation.gov.uk |
+| Identity still being confirmed in summer 2026; CG robotic survey planned | WFA ✓ live; CBS ✓ live; TP | Confirmed. Re-check for any news before recording |
+| UK order SI 2026/286 made 9 March, in force 30 March 2026; renews the list and adds 20 vessels, one listed "USCG Tampa 26th September 1918" | SI ✓ live (Schedule 1 and explanatory note); Legislation Tracker | Confirmed. Corrected from "U.S.C.G." and from "military graves" |
 | CG intends war-grave recognition | Common Defense; Past | 2 sources |
 | 107 years 7 months | Date arithmetic | ✓ |
 

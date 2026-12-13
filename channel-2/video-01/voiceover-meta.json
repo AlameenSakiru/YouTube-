@@ -61,7 +61,7 @@
   "Measured. Read the list entry as a quote. Leave a long beat after \"That was four weeks before anyone found her.\" Slow and quiet for the close. Leave a beat before \"Her last sounding.\" The comment question is warm and direct. Say \"This has been Last Sounding\" simply, with no flourish."
  ],
  "replace": [
-  ["\"U.S.C.G. Tampa, 26th September 1918.\"", "\"U.S.C.G. Tampa, twenty-sixth September, nineteen eighteen.\""],
+  ["\"USCG Tampa, 26th September 1918.\"", "\"U S C G Tampa, twenty-sixth September, nineteen eighteen.\""],
   ["\"approximately 50 miles off Newquay, Cornwall … at a depth exceeding 300 feet.\"", "\"approximately fifty miles off Newquay, Cornwall, at a depth exceeding three hundred feet.\""],
   ["\"U-Boat sinks U.S.S. Tampa. 118 lives lost.\"", "\"U-Boat sinks U.S.S. Tampa. One hundred and eighteen lives lost.\""],
   ["Its code was H-G 107.", "Its code was H G one oh seven."],
@@ -78,7 +78,7 @@
   ["Of the 131 people aboard", "Of the one hundred and thirty-one people aboard"],
   ["The final figure was 131. Some Coast Guard records still count 130,", "The final figure was one hundred and thirty-one. Some Coast Guard records still count one hundred and thirty,"],
   ["and 213 people were lost", "and two hundred and thirteen people were lost"],
-  ["Of the 320 people aboard her, 292 were lost.", "Of the three hundred and twenty people aboard her, two hundred and ninety-two were lost."],
+  ["On board her, 292 people were lost.", "On board her, two hundred and ninety-two people were lost."],
   ["107 years", "a hundred and seven years"],
   ["1912", "nineteen twelve"],
   ["1914", "nineteen fourteen"],
