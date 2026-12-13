@@ -8,7 +8,7 @@
 | 4 | 0:35.2 | 16.0s | maps/m01_north-cornwall_chart.png | A channel-made chart: the coast of north Cornwall, contour lines, a slow push out to sea. No wreck mark yet. |
 | 5 | 0:51.2 | 15.9s | motion/v01_sting_3s.mp4<br>cards/c01_placard.png | 3-second brand sting (chart line draws to an X). Then the museum placard: USCGC TAMPA (EX-MIAMI) · BUILT 1912  |
 | 6 | 1:07.1 | 2.9s | cards/c00_section-02_10-february-1912.png | 02 · LOG ENTRY · 10 FEBRUARY 1912 |
-| 7 | 1:10.1 | 36.4s | archive/nh1226.jpg<br>archive/uscg-2003059334.jpg **(placeholder)**<br>archive/nh46627.jpg + overlays/o02_sister-cutter-manning.png | NHHC NH 1226, Tampa in harbour (pre-war). Then 1912-era revenue cutter material: NARA RG 56 lantern slides if  |
+| 7 | 1:10.1 | 36.4s | archive/nh1226.jpg<br>archive/nh46627.jpg + overlays/o02_sister-cutter-manning.png<br>(stand-in until archive/uscg-2003059334.jpg is added) | NHHC NH 1226, Tampa in harbour (pre-war). Then 1912-era revenue cutter material: NARA RG 56 lantern slides if  |
 | 8 | 1:46.5 | 4.4s | check-before-use/x02_ship-profile_compare-with-NH-1226.png | Channel-made ship profile: a simple side elevation on chart paper with length and tonnage labelled. Plate styl |
 | 9 | 1:50.9 | 26.7s | maps/m08_north-atlantic_ice-region.png | Map of the North Atlantic shipping lanes and the ice region off the Grand Banks. |
 | 10 | 2:17.6 | 27.2s | maps/m09_halifax-to-key-west.png | Map: Halifax, then a line south to Key West. Card: AUGUST 1914 · WAR IN EUROPE · MIAMI SENT SOUTH. |
@@ -16,25 +16,25 @@
 | 12 | 2:57.7 | 13.0s | cards/c02_1916-renamed.png | Chronicling America or Florida newspaper item on the renaming, if one is found (pre-1930, so usable). Otherwis |
 | 13 | 3:10.8 | 24.2s | cards/c02_satterlee.png | A Coast Guard Historian's Office photo of Captain Charles Satterlee, if one is cleared (check the credit). Oth |
 | 14 | 3:35.0 | 2.9s | cards/c00_section-03_6-april-1917.png | 03 · LOG ENTRY · 6 APRIL 1917 |
-| 15 | 3:37.9 | 21.7s | motion/v03_plan-one_typed.mp4<br>archive/ca-1917-04-06-front-page.jpg **(placeholder)** | Card in condensed sans, letter by letter: PLAN ONE, ACKNOWLEDGE. Then a 1917 front page announcing the declara |
+| 15 | 3:37.9 | 21.7s | motion/v03_plan-one_typed.mp4<br>(stand-in until archive/ca-1917-04-06-front-page.jpg is added) | Card in condensed sans, letter by letter: PLAN ONE, ACKNOWLEDGE. Then a 1917 front page announcing the declara |
 | 16 | 3:59.6 | 10.4s | cards/c03_same-ship.png | Card: SAME SHIP · USCGC TAMPA = "U.S.S. TAMPA" (1917–1918 papers). |
 | 17 | 4:10.0 | 15.0s | archive/nh106706.jpg<br>maps/m10_gibraltar-to-britain_base.png | NHHC NH 106706, Tampa moored at Gibraltar, 1917–18 (check the rights field). Then a channel-made map: Gibralta |
-| 18 | 4:24.9 | 37.0s | archive/nh94985.jpg **(placeholder)** | NHHC NH 94985, a convoy in the Strait of Gibraltar, 1918 (check the rights field). Then NARA Signal Corps or N |
+| 18 | 4:24.9 | 37.0s | cards/c03_convoy-illustration.png<br>(stand-in until archive/nh94985.jpg is added) | NHHC NH 94985, a convoy in the Strait of Gibraltar, 1918 (check the rights field). Then NARA Signal Corps or N |
 | 19 | 5:01.9 | 13.2s | maps/m11_gibraltar-to-britain_route.png | Chart: the run from Gibraltar to Britain drawn as a long oxblood line, with day markers along it. Card: GIBRAL |
 | 20 | 5:15.1 | 14.3s | motion/v03_convoy-escort_8s.mp4 | Channel-made animation on the chart: a block of merchant-ship symbols moving north, a small escort symbol zigz |
-| 21 | 5:29.3 | 16.3s | archive/uscg-2001789209.jpg **(placeholder)** | Coast Guard Historian's Office crew photo (igphoto 2001789209, marked public domain). Slow pan across the face |
+| 21 | 5:29.3 | 16.3s | archive/nh106706.jpg<br>(stand-in until archive/uscg-2001789209.jpg is added) | Coast Guard Historian's Office crew photo (igphoto 2001789209, marked public domain). Slow pan across the face |
 | 22 | 5:45.6 | 25.4s | cards/c03_niblack.png | Card (paraphrase, no quote marks): REAR ADMIRAL ALBERT P. NIBLACK · SEPTEMBER 1918 · A SPECIAL COMMENDATION FO |
 | 23 | 6:11.1 | 2.9s | cards/c00_section-04_26-september-1918.png | 04 · LOG ENTRY · 26 SEPTEMBER 1918 |
 | 24 | 6:14.0 | 20.5s | maps/m12_convoy-hg107.png | Chart: convoy HG 107's route north from Gibraltar. Card: CONVOY HG 107 · HOMEWARD FROM GIBRALTAR. |
 | 25 | 6:34.5 | 30.4s | maps/m14_celtic-sea_convoy.png<br>maps/m15_tampa-detached_dusk.png | The escort symbol peels away from the convoy and heads alone toward Milford Haven. The light on the chart fade |
-| 26 | 7:04.9 | 19.2s | archive/nh42484.jpg **(placeholder)** + overlays/o04_ub88-like-ub91.png<br>maps/m20_north-sea_hamburg.png | UB-88 photos NHHC NH 42484 / NH 42488, labelled "A UB III-CLASS BOAT LIKE UB-91 (UB-88, 1919)". Then a map car |
+| 26 | 7:04.9 | 19.2s | maps/m20_north-sea_hamburg.png<br>(stand-in until archive/nh42484.jpg is added) | UB-88 photos NHHC NH 42484 / NH 42488, labelled "A UB III-CLASS BOAT LIKE UB-91 (UB-88, 1919)". Then a map car |
 | 27 | 7:24.1 | 9.8s | cards/c04_war-diary-1930.png | Text card styled as a log entry, clearly marked as a paraphrase: U-BOAT WAR DIARY (AS QUOTED BY THE U.S. NAVY) |
 | 28 | 7:33.9 | 20.4s | maps/m16_closeup_track.png<br>maps/m17_closeup_2015-torpedo.png | Chart close-up: a dotted track for the cutter, a small marker for the U-boat. No dramatised explosion. Card: 2 |
 | 29 | 7:54.3 | 23.6s | maps/m18_closeup_track-stops.png<br>cards/c04_131.png | The cutter's track stops. Silence for two beats. The placard number "131" fades up alone. |
 | 30 | 8:17.9 | 10.1s | check-before-use/x04_records-disagree.png | Card: THE RECORDS DISAGREE · U-BOAT LOG: ABOUT 20:15 · CONVOY: AN EXPLOSION FELT ABOUT 20:45 ⚠. |
 | 31 | 8:28.0 | 2.9s | cards/c00_section-05_3-october-1918.png | 05 · LOG ENTRY · 3 OCTOBER 1918 |
 | 32 | 8:31.0 | 12.7s | maps/m03_milford-haven_empty-harbour.png | Chart: Milford Haven, an empty harbour mark. Card: 27 SEPTEMBER 1918 · TAMPA DOES NOT ARRIVE. |
-| 33 | 8:43.7 | 31.4s | archive/ca-epl-1918-10-03.jpg **(placeholder)**<br>archive/ca-ocala-1918-10-03.jpg **(placeholder)**<br>archive/houston-post-1918-10-04.jpg **(placeholder)** | Slow push-ins on the front pages: Philadelphia Evening Public Ledger, 3 October 1918, headline "U-BOAT SINKS U |
+| 33 | 8:43.7 | 31.4s | cards/c05_headline-epl.png<br>cards/c05_headline-ocala.png<br>(stand-in until archive/ca-epl-1918-10-03.jpg, archive/ca-ocala-1918-10-03.jpg, archive/houston-post-1918-10-04.jpg is added) | Slow push-ins on the front pages: Philadelphia Evening Public Ledger, 3 October 1918, headline "U-BOAT SINKS U |
 | 34 | 9:15.0 | 12.7s | check-before-use/x05_quote-admiralty.png | Quote card: "DEEP REGRET AT THE LOSS OF THE U.S.S. TAMPA" · BRITISH ADMIRALTY TO VICE ADMIRAL SIMS, 1918 ⚠ (co |
 | 35 | 9:27.7 | 8.3s | maps/m13_convoy-record_a.png<br>maps/m13_convoy-record_b.png<br>maps/m13_convoy-record_c.png | Three numbers build on the chart, one per beat: 18 CONVOYS · ABOUT 350 SHIPS · 2 LOST. |
 | 36 | 9:36.0 | 11.7s | cards/c05_46-days.png | A calendar card counts from 26 SEPTEMBER to 11 NOVEMBER 1918: 46 DAYS. |
@@ -48,9 +48,9 @@
 | 44 | 11:41.1 | 21.9s | maps/m04_bristol-channel_ports.png | Chart of the Bristol Channel with port names appearing: NEWPORT · CARDIFF · SWANSEA. Do NOT use People's Colle |
 | 45 | 12:03.0 | 27.0s | cards/c06_briton-ferry.png<br>maps/m05_briton-ferry_chepstow.png<br>cards/c06_chepstow.png | Card: BRITON FERRY · 1921 · BROKEN UP. Then CHEPSTOW · JANUARY 1922 · WAR MEMORIAL. Use a photo of the memoria |
 | 46 | 12:30.0 | 2.9s | cards/c00_section-07_23-may-1928.png | 07 · LOG ENTRY · 23 MAY 1928 |
-| 47 | 12:32.9 | 20.5s | maps/m06_lamphey.png<br>archive/uscg-2001759309.jpg **(placeholder)** | Coast Guard Historian's Office photo 2001759309, the grave at Lamphey, Pembrokeshire (check the credit). Show  |
-| 48 | 12:53.4 | 21.5s | archive/nh90278.jpg **(placeholder)**<br>archive/arlington-cg-memorial.jpg | Arlington National Cemetery: NHHC NH 90278 (the Tampa memorial plaque, check rights) and an Arlington or feder |
-| 49 | 13:14.9 | 16.6s | archive/wmec-902.jpg **(placeholder)** + check-before-use/x07_wmec-902_confirm-dates.png | Photo of the modern cutter Tampa (WMEC-902) from a federal source, labelled "TODAY'S CUTTER TAMPA (WMEC-902),  |
+| 47 | 12:32.9 | 20.5s | maps/m06_lamphey.png<br>(stand-in until archive/uscg-2001759309.jpg is added) | Coast Guard Historian's Office photo 2001759309, the grave at Lamphey, Pembrokeshire (check the credit). Show  |
+| 48 | 12:53.4 | 21.5s | archive/arlington-cg-memorial.jpg<br>(stand-in until archive/nh90278.jpg is added) | Arlington National Cemetery: NHHC NH 90278 (the Tampa memorial plaque, check rights) and an Arlington or feder |
+| 49 | 13:14.9 | 16.6s | check-before-use/x07_wmec-902_card.png<br>(stand-in until archive/wmec-902.jpg is added) | Photo of the modern cutter Tampa (WMEC-902) from a federal source, labelled "TODAY'S CUTTER TAMPA (WMEC-902),  |
 | 50 | 13:31.4 | 6.8s | archive/nh41869.jpg | Back to the brass plate, NH 41869. Slow push-in. |
 | 51 | 13:38.2 | 23.5s | cards/c07_recap_0.png<br>cards/c07_recap_1.png<br>cards/c07_recap_2.png<br>cards/c07_recap_3.png | Recap card on chart paper, three lines ticked one by one: WHY WAS SHE ALONE? ✓ SENT OFF TO COAL · WHAT HAPPENE |
 | 52 | 14:01.7 | 3.0s | cards/c00_section-08_2023.png | 08 · LOG ENTRY · 2023 |
