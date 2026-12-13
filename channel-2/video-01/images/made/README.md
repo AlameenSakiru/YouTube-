@@ -29,14 +29,14 @@ Everything here was drawn from scratch for Last Sounding. There is no GLF materi
 
 | File | Depends on |
 |---|---|
-| `x01_quote-vice-consul.png` | The exact wording in DANFS |
+| `x01_quote-vice-consul.png` | Checked 13 Dec 2026: now quotes the NH 41869 caption, confirmed live |
 | `x02_ship-profile_compare-with-NH-1226.png` | A simplified outline (one funnel, two masts). Compare it with photo NH 1226 and don't use it if the shape is wrong |
-| `x04_records-disagree.png` | The 20:45 convoy time (single-source) |
+| `x04_records-disagree.png` | Checked 13 Dec 2026: 20:15 (U-boat log) and 20:45 (convoy hydrophone and radio operators) both have two sources |
 | `x05_quote-admiralty.png` | The Admiralty wording in the Coast Guard WWI narrative |
-| `x05_record-straight_1–3.png` | The Cyclops line (H-Gram 013) and the Admiralty "two lost" wording |
-| `x07_wmec-902_confirm-dates.png` | WMEC-902's commissioning year |
-| `x07_wmec-902_card.png` | WMEC-902's commissioning year (full-card stand-in used while there is no WMEC-902 photo) |
-| `x09_news-timeline.png` | The 26–28 April timeline and the Coast Guard's "assessing" wording |
+| `x05_record-straight_1–3.png` | Cyclops line checked 13 Dec 2026 (NH 41869 caption). Still open: the Admiralty "two lost" wording |
+| `x07_wmec-902_confirm-dates.png` | Checked 13 Dec 2026: commissioned 16 March 1984 (Coast Guard history) |
+| `x07_wmec-902_card.png` | Year checked 13 Dec 2026 (1984). Full-card stand-in used while there is no WMEC-902 photo |
+| `x09_news-timeline.png` | Checked 13 Dec 2026: "assessing" removed; 26 April and the British reports are confirmed |
 
 ## The voiceover (fixed)
 

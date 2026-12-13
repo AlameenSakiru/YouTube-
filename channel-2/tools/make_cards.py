@@ -466,6 +466,7 @@ def build(out):
         "cards/c02_satterlee.png")
     put(lower_third("Capt. Charles Satterlee", "U.S. COAST GUARD"), "overlays/o02_satterlee_lower-third.png", rgb=False)
     put(tab("SISTER CUTTER MANNING"), "overlays/o02_sister-cutter-manning.png", rgb=False)
+    put(tab("MIAMI’S CREW · ABOUT 1913", "MANY HAD MOVED ON BY 1918"), "overlays/o04_crew-1913.png", rgb=False)
     put(tab("ILLUSTRATION"), "overlays/o00_illustration.png", rgb=False)
     put(ship_profile(), "check-before-use/x02_ship-profile_compare-with-NH-1226.png")
 
@@ -541,9 +542,8 @@ def build(out):
                    "U.S. COAST GUARD · 29 APRIL 2026"), "cards/c09_quote-coast-guard.png")
     put(lower_third("Like the film", "IF YOU THINK THE DIVERS DESERVE THE CREDIT"),
         "overlays/o09_like_lower-third.png", rgb=False)
-    put(stack([("kicker", "26 APRIL"), ("sub", "THE TEAM POSTS THE FIND"), ("gap", 60), ("kicker", "27–28 APRIL"),
-               ("sub", "BRITISH NEWS REPORTS"), ("gap", 60), ("kicker", "U.S. COAST GUARD"),
-               ("sub", "“ASSESSING”")]), "check-before-use/x09_news-timeline.png")
+    put(stack([("kicker", "26 APRIL"), ("sub", "THE TEAM POSTS THE FIND"), ("gap", 60), ("kicker", "WITHIN DAYS"),
+               ("sub", "BRITISH NEWS REPORTS")]), "check-before-use/x09_news-timeline.png")
 
     # 10
     put(stack([("kicker", "PROTECTION OF MILITARY REMAINS ACT 1986"), ("head_s", "Designation Order 2026"),

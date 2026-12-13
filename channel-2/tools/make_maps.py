@@ -790,7 +790,7 @@ def build(ne, out):
                 x, y = c9.xy(*t)
                 draw_text(d, x + 34, y - 26, str(i + 1), fnum, OX if (stage >= 5 and i == 9) else INK)
         if stage == 1:
-            card(im, "AN ARCHIVE RECORD", "Position and heading", "ILLUSTRATION, NOT THE REAL POSITION", where="br")
+            card(im, "WHERE THE SEARCH STARTED", "The U-boat's logged position", "ILLUSTRATION · NOT THE REAL WRECK POSITIONS", where="tl", y=230)
         else:
             label(im, c9, -7.55, 50.45, "ILLUSTRATION · NOT THE REAL WRECK POSITIONS", "small", color=MUTED)
         return im

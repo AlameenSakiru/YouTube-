@@ -68,13 +68,13 @@ Respell these in the voice text if the voice gets them wrong. Keep the normal sp
 
 > VISUAL: Black. A slow push-in on NHHC photo NH 41869, the brass boat plate. Card: REST BAY, PORTHCAWL, WALES · 14 APRIL 1924.
 
-On the fourteenth of April, 1924, a piece of wood washed up at Rest Bay, on the coast of South Wales. Fixed to it was a small brass plate. ⚠
+On the fourteenth of April, 1924, a piece of wood washed up at Rest Bay, on the coast of South Wales. Fixed to it was a small brass plate. ✓
 
 It had come from one of the boats of an American warship. Five and a half years earlier, that warship had been sunk by a German U-boat, with all 131 people on board.
 
 > VISUAL: Hold on the plate. Quote card in serif: "the only recovered part of USCGC Tampa" · U.S. Navy photo caption, NH 41869 (confirmed on the caption, via the HyperWar mirror). The vice-consul's wording, "the only known recovered distinguishing part", stays off screen until it is confirmed in DANFS.
 
-The American vice-consul in Wales called it the only known recovered distinguishing part of the ship.
+The American vice-consul in Wales called it the only known recovered distinguishing part of the ship. ⚠ R9
 
 [PAUSE]
 
@@ -98,7 +98,7 @@ To understand why she was alone on the night she was lost, start with what she w
 
 She was not built as Tampa. She was launched on the tenth of February, 1912, at Newport News, Virginia, as the revenue cutter Miami.
 
-The Revenue Cutter Service was America's oldest seagoing service. Its cutters enforced customs and maritime law, helped ships in trouble, and patrolled the coast. ⚠
+The Revenue Cutter Service was America's oldest seagoing service. Its cutters enforced customs and maritime law, helped ships in trouble, and patrolled the coast. ⚠ R1
 
 Miami was about 190 feet long and displaced around eleven hundred tons. She was commissioned that August, at the service's depot at Arundel Cove, in Maryland.
 
@@ -110,15 +110,15 @@ Her first famous job came out of the most famous shipwreck of the age.
 
 In April 1912, two months after Miami was launched, the Titanic struck an iceberg in the North Atlantic. The next spring, the Navy could not spare ships to watch for ice along the shipping lanes. So the job went to two revenue cutters. One was called Seneca. The other was Miami.
 
-That patrol became the start of a long tradition. The service that Miami belonged to went on to keep watch for ice in the North Atlantic for decades. ⚠
+That patrol became the start of a long tradition. The service that Miami belonged to went on to keep watch for ice in the North Atlantic for decades. ✓
 
 > VISUAL: Map: Halifax, then a line south to Key West. Card: AUGUST 1914 · WAR IN EUROPE · MIAMI SENT SOUTH.
 
-She went back north the following spring. Then, in August 1914, war broke out in Europe. According to the Navy's history of the ship, her orders to hunt and destroy derelict wrecks in the Atlantic were suspended, and she was sent south to Key West, in Florida. ⚠ There, for the next two and a half years, she did the ordinary work of a cutter: patrols, inspections, and helping ships in trouble along the coast. ⚠
+She went back north the following spring. Then, in August 1914, war broke out in Europe. According to the Navy's history of the ship, her orders to hunt and destroy derelict wrecks in the Atlantic were suspended, and she was sent south to Key West, in Florida. ⚠ single source, attributed There, for the next two and a half years, she did the ordinary work of a cutter: patrols, inspections, and helping ships in trouble along the coast. ✓
 
 > VISUAL: Card: 1915 · REVENUE CUTTER SERVICE + LIFE-SAVING SERVICE = U.S. COAST GUARD.
 
-In 1915 the Revenue Cutter Service merged with the Life-Saving Service, and a new name appeared on the cutters' records: the United States Coast Guard. ⚠
+In 1915 the Revenue Cutter Service merged with the Life-Saving Service, and a new name appeared on the cutters' records: the United States Coast Guard. ✓
 
 A year later, Miami got a new name of her own.
 
@@ -128,7 +128,7 @@ On the first of February, 1916, she was renamed Tampa. The change was timed to t
 
 > VISUAL: A Coast Guard Historian's Office photo of Captain Charles Satterlee, if one is cleared (check the credit). Otherwise a name card: CAPT. CHARLES SATTERLEE · U.S. COAST GUARD.
 
-Her captain by then was Charles Satterlee. He was a career officer of the service, from Connecticut, who had served on cutters in the Bering Sea before he was given Tampa. ⚠ He would command her until the end. Years later, the Navy named a destroyer after him: U.S.S. Satterlee. ⚠
+Her captain by then was Charles Satterlee. He was a career officer of the service, from Connecticut, who had served on cutters in the Bering Sea before he was given Tampa. ✓ He would command her until the end. Years later, the Navy named a destroyer after him: U.S.S. Satterlee. ✓
 
 [PAUSE]
 
@@ -144,7 +144,7 @@ It meant the whole service now came under the control of the Navy. The cutters k
 
 > VISUAL: Card: SAME SHIP · USCGC TAMPA = "U.S.S. TAMPA" (1917–1918 papers).
 
-That autumn she crossed the Atlantic. ⚠ By late October 1917 she had reached her base for the rest of the war: Gibraltar, at the mouth of the Mediterranean. ⚠
+That autumn she crossed the Atlantic. ✓ By late October 1917 she had reached her base for the rest of the war: Gibraltar, at the mouth of the Mediterranean. ✓
 
 > VISUAL: NHHC NH 106706, Tampa moored at Gibraltar, 1917–18 (check the rights field). Then a channel-made map: Gibraltar, the Bay of Biscay, the Western Approaches, Britain.
 
@@ -154,13 +154,13 @@ Their job was convoys.
 
 > VISUAL: NHHC NH 94985, a convoy in the Strait of Gibraltar, 1918 (check the rights field). Then NARA Signal Corps or Navy film of WWI convoy escorts, if a federal reel is cleared; never a newsreel.
 
-By 1917, German submarines were sinking Allied merchant ships faster than they could be built. ⚠ The answer was to sail merchant ships together, in groups, guarded by warships. Gibraltar was one of the great gathering points. Ships from the Mediterranean collected there, then made the long run north to Britain.
+By 1917, German submarines were sinking Allied merchant ships faster than they could be built. ⚠ R2 The answer was to sail merchant ships together, in groups, guarded by warships. Gibraltar was one of the great gathering points. Ships from the Mediterranean collected there, then made the long run north to Britain.
 
-The convoys had codes. Those heading out from Britain toward Gibraltar were marked O-M. Those coming home from Gibraltar to Britain were marked H-G, for "homeward, Gibraltar." ⚠ Remember that code. It is the one on Tampa's last convoy.
+The convoys had codes. Those heading out from Britain toward Gibraltar were marked O-M. Those coming home from Gibraltar to Britain were marked H-G, for "homeward, Gibraltar." ⚠ R3 Remember that code. It is the one on Tampa's last convoy.
 
-> VISUAL: Chart: the run from Gibraltar to Britain drawn as a long oxblood line, with day markers along it. Card: GIBRALTAR → BRITAIN · OPEN OCEAN · U-BOAT WATERS AT BOTH ENDS ⚠.
+> VISUAL: Chart: the run from Gibraltar to Britain drawn as a long oxblood line, with day markers along it. Card: THE CONVOY RUN · GIBRALTAR TO BRITAIN · OPEN OCEAN · ROUTE ILLUSTRATIVE.
 
-The route crossed open ocean, and the most dangerous stretches were at either end: the approaches to Gibraltar, and the approaches to the British coast, where U-boats waited for ships coming in. ⚠
+The route crossed open ocean, and the most dangerous stretches were at either end: the approaches to Gibraltar, and the approaches to the British coast, where U-boats waited for ships coming in. ⚠ R4
 
 Tampa was one of their guards.
 
@@ -170,7 +170,7 @@ She was armed with three-inch guns, machine guns and depth charges. Her work was
 
 > VISUAL: Coast Guard Historian's Office crew photo (igphoto 2001789209, marked public domain). Slow pan across the faces; no names on screen.
 
-Her crew were mostly Coast Guardsmen. Eleven of them were Black, at a time when the armed services were segregated. ⚠
+Her crew were mostly Coast Guardsmen. Eleven of them were Black, at a time when the armed services were segregated. ✓
 
 The work was relentless. Convoy after convoy, through the Bay of Biscay and up into the approaches to Britain, then back to Gibraltar for the next one.
 
@@ -190,7 +190,7 @@ And that convoy is where our first question begins: if her whole job was to stay
 
 In September 1918, Tampa was escorting a convoy home from Gibraltar to Britain. Its code was H-G 107.
 
-On the afternoon of the twenty-sixth of September, with the convoy nearing the British coast, she was detached. She was ordered to Milford Haven, in Wales, to take on coal. ⚠
+On the afternoon of the twenty-sixth of September, with the convoy nearing the British coast, she was detached. She was ordered to Milford Haven, in Wales, to take on coal. ✓
 
 > VISUAL: The escort symbol peels away from the convoy and heads alone toward Milford Haven. The light on the chart fades toward dusk.
 
@@ -214,7 +214,7 @@ At about half past seven that evening, as dusk came on, the U-boat's lookouts si
 
 > VISUAL: Chart close-up: a dotted track for the cutter, a small marker for the U-boat. No dramatised explosion. Card: 20:15 · ONE TORPEDO · STERN TUBE.
 
-At about a quarter past eight, UB-91 fired one torpedo, from her stern tube. According to the German record, it struck the ship amidships. About two minutes later there was a second explosion, most likely Tampa's own depth charges. ⚠
+At about a quarter past eight, UB-91 fired one torpedo, from her stern tube. According to the German record, it struck the ship amidships. About two minutes later there was a second explosion, most likely Tampa's own depth charges. ⚠ R5
 
 According to the German record and the U.S. Coast Guard, she sank in under three minutes.
 
@@ -226,11 +226,11 @@ All 131 people aboard were lost.
 
 No one aboard Tampa survived to say what happened in those three minutes. Everything in that account comes from the other side.
 
-And there is a detail in that account worth noticing. Nothing in the war diary, as it has been quoted, suggests the U-boat's crew knew what they had sunk. To them she was a small steamer at dusk. ⚠
+And there is a detail in that account worth noticing. Nothing in the war diary, as it has been quoted, suggests the U-boat's crew knew what they had sunk. To them she was a small steamer at dusk. ✓ inference, said as one
 
-> VISUAL: Card: THE RECORDS DISAGREE · U-BOAT LOG: ABOUT 20:15 · CONVOY: AN EXPLOSION FELT ABOUT 20:45 ⚠.
+> VISUAL: Card: THE RECORDS DISAGREE · U-BOAT LOG: ABOUT 20:15 · CONVOY: AN EXPLOSION FELT ABOUT 20:45.
 
-Miles away, ships of the convoy felt an underwater explosion. But their records put it about half an hour later than the German log does. That gap has never been explained. ⚠
+Miles away, ships of the convoy felt an underwater explosion. But their records put it about half an hour later than the German log does. That gap has never been explained. ⚠ R6
 
 ## 05 · LOG ENTRY · 3 OCTOBER 1918
 
@@ -246,11 +246,11 @@ For a week, the families knew nothing.
 
 On the third of October, 1918, the telegrams went out to their homes, barely ahead of the newspapers. That same day the story was on front pages across America. The Philadelphia Evening Public Ledger ran it under the headline: "U-Boat sinks U.S.S. Tampa. 118 lives lost."
 
-The first count was wrong. The final figure was 131. Some Coast Guard records still count 130, because the number of British passengers is recorded differently. ⚠
+The first count was wrong. The final figure was 131. Some Coast Guard records still count 130, because the number of British passengers is recorded differently. ✓
 
 > VISUAL: Quote card: "DEEP REGRET" · BRITISH ADMIRALTY TO VICE ADMIRAL SIMS, 1918. Only the two words are quoted; confirm the full sentence in the Coast Guard WWI narrative before quoting more.
 
-In Britain, the Admiralty wrote to the commander of American naval forces in Europe, Vice Admiral William Sims, expressing its deep regret at the loss of the ship. ⚠
+In Britain, the Admiralty wrote to the commander of American naval forces in Europe, Vice Admiral William Sims, expressing its deep regret at the loss of the ship. ⚠ one live source; check WWIN by hand
 
 And in that message it set out what Tampa had done.
 
@@ -272,7 +272,7 @@ You may have read bigger claims about Tampa since her wreck was found. Some say 
 
 > VISUAL: NHHC NH 42415 (USS Ticonderoga, check the rights field). Card: USS TICONDEROGA · SUNK BY U-152 · 30 SEPTEMBER 1918 · 213 LOST.
 
-Four days after Tampa went down, on the thirtieth of September, a different U-boat sank the Navy cargo ship U.S.S. Ticonderoga, and 213 people were lost. The Navy's own historians give the largest American naval loss of life in the war to another ship, the collier Cyclops, which disappeared earlier that year. ⚠
+Four days after Tampa went down, on the thirtieth of September, a different U-boat sank the Navy cargo ship U.S.S. Ticonderoga, and 213 people were lost. The Navy's own historians give the largest American naval loss of life in the war to another ship, the collier Cyclops, which disappeared earlier that year. ✓
 
 > VISUAL: Card: USS SERPENS · 1945 · THE COAST GUARD'S GREATEST LOSS · then TAMPA · 1918 · THE COAST GUARD'S GREATEST LOSS OF WORLD WAR I.
 
@@ -306,7 +306,7 @@ The submarine that sank Tampa was put on show along the same coast where the cut
 
 > VISUAL: Card: BRITON FERRY · 1921 · BROKEN UP. Then CHEPSTOW · JANUARY 1922 · WAR MEMORIAL. Use a photo of the memorial only if it is CC BY or CC0, with the credit on screen; otherwise a channel-drawn plate.
 
-In 1921 she was broken up for scrap at Briton Ferry, near Swansea. Her deck gun was kept. In January 1922 it became part of the war memorial in the town of Chepstow, on the border between Wales and England. ⚠
+In 1921 she was broken up for scrap at Briton Ferry, near Swansea. Her deck gun was kept. In January 1922 it became part of the war memorial in the town of Chepstow, on the border between Wales and England. ✓
 
 Her commander, Wolf Hans Hertwig, survived the war.
 
@@ -318,7 +318,7 @@ So the U-boat ended her days on the Welsh coast. And so did some of what was lef
 
 > VISUAL: Coast Guard Historian's Office photo 2001759309, the grave at Lamphey, Pembrokeshire (check the credit). Show the stone; no close reading of any text beyond the words below.
 
-In the churchyard at Lamphey, in Pembrokeshire, there is a grave for an unknown member of Tampa's crew. The headstone was put up by a post of the American Legion. It says the ship was torpedoed in the Bristol Channel. ⚠
+In the churchyard at Lamphey, in Pembrokeshire, there is a grave for an unknown member of Tampa's crew. The headstone was put up by a post of the American Legion. It says the ship was torpedoed in the Bristol Channel. ✓
 
 In 2018, a hundred years after the sinking, the U.S. Coast Guard came to Lamphey and presented a plaque.
 
@@ -348,7 +348,7 @@ The question was whether anyone would ever find the rest of the ship. That is ou
 
 The answer starts with a group of British divers who call themselves the Gasperados.
 
-They are volunteers. They are technical divers, trained to go far deeper than ordinary sport divers, and they had already found deep wrecks off the British coast. ⚠ The team is led by Steve Mortimer. The archive research was led by Barbara Mortimer.
+They are volunteers. They are technical divers, trained to go far deeper than ordinary sport divers, and they had already found deep wrecks off the British coast. ✓ The team is led by Steve Mortimer. The archive research was led by Barbara Mortimer.
 
 > VISUAL: Card: 2023 · THE TEAM CONTACTS THE U.S. COAST GUARD HISTORIAN'S OFFICE.
 
@@ -360,9 +360,9 @@ In 2023, they contacted the U.S. Coast Guard's Historian's Office. Tampa had bec
 
 Let's take stock of what they had to work with. A ship last seen by her convoy in the late afternoon. A course toward Milford Haven. A German log that gives a time, but only a rough place. And a sea that, in the century since, had been fished, trawled and charted over and over.
 
-> VISUAL: Channel-made chart: a starting point near the convoy route, a heading line drawn out toward the coast. Card: AN ARCHIVE RECORD: POSITION AND HEADING · ILLUSTRATION, NOT THE REAL POSITION.
+> VISUAL: Channel-made chart: a starting point near the convoy route, a heading line drawn out toward the coast. Card: WHERE THE SEARCH STARTED · THE U-BOAT'S LOGGED POSITION · ILLUSTRATION, NOT THE REAL WRECK POSITIONS.
 
-The problem was simple to say and very hard to solve. No one had seen Tampa go down. There was no exact position. But according to Steve Mortimer, a document from the archives gave the place where she left the convoy, and the course she was steering. ⚠
+The problem was simple to say and very hard to solve. No one had seen Tampa go down. There was no exact position. But according to Steve Mortimer, a document from the archives gave the place where she left the convoy, and the course she was steering. ⚠ R7
 
 That gave them a line on the chart. Somewhere along it, or near it, was Tampa.
 
@@ -376,7 +376,7 @@ Then they had to go and look.
 
 > VISUAL: Depth graphic: a vertical scale from the surface to 300+ FT, with a diver figure and the Statue of Liberty for scale (channel-drawn). Card: MORE THAN 300 FEET.
 
-These were not easy dives. Tampa lay, if she was there at all, more than three hundred feet down. At that depth, divers breathe special gas mixtures, and the slow climb back to the surface takes far longer than the time spent on the bottom. ⚠ Each attempt meant waiting for the right weather, taking a boat out to the target, and a long dive for a short look.
+These were not easy dives. Tampa lay, if she was there at all, more than three hundred feet down. At that depth, divers breathe special gas mixtures, and the slow climb back to the surface takes far longer than the time spent on the bottom. ✓ Each attempt meant waiting for the right weather, taking a boat out to the target, and a long dive for a short look.
 
 > VISUAL: The numbered targets on the chart are crossed out one by one: 1 … 9.
 
@@ -406,9 +406,9 @@ What they did not find matters too. There was no nameplate on the stern. Nothing
 
 So the identification rests on the evidence taken together: the right size, in the right place, on the right line, with the right kind of fittings. In Steve Mortimer's words: "Weight of evidence says that has to be Tampa."
 
-> VISUAL: Card: 26 APRIL · THE TEAM POSTS THE FIND · 27–28 APRIL · BRITISH NEWS REPORTS · U.S. COAST GUARD "ASSESSING" ⚠.
+> VISUAL: Card: 26 APRIL · THE TEAM POSTS THE FIND · WITHIN DAYS · BRITISH NEWS REPORTS.
 
-That same day, Mortimer shared the news online. British newspapers and the BBC picked it up within days, and at first the Coast Guard said only that it was assessing the evidence. ⚠ The Coast Guard's historians had given the team the ship's records and technical data, including archive photographs of her deck fittings, wheel, bell and guns. What the divers saw was checked against them, point by point.
+That same day, Mortimer shared the news online. British newspapers and the BBC picked it up within days, and at first the Coast Guard said only that it was assessing the evidence. ⚠ R8 The Coast Guard's historians had given the team the ship's records and technical data, including archive photographs of her deck fittings, wheel, bell and guns. What the divers saw was checked against them, point by point.
 
 > VISUAL: Card: 29 APRIL 2026 · U.S. COAST GUARD ANNOUNCES THE DISCOVERY. Quote card of the official location wording.
 
@@ -428,7 +428,7 @@ But there is one more detail in this story, and it is the one almost nobody repo
 
 ## 10 · LOG ENTRY · 30 MARCH 2026
 
-> VISUAL: legislation.gov.uk page (UK Crown copyright, published under the Open Government Licence ⚠; check that OGL is acceptable under the channel's rules, or retype the line as a card instead). Card: PROTECTION OF MILITARY REMAINS ACT 1986 · ORDER 2026 · "USCG TAMPA, 26TH SEPTEMBER 1918".
+> VISUAL: legislation.gov.uk page (UK Crown copyright, Open Government Licence v3.0: an attribution licence like CC BY. The film retypes the line as a card, and the description carries the OGL credit). Card: PROTECTION OF MILITARY REMAINS ACT 1986 · ORDER 2026 · "USCG TAMPA, 26TH SEPTEMBER 1918".
 
 On the thirtieth of March, 2026, a new British order came into force under the Protection of Military Remains Act. It renewed Britain's list of protected military wrecks, and it added twenty new names.
 
@@ -474,6 +474,8 @@ Sources: [list every source used, with links, from the fact-check table below]
 Pictures (all US government works):
 - U.S. Navy photos NH 1226, NH 41869, NH 42415, NH 46627, NH 41767 and NH 106706, Naval History and Heritage Command
 - USCGC Tampa underway: U.S. Coast Guard photo
+- Miami's crew, about 1913: U.S. Coast Guard photo
+- Captain Charles Satterlee: U.S. Coast Guard photo
 - U.S. Coast Guard Memorial, Arlington: U.S. Army photo by Rachel Larue, Arlington National Cemetery
 (update this list from the source log whenever a photo is added)
 
@@ -524,76 +526,94 @@ Full links are in the research report.
 
 | Claim in the script | Sources | Status |
 |---|---|---|
-| Brass boat plate washed up 14 April 1924, Rest Bay, Porthcawl; NH 41869 | DANFS; Off the Beaten Track in Wales; PCW 548184 | Confirm the date and "fixed to wood" on DANFS |
-| Vice-consul: "the only known recovered distinguishing part" | DANFS; blog | ⚠ Confirm the exact wording |
+| Brass boat plate washed up 14 April 1924, Rest Bay, Porthcawl; NH 41869 | NHHC NH 41869 caption ✓ live (HyperWar copy); Divernet ✓ live (bronze placard, Welsh beach, 1924); DANFS; PCW 548184 | Confirmed. "Fixed to wood" is DANFS only |
+| Vice-consul: "the only known recovered distinguishing part" | DANFS; blog; NHHC NH 41869 caption ✓ live gives "the only recovered part of USCGC Tampa" | Vice-consul wording not found live: see R9 |
 | Tenth trip, Sunday 26 April 2026, meant to be the last | ME; SWNS; WFA | 2 or more sources |
 | Launched 10 Feb 1912, Newport News, as Miami; commissioned 19 Aug 1912, Arundel Cove | CGH; DANFS; NavSource | 2 or more sources |
 | About 190 ft, about 1,181 tons | WP; NavSource; Roads to the Great War | 2 or more sources (say "around eleven hundred tons") |
-| Revenue Cutter Service duties; merged with the Life-Saving Service in 1915 to form the Coast Guard | Background | ⚠ Add two sources (USCG history pages) |
+| Revenue Cutter Service duties; merged with the Life-Saving Service in 1915 to form the Coast Guard | ME ✓ live; Divernet ✓ live (duties); Arlington ✓ live (1915 merger) | Confirmed. "Oldest seagoing service": see R1 |
 | 1913 ice patrol: Navy could not spare ships; Seneca and Miami sent | EagleSpeak; VLIZ | 2 sources |
-| Ice-watch tradition continued for decades | Background | ⚠ Add two sources (International Ice Patrol history) or cut the line |
+| Ice-watch tradition continued for decades | USCG mycg "International Ice Patrol: 11 decades"; ME "History of the International Ice Patrol" (both via search, 13 Dec 2026); ME, NHHC ✓ live (Miami's ice patrol) | Confirmed: the service has run the Ice Patrol since 1914 |
 | Renamed Tampa 1 Feb 1916, tied to Gasparilla; "an early Gasparilla fixture" | WP; Patch; WFLA; TBHC | Confirm the quote is TBHC's wording, not Patch's headline |
-| Halifax 1914; derelict orders suspended Aug 1914; sent to Key West; patrols there | DANFS only | ⚠ Single source: narrated as "according to the Navy's history of the ship"; find a second source or cut |
-| Satterlee: career officer from Connecticut; Bering Sea service; destroyer USS Satterlee named for him | WP; Find a Grave (conflict on birthplace); LBL Satterlee | ⚠ Confirm in LBL Satterlee; say "Connecticut" only |
+| Halifax 1914; derelict orders suspended Aug 1914; sent to Key West; patrols there | DANFS (orders, Key West); ME ✓ live (Florida cruising); WFA ✓ live (boarding in Hillsboro Bay, Florida, 1917) | Florida service confirmed. Suspended orders and Key West stay single source, narrated as "according to the Navy's history of the ship" |
+| Satterlee: career officer from Connecticut; Bering Sea service; destroyer USS Satterlee named for him | LBL Satterlee (Corwin, Grant, Bear, Rush); WP; NHHC DANFS Satterlee I and II (via search, 13 Dec 2026); Find a Grave | Confirmed. Birthplace is Essex or Gales Ferry, both Connecticut, so say "Connecticut" only |
 | Satterlee commanded her to the end | EPL; DANFS; LBL Satterlee | 2 or more sources |
 | 6 April 1917; "Plan One, Acknowledge"; Navy control; cutters kept crews; "USS Tampa" in the press | WWIF; WWIN; EPL | 2 or more sources |
-| Crossed the Atlantic "that autumn" | DANFS (Key West, 15/16 Sept 1917); LBL (New York, 29 Sept 1917) | ⚠ Dates conflict; "that autumn" is safe |
-| Reached Gibraltar by late October 1917 | TogetherWeServed; WP (record from 27 Oct 1917) | ⚠ Confirm |
-| Convoy codes: OM outward, HG homeward | Long Blue Line convoy article; DANFS (HG 107) | ⚠ Confirm the OM/HG meaning in the Long Blue Line article |
-| Most dangerous stretches at either end of the route | Background | ⚠ Add a source or cut the line |
+| Crossed the Atlantic "that autumn" | ME ✓ live (New York 29 Sept, Halifax 6 Oct 1917); WFA ✓ live; DANFS | Confirmed |
+| Reached Gibraltar by late October 1917 | ME ✓ live (evening of 26 Oct); WFA ✓ live; NHHC Online Library | Confirmed |
+| Convoy codes: OM outward, HG homeward | WFA ✓ live (HG 107); DANFS; convoy-code lists (via search) | HG confirmed. OM not confirmed for 1918: cut, see R3 |
+| Most dangerous stretches at either end of the route | Background | No source found: cut, see R4 |
 | Squadron 2, Division 6, Patrol Force, with Algonquin, Manning, Ossipee, Seneca, Yamacraw | LBL; TogetherWeServed; USNI 2018 | 2 or more sources |
-| U-boats sinking ships faster than they could be built, 1917 | Background | ⚠ Add two sources or soften to "sinking Allied ships at a terrible rate" |
+| U-boats sinking ships faster than they could be built, 1917 | Background | Not found as worded. Replace with the April 1917 losses (IWM; 1914-1918-online: about 860,000 to 880,000 tons), see R2 |
 | Armed with 3-inch guns, machine guns, depth charges (no count) | DANFS; NavSource | Gun count conflicts, so no number is given |
-| Eleven Black Coast Guardsmen aboard | National Geographic; RtT | 2 sources; ⚠ confirm the "segregated services" context line or cut it |
+| Eleven Black Coast Guardsmen aboard | National Geographic; USCG mycg Long Blue Line, Tampa trunk article; RtT (via search, 13 Dec 2026); ME ✓ live (photo caption, "minority crew members") | Confirmed: "the first uniformed minority Coast Guardsmen to die in combat". Segregation of the services in 1918 is general history |
 | Niblack special commendation, early September 1918; praised war service and high morale | LBL; ME ✓ live (6 Sept; "exceptional war service, high morale"); American Legion Post 5 | Date conflicts (5, 6 or 15 Sept): "early September". Old "efficiency/spirit" wording replaced |
-| HG 107; detached afternoon of 26 Sept; ordered to Milford Haven to coal | HG21; DANFS; Roads; USNI; RCAHMW | ⚠ "to take on coal": some say refuel or land passengers |
+| HG 107; detached afternoon of 26 Sept; ordered to Milford Haven to coal | ME ✓ live; WFA ✓ live; Divernet ✓ live; HG21; DANFS | Confirmed |
 | 131 aboard: 111 CG, 4 Navy, 16 British (11 RN, 5 civilian) | CGPR; TBHC; DANFS total; Divernet ✓ live; MIL ✓ live (131, 111 CG) | Confirmed. The 130 variant (CGH, RtT, USNI) is covered in the narration |
 | Blacked out, alone | USNI; CBS | 2 sources |
-| UB-91: UB III, built Hamburg (AG Vulcan), commissioned 11 April 1918, Kptlt. Wolf Hans Hertwig | UBN ✓ live; WP | WP may copy UBN; ⚠ add a third source |
+| UB-91: UB III, built Hamburg (AG Vulcan), commissioned 11 April 1918, Kptlt. Wolf Hans Hertwig | UBN ✓ live; WP; WFA ✓ live (Hertwig); Coflein, PCW | Confirmed (not narrated beyond name and commander) |
 | 19:30 "single small steamer" at dusk; dived | DANFS (war diary); Last Stand on Zombie Island (NARA transcript) | 2 sources, both from the German log |
 | About 20:15, one torpedo, stern tube | DANFS; JPHS; HG21 | 2 or more sources |
-| Hit amidships; second explosion about 2 min later, probably depth charges | DANFS; Roads; CG Enlisted Memorial | ⚠ A minority account says a stern hit |
+| Hit amidships; second explosion about 2 min later, probably depth charges | ME ✓ live (Coast Guard historians: "either by ignited coal dust or the cutter's detonating depth charges"); WFA ✓ live (Mortimer: depth charges); DANFS | Amidships confirmed. "About two minutes" not found and "most likely" goes beyond ME: see R5 |
 | Sank in under three minutes (attributed) | CGPR; RCAHMW; TP | 2 or more sources |
-| Crew probably did not know she was a cutter | Inference from the quoted log | ⚠ Narrated as an inference ("nothing … suggests") |
-| Convoy felt an explosion about half an hour later | WP; Sextant | ⚠ Confirm; cut if it can't be sourced better |
+| Crew probably did not know she was a cutter | Inference from the quoted log | ✓ Narrated as an inference ("nothing … suggests") |
+| Convoy felt an explosion about half an hour later | WP; TogetherWeServed / Roads (hydrophone and radio operators, 20:45) (via search, 13 Dec 2026) | Confirmed. No source explains the gap, so "never been explained" becomes "no record we found": see R6 |
 | Search found wreckage; very few recovered | WP; Divernet; Smithsonian | 2 or more sources |
 | Telegrams 3 Oct 1918, just before the papers | LBL; RtT | 2 sources |
 | "U-Boat Sinks U.S.S. Tampa; 118 Lives Lost" | EPL (Chronicling America); Houston Post 4 Oct (118) | Primary sources |
-| Admiralty to Sims, "deep regret"; 18 convoys, about 350 ships, 2 lost | WWIN; ME ✓ live (18 convoys Gibraltar–Milford Haven); Roads/TWS (same author) | 18 convoys confirmed. ⚠ Confirm the Admiralty wording in WWIN. Ship count conflicts: ME (USCG authors) gives "402 merchant steamers"; the film labels 350 as the Admiralty's count on screen |
+| Admiralty to Sims, "deep regret"; 18 convoys, about 350 ships, 2 lost | WWIN; TogetherWeServed / Roads ("deep regret", via search, 13 Dec 2026); ME ✓ live (18 convoys Gibraltar–Milford Haven); Roads/TWS (same author) | 18 convoys confirmed. ⚠ Confirm the Admiralty wording in WWIN. Ship count conflicts: ME (USCG authors) gives "402 merchant steamers"; the film labels 350 as the Admiralty's count on screen |
 | 46 days to the Armistice | Date arithmetic | ✓ |
 | Coast Guard's greatest loss of WWI | CGH; Shipwrecks and Sea Dogs | 2 sources |
 | Ticonderoga sunk by U-152, 30 Sept 1918, 213 lost | NHHC American Ship Casualties; WP; Navy Memorial | 2 or more sources |
-| Navy's largest WWI loss of life: Cyclops | NHHC H-Gram 013 | ⚠ Confirm the wording on H-Gram 013 |
+| Navy's largest WWI loss of life: Cyclops | NHHC NH 41869 caption ✓ live ("With the exception of USS Cyclops, this was the largest loss of life …"); H-Gram 013 | Confirmed |
 | Coast Guard's greatest loss: Serpens, 1945 | USCG LBL Serpens; H-Gram 039 | 2 sources |
 | UB-91 sank 4 ships in ten days, 25 Sept to 4 Oct (Hebburn, Tampa, Baldersby, Hirano Maru); Hirano Maru 292 lost | UBN ✓ live; Coflein; WP | Corrected from "three weeks". "320 aboard" cut: not on UBN |
 | Surrendered at Harwich 21 Nov 1918 | WP; UBN; CB | 2 or more sources |
 | 1919 tour: Newport, Cardiff, Swansea; money for seafarers' charities | PCW; WUP | 2 sources |
-| Broken up at Briton Ferry 1921; gun in Chepstow war memorial, January 1922 | UBN ✓ live (Briton Ferry 1921); WP; PCW; CB; WUP | ⚠ Confirm the gun is still on the memorial before saying anything about today |
-| Hertwig survived the war | UBN; Last Stand on Zombie Island | ⚠ Second source may copy UBN |
-| Lamphey "unknown shipmate" grave; American Legion headstone; "torpedoed in the Bristol Channel" | RCAHMW; USCG photo; WUP | ⚠ Confirm the headstone wording |
+| Broken up at Briton Ferry 1921; gun in Chepstow war memorial, January 1922 | UBN ✓ live (Briton Ferry 1921); Coflein (10.5 cm deck gun of UB-91, part of the memorial); IWM memorial 36934 (unveiled 8 Jan 1922); PCW (via search, 13 Dec 2026) | Confirmed. The film says nothing about today |
+| Hertwig survived the war | UBN ✓ live (commander page: visited West Germany 1955, later died in East Germany); Last Stand on Zombie Island | Confirmed |
+| Lamphey "unknown shipmate" grave; American Legion headstone; "torpedoed in the Bristol Channel" | USCG photo 2001759309 ("Gravesite, Unknown Shipmate, Lamphey Churchyard"); PCW; headstone text "…torpedoed in the Bristol Channel, Sept 26 1918. Erected by the USS Tampa Coast Guard Post 719, American Legion, New York" (via search, 13 Dec 2026) | Confirmed |
 | Coast Guard plaque at Lamphey, September 2018 | Tenby Today; HSToday | 2 sources |
 | Arlington Coast Guard Memorial dedicated 23 May 1928, names the crew | Arlington National Cemetery ✓ live; HMDB | Confirmed |
 | Purple Hearts 1999; more to descendants of ten men in 2019 | DOT 1999; ME; Military.com; Stars and Stripes | 2 or more sources |
-| Later cutters: 1921 (WPG-48) and WMEC-902 (1984) | Ship-and-crew notes | ⚠ Confirm the dates |
+| Later cutters: 1921 (WPG-48) and WMEC-902 (1984) | USCG History "Tampa, 1921" (commissioned 15 Sept 1921); USCG history page (WMEC-902 commissioned 16 March 1984); WP (via search, 13 Dec 2026) | Confirmed |
 | Riverwalk mural 2018 | TBHC; FOX 13 | 2 sources |
 | Gasperados: volunteer technical divers; Steve Mortimer leads; Barbara Mortimer led the research | USNI; ME; MIL; Tavistock Today; Cornish Times | 2 or more sources |
-| "Already found deep wrecks off the British coast" | Divernet ✓ live (HMS Jason, Hawke) | ⚠ Single source; confirm with the team or cut |
+| "Already found deep wrecks off the British coast" | Divernet ✓ live (HMS Jason 93 m, HMS Hawke 110 m); CBS (HMS Hawke confirmed, Nov 2024) | Confirmed |
 | Contacted the CG Historian's Office in 2023; about three years | USNI; MIL; Tavistock Today; TP; Daily Beast | 2 or more sources |
 | William Thiesen, Atlantic Area historian, helped with records | MIL ✓ live; ME ✓ live; Divernet ✓ live | Confirmed |
 | Wrecks charted as obstructions with a size but often no name; matched on length and width | MIL ✓ live (UKHO survey data, length and beam; target listed as a sunk wooden vessel); Tavistock Today | Confirmed |
-| Archive document gave departure position and heading (per Mortimer) | MIL; Cornish Times | ⚠ Attributed to Mortimer |
+| Archive document gave departure position and heading (per Mortimer) | MIL ✓ live (records gave broad search areas; "started closest to the sinking position reported by the U-boat and worked outwards"); Divernet ✓ live (started at UB-91's logged position, found only a fishing boat) | Conflicts with the narration: see R7 |
 | Matched charted wrecks by size; about ten targets; earlier ones were fishing vessels or other wrecks | MIL; Cornish Times; ME | 2 or more sources |
-| Gas mixtures; long ascent | Background | ⚠ Add a diving-training source or keep it general |
+| Gas mixtures; long ascent | Background; depth over 300 ft: CBS, ME, MIL, WFA ✓ live | Kept general; low risk |
 | Broken steel wreck; stern blown apart; no nameplate on the stern | WFA ✓ live ("steel deck"; depth charges "blew the back off the ship"); GB News / Yahoo (no stern nameplate) | Rewritten; "boilers protruding" cut |
 | Evidence list; plate marked "Trenton, New Jersey"; extinguisher "Tampa" unconfirmed | Smithsonian; Past; TP; Tavistock Today; Daily Beast; MIL; WFLA | 2 or more sources. "No bell" cut (not reported either way) |
 | "Weight of evidence says that has to be Tampa" (Mortimer) | GB News; Yahoo News | Wording corrected to match the reports |
-| Mortimer posted on 26 April; UK press and BBC first; CG "assessing" | Daily Beast; SWNS; discovery notes | ⚠ Confirm |
+| Mortimer posted on 26 April; UK press and BBC first; CG "assessing" | Divernet, MIL ✓ live (26 April); CBS ✓ live (team announced first); WFA ✓ live (BBC report); Divernet (Cornish Times) | Posting and press confirmed. "Assessing" not found: cut, see R8 |
 | CG historians gave the team records and technical data, incl. archive images of deck fittings, wheel, bell and weapons | MIL ✓ live (Thiesen); GB News / Yahoo (200-page CG specification document) | Confirmed |
 | CG announcement Wed 29 April 2026; official location wording | CGPR; MIL; CNN | 2 or more sources |
 | Identity still being confirmed in summer 2026; CG robotic survey planned | WFA ✓ live; CBS ✓ live; TP | Confirmed. Re-check for any news before recording |
 | UK order SI 2026/286 made 9 March, in force 30 March 2026; renews the list and adds 20 vessels, one listed "USCG Tampa 26th September 1918" | SI ✓ live (Schedule 1 and explanatory note); Legislation Tracker | Confirmed. Corrected from "U.S.C.G." and from "military graves" |
 | CG intends war-grave recognition | Common Defense; Past | 2 sources |
 | 107 years 7 months | Date arithmetic | ✓ |
+
+## Re-record list (from the ⚠ check, 13 December 2026)
+
+Every other spoken ⚠ line is now confirmed (✓ above). Two lines stay single-source but are attributed, so they can stay as recorded: Key West ("according to the Navy's history of the ship") and the Admiralty's "deep regret" (one live source; open WWIN by hand to make it two). Re-record these nine. R4 is a straight cut.
+
+| # | Section | Now says | Say instead | Why |
+|---|---|---|---|---|
+| R1 | 02 | "The Revenue Cutter Service was America's oldest seagoing service." | "The Revenue Cutter Service had guarded America's coasts since 1790." | "Oldest" isn't in any live source and needs "continuous" to be right. 1790: Military.com. Optional |
+| R2 | 03 | "By 1917, German submarines were sinking Allied merchant ships faster than they could be built." | "In April 1917 alone, German submarines sank more than eight hundred thousand tons of shipping." | "Faster than built" not found. April 1917: IWM; 1914-1918-online |
+| R3 | 03 | "Those heading out from Britain toward Gibraltar were marked O-M. Those coming home…" | Cut the O-M sentence: "The convoys had codes. Those coming home from Gibraltar to Britain were marked H-G, for 'homeward, Gibraltar.'" | O-M meaning not confirmed for 1918 |
+| R4 | 03 | "The route crossed open ocean, and the most dangerous stretches were at either end…" | Cut the sentence | No source found |
+| R5 | 04 | "About two minutes later there was a second explosion, most likely Tampa's own depth charges." | "A second explosion followed, caused either by coal dust or by Tampa's own depth charges." | "Two minutes" not found; Coast Guard historians (ME) give both causes |
+| R6 | 04 | "That gap has never been explained." | "No record we found explains it." | Can't prove a negative |
+| R7 | 07 | "But according to Steve Mortimer, a document from the archives gave the place where she left the convoy, and the course she was steering. / That gave them a line on the chart. Somewhere along it, or near it, was Tampa. / So the team went through the charted wrecks near that line." | "The U-boat's log gave a rough position. The team started there, and found only a fishing boat. So they worked outwards, through the wider areas the old records pointed to. / So the team went through the charted wrecks in those areas." | Military.com and Divernet: the search began at the U-boat's logged position, and the records gave broad areas, not a line |
+| R8 | 07 | "…within days, and at first the Coast Guard said only that it was assessing the evidence." | "…within days." (cut the Coast Guard clause) | "Assessing" not found; CBS says the team announced first |
+| R9 | 01 | "The American vice-consul in Wales called it the only known recovered distinguishing part of the ship." | "A U.S. Navy photo caption calls it the only recovered part of the ship." | The vice-consul's words weren't found live; the Navy caption is, and the quote card on screen already uses it |
+
+The on-screen cards for R7 (m21 search chart) and R8 (news timeline) already match the new wording.
 
 ## Before recording
 

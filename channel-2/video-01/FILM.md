@@ -33,7 +33,7 @@ These are optional now: each has a stand-in, set in the `STAND_INS` table in `to
 | `uscg-2003059334.jpg` (Tampa as Miami) | Dropped; shot 7 keeps NH 1226 and Manning |
 | `ca-1917-04-06-front-page.jpg` | Dropped; shot 15 keeps the "Plan One" animation |
 | `nh94985.jpg` (Gibraltar convoy) | `cards/c03_convoy-illustration.png` |
-| `uscg-2001789209.jpg` (Tampa's crew) | `uscg-tampa-underway.jpg`, a Coast Guard photo of Tampa underway |
+| `uscg-2001789209.jpg` (Tampa's crew) | `uscg-miami-crew-1913.jpg` (the crew as Miami, about 1913, with a tab saying many had moved on by 1918), then `uscg-tampa-underway.jpg` |
 | `nh42484.jpg` (UB-88) | Dropped; shot 26 keeps the map |
 | `ca-epl-1918-10-03.jpg`, `ca-ocala-1918-10-03.jpg`, `houston-post-1918-10-04.jpg` | Headline cards `cards/c05_headline-epl.png` and `c05_headline-ocala.png`, quoting the headlines as printed |
 | `uscg-2001759309.jpg` (Lamphey grave) | Dropped; shot 47 keeps the Lamphey map |
@@ -73,11 +73,13 @@ The Navy photos come from HyperWar's mirror of NHHC's Online Library (www.ibibli
 |---|---|---|
 | `arlington-cg-memorial.jpg` | Coast Guard Memorial, Section 4, Arlington | Arlington National Cemetery website; embedded caption "US. Army photo by Rachel Larue/released": US federal work |
 | `nh41869.jpg` | Tampa's boat plate, 1924 | NH 41869, "U.S. Naval Historical Center Photograph". The 1924 placard in the photo says "England"; Porthcawl is in Wales. |
-| `nh1226.jpg` | Tampa in harbour before the war | NH 1226, "U.S. Naval Historical Center Photograph" |
+| `nh1226.jpg` | Tampa in harbour before the war | NH 1226, "U.S. Naval Historical Center Photograph". Now the sharper 1280×790 copy from Divernet's report, credited there "(US Navy)": the same Navy photo |
 | `nh106706.jpg` | Tampa at Gibraltar, 1917–18 (a postcard) | NH 106706, "Donation of Charles R. Haberlein Jr., 2009. U.S. Naval History and Heritage Command Photograph". A donation, not a "courtesy of" item; confirming the Copyright Owner field on the NHHC page is still worth doing. |
 | `nh42415.jpg` | S.S. (later USS) Ticonderoga, Boston, 1917 | NH 42415, "U.S. Naval Historical Center Photograph" |
 | `nh46627.jpg` | Sister cutter Manning, about 1898–99 | NH 46627, "U.S. Naval Historical Center Photograph". Replaces the Library of Congress Manning photo. |
 | `uscg-tampa-underway.jpg` | Tampa underway, probably in wartime paint (shot 21) | Captioned "USCGC Tampa (Courtesy USCG)" in Maritime Executive's report on the find: a Coast Guard photo, so a US federal work. 643×361, as published. |
+| `uscg-miami-crew-1913.jpg` | Miami's crew, about 1913 (shot 21, with a tab: MIAMI'S CREW · ABOUT 1913 · MANY HAD MOVED ON BY 1918) | Captioned "Crew of the Miami (US Coast Guard)" in Divernet's report on the find; Maritime Executive runs the same photo, credited to the Coast Guard: a US federal work. 949×609 |
+| `uscg-satterlee.jpg` | Captain Charles Satterlee (shot 17, before the Satterlee card) | Captioned "(US Coast Guard)" in Divernet's report on the find: a US federal work. 1149×896 |
 | `nh41767.jpg` | U-152 on her way to be surrendered at Harwich, 28 Nov 1918 | NH 41767, "U.S. Naval Historical Center Photograph". Replaces NH 43790, which isn't on the mirror. U-152 is the boat that sank USS Ticonderoga. |
 
 The National Archives records shot now uses a channel-made card instead (`cards/c08_thiesen.png`: U.S. Coast Guard Historian's Office · William Thiesen · Atlantic Area Historian).
