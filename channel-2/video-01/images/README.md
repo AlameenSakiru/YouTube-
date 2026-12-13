@@ -90,7 +90,7 @@ Until you have a yes, sections 08 and 09 use our own depth graphic and evidence 
 
 These are built. They're in `made/`; see `made/README.md` for the list and `made/CUE-SHEET.md` for when each one comes up in the voiceover.
 
-- **Maps:** 32 charts. The coastlines and depth contours come from Natural Earth (public domain), drawn in the chart-paper style. The wreck mark is roughly 50 miles off Newquay, with no coordinates, and is labelled as illustrative.
+- **Maps:** 35 charts. The coastlines and depth contours come from Natural Earth (public domain), drawn in the chart-paper style. The wreck mark is roughly 50 miles off Newquay, with no coordinates, and is labelled as illustrative.
 - **Cards and graphics:** the museum placard, ten section title cards, the depth scale (300+ ft), the evidence labels, timeline and name cards, the recap, lower thirds and photo labels.
 - **Motion:** the 3-second sting, PLAN ONE typed out, the convoy animation and the closing route-to-X sequence.
 
