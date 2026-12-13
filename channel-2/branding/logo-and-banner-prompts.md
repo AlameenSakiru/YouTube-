@@ -53,3 +53,16 @@ Negative prompt: same as above, plus: coordinates, degree labels, latitude numbe
 - Check the banner in Studio's crop preview on desktop, TV and mobile.
 - Make sure nothing in the art comes from Great Lakes Files and nothing uses GLF's colours.
 - Keep both files and their prompts in `channel-2/branding/`.
+
+## Finished banner (13 Dec 2026)
+
+- `branding/last-sounding-banner.png`: 2048 × 1152, 1.8 MB, ready to upload.
+- Built from `branding/source/banner-art-v2.webp`, the art made with the version 2 prompt, by `tools/make_banner.py`. The script:
+  - upscales the art;
+  - blends the hard-edged middle strip into the paper;
+  - redraws the frame and cleans the bottom margin;
+  - sets the title (DM Serif Display) and tagline (Barlow Condensed SemiBold), both under the SIL Open Font License.
+- Checked crops:
+  - **Desktop:** compass, title, tagline, route and wreck mark all visible.
+  - **Phone:** title, tagline and route visible.
+  - **TV:** the whole chart.
