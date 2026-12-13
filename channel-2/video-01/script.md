@@ -1,6 +1,6 @@
 # Video 01: USCGC Tampa
 
-**Last Sounding, film No. 01.** Draft 1, 13 December 2026.
+**Last Sounding, film No. 01.** Draft 2, 13 December 2026. The U-boat and the 131 are now in the first 15 seconds, so the title's promise is met at once.
 
 Research behind every line: [research/reports/USCGC Tampa video research.md](research/reports/USCGC%20Tampa%20video%20research.md) and its notes. That research was built from search-engine extracts, because this environment could not open most primary sites. **Every fact in the fact-check table must be confirmed on the live page before recording.** Lines that depend on an unconfirmed item are marked ⚠ in the text.
 
@@ -70,7 +70,7 @@ Respell these in the voice text if the voice gets them wrong. Keep the normal sp
 
 On the fourteenth of April, 1924, a piece of wood washed up at Rest Bay, on the coast of South Wales. Fixed to it was a small brass plate. ⚠
 
-It had come from one of the boats of an American warship. And that warship had vanished five and a half years earlier, with every person on board.
+It had come from one of the boats of an American warship. Five and a half years earlier, that warship had been sunk by a German U-boat, with all 131 people on board.
 
 > VISUAL: Hold on the plate. Quote card in serif: "the only known recovered distinguishing part" · US vice-consul, 1924 ⚠ (confirm the wording in DANFS).
 
@@ -93,6 +93,8 @@ This is the story of a ship that spent a year guarding other ships, and was alon
 ## 02 · LOG ENTRY · 10 FEBRUARY 1912
 
 > VISUAL: NHHC NH 1226, Tampa in harbour (pre-war). Then 1912-era revenue cutter material: NARA RG 56 lantern slides if one shows Miami; otherwise the LoC photo of sister cutter Manning, labelled "SISTER CUTTER MANNING".
+
+To understand why she was alone on the night she was lost, start with what she was built to do.
 
 She was not built as Tampa. She was launched on the tenth of February, 1912, at Newport News, Virginia, as the revenue cutter Miami.
 
@@ -192,7 +194,7 @@ On the afternoon of the twenty-sixth of September, with the convoy nearing the B
 
 > VISUAL: The escort symbol peels away from the convoy and heads alone toward Milford Haven. The light on the chart fades toward dusk.
 
-That is the answer to the first question. She had not strayed. She was alone because she had been sent ahead, on her own, to refuel.
+That is the answer to the first question. She had not strayed. She was alone because she had been ordered away from the convoy, on her own, to refuel.
 
 There were 131 people aboard: 111 Coast Guardsmen, four men of the U.S. Navy, and sixteen British passengers. Eleven were Royal Navy, and five were civilian employees. ⚠
 
@@ -334,9 +336,9 @@ Her name never left the Coast Guard. A cutter called Tampa entered service in 19
 
 But for the better part of a century, the only piece of the ship itself that anyone had was that brass plate.
 
-> VISUAL: Recap card on chart paper, three lines ticked one by one: WHY WAS SHE ALONE? ✓ SENT AHEAD TO COAL · WHAT HAPPENED? ✓ ONE TORPEDO, UNDER THREE MINUTES · HOW WAS SHE FOUND? (left open).
+> VISUAL: Recap card on chart paper, three lines ticked one by one: WHY WAS SHE ALONE? ✓ SENT OFF TO COAL · WHAT HAPPENED? ✓ ONE TORPEDO, UNDER THREE MINUTES · HOW WAS SHE FOUND? (left open).
 
-So we know why she was alone: she had been sent ahead to take on coal. We know what the German record says happened in those three minutes. And we know what became of the submarine.
+So we know why she was alone: she had been sent off on her own to take on coal. We know what the German record says happened in those three minutes. And we know what became of the submarine.
 
 The question was whether anyone would ever find the rest of the ship. That is our last question: how do you find a ship that sank with no witnesses, in the open sea, more than a hundred years ago?
 
@@ -406,7 +408,7 @@ So the identification rests on the evidence taken together: the right size, in t
 
 > VISUAL: Card: 26 APRIL · THE TEAM POSTS THE FIND · 27–28 APRIL · BRITISH NEWS REPORTS · U.S. COAST GUARD "ASSESSING" ⚠.
 
-That same day, Mortimer shared the news online. British newspapers and the BBC picked it up within days, and at first the Coast Guard said only that it was assessing the evidence. ⚠ In Washington, the divers' photographs and descriptions were set against what the archives held: plans, photographs and the records of what Tampa carried. ⚠
+That same day, Mortimer shared the news online. British newspapers and the BBC picked it up within days, and at first the Coast Guard said only that it was assessing the evidence. ⚠ At the Coast Guard, the divers' photographs and descriptions were set against what the archives held: plans, photographs and the records of what Tampa carried. ⚠
 
 > VISUAL: Card: 29 APRIL 2026 · U.S. COAST GUARD ANNOUNCES THE DISCOVERY. Quote card of the official location wording.
 
