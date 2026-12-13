@@ -28,7 +28,7 @@ U.S. Coast Guard press release, 29 April 2026
 Naval History and Heritage Command, DANFS "Tampa I"
 Naval History and Heritage Command, H-Gram 021
 Maritime Executive, "The Legacy of the WWI Cutter Tampa" (by Coast Guard historians)
-Maritime Executive, the find
+Maritime Executive, report of the find (April 2026)
 Military.com
 Western Front Association
 Divernet
