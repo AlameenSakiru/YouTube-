@@ -37,12 +37,6 @@ Everything here was drawn from scratch for Last Sounding. There is no GLF materi
 | `x07_wmec-902_confirm-dates.png` | WMEC-902's commissioning year |
 | `x09_news-timeline.png` | The 26–28 April timeline and the Coast Guard's "assessing" wording |
 
-## The voiceover needs one fix before the edit
+## The voiceover (fixed)
 
-The recording `On_the_fourteenth_of.mp3` (20:25) has **section 05 twice and no section 06**:
-
-- 8:12–10:39: section 05, "A week of silence" (keep this one).
-- 10:39–13:06: section 05 again, word for word (cut this; it runs from 10:39.6 to 13:06.4).
-- Section 06, "The U-boat that came to Wales" (UB-91's other victims, the surrender at Harwich, Briton Ferry, Chepstow), was never generated.
-
-To fix it, generate section 06 alone in ElevenLabs with the same voice and settings. The text is in `video-01/voiceover-section-06.txt` (229 words, about 1½ minutes). Insert it at 10:39.6, where the duplicate began. The finished voiceover will run about 19½ minutes.
+The first recording, `On_the_fourteenth_of.mp3` (20:25), had section 05 twice and no section 06. Section 06 was generated separately from `video-01/voiceover-section-06.txt` and spliced in at 10:39.6, where the duplicate began; the duplicate was cut. The result is `video-01/voiceover-full.mp3` (19:24), with its timing in `video-01/voiceover-timing.json`. `CUE-SHEET.md` uses those times.

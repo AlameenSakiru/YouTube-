@@ -6,7 +6,7 @@
 
 - **`voiceover-full.mp3`:** the voiceover with the duplicate section 05 removed (10:39.6–13:06.4 of the original) and section 06 spliced in at 10:39.6, levelled to match (−1.4 dB). It runs 19:24.
 - **`voiceover-timing.json`:** speech timings for `voiceover-full.mp3`, used to time every shot.
-- **The film, captions and shot list:** the film itself is too big for git, so it's sent to you directly with its captions (`.srt`) and shot list (`_shot-list.md`).
+- **The film, captions and shot list:** the film itself is too big for git (273 MB), so it is sent to you directly. Copies of its captions and shot list are kept here: `last-sounding-v01.srt` and `last-sounding-v01_shot-list.md` (film times, gaps included). Re-running the assembly rebuilds all three.
 
 ## Rebuilding
 

@@ -2,7 +2,7 @@
 
 Times come from the recorded voiceover (`voiceover-timing.json`), matched by a speech recogniser to the first words after each picture note. They are accurate to a second or two. "Into the section" is counted from the section's first line, so it stays right when sections are re-recorded or moved, or when you add holds in the edit.
 
-**This recording has section 05 twice and no section 06** (see `README.md`). Section 06 shows as "not recorded". Sections 07–10 show the current recording's times; after the fix they come about a minute earlier, but the "into the section" times stay the same.
+These are times in the **finished voiceover** (`voiceover-full.mp3`, section 06 spliced in). In the assembled film every section starts about 3 seconds later per section card, so for film times use `video-01/last-sounding-v01_shot-list.md`.
 
 Files are in `video-01/images/made/`. Anything in `check-before-use/` depends on a line still marked ⚠ in the script: don't use it until that line is confirmed.
 
@@ -48,34 +48,34 @@ Files are in `video-01/images/made/`. Anything in `check-before-use/` depends on
 | 9:37 | +1:25 | NHHC NH 42415 (USS Ticonderoga, check the rights field). Card: USS TICONDEROGA · SUNK BY U-152 · 30 SEPTEMBER 1918 · 213 LOST. | cards/c05_ticonderoga.png |
 | 10:00 | +1:48 | Card: USS SERPENS · 1945 · THE COAST GUARD'S GREATEST LOSS · then TAMPA · 1918 · THE COAST GUARD'S GREATEST LOSS OF WORLD WAR I. | cards/c05_serpens.png<br>cards/c05_tampa-ww1.png |
 | 10:23 | +2:11 | Lower third: SUBSCRIBE · LAST SOUNDING · LOST SHIPS, TOLD FROM THE RECORDS. | overlays/o05_subscribe_lower-third.png |
-| **not recorded** | **+0:00** | **06 · LOG ENTRY · 21 NOVEMBER 1918** (section card) | cards/c00_section-06_*.png |
-| not recorded | ? | Chart: UB-91's patrol area; four small markers appear with dates. Card: UB-91 · FOUR SHIPS IN TEN DAYS · 25 SEPTEMBER – 4 OCTOBER 1918. | maps/m19_ub91-four-ships_1.png<br>…_2.png<br>…_3.png<br>…_4.png |
-| not recorded | ? | NHHC photos of surrendered U-boats in Britain or the U.S., 1918–19 (federal; check each rights field), labelled "SURRENDERED U-BOATS, 191… | overlays/o06_surrendered-uboats.png<br>maps/m20_north-sea_harwich.png |
-| not recorded | ? | Chart of the Bristol Channel with port names appearing: NEWPORT · CARDIFF · SWANSEA. Do NOT use People's Collection Wales item 497148 (no… | maps/m04_bristol-channel_ports.png |
-| not recorded | ? | Card: BRITON FERRY · 1921 · BROKEN UP. Then CHEPSTOW · JANUARY 1922 · WAR MEMORIAL. Use a photo of the memorial only if it is CC BY or CC… | cards/c06_briton-ferry.png<br>cards/c06_chepstow.png<br>maps/m05_briton-ferry_chepstow.png |
-| **13:06** | **+0:00** | **07 · LOG ENTRY · 23 MAY 1928** (section card) | cards/c00_section-07_*.png |
-| 13:06 | +0:00 | Coast Guard Historian's Office photo 2001759309, the grave at Lamphey, Pembrokeshire (check the credit). Show the stone; no close reading… | maps/m06_lamphey.png (before or after the photo) |
-| 13:27 | +0:20 | Arlington National Cemetery: NHHC NH 90278 (the Tampa memorial plaque, check rights) and an Arlington or federal photo of the Coast Guard… | archive picture only (see images/README.md) |
-| 13:47 | +0:40 | Photo of the modern cutter Tampa (WMEC-902) from a federal source, labelled "TODAY'S CUTTER TAMPA (WMEC-902), COMMISSIONED 1984 · NOT THE… | check-before-use/x07_wmec-902_confirm-dates.png |
-| 14:05 | +0:58 | Back to the brass plate, NH 41869. Slow push-in. | archive picture only (see images/README.md) |
-| 14:11 | +1:05 | Recap card on chart paper, three lines ticked one by one: WHY WAS SHE ALONE? ✓ SENT OFF TO COAL · WHAT HAPPENED? ✓ ONE TORPEDO, UNDER THR… | cards/c07_recap_0.png<br>…_1.png<br>…_2.png<br>…_3.png |
-| **14:35** | **+0:00** | **08 · LOG ENTRY · 2023** (section card) | cards/c00_section-08_*.png |
-| 14:35 | +0:00 | If the Gasperados agree, their team photo with their credit on screen. Otherwise a card: THE GASPERADOS · VOLUNTEER TECHNICAL DIVERS · UN… | cards/c08_gasperados.png |
-| 14:56 | +0:20 | Card: 2023 · THE TEAM CONTACTS THE U.S. COAST GUARD HISTORIAN'S OFFICE. | cards/c08_2023.png |
-| 15:09 | +0:33 | Archive document textures: NARA catalogue cards, 1918 deck-log page styles (federal, public domain once a NAID is found). Label each "ILL… | overlays/o08_illustrative-record.png |
-| 15:28 | +0:53 | Channel-made chart: a starting point near the convoy route, a heading line drawn out toward the coast. Card: AN ARCHIVE RECORD: POSITION … | maps/m21_search_a_heading.png |
-| 15:50 | +1:14 | Chart: dozens of small wreck symbols scattered along the line, then most fading out until about ten remain, numbered 1 to 10. | maps/m21_search_b_charted-wrecks.png<br>maps/m21_search_c_ten-targets.png |
-| 16:22 | +1:47 | Depth graphic: a vertical scale from the surface to 300+ FT, with a diver figure and the Statue of Liberty for scale (channel-drawn). Car… | cards/c08_depth-300ft.png |
-| 16:45 | +2:10 | The numbered targets on the chart are crossed out one by one: 1 … 9. | maps/m21_search_d_nine-misses.png<br>maps/m21_search_e_target-ten.png |
-| **17:00** | **+0:00** | **09 · LOG ENTRY · 26 APRIL 2026** (section card) | cards/c00_section-09_*.png |
-| 17:00 | +0:00 | If licensed: the Gasperados' underwater images, credited on screen "© Gasperados Dive Team" (or the exact credit they ask for). If not: t… | cards/c08_depth-300ft.png (if no licensed footage) |
-| 17:16 | +0:16 | Evidence cards appear one at a time beside archive photos of Tampa for comparison: ANCHOR · WATER-TUBE BOILER · HELM · BRASS PORTHOLES · … | overlays/o09_evidence_1.png … o09_evidence_7.png, one per item as it is named |
-| 17:43 | +0:42 | Quote card: "WEIGHT OF EVIDENCE SAYS THAT HAS TO BE TAMPA" · STEVE MORTIMER, GASPERADOS, 2026. | cards/c09_quote-mortimer.png |
-| 17:58 | +0:57 | Card: 26 APRIL · THE TEAM POSTS THE FIND · 27–28 APRIL · BRITISH NEWS REPORTS · U.S. COAST GUARD "ASSESSING" ⚠. | check-before-use/x09_news-timeline.png |
-| 18:23 | +1:22 | Card: 29 APRIL 2026 · U.S. COAST GUARD ANNOUNCES THE DISCOVERY. Quote card of the official location wording. | cards/c09_29-april.png<br>cards/c09_quote-coast-guard.png |
-| 18:57 | +1:57 | Lower third: LIKE THE FILM IF YOU THINK THE DIVERS DESERVE THE CREDIT. | overlays/o09_like_lower-third.png |
-| **19:12** | **+0:00** | **10 · LOG ENTRY · 30 MARCH 2026** (section card) | cards/c00_section-10_*.png |
-| 19:12 | +0:00 | legislation.gov.uk page (UK Crown copyright, published under the Open Government Licence ⚠; check that OGL is acceptable under the channe… | cards/c10_uk-order.png |
-| 19:46 | +0:34 | The chart from the opening. The oxblood route line draws from Gibraltar north, peels off alone toward Milford Haven, and stops. The X app… | motion/v10_finale_route-to-x.mp4 |
-| 20:13 | +1:01 | Hold on the chart. Card: IN MEMORY OF THE 131 ABOARD USCGC TAMPA · 26 SEPTEMBER 1918. | cards/c10_memorial.png<br>maps/m07_finale_d_memorial.png (alternative) |
-| 20:13 | +1:01 | End screen: the next Last Sounding film, plus a subscribe element. Pinned-comment prompt on screen. | archive picture only (see images/README.md) |
+| **10:40** | **+0:00** | **06 · LOG ENTRY · 21 NOVEMBER 1918** (section card) | cards/c00_section-06_*.png |
+| 10:40 | +0:00 | Chart: UB-91's patrol area; four small markers appear with dates. Card: UB-91 · FOUR SHIPS IN TEN DAYS · 25 SEPTEMBER – 4 OCTOBER 1918. | maps/m19_ub91-four-ships_1.png<br>…_2.png<br>…_3.png<br>…_4.png |
+| 11:04 (by hand) | +0:24 | NHHC photos of surrendered U-boats in Britain or the U.S., 1918–19 (federal; check each rights field), labelled "SURRENDERED U-BOATS, 191… | overlays/o06_surrendered-uboats.png<br>maps/m20_north-sea_harwich.png |
+| 11:18 | +0:38 | Chart of the Bristol Channel with port names appearing: NEWPORT · CARDIFF · SWANSEA. Do NOT use People's Collection Wales item 497148 (no… | maps/m04_bristol-channel_ports.png |
+| 11:40 | +1:00 | Card: BRITON FERRY · 1921 · BROKEN UP. Then CHEPSTOW · JANUARY 1922 · WAR MEMORIAL. Use a photo of the memorial only if it is CC BY or CC… | cards/c06_briton-ferry.png<br>cards/c06_chepstow.png<br>maps/m05_briton-ferry_chepstow.png |
+| **12:06** | **+0:00** | **07 · LOG ENTRY · 23 MAY 1928** (section card) | cards/c00_section-07_*.png |
+| 12:06 | +0:00 | Coast Guard Historian's Office photo 2001759309, the grave at Lamphey, Pembrokeshire (check the credit). Show the stone; no close reading… | maps/m06_lamphey.png (before or after the photo) |
+| 12:26 | +0:20 | Arlington National Cemetery: NHHC NH 90278 (the Tampa memorial plaque, check rights) and an Arlington or federal photo of the Coast Guard… | archive picture only (see images/README.md) |
+| 12:47 | +0:40 | Photo of the modern cutter Tampa (WMEC-902) from a federal source, labelled "TODAY'S CUTTER TAMPA (WMEC-902), COMMISSIONED 1984 · NOT THE… | check-before-use/x07_wmec-902_confirm-dates.png |
+| 13:04 | +0:58 | Back to the brass plate, NH 41869. Slow push-in. | archive picture only (see images/README.md) |
+| 13:11 | +1:05 | Recap card on chart paper, three lines ticked one by one: WHY WAS SHE ALONE? ✓ SENT OFF TO COAL · WHAT HAPPENED? ✓ ONE TORPEDO, UNDER THR… | cards/c07_recap_0.png<br>…_1.png<br>…_2.png<br>…_3.png |
+| **13:34** | **+0:00** | **08 · LOG ENTRY · 2023** (section card) | cards/c00_section-08_*.png |
+| 13:34 | +0:00 | If the Gasperados agree, their team photo with their credit on screen. Otherwise a card: THE GASPERADOS · VOLUNTEER TECHNICAL DIVERS · UN… | cards/c08_gasperados.png |
+| 13:55 | +0:20 | Card: 2023 · THE TEAM CONTACTS THE U.S. COAST GUARD HISTORIAN'S OFFICE. | cards/c08_2023.png |
+| 14:08 | +0:33 | Archive document textures: NARA catalogue cards, 1918 deck-log page styles (federal, public domain once a NAID is found). Label each "ILL… | overlays/o08_illustrative-record.png |
+| 14:27 | +0:53 | Channel-made chart: a starting point near the convoy route, a heading line drawn out toward the coast. Card: AN ARCHIVE RECORD: POSITION … | maps/m21_search_a_heading.png |
+| 14:49 | +1:14 | Chart: dozens of small wreck symbols scattered along the line, then most fading out until about ten remain, numbered 1 to 10. | maps/m21_search_b_charted-wrecks.png<br>maps/m21_search_c_ten-targets.png |
+| 15:22 | +1:47 | Depth graphic: a vertical scale from the surface to 300+ FT, with a diver figure and the Statue of Liberty for scale (channel-drawn). Car… | cards/c08_depth-300ft.png |
+| 15:45 | +2:10 | The numbered targets on the chart are crossed out one by one: 1 … 9. | maps/m21_search_d_nine-misses.png<br>maps/m21_search_e_target-ten.png |
+| **16:00** | **+0:00** | **09 · LOG ENTRY · 26 APRIL 2026** (section card) | cards/c00_section-09_*.png |
+| 16:00 | +0:00 | If licensed: the Gasperados' underwater images, credited on screen "© Gasperados Dive Team" (or the exact credit they ask for). If not: t… | cards/c08_depth-300ft.png (if no licensed footage) |
+| 16:16 | +0:16 | Evidence cards appear one at a time beside archive photos of Tampa for comparison: ANCHOR · WATER-TUBE BOILER · HELM · BRASS PORTHOLES · … | overlays/o09_evidence_1.png … o09_evidence_7.png, one per item as it is named |
+| 16:42 | +0:42 | Quote card: "WEIGHT OF EVIDENCE SAYS THAT HAS TO BE TAMPA" · STEVE MORTIMER, GASPERADOS, 2026. | cards/c09_quote-mortimer.png |
+| 16:57 | +0:57 | Card: 26 APRIL · THE TEAM POSTS THE FIND · 27–28 APRIL · BRITISH NEWS REPORTS · U.S. COAST GUARD "ASSESSING" ⚠. | check-before-use/x09_news-timeline.png |
+| 17:22 | +1:22 | Card: 29 APRIL 2026 · U.S. COAST GUARD ANNOUNCES THE DISCOVERY. Quote card of the official location wording. | cards/c09_29-april.png<br>cards/c09_quote-coast-guard.png |
+| 17:57 | +1:57 | Lower third: LIKE THE FILM IF YOU THINK THE DIVERS DESERVE THE CREDIT. | overlays/o09_like_lower-third.png |
+| **18:12** | **+0:00** | **10 · LOG ENTRY · 30 MARCH 2026** (section card) | cards/c00_section-10_*.png |
+| 18:12 | +0:00 | legislation.gov.uk page (UK Crown copyright, published under the Open Government Licence ⚠; check that OGL is acceptable under the channe… | cards/c10_uk-order.png |
+| 18:46 | +0:34 | The chart from the opening. The oxblood route line draws from Gibraltar north, peels off alone toward Milford Haven, and stops. The X app… | motion/v10_finale_route-to-x.mp4 |
+| 19:13 | +1:01 | Hold on the chart. Card: IN MEMORY OF THE 131 ABOARD USCGC TAMPA · 26 SEPTEMBER 1918. | cards/c10_memorial.png<br>maps/m07_finale_d_memorial.png (alternative) |
+| 19:13 | +1:01 | End screen: the next Last Sounding film, plus a subscribe element. Pinned-comment prompt on screen. | archive picture only (see images/README.md) |
