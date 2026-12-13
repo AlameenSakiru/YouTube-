@@ -1,12 +1,12 @@
 # Video 01 · the assembled film
 
-**What it is:** the full film, 20:16, 1920×1080, 30 fps, sound at −14 LUFS. It's built from the voiceover, the script and the graphics in `images/made/`. 54 of its 71 shots are finished. The other 17 need archive photos (18 still to add; the Arlington memorial photo is in) that can't be downloaded automatically (see below); they show labelled placeholders until you add the photos.
+**What it is:** the full film, 20:16, 1920×1080, 30 fps, sound at −14 LUFS. It's built from the voiceover, the script, the graphics in `images/made/` and the archive photos in `images/archive/`. 62 of its 71 shots are finished. The other 9 show labelled placeholders for the 11 archive photos still to add (see below).
 
 ## Files
 
 - **`voiceover-full.mp3`:** the voiceover with the duplicate section 05 removed (10:39.6–13:06.4 of the original) and section 06 spliced in at 10:39.6, levelled to match (−1.4 dB). It runs 19:24.
 - **`voiceover-timing.json`:** speech timings for `voiceover-full.mp3`, used to time every shot.
-- **The film, captions and shot list:** the film itself is too big for git (273 MB), so it is sent to you directly. Copies of its captions and shot list are kept here: `last-sounding-v01.srt` and `last-sounding-v01_shot-list.md` (film times, gaps included). Re-running the assembly rebuilds all three.
+- **The film, captions and shot list:** the film itself is too big for git (about 285 MB), so it is sent to you directly. Copies of its captions and shot list are kept here: `last-sounding-v01.srt` and `last-sounding-v01_shot-list.md` (film times, gaps included). Re-running the assembly rebuilds all three.
 
 ## Rebuilding
 
