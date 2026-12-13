@@ -50,6 +50,21 @@ Narration in this film uses an AI-generated voice. Illustrations and maps are la
 #USCGCTampa #Shipwreck #WW1
 ```
 
+## Pinned comment
+
+```
+Where the records disagree, and what we chose:
+
+• 131 or 130 aboard? The Coast Guard's current figure is 131: 111 Coast Guardsmen, 4 U.S. Navy and 16 British. Some Coast Guard records count 15 British, which gives 130.
+• What time was she hit? The U-boat's war diary puts the torpedo at about 8:15 p.m. Ships of the convoy recorded an explosion about 8:45. No record we found explains the gap.
+• How many ships did she escort? 18 convoys and about 350 ships by the British Admiralty's 1918 count. A Coast Guard history gives 402 merchant steamers.
+• "America's deadliest naval loss of the war"? Not as worded. It was the Coast Guard's greatest loss of the war, but the Navy's own historians give the largest loss of life to the collier USS Cyclops.
+
+Every fact in the film is checked against the sources in the description. If you have a record we missed, or a correction, post it here and we'll pin it.
+
+And if someone in your family served in the Coast Guard or at sea in the First World War, tell us about them below. We read every comment.
+```
+
 ## Tags
 
 Paste into YouTube Studio's Tags box (415 characters, under the 500 limit):
