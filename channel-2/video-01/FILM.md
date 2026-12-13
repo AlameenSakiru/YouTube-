@@ -1,11 +1,12 @@
 # Video 01 · the assembled film
 
-**What it is:** the full film, 20:16, 1920×1080, 30 fps, sound at −14 LUFS. It's built from the voiceover, the script, the graphics in `images/made/` and the archive photos in `images/archive/`. Every shot is finished: where an archive photo is still missing, a stand-in is used (see below), so the film has no placeholders.
+**What it is:** the full film, 19:54, 1920×1080, 30 fps, sound at −14 LUFS. It's built from the voiceover, the script, the graphics in `images/made/` and the archive photos in `images/archive/`. Every shot is finished: where an archive photo is still missing, a stand-in is used (see below), so the film has no placeholders.
 
 ## Files
 
-- **`voiceover-full.mp3`:** the voiceover with the duplicate section 05 removed (10:39.6–13:06.4 of the original) and section 06 spliced in at 10:39.6, levelled to match (−1.4 dB). It runs 19:24.
-- **`voiceover-timing.json`:** speech timings for `voiceover-full.mp3`, used to time every shot.
+- **`voiceover-full.mp3`:** the voiceover with the duplicate section 05 removed (10:39.6–13:06.4 of the original) and section 06 spliced in at 10:39.6, levelled to match (−1.4 dB). On 13 December 2026 the nine re-recorded or cut lines from the fact check were spliced in (`voice-fixes/`, below). It runs 19:02. The version before that splice is in git history (commit 374d1d7).
+- **`voiceover-timing.json`:** speech timings for `voiceover-full.mp3`, used to time every shot. One line was corrected by hand: the recogniser wrote "US Navy" where the script says "U.S. Navy".
+- **`voice-fixes/`:** the re-recorded clips and `edits.json`, which lists each change with its times on the earlier voiceover and the words it replaced. `tools/splice_voice.py` applies the list; always run it from the earlier voiceover with the whole list, never on an already-spliced file.
 - **The film, captions and shot list:** the film itself is too big for git (about 289 MB), so it is sent to you directly. Copies of its captions and shot list are kept here: `last-sounding-v01.srt` and `last-sounding-v01_shot-list.md` (film times, gaps included). Re-running the assembly rebuilds all three.
 
 ## Rebuilding
@@ -15,7 +16,7 @@ python3 -I channel-2/tools/transcribe_voice.py MODEL_DIR channel-2/video-01/voic
 python3 channel-2/tools/assemble_video.py VOICE.wav channel-2/video-01/voiceover-timing.json WORK_DIR OUT.mp4
 ```
 
-You only need to re-transcribe if the voiceover changes. Rendering takes about 15–20 minutes here.
+To splice in a re-recorded line: `python3 -I channel-2/tools/splice_voice.py BASE.wav channel-2/video-01/voice-fixes/edits.json VOICE.wav channel-2/video-01/voiceover-full.mp3`, then re-transcribe. You only need to re-transcribe if the voiceover changes. Rendering takes about 15–20 minutes here.
 
 **How the film is laid out:**
 - A 3-second section card before each section, with silence added so no words are cut.
@@ -62,7 +63,7 @@ Where to find each photo:
 - [ ] Every ⚠ line in the script is confirmed or cut. The film currently uses the `check-before-use/` graphics, which depend on those lines.
 - [ ] Watch the whole film once at full screen, with the captions on.
 - [ ] Upload `last-sounding-v01.srt` as English captions. It's built from the script, so names are spelled correctly.
-- [ ] Set the end-screen elements in YouTube Studio over the two outlined boxes (from 19:56).
+- [ ] Set the end-screen elements in YouTube Studio over the two outlined boxes (from 19:34).
 - [ ] Set "Altered or synthetic content" according to START-HERE.md. The film has no AI pictures, but the narration is an AI voice.
 
 ## Archive photos already in

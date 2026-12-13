@@ -74,7 +74,7 @@ It had come from one of the boats of an American warship. Five and a half years 
 
 > VISUAL: Hold on the plate. Quote card in serif: "the only recovered part of USCGC Tampa" · U.S. Navy photo caption, NH 41869 (confirmed on the caption, via the HyperWar mirror). The vice-consul's wording, "the only known recovered distinguishing part", stays off screen until it is confirmed in DANFS.
 
-The American vice-consul in Wales called it the only known recovered distinguishing part of the ship. ⚠ [R9]
+A U.S. Navy photo caption calls it the only recovered part of the ship. ✓
 
 [PAUSE]
 
@@ -98,7 +98,7 @@ To understand why she was alone on the night she was lost, start with what she w
 
 She was not built as Tampa. She was launched on the tenth of February, 1912, at Newport News, Virginia, as the revenue cutter Miami.
 
-The Revenue Cutter Service was America's oldest seagoing service. Its cutters enforced customs and maritime law, helped ships in trouble, and patrolled the coast. ⚠ [R1]
+The Revenue Cutter Service had guarded America's coasts since 1790. Its cutters enforced customs and maritime law, helped ships in trouble, and patrolled the coast. ✓
 
 Miami was about 190 feet long and displaced around eleven hundred tons. She was commissioned that August, at the service's depot at Arundel Cove, in Maryland.
 
@@ -154,13 +154,11 @@ Their job was convoys.
 
 > VISUAL: NHHC NH 94985, a convoy in the Strait of Gibraltar, 1918 (check the rights field). Then NARA Signal Corps or Navy film of WWI convoy escorts, if a federal reel is cleared; never a newsreel.
 
-By 1917, German submarines were sinking Allied merchant ships faster than they could be built. ⚠ [R2] The answer was to sail merchant ships together, in groups, guarded by warships. Gibraltar was one of the great gathering points. Ships from the Mediterranean collected there, then made the long run north to Britain.
+In April 1917 alone, German submarines sank more than eight hundred thousand tons of shipping. ✓ The answer was to sail merchant ships together, in groups, guarded by warships. Gibraltar was one of the great gathering points. Ships from the Mediterranean collected there, then made the long run north to Britain.
 
-The convoys had codes. Those heading out from Britain toward Gibraltar were marked O-M. Those coming home from Gibraltar to Britain were marked H-G, for "homeward, Gibraltar." ⚠ [R3] Remember that code. It is the one on Tampa's last convoy.
+The convoys had codes. Those coming home from Gibraltar to Britain were marked H-G, for "homeward, Gibraltar." ✓ Remember that code. It is the one on Tampa's last convoy.
 
 > VISUAL: Chart: the run from Gibraltar to Britain drawn as a long oxblood line, with day markers along it. Card: THE CONVOY RUN · GIBRALTAR TO BRITAIN · OPEN OCEAN · ROUTE ILLUSTRATIVE.
-
-The route crossed open ocean, and the most dangerous stretches were at either end: the approaches to Gibraltar, and the approaches to the British coast, where U-boats waited for ships coming in. ⚠ [R4]
 
 Tampa was one of their guards.
 
@@ -214,7 +212,7 @@ At about half past seven that evening, as dusk came on, the U-boat's lookouts si
 
 > VISUAL: Chart close-up: a dotted track for the cutter, a small marker for the U-boat. No dramatised explosion. Card: 20:15 · ONE TORPEDO · STERN TUBE.
 
-At about a quarter past eight, UB-91 fired one torpedo, from her stern tube. According to the German record, it struck the ship amidships. About two minutes later there was a second explosion, most likely Tampa's own depth charges. ⚠ [R5]
+At about a quarter past eight, UB-91 fired one torpedo, from her stern tube. According to the German record, it struck the ship amidships. A second explosion followed, caused either by coal dust or by Tampa's own depth charges. ✓
 
 According to the German record and the U.S. Coast Guard, she sank in under three minutes.
 
@@ -230,7 +228,7 @@ And there is a detail in that account worth noticing. Nothing in the war diary, 
 
 > VISUAL: Card: THE RECORDS DISAGREE · U-BOAT LOG: ABOUT 20:15 · CONVOY: AN EXPLOSION FELT ABOUT 20:45.
 
-Miles away, ships of the convoy felt an underwater explosion. But their records put it about half an hour later than the German log does. That gap has never been explained. ⚠ [R6]
+Miles away, ships of the convoy felt an underwater explosion. But their records put it about half an hour later than the German log does. No record we found explains it. ✓
 
 ## 05 · LOG ENTRY · 3 OCTOBER 1918
 
@@ -362,15 +360,13 @@ Let's take stock of what they had to work with. A ship last seen by her convoy i
 
 > VISUAL: Channel-made chart: a starting point near the convoy route, a heading line drawn out toward the coast. Card: WHERE THE SEARCH STARTED · THE U-BOAT'S LOGGED POSITION · ILLUSTRATION, NOT THE REAL WRECK POSITIONS.
 
-The problem was simple to say and very hard to solve. No one had seen Tampa go down. There was no exact position. But according to Steve Mortimer, a document from the archives gave the place where she left the convoy, and the course she was steering. ⚠ [R7]
-
-That gave them a line on the chart. Somewhere along it, or near it, was Tampa.
+The problem was simple to say and very hard to solve. No one had seen Tampa go down. There was no exact position. The U-boat's log gave a rough position. The team started there, and found only a fishing boat. So they worked outwards, through the wider areas the old records pointed to. ✓
 
 > VISUAL: Chart: dozens of small wreck symbols scattered along the line, then most fading out until about ten remain, numbered 1 to 10.
 
 The seabed off Cornwall is crowded with wrecks from two world wars and centuries of trade. Many of them are already on charts, as obstructions marked by survey ships, with a rough size but often no name.
 
-So the team went through the charted wrecks near that line. For each one, they asked a simple question: is it the right length and the right width to be a 190-foot cutter? Most were not. In the end they narrowed the list down to about ten that might match.
+So the team went through the charted wrecks in those areas. For each one, they asked a simple question: is it the right length and the right width to be a 190-foot cutter? Most were not. In the end they narrowed the list down to about ten that might match.
 
 Then they had to go and look.
 
@@ -408,7 +404,7 @@ So the identification rests on the evidence taken together: the right size, in t
 
 > VISUAL: Card: 26 APRIL · THE TEAM POSTS THE FIND · WITHIN DAYS · BRITISH NEWS REPORTS.
 
-That same day, Mortimer shared the news online. British newspapers and the BBC picked it up within days, and at first the Coast Guard said only that it was assessing the evidence. ⚠ [R8] The Coast Guard's historians had given the team the ship's records and technical data, including archive photographs of her deck fittings, wheel, bell and guns. What the divers saw was checked against them, point by point.
+That same day, Mortimer shared the news online. British newspapers and the BBC picked it up within days. ✓ The Coast Guard's historians had given the team the ship's records and technical data, including archive photographs of her deck fittings, wheel, bell and guns. What the divers saw was checked against them, point by point.
 
 > VISUAL: Card: 29 APRIL 2026 · U.S. COAST GUARD ANNOUNCES THE DISCOVERY. Quote card of the official location wording.
 
@@ -597,7 +593,7 @@ Full links are in the research report.
 | CG intends war-grave recognition | Common Defense; Past | 2 sources |
 | 107 years 7 months | Date arithmetic | ✓ |
 
-## Re-record list (from the ⚠ check, 13 December 2026)
+## Re-record list (from the ⚠ check, 13 December 2026) · done: all nine spliced in, 13 December 2026
 
 Every other spoken ⚠ line is now confirmed (✓ above). Two lines stay single-source but are attributed, so they can stay as recorded: Key West ("according to the Navy's history of the ship") and the Admiralty's "deep regret" (one live source; open WWIN by hand to make it two). Re-record these nine. R4 is a straight cut.
 
