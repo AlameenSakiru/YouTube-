@@ -66,4 +66,4 @@ Download each one by hand, following `images/README.md` and checking its rights 
 
 ## Why the rest can't be fetched automatically
 
-Checked 13 Dec 2026, without getting around any site's protection: the Navy's history site (NHHC) doesn't answer automated requests; the Coast Guard historian's site returns 403; the Library of Congress and Chronicling America show a "Just a moment" bot check; the Portal to Texas History and DVIDS aren't reachable from here; the National Archives catalog needs an API key, which NARA gives out on request by email. All of these work normally in a browser.
+Checked 13 Dec 2026, without getting around any site's protection: the Navy's history site (NHHC) doesn't answer automated requests; the Coast Guard historian's site returns 403; the Library of Congress and Chronicling America show a "Just a moment" bot check; the Portal to Texas History shows a "Validating your request" bot check (ALTCHA); DVIDS is on the do-not-automate list; the National Archives catalog needs an API key, which NARA gives out on request by email. All of these work normally in a browser.
