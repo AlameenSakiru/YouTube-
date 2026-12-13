@@ -71,7 +71,7 @@ SHOTS = [
     ("brand sting", [M("motion/v01_sting_3s.mp4"), S("cards/c01_placard.png")]),
     ("NH 1226", [A("nh1226.jpg", "Tampa in harbour before the war (NH 1226)"),
                  A("uscg-2003059334.jpg", "USCGC Tampa (ex-Miami), Coast Guard photo 2003059334"),
-                 A("loc-99614841.jpg", "Sister cutter Manning (LoC 99614841)", "overlays/o02_sister-cutter-manning.png")]),
+                 A("nh46627.jpg", "Sister cutter Manning, about 1898-99 (NH 46627)", "overlays/o02_sister-cutter-manning.png")]),
     ("ship profile", [S("check-before-use/x02_ship-profile_compare-with-NH-1226.png")]),
     ("North Atlantic shipping lanes", [S("maps/m08_north-atlantic_ice-region.png")]),
     ("Halifax, then a line south", [S("maps/m09_halifax-to-key-west.png")]),
@@ -111,7 +111,7 @@ SHOTS = [
     ("SUBSCRIBE", [S("maps/m01_north-cornwall_chart.png", "overlays/o05_subscribe_lower-third.png")]),
     ("patrol area", [S("maps/m19_ub91-four-ships_1.png"), S("maps/m19_ub91-four-ships_2.png"),
                      S("maps/m19_ub91-four-ships_3.png"), S("maps/m19_ub91-four-ships_4.png")]),
-    ("surrendered U-boats", [A("nh43790.jpg", "Surrendered U-boat at Plymouth, November 1918 (NH 43790)",
+    ("surrendered U-boats", [A("nh41767.jpg", "U-152 on her way to be surrendered at Harwich, 28 November 1918 (NH 41767)",
                                "overlays/o06_surrendered-uboats.png"), S("maps/m20_north-sea_harwich.png")]),
     ("Bristol Channel with port names", [S("maps/m04_bristol-channel_ports.png")]),
     ("BRITON FERRY", [S("cards/c06_briton-ferry.png"), S("maps/m05_briton-ferry_chepstow.png"),
@@ -127,8 +127,7 @@ SHOTS = [
                     S("cards/c07_recap_3.png")]),
     ("their team photo", [S("cards/c08_gasperados.png")]),
     ("2023 · THE TEAM", [S("cards/c08_2023.png")]),
-    ("Archive document textures", [A("nara-records.jpg", "NARA catalogue cards or 1918 deck-log pages (federal)",
-                                     "overlays/o08_illustrative-record.png")]),
+    ("Archive document textures", [S("cards/c08_thiesen.png")]),
     ("starting point near the convoy route", [S("maps/m21_search_a_heading.png")]),
     ("dozens of small wreck symbols", [S("maps/m21_search_b_charted-wrecks.png"),
                                        S("maps/m21_search_c_ten-targets.png")]),
@@ -473,9 +472,19 @@ def _file_sig(path):
     return h.hexdigest()
 
 
+def _code_sig():
+    """This script, minus the SHOTS table (each shot's own entries are part of its signature)."""
+    src = open(os.path.abspath(__file__), encoding="utf-8").read()
+    a = src.find("\nSHOTS = [")
+    b = src.find("\n]\n", a)
+    if a != -1 and b != -1:
+        src = src[:a] + src[b:]
+    return hashlib.sha1(src.encode()).hexdigest()
+
+
 def shot_signature(shot, start_f, end_f, fade_in, fade_out):
     """Everything a rendered shot depends on: its pictures (by content), timing, fades and this script."""
-    parts = [_file_sig(os.path.abspath(__file__)), str(end_f - start_f), str(fade_in), str(fade_out)]
+    parts = [_code_sig(), str(end_f - start_f), str(fade_in), str(fade_out)]
     for kind, src, ov in shot["frames"]:
         parts.append(f"{kind}|{src}|{ov}")
         if kind == "archive":

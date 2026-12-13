@@ -204,6 +204,11 @@ def calendar_card():
     return img
 
 
+def thiesen_card():
+    return stack([("kicker", "U.S. COAST GUARD HISTORIAN’S OFFICE"), ("head", "William Thiesen"),
+                  ("rule",), ("sub", "ATLANTIC AREA HISTORIAN")])
+
+
 def log_card(rows, head, note):
     img = base()
     d = ImageDraw.Draw(img)
@@ -503,6 +508,7 @@ def build(out):
         "cards/c08_gasperados.png")
     put(stack([("kicker", "2023"), ("head_s", "The team contacts the U.S. Coast Guard Historian’s Office")]),
         "cards/c08_2023.png")
+    put(thiesen_card(), "cards/c08_thiesen.png")
     put(tab("ILLUSTRATIVE RECORD"), "overlays/o08_illustrative-record.png", rgb=False)
     put(depth_graphic(), "cards/c08_depth-300ft.png")
 

@@ -24,30 +24,23 @@ You only need to re-transcribe if the voiceover changes. Rendering takes about 1
 - A 20-second end screen under the closing lines.
 - Each "> VISUAL:" note becomes a shot that runs until the next one. The table at the top of `tools/assemble_video.py` says which graphic each note uses.
 
-## Archive photos still to add (18)
+## Archive photos still to add (11)
 
-Download each one by hand, following `images/README.md` and checking its rights field. Save it in `images/archive/` under the name below, add its row to `source-log.csv`, then re-run the assembly. Only shots whose pictures changed are re-rendered (each shot keeps a `.sig` file in the work folder), so adding a photo takes a minute or two, not a full render. Photos are mounted on chart paper automatically, at any size or shape.
+Download each one in a browser, checking its rights field. The easiest way is to send it in the chat with its number; it gets renamed, logged and put in `images/archive/`. Only shots whose pictures changed are re-rendered (each shot keeps a `.sig` file in the work folder), so adding a photo takes a minute or two, not a full render. Photos are mounted on chart paper automatically, at any size or shape.
 
 | Save as | What | Where |
 |---|---|---|
-| `nh41869.jpg` | Tampa's boat plate, Rest Bay, 1924 (opening, section 07) | NHHC NH 41869 |
-| `nh1226.jpg` | Tampa in harbour before the war (section 02, evidence cards) | NHHC NH 1226 |
-| `uscg-2003059334.jpg` | USCGC Tampa (ex-Miami) | USCG Historian's Office |
-| `loc-99614841.jpg` | Sister cutter Manning | Library of Congress 99614841 |
-| `ca-1917-04-06-front-page.jpg` | A front page on the declaration of war, April 1917 | Chronicling America |
-| `nh106706.jpg` | Tampa at Gibraltar, 1917–18 | NHHC NH 106706 |
-| `nh94985.jpg` | Convoy in the Strait of Gibraltar, 1918 | NHHC NH 94985 |
-| `uscg-2001789209.jpg` | Tampa's crew | USCG Historian's Office |
-| `nh42484.jpg` | UB-88, a UB III-class boat | NHHC NH 42484 |
-| `ca-epl-1918-10-03.jpg` | Evening Public Ledger, 3 Oct 1918 | Chronicling America |
-| `ca-ocala-1918-10-03.jpg` | Ocala Evening Star, 3 Oct 1918 | Chronicling America |
-| `houston-post-1918-10-04.jpg` | Houston Post, 4 Oct 1918 | Portal to Texas History |
-| `nh42415.jpg` | USS Ticonderoga | NHHC NH 42415 |
-| `nh43790.jpg` | Surrendered U-boat at Plymouth, 1918 | NHHC NH 43790 |
-| `uscg-2001759309.jpg` | The Lamphey grave | USCG Historian's Office |
-| `nh90278.jpg` | Tampa/Seneca memorial plaque | NHHC NH 90278 |
-| `wmec-902.jpg` | Today's cutter Tampa | DVIDS or uscg.mil (by hand) |
-| `nara-records.jpg` | NARA catalogue cards or 1918 deck-log pages | catalog.archives.gov |
+| `uscg-2003059334.jpg` | USCGC Tampa (ex-Miami) | https://www.history.uscg.mil/Historic-Ships/igphoto/2003059334/ |
+| `ca-1917-04-06-front-page.jpg` | A front page on the declaration of war, April 1917 | https://chroniclingamerica.loc.gov/lccn/sn83045211/1917-04-06/ed-1/seq-1/ |
+| `nh94985.jpg` | Convoy in the Strait of Gibraltar, 1918 | https://www.history.navy.mil/our-collections/photography/numerical-list-of-images/nhhc-series/nh-series/NH-94000/NH-94985.html |
+| `uscg-2001789209.jpg` | Tampa's crew | https://www.history.uscg.mil/Browse-by-Topic/Conflicts/World-War-I/igphoto/2001789209/ |
+| `nh42484.jpg` | UB-88, a UB III-class boat | https://www.history.navy.mil/content/history/nhhc/our-collections/photography/numerical-list-of-images/nhhc-series/nh-series/NH-42000/NH-42484.html |
+| `ca-epl-1918-10-03.jpg` | Evening Public Ledger, 3 Oct 1918 | https://chroniclingamerica.loc.gov/lccn/sn83045211/1918-10-03/ed-1/seq-1/ |
+| `ca-ocala-1918-10-03.jpg` | Ocala Evening Star, 3 Oct 1918 | https://chroniclingamerica.loc.gov/lccn/sn84027621/1918-10-03/ed-1/seq-1/ |
+| `houston-post-1918-10-04.jpg` | Houston Post, 4 Oct 1918 | https://texashistory.unt.edu/ark:/67531/metapth443265/m1/1/ |
+| `uscg-2001759309.jpg` | The Lamphey grave | https://www.history.uscg.mil/US-Coast-Guard-Photo-Gallery/igphoto/2001759309/ |
+| `nh90278.jpg` | Tampa/Seneca memorial plaque. **On hold:** a "courtesy of" item; open the NHHC page and check its Copyright Owner field. If it says Navy/NHHC or public domain, a copy is ready to use. | https://www.history.navy.mil/our-collections/photography/numerical-list-of-images/nhhc-series/nh-series/NH-90000/NH-90278.html |
+| `wmec-902.jpg` | Today's cutter Tampa | https://www.dvidshub.net/ (search "USCGC Tampa WMEC-902") |
 
 ## Before publishing
 
@@ -60,10 +53,20 @@ Download each one by hand, following `images/README.md` and checking its rights 
 
 ## Archive photos already in
 
+The Navy photos come from HyperWar's mirror of NHHC's Online Library (www.ibiblio.org), which allows automated access. They are the same Navy photographs, at about 740 pixels wide, with the mirror's caption strip cropped off. Higher-resolution scans from NHHC can replace them later under the same file names.
+
 | File | What | Source and rights |
 |---|---|---|
-| `arlington-cg-memorial.jpg` | Coast Guard Memorial, Section 4, Arlington (shot 48) | Arlington National Cemetery website; embedded caption "US. Army photo by Rachel Larue/released": US federal work |
+| `arlington-cg-memorial.jpg` | Coast Guard Memorial, Section 4, Arlington | Arlington National Cemetery website; embedded caption "US. Army photo by Rachel Larue/released": US federal work |
+| `nh41869.jpg` | Tampa's boat plate, 1924 | NH 41869, "U.S. Naval Historical Center Photograph". The 1924 placard in the photo says "England"; Porthcawl is in Wales. |
+| `nh1226.jpg` | Tampa in harbour before the war | NH 1226, "U.S. Naval Historical Center Photograph" |
+| `nh106706.jpg` | Tampa at Gibraltar, 1917–18 (a postcard) | NH 106706, "Donation of Charles R. Haberlein Jr., 2009. U.S. Naval History and Heritage Command Photograph". A donation, not a "courtesy of" item; confirming the Copyright Owner field on the NHHC page is still worth doing. |
+| `nh42415.jpg` | S.S. (later USS) Ticonderoga, Boston, 1917 | NH 42415, "U.S. Naval Historical Center Photograph" |
+| `nh46627.jpg` | Sister cutter Manning, about 1898–99 | NH 46627, "U.S. Naval Historical Center Photograph". Replaces the Library of Congress Manning photo. |
+| `nh41767.jpg` | U-152 on her way to be surrendered at Harwich, 28 Nov 1918 | NH 41767, "U.S. Naval Historical Center Photograph". Replaces NH 43790, which isn't on the mirror. U-152 is the boat that sank USS Ticonderoga. |
 
-## Why the rest can't be fetched automatically
+The National Archives records shot now uses a channel-made card instead (`cards/c08_thiesen.png`: U.S. Coast Guard Historian's Office · William Thiesen · Atlantic Area Historian).
+
+## Why the rest can't be fetched automatically (by Claude)
 
 Checked 13 Dec 2026, without getting around any site's protection: the Navy's history site (NHHC) doesn't answer automated requests; the Coast Guard historian's site returns 403; the Library of Congress and Chronicling America show a "Just a moment" bot check; the Portal to Texas History shows a "Validating your request" bot check (ALTCHA); DVIDS is on the do-not-automate list; the National Archives catalog needs an API key, which NARA gives out on request by email. All of these work normally in a browser.
