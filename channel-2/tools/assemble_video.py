@@ -202,6 +202,35 @@ def end_screen():
     return img
 
 
+# Stand-ins for archive photos that aren't in images/archive/ yet. A listed photo is swapped for its
+# stand-in frames (an empty list drops it from its shot). Once the photo is added, it is used instead.
+STAND_INS = {
+    "uscg-2003059334.jpg": [],
+    "ca-1917-04-06-front-page.jpg": [],
+    "nh94985.jpg": [S("cards/c03_convoy-illustration.png")],
+    "uscg-2001789209.jpg": [A("nh106706.jpg", "Tampa at Gibraltar, 1917-18 (NH 106706)")],
+    "nh42484.jpg": [],
+    "ca-epl-1918-10-03.jpg": [S("cards/c05_headline-epl.png")],
+    "ca-ocala-1918-10-03.jpg": [S("cards/c05_headline-ocala.png")],
+    "houston-post-1918-10-04.jpg": [],
+    "uscg-2001759309.jpg": [],
+    "nh90278.jpg": [],
+    "wmec-902.jpg": [S("check-before-use/x07_wmec-902_card.png")],
+}
+
+
+def apply_stand_ins(frames):
+    out, used = [], []
+    for fr in frames:
+        kind, src, ov = fr
+        if kind == "archive" and not os.path.exists(os.path.join(ARCH, src[0])) and src[0] in STAND_INS:
+            out += STAND_INS[src[0]]
+            used.append(src[0])
+        else:
+            out.append(fr)
+    return out, used
+
+
 def compose(kind, src, ov):
     """Return a 3840x2160 RGB still for a frame spec, and whether it used a real picture."""
     real = True
@@ -473,12 +502,13 @@ def _file_sig(path):
 
 
 def _code_sig():
-    """This script, minus the SHOTS table (each shot's own entries are part of its signature)."""
+    """This script, minus the SHOTS and STAND_INS tables (each shot's frames are part of its signature)."""
     src = open(os.path.abspath(__file__), encoding="utf-8").read()
-    a = src.find("\nSHOTS = [")
-    b = src.find("\n]\n", a)
-    if a != -1 and b != -1:
-        src = src[:a] + src[b:]
+    for start, end in (("\nSHOTS = [", "\n]\n"), ("\nSTAND_INS = {", "\n}\n")):
+        a = src.find(start)
+        b = src.find(end, a)
+        if a != -1 and b != -1:
+            src = src[:a] + src[b:]
     return hashlib.sha1(src.encode()).hexdigest()
 
 
@@ -627,6 +657,10 @@ def main(voice, timing, work, out_mp4, draft=False):
                                       "csv=p=0", voice], capture_output=True, text=True).stdout)
     last_speech = remap(segs[-1]["end"])
     shots.sort(key=lambda s: s["start"])
+    for s in shots:
+        frames, used = apply_stand_ins(s["frames"])
+        if frames:
+            s["frames"], s["stand_in_for"] = frames, used
     end_start = shots[-1]["start"]
     total = max(last_speech + 3.0, end_start + END_SCREEN_MIN)
     total = math.ceil(total * FPS) / FPS
@@ -664,6 +698,8 @@ def main(voice, timing, work, out_mp4, draft=False):
                     pics[-1] += f" + {ov}"
             a, b = bounds[i] / FPS, bounds[i + 1] / FPS
             ts = f"{bounds[i] // (60 * FPS)}:{int((bounds[i] % (60 * FPS)) / FPS * 10) / 10:04.1f}"
+            if s.get("stand_in_for"):
+                pics.append("(stand-in until " + ", ".join("archive/" + x for x in s["stand_in_for"]) + " is added)")
             f.write(f"| {i + 1} | {ts} | {b - a:.1f}s | {'<br>'.join(pics)} | "
                     f"{s['note'][:110].replace('|', '/')} |\n")
 

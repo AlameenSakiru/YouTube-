@@ -1,6 +1,6 @@
 # Video 01 · the assembled film
 
-**What it is:** the full film, 20:16, 1920×1080, 30 fps, sound at −14 LUFS. It's built from the voiceover, the script, the graphics in `images/made/` and the archive photos in `images/archive/`. 62 of its 71 shots are finished. The other 9 show labelled placeholders for the 11 archive photos still to add (see below).
+**What it is:** the full film, 20:16, 1920×1080, 30 fps, sound at −14 LUFS. It's built from the voiceover, the script, the graphics in `images/made/` and the archive photos in `images/archive/`. Every shot is finished: where an archive photo is still missing, a stand-in is used (see below), so the film has no placeholders.
 
 ## Files
 
@@ -26,7 +26,21 @@ You only need to re-transcribe if the voiceover changes. Rendering takes about 1
 
 ## Archive photos still to add (11)
 
-Download each one in a browser, checking its rights field. The easiest way is to send it in the chat with its number; it gets renamed, logged and put in `images/archive/`. Only shots whose pictures changed are re-rendered (each shot keeps a `.sig` file in the work folder), so adding a photo takes a minute or two, not a full render. Photos are mounted on chart paper automatically, at any size or shape.
+These are optional now: each has a stand-in, set in the `STAND_INS` table in `tools/assemble_video.py`. When a photo is added to `images/archive/` under its name, the next build uses the photo instead, re-rendering only that shot. The easiest way is to send the photo in the chat with its number.
+
+| Missing photo | Stand-in used until it's added |
+|---|---|
+| `uscg-2003059334.jpg` (Tampa as Miami) | Dropped; shot 7 keeps NH 1226 and Manning |
+| `ca-1917-04-06-front-page.jpg` | Dropped; shot 15 keeps the "Plan One" animation |
+| `nh94985.jpg` (Gibraltar convoy) | `cards/c03_convoy-illustration.png` |
+| `uscg-2001789209.jpg` (Tampa's crew) | `nh106706.jpg`, Tampa at Gibraltar |
+| `nh42484.jpg` (UB-88) | Dropped; shot 26 keeps the map |
+| `ca-epl-1918-10-03.jpg`, `ca-ocala-1918-10-03.jpg`, `houston-post-1918-10-04.jpg` | Headline cards `cards/c05_headline-epl.png` and `c05_headline-ocala.png`, quoting the headlines as printed |
+| `uscg-2001759309.jpg` (Lamphey grave) | Dropped; shot 47 keeps the Lamphey map |
+| `nh90278.jpg` (memorial plaque, on hold for its Copyright Owner field) | Dropped; shot 48 keeps the Arlington photo |
+| `wmec-902.jpg` (today's cutter) | `check-before-use/x07_wmec-902_card.png` (its 1984 date is still ⚠) |
+
+Where to find each photo:
 
 | Save as | What | Where |
 |---|---|---|
@@ -44,7 +58,7 @@ Download each one in a browser, checking its rights field. The easiest way is to
 
 ## Before publishing
 
-- [ ] All archive photos are in, the film is re-rendered, and every photo has a source-log row with its rights field checked.
+- [ ] Every archive photo used has a source-log row with its rights field checked (photos added later replace their stand-ins automatically).
 - [ ] Every ⚠ line in the script is confirmed or cut. The film currently uses the `check-before-use/` graphics, which depend on those lines.
 - [ ] Watch the whole film once at full screen, with the captions on.
 - [ ] Upload `last-sounding-v01.srt` as English captions. It's built from the script, so names are spelled correctly.

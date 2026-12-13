@@ -204,6 +204,17 @@ def calendar_card():
     return img
 
 
+def headline_card(paper_name, place, headline, date):
+    """Stand-in for a newspaper front page: the headline as printed, quoted exactly."""
+    return stack([("kicker", f"{paper_name} · {place}"), ("head_s", f"“{headline}”"), ("rule",),
+                  ("sub", date)])
+
+
+def wmec_card():
+    return stack([("kicker", "TODAY"), ("head", "USCGC Tampa (WMEC-902)"), ("rule",),
+                  ("sub", "COMMISSIONED 1984 · NOT THE 1918 SHIP")])
+
+
 def thiesen_card():
     return stack([("kicker", "U.S. COAST GUARD HISTORIAN’S OFFICE"), ("head", "William Thiesen"),
                   ("rule",), ("sub", "ATLANTIC AREA HISTORIAN")])
@@ -495,9 +506,15 @@ def build(out):
     put(stack([("kicker", "JANUARY 1922"), ("head", "Chepstow"), ("sub", "HER GUN BECOMES PART OF THE WAR MEMORIAL")]),
         "cards/c06_chepstow.png")
 
+    put(headline_card("EVENING PUBLIC LEDGER", "PHILADELPHIA", "U-Boat Sinks U.S.S. Tampa; 118 Lives Lost",
+                      "3 OCTOBER 1918 · FRONT PAGE"), "cards/c05_headline-epl.png")
+    put(headline_card("OCALA EVENING STAR", "FLORIDA", "Ship Went Down With All on Board", "3 OCTOBER 1918"),
+        "cards/c05_headline-ocala.png")
+
     # 07
     put(tab("TODAY’S CUTTER TAMPA (WMEC-902)", "COMMISSIONED 1984 · NOT THE 1918 SHIP"),
         "check-before-use/x07_wmec-902_confirm-dates.png", rgb=False)
+    put(wmec_card(), "check-before-use/x07_wmec-902_card.png")
     rec = [("Why was she alone?", "SENT OFF TO COAL"), ("What happened?", "ONE TORPEDO, UNDER THREE MINUTES"),
            ("How was she found?", None)]
     for n in (0, 1, 2, 3):

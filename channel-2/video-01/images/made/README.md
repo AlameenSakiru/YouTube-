@@ -35,6 +35,7 @@ Everything here was drawn from scratch for Last Sounding. There is no GLF materi
 | `x05_quote-admiralty.png` | The Admiralty wording in the Coast Guard WWI narrative |
 | `x05_record-straight_1–3.png` | The Cyclops line (H-Gram 013) and the Admiralty "two lost" wording |
 | `x07_wmec-902_confirm-dates.png` | WMEC-902's commissioning year |
+| `x07_wmec-902_card.png` | WMEC-902's commissioning year (full-card stand-in used while there is no WMEC-902 photo) |
 | `x09_news-timeline.png` | The 26–28 April timeline and the Coast Guard's "assessing" wording |
 
 ## The voiceover (fixed)
