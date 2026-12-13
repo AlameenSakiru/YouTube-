@@ -33,7 +33,7 @@ These are optional now: each has a stand-in, set in the `STAND_INS` table in `to
 | `uscg-2003059334.jpg` (Tampa as Miami) | Dropped; shot 7 keeps NH 1226 and Manning |
 | `ca-1917-04-06-front-page.jpg` | Dropped; shot 15 keeps the "Plan One" animation |
 | `nh94985.jpg` (Gibraltar convoy) | `cards/c03_convoy-illustration.png` |
-| `uscg-2001789209.jpg` (Tampa's crew) | `nh106706.jpg`, Tampa at Gibraltar |
+| `uscg-2001789209.jpg` (Tampa's crew) | `uscg-tampa-underway.jpg`, a Coast Guard photo of Tampa underway |
 | `nh42484.jpg` (UB-88) | Dropped; shot 26 keeps the map |
 | `ca-epl-1918-10-03.jpg`, `ca-ocala-1918-10-03.jpg`, `houston-post-1918-10-04.jpg` | Headline cards `cards/c05_headline-epl.png` and `c05_headline-ocala.png`, quoting the headlines as printed |
 | `uscg-2001759309.jpg` (Lamphey grave) | Dropped; shot 47 keeps the Lamphey map |
@@ -77,10 +77,13 @@ The Navy photos come from HyperWar's mirror of NHHC's Online Library (www.ibibli
 | `nh106706.jpg` | Tampa at Gibraltar, 1917–18 (a postcard) | NH 106706, "Donation of Charles R. Haberlein Jr., 2009. U.S. Naval History and Heritage Command Photograph". A donation, not a "courtesy of" item; confirming the Copyright Owner field on the NHHC page is still worth doing. |
 | `nh42415.jpg` | S.S. (later USS) Ticonderoga, Boston, 1917 | NH 42415, "U.S. Naval Historical Center Photograph" |
 | `nh46627.jpg` | Sister cutter Manning, about 1898–99 | NH 46627, "U.S. Naval Historical Center Photograph". Replaces the Library of Congress Manning photo. |
+| `uscg-tampa-underway.jpg` | Tampa underway, probably in wartime paint (shot 21) | Captioned "USCGC Tampa (Courtesy USCG)" in Maritime Executive's report on the find: a Coast Guard photo, so a US federal work. 643×361, as published. |
 | `nh41767.jpg` | U-152 on her way to be surrendered at Harwich, 28 Nov 1918 | NH 41767, "U.S. Naval Historical Center Photograph". Replaces NH 43790, which isn't on the mirror. U-152 is the boat that sank USS Ticonderoga. |
 
 The National Archives records shot now uses a channel-made card instead (`cards/c08_thiesen.png`: U.S. Coast Guard Historian's Office · William Thiesen · Atlantic Area Historian).
 
 ## Why the rest can't be fetched automatically (by Claude)
+
+Also searched, 13 Dec 2026: uboat.net (no boat photos for UB-88 or UB-91); HyperWar (no convoy, UB-88, Coast Guard or newspaper pictures; its one WWI convoy photo, NH 93859, is a "courtesy of" item); Maritime Executive (one new Coast Guard photo, now in; the other is NH 106706 again); Military.com (press photos only, not allowed); NavSource (unreachable from this environment).
 
 Checked 13 Dec 2026, without getting around any site's protection: the Navy's history site (NHHC) doesn't answer automated requests; the Coast Guard historian's site returns 403; the Library of Congress and Chronicling America show a "Just a moment" bot check; the Portal to Texas History shows a "Validating your request" bot check (ALTCHA); DVIDS is on the do-not-automate list; the National Archives catalog needs an API key, which NARA gives out on request by email. All of these work normally in a browser.

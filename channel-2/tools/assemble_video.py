@@ -208,7 +208,7 @@ STAND_INS = {
     "uscg-2003059334.jpg": [],
     "ca-1917-04-06-front-page.jpg": [],
     "nh94985.jpg": [S("cards/c03_convoy-illustration.png")],
-    "uscg-2001789209.jpg": [A("nh106706.jpg", "Tampa at Gibraltar, 1917-18 (NH 106706)")],
+    "uscg-2001789209.jpg": [A("uscg-tampa-underway.jpg", "USCGC Tampa underway (Coast Guard photo)")],
     "nh42484.jpg": [],
     "ca-epl-1918-10-03.jpg": [S("cards/c05_headline-epl.png")],
     "ca-ocala-1918-10-03.jpg": [S("cards/c05_headline-ocala.png")],

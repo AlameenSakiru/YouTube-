@@ -72,7 +72,7 @@ On the fourteenth of April, 1924, a piece of wood washed up at Rest Bay, on the 
 
 It had come from one of the boats of an American warship. Five and a half years earlier, that warship had been sunk by a German U-boat, with all 131 people on board.
 
-> VISUAL: Hold on the plate. Quote card in serif: "the only known recovered distinguishing part" · US vice-consul, 1924 ⚠ (confirm the wording in DANFS).
+> VISUAL: Hold on the plate. Quote card in serif: "the only recovered part of USCGC Tampa" · U.S. Navy photo caption, NH 41869 (confirmed on the caption, via the HyperWar mirror). The vice-consul's wording, "the only known recovered distinguishing part", stays off screen until it is confirmed in DANFS.
 
 The American vice-consul in Wales called it the only known recovered distinguishing part of the ship.
 
@@ -248,7 +248,7 @@ On the third of October, 1918, the telegrams went out to their homes, barely ahe
 
 The first count was wrong. The final figure was 131. Some Coast Guard records still count 130, because the number of British passengers is recorded differently. ⚠
 
-> VISUAL: Quote card: "DEEP REGRET AT THE LOSS OF THE U.S.S. TAMPA" · BRITISH ADMIRALTY TO VICE ADMIRAL SIMS, 1918 ⚠ (confirm the wording in the Coast Guard WWI narrative).
+> VISUAL: Quote card: "DEEP REGRET" · BRITISH ADMIRALTY TO VICE ADMIRAL SIMS, 1918. Only the two words are quoted; confirm the full sentence in the Coast Guard WWI narrative before quoting more.
 
 In Britain, the Admiralty wrote to the commander of American naval forces in Europe, Vice Admiral William Sims, expressing its deep regret at the loss of the ship. ⚠
 
@@ -464,21 +464,28 @@ This has been Last Sounding.
 
 USCGC Tampa, a US Coast Guard cutter, was torpedoed by the German U-boat UB-91 off Cornwall on 26 September 1918 and sank with all 131 aboard. In April 2026 a British volunteer dive team, the Gasperados, found her wreck about 50 miles off Newquay.
 
-She spent a year escorting convoys out of Gibraltar, 18 convoys and about 350 ships, and was alone on the night she was lost. This film tells how she came to be there, what the U-boat's war diary records, what happened to the submarine that sank her, and how the divers found her after ten trips to sea.
+She spent a year escorting convoys out of Gibraltar: 18 convoys and, by the British Admiralty's 1918 count, about 350 ships, and was alone on the night she was lost. This film tells how she came to be there, what the U-boat's war diary records, what happened to the submarine that sank her, and how the divers found her after ten trips to sea.
 
 Chapters
 0:00 14 April 1924 · A plate on the beach
 (set the rest of the times after the edit, using the chapter cards above)
 
 Sources: [list every source used, with links, from the fact-check table below]
-Pictures: [list every archive item with its ID and credit line, from the source log]
+Pictures (all US government works):
+- U.S. Navy photos NH 1226, NH 41869, NH 42415, NH 46627, NH 41767 and NH 106706, Naval History and Heritage Command
+- USCGC Tampa underway: U.S. Coast Guard photo
+- U.S. Coast Guard Memorial, Arlington: U.S. Army photo by Rachel Larue, Arlington National Cemetery
+(update this list from the source log whenever a photo is added)
+
+Maps: made by Last Sounding with Natural Earth data.
+The UK Protection of Military Remains Act designation order is quoted from legislation.gov.uk. Contains public sector information licensed under the Open Government Licence v3.0.
 Underwater images: [credit exactly as the Gasperados ask, only if licensed]
 
 Narration in this film uses an AI-generated voice. Illustrations and maps are labelled on screen. Corrections are pinned in the comments.
 
 ## Pinned comment (draft)
 
-Corrections and notes: every fact in this film comes from at least two independent sources, listed in the description. Records disagree on a few points: 131 or 130 aboard, and the exact time of the torpedo. If you have a source we missed, post it here.
+Corrections and notes: every fact in this film comes from at least two independent sources, listed in the description. Records disagree on a few points: 131 or 130 aboard, the exact time of the torpedo, and how many ships she escorted (about 350 by the Admiralty's 1918 count; a Coast Guard history gives 402 merchant steamers). If you have a source we missed, post it here.
 
 ## Fact check
 
@@ -552,7 +559,7 @@ Full links are in the research report.
 | Search found wreckage; very few recovered | WP; Divernet; Smithsonian | 2 or more sources |
 | Telegrams 3 Oct 1918, just before the papers | LBL; RtT | 2 sources |
 | "U-Boat Sinks U.S.S. Tampa; 118 Lives Lost" | EPL (Chronicling America); Houston Post 4 Oct (118) | Primary sources |
-| Admiralty to Sims, "deep regret"; 18 convoys, about 350 ships, 2 lost | WWIN; ME ✓ live (18 convoys Gibraltar–Milford Haven); Roads/TWS (same author) | 18 convoys confirmed. ⚠ Confirm the Admiralty wording in WWIN |
+| Admiralty to Sims, "deep regret"; 18 convoys, about 350 ships, 2 lost | WWIN; ME ✓ live (18 convoys Gibraltar–Milford Haven); Roads/TWS (same author) | 18 convoys confirmed. ⚠ Confirm the Admiralty wording in WWIN. Ship count conflicts: ME (USCG authors) gives "402 merchant steamers"; the film labels 350 as the Admiralty's count on screen |
 | 46 days to the Armistice | Date arithmetic | ✓ |
 | Coast Guard's greatest loss of WWI | CGH; Shipwrecks and Sea Dogs | 2 sources |
 | Ticonderoga sunk by U-152, 30 Sept 1918, 213 lost | NHHC American Ship Casualties; WP; Navy Memorial | 2 or more sources |

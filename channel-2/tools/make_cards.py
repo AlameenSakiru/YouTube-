@@ -352,7 +352,7 @@ def ship_profile():
     L = 2700                       # 190 ft
     x0 = (W - L) / 2
     s = L / 190
-    wl = 1180                      # waterline
+    wl = 1400                      # waterline
     hull = [(x0 + 4 * s, wl - 22 * s), (x0 + 186 * s, wl - 24 * s), (x0 + 190 * s, wl - 25 * s),
             (x0 + 183 * s, wl + 10 * s), (x0 + 20 * s, wl + 11 * s), (x0 + 6 * s, wl + 2 * s),
             (x0, wl - 18 * s)]
@@ -362,7 +362,7 @@ def ship_profile():
     d.rectangle([x0 + 70 * s, wl - 34 * s, x0 + 128 * s, wl - 22 * s], outline=INK, width=6, fill=PANEL)
     d.rectangle([x0 + 92 * s, wl - 52 * s, x0 + 101 * s, wl - 34 * s], outline=INK, width=6, fill=PANEL)
     for mx in (52, 150):
-        d.line([(x0 + mx * s, wl - 24 * s), (x0 + mx * s, wl - 86 * s)], fill=INK, width=6)
+        d.line([(x0 + mx * s, wl - 24 * s), (x0 + mx * s, wl - 52 * s)], fill=INK, width=6)  # masts stop below the title
     # dimension line
     y = wl + 260
     d.line([(x0, y), (x0 + L, y)], fill=INK, width=4)
@@ -553,10 +553,9 @@ def build(out):
                ("sub", "26 SEPTEMBER 1918")]), "cards/c10_memorial.png")
 
     # needs-check quote cards
-    put(quote_card("the only known recovered distinguishing part", "U.S. VICE-CONSUL · 1924",
-                   "CONFIRM THE WORDING IN DANFS BEFORE USE"), "check-before-use/x01_quote-vice-consul.png")
-    put(quote_card("deep regret at the loss of the U.S.S. Tampa", "BRITISH ADMIRALTY TO VICE ADMIRAL SIMS · 1918",
-                   "CONFIRM THE WORDING IN THE COAST GUARD WWI NARRATIVE BEFORE USE"),
+    put(quote_card("the only recovered part of USCGC Tampa", "U.S. NAVY PHOTO CAPTION · NH 41869"),
+        "check-before-use/x01_quote-vice-consul.png")
+    put(quote_card("deep regret", "BRITISH ADMIRALTY TO VICE ADMIRAL SIMS · 1918"),
         "check-before-use/x05_quote-admiralty.png")
     put(stack([("kicker", "THE RECORDS DISAGREE"), ("sub", "U-BOAT LOG: ABOUT 20:15"),
                ("sub", "CONVOY: AN EXPLOSION FELT ABOUT 20:45")]), "check-before-use/x04_records-disagree.png")

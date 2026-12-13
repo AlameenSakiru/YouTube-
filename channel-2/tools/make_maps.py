@@ -368,7 +368,7 @@ def label(img, chart, lon, lat, text, kind="port", dx=26, dy=12, align="l", colo
     return img
 
 
-def card(img, kicker, head, sub=None, where="bl"):
+def card(img, kicker, head, sub=None, where="bl", y=None):
     """A paper panel with a short kicker (oxblood), a headline and an optional note."""
     d = ImageDraw.Draw(img, "RGBA")
     fk, fh, fs = font(COND, 46), font(SERIF, 96), font(COND_M, 42)
@@ -377,7 +377,8 @@ def card(img, kicker, head, sub=None, where="bl"):
     bw = max(lines_w) + pad * 2
     bh = pad * 2 + (66 if kicker else 0) + 100 + (66 if sub else 0)
     x = 150 if where[1] == "l" else W - 150 - bw
-    y = H - 170 - bh if where[0] == "b" else 160
+    if y is None:
+        y = H - 170 - bh if where[0] == "b" else 160
     d.rectangle([x, y, x + bw, y + bh], fill=PANEL + (242,), outline=INK + (255,), width=4)
     d.rectangle([x, y, x + 14, y + bh], fill=OX)
     cy = y + pad
@@ -615,11 +616,12 @@ def build(ne, out):
     card(img, "CONVOY HG 107", "Homeward from Gibraltar", "SEPTEMBER 1918 · ROUTE ILLUSTRATIVE", where="br")
     put(img, "maps/m12_convoy-hg107.png")
     # numbers build (section 05)
-    for i, (k, hd) in enumerate([("TAMPA'S CONVOY RECORD", "18 convoys"),
-                                 ("TAMPA'S CONVOY RECORD", "18 convoys · about 350 ships"),
-                                 ("TAMPA'S CONVOY RECORD", "18 convoys · about 350 ships · 2 lost")]):
+    ships_note = "SHIPS: THE ADMIRALTY'S 1918 COUNT · A COAST GUARD HISTORY GIVES 402"
+    for i, (k, hd, sub) in enumerate([("TAMPA'S CONVOY RECORD", "18 convoys", None),
+                                      ("TAMPA'S CONVOY RECORD", "18 convoys · about 350 ships", ships_note),
+                                      ("TAMPA'S CONVOY RECORD", "18 convoys · about 350 ships · 2 lost", ships_note)]):
         img = veil(gib(1.0), 0.25)
-        card(img, k, hd, where="br")
+        card(img, k, hd, sub, where="br", y=1180)  # over the Mediterranean: clear of the port labels
         put(img, f"maps/m13_convoy-record_{chr(97 + i)}.png")
 
     # ---- 5. The peel-off, dusk, the track stops (section 04) — Celtic Sea

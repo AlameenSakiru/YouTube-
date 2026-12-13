@@ -4,7 +4,7 @@
 |---|---|---|---|---|
 | 1 | 0:00.0 | 3.0s | cards/c00_section-01_14-april-1924.png | 01 · LOG ENTRY · 14 APRIL 1924 |
 | 2 | 0:03.0 | 20.8s | archive/nh41869.jpg + overlays/o01_rest-bay-1924.png | Black. A slow push-in on NHHC photo NH 41869, the brass boat plate. Card: REST BAY, PORTHCAWL, WALES · 14 APRI |
-| 3 | 0:23.7 | 11.5s | archive/nh41869.jpg<br>check-before-use/x01_quote-vice-consul.png | Hold on the plate. Quote card in serif: "the only known recovered distinguishing part" · US vice-consul, 1924  |
+| 3 | 0:23.7 | 11.5s | archive/nh41869.jpg<br>check-before-use/x01_quote-vice-consul.png | Hold on the plate. Quote card in serif: "the only recovered part of USCGC Tampa" · U.S. Navy photo caption, NH |
 | 4 | 0:35.2 | 16.0s | maps/m01_north-cornwall_chart.png | A channel-made chart: the coast of north Cornwall, contour lines, a slow push out to sea. No wreck mark yet. |
 | 5 | 0:51.2 | 15.9s | motion/v01_sting_3s.mp4<br>cards/c01_placard.png | 3-second brand sting (chart line draws to an X). Then the museum placard: USCGC TAMPA (EX-MIAMI) · BUILT 1912  |
 | 6 | 1:07.1 | 2.9s | cards/c00_section-02_10-february-1912.png | 02 · LOG ENTRY · 10 FEBRUARY 1912 |
@@ -22,7 +22,7 @@
 | 18 | 4:24.9 | 37.0s | cards/c03_convoy-illustration.png<br>(stand-in until archive/nh94985.jpg is added) | NHHC NH 94985, a convoy in the Strait of Gibraltar, 1918 (check the rights field). Then NARA Signal Corps or N |
 | 19 | 5:01.9 | 13.2s | maps/m11_gibraltar-to-britain_route.png | Chart: the run from Gibraltar to Britain drawn as a long oxblood line, with day markers along it. Card: GIBRAL |
 | 20 | 5:15.1 | 14.3s | motion/v03_convoy-escort_8s.mp4 | Channel-made animation on the chart: a block of merchant-ship symbols moving north, a small escort symbol zigz |
-| 21 | 5:29.3 | 16.3s | archive/nh106706.jpg<br>(stand-in until archive/uscg-2001789209.jpg is added) | Coast Guard Historian's Office crew photo (igphoto 2001789209, marked public domain). Slow pan across the face |
+| 21 | 5:29.3 | 16.3s | archive/uscg-tampa-underway.jpg<br>(stand-in until archive/uscg-2001789209.jpg is added) | Coast Guard Historian's Office crew photo (igphoto 2001789209, marked public domain). Slow pan across the face |
 | 22 | 5:45.6 | 25.4s | cards/c03_niblack.png | Card (paraphrase, no quote marks): REAR ADMIRAL ALBERT P. NIBLACK · SEPTEMBER 1918 · A SPECIAL COMMENDATION FO |
 | 23 | 6:11.1 | 2.9s | cards/c00_section-04_26-september-1918.png | 04 · LOG ENTRY · 26 SEPTEMBER 1918 |
 | 24 | 6:14.0 | 20.5s | maps/m12_convoy-hg107.png | Chart: convoy HG 107's route north from Gibraltar. Card: CONVOY HG 107 · HOMEWARD FROM GIBRALTAR. |
@@ -35,7 +35,7 @@
 | 31 | 8:28.0 | 2.9s | cards/c00_section-05_3-october-1918.png | 05 · LOG ENTRY · 3 OCTOBER 1918 |
 | 32 | 8:31.0 | 12.7s | maps/m03_milford-haven_empty-harbour.png | Chart: Milford Haven, an empty harbour mark. Card: 27 SEPTEMBER 1918 · TAMPA DOES NOT ARRIVE. |
 | 33 | 8:43.7 | 31.4s | cards/c05_headline-epl.png<br>cards/c05_headline-ocala.png<br>(stand-in until archive/ca-epl-1918-10-03.jpg, archive/ca-ocala-1918-10-03.jpg, archive/houston-post-1918-10-04.jpg is added) | Slow push-ins on the front pages: Philadelphia Evening Public Ledger, 3 October 1918, headline "U-BOAT SINKS U |
-| 34 | 9:15.0 | 12.7s | check-before-use/x05_quote-admiralty.png | Quote card: "DEEP REGRET AT THE LOSS OF THE U.S.S. TAMPA" · BRITISH ADMIRALTY TO VICE ADMIRAL SIMS, 1918 ⚠ (co |
+| 34 | 9:15.0 | 12.7s | check-before-use/x05_quote-admiralty.png | Quote card: "DEEP REGRET" · BRITISH ADMIRALTY TO VICE ADMIRAL SIMS, 1918. Only the two words are quoted; confi |
 | 35 | 9:27.7 | 8.3s | maps/m13_convoy-record_a.png<br>maps/m13_convoy-record_b.png<br>maps/m13_convoy-record_c.png | Three numbers build on the chart, one per beat: 18 CONVOYS · ABOUT 350 SHIPS · 2 LOST. |
 | 36 | 9:36.0 | 11.7s | cards/c05_46-days.png | A calendar card counts from 26 SEPTEMBER to 11 NOVEMBER 1918: 46 DAYS. |
 | 37 | 9:47.7 | 10.7s | check-before-use/x05_record-straight_1.png | Card: SETTING THE RECORD STRAIGHT. Three claims appear, each struck through in oxblood, with the correction un |
