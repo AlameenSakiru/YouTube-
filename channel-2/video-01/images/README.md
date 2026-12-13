@@ -88,10 +88,13 @@ Until you have a yes, sections 08 and 09 use our own depth graphic and evidence 
 
 ## Pictures we make here (no download needed)
 
-I can build these in this environment:
+These are built. They're in `made/`; see `made/README.md` for the list and `made/CUE-SHEET.md` for when each one comes up in the voiceover.
 
-- **Maps:** Gibraltar to Britain, convoy HG 107's route, Milford Haven, the north Cornish coast, the Welsh ports, Chepstow, Harwich. The coastlines come from Natural Earth (public domain), drawn in the chart-paper style. The wreck mark goes only roughly off Newquay, with no coordinates.
-- **Cards and graphics:** the museum placard, the ship's-log chapter cards, the Miami/Tampa side profile (labelled ILLUSTRATION), the depth scale (300+ feet), the evidence cards, the timeline cards, and "Setting the record straight".
+- **Maps:** 32 charts. The coastlines and depth contours come from Natural Earth (public domain), drawn in the chart-paper style. The wreck mark is roughly 50 miles off Newquay, with no coordinates, and is labelled as illustrative.
+- **Cards and graphics:** the museum placard, ten section title cards, the depth scale (300+ ft), the evidence labels, timeline and name cards, the recap, lower thirds and photo labels.
+- **Motion:** the 3-second sting, PLAN ONE typed out, the convoy animation and the closing route-to-X sequence.
+
+Anything that depends on a line still marked ⚠ in the script is in `made/check-before-use/`.
 
 ## Before upload
 
