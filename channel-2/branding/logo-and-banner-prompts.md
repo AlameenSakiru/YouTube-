@@ -29,6 +29,14 @@ AI image tools often get text wrong, so generate the artwork without words. Then
 
 **Negative prompt:** text, words, letters, labels, place names, ships, people, photorealistic sea, underwater scene, dark background, navy blue, amber, orange, bright green, radar, sonar screen, glow, neon, 3D, heavy vignette, clutter in the centre.
 
+### Version 2 prompt (fixes the crop problem)
+
+The first generated banner (13 Dec 2026) looked right but put the compass rose at the top and the wreck mark low. On desktop and mobile YouTube only shows the middle band of the image, so both were cut off. Use this version instead:
+
+> A wide, horizontal, antique Admiralty-style nautical chart on warm cream paper #EDE6D6, with subtle grain and faint fold creases, fine near-black ink #141414 linework. COMPOSITION IS CRITICAL: every important element sits inside the middle horizontal third of the image. The top third and bottom third hold only plain paper with a few very faint contour lines. At the far left, vertically centred, an elegant engraved compass rose, small enough to fit inside the middle third. At the far right, vertically centred, a hatched fictional coastline and a small oxblood #9B2D2A wreck symbol (an X inside a circle) just offshore. A dashed oxblood route line runs from the compass side to the wreck symbol along the lower edge of the middle third. The centre of the image is open and calm, with only faint contours, to leave room for a title. A few contour lines tinted verdigris teal #3E7C72, scattered small depth-sounding numbers. Plain tick marks on the border with no degree labels or coordinates. Flat, top-down, quiet, museum-quality cartography, 16:9.
+
+Negative prompt: same as above, plus: coordinates, degree labels, latitude numbers, longitude numbers, elements in the top or bottom third.
+
 ### Text to add yourself, centred inside the safe area
 
 - **LAST SOUNDING** in DM Serif Display, ink `#141414`.
