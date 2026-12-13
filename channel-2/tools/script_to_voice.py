@@ -27,7 +27,7 @@ for line in body.splitlines():
     s = line.strip()
     if not s or s.startswith(">") or s == "---" or s == "[PAUSE]":
         continue
-    s = s.replace(" ⚠", "").replace("⚠", "").strip()
+    s = re.sub(r"\s*[⚠✓](\s*\[[^\]]*\])?", "", s).strip()
     for old, new in meta["replace"]:
         s = s.replace(old, new)
     sections[-1]["paras"].append(s)

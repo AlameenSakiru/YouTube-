@@ -307,7 +307,7 @@ def _num(tok):
 
 
 def norm(s):
-    s = s.lower().replace("’", "'").replace("⚠", "")
+    s = re.sub(r"\s*[⚠✓](\s*\[[^\]]*\])?", "", s).lower().replace("’", "'")
     s = re.sub(r"(\d),(\d)", r"\1\2", s)
     s = re.sub(r"[^a-z0-9' ]+", " ", s)
     out = []
@@ -317,7 +317,7 @@ def norm(s):
 
 
 def sentences(par):
-    par = par.replace("⚠", "").strip()
+    par = re.sub(r"\s*[⚠✓](\s*\[[^\]]*\])?", "", par).strip()
     parts = re.split(r"(?<=[.!?…\"”])\s+(?=[A-Z0-9\"“])", par)
     return [p.strip() for p in parts if p.strip()]
 

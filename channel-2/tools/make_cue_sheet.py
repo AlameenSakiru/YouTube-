@@ -126,7 +126,7 @@ def main(script, timing, made, out):
 
     out_rows = []
     for kind, text, i, files in cues:
-        target = norm(next_narration(i).replace("⚠", ""))[:9]
+        target = norm(re.sub(r"\s*[⚠✓](\s*\[[^\]]*\])?", "", next_narration(i)))[:9]
         best, best_j = 0, None
         for j in range(cursor, min(len(words), cursor + 900)):
             r = difflib.SequenceMatcher(None, target, words[j:j + len(target)]).ratio()

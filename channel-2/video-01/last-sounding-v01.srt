@@ -8,8 +8,8 @@ a piece of wood washed up at Rest Bay,
 on the coast of South Wales.
 
 3
-00:00:10,330 --> 00:00:13,044
-Fixed to it was a small brass plate. ✓
+00:00:10,330 --> 00:00:12,901
+Fixed to it was a small brass plate.
 
 4
 00:00:13,180 --> 00:00:16,200
@@ -172,13 +172,13 @@ That patrol became the
 start of a long tradition.
 
 39
-00:02:12,320 --> 00:02:16,516
+00:02:12,320 --> 00:02:16,602
 The service that Miami belonged to went
 on to keep watch for ice in the North
 
 40
-00:02:16,516 --> 00:02:17,770
-Atlantic for decades. ✓
+00:02:16,602 --> 00:02:17,770
+Atlantic for decades.
 
 41
 00:02:17,820 --> 00:02:20,080
@@ -190,39 +190,39 @@ Then, in August 1914,
 war broke out in Europe.
 
 43
-00:02:24,450 --> 00:02:27,067
+00:02:24,450 --> 00:02:27,168
 According to the Navy's
 history of the ship,
 
 44
-00:02:27,067 --> 00:02:31,706
+00:02:27,168 --> 00:02:31,987
 her orders to hunt and destroy derelict
 wrecks in the Atlantic were suspended,
 
 45
-00:02:31,706 --> 00:02:36,524
-and she was sent south to Key West,
-in Florida. single source, attributed There,
+00:02:31,987 --> 00:02:34,890
+and she was sent south
+to Key West, in Florida.
 
 46
-00:02:36,524 --> 00:02:41,401
-for the next two and a half years, she did
-the ordinary work of a cutter: patrols,
+00:02:34,940 --> 00:02:40,399
+There, for the next two and a half years,
+she did the ordinary work of a cutter:
 
 47
-00:02:41,401 --> 00:02:44,970
-inspections, and helping ships
-in trouble along the coast. ✓
+00:02:40,399 --> 00:02:44,970
+patrols, inspections, and helping
+ships in trouble along the coast.
 
 48
-00:02:45,020 --> 00:02:49,387
+00:02:45,020 --> 00:02:49,446
 In 1915 the Revenue Cutter Service
 merged with the Life-Saving Service,
 
 49
-00:02:49,387 --> 00:02:54,370
+00:02:49,446 --> 00:02:54,370
 and a new name appeared on the cutters'
-records: the United States Coast Guard. ✓
+records: the United States Coast Guard.
 
 50
 00:02:54,420 --> 00:02:57,706
@@ -249,18 +249,18 @@ Center, "an early Gasparilla fixture."
 Her captain by then was Charles Satterlee.
 
 55
-00:03:14,620 --> 00:03:18,172
+00:03:14,620 --> 00:03:18,161
 He was a career officer of the
 service, from Connecticut,
 
 56
-00:03:18,172 --> 00:03:22,846
-who had served on cutters in the Bering
-Sea before he was given Tampa. ✓ He
+00:03:18,161 --> 00:03:22,510
+who had served on cutters in the
+Bering Sea before he was given Tampa.
 
 57
-00:03:22,846 --> 00:03:24,840
-would command her until the end.
+00:03:22,560 --> 00:03:24,840
+He would command her until the end.
 
 58
 00:03:24,890 --> 00:03:28,961
@@ -301,974 +301,971 @@ find this ship called "U.S.S.
 Tampa."
 
 66
-00:03:59,810 --> 00:04:04,820
+00:03:59,810 --> 00:04:02,350
 That autumn she crossed the Atlantic.
-✓ By late October 1917 she had reached
 
 67
-00:04:04,820 --> 00:04:10,160
-her base for the rest of the war: Gibraltar,
-at the mouth of the Mediterranean. ✓
+00:04:02,400 --> 00:04:07,866
+By late October 1917 she had reached her
+base for the rest of the war: Gibraltar,
 
 68
+00:04:07,866 --> 00:04:10,160
+at the mouth of the Mediterranean.
+
+69
 00:04:10,210 --> 00:04:15,337
 She joined five other Coast Guard cutters:
 Algonquin, Manning, Ossipee,
 
-69
+70
 00:04:15,337 --> 00:04:16,781
 Seneca and Yamacraw.
 
-70
+71
 00:04:17,570 --> 00:04:22,999
 Together they formed Squadron Two,
 Division Six, of the Navy's Patrol Force.
 
-71
+72
 00:04:23,290 --> 00:04:25,130
 Their job was convoys.
 
-72
-00:04:25,180 --> 00:04:25,679
+73
+00:04:25,180 --> 00:04:25,741
 By 1917,
 
-73
-00:04:25,679 --> 00:04:30,540
+74
+00:04:25,741 --> 00:04:31,209
 German submarines were sinking Allied
 merchant ships faster than they could be
 
-74
-00:04:30,540 --> 00:04:30,914
+75
+00:04:31,209 --> 00:04:31,630
 built.
 
-75
-00:04:30,964 --> 00:04:36,822
-R2 The answer was to sail merchant ships
+76
+00:04:31,680 --> 00:04:37,160
+The answer was to sail merchant ships
 together, in groups, guarded by warships.
 
-76
+77
 00:04:37,210 --> 00:04:40,240
 Gibraltar was one of the
 great gathering points.
 
-77
+78
 00:04:40,290 --> 00:04:42,953
 Ships from the Mediterranean
 collected there,
 
-78
+79
 00:04:42,953 --> 00:04:45,320
 then made the long run north to Britain.
 
-79
+80
 00:04:45,370 --> 00:04:47,120
 The convoys had codes.
 
-80
+81
 00:04:47,170 --> 00:04:51,741
 Those heading out from Britain
 toward Gibraltar were marked O-M.
 
-81
-00:04:51,810 --> 00:04:56,547
+82
+00:04:51,810 --> 00:04:56,888
 Those coming home from Gibraltar to
 Britain were marked H-G, for "homeward,
 
-82
-00:04:56,547 --> 00:04:57,242
+83
+00:04:56,888 --> 00:04:57,632
 Gibraltar."
 
-83
-00:04:57,292 --> 00:04:58,805
-R3 Remember that code.
-
 84
+00:04:57,682 --> 00:04:58,805
+Remember that code.
+
+85
 00:04:58,855 --> 00:05:01,497
 It is the one on Tampa's last convoy.
 
-85
+86
 00:05:02,140 --> 00:05:06,889
 The route crossed open ocean, and the most
 dangerous stretches were at either end:
 
-86
+87
 00:05:06,889 --> 00:05:10,885
 the approaches to Gibraltar,
 and the approaches to the British coast,
 
-87
+88
 00:05:10,885 --> 00:05:13,260
 where U-boats waited for ships coming in.
 
-88
+89
 00:05:13,310 --> 00:05:15,240
 Tampa was one of their guards.
 
-89
+90
 00:05:15,290 --> 00:05:19,600
 She was armed with three-inch guns,
 machine guns and depth charges.
 
-90
+91
 00:05:19,650 --> 00:05:22,855
 Her work was to sail around
 the edges of a convoy,
 
-91
+92
 00:05:22,855 --> 00:05:26,123
 watching for a periscope
 or the track of a torpedo,
 
-92
+93
 00:05:26,123 --> 00:05:29,520
 and to drive any submarine
 down before it could fire.
 
-93
+94
 00:05:29,570 --> 00:05:31,880
 Her crew were mostly Coast Guardsmen.
 
-94
-00:05:31,930 --> 00:05:36,520
-Eleven of them were Black, at a time when
-the armed services were segregated. ✓
-
 95
+00:05:31,930 --> 00:05:36,520
+Eleven of them were Black, at a time
+when the armed services were segregated.
+
+96
 00:05:36,570 --> 00:05:38,480
 The work was relentless.
 
-96
+97
 00:05:38,530 --> 00:05:39,703
 Convoy after convoy,
 
-97
+98
 00:05:39,703 --> 00:05:43,455
 through the Bay of Biscay and up
 into the approaches to Britain,
 
-98
+99
 00:05:43,455 --> 00:05:45,800
 then back to Gibraltar for the next one.
 
-99
+100
 00:05:45,850 --> 00:05:49,306
 In early September 1918,
 Rear Admiral Albert Niblack,
 
-100
+101
 00:05:49,306 --> 00:05:54,782
 the American commander at Gibraltar,
 gave Tampa and her crew a special commendation,
 
-101
+102
 00:05:54,782 --> 00:05:58,890
 praising her war service and the
 high morale of the men aboard.
 
-102
+103
 00:05:58,940 --> 00:06:02,797
 It was about three weeks
 before her last convoy ended.
 
-103
+104
 00:06:03,110 --> 00:06:06,780
 And that convoy is where
 our first question begins:
 
-104
+105
 00:06:06,780 --> 00:06:12,753
 if her whole job was to stay with the ships,
 why was Tampa alone when she was lost?
 
-105
+106
 00:06:14,240 --> 00:06:19,102
 In September 1918, Tampa was escorting a
 convoy home from Gibraltar to Britain.
 
-106
+107
 00:06:19,152 --> 00:06:21,152
 Its code was H-G 107.
 
-107
+108
 00:06:23,770 --> 00:06:26,688
 On the afternoon of the
 twenty-sixth of September,
 
-108
+109
 00:06:26,688 --> 00:06:30,190
 with the convoy nearing the
 British coast, she was detached.
 
-109
-00:06:30,240 --> 00:06:34,640
-She was ordered to Milford Haven,
-in Wales, to take on coal. ✓
-
 110
+00:06:30,240 --> 00:06:34,526
+She was ordered to Milford Haven,
+in Wales, to take on coal.
+
+111
 00:06:34,690 --> 00:06:37,130
 That is the answer to the first question.
 
-111
+112
 00:06:37,180 --> 00:06:38,570
 She had not strayed.
 
-112
+113
 00:06:38,620 --> 00:06:43,666
 She was alone because she had been
 ordered away from the convoy, on her own,
 
-113
+114
 00:06:43,666 --> 00:06:44,330
 to refuel.
 
-114
+115
 00:06:44,380 --> 00:06:49,451
 There were 131 people aboard:
 111 Coast Guardsmen, four men of the U.S.
 
-115
+116
 00:06:50,996 --> 00:06:53,290
 Navy, and sixteen British passengers.
 
-116
+117
 00:06:53,340 --> 00:06:57,411
 Eleven were Royal Navy,
 and five were civilian employees.
 
-117
+118
 00:06:57,730 --> 00:07:02,540
 She steamed on with no lights showing,
 as warships did at night in a war zone.
 
-118
+119
 00:07:02,590 --> 00:07:05,040
 No other ship was near enough to see her.
 
-119
+120
 00:07:05,090 --> 00:07:06,830
 But someone else was there.
 
-120
+121
 00:07:06,880 --> 00:07:11,594
 UB-91 was a German submarine of
 the UB III type, built in Hamburg.
 
-121
+122
 00:07:12,570 --> 00:07:16,070
 She had been in service
 for less than six months.
 
-122
+123
 00:07:19,290 --> 00:07:24,270
 Almost everything we know about what happened
 next comes from his boat's war diary.
 
-123
+124
 00:07:24,320 --> 00:07:27,765
 At about half past seven that
 evening, as dusk came on,
 
-124
+125
 00:07:27,765 --> 00:07:32,400
 the U-boat's lookouts sighted what the
 log calls a "single small steamer."
 
-125
+126
 00:07:32,450 --> 00:07:34,120
 The submarine dived.
 
-126
+127
 00:07:34,170 --> 00:07:39,599
 At about a quarter past eight, UB-91
 fired one torpedo, from her stern tube.
 
-127
+128
 00:07:40,670 --> 00:07:43,995
 According to the German record,
 it struck the ship amidships.
 
-128
+129
 00:07:44,045 --> 00:07:46,637
 About two minutes later there
 was a second explosion,
 
-129
+130
 00:07:46,637 --> 00:07:48,495
 most likely Tampa's own depth charges.
 
-130
+131
 00:07:48,545 --> 00:07:51,120
 According to the German
 record and the U.S.
 
-131
+132
 00:07:51,170 --> 00:07:54,384
 Coast Guard, she sank
 in under three minutes.
 
-132
+133
 00:07:54,560 --> 00:07:56,846
 All 131 people aboard were lost.
 
-133
+134
 00:07:58,690 --> 00:08:02,998
 No one aboard Tampa survived to say
 what happened in those three minutes.
 
-134
+135
 00:08:03,048 --> 00:08:06,000
 Everything in that account
 comes from the other side.
 
-135
+136
 00:08:06,050 --> 00:08:08,920
 And there is a detail in
 that account worth noticing.
 
-136
+137
 00:08:08,970 --> 00:08:11,860
 Nothing in the war diary,
 as it has been quoted,
 
-137
+138
 00:08:11,860 --> 00:08:14,930
 suggests the U-boat's crew
 knew what they had sunk.
 
-138
-00:08:14,980 --> 00:08:18,080
-To them she was a small steamer
-at dusk. ✓ inference, said as one
-
 139
+00:08:14,980 --> 00:08:17,837
+To them she was a small steamer at dusk.
+
+140
 00:08:18,130 --> 00:08:21,720
 Miles away, ships of the convoy
 felt an underwater explosion.
 
-140
+141
 00:08:21,770 --> 00:08:24,840
 But their records put it about half an
 hour later than the German log does.
 
-141
+142
 00:08:24,890 --> 00:08:27,319
 That gap has never been explained.
 
-142
+143
 00:08:31,200 --> 00:08:33,360
 Tampa never reached Milford Haven.
 
-143
+144
 00:08:33,410 --> 00:08:34,408
 A search began.
 
-144
+145
 00:08:34,458 --> 00:08:36,458
 Ships found wreckage.
 
-145
+146
 00:08:36,510 --> 00:08:40,439
 Of the 131 people aboard,
 very few were ever recovered.
 
-146
+147
 00:08:41,440 --> 00:08:43,850
 For a week, the families knew nothing.
 
-147
+148
 00:08:43,900 --> 00:08:48,482
 On the third of October, 1918,
 the telegrams went out to their homes,
 
-148
+149
 00:08:48,482 --> 00:08:50,540
 barely ahead of the newspapers.
 
-149
+150
 00:08:50,590 --> 00:08:54,733
 That same day the story was on
 front pages across America.
 
-150
+151
 00:08:54,810 --> 00:08:58,767
 The Philadelphia Evening Public
 Ledger ran it under the headline:
 
-151
+152
 00:08:58,767 --> 00:08:59,985
 "U-Boat sinks U.S.S.
 
-152
+153
 00:09:00,035 --> 00:09:00,750
 Tampa.
 
-153
+154
 00:09:00,800 --> 00:09:02,800
 118 lives lost."
 
-154
+155
 00:09:03,260 --> 00:09:05,130
 The first count was wrong.
 
-155
+156
 00:09:05,180 --> 00:09:07,180
 The final figure was 131.
 
-156
-00:09:08,250 --> 00:09:10,892
+157
+00:09:08,250 --> 00:09:10,942
 Some Coast Guard records still count 130,
 
-157
-00:09:10,892 --> 00:09:15,210
-because the number of British
-passengers is recorded differently. ✓
-
 158
-00:09:15,260 --> 00:09:19,362
+00:09:10,942 --> 00:09:15,210
+because the number of British
+passengers is recorded differently.
+
+159
+00:09:15,260 --> 00:09:20,248
 In Britain, the Admiralty wrote to the
 commander of American naval forces in Europe,
 
-159
-00:09:19,362 --> 00:09:20,632
-Vice Admiral William Sims,
-
 160
-00:09:20,632 --> 00:09:24,001
-expressing its deep regret at the
-loss of the ship. one live source;
+00:09:20,248 --> 00:09:24,880
+Vice Admiral William Sims, expressing
+its deep regret at the loss of the ship.
 
 161
-00:09:24,001 --> 00:09:24,880
-check WWIN by hand
-
-162
 00:09:24,930 --> 00:09:27,880
 And in that message it set
 out what Tampa had done.
 
-163
+162
 00:09:27,930 --> 00:09:30,090
 Eighteen convoys out of Gibraltar.
 
-164
+163
 00:09:30,140 --> 00:09:32,840
 About three hundred and
 fifty ships in her care.
 
-165
+164
 00:09:32,890 --> 00:09:35,676
 And only two of them lost to the enemy.
 
-166
+165
 00:09:36,260 --> 00:09:41,430
 Forty-six days after Tampa went down,
 on the eleventh of November, 1918,
 
-167
+166
 00:09:41,430 --> 00:09:43,800
 the Armistice ended the fighting.
 
-168
+167
 00:09:43,850 --> 00:09:47,920
 She remains the Coast Guard's
 greatest loss of the First World War.
 
-169
+168
 00:09:47,970 --> 00:09:51,960
 You may have read bigger claims about
 Tampa since her wreck was found.
 
-170
+169
 00:09:52,010 --> 00:09:55,670
 Some say she was America's
 deadliest naval loss of the war.
 
-171
+170
 00:09:55,720 --> 00:09:58,640
 As worded, the records don't support that.
 
-172
+171
 00:09:58,690 --> 00:10:02,933
 Four days after Tampa went down,
 on the thirtieth of September,
 
-173
+172
 00:10:02,933 --> 00:10:06,301
 a different U-boat sank
 the Navy cargo ship U.S.S.
 
-174
+173
 00:10:06,351 --> 00:10:09,065
 Ticonderoga, and 213 people were lost.
 
-175
-00:10:09,890 --> 00:10:15,094
+174
+00:10:09,890 --> 00:10:15,161
 The Navy's own historians give the largest
 American naval loss of life in the
 
-176
-00:10:15,094 --> 00:10:20,500
+175
+00:10:15,161 --> 00:10:20,500
 war to another ship, the collier Cyclops,
-which disappeared earlier that year. ✓
+which disappeared earlier that year.
 
-177
+176
 00:10:20,550 --> 00:10:24,550
 Others call Tampa the worst
 loss in Coast Guard history.
 
-178
+177
 00:10:24,740 --> 00:10:30,669
 The Coast Guard's own historians give that
 to the ammunition ship Serpens, in 1945.
 
-179
+178
 00:10:31,210 --> 00:10:35,700
 And you'll sometimes hear that she escorted
 eighteen convoys without losing a ship.
 
-180
+179
 00:10:35,750 --> 00:10:38,320
 The Admiralty's letter says two were lost.
 
-181
+180
 00:10:38,370 --> 00:10:40,356
 None of that makes her story smaller.
 
-182
+181
 00:10:40,406 --> 00:10:43,730
 It just means the true version
 is the one worth telling.
 
-183
+182
 00:10:43,780 --> 00:10:45,977
 If you want more stories like this,
 
-184
+183
 00:10:45,977 --> 00:10:51,250
 of lost ships told from the records and not
 from legend, subscribe to Last Sounding.
 
-185
+184
 00:10:51,300 --> 00:10:53,183
 There is more to this one,
 
-186
+185
 00:10:53,183 --> 00:10:57,892
 because the submarine that sank
 her had one more journey to make,
 
-187
+186
 00:10:57,892 --> 00:11:01,586
 and it ended on the same
 coast as that brass plate.
 
-188
+187
 00:11:03,130 --> 00:11:06,630
 Tampa was not UB-91's only
 victim on that patrol.
 
-189
+188
 00:11:06,810 --> 00:11:11,775
 In ten days, between the twenty-fifth
 of September and the fourth of October,
 
-190
+189
 00:11:11,775 --> 00:11:13,710
 the submarine sank four ships.
 
-191
+190
 00:11:13,760 --> 00:11:17,617
 The last was the Japanese
 passenger liner Hirano Maru.
 
-192
+191
 00:11:17,790 --> 00:11:20,290
 On board her, 292 people were lost.
 
-193
+192
 00:11:22,080 --> 00:11:24,490
 Five weeks later, the war was over.
 
-194
+193
 00:11:24,540 --> 00:11:27,560
 The German submarine fleet
 was ordered to surrender.
 
-195
+194
 00:11:27,610 --> 00:11:32,289
 On the twenty-first of November,
 1918, UB-91 sailed into Harwich,
 
-196
+195
 00:11:32,289 --> 00:11:36,824
 on England's east coast,
 and was handed over to the Royal Navy.
 
-197
+196
 00:11:37,090 --> 00:11:41,260
 What happened to her next is the
 strangest turn in this story.
 
-198
+197
 00:11:41,310 --> 00:11:47,083
 In 1919, a British crew took her on a tour
 of the ports of South Wales: Newport,
 
-199
+198
 00:11:47,083 --> 00:11:48,310
 Cardiff, Swansea.
 
-200
+199
 00:11:49,470 --> 00:11:52,752
 People paid to look over a
 captured German submarine,
 
-201
+200
 00:11:52,752 --> 00:11:55,600
 and the money went to
 charities for seafarers.
 
-202
+201
 00:11:55,650 --> 00:12:00,361
 The submarine that sank Tampa was put
 on show along the same coast where the
 
-203
+202
 00:12:00,361 --> 00:12:03,150
 cutter's brass plate
 would later wash ashore.
 
-204
+203
 00:12:03,200 --> 00:12:07,475
 In 1921 she was broken up for scrap
 at Briton Ferry, near Swansea.
 
-205
+204
 00:12:07,525 --> 00:12:09,525
 Her deck gun was kept.
 
-206
-00:12:10,460 --> 00:12:15,659
+205
+00:12:10,460 --> 00:12:15,749
 In January 1922 it became part of the
 war memorial in the town of Chepstow,
 
-207
-00:12:15,659 --> 00:12:18,570
-on the border between Wales and England. ✓
+206
+00:12:15,749 --> 00:12:18,570
+on the border between Wales and England.
 
-208
+207
 00:12:18,620 --> 00:12:22,263
 Her commander, Wolf Hans Hertwig,
 survived the war.
 
-209
+208
 00:12:23,880 --> 00:12:27,190
 So the U-boat ended her
 days on the Welsh coast.
 
-210
+209
 00:12:27,240 --> 00:12:30,240
 And so did some of what was left of Tampa.
 
-211
+210
 00:12:33,150 --> 00:12:36,030
 In the churchyard at Lamphey,
 in Pembrokeshire,
 
-212
+211
 00:12:36,030 --> 00:12:39,400
 there is a grave for an unknown
 member of Tampa's crew.
 
-213
+212
 00:12:39,450 --> 00:12:43,020
 The headstone was put up by a
 post of the American Legion.
 
-214
+213
 00:12:43,070 --> 00:12:46,190
 It says the ship was torpedoed
-in the Bristol Channel. ✓
+in the Bristol Channel.
 
-215
+214
 00:12:46,240 --> 00:12:49,954
 In 2018, a hundred years
 after the sinking, the U.S.
 
-216
+215
 00:12:50,358 --> 00:12:53,550
 Coast Guard came to Lamphey
 and presented a plaque.
 
-217
+216
 00:12:53,600 --> 00:12:54,397
 In America,
 
-218
+217
 00:12:54,397 --> 00:12:59,975
 the crew's names are carved on the Coast
 Guard Memorial at Arlington National
 
-219
+218
 00:12:59,975 --> 00:13:03,814
 Cemetery, dedicated on the
 twenty-third of May, 1928.
 
-220
+219
 00:13:03,870 --> 00:13:05,740
 Recognition came slowly.
 
-221
+220
 00:13:05,790 --> 00:13:09,147
 In 1999 the crew were
 awarded the Purple Heart.
 
-222
+221
 00:13:09,660 --> 00:13:15,050
 In 2019, more of those medals were presented
 to the descendants of ten of the men.
 
-223
+222
 00:13:15,100 --> 00:13:17,671
 Her name never left the Coast Guard.
 
-224
+223
 00:13:17,790 --> 00:13:21,076
 A cutter called Tampa
 entered service in 1921.
 
-225
+224
 00:13:21,440 --> 00:13:25,297
 Another, commissioned in 1984,
 carries the name today.
 
-226
+225
 00:13:25,926 --> 00:13:31,140
 And in 2018, the city of Tampa dedicated
 a mural to her on its Riverwalk.
 
-227
+226
 00:13:31,680 --> 00:13:33,986
 But for the better part of a century,
 
-228
+227
 00:13:33,986 --> 00:13:38,410
 the only piece of the ship itself
 that anyone had was that brass plate.
 
-229
+228
 00:13:38,460 --> 00:13:43,880
 So we know why she was alone: she had
 been sent off on her own to take on coal.
 
-230
+229
 00:13:43,930 --> 00:13:47,600
 We know what the German record says
 happened in those three minutes.
 
-231
+230
 00:13:47,650 --> 00:13:50,220
 And we know what became of the submarine.
 
-232
+231
 00:13:50,270 --> 00:13:53,680
 The question was whether anyone would
 ever find the rest of the ship.
 
-233
+232
 00:13:53,730 --> 00:13:59,346
 That is our last question: how do you
 find a ship that sank with no witnesses,
 
-234
+233
 00:13:59,346 --> 00:14:02,730
 in the open sea,
 more than a hundred years ago?
 
-235
+234
 00:14:04,890 --> 00:14:09,048
 The answer starts with a group of British
 divers who call themselves the Gasperados.
 
-236
+235
 00:14:09,098 --> 00:14:10,310
 They are volunteers.
 
-237
-00:14:10,360 --> 00:14:15,639
+236
+00:14:10,360 --> 00:14:15,475
 They are technical divers, trained to go
 far deeper than ordinary sport divers,
 
+237
+00:14:15,475 --> 00:14:19,424
+and they had already found deep
+wrecks off the British coast.
+
 238
-00:14:15,639 --> 00:14:20,917
-and they had already found deep wrecks
-off the British coast. ✓ The team is led
+00:14:19,474 --> 00:14:21,903
+The team is led by Steve Mortimer.
 
 239
-00:14:20,917 --> 00:14:22,120
-by Steve Mortimer.
-
-240
 00:14:22,170 --> 00:14:25,053
 The archive research was
 led by Barbara Mortimer.
 
-241
+240
 00:14:25,103 --> 00:14:27,388
 In 2023, they contacted the U.S.
 
-242
+241
 00:14:28,454 --> 00:14:30,470
 Coast Guard's Historian's Office.
 
-243
+242
 00:14:30,520 --> 00:14:32,531
 Tampa had become their project.
 
-244
+243
 00:14:32,581 --> 00:14:37,032
 The Coast Guard's historian for the
 Atlantic Area, William Thiesen,
 
-245
+244
 00:14:37,032 --> 00:14:39,690
 would help them with the ship's records.
 
-246
+245
 00:14:39,740 --> 00:14:42,250
 Let's take stock of what
 they had to work with.
 
-247
+246
 00:14:42,300 --> 00:14:46,086
 A ship last seen by her
 convoy in the late afternoon.
 
-248
+247
 00:14:46,140 --> 00:14:47,783
 A course toward Milford Haven.
 
-249
+248
 00:14:47,833 --> 00:14:51,762
 A German log that gives a time,
 but only a rough place.
 
-250
+249
 00:14:51,900 --> 00:14:55,801
 And a sea that, in the century since,
 had been fished,
 
-251
+250
 00:14:55,801 --> 00:14:58,257
 trawled and charted over and over.
 
-252
+251
 00:14:58,940 --> 00:15:02,480
 The problem was simple to
 say and very hard to solve.
 
-253
+252
 00:15:02,530 --> 00:15:04,673
 No one had seen Tampa go down.
 
-254
+253
 00:15:05,250 --> 00:15:07,080
 There was no exact position.
 
-255
+254
 00:15:07,130 --> 00:15:08,713
 But according to Steve Mortimer,
 
-256
+255
 00:15:08,713 --> 00:15:12,176
 a document from the archives gave
 the place where she left the convoy,
 
-257
+256
 00:15:12,176 --> 00:15:13,759
 and the course she was steering.
 
-258
+257
 00:15:13,809 --> 00:15:16,309
 That gave them a line on the chart.
 
-259
+258
 00:15:17,020 --> 00:15:20,020
 Somewhere along it, or near it, was Tampa.
 
-260
+259
 00:15:20,610 --> 00:15:25,573
 The seabed off Cornwall is crowded
 with wrecks from two world wars and
 
-261
+260
 00:15:25,573 --> 00:15:26,920
 centuries of trade.
 
-262
+261
 00:15:26,970 --> 00:15:32,017
 Many of them are already on charts,
 as obstructions marked by survey ships,
 
-263
+262
 00:15:32,017 --> 00:15:34,440
 with a rough size but often no name.
 
-264
+263
 00:15:34,490 --> 00:15:37,580
 So the team went through the
 charted wrecks near that line.
 
-265
+264
 00:15:37,630 --> 00:15:40,729
 For each one,
 they asked a simple question:
 
-266
+265
 00:15:40,729 --> 00:15:45,559
 is it the right length and the right
 width to be a 190-foot cutter?
 
-267
+266
 00:15:45,850 --> 00:15:47,280
 Most were not.
 
-268
+267
 00:15:47,330 --> 00:15:51,470
 In the end they narrowed the list
 down to about ten that might match.
 
-269
+268
 00:15:51,520 --> 00:15:53,260
 Then they had to go and look.
 
-270
+269
 00:15:53,310 --> 00:15:54,876
 These were not easy dives.
 
-271
+270
 00:15:54,926 --> 00:15:59,790
 Tampa lay, if she was there at all,
 more than three hundred feet down.
 
-272
-00:15:59,840 --> 00:16:03,030
+271
+00:15:59,840 --> 00:16:03,097
 At that depth,
 divers breathe special gas mixtures,
 
-273
-00:16:03,030 --> 00:16:07,910
+272
+00:16:03,097 --> 00:16:08,078
 and the slow climb back to the surface
 takes far longer than the time spent on
 
+273
+00:16:08,078 --> 00:16:08,780
+the bottom.
+
 274
-00:16:07,910 --> 00:16:11,851
-the bottom. ✓ Each attempt meant
-waiting for the right weather,
+00:16:08,830 --> 00:16:13,928
+Each attempt meant waiting for the right
+weather, taking a boat out to the target,
 
 275
-00:16:11,851 --> 00:16:15,980
-taking a boat out to the target,
+00:16:13,928 --> 00:16:15,980
 and a long dive for a short look.
 
 276
@@ -1382,27 +1379,27 @@ That same day, Mortimer
 shared the news online.
 
 301
-00:17:35,220 --> 00:17:38,475
+00:17:35,220 --> 00:17:38,838
 British newspapers and the
 BBC picked it up within days,
 
 302
-00:17:38,475 --> 00:17:42,777
+00:17:38,838 --> 00:17:43,620
 and at first the Coast Guard said only
 that it was assessing the evidence.
 
 303
-00:17:42,827 --> 00:17:47,803
-R8 The Coast Guard's historians had
+00:17:43,670 --> 00:17:48,158
+The Coast Guard's historians had
 given the team the ship's records and
 
 304
-00:17:47,803 --> 00:17:52,846
+00:17:48,158 --> 00:17:52,902
 technical data, including archive
 photographs of her deck fittings, wheel,
 
 305
-00:17:52,846 --> 00:17:53,800
+00:17:52,902 --> 00:17:53,800
 bell and guns.
 
 306

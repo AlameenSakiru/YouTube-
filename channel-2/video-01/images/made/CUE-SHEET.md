@@ -10,7 +10,7 @@ Files are in `video-01/images/made/`. Anything in `check-before-use/` depends on
 |---|---|---|---|
 | **0:00** | **+0:00** | **01 · LOG ENTRY · 14 APRIL 1924** (section card) | cards/c00_section-01_*.png |
 | 0:00 | +0:00 | Black. A slow push-in on NHHC photo NH 41869, the brass boat plate. Card: REST BAY, PORTHCAWL, WALES · 14 APRIL 1924. | overlays/o01_rest-bay-1924.png<br>maps/m02_rest-bay-porthcawl.png (alternative) |
-| 0:20 | +0:20 | Hold on the plate. Quote card in serif: "the only known recovered distinguishing part" · US vice-consul, 1924 ⚠ (confirm the wording in D… | check-before-use/x01_quote-vice-consul.png |
+| 0:20 | +0:20 | Hold on the plate. Quote card in serif: "the only recovered part of USCGC Tampa" · U.S. Navy photo caption, NH 41869 (confirmed on the ca… | check-before-use/x01_quote-vice-consul.png |
 | 0:31 | +0:31 | A channel-made chart: the coast of north Cornwall, contour lines, a slow push out to sea. No wreck mark yet. | maps/m01_north-cornwall_chart.png |
 | 0:47 | +0:47 | 3-second brand sting (chart line draws to an X). Then the museum placard: USCGC TAMPA (EX-MIAMI) · BUILT 1912 · 190 FT · LOST 26 SEPTEMBE… | motion/v01_sting_3s.mp4<br>cards/c01_placard.png |
 | **1:03** | **+0:00** | **02 · LOG ENTRY · 10 FEBRUARY 1912** (section card) | cards/c00_section-02_*.png |
@@ -26,7 +26,7 @@ Files are in `video-01/images/made/`. Anything in `check-before-use/` depends on
 | 3:49 | +0:22 | Card: SAME SHIP · USCGC TAMPA = "U.S.S. TAMPA" (1917–1918 papers). | cards/c03_same-ship.png |
 | 3:59 | +0:32 | NHHC NH 106706, Tampa moored at Gibraltar, 1917–18 (check the rights field). Then a channel-made map: Gibraltar, the Bay of Biscay, the W… | maps/m10_gibraltar-to-britain_base.png (after the photo) |
 | 4:14 | +0:47 | NHHC NH 94985, a convoy in the Strait of Gibraltar, 1918 (check the rights field). Then NARA Signal Corps or Navy film of WWI convoy esco… | archive picture only (see images/README.md) |
-| 4:51 | +1:24 | Chart: the run from Gibraltar to Britain drawn as a long oxblood line, with day markers along it. Card: GIBRALTAR → BRITAIN · OPEN OCEAN … | maps/m11_gibraltar-to-britain_route.png |
+| 4:51 | +1:24 | Chart: the run from Gibraltar to Britain drawn as a long oxblood line, with day markers along it. Card: THE CONVOY RUN · GIBRALTAR TO BRI… | maps/m11_gibraltar-to-britain_route.png |
 | 5:04 | +1:37 | Channel-made animation on the chart: a block of merchant-ship symbols moving north, a small escort symbol zigzagging around them. Label: … | motion/v03_convoy-escort_8s.mp4<br>cards/c03_convoy-illustration.png (still) |
 | 5:18 | +1:52 | Coast Guard Historian's Office crew photo (igphoto 2001789209, marked public domain). Slow pan across the faces; no names on screen. | archive picture only (see images/README.md) |
 | 5:34 | +2:08 | Card (paraphrase, no quote marks): REAR ADMIRAL ALBERT P. NIBLACK · SEPTEMBER 1918 · A SPECIAL COMMENDATION FOR TAMPA AND HER CREW. | cards/c03_niblack.png |
@@ -37,11 +37,11 @@ Files are in `video-01/images/made/`. Anything in `check-before-use/` depends on
 | 7:09 | +1:10 | Text card styled as a log entry, clearly marked as a paraphrase: U-BOAT WAR DIARY (AS QUOTED BY THE U.S. NAVY) · 19:30 · "SINGLE SMALL ST… | cards/c04_war-diary-1930.png |
 | 7:19 | +1:19 | Chart close-up: a dotted track for the cutter, a small marker for the U-boat. No dramatised explosion. Card: 20:15 · ONE TORPEDO · STERN … | maps/m16_closeup_track.png<br>maps/m17_closeup_2015-torpedo.png |
 | 7:39 | +1:40 | The cutter's track stops. Silence for two beats. The placard number "131" fades up alone. | maps/m18_closeup_track-stops.png<br>cards/c04_131.png |
-| 8:01 | +2:02 | Card: THE RECORDS DISAGREE · U-BOAT LOG: ABOUT 20:15 · CONVOY: AN EXPLOSION FELT ABOUT 20:45 ⚠. | check-before-use/x04_records-disagree.png |
+| 8:01 | +2:02 | Card: THE RECORDS DISAGREE · U-BOAT LOG: ABOUT 20:15 · CONVOY: AN EXPLOSION FELT ABOUT 20:45. | check-before-use/x04_records-disagree.png |
 | **8:12** | **+0:00** | **05 · LOG ENTRY · 3 OCTOBER 1918** (section card) | cards/c00_section-05_*.png |
 | 8:12 | +0:00 | Chart: Milford Haven, an empty harbour mark. Card: 27 SEPTEMBER 1918 · TAMPA DOES NOT ARRIVE. | maps/m03_milford-haven_empty-harbour.png |
 | 8:23 | +0:11 | Slow push-ins on the front pages: Philadelphia Evening Public Ledger, 3 October 1918, headline "U-BOAT SINKS U.S.S. TAMPA; 118 LIVES LOST… | archive picture only (see images/README.md) |
-| 8:56 | +0:44 | Quote card: "DEEP REGRET AT THE LOSS OF THE U.S.S. TAMPA" · BRITISH ADMIRALTY TO VICE ADMIRAL SIMS, 1918 ⚠ (confirm the wording in the Co… | check-before-use/x05_quote-admiralty.png |
+| 8:56 | +0:44 | Quote card: "DEEP REGRET" · BRITISH ADMIRALTY TO VICE ADMIRAL SIMS, 1918. Only the two words are quoted; confirm the full sentence in the… | check-before-use/x05_quote-admiralty.png |
 | 9:07 | +0:55 | Three numbers build on the chart, one per beat: 18 CONVOYS · ABOUT 350 SHIPS · 2 LOST. | maps/m13_convoy-record_a.png<br>maps/m13_convoy-record_b.png<br>maps/m13_convoy-record_c.png |
 | 9:15 | +1:03 | A calendar card counts from 26 SEPTEMBER to 11 NOVEMBER 1918: 46 DAYS. | cards/c05_46-days.png |
 | 9:27 | +1:15 | Card: SETTING THE RECORD STRAIGHT. Three claims appear, each struck through in oxblood, with the correction underneath. | check-before-use/x05_record-straight_1.png<br>…_2.png<br>…_3.png |
@@ -63,7 +63,7 @@ Files are in `video-01/images/made/`. Anything in `check-before-use/` depends on
 | 13:34 | +0:00 | If the Gasperados agree, their team photo with their credit on screen. Otherwise a card: THE GASPERADOS · VOLUNTEER TECHNICAL DIVERS · UN… | cards/c08_gasperados.png |
 | 13:55 | +0:20 | Card: 2023 · THE TEAM CONTACTS THE U.S. COAST GUARD HISTORIAN'S OFFICE. | cards/c08_2023.png |
 | 14:08 | +0:33 | Archive document textures: NARA catalogue cards, 1918 deck-log page styles (federal, public domain once a NAID is found). Label each "ILL… | overlays/o08_illustrative-record.png |
-| 14:27 | +0:53 | Channel-made chart: a starting point near the convoy route, a heading line drawn out toward the coast. Card: AN ARCHIVE RECORD: POSITION … | maps/m21_search_a_heading.png |
+| 14:27 | +0:53 | Channel-made chart: a starting point near the convoy route, a heading line drawn out toward the coast. Card: WHERE THE SEARCH STARTED · T… | maps/m21_search_a_heading.png |
 | 14:49 | +1:14 | Chart: dozens of small wreck symbols scattered along the line, then most fading out until about ten remain, numbered 1 to 10. | maps/m21_search_b_charted-wrecks.png<br>maps/m21_search_c_ten-targets.png |
 | 15:22 | +1:47 | Depth graphic: a vertical scale from the surface to 300+ FT, with a diver figure and the Statue of Liberty for scale (channel-drawn). Car… | cards/c08_depth-300ft.png |
 | 15:45 | +2:10 | The numbered targets on the chart are crossed out one by one: 1 … 9. | maps/m21_search_d_nine-misses.png<br>maps/m21_search_e_target-ten.png |
@@ -71,11 +71,11 @@ Files are in `video-01/images/made/`. Anything in `check-before-use/` depends on
 | 16:00 | +0:00 | If licensed: the Gasperados' underwater images, credited on screen "© Gasperados Dive Team" (or the exact credit they ask for). If not: t… | cards/c08_depth-300ft.png (if no licensed footage) |
 | 16:16 | +0:16 | Evidence cards appear one at a time beside archive photos of Tampa for comparison: ANCHOR · WATER-TUBE BOILER · HELM · BRASS PORTHOLES · … | overlays/o09_evidence_1.png … o09_evidence_7.png, one per item as it is named |
 | 16:42 | +0:42 | Quote card: "WEIGHT OF EVIDENCE SAYS THAT HAS TO BE TAMPA" · STEVE MORTIMER, GASPERADOS, 2026. | cards/c09_quote-mortimer.png |
-| 16:57 | +0:57 | Card: 26 APRIL · THE TEAM POSTS THE FIND · 27–28 APRIL · BRITISH NEWS REPORTS · U.S. COAST GUARD "ASSESSING" ⚠. | check-before-use/x09_news-timeline.png |
+| 16:57 | +0:57 | Card: 26 APRIL · THE TEAM POSTS THE FIND · WITHIN DAYS · BRITISH NEWS REPORTS. | check-before-use/x09_news-timeline.png |
 | 17:22 | +1:22 | Card: 29 APRIL 2026 · U.S. COAST GUARD ANNOUNCES THE DISCOVERY. Quote card of the official location wording. | cards/c09_29-april.png<br>cards/c09_quote-coast-guard.png |
 | 17:57 | +1:57 | Lower third: LIKE THE FILM IF YOU THINK THE DIVERS DESERVE THE CREDIT. | overlays/o09_like_lower-third.png |
 | **18:12** | **+0:00** | **10 · LOG ENTRY · 30 MARCH 2026** (section card) | cards/c00_section-10_*.png |
-| 18:12 | +0:00 | legislation.gov.uk page (UK Crown copyright, published under the Open Government Licence ⚠; check that OGL is acceptable under the channe… | cards/c10_uk-order.png |
+| 18:12 | +0:00 | legislation.gov.uk page (UK Crown copyright, Open Government Licence v3.0: an attribution licence like CC BY. The film retypes the line a… | cards/c10_uk-order.png |
 | 18:46 | +0:34 | The chart from the opening. The oxblood route line draws from Gibraltar north, peels off alone toward Milford Haven, and stops. The X app… | motion/v10_finale_route-to-x.mp4 |
 | 19:13 | +1:01 | Hold on the chart. Card: IN MEMORY OF THE 131 ABOARD USCGC TAMPA · 26 SEPTEMBER 1918. | cards/c10_memorial.png<br>maps/m07_finale_d_memorial.png (alternative) |
 | 19:13 | +1:01 | End screen: the next Last Sounding film, plus a subscribe element. Pinned-comment prompt on screen. | archive picture only (see images/README.md) |
