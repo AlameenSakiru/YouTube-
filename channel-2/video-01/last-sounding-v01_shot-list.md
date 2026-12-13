@@ -49,7 +49,7 @@
 | 45 | 12:03.0 | 27.0s | cards/c06_briton-ferry.png<br>maps/m05_briton-ferry_chepstow.png<br>cards/c06_chepstow.png | Card: BRITON FERRY · 1921 · BROKEN UP. Then CHEPSTOW · JANUARY 1922 · WAR MEMORIAL. Use a photo of the memoria |
 | 46 | 12:30.0 | 2.9s | cards/c00_section-07_23-may-1928.png | 07 · LOG ENTRY · 23 MAY 1928 |
 | 47 | 12:32.9 | 20.5s | maps/m06_lamphey.png<br>archive/uscg-2001759309.jpg **(placeholder)** | Coast Guard Historian's Office photo 2001759309, the grave at Lamphey, Pembrokeshire (check the credit). Show  |
-| 48 | 12:53.4 | 21.5s | archive/nh90278.jpg **(placeholder)**<br>archive/arlington-cg-memorial.jpg **(placeholder)** | Arlington National Cemetery: NHHC NH 90278 (the Tampa memorial plaque, check rights) and an Arlington or feder |
+| 48 | 12:53.4 | 21.5s | archive/nh90278.jpg **(placeholder)**<br>archive/arlington-cg-memorial.jpg | Arlington National Cemetery: NHHC NH 90278 (the Tampa memorial plaque, check rights) and an Arlington or feder |
 | 49 | 13:14.9 | 16.6s | archive/wmec-902.jpg **(placeholder)** + check-before-use/x07_wmec-902_confirm-dates.png | Photo of the modern cutter Tampa (WMEC-902) from a federal source, labelled "TODAY'S CUTTER TAMPA (WMEC-902),  |
 | 50 | 13:31.4 | 6.8s | archive/nh41869.jpg **(placeholder)** | Back to the brass plate, NH 41869. Slow push-in. |
 | 51 | 13:38.2 | 23.5s | cards/c07_recap_0.png<br>cards/c07_recap_1.png<br>cards/c07_recap_2.png<br>cards/c07_recap_3.png | Recap card on chart paper, three lines ticked one by one: WHY WAS SHE ALONE? ✓ SENT OFF TO COAL · WHAT HAPPENE |

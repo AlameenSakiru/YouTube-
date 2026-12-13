@@ -21,6 +21,7 @@ What it does
 """
 import difflib
 import glob
+import hashlib
 import json
 import math
 import os
@@ -462,10 +463,38 @@ def still_stream(png, frames, zoom=0.035):
             f"format=yuv420p")
 
 
+def _file_sig(path):
+    if not os.path.exists(path):
+        return "missing"
+    h = hashlib.sha1()
+    with open(path, "rb") as fh:
+        for block in iter(lambda: fh.read(1 << 20), b""):
+            h.update(block)
+    return h.hexdigest()
+
+
+def shot_signature(shot, start_f, end_f, fade_in, fade_out):
+    """Everything a rendered shot depends on: its pictures (by content), timing, fades and this script."""
+    parts = [_file_sig(os.path.abspath(__file__)), str(end_f - start_f), str(fade_in), str(fade_out)]
+    for kind, src, ov in shot["frames"]:
+        parts.append(f"{kind}|{src}|{ov}")
+        if kind == "archive":
+            parts.append(_file_sig(os.path.join(ARCH, src[0])))
+        elif kind in ("still", "motion"):
+            parts.append(_file_sig(os.path.join(MADE, src)))
+        if ov:
+            parts.append(_file_sig(os.path.join(MADE, ov)))
+    return hashlib.sha1("\n".join(parts).encode()).hexdigest()
+
+
 def render_shot(idx, shot, work, start_f, end_f, fade_in=False, fade_out=False):
     nfr = end_f - start_f
     out = os.path.join(work, "shots", f"{idx:03d}.mp4")
     os.makedirs(os.path.dirname(out), exist_ok=True)
+    sig = shot_signature(shot, start_f, end_f, fade_in, fade_out)
+    sig_path = out + ".sig"
+    if os.path.exists(out) and os.path.exists(sig_path) and open(sig_path).read() == sig:
+        return out  # unchanged since the last render: reuse it
     frames = shot["frames"]
     # durations: motion keeps its own length (up to what is left), stills share the rest
     mot_len = {}
@@ -531,6 +560,7 @@ def render_shot(idx, shot, work, start_f, end_f, fade_in=False, fade_out=False):
     r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode:
         raise RuntimeError(f"shot {idx}: {r.stderr[-2000:]}")
+    open(sig_path, "w").write(sig)
     return out
 
 

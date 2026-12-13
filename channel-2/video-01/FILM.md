@@ -1,6 +1,6 @@
 # Video 01 · the assembled film
 
-**What it is:** the full film, 20:16, 1920×1080, 30 fps, sound at −14 LUFS. It's built from the voiceover, the script and the graphics in `images/made/`. 54 of its 71 shots are finished. The other 17 need archive photos (19 in all) that can't be downloaded automatically (see below); they show labelled placeholders until you add the photos.
+**What it is:** the full film, 20:16, 1920×1080, 30 fps, sound at −14 LUFS. It's built from the voiceover, the script and the graphics in `images/made/`. 54 of its 71 shots are finished. The other 17 need archive photos (18 still to add; the Arlington memorial photo is in) that can't be downloaded automatically (see below); they show labelled placeholders until you add the photos.
 
 ## Files
 
@@ -24,9 +24,9 @@ You only need to re-transcribe if the voiceover changes. Rendering takes about 1
 - A 20-second end screen under the closing lines.
 - Each "> VISUAL:" note becomes a shot that runs until the next one. The table at the top of `tools/assemble_video.py` says which graphic each note uses.
 
-## Archive photos still to add (19)
+## Archive photos still to add (18)
 
-Download each one by hand, following `images/README.md` and checking its rights field. Save it in `images/archive/` under the name below, add its row to `source-log.csv`, then re-run the assembly. Photos are mounted on chart paper automatically, at any size or shape.
+Download each one by hand, following `images/README.md` and checking its rights field. Save it in `images/archive/` under the name below, add its row to `source-log.csv`, then re-run the assembly. Only shots whose pictures changed are re-rendered (each shot keeps a `.sig` file in the work folder), so adding a photo takes a minute or two, not a full render. Photos are mounted on chart paper automatically, at any size or shape.
 
 | Save as | What | Where |
 |---|---|---|
@@ -46,15 +46,24 @@ Download each one by hand, following `images/README.md` and checking its rights 
 | `nh43790.jpg` | Surrendered U-boat at Plymouth, 1918 | NHHC NH 43790 |
 | `uscg-2001759309.jpg` | The Lamphey grave | USCG Historian's Office |
 | `nh90278.jpg` | Tampa/Seneca memorial plaque | NHHC NH 90278 |
-| `arlington-cg-memorial.jpg` | Coast Guard Memorial, Arlington | ANC or another federal source |
 | `wmec-902.jpg` | Today's cutter Tampa | DVIDS or uscg.mil (by hand) |
 | `nara-records.jpg` | NARA catalogue cards or 1918 deck-log pages | catalog.archives.gov |
 
 ## Before publishing
 
-- [ ] All 19 archive photos are in, the film is re-rendered, and every photo has a source-log row with its rights field checked.
+- [ ] All archive photos are in, the film is re-rendered, and every photo has a source-log row with its rights field checked.
 - [ ] Every ⚠ line in the script is confirmed or cut. The film currently uses the `check-before-use/` graphics, which depend on those lines.
 - [ ] Watch the whole film once at full screen, with the captions on.
 - [ ] Upload `last-sounding-v01.srt` as English captions. It's built from the script, so names are spelled correctly.
 - [ ] Set the end-screen elements in YouTube Studio over the two outlined boxes (from 19:56).
 - [ ] Set "Altered or synthetic content" according to START-HERE.md. The film has no AI pictures, but the narration is an AI voice.
+
+## Archive photos already in
+
+| File | What | Source and rights |
+|---|---|---|
+| `arlington-cg-memorial.jpg` | Coast Guard Memorial, Section 4, Arlington (shot 48) | Arlington National Cemetery website; embedded caption "US. Army photo by Rachel Larue/released": US federal work |
+
+## Why the rest can't be fetched automatically
+
+Checked 13 Dec 2026, without getting around any site's protection: the Navy's history site (NHHC) doesn't answer automated requests; the Coast Guard historian's site returns 403; the Library of Congress and Chronicling America show a "Just a moment" bot check; the Portal to Texas History and DVIDS aren't reachable from here; the National Archives catalog needs an API key, which NARA gives out on request by email. All of these work normally in a browser.
