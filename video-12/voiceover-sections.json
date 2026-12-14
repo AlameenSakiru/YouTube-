@@ -222,5 +222,10 @@
     "And for another Lake Superior November, the ship that vanished in nineteen thirteen and was not found for a hundred years, watch this one next."
    ]
   }
+ ],
+ "edits": [
+  "14 Dec 2026: the full recording (voice/original/full-recording.mp3, 17:59) was cut into 01-10.mp3 with tools/voice/split-long.py.",
+  "14 Dec 2026: the voice tool had inserted \"Well hello there, it's good to be back with you tonight\" three times. Section 1: cut out (nothing lost). Sections 9 and 10: the lost sentences were re-recorded by the user as voice/original/patch-09.mp3 and patch-10.mp3 and spliced in at paragraph silences; the glitched cuts are kept as voice/original/09-glitched.mp3 and 10-glitched.mp3.",
+  "Voice total after the fixes: about 17:31 (1,051 s). With the end card and section pauses, the video should come to about 18:10."
  ]
 }

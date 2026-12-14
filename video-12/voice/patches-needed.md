@@ -1,5 +1,7 @@
 # Video 12 voice: patches needed (14 Dec 2026)
 
+**Status: done (14 Dec 2026).** Both patches were recorded and spliced in; 09.mp3 and 10.mp3 are final.
+
 The full recording (`original/full-recording.mp3`, 17:59) was cut into 01–10.mp3 with `tools/voice/split-long.py`.
 The voice tool inserted "Well hello there, it's good to be back with you tonight" in three places:
 
