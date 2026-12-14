@@ -1,6 +1,6 @@
 # Video 02: USS Houston (CA-30)
 
-**Last Sounding, film No. 02.** Draft 2, 14 December 2026 (tightened chapter 02, a re-hook before Sunda Strait, unsourced lines cut). Written from [research/houston-research-01.md](research/houston-research-01.md) plus four extra reads this session: the 1943 ONI Combat Narrative chapters on February 1942 (HyperWar), the NHHC Online Library page on Captain Rooks (HyperWar), and search extracts on the prisoners of war and the 2014 identification.
+**Last Sounding, film No. 02.** Draft 3, 14 December 2026. The battle in Sunda Strait is rebuilt from the survivors' own reports. The death-toll conflict is now in the Navy's own figures. The 2016 wrecks, the sonar survey and the 2026 programme are corrected from sources read in full.
 
 Lines marked ⚠ depend on a source no one has read in full here, or on figures that disagree. **Most of the open items are settled by one document, the NHHC 2014 field report, which has to be downloaded by hand** (see "Before recording").
 
@@ -10,7 +10,7 @@ Lines marked ⚠ depend on a source no one has read in full here, or on figures 
 - **Backup title:** Someone Was Taking USS Houston Apart, Rivet by Rivet (52 characters)
 - **Thumbnail text:** A WAR GRAVE, STRIPPED
 - **Thumbnail picture:** NHHC photo NH 53588 (Houston in the 1930s), dark-toned, on the chart-paper look. A torn strip runs across the hull, with the text set in it. A small "No. 02" tag. No AI picture of the wreck, and no diver who isn't in a real survey photo.
-- **Length:** about 2,900 words of narration. At 150 words a minute that is about 19½ minutes of voice. With cards, pauses and archive holds, the film runs **about 23 minutes**, over the 18-minute minimum even if section 09's first paragraph has to come out.
+- **Length:** about 3,500 words of narration. At 150 words a minute that is about 23 minutes of voice. With cards, pauses and archive holds, the film runs **about 26–27 minutes**.
 
 ## How the film is built
 
@@ -35,14 +35,14 @@ The third gets an honest answer. The Navy's report doesn't name anyone, so the f
 |---|---|---|---|
 | 0:00 | LOG ENTRY · 10 JUNE 2014 | Navy divers reach the wreck; rivets, portholes, a dredge, an air line, a new hacksaw | Sets up all three |
 | 1:55 | LOG ENTRY · JUNE 1930 | Newport News; flagship in China; four voyages with Roosevelt; back to Manila | Who she was |
-| 4:20 | LOG ENTRY · 4 FEBRUARY 1942 | War; the bomb on the after turret; the Timor convoy; "Galloping Ghost" | Who she was, under fire |
-| 6:40 | LOG ENTRY · 27 FEBRUARY 1942 | Battle of the Java Sea; five Allied ships lost; Houston to Tandjong Priok | Plants the Dutch names for later |
-| 8:15 | LOG ENTRY · 28 FEBRUARY 1942 | Sailing for Sunda Strait; the night battle; Houston and Perth lost | Pays off "how did she end up there" |
-| 10:05 | LOG ENTRY · 1943 | "Nothing further has been heard"; 368 prisoners; the figures that disagree | Pays off "why didn't the Navy know"; trust beat; subscribe ask |
-| 12:40 | LOG ENTRY · 2013 | A known wreck, a dive site, a sovereign war grave; the reports of salvage | Mid-film re-hook: the Navy goes down to look |
-| 14:25 | LOG ENTRY · 13 JUNE 2014 | The survey in full: what was taken, what was left, ordnance, oil, the report | Starts "who, and has it stopped" (like ask) |
-| 18:35 | LOG ENTRY · 2016 | The Java Sea wrecks gone; Perth at 40 per cent; Houston "largely intact" | Pays off "has it stopped", partly |
-| 20:25 | LOG ENTRY · 10 NOVEMBER 2026 | The protection project; the plaque; still standing watch | Close, comment question, end screen |
+| 4:00 | LOG ENTRY · 4 FEBRUARY 1942 | War; the bomb on the after turret; the Timor convoy; "Galloping Ghost" | Who she was, under fire |
+| 6:25 | LOG ENTRY · 27 FEBRUARY 1942 | Battle of the Java Sea; five Allied ships lost; Houston to Tandjong Priok | Plants the Dutch names for later |
+| 8:20 | LOG ENTRY · 28 FEBRUARY 1942 | Sailing for Sunda Strait; the night battle, told from the survivors' own account; Houston and Perth lost | Pays off "how did she end up there" |
+| 11:45 | LOG ENTRY · 1943 | "Nothing further has been heard"; 368 prisoners; the notes hidden for three and a half years; the Navy's own figures that disagree | Pays off "why didn't the Navy know"; trust beat; subscribe ask |
+| 15:20 | LOG ENTRY · 2013 | A known wreck, a dive site, a sovereign war grave; the reports of salvage | Mid-film re-hook: the Navy goes down to look |
+| 17:15 | LOG ENTRY · 13 JUNE 2014 | The survey in full: what was taken, what was left, ordnance, oil, the report | Starts "who, and has it stopped" (like ask) |
+| 21:45 | LOG ENTRY · NOVEMBER 2016 | The Java Sea wrecks gone; Perth at 40 per cent; Houston "largely intact" on sonar | Pays off "has it stopped", partly |
+| 23:45 | LOG ENTRY · 10 NOVEMBER 2026 | The community protection programme; the plaque; still standing watch | Close, comment question, end screen |
 
 **How to read the script:**
 - Plain paragraphs are narration.
@@ -149,17 +149,17 @@ In that mixed force, Houston was the heaviest ship. ✓ [NHHC Online Library: "t
 
 On the fourth of February 1942, the Allied cruisers were at sea north of Bali, heading to attack a Japanese convoy, when they were caught by Japanese bombers. One bomb hit Houston near her stern. It wrecked her after turret, one of the three turrets that carried her eight-inch guns. ✓ [NHHC Online Library; ONI 1943 narrative; Maritime Executive]
 
-She had lost men in that attack, and she put into the port of Tjilatjap, on Java's south coast. ⚠ [NH 82480 caption shows colours half-masted at Tjilatjap, 6 February: confirm the losses in DANFS; no figure or detail is given]
+The survivors' own log records 46 of her men killed. She put into the port of Tjilatjap, on Java's south coast. ✓ [Houston reports, 1945, survivors' log for February: "Funeral services were held for 46 Houston dead", 6 Feb; arrival at Tjilatjap 5 Feb] ⚠ [one source for the figure: the toll only, no detail]
 
 > VISUAL: NHHC NH 82480, Tjilatjap, 6 February 1942, her colours at half-mast. Caption only. No close crop and nothing about the funeral beyond the caption's own words.
 
-She was still seaworthy. And with one turret gone, she was still the most powerful Allied ship in the area. So she stayed. ✓ [ONI 1943 narrative, chapter 8; NHHC Online Library: "she remained in the combat zone"]
+She was still seaworthy. And with one turret gone, she was still the most powerful Allied ship in the area. So she stayed. ✓ [ONI 1943 narrative, chapter 8; Navy chronology 1942: "despite the loss of turret III (one-third of her main battery), Houston, however, remains"]
 
 > VISUAL: Map card (illustration): Darwin to Koepang, Timor, a convoy line that stops and turns back.
 
-In the middle of February she was sent to escort a convoy of troops from Darwin, in northern Australia, to the island of Timor. On the second day out, the convoy was bombed in waves. The Navy's 1943 account says the first wave aimed at Houston, and every bomb missed. ✓ [ONI 1943 narrative, chapter 11, one source]
+In the middle of February she was sent to escort a convoy of troops from Darwin, in northern Australia, to the island of Timor. On the second day out, the convoy was bombed. The survivors' log says the bombers' target was Houston. The Navy's chronology credits her anti-aircraft fire with saving the convoy. ✓ [ONI 1943 narrative, chapter 11; Houston reports, survivors' log, 16 Feb: "target Houston"; Navy chronology 1942, 16 Feb: "Houston's heavy antiaircraft fire saves the convoy from destruction"]
 
-The convoy was ordered back to Darwin. Houston refuelled and headed west to rejoin the fleet. The next day, Darwin itself was bombed. ✓ [ONI 1943 narrative, chapter 11; the Darwin raid of 19 February 1942 is widely recorded: add a second source]
+The convoy was ordered back to Darwin. Houston refuelled and headed west to rejoin the fleet. The next day, Darwin itself was bombed. ✓ [ONI 1943 narrative, chapter 11; Navy chronology 1942, 19 Feb]
 
 > VISUAL: Serif text card: THE GALLOPING GHOST OF THE JAVA COAST.
 
@@ -177,13 +177,13 @@ On the twenty-seventh of February they found it. The fight that followed is call
 
 > VISUAL: Names appear one by one on the chart, each with a small oxblood mark: DE RUYTER · JAVA · KORTENAER · ELECTRA · JUPITER.
 
-The Allies lost two Dutch cruisers, De Ruyter and Java, and three destroyers: the Dutch Kortenaer and the British Electra and Jupiter. ✓ [ONI 1943 narrative, chapter 16, one source for the list: confirm in a second]
+The Allies lost two Dutch cruisers, De Ruyter and Java, and three destroyers: the Dutch Kortenaer and the British Electra and Jupiter. Admiral Doorman was lost with his flagship. ✓ [ONI 1943 narrative, chapter 16; Navy chronology 1942, 27–28 Feb]
 
 Keep those Dutch names in mind. They come back later in this story, in a way nobody in 1942 could have imagined.
 
 > VISUAL: Hold on the chart. Houston's marker moves west to Tandjong Priok, the port of Batavia (today's Jakarta).
 
-Houston came through it. She'd been hit twice by eight-inch shells, but the Navy's account says they did little damage. The bigger problem was that she was nearly out of ammunition, and she still had only two working turrets. ✓ [ONI 1943 narrative, chapter 16, one source]
+Houston came through it. She was hit, but the shells did little damage. The Navy's chronology says that of the five hits the Japanese heavy cruisers scored on the Allied ships, four were duds. The bigger problem was that she was nearly out of ammunition, and she still had only two working turrets. ✓ [ONI 1943 narrative, chapter 16 (two hits, little damage); Navy chronology 1942, 27 Feb (one dud on Houston; five hits, four duds). The film doesn't give her number of hits]
 
 She made for Tandjong Priok, the port of Batavia, the city we now call Jakarta. With her was the Australian light cruiser HMAS Perth. ✓ [ONI 1943 narrative; NHHC Online Library names Perth]
 
@@ -195,29 +195,55 @@ Within two days she would be on the bottom of Banten Bay, in the same place wher
 
 > VISUAL: Map card (illustration): Tandjong Priok, then a dotted line west along the north coast of Java to Sunda Strait, the gap between Java and Sumatra. Card: TANDJONG PRIOK · 28 FEBRUARY 1942.
 
-On the afternoon of the twenty-eighth, the order came: Houston, Perth and the Dutch destroyer Evertsen were to leave Java by Sunda Strait, the narrow passage between Java and Sumatra, and get out into the Indian Ocean. ✓ [ONI 1943 narrative, chapter 16; NHHC Online Library: "ordered to leave the area"]
+> VISUAL: From here to the end of the battle, the source on screen is the survivors' own account. Small card at the start: "From the account compiled by Houston's surviving officers, 1942, and their statements of 1945 · U.S. Navy records". Typewriter-style quote cards for the short quoted phrases.
 
-The two cruisers sailed at about twenty past nine that night. ✓ [ONI 1943 narrative, one source: "about 2120"]
+Houston and Perth reached Tandjong Priok around midday on the twenty-eighth. The port had been bombed, and fuelling was slow. While they waited, Houston's crew carried shells forward from the wrecked after turret to the two turrets that still worked. ✓ [Houston reports, 1945 (HyperWar), battle account: "docked about 1300. Shifted ammunition from turret 3 forward"; delays "because of damage ashore from bombings"]
 
-> VISUAL: Slow drift across the chart in the dark. No re-enactment and no AI battle picture.
+That afternoon the order came. Houston, Perth and the Dutch destroyer Evertsen were to leave Java by Sunda Strait, the narrow passage between Java and Sumatra, and get out into the Indian Ocean. ✓ [ONI 1943 narrative, chapter 16; NHHC Online Library: "ordered to leave the area"]
 
-They didn't know that a Japanese invasion force was landing troops on the north-west coast of Java that night, in Banten Bay, right on their path. ✓ [NHHC Online Library; Maritime Executive: "a strong Japanese force supporting an amphibious landing on western Java"]
+The latest message said the only enemy ships nearby were sixty miles away to the north-east, heading east. ✓ [Houston reports, battle account; one source]
 
-Around midnight the two cruisers ran into it. What followed was a night battle against a much larger force. It's now called the Battle of Sunda Strait. ✓ [Stripes; NHHC Online Library: "a valiant night battle against overwhelming odds"; ONI: a sea battle reported "about midnight"]
+The two cruisers sailed that evening. Evertsen couldn't be ready for another hour, so they went without her. ✓ [Houston reports, battle account. Sailing time: survivors' log says about 2000, their battle account about 1930, ONI about 2120, so the film says only "that evening"]
+
+> VISUAL: Slow drift across the dark chart. A small light symbol appears: TOPPERS ISLAND. No re-enactment and no AI battle picture.
+
+At a quarter past eleven that night, with the light on Toppers Island in plain view, Houston's lookouts saw ships ahead. ✓ [Houston reports, battle account: "At 2315 Toppers Island light plainly in view … Sighted ships"]
+
+Whatever the message had said, the enemy was right in their path. A Japanese invasion force was landing troops in Banten Bay, on the north-west tip of Java, that very night. ✓ [NHHC Online Library; Navy chronology 1942: "accidentally encounter Japanese transport force … in Banten Bay"]
+
+Perth, in the lead, flashed a challenge. A Japanese destroyer answered with a red flare. Perth opened fire, and Houston's guns joined in. ✓ [Houston reports, battle account]
+
+> VISUAL: Quote card: "Fight developed into a melee" · Houston's surviving officers, 1942.
+
+What came next, the survivors called a melee. Japanese searchlights lit them up from every side. Houston's guns were firing in every direction, and the range was never more than five thousand yards. That's under three miles. ✓ [Houston reports, battle account: "Fight developed into a melee, Houston guns engaged on all sides, ranges never greater than 5,000 yds."; "illuminated with searchlights from all sides"]
+
+The Navy's own chronology says the two cruisers were attacked by three Japanese cruisers and nine destroyers. ✓ [Navy chronology 1942, 1 March; one source for the numbers]
 
 [PAUSE]
 
-Perth was sunk first. Houston fought on alone, was hit by gunfire and torpedoes, and sank in the early hours of the first of March, 1942. ✓ [NHHC Online Library; Maritime Executive; Stripes: sunk 1 March, Banten Bay] ⚠ [the order of sinking, Perth first, is from general accounts: confirm in DANFS or the H-Gram]
+Here's a detail most retellings leave out. That same chronology records that torpedoes from the Japanese cruiser Mogami sank a Japanese minesweeper and four Japanese transports. In a night battle that close, in a crowded bay, no ship was safe from anyone's torpedoes. ✓ [Navy chronology 1942, 1 March; one source]
+
+> VISUAL: Hold on the dark chart. Nothing moves.
+
+Houston was hit again and again. A shell started a fire in one of her forward turrets, and a magazine was flooded so the fire couldn't reach it. Another of her big turrets was out of the fight. ✓ [Houston reports, battle account; Hamlin statement: turret one "out of action due to a flooded magazine"]
+
+Torpedoes struck her on both sides. Her smaller guns kept firing until the ammunition ran out. The last rounds they fired were star shells, meant for lighting up a target, not for hitting it. ✓ [Houston reports, battle account: "continued to fire until all ammunition expended. Last rounds fired were star shells fired as surface ammunition"]
+
+Then the order came to abandon ship. ✓ [Houston reports, battle account and statements]
+
+[PAUSE]
+
+Perth went down first. Houston followed, after midnight, on the first of March 1942. ✓ [Houston reports: survivors' log, "Perth sunk about 2345 … Houston was sunk … on or about 0040"; battle account: "Perth had sunk about 20 minutes earlier". The two disagree on the time, so the film gives none]
 
 > VISUAL: Black card, white serif: USS HOUSTON (CA-30) · HMAS PERTH · BANTEN BAY · 1 MARCH 1942.
 
-Some accounts, including a 2014 Navy news story, give the date as the twenty-eighth of February. Both are honest. The battle began on the night of the twenty-eighth, and she went down after midnight. ✓ [Navy News 2014: "Feb. 28"; Stripes and Maritime Executive: 1 March]
+Some accounts, including a 2014 Navy news story, give the date as the twenty-eighth of February. Both are honest. The battle began on the night of the twenty-eighth, and she went down after midnight. ✓ [Navy News 2014: "Feb. 28"; Stripes, Maritime Executive and the Navy chronology: 1 March]
 
-Captain Albert Rooks was killed in action. He was later awarded the Medal of Honor for his leadership of Houston in the weeks before her loss. ✓ [NHHC Online Library, Rooks page; Medal of Honor citation, search extract]
+Captain Albert Rooks was killed in action. He was awarded the Medal of Honor for his leadership of Houston between the fourth and the twenty-seventh of February. ✓ [NHHC Online Library, Rooks page; Navy chronology 1942: "during the period between 4 and 27 February"; Maritime Executive 2014]
 
-Perth lost 357 of her crew that night. ✓ [Divernet 2017, one source: confirm with the Royal Australian Navy or the Australian War Memorial] ⚠
+Perth lost 357 of her crew that night. ⚠ [Divernet 2017, one source: confirm with the Royal Australian Navy or the Australian War Memorial]
 
-Evertsen, the Dutch destroyer, sailed later than the cruisers. She was caught by two Japanese warships and ran herself aground on a small island, in a sinking condition. ✓ [ONI 1943 narrative, one source]
+Evertsen sailed later, alone. She was caught by two Japanese warships and ran herself aground on a small island, in a sinking condition. ✓ [ONI 1943 narrative; one source]
 
 ## 06 · LOG ENTRY · 1943
 
@@ -235,21 +261,31 @@ It tells the story of those last hours from the radio messages. Evertsen reporte
 
 More than a year after the battle, the Navy's official history still couldn't say what had happened to one of its best-known ships. ✓ [ONI 1943; inference from its date and wording]
 
-That's our second question answered. The reason was simple. No one who saw the end came home to tell it. The men who survived the sinking were taken prisoner. ✓ [Maritime Executive: 368 "survived and were captured"; Stripes: "fewer than 400 survived"]
+The men who could have told them were prisoners. Navy records say about eleven hundred men were aboard Houston. 368 survived the sinking, and every one of them was captured. ✓ [Maritime Executive citing Navy records; Stripes: "more than 1,000 aboard", "fewer than 400 survived"] ⚠ [the exact 368 is one source: confirm]
 
-> VISUAL: Plain chart card with figures set in type, one at a time.
+> VISUAL: Typewritten quote card: "as compiled by the group of surviving officers in Batavia, Java, about 1 June 1942" · U.S. Navy records, 1945.
 
-Navy records say about eleven hundred men were aboard Houston. 368 survived. All of them became prisoners of war. ✓ [Maritime Executive citing Navy records; Stripes: "more than 1,000 aboard", "fewer than 400 survived"] ⚠ [confirm 368 in DANFS or the H-Gram]
+But they hadn't forgotten. About three months after the sinking, in a prison camp in Batavia, a group of Houston's surviving officers wrote down an account of her last battles, and a log of her last month, from memory. ✓ [Houston reports, 1945: battle account and log "as compiled by the group of surviving officers in Batavia, Java, about 1 June 1942"; survivors' narrative: moved to Bicycle Camp, Batavia, 13 April]
 
-They were held for about three and a half years. Some were sent to work on the Burma–Thailand railway. They were freed in August 1945, and only then could the Navy piece together the story of her last night. ⚠ [University of Houston exhibit and Navy History blog, search extracts only: read both]
+Most of the survivors were then moved on. In October 1942, large groups were sent towards Burma, to work on the Burma–Thailand railway. Others were sent to Japan. ✓ [Houston reports, 1945, survivors' narrative; University of Houston exhibit (x)]
 
-> VISUAL: Text card, in the style of the pinned-comment correction notes: HOW MANY WERE LOST? · "more than seven hundred" · Navy News, 2014 · "more than 650" · U.S. Embassy, via Maritime Executive, 2026.
+They were held for about three and a half years. And all that time, they kept their notes. ✓ [Houston reports, 1945: notes "hoarded and hidden … since 1 March 1942"]
 
-Now, the number lost. And here we want to be straight with you, because the sources don't agree.
+> VISUAL: Typewritten quote card: "rough notes on varied types of paper, which had been hoarded and hidden by officers and men since 1 March 1942" · U.S. Naval Liaison Officer, Calcutta, 9 September 1945.
 
-A U.S. Navy news story in 2014 said more than seven hundred. The U.S. Embassy's announcement in 2026, as reported, said more than six hundred and fifty. We haven't yet found the record that settles it. ✓ [Navy News 2014 via Military.com; Maritime Executive 2026]
+The war ended in August 1945. Between the twenty-eighth of August and the seventh of September, 216 of Houston's sailors and Marines reached Calcutta, in India. The Navy questioned them in hospital there, and its liaison officer sent their papers on to Washington. He described them as "rough notes on varied types of paper, which had been hoarded and hidden by officers and men since 1 March 1942." ✓ [Houston reports, 1945: covering letter, 9 Sept 1945, verbatim; freed August 1945 also in UH exhibit (x) and Navy History blog (x)]
 
-So in this film we say: about seven hundred men were lost with Houston. If you have a record that settles it, put it in the comments and we'll pin it. ⚠ [use "about seven hundred" only if DANFS or the H-Gram supports it]
+[PAUSE]
+
+That's our second answer. The Navy didn't know how Houston was lost because the only people who saw it were prisoners. In the end, the story came home on scraps of paper they'd hidden for three and a half years.
+
+> VISUAL: Text card, in the style of the pinned-comment notes: HOW MANY WERE LOST? · "more than seven hundred" · Navy News, June 2014 · "approximately 700" · Navy release, August 2014 · "approximately 650" · Navy report, as quoted in 2018 · "more than 650" · 2026.
+
+Now, the number lost. Here we want to be straight with you, because even the Navy's own figures don't agree.
+
+In June 2014 a Navy news story said more than seven hundred. Two months later a Navy release said about seven hundred. A Navy report quoted in 2018 said about six hundred and fifty, and that's the figure used in 2026. ✓ [Navy News, 9 Jun 2014; Navy release via Maritime Executive, 19 Aug 2014; Navy report quoted by Military.com, 2018; Maritime Executive and Divernet, 2026]
+
+So in this film we say between six hundred and fifty and seven hundred men were lost with Houston. If you have the record that settles it, put it in the comments and we'll pin it. ✓
 
 > VISUAL: Subscribe card, small and quiet, bottom left.
 
@@ -273,7 +309,9 @@ Some recent reports say she was discovered in 2014. She wasn't. Her position was
 
 Under international custom, the wreck of a warship stays the property of the country it served, wherever she lies. The Navy calls Houston the sovereign property of the United States. Nobody may disturb her without the Navy's permission. ✓ [Navy News 2014; Maritime Executive: "cannot be disturbed without authorization from the U.S. Navy"]
 
-But a wreck is a long way from Washington. She lies close to a busy coast. And a warship is full of metal. ✓ [inference from "a mile off the coast" and "popular dive site"; no depth is stated in any source read: don't give one]
+But a wreck is a long way from Washington. She lies about thirty-eight metres down, close to a busy coast. And a warship is full of metal. ✓ [depth: Divernet, 2 Nov 2026, one source ⚠; "a mile off the coast": Stripes]
+
+According to the diving press, the U.S. Navy officially banned recreational diving on Houston in 1973. Divers kept coming anyway. At some point, the ship's bell was taken, and so was Perth's. ⚠ [Divernet, 2 Nov 2026, one source for both: find a second, or cut]
 
 > VISUAL: A brass trumpet is NOT shown. Text card only.
 
@@ -297,7 +335,9 @@ The job went to Mobile Diving and Salvage Unit One, Company 1-5, working from th
 
 Indonesian navy divers dived with them. An archaeologist from the Navy's history command went too. ✓ [Stripes; Navy News 2014 names Dr Alexis Catsambis]
 
-They began on the tenth of June, and the report says they made 14 dives. ✓ [Stripes] ⚠ [a search extract says "19 dive excursions": the field report settles it. Cut the number if it can't be checked]
+They began on the tenth of June. Over several days they marked both ends of the wreck with buoys and filmed her exposed side and her deck. ✓ [Stripes: began 10 June; Navy release via Maritime Executive, 19 Aug 2014: buoys, video of the port side and deck. The Navy's first release counts 19 dive excursions and the final report, as Stripes quotes it, 14 dives, so the film gives no number]
+
+On the eleventh of June, the team held a wreath-laying for the men lost with her. ✓ [Navy release via Maritime Executive, 2014; one source]
 
 Their brief was to record the battle damage, how the ship lies and where her debris is spread, and any hazards: ordnance, fuel, and any human remains. ✓ [Stripes, quoting the report]
 
@@ -321,7 +361,7 @@ There was something more dangerous, too. Near the dredge, and on the exposed sid
 
 The report's warning was blunt: "As no assessment has been conducted on any of the seemingly intact pieces of ordnance, any such ordnance must be presumed active, and therefore potentially a public safety hazard." ✓ [Stripes, verbatim]
 
-In other words, someone may have been bringing up live wartime shells.
+The Navy's interim findings, released that August, put it more plainly: the evidence suggested someone had been bringing up unexploded ordnance. ✓ [Navy release via Maritime Executive, 19 Aug 2014: "evidence suggests the unauthorized recovery of unexploded ordnance"]
 
 > VISUAL: Survey still of the surface sheen if one exists; else a text card: UP TO 350,000 GALLONS OF FUEL AND DIESEL · ABOUT A QUARTER LOST IN BATTLE DAMAGE.
 
@@ -335,41 +375,45 @@ Every piece of hull cut away makes it a little more likely that the rest finds a
 
 The divers saw no human remains. The report said that any remains would most likely be inside the hull, or buried in the sediment beside it. ✓ [Stripes, quoting the report]
 
-That's why the dredge troubled the Navy most of all. It was being used to get inside.
+And that's why the dredge matters so much. It was being used to get inside.
 
 > VISUAL: Quote card, full screen: the "convincing evidence" sentence.
 
 The final report came out in November 2014. Its conclusion: "The operation produced convincing evidence that the wreck of Houston, which serves as the final resting place for hundreds of sailors, contains potentially live ordnance, is seeping oil and is also being irreparably damaged by the unauthorized disturbance of the site." ✓ [Stripes, verbatim]
 
-An internal Navy memo, according to news reports, went further. It called what they found "conclusive evidence of systematic unauthorized disturbance." ⚠ [USNI and PACOM, search extracts only: read one by hand]
+Those August findings had already called it "conclusive evidence of a pattern of unauthorized disturbance." ✓ [Navy release via Maritime Executive, 19 Aug 2014, verbatim; USNI (x) quotes a July memo as "systematic unauthorized disturbance"]
 
 So, our third question. Who was doing it?
 
-The Navy's report doesn't say, and we won't guess. It found the work and the tools, not the people. What we can say is what happened next. The Navy said that Indonesian naval units would keep chasing suspicious people away from the wreck, and arrest them where they could. ✓ [Stripes: NHHC spokesman Paul Taylor]
+The Navy's report doesn't say, and we won't guess. Its own phrase was "unknown persons". It found the work and the tools, not the people. ✓ [Navy release via Maritime Executive, 2014, and as quoted by Military.com, 2018: "unknown persons"] What we can say is what happened next. The Navy said that Indonesian naval units would keep chasing suspicious people away from the wreck, and arrest them where they could. ✓ [Stripes: NHHC spokesman Paul Taylor]
 
 > VISUAL: Like card, small, bottom right.
 
 If you think more people should know this story, a like helps it reach them. ✓
 
-## 09 · LOG ENTRY · 2016
+## 09 · LOG ENTRY · NOVEMBER 2016
 
-> VISUAL: The Java Sea chart again. The five names from chapter 04 reappear: DE RUYTER · JAVA · KORTENAER · and the British EXETER · ENCOUNTER. Card: THE JAVA SEA · 2016.
+> VISUAL: The Java Sea chart again. The names from chapter 04 reappear: DE RUYTER · JAVA · KORTENAER, then the British EXETER. Card: THE JAVA SEA · NOVEMBER 2016.
 
 Remember those Dutch names from the Battle of the Java Sea? ✓
 
-In 2016, divers returned to the wrecks of the cruisers De Ruyter and Java. They found that the wrecks were gone. Where the ships had lain there were only marks on the seabed. Most of the destroyer Kortenaer was gone too. Two British ships sunk nearby a few days later, the cruiser Exeter and the destroyer Encounter, had been almost entirely removed. ⚠ [search extracts only: Dutch Ministry of Defence statement as reported by CNN, the Guardian and the Telegraph. Read two in full before recording; this paragraph doesn't go in without them]
+In November 2016, ahead of the battle's seventy-fifth anniversary, the Dutch government revealed what a new survey had found. The wrecks of the cruisers De Ruyter and Java were gone. Where they had lain, there were only marks in the seabed. ✓ [Divernet, 22 Nov 2016; USNI Naval History, Feb 2017 (x); Military.com 2018: Dutch ships "plundered by scrappers"]
 
-These were war graves too. They'd been taken apart by people who wanted the metal.
+Sports divers had found them largely intact as recently as 2002. ✓ [Divernet 2016; one source]
+
+The destroyer Kortenaer had been cut up as well; the reports differ on how much of her was left. And the British cruiser Exeter, sunk two days after the battle, was gone too. ✓ [Divernet 2016: Kortenaer "a large section removed", Exeter among the vanished wrecks; USNI (x): Kortenaer "completely gone"; Navy chronology: Exeter sunk 1 March 1942] ⚠ [Exeter: one source read]
+
+These were war graves too. The only explanation anyone could find was illegal salvage, for scrap metal. ✓ [Divernet 2016: "the inevitable conclusion is that the ships have been illegally salvaged for their scrap metal"; Military.com 2018]
 
 > VISUAL: Map card: Perth's marker in Banten Bay, beside Houston's. Card: HMAS PERTH · MAY 2017.
 
-Then there's HMAS Perth, lying not far from Houston in the same bay. In 2017, an Australian and Indonesian survey team found that only about forty per cent of her was left. ✓ [Divernet 2017, citing the Australian National Maritime Museum and Indonesia's ARKENAS] ⚠ [one source read: add the museum's own report]
+Then there's HMAS Perth, lying not far from Houston in the same bay. In 2017 an Australian and Indonesian survey team went down. The museum's interim report said only about forty per cent of her was left, and that some of the removal looked recent. ✓ [Divernet 2017, quoting the Australian National Maritime Museum's director; Military.com 2018: "sections of the Perth missing", nearly 3,000 tons removed] ⚠ [Military.com says "about 60 percent" remained: the film follows the museum's own words, as quoted by Divernet. Check the museum's report]
 
-> VISUAL: Text card: "LARGELY INTACT" · U.S. Navy, 2017.
+> VISUAL: Text card: "MOSTLY UNDISTURBED" · sonar survey, December 2016, as reported in 2017.
 
-And Houston? In 2015 the Navy went back. When it released its review of that survey in 2017, the news was better. The wreck was largely intact, and there was no sign of new salvage since 2014. ⚠ [NHHC release, February 2017, and USNI News, 13 Feb 2017: search extracts only. Read one by hand]
+And Houston? A sonar survey of the bay in December 2016, reported in 2017, found her largely intact. But the Navy's history command warned that the data wasn't detailed enough to show whether small-scale disturbance had carried on. ⚠ [USNI News, 13 Feb 2017, seen twice as search extracts only (survey by the Australian National Maritime Museum and Indonesia's archaeology centre). Read the NHHC release by hand]
 
-So has it stopped? For Houston, the honest answer is that the Navy found no new damage in 2015, and we haven't found a later public survey that says either way. For the ships around her, a great deal was lost for good. ⚠ [depends on the 2017 release; check for any survey after 2015]
+So, has it stopped? Honestly, we can't tell you. No survey since then has been published that says either way. For the ships around her, a great deal has been lost for good. ⚠ [check again before upload for any 2026 assessment results]
 
 > VISUAL: Text card: FEBRUARY 2018 · PERTH'S WRECK BECOMES A PROTECTED MARINE CONSERVATION AREA.
 
@@ -379,13 +423,17 @@ In 2018, Indonesia gave Perth's wreck protection as a marine conservation area, 
 
 > VISUAL: Card: BANTEN BAY · NOVEMBER 2026. Embassy pictures only if the release licenses them (most embassy photos are U.S. government work; check each credit). Otherwise text cards.
 
-This autumn, the story moved again. In October 2026 the U.S. Embassy in Jakarta began a two-year project to protect the wreck, paid for by the State Department's fund for cultural preservation. ⚠ [HeritageDaily, search extract only: find the embassy release]
+This autumn, the story moved again. Indonesia's Ministry of Marine Affairs and Fisheries and the United States launched a programme to protect the wreck, running until mid-2028. It's paid for by a grant of $227,000 from the U.S. government's Ambassadors Fund for Cultural Preservation. ✓ [Divernet, 2 Nov 2026; HeritageDaily (x)]
+
+The idea is simple. Instead of relying only on patrols, it trains people who live on the coast nearby to watch over the wreck. Three community groups, on the islands and harbours around the bay, will monitor the site and report anything suspicious. ✓ [Divernet, 2 Nov 2026: "community-based surveillance"; groups on Panjang, Karangantu and Bojonegara; one source]
 
 In November, after a wreath-laying at Bandar Bakau Jaya harbour, American and Indonesian divers went down together and fixed a commemorative plaque to the seabed beside the wreck. ✓ [Maritime Executive, citing the U.S. Embassy; one source] ⚠ [find the embassy release]
 
 > VISUAL: Quote card: "Placing this plaque is a promise that we will protect this war grave and ensure it remains respected for generations to come." · Chief Warrant Officer Chet Schroeter, U.S. Navy, as reported, November 2026.
 
 A Navy diver who took part said: "Placing this plaque is a promise that we will protect this war grave and ensure it remains respected for generations to come." ✓ [Maritime Executive, verbatim; one source]
+
+That dive was also meant to include a new underwater assessment of the wreck. As we finish this film, the results haven't been published. When they are, we'll put them in the pinned comment. ✓ [Divernet, 2 Nov 2026: the dive "is expected to include an underwater assessment"] ⚠ [check before upload]
 
 [PAUSE]
 
@@ -395,21 +443,21 @@ So here are our three answers.
 
 Who was she? A cruiser that carried a president, led a fleet, and was still fighting when, in the Navy's own words, the situation was hopeless. ✓ [NHHC Online Library: "with the situation in the East Indies now hopeless"]
 
-Why didn't the Navy know what happened to her? Because the only people who saw the end spent the rest of the war as prisoners.
+Why didn't the Navy know what happened to her? Because the only people who saw the end spent the rest of the war as prisoners, keeping her story on hidden scraps of paper.
 
-And who was taking her apart? We don't know, and neither does the Navy's report. What we know is that they brought a dredge, an air line and a new hacksaw, and that the Navy found them because it finally went down to look.
+And who was taking her apart? We don't know. The Navy's word was "unknown persons". What we know is that they brought a dredge, an air line and a new hacksaw, and that the Navy found them because it finally went down to look.
 
 > VISUAL: The 2014 survey image of the hull, holding. Very slow push-in. The water sound from the opening returns.
 
 There's a reason this channel is called Last Sounding. A sounding is a measurement of depth: a line dropped over the side to find out what's below. For a long time, nobody official had dropped that line over Houston. When they finally did, it told them someone was already down there.
 
-The plaque by the wreck now says what the survivors said all along. This is a grave, and the men in it are still standing watch. ✓ [Stripes: association statement] ⚠ [we haven't seen the plaque's wording: if the release gives it, quote it; if not, change to "The plaque is there to say what…"]
+The plaque is there to say what the survivors said all along. This is a grave, and the men in it are still standing watch. ✓ [Stripes: association statement; the plaque's own wording isn't quoted]
 
 > VISUAL: Comment prompt card in the house style.
 
 Here's our question for you. Should wrecks like Houston be left exactly as they are, or should the most important pieces be brought up and kept safe in a museum before someone else gets to them? Tell us what you think below. We read every comment.
 
-> VISUAL: End screen from about 22:30: video 01 (USCGC Tampa) on the left, subscribe on the right. Card text: LAST SOUNDING · No. 02 · USS HOUSTON (CA-30).
+> VISUAL: End screen from about 26:30: video 01 (USCGC Tampa) on the left, subscribe on the right. Card text: LAST SOUNDING · No. 02 · USS HOUSTON (CA-30).
 
 ---
 
@@ -418,7 +466,7 @@ Here's our question for you. Should wrecks like Houston be left exactly as they 
 ```
 In June 2014, U.S. Navy divers went down to the wreck of the heavy cruiser USS Houston (CA-30), sunk with HMAS Perth in the Battle of Sunda Strait on 1 March 1942. It was the Navy's first formal assessment of the wreck. They found missing rivets, missing portholes, a dredge weighted down on the seabed, a surface air line for divers, and a new hacksaw. Someone had been there first.
 
-This film tells who Houston was: flagship of the Asiatic Fleet, the cruiser that carried President Roosevelt four times, and the "Galloping Ghost of the Java Coast". It covers why the Navy still didn't know her fate in 1943, what the 2014 survey found, what happened to the other Java Sea wrecks, and the plaque laid beside her in November 2026.
+This film tells who Houston was: flagship of the Asiatic Fleet, the cruiser that carried President Roosevelt four times, and the "Galloping Ghost of the Java Coast". It tells her last battle in Sunda Strait from her survivors' own reports, and how those reports reached the Navy on scraps of paper hidden for three and a half years. It covers what the 2014 survey found, what happened to the other Java Sea wrecks, and the protection programme and plaque of November 2026.
 
 No one is accused in this film. The Navy's report records unauthorized disturbance and doesn't say who did it.
 
@@ -427,23 +475,27 @@ Where the records disagree, we say so. See the pinned comment.
 Chapters
 0:00 The divers find the tools
 1:55 Houston, 1930
-4:20 War in the East Indies
-6:40 The Battle of the Java Sea
-8:15 Sunda Strait
-10:05 "Nothing further has been heard"
-12:40 A known wreck
-14:25 What the Navy found
-18:35 The Java Sea wrecks
-20:25 The plaque, 2026
+4:00 War in the East Indies
+6:25 The Battle of the Java Sea
+8:20 Sunda Strait
+11:45 "Nothing further has been heard"
+15:20 A known wreck
+17:15 What the Navy found
+21:45 The Java Sea wrecks
+23:45 The plaque, 2026
 
 Sources
 - U.S. Navy, Naval History and Heritage Command: USS Houston (CA-30) site assessment and final report, 2014
 - Stars and Stripes, "Report calls for protection of wreck of USS Houston", 8 December 2014
 - U.S. Navy News, CARAT 2014 dive on USS Houston, June 2014
+- U.S. Navy records: reports and statements of USS Houston's survivors, Calcutta, September 1945
+- The Official Chronology of the U.S. Navy in World War II, 1942
 - Office of Naval Intelligence, Combat Narrative: The Java Sea Campaign, 1943
+- U.S. Navy release on the USS Houston assessment, August 2014 (via Maritime Executive)
 - Naval History and Heritage Command, Online Library: USS Houston (CA-30); Captain Albert H. Rooks
 - Maritime Executive, "U.S. Honors USS Houston War Grave Wreck With Plaque", November 2026
-- Divernet, HMAS Perth survey, June 2017
+- Divernet: Java Sea wrecks (November 2016), HMAS Perth survey (June 2017), USS Houston protection programme (November 2026)
+- Military.com, wrecks raided for scrap, August 2018
 
 Pictures: U.S. Navy and Naval History and Heritage Command photographs, U.S. National Archives. Maps and charts are illustrations made for this film and don't show the wreck's real position.
 
@@ -457,7 +509,8 @@ Narration: AI voice.
 ```
 Where the records disagree, and what we chose:
 
-• How many were lost? A 2014 Navy news story says "more than seven hundred". The U.S. Embassy's 2026 announcement, as reported, says "more than 650". About 1,100 were aboard and 368 survived as prisoners of war.
+• How many were lost? The Navy's own figures differ: "more than seven hundred" (June 2014), "approximately 700" (August 2014), "approximately 650" (as quoted in 2018), and "more than 650" in 2026. We say between 650 and 700. About 1,100 were aboard and 368 survived as prisoners of war.
+• What time did she sink? The survivors' own records disagree, so we give no time: Perth went down first, Houston after midnight on 1 March.
 • 28 February or 1 March? Both appear. The battle began on the night of 28 February; Houston sank after midnight, on 1 March.
 • Was she "discovered in 2014"? No. Her position was known for decades and she was a dive site. 2014 was the Navy's first formal assessment.
 • Who was salvaging her? The Navy's report doesn't say, and neither do we.
@@ -467,68 +520,89 @@ Every fact in the film is checked against the sources in the description. If you
 And if someone in your family served in USS Houston or HMAS Perth, tell us about them below. We read every comment.
 ```
 
-⚠ The first bullet changes once DANFS or the H-Gram is read.
+⚠ Add the November 2026 assessment results here if they're published before upload.
 
 ## Fact check
 
 **Source keys:**
 - **Stripes:** Stars and Stripes, 8 Dec 2014, Matthew M. Burke, quoting the Navy's final report on the 2014 assessment.
 - **NN14:** U.S. Navy News, 9 Jun 2014, via Military.com.
-- **ONI:** Office of Naval Intelligence Combat Narrative, *The Java Sea Campaign*, 1943 (HyperWar mirror).
-- **NHHC-OL:** NHHC Online Library pages on USS Houston (CA-30) and Captain Albert H. Rooks (HyperWar mirror).
-- **ME:** Maritime Executive, 10 Nov 2026.
-- **DN:** Divernet, June 2017.
+- **ME14:** the Navy's interim release of 19 Aug 2014, as published by Maritime Executive ("Sunken Gravesite Identity Confirmed").
+- **HR45:** "Logs and Reports of USS Houston" (HyperWar): the Navy liaison officer's letter from Calcutta, 9 Sept 1945, with the survivors' statements, their reconstructed log for February 1942 and their battle account compiled in Batavia about 1 June 1942. U.S. Navy records.
+- **CHRON:** *The Official Chronology of the U.S. Navy in World War II*, 1942 (HyperWar).
+- **ONI:** Office of Naval Intelligence Combat Narrative, *The Java Sea Campaign*, 1943 (HyperWar).
+- **NHHC-OL:** NHHC Online Library pages on USS Houston (CA-30) and Captain Albert H. Rooks (HyperWar).
+- **ME26:** Maritime Executive, 10 Nov 2026.
+- **DN16 / DN17 / DN26:** Divernet, 22 Nov 2016 (Java Sea wrecks), Jun 2017 (Perth), 2 Nov 2026 (protection programme).
+- **MIL18:** Military.com, 20 Aug 2018 (wrecks raided for scrap; quotes the Navy's 2014 report).
 - **(x):** seen only as a search extract.
 
 | Claim | Sources | Status |
 |---|---|---|
-| Survey began in Banten Bay 10 June 2014; MDSU-1 Co. 1-5; USNS Safeguard; Indonesian navy took part; CARAT | Stripes; NN14 | ✓✓ |
+| Survey began in Banten Bay 10 June 2014; MDSU-1 Co. 1-5; USNS Safeguard; Indonesian navy took part; CARAT | Stripes; NN14; ME14 | ✓✓ |
+| Buoys at both ends; video of the port side and deck | ME14 | ✓ one source |
+| Wreath-laying 11 June 2014 | ME14 | ✓ one source |
+| Number of dives | ME14: 19 dive excursions; Stripes: 14 dives | Conflict: the film gives no number |
 | "First formal site assessment since the ship's discovery decades ago" | Stripes | ✓ one source |
-| Missing rivets, hull pieces, most portholes on the exposed port side | Stripes (report); NHHC interim (x) | ✓ + (x) |
-| Dredge, surface air line, new hacksaw ("recent vandalism") | Stripes (report); field report lists a hacksaw (x) | ✓ + (x). Stripes says "oxygen delivery system": the film says "air line" (neutral) until the field report is read |
+| Missing rivets, hull pieces, most portholes on the exposed port side | Stripes (report); ME14 and MIL18 ("removed hull rivets and a metal plate") | ✓✓ |
+| Dredge, surface air line, new hacksaw ("recent vandalism") | Stripes (report); field report lists a hacksaw (x); ME14 and DN26 (hoses, tools to clear sediment, in extracts) | ✓ + (x). The film says "air line" until the field report is read |
 | Dredge quote, verbatim | Stripes | ✓ |
-| Ordnance by a bag; "presumed active" quote | Stripes | ✓ |
-| Up to 350,000 gallons; about a quarter lost; slicks | Stripes | ✓ one source |
+| Ordnance by a bag; "presumed active" quote | Stripes; ME14: "unauthorized recovery of unexploded ordnance" | ✓✓ |
+| Up to 350,000 gallons; about a quarter lost; slicks | Stripes; ME14 ("active seepage of oil") | ✓✓ for the leak; the figures are one source |
 | No remains seen; quote on hull and sediment | Stripes | ✓ |
 | Final report Nov 2014; "convincing evidence" quote | Stripes; NHHC release (x) | ✓ + (x) |
-| "Systematic unauthorized disturbance" | USNI (x); PACOM (x) | ⚠ read one |
-| 14 dives | Stripes | ⚠ conflicts with "19 dive excursions" (x) |
-| Commissioned June 1930, Newport News; CL-30 to CA-30 | NHHC-OL; ME | ✓✓ |
-| Asiatic Fleet flagship 1931–33; China waters | NHHC-OL; ME | ✓✓ |
-| FDR 1934, 1935, 1938, 1939 | NHHC-OL; ME | ✓✓ |
+| "Conclusive evidence of a pattern of unauthorized disturbance" | ME14 verbatim; USNI (x) "systematic" | ✓ |
+| "Unknown persons" | ME14; MIL18 | ✓✓ |
+| Commissioned June 1930, Newport News; CL-30 to CA-30 | NHHC-OL; ME26 | ✓✓ |
+| Asiatic Fleet flagship 1931–33; China waters | NHHC-OL; ME26 | ✓✓ |
+| FDR 1934, 1935, 1938, 1939 | NHHC-OL; ME26 | ✓✓ |
 | U.S. Fleet flagship Sep–Dec 1938 | NHHC-OL | ✓ one source |
-| Back to Manila November 1940 | NHHC-OL; ME | ✓✓ |
-| Rooks: career; took command 1941; KIA; Medal of Honor | NHHC-OL Rooks page; MoH citation (x) | ✓ + (x). The command date 28 Aug 1941 is (x): the film says "the next year" |
-| Bomb disabled the after turret, 4 Feb 1942 | NHHC-OL; ONI; ME ("a month earlier") | ✓✓ |
-| Tjilatjap, colours half-masted, 6 Feb | NH 82480 caption | ✓ |
-| Still the most powerful ship available | ONI ch. 8 | ✓ one source |
-| Timor convoy bombed 16 Feb; first wave at Houston, no hits; back to Darwin | ONI ch. 11 | ✓ one source. The film avoids ONI's "7 of 44 planes" claim |
-| Darwin bombed 19 Feb 1942 | ONI ch. 11 | ⚠ add a second source (AWM or NHHC) |
-| "Galloping Ghost of the Java Coast" | ME; association newsletter | ✓✓ (origin not claimed) |
-| Battle of the Java Sea 27 Feb; De Ruyter, Java, Kortenaer, Electra, Jupiter lost | NHHC-OL (battle); ONI (list) | ✓ + ⚠ the list from one source: confirm |
-| Two 8-inch hits, little damage; two turrets; low on ammunition | ONI ch. 16 | ✓ one source |
-| Ordered out 28 Feb via Sunda Strait with Perth and Evertsen; sailed about 2120 | ONI; NHHC-OL | ✓✓ (the time is ONI only) |
-| Japanese landing force in Banten Bay; sunk by gunfire and torpedoes | NHHC-OL; ME | ✓✓ |
-| Perth sank first | general accounts | ⚠ confirm in DANFS or the H-Gram |
-| Sank 1 March; "Feb. 28" in NN14 | Stripes; ME; NN14 | ✓ (conflict explained in the film) |
-| Perth lost 357 | DN | ⚠ one source |
+| Back to Manila November 1940 | NHHC-OL; ME26 | ✓✓ |
+| Rooks: career; command 1941; killed in action; Medal of Honor for 4–27 Feb | NHHC-OL; CHRON; ME14 | ✓✓ |
+| Bomb wrecked the after turret, 4 Feb 1942 | NHHC-OL; ONI; CHRON; HR45 log | ✓✓ |
+| 46 killed by the bomb | HR45 log ("Funeral services were held for 46 Houston dead") | ⚠ one source; toll only |
+| Stayed as the most powerful ship available | ONI; CHRON | ✓✓ |
+| Timor convoy bombed 16 Feb; target Houston; her AA fire saved the convoy; back to Darwin | ONI; HR45 log; CHRON | ✓✓ |
+| Darwin bombed 19 Feb 1942 | ONI; CHRON | ✓✓ |
+| "Galloping Ghost of the Java Coast" | ME14; ME26; association newsletter | ✓✓ (origin not claimed) |
+| Battle of the Java Sea 27 Feb; De Ruyter, Java, Kortenaer, Electra, Jupiter lost; Doorman lost with his flagship | ONI; CHRON | ✓✓ |
+| Houston hit, little damage; five Japanese hits, four duds | ONI; CHRON | ✓✓ (no hit count in the film) |
+| Low on ammunition; two turrets | ONI; HR45 battle account | ✓✓ |
+| At Tandjong Priok about midday 28 Feb; port bombed; shells moved forward from turret 3 | HR45 battle account and log | ✓ (primary) |
+| Ordered out via Sunda Strait with Perth and Evertsen | ONI; NHHC-OL; HR45 | ✓✓ |
+| Message: only enemy 60 miles NE heading east | HR45 battle account | ✓ one source |
+| Sailed "that evening"; Evertsen an hour behind | HR45; ONI | ✓✓. The times differ (1930, 2000, 2120): the film gives none |
+| 2315, Toppers Island light, ships sighted; Perth challenged; red flare; Perth opened fire | HR45 battle account | ✓ (primary) |
+| Japanese landing force in Banten Bay; encountered by accident | NHHC-OL; CHRON; ME26 | ✓✓ |
+| "Melee"; searchlights; ranges under 5,000 yards | HR45 battle account | ✓ (primary) |
+| Three cruisers and nine destroyers | CHRON | ✓ one source |
+| Mogami's torpedoes sank a Japanese minesweeper and four transports | CHRON | ✓ one source |
+| Turret fire, magazine flooded; torpedoes both sides; firing until ammunition gone; star shells last | HR45 battle account; Hamlin statement | ✓ (primary) |
+| Perth sank first; Houston after midnight, 1 March | HR45 log and battle account; CHRON; Stripes; ME26 | ✓✓ (times differ: the film gives none) |
+| "Feb. 28" in NN14 | NN14 | ✓ (explained in the film) |
+| Perth lost 357 | DN17 | ⚠ one source |
 | Evertsen beached on an island | ONI | ✓ one source |
 | "Nothing further has been heard of the three ships" | ONI ch. 16 | ✓ verbatim |
-| About 1,100 aboard; 368 survived, all captured | ME; Stripes ("more than 1,000", "fewer than 400") | ✓✓ in substance ⚠ the exact 368 is one source |
-| POWs about 3.5 years; Burma–Thailand railway; freed August 1945 | UH exhibit (x); Navy History blog (x) | ⚠ read both |
-| Lost: "more than seven hundred" vs "more than 650" | NN14; ME | ⚠ conflict stated in the film; settle with DANFS or the H-Gram |
+| About 1,100 aboard; 368 survived, all captured | ME26; Stripes ("more than 1,000", "fewer than 400") | ✓✓ in substance ⚠ the exact 368 is one source |
+| Officers' account compiled in Batavia about 1 June 1942 | HR45 | ✓ (primary) |
+| October 1942: groups sent towards Burma (railway) and to Japan | HR45 survivors' narrative; UH exhibit (x) | ✓ + (x) |
+| Freed August 1945; 216 reached Calcutta 28 Aug–7 Sep; questioned in hospital; notes "hoarded and hidden" | HR45 covering letter; UH exhibit (x); Navy History blog (x) | ✓ + (x) |
+| Lost: "more than seven hundred" / "approximately 700" / "approximately 650" / "more than 650" | NN14; ME14; MIL18; ME26 and DN26 | Conflict stated in the film; "between 650 and 700" |
 | "Still standing watch over Sunda Strait" | Stripes (association statement) | ✓ |
-| Popular dive site; sovereign property | Stripes; NN14; ME | ✓✓ |
+| Popular dive site; sovereign property | Stripes; NN14; ME14 | ✓✓ |
+| Depth about 38 m | DN26 | ⚠ one source |
+| Recreational diving banned by the Navy in 1973; both bells taken | DN26 | ⚠ one source: find a second or cut |
 | 2013 diver, trumpet handed to the Navy | Stripes | ✓ one source, unnamed in the film |
 | Reports of salvage prompted the survey | Stripes; USNI headline (x) | ✓ + (x) |
 | Indonesian units to chase off suspicious people | Stripes (NHHC spokesman) | ✓ one source |
-| 2016: De Ruyter, Java gone; most of Kortenaer; Exeter, Encounter almost entirely removed | Dutch MoD via CNN, Guardian, Telegraph (x) | ⚠ the paragraph stays out until two are read |
-| Perth about 40% left, 2017 | DN (citing ANMM and ARKENAS) | ✓ one source ⚠ |
-| 2015 follow-up: largely intact, no new salvage | NHHC 2017 (x); USNI 2017 (x) | ⚠ read one |
+| Nov 2016: De Ruyter and Java gone, marks in the seabed; Kortenaer cut up; found intact by sports divers in 2002; illegal scrap salvage | DN16; MIL18; USNI (x) | ✓✓ for the loss; details one source |
+| Exeter wreck gone | DN16 | ⚠ one source |
+| Perth about 40% left, some removal recent (2017) | DN17 (museum director quoted); MIL18 says "about 60 percent" | ⚠ conflict: the film follows the museum's words |
+| Houston largely intact, sonar Dec 2016, reported 2017; data can't show small-scale disturbance | USNI 2017 (x, twice) | ⚠ read the NHHC release |
 | Perth conservation area, Feb 2018 | (x) | ⚠ read |
-| Oct 2026 embassy two-year project | HeritageDaily (x) | ⚠ find the embassy release |
-| Nov 2026 plaque, wreath-laying at Bandar Bakau Jaya; Schroeter quote | ME | ✓ one source ⚠ |
-| Never "rust-free", "no corrosion", "discovered in 2014" | the field report not read; ME's "2014" is wrong | Rule |
+| 2026 programme: KKP and the U.S., to mid-2028, $227,000 AFCP grant, community surveillance groups | DN26; HeritageDaily (x) | ✓ + (x) |
+| Nov 2026 plaque after a wreath-laying at Bandar Bakau Jaya; Schroeter quote; an assessment planned on the same dive | ME26; DN26 (planned plaque and assessment) | ✓✓ for the plaque; the quote is one source |
+| Never "rust-free", "no corrosion", "discovered in 2014" | the field report not read; ME26's "2014" is wrong | Rule |
 
 ## Pictures
 
@@ -540,26 +614,26 @@ And if someone in your family served in USS Houston or HMAS Perth, tell us about
   - NH 53590 (5-inch guns, 1932–33);
   - NH 82480 (Tjilatjap, 6 Feb 1942);
   - NH 97916 (Captain Rooks, official photo).
+- **Documents to show as typewritten quote cards:** the 1945 Calcutta letter and the survivors' battle account (U.S. Navy records, public domain). Re-set the text in the house typewriter style; don't screenshot the HyperWar page.
 - **Hold (courtesy items, check the Copyright Owner field):** NH 78368, NH 81592, NH 94180, NH 93163, NH 93160, NH 43649, NH 93156, NH 93157.
-- **The 2014 survey photos and video (U.S. Navy, federal):** download them by hand from DVIDS or NHHC. Check each credit says U.S. Navy. The film's chapters 01 and 08 lean on them. If there isn't enough, use text cards, not illustrations of the finds.
+- **The 2014 survey photos and video (U.S. Navy, federal):** download them by hand from DVIDS or NHHC. Check each credit says U.S. Navy. Chapters 01 and 08 lean on them. If there isn't enough, use text cards, not illustrations of the finds.
 - **Made for the film:** chart-paper maps (Pacific crossing, East Indies, Java Sea, Sunda Strait, Banten Bay without coordinates), quote cards, figure cards, chapter cards. Every map card says "ILLUSTRATION".
-- **Not used:** Stars and Stripes photos (courtesy of a private person), news footage, other channels' video, AI pictures of the battle or the wreck.
+- **Not used:** Stars and Stripes or Divernet photos, news footage, other channels' video, AI pictures of the battle or the wreck.
 
 ## Before recording
 
-1. **Download by hand and read the NHHC 2014 field report** (history.navy.mil, `2014 USS Houston (CA-30) DIVEX Field Report (P).pdf`). It settles:
-   - the number of dives (14 or 19);
-   - "oxygen" or "air" for the surface line;
-   - the hacksaw wording;
-   - whether it says anything about corrosion. The film still says only "new".
-2. **Read NHHC DANFS "Houston III" and the H-Gram on Sunda Strait.** They settle:
-   - the toll (seven hundred or 650), and the 368;
-   - whether Perth sank first;
-   - Rooks's Medal of Honor wording;
-   - the POW years.
-3. **Read the NHHC February 2017 release, or USNI News of 13 Feb 2017,** for the 2015 "largely intact" finding. Check for any survey since.
-4. **Read two of the 2016 reports on the Java Sea wrecks** (Dutch Ministry of Defence, the Guardian, CNN, the Telegraph). Section 09's first paragraph stays out without them.
-5. **Find the U.S. Embassy Jakarta releases** for October and November 2026: the project and the plaque, the plaque's wording, and Schroeter's name and rank.
-6. **Get the 2014 survey pictures** and pick the stills for the rivets, portholes, dredge, hacksaw and ordnance. Where there's no still, keep the text card.
-7. Second sources for: Darwin raid 19 Feb 1942; Perth's 357; the list of ships lost in the Java Sea battle.
-8. Read it aloud once, and rewrite anything that trips the voice.
+Draft 3 closed most of the open lines from sources read in full here: the survivors' 1945 reports, the Navy's 1942 chronology, the Navy's August 2014 release, and the Divernet and Military.com reports. What's still open:
+
+1. **The NHHC 2014 field report** (history.navy.mil, by hand). It settles "oxygen" or "air" for the surface line, the hacksaw wording, and anything about corrosion. The film still says only "new".
+2. **The sonar survey reported in February 2017** (NHHC release or USNI News, by hand), for "largely intact" and the Navy's caution. Chapter 09 leans on it.
+3. **One more source each for:**
+   - Perth's 357 and the 40%;
+   - the 46 killed on 4 February;
+   - the 368;
+   - the 1973 diving ban, the bells and the depth;
+   - the Exeter wreck;
+   - Perth's 2018 conservation area.
+   Cut any line that doesn't get one.
+4. **Before upload, check for the results of the November 2026 assessment.** Update chapter 10 and the pinned comment if they're out.
+5. Get the 2014 survey pictures and pick the stills for the rivets, portholes, dredge, hacksaw and ordnance.
+6. Read it aloud once, and rewrite anything that trips the voice.
