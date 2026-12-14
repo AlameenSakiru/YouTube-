@@ -6,6 +6,11 @@
  "pronNote": "These are the words an AI voice is most likely to say wrong. If a word comes out wrong, type it the way the last column shows and generate that paragraph again.",
  "pron": [
   [
+   "HMAS / USNS",
+   "the letters one by one: H M A S, U S N S (never as a word)",
+   "H M A S / U S N S"
+  ],
+  [
    "Banten",
    "BAHN-ten",
    "Bahn-ten"
@@ -128,6 +133,14 @@
   "Measured, then warm. Read the Navy diver's quote slowly. Leave a beat before \"So here are our three answers,\" then read each answer evenly. Slow and quiet for the sounding paragraph. Leave a beat before \"This is a grave.\" The comment question is warm and direct."
  ],
  "replace": [
+  [
+   "HMAS Perth",
+   "H M A S Perth"
+  ],
+  [
+   "USNS Safeguard",
+   "U S N S Safeguard"
+  ],
   [
    "\"rough notes on varied types of paper, which had been hoarded and hidden by officers and men since 1 March 1942.\"",
    "\"rough notes on varied types of paper, which had been hoarded and hidden by officers and men since the first of March, nineteen forty-two.\""
