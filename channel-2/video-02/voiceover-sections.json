@@ -1,0 +1,289 @@
+{
+ "video": 2,
+ "title": "Navy Divers Went Down to USS Houston. Someone Had Been There First",
+ "folder": "channel-2/video-02/voice",
+ "voice": "The Last Sounding narrator: the same saved voice you used for video 01 (made from the prompt in channel-2/branding/voice-design-prompt.md, a measured British male, mid-fifties). Use the same settings as video 01 so the two films sound like one channel.",
+ "pronNote": "These are the words an AI voice is most likely to say wrong. If a word comes out wrong, type it the way the last column shows and generate that paragraph again.",
+ "pron": [
+  [
+   "Banten",
+   "BAHN-ten",
+   "Bahn-ten"
+  ],
+  [
+   "Sunda Strait",
+   "SOON-duh STRAIT",
+   "Soonda Strait"
+  ],
+  [
+   "Java",
+   "JAH-vuh",
+   "Jah-vuh"
+  ],
+  [
+   "Tjilatjap",
+   "chill-AH-chap",
+   "Chill-ah-chap"
+  ],
+  [
+   "Tandjong Priok",
+   "TAHN-jong PREE-ok",
+   "Tahn-jong Pree-ok"
+  ],
+  [
+   "Batavia",
+   "buh-TAY-vee-uh",
+   "Buh-tay-vee-uh"
+  ],
+  [
+   "Evertsen",
+   "AY-vert-sun",
+   "Ay-vert-sun"
+  ],
+  [
+   "Doorman",
+   "DOOR-mahn",
+   "Door-mahn"
+  ],
+  [
+   "De Ruyter",
+   "duh ROY-ter",
+   "Duh Roy-ter"
+  ],
+  [
+   "Kortenaer",
+   "KOR-tuh-nar",
+   "Kor-tuh-nar"
+  ],
+  [
+   "Mogami",
+   "moh-GAH-mee",
+   "Mo-gah-mee"
+  ],
+  [
+   "Toppers Island",
+   "TOP-ers",
+   "Already spelled for the ear"
+  ],
+  [
+   "Bandar Bakau Jaya",
+   "BAHN-dar BAH-cow JAH-yuh",
+   "Bahn-dar Bah-cow Jah-yuh"
+  ],
+  [
+   "Schroeter",
+   "SHROH-ter",
+   "Shroh-ter"
+  ],
+  [
+   "Calcutta",
+   "kal-KUT-uh",
+   "Kal-kut-uh"
+  ],
+  [
+   "CARAT",
+   "the word \"carat\", like a diamond",
+   "Carrot"
+  ],
+  [
+   "CA-30 / CL-30",
+   "the letters, then thirty: C A thirty, C L thirty",
+   "Already spelled for the ear"
+  ],
+  [
+   "U.S.S. / U.S.",
+   "the letters one by one",
+   "U S S / U S"
+  ]
+ ],
+ "done": [
+  "Every number, year and date is written out in words, and codes are spelled for the ear (C A thirty, Company one-five), so the AI reads them the way a person would. Subtitles and on-screen text use the normal spellings.",
+  "Three dots are not used. Each section's \"How to read it\" line says where to leave a beat, and longer pauses are added in the edit.",
+  "The subscribe ask (section 06), the like ask (section 08) and the comment question (section 10) are part of the script on purpose. There is no ask in the first three minutes.",
+  "Quotes from the Navy's reports and the survivors' notes are set up to be read as quotes: a little slower, without acting them.",
+  "No sound effects, music or tags go into the voice. Sea, wind and music are added in the edit."
+ ],
+ "sections": [
+  {
+   "title": "Someone had been there first",
+   "dir": "Quiet and close, like a diver's first look. Even through the finds; let each one land. Leave a beat before \"Then they found the tools.\" Slow down on \"And a hacksaw. A new one.\" Leave a long beat before \"Someone had been there first.\" Read the three questions plainly: promises, not a trailer.",
+   "paras": [
+    "In June twenty fourteen, a team of U.S. Navy divers went down into Banten Bay, off the western tip of Java. They were there to look at a ship the Navy had lost seventy-two years before.",
+    "She was the heavy cruiser USS Houston. She went down here in March nineteen forty-two with hundreds of her crew, and the Navy treats her as their grave.",
+    "On the hull, the divers found rows of holes where rivets should have been. Large pieces of the hull's metal were missing. On the side of the ship that lies exposed, most of the portholes were gone.",
+    "Then they found the tools.",
+    "A dredge, the kind used to suck away sediment, weighted down with a metal frame and what looked like a cinder block. It gave access to the inside of the hull. A crude hose line, run down from the surface, so that divers could work below for a long time. And a hacksaw. A new one.",
+    "The Navy had come to make its first formal assessment of the wreck. Someone had been there first. And they were still coming back.",
+    "This film asks three questions. Who was she, and how did she end up at the bottom of Banten Bay? Why did the Navy spend years not knowing what had happened to her? And who was taking her apart, and has it stopped?",
+    "To answer them, we have to start where she did. In a shipyard in Virginia."
+   ]
+  },
+  {
+   "title": "A flagship",
+   "dir": "Warmer and lighter: this is her early life. Even through the dates. A little pride on the Roosevelt voyages, never gushing. Drop the voice slightly on the last line, \"He'd been in command only a few months when the war came to the Pacific.\"",
+   "paras": [
+    "USS Houston was built at Newport News, Virginia, and commissioned in June nineteen thirty. She was a Northampton-class cruiser, a little over nine thousand tons.",
+    "She was first listed as a light cruiser. A year later the Navy reclassified her as a heavy cruiser, and her hull number changed from C L thirty to C A thirty. That's the name the divers used in twenty fourteen: Houston, C A thirty.",
+    "In early nineteen thirty-one she crossed the Pacific to become the flagship of the Asiatic Fleet, the small American force based in the Philippines and on the China coast. Until late nineteen thirty-three she spent much of her time in Chinese waters, protecting American interests during the fighting between China and Japan.",
+    "A flagship is the ship the admiral lives in. It carries his staff, his flag and his signals.",
+    "Then came a different kind of duty. President Franklin Roosevelt sailed in Houston in nineteen thirty-four, in nineteen thirty-five, in nineteen thirty-eight and again in nineteen thirty-nine.",
+    "From September to December nineteen thirty-eight she was flagship of the whole United States Fleet.",
+    "So by nineteen forty this was one of the best-known ships in the Navy. She'd carried a president and flown the flags of fleets.",
+    "In November nineteen forty she went back to Manila, as flagship of the Asiatic Fleet for a second time.",
+    "The next year she got a new commanding officer, Captain Albert Rooks. He'd commanded submarines as a young officer, and had served at the Naval Academy and the Naval War College.",
+    "He'd been in command only a few months when the war came to the Pacific."
+   ]
+  },
+  {
+   "title": "Under the bombs",
+   "dir": "Brisk and clear: the war arrives. Give the toll its weight, then move on; no lingering. A beat before \"So she stayed.\" A little warmth on the nickname, and a small smile on \"kept going back out.\"",
+   "paras": [
+    "When Japan went to war with the United States in December nineteen forty-one, Houston was sent south, away from the Philippines, to the waters of the Dutch East Indies and northern Australia.",
+    "The islands we now call Indonesia were then a Dutch colony. Japan's forces were moving south to take them. American, British, Dutch and Australian ships came together to try to stop them.",
+    "In that mixed force, Houston was the heaviest ship.",
+    "On the fourth of February nineteen forty-two, the Allied cruisers were at sea north of Bali, heading to attack a Japanese convoy, when they were caught by Japanese bombers. One bomb hit Houston near her stern. It wrecked her after turret, one of the three turrets that carried her eight-inch guns.",
+    "Nearly fifty of her men were killed. She put into the port of Tjilatjap, on Java's south coast.",
+    "She was still seaworthy. And with one turret gone, she was still the most powerful Allied ship in the area. So she stayed.",
+    "In the middle of February she was sent to escort a convoy of troops from Darwin, in northern Australia, to the island of Timor. On the second day out, the convoy was bombed. The survivors' log says the bombers' target was Houston. The Navy's chronology credits her anti-aircraft fire with saving the convoy.",
+    "The convoy was ordered back to Darwin. Houston refuelled and headed west to rejoin the fleet. The next day, Darwin itself was bombed.",
+    "Somewhere in these weeks the ship picked up a nickname: the Galloping Ghost of the Java Coast. Her survivors' association used it for decades, and it was used again when the plaque was laid in twenty twenty-six.",
+    "No one has been able to tell us for certain who first said it. But the name fits a ship that kept turning up, damaged and short of everything, and kept going back out."
+   ]
+  },
+  {
+   "title": "The Java Sea",
+   "dir": "Steady, like explaining a hard situation. Read the five ship names evenly, one at a time. Stress \"Keep those Dutch names in mind.\" Leave a beat before the last paragraph, and read \"Within two days\" low and quiet.",
+   "paras": [
+    "By late February, a Japanese invasion force was heading for Java itself. The Allied ships that were left came together under a Dutch admiral, Karel Doorman, to stop it.",
+    "On the twenty-seventh of February they found it. The fight that followed is called the Battle of the Java Sea. It went on for hours, into the night.",
+    "The Allies lost two Dutch cruisers, De Ruyter and Java, and three destroyers: the Dutch Kortenaer and the British Electra and Jupiter. Admiral Doorman was lost with his flagship.",
+    "Keep those Dutch names in mind. They come back later in this story, in a way nobody in nineteen forty-two could have imagined.",
+    "Houston came through it. She was hit, but the shells did little damage. The Navy's chronology says that of the five hits the Japanese heavy cruisers scored on the Allied ships, four were duds. The bigger problem was that she was nearly out of ammunition, and she still had only two working turrets.",
+    "She made for Tandjong Priok, the port of Batavia, the city we now call Jakarta. With her was the Australian light cruiser HMAS Perth.",
+    "The Allied striking force had been broken into pieces, and those pieces were now on opposite sides of a sea the enemy controlled.",
+    "Within two days she would be on the bottom of Banten Bay, in the same place where, seventy-two years later, the Navy's divers would find that hacksaw."
+   ]
+  },
+  {
+   "title": "Sunda Strait",
+   "dir": "Lower and slower: the heart of the film. Read the times and the survivors' phrases (\"a melee\", the star shells) plainly, without drama. Leave a beat after \"the enemy was right in their path.\" The Mogami paragraph is a calm aside. Slow down from \"Houston was hit again and again\" to the end. Leave a long silence after \"Then the order came to abandon ship.\" Read the last part as careful, factual observations.",
+   "paras": [
+    "Houston and Perth reached Tandjong Priok around midday on the twenty-eighth. The port had been bombed, and fuelling was slow. While they waited, Houston's crew carried shells forward from the wrecked after turret to the two turrets that still worked.",
+    "That afternoon the order came. Houston, Perth and the Dutch destroyer Evertsen were to leave Java by Sunda Strait, the narrow passage between Java and Sumatra, and get out into the Indian Ocean.",
+    "The latest message said the only enemy ships nearby were sixty miles away to the north-east, heading east.",
+    "The two cruisers sailed that evening. Evertsen couldn't be ready for another hour, so they went without her.",
+    "At a quarter past eleven that night, with the light on Toppers Island in plain view, Houston's lookouts saw ships ahead.",
+    "Whatever the message had said, the enemy was right in their path. A Japanese invasion force was landing troops in Banten Bay, on the north-west tip of Java, that very night.",
+    "Perth, in the lead, flashed a challenge. A Japanese destroyer answered with a red flare. Perth opened fire, and Houston's guns joined in.",
+    "What came next, the survivors called a melee. Japanese searchlights lit them up from every side. Houston's guns were firing in every direction, and the range was never more than five thousand yards. That's under three miles.",
+    "The Navy's own chronology says the two cruisers were attacked by three Japanese cruisers and nine destroyers.",
+    "Here's a detail most retellings leave out. That same chronology records that torpedoes from the Japanese cruiser Mogami sank a Japanese minesweeper and four Japanese transports. In a night battle that close, in a crowded bay, no ship was safe from anyone's torpedoes.",
+    "Houston was hit again and again. A shell started a fire in one of her forward turrets, and a magazine was flooded so the fire couldn't reach it. Another of her big turrets was out of the fight.",
+    "Torpedoes struck her on both sides. Her smaller guns kept firing until the ammunition ran out. The last rounds they fired were star shells, meant for lighting up a target, not for hitting it.",
+    "Then the order came to abandon ship.",
+    "Perth went down first. Houston followed, after midnight, on the first of March nineteen forty-two.",
+    "Some accounts, including a twenty fourteen Navy news story, give the date as the twenty-eighth of February. Both are honest. The battle began on the night of the twenty-eighth, and she went down after midnight.",
+    "Captain Albert Rooks was killed in action. He was awarded the Medal of Honor for his leadership of Houston between the fourth and the twenty-seventh of February.",
+    "Perth lost more than three hundred and fifty men that night.",
+    "Evertsen sailed later, alone. She was caught by two Japanese warships and ran herself aground on a small island, in a sinking condition."
+   ]
+  },
+  {
+   "title": "Nothing further has been heard",
+   "dir": "Subdued. Read the 1943 line as a quote, flat and slightly slower, then leave a long beat. Quietly moved, never sentimental, on the hidden notes. Read the Calcutta quote slowly. The toll paragraph is honest and level. The subscribe ask is warm and brief.",
+   "paras": [
+    "The U.S. Navy published its own account of the Java Sea campaign in nineteen forty-three. It was written for officers, from the reports that had reached Washington.",
+    "It tells the story of those last hours from the radio messages. Evertsen reported that she had beached herself. Then this line:",
+    "\"Nothing further has been heard of the three ships.\"",
+    "More than a year after the battle, the Navy's official history still couldn't say what had happened to one of its best-known ships.",
+    "The men who could have told them were prisoners. Navy records say about eleven hundred men were aboard Houston. Three hundred and sixty-eight survived the sinking, and every one of them was captured.",
+    "But they hadn't forgotten. About three months after the sinking, in a prison camp in Batavia, a group of Houston's surviving officers wrote down an account of her last battles, and a log of her last month, from memory.",
+    "Most of the survivors were then moved on. In October nineteen forty-two, large groups were sent towards Burma, to work on the Burma–Thailand railway. Others were sent to Japan.",
+    "They were held for about three and a half years. And all that time, they kept their notes.",
+    "The war ended in August nineteen forty-five. Between the twenty-eighth of August and the seventh of September, two hundred and sixteen of Houston's sailors and Marines reached Calcutta, in India. The Navy questioned them in hospital there, and its liaison officer sent their papers on to Washington. He described them as \"rough notes on varied types of paper, which had been hoarded and hidden by officers and men since the first of March, nineteen forty-two.\"",
+    "That's our second answer. The Navy didn't know how Houston was lost because the only people who saw it were prisoners. In the end, the story came home on scraps of paper they'd hidden for three and a half years.",
+    "Now, the number lost. Here we want to be straight with you, because even the Navy's own figures don't agree.",
+    "In June twenty fourteen a Navy news story said more than seven hundred. Two months later a Navy release said about seven hundred. A Navy report quoted in twenty eighteen said about six hundred and fifty, and that's the figure used in twenty twenty-six.",
+    "So in this film we say between six hundred and fifty and seven hundred men were lost with Houston. If you have the record that settles it, put it in the comments and we'll pin it.",
+    "If you're finding this useful, subscribing is the best way to help a small channel like this keep making them. Each film takes weeks of checking.",
+    "After the war, families and survivors formed an association. Their phrase for the men still aboard was that they are \"still standing watch over Sunda Strait.\"",
+    "And for the next seventy years, the ship they were standing watch over lay a mile off the coast of Java."
+   ]
+  },
+  {
+   "title": "Never really lost",
+   "dir": "Engaged, like correcting a common myth. Clear on \"She wasn't.\" Even through the law. The trumpet paragraph is neutral: nobody is being blamed. Leave a beat before \"So in 2014, the Navy decided to go and look for itself.\"",
+   "paras": [
+    "Here's something the internet often gets wrong. The wreck of USS Houston was never really lost.",
+    "Some recent reports say she was discovered in twenty fourteen. She wasn't. Her position was known for decades before that, and she'd become a popular dive site.",
+    "Under international custom, the wreck of a warship stays the property of the country it served, wherever she lies. The Navy calls Houston the sovereign property of the United States. Nobody may disturb her without the Navy's permission.",
+    "But a wreck is a long way from Washington. She lies nearly forty metres down, close to a busy coast. And a warship is full of metal.",
+    "Divers had been going down to her since at least the nineteen seventies. At some point her bell was taken, and so was Perth's.",
+    "In twenty thirteen, a diver from Australia, with family ties to HMAS Perth, went down to Houston and brought up several things, including a trumpet. He later put some of them back, and handed the trumpet to the U.S. Navy. It's now held by the Navy's history command in Washington.",
+    "He's not the story here. But it shows how ordinary it had become to bring things up from this ship.",
+    "By then, the families and survivors had been hearing a worse story for years: reports that someone was salvaging her for scrap.",
+    "So in twenty fourteen, the Navy decided to go and look for itself."
+   ]
+  },
+  {
+   "title": "What the Navy found",
+   "dir": "Slow and careful on the dive. Let the list of finds come one item at a time, with a small beat between them. Read the report quotes as quotes, a little slower. Leave a beat after \"It was going on now.\" Quiet and respectful on the remains paragraph. Plain and fair on \"unknown persons\": no accusation. The like ask is warm and brief.",
+   "paras": [
+    "The job went to Mobile Diving and Salvage Unit One, Company one-five, working from the rescue and salvage ship USNS Safeguard. It was part of an annual training exercise with Indonesia called CARAT.",
+    "Indonesian navy divers dived with them. An archaeologist from the Navy's history command went too.",
+    "They began on the tenth of June. Over several days they marked both ends of the wreck with buoys and filmed her exposed side and her deck.",
+    "On the eleventh of June, the team held a wreath-laying for the men lost with her.",
+    "Their brief was to record the battle damage, how the ship lies and where her debris is spread, and any hazards: ordnance, fuel, and any human remains.",
+    "Here's what they found. Missing rivets. Large pieces of the hull gone. Most of the portholes on the exposed side removed.",
+    "Think about what that means. A porthole is a heavy metal ring bolted into the hull. Rivets hold the plates together. This isn't a souvenir hunter picking up a cup. It's work: slow, heavy, underwater work, done by people who came prepared.",
+    "And they came back. The Navy's report describes the dredge like this:",
+    "\"The condition of the dredge indicates it has been present on site for some time, while it is still being weighed down by a rectangular metal frame and what may be an adjacent cinder block, suggesting its continued use.\"",
+    "The dredge gave access inside the hull. The hose line let divers work below for long periods. And the new hacksaw told the Navy that this wasn't old history. It was going on now.",
+    "There was something more dangerous, too. Near the dredge, and on the exposed side, divers found piles of shells and ordnance, some next to a bag tied ready to haul them up.",
+    "The report's warning was blunt: \"As no assessment has been conducted on any of the seemingly intact pieces of ordnance, any such ordnance must be presumed active, and therefore potentially a public safety hazard.\"",
+    "The Navy's interim findings, released that August, put it more plainly: the evidence suggested someone had been bringing up unexploded ordnance.",
+    "And there's the oil. The report says Houston went down with as much as three hundred and fifty thousand gallons of fuel and diesel oil, and that about a quarter of it was lost in the battle. That leaves a great deal still inside her. The divers saw oil slicks on the surface.",
+    "Every piece of hull cut away makes it a little more likely that the rest finds a way out.",
+    "The divers saw no human remains. The report said that any remains would most likely be inside the hull, or buried in the sediment beside it.",
+    "And that's why the dredge matters so much. It was being used to get inside.",
+    "The final report came out in November twenty fourteen. Its conclusion: \"The operation produced convincing evidence that the wreck of Houston, which serves as the final resting place for hundreds of sailors, contains potentially live ordnance, is seeping oil and is also being irreparably damaged by the unauthorized disturbance of the site.\"",
+    "Those August findings had already called it \"conclusive evidence of a pattern of unauthorized disturbance.\"",
+    "So, our third question. Who was doing it?",
+    "The Navy's report doesn't say, and we won't guess. Its own phrase was \"unknown persons\". It found the work and the tools, not the people. What we can say is what happened next. The Navy said that Indonesian naval units would keep chasing suspicious people away from the wreck, and arrest them where they could.",
+    "If you think more people should know this story, a like helps it reach them."
+   ]
+  },
+  {
+   "title": "The other wrecks",
+   "dir": "Measured. A small lift on \"Remember those Dutch names?\" Let \"The wrecks of the cruisers De Ruyter and Java were gone\" land, then a beat. Honest and even on \"has it stopped\": no false comfort.",
+   "paras": [
+    "Remember those Dutch names from the Battle of the Java Sea?",
+    "In November twenty sixteen, ahead of the battle's seventy-fifth anniversary, the Dutch government revealed what a new survey had found. The wrecks of the cruisers De Ruyter and Java were gone. Where they had lain, there were only marks in the seabed.",
+    "Sports divers had found them largely intact as recently as two thousand and two.",
+    "The destroyer Kortenaer had been cut up as well, and the British cruiser Exeter's wreck had been hit too.",
+    "These were war graves too. The only explanation anyone could find was illegal salvage, for scrap metal.",
+    "Then there's HMAS Perth, lying not far from Houston in the same bay. When Australian and Indonesian archaeologists surveyed her in twenty seventeen, they found that most of her had been cut away. The museum's interim report said only about forty per cent was left, and some of the removal looked recent.",
+    "And Houston? She's still there, which is more than can be said for some of the ships she fought beside. Navy divers reached her deck again in November twenty twenty-six.",
+    "So, has it stopped? Honestly, nobody has published proof either way. What we do know is that in twenty twenty-six the United States and Indonesia judged the threat real enough to start paying for people to watch over her."
+   ]
+  },
+  {
+   "title": "Still standing watch",
+   "dir": "Measured, then warm. Read the Navy diver's quote slowly. Leave a beat before \"So here are our three answers,\" then read each answer evenly. Slow and quiet for the sounding paragraph. Leave a beat before \"This is a grave.\" The comment question is warm and direct.",
+   "paras": [
+    "This autumn, the story moved again. Indonesia's Ministry of Marine Affairs and Fisheries and the United States launched a programme to protect the wreck, running until mid twenty twenty-eight. It's paid for by a grant of two hundred and twenty-seven thousand dollars from the U.S. government's Ambassadors Fund for Cultural Preservation.",
+    "The idea is simple. Instead of relying only on patrols, it trains people who live on the coast nearby to watch over the wreck. Three community groups, on the islands and harbours around the bay, will monitor the site and report anything suspicious.",
+    "In early November, after a wreath-laying at Bandar Bakau Jaya harbour, American and Indonesian divers went down together and fixed a commemorative plaque to the seabed beside the wreck.",
+    "A Navy diver who took part said: \"Placing this plaque is a promise that we will protect this war grave and ensure it remains respected for generations to come.\"",
+    "That dive was also meant to assess and record the wreck's condition. As we finish this film, the results haven't been published. When they are, we'll put them in the pinned comment.",
+    "So here are our three answers.",
+    "Who was she? A cruiser that carried a president, led a fleet, and was still fighting when, in the Navy's own words, the situation was hopeless.",
+    "Why didn't the Navy know what happened to her? Because the only people who saw the end spent the rest of the war as prisoners, keeping her story on hidden scraps of paper.",
+    "And who was taking her apart? We don't know. The Navy's word was \"unknown persons\". What we know is that they brought a dredge, a hose line from the surface and a new hacksaw, and that the Navy found them because it finally went down to look.",
+    "There's a reason this channel is called Last Sounding. A sounding is a measurement of depth: a line dropped over the side to find out what's below. For a long time, nobody official had dropped that line over Houston. When they finally did, it told them someone was already down there.",
+    "The plaque is there to say what the survivors said all along. This is a grave, and the men in it are still standing watch.",
+    "Here's our question for you. Should wrecks like Houston be left exactly as they are, or should the most important pieces be brought up and kept safe in a museum before someone else gets to them? Tell us what you think below. We read every comment."
+   ]
+  }
+ ]
+}
