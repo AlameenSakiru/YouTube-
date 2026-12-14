@@ -197,7 +197,8 @@ def base_chart(chart, data, land_key, title=None, credit=True, grid=1.0, seed=3,
         d.line([(x, 74), (x, h - 74)], fill=INK + (38,), width=2)
         d.line([(x, 56), (x, 92)], fill=INK + (255,), width=3)
         d.line([(x, h - 92), (x, h - 56)], fill=INK + (255,), width=3)
-        lab = f"{abs(lon):g}°{'W' if lon < 0 else ('E' if lon > 0 else '')}"
+        ln = (lon + 180) % 360 - 180 if lon > 180 else lon  # charts that cross 180°
+        lab = f"{abs(ln):g}°{'W' if ln < 0 else ('E' if ln > 0 else '')}"
         if 160 < x < w - 160:
             draw_text(d, x + 10, 128, lab, f, INK + (200,), tracking=2)
         lon += g

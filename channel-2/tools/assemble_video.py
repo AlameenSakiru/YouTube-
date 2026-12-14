@@ -1,7 +1,10 @@
 """Assemble Last Sounding video 01 from the voiceover, the script and the graphics.
 
 usage:
-  python3 assemble_video.py VOICE_WAV TIMING_JSON WORK_DIR OUT_MP4 [--draft]
+  python3 assemble_video.py VOICE_WAV TIMING_JSON WORK_DIR OUT_MP4 [--draft] [--video=video-02]
+
+--video   which film to build (default video-01). For any other film the shot
+          table, stand-ins and end-screen text come from tools/shots_vNN.py.
 
 VOICE_WAV    the finished voiceover (section 06 already spliced in)
 TIMING_JSON  transcribe_voice.py output for VOICE_WAV
@@ -22,8 +25,11 @@ What it does
 import difflib
 import glob
 import hashlib
+import importlib
 import json
 import math
+
+import numpy as np
 import os
 import re
 import subprocess
@@ -47,6 +53,11 @@ PAUSE_GAP = 1.0
 LAST_PAUSE_GAP = 4.0
 END_SCREEN_MIN = 20.0
 XF = 0.5  # dissolve between steps inside a shot
+VIDEO = "video-01"
+MAX_SCALE = None  # cap on how far an archive photo is enlarged (None: fill the frame)
+END_TITLE = "LOST SHIPS, TOLD FROM THE RECORDS"
+END_LINE = "IN THE COMMENTS: DID SOMEONE IN YOUR FAMILY SERVE AT SEA IN THE FIRST WORLD WAR?"
+END_BOX = "NEXT FILM"
 
 
 # ---------------------------------------------------------------- shots
@@ -158,6 +169,8 @@ def archive_frame(f, desc):
         ph = ImageOps.exif_transpose(Image.open(path)).convert("RGB")
         box_w, box_h = W - 420, H - 360
         s = min(box_w / ph.width, box_h / ph.height)
+        if MAX_SCALE:
+            s = min(s, MAX_SCALE)
         ph = ph.resize((int(ph.width * s), int(ph.height * s)), Image.LANCZOS)
         x, y = (W - ph.width) // 2, (H - ph.height) // 2
         shadow = Image.new("L", (ph.width + 80, ph.height + 80), 0)
@@ -188,17 +201,19 @@ def end_screen():
     img = frame(paper())
     d = ImageDraw.Draw(img)
     draw_text(d, W / 2, 330, "Last Sounding", font(SERIF, 170), INK, align="c")
-    draw_text(d, W / 2, 440, "LOST SHIPS, TOLD FROM THE RECORDS", font(COND, 64), OX, tracking=16, align="c")
+    draw_text(d, W / 2, 440, END_TITLE, font(COND, 64), OX, tracking=16, align="c")
     # guides where YouTube's end-screen elements go (added in YouTube Studio)
     bx0, by0, bw = 420, 640, 1700
     bh = int(bw * 9 / 16)
     d.rectangle([bx0, by0, bx0 + bw, by0 + bh], outline=INK, width=6)
-    draw_text(d, bx0 + bw / 2, by0 + bh / 2 + 30, "NEXT FILM", font(COND, 90), MUTED, tracking=20, align="c")
+    draw_text(d, bx0 + bw / 2, by0 + bh / 2 + 30, END_BOX, font(COND, 90), MUTED, tracking=20, align="c")
     cx, cy, r = 2880, by0 + bh / 2, 340
     d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=INK, width=6)
     draw_text(d, cx, cy + 30, "SUBSCRIBE", font(COND, 90), MUTED, tracking=20, align="c")
-    draw_text(d, W / 2, H - 230, "IN THE COMMENTS: DID SOMEONE IN YOUR FAMILY SERVE AT SEA IN THE FIRST WORLD WAR?",
-              font(COND, 62), INK, tracking=6, align="c")
+    fl = font(COND, 62)
+    while text_width(fl, END_LINE, 6) > W - 400:
+        fl = font(COND, fl.size - 2)
+    draw_text(d, W / 2, H - 230, END_LINE, fl, INK, tracking=6, align="c")
     return img
 
 
@@ -380,6 +395,38 @@ class Aligner:
         return max(prev_end, seg["start"] - 0.15) if seg["start"] - prev_end < 0.3 else seg["start"] - 0.15
 
 
+VOICE = None  # the voiceover WAV, for snapping silences inserted mid-segment to a real pause
+
+
+def snap_to_silence(t, reach=0.8, floor_db=-45.0, min_len=0.12):
+    """The middle of the silence nearest t (within reach), or t if there is none or no voice file."""
+    if not VOICE:
+        return t
+    import soundfile as sf
+    sr = sf.info(VOICE).samplerate
+    a, _ = sf.read(VOICE, start=max(0, int((t - reach) * sr)), stop=int((t + reach) * sr), dtype="float32")
+    if a.ndim > 1:
+        a = a.mean(1)
+    h = int(sr * 0.01)
+    n = len(a) // h
+    db = 20 * np.log10(np.sqrt((a[:n * h].reshape(n, h) ** 2).mean(1)) + 1e-9)
+    t0 = max(0.0, t - reach)
+    best, i = None, 0
+    while i < n:
+        if db[i] <= floor_db:
+            j = i
+            while j < n and db[j] <= floor_db:
+                j += 1
+            if (j - i) * 0.01 >= min_len:
+                mid = t0 + (i + j) / 2 * 0.01
+                if best is None or abs(mid - t) < abs(best - t):
+                    best = mid
+            i = j
+        else:
+            i += 1
+    return best if best is not None else t
+
+
 def build_timeline(script_path, timing):
     segs = json.load(open(timing))
     ev = parse_script(script_path)
@@ -418,6 +465,8 @@ def build_timeline(script_path, timing):
             gt = 0.0
         else:
             gt = al.gap_point(nxt["seg"]) if nxt["seg"] else nxt["t"] - 0.15
+            if any(sg["start"] + 0.05 < gt < sg["end"] - 0.05 for sg in segs):
+                gt = snap_to_silence(gt)  # mid-segment: move the cut into the pause between sentences
         sec = SECTION_GAP if e["k"] == "section" else (LAST_PAUSE_GAP if i == pauses[-1] else PAUSE_GAP)
         e["gap"] = (gt, sec)
         gaps.append((gt, sec, e["k"], i))
@@ -440,6 +489,9 @@ def build_timeline(script_path, timing):
                 print("WARNING: no shot for visual:", e["text"][:80])
                 continue
             nxt_i = next((j for j in range(i + 1, len(ev)) if ev[j]["k"] == "para" and ev[j]["t"] is not None), None)
+            if nxt_i is None:  # a note after the last line (the end screen): starts as the voice ends
+                shots.append({"start": remap(segs[-1]["end"]) + 0.5, "frames": spec, "note": e["text"]})
+                continue
             t = ev[nxt_i]["t"]
             st = remap(t)
             # a [PAUSE] between this note and its narration: the picture starts with the pause
@@ -651,8 +703,26 @@ def write_srt(caps, path, total):
     open(path, "w", encoding="utf-8").write("\n".join(out))
 
 
+def configure(video):
+    """Point the build at another film: its folders, and its shot table from tools/shots_vNN.py."""
+    global VIDEO, VID, MADE, ARCH, SHOTS, STAND_INS, MAX_SCALE, END_TITLE, END_LINE, END_BOX
+    VIDEO = video
+    VID = os.path.join(HERE, "..", video)
+    MADE = os.path.join(VID, "images", "made")
+    ARCH = os.path.join(VID, "images", "archive")
+    if video != "video-01":
+        cfg = importlib.import_module("shots_v" + video.split("-")[-1])
+        SHOTS, STAND_INS = cfg.SHOTS, cfg.STAND_INS
+        MAX_SCALE = getattr(cfg, "MAX_SCALE", None)
+        END_TITLE = getattr(cfg, "END_TITLE", END_TITLE)
+        END_LINE = getattr(cfg, "END_LINE", END_LINE)
+        END_BOX = getattr(cfg, "END_BOX", END_BOX)
+
+
 def main(voice, timing, work, out_mp4, draft=False):
+    global VOICE
     os.makedirs(work, exist_ok=True)
+    VOICE = voice
     segs, ev, gaps, shots, caps, remap = build_timeline(os.path.join(VID, "script.md"), timing)
     voice_len = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of",
                                       "csv=p=0", voice], capture_output=True, text=True).stdout)
@@ -684,7 +754,7 @@ def main(voice, timing, work, out_mp4, draft=False):
 
     # shot list
     with open(base + "_shot-list.md", "w", encoding="utf-8") as f:
-        f.write("# Video 01 · shot list (as assembled)\n\n| # | Start | Length | Picture | Script note |\n|---|---|---|---|---|\n")
+        f.write(f"# Video {VIDEO[-2:]} · shot list (as assembled)\n\n| # | Start | Length | Picture | Script note |\n|---|---|---|---|---|\n")
         for i, s in enumerate(shots):
             pics = []
             for kind, src, ov in s["frames"]:
@@ -725,4 +795,7 @@ def main(voice, timing, work, out_mp4, draft=False):
 
 if __name__ == "__main__":
     a = [x for x in sys.argv[1:] if not x.startswith("--")]
+    for x in sys.argv[1:]:
+        if x.startswith("--video="):
+            configure(x.split("=", 1)[1])
     main(*a[:4], draft="--draft" in sys.argv)
