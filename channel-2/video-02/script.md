@@ -1,6 +1,6 @@
 # Video 02: USS Houston (CA-30)
 
-**Last Sounding, film No. 02.** Draft 1, 13 December 2026. Written from [research/houston-research-01.md](research/houston-research-01.md) plus four extra reads this session: the 1943 ONI Combat Narrative chapters on February 1942 (HyperWar), the NHHC Online Library page on Captain Rooks (HyperWar), and search extracts on the prisoners of war and the 2014 identification.
+**Last Sounding, film No. 02.** Draft 2, 14 December 2026 (tightened chapter 02, a re-hook before Sunda Strait, unsourced lines cut). Written from [research/houston-research-01.md](research/houston-research-01.md) plus four extra reads this session: the 1943 ONI Combat Narrative chapters on February 1942 (HyperWar), the NHHC Online Library page on Captain Rooks (HyperWar), and search extracts on the prisoners of war and the 2014 identification.
 
 Lines marked ⚠ depend on a source no one has read in full here, or on figures that disagree. **Most of the open items are settled by one document, the NHHC 2014 field report, which has to be downloaded by hand** (see "Before recording").
 
@@ -115,13 +115,11 @@ In early 1931 she crossed the Pacific to become the flagship of the Asiatic Flee
 
 > VISUAL: NHHC NH 53590, her 5-inch guns firing in anti-aircraft practice off Chefoo, China, 1932–33.
 
-A flagship is the ship the admiral lives in. It carries his staff, his flag and his signals. For a cruiser that wasn't yet three years old, that was a statement of how much the Navy trusted her.
+A flagship is the ship the admiral lives in. It carries his staff, his flag and his signals.
 
 > VISUAL: NHHC NH 53582: off San Diego, October 1935, with President Roosevelt aboard; the presidential flag at the mainmast. Card: OFF SAN DIEGO · OCTOBER 1935.
 
 Then came a different kind of duty. President Franklin Roosevelt sailed in Houston in 1934, in 1935, in 1938 and again in 1939. ✓ [NHHC Online Library; Maritime Executive]
-
-The Navy's own photograph from October 1935 shows her off San Diego with two flags at her mastheads: an admiral's four stars at the front, and the President's flag at the back. ✓ [NHHC NH 53582 caption]
 
 From September to December 1938 she was flagship of the whole United States Fleet. ✓ [NHHC Online Library, one source]
 
@@ -165,7 +163,7 @@ The convoy was ordered back to Darwin. Houston refuelled and headed west to rejo
 
 > VISUAL: Serif text card: THE GALLOPING GHOST OF THE JAVA COAST.
 
-Somewhere in these weeks the ship picked up a nickname: the Galloping Ghost of the Java Coast. Her survivors' association used it for decades, and the U.S. Embassy used it again in 2026. ✓ [Maritime Executive; survivors' association newsletter title. Who first coined it is unconfirmed: the script doesn't say]
+Somewhere in these weeks the ship picked up a nickname: the Galloping Ghost of the Java Coast. Her survivors' association used it for decades, and it was used again when the plaque was laid in 2026. ✓ [Maritime Executive; survivors' association newsletter title. Who first coined it is unconfirmed: the script doesn't say]
 
 No one has been able to tell us for certain who first said it. But the name fits a ship that kept turning up, damaged and short of everything, and kept going back out.
 
@@ -190,6 +188,8 @@ Houston came through it. She'd been hit twice by eight-inch shells, but the Navy
 She made for Tandjong Priok, the port of Batavia, the city we now call Jakarta. With her was the Australian light cruiser HMAS Perth. ✓ [ONI 1943 narrative; NHHC Online Library names Perth]
 
 The Allied striking force had been broken into pieces, and those pieces were now on opposite sides of a sea the enemy controlled.
+
+Within two days she would be on the bottom of Banten Bay, in the same place where, seventy-two years later, the Navy's divers would find that hacksaw. ✓ [inference from the dates: 27 Feb battle, sunk 1 March; Stripes]
 
 ## 05 · LOG ENTRY · 28 FEBRUARY 1942
 
@@ -247,7 +247,7 @@ They were held for about three and a half years. Some were sent to work on the B
 
 Now, the number lost. And here we want to be straight with you, because the sources don't agree.
 
-A U.S. Navy news story in 2014 said more than seven hundred. The U.S. Embassy's announcement in 2026, as reported, said more than six hundred and fifty. Some of that gap is about who is counted, and when. ✓ [Navy News 2014 via Military.com; Maritime Executive 2026] ⚠ [the "who is counted" explanation is our inference: check DANFS and the H-Gram, and cut the sentence if neither supports it]
+A U.S. Navy news story in 2014 said more than seven hundred. The U.S. Embassy's announcement in 2026, as reported, said more than six hundred and fifty. We haven't yet found the record that settles it. ✓ [Navy News 2014 via Military.com; Maritime Executive 2026]
 
 So in this film we say: about seven hundred men were lost with Houston. If you have a record that settles it, put it in the comments and we'll pin it. ⚠ [use "about seven hundred" only if DANFS or the H-Gram supports it]
 
@@ -273,7 +273,7 @@ Some recent reports say she was discovered in 2014. She wasn't. Her position was
 
 Under international custom, the wreck of a warship stays the property of the country it served, wherever she lies. The Navy calls Houston the sovereign property of the United States. Nobody may disturb her without the Navy's permission. ✓ [Navy News 2014; Maritime Executive: "cannot be disturbed without authorization from the U.S. Navy"]
 
-But a wreck is a long way from Washington. She lies close to a busy coast. And a warship is full of metal. Bronze fittings, copper, steel plate. ✓ [inference from "a mile off the coast" and "popular dive site"; no depth is stated in any source read: don't give one]
+But a wreck is a long way from Washington. She lies close to a busy coast. And a warship is full of metal. ✓ [inference from "a mile off the coast" and "popular dive site"; no depth is stated in any source read: don't give one]
 
 > VISUAL: A brass trumpet is NOT shown. Text card only.
 
@@ -305,7 +305,7 @@ Their brief was to record the battle damage, how the ship lies and where her deb
 
 Here's what they found. Missing rivets. Large pieces of the hull gone. Most of the portholes on the exposed side removed. ✓ [Stripes, quoting the report]
 
-Think about what that means. A porthole is a heavy bronze ring bolted into the hull. Rivets hold the plates together. This isn't a souvenir hunter picking up a cup. It's work: slow, heavy, underwater work, done by people who came prepared. ⚠ [bronze portholes: general knowledge, not in a source read here. Say "heavy metal ring" if not confirmed]
+Think about what that means. A porthole is a heavy metal ring bolted into the hull. Rivets hold the plates together. This isn't a souvenir hunter picking up a cup. It's work: slow, heavy, underwater work, done by people who came prepared. ✓ [inference from the report's list of what was missing]
 
 > VISUAL: Survey still of the dredge if it exists, else the quote card.
 
@@ -367,7 +367,7 @@ Then there's HMAS Perth, lying not far from Houston in the same bay. In 2017, an
 
 > VISUAL: Text card: "LARGELY INTACT" · U.S. Navy, 2017.
 
-And Houston? In 2015 the Navy went back. When it released its review of that survey in 2017, the news was better than anyone expected. The wreck was largely intact, and there was no sign of new salvage since 2014. ⚠ [NHHC release, February 2017, and USNI News, 13 Feb 2017: search extracts only. Read one by hand]
+And Houston? In 2015 the Navy went back. When it released its review of that survey in 2017, the news was better. The wreck was largely intact, and there was no sign of new salvage since 2014. ⚠ [NHHC release, February 2017, and USNI News, 13 Feb 2017: search extracts only. Read one by hand]
 
 So has it stopped? For Houston, the honest answer is that the Navy found no new damage in 2015, and we haven't found a later public survey that says either way. For the ships around her, a great deal was lost for good. ⚠ [depends on the 2017 release; check for any survey after 2015]
 
@@ -393,7 +393,7 @@ A Navy diver who took part said: "Placing this plaque is a promise that we will 
 
 So here are our three answers.
 
-Who was she? A cruiser that carried a president, led a fleet, and fought in a campaign that everyone aboard knew they were losing.
+Who was she? A cruiser that carried a president, led a fleet, and was still fighting when, in the Navy's own words, the situation was hopeless. ✓ [NHHC Online Library: "with the situation in the East Indies now hopeless"]
 
 Why didn't the Navy know what happened to her? Because the only people who saw the end spent the rest of the war as prisoners.
 
