@@ -390,6 +390,40 @@ def watermark_record(path):
     s.write_to_png(path)
 
 
+def chapter_overlay_morgue(sec, title):
+    """Video 12 (the morgue): the chapter as a newspaper banner across the top: a paper strip, double rules, the title in
+    a heavy news serif and a typed dateline under it. CHAPTERS values may carry a dateline after a '|'."""
+    import cairo
+    title, _, dateline = title.partition('|')
+    def draw(cr):
+        cr.set_source_rgba(0.93, 0.905, 0.84, 0.94); cr.rectangle(0, 0, W, 230); cr.fill()
+        cr.set_source_rgba(0, 0, 0, 0.25); cr.rectangle(0, 230, W, 6); cr.fill()
+        ink = (0.10, 0.09, 0.08)
+        for y, w_ in ((38, 3), (45, 1.2), (196, 1.2), (203, 3)):
+            cr.set_source_rgba(*ink, 1); cr.set_line_width(w_); cr.move_to(120, y); cr.line_to(W - 120, y); cr.stroke()
+        cr.select_font_face('Liberation Serif', 0, 1); cr.set_font_size(84)
+        t_ = title.upper(); tw = cr.text_extents(t_).x_advance
+        cr.set_source_rgba(*ink, 1); cr.move_to(W / 2 - tw / 2, 132); cr.show_text(t_)
+        if dateline:
+            cr.select_font_face('Courier 10 Pitch', 0, 1); cr.set_font_size(26)
+            dw = cr.text_extents(dateline).x_advance
+            cr.set_source_rgba(0.74, 0.12, 0.09, 1); cr.move_to(W / 2 - dw / 2, 176); cr.show_text(dateline)
+    return overlay(draw)
+
+
+def watermark_morgue(path):
+    """Video 12: the channel name typed on a small paper slip, bottom right."""
+    import cairo
+    s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); cr = cairo.Context(s)
+    cr.select_font_face('Courier 10 Pitch', 0, 1); cr.set_font_size(22)
+    label = CHANNEL.upper(); w = cr.text_extents(label).x_advance + 30
+    x, y = W - 56 - w, H - 84
+    cr.set_source_rgba(0, 0, 0, 0.30); cr.rectangle(x + 4, y + 5, w, 40); cr.fill()
+    cr.set_source_rgba(0.95, 0.93, 0.86, 0.92); cr.rectangle(x, y, w, 40); cr.fill()
+    cr.set_source_rgba(0.10, 0.09, 0.08, 1); cr.move_to(x + 15, y + 27); cr.show_text(label)
+    s.write_to_png(path)
+
+
 def chapter_overlay_survey(sec, title):
     """Video 10: the chapter low in the middle, over a sounding line with depth ticks: CHART 03 OF 12."""
     import cairo
@@ -571,7 +605,9 @@ def render_shot(job):
     T0 = g['F0'] / FPS
     ch = None
     if g.get('chapter'):
-        if FORMAT in ('log', 'survey', 'record'):
+        if FORMAT == 'morgue':
+            ch = chapter_overlay_morgue(g['sec'], g['chapter']); ch = (ch[0][:340], ch[1][:340])
+        elif FORMAT in ('log', 'survey', 'record'):
             ch = (chapter_overlay_record if FORMAT == 'record' else chapter_overlay_survey if FORMAT == 'survey' else chapter_overlay_log)(g['sec'], g['chapter'])
             ch = (ch[0][H - 400:], ch[1][H - 400:])
         else:
@@ -632,11 +668,11 @@ def shots(only=None):
     seq = tl['shots']
     first = {}
     for g in seq:
-        if g['kind'] != 'G' or FORMAT == 'record': first.setdefault(g['sec'], g['F0'])
+        if g['kind'] != 'G' or FORMAT in ('record', 'morgue'): first.setdefault(g['sec'], g['F0'])
     jobs = []
     for k, g in enumerate(seq):
         g = dict(g)
-        if first.get(g['sec']) == g['F0'] and g['sec'] in CHAPTERS and g['sec'] not in CHAPTER_SKIP and (g['kind'] != 'G' or FORMAT == 'record'):
+        if first.get(g['sec']) == g['F0'] and g['sec'] in CHAPTERS and g['sec'] not in CHAPTER_SKIP and (g['kind'] != 'G' or FORMAT in ('record', 'morgue')):
             g['chapter'] = CHAPTERS[g['sec']]
         g['last'] = k == len(seq) - 1
         prev = seq[k - 1] if k > 0 else None
@@ -794,7 +830,7 @@ def video(out, to=None):
             f.write("file '%s'\n" % os.path.join(BUILD, 'clips', 'S%04d.mp4' % g['F0']))
     vid = os.path.join(BUILD, 'video-only.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', vid], check=True)
-    wm = os.path.join(BUILD, 'watermark.png'); (watermark_record if FORMAT == 'record' else watermark_survey if FORMAT == 'survey' else watermark_log if FORMAT == 'log'
+    wm = os.path.join(BUILD, 'watermark.png'); (watermark_morgue if FORMAT == 'morgue' else watermark_record if FORMAT == 'record' else watermark_survey if FORMAT == 'survey' else watermark_log if FORMAT == 'log'
                                               else watermark_casefile if FORMAT == 'casefile' else watermark_png)(wm)
     aud = os.path.join(BUILD, 'mix.wav') if os.path.exists(os.path.join(BUILD, 'mix.wav')) else os.path.join(BUILD, 'voice.wav')
     end_card_start = tl['shots'][-1]['T']

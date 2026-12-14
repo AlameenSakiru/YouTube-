@@ -50,6 +50,9 @@ elif GFX_SET == 'video10':
 elif GFX_SET == 'video11':
     import video11
     REG = video11.G
+elif GFX_SET == 'video12':
+    import video12
+    REG = video12.G
 else:
     REG = graphics.G
 

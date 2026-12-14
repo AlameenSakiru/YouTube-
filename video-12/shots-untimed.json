@@ -434,7 +434,7 @@
   "kind": "G",
   "style": "B",
   "cue": "and at the other end of",
-  "desc": "map; view=soo; marks=Soo/Neebish Island; ice=1",
+  "desc": "map; view=superior; marks=Soo/Keweenaw Point; ice=1",
   "optional": false,
   "gid": "G44",
   "word": 184
@@ -1642,22 +1642,12 @@
  {
   "sec": 9,
   "kind": "G",
-  "style": "S",
-  "cue": "noaa reports that in the summers",
-  "desc": "draw; scene=laser; tag=ILLUSTRATION \u00b7 AS NOAA DESCRIBES ITS 2025-26 SURVEY",
-  "optional": false,
-  "gid": "G165",
-  "word": 205
- },
- {
-  "sec": 9,
-  "kind": "G",
   "style": "X",
   "cue": "one of the other ships lake",
   "desc": "atlas",
   "optional": false,
-  "gid": "G166",
-  "word": 251
+  "gid": "G165",
+  "word": 205
  },
  {
   "sec": 10,
@@ -1666,7 +1656,7 @@
   "cue": "put the two ships side by",
   "desc": "split; a=city-of-bangor-loc-det-4a22094; b=senator-loc-det-4a16592; la=CITY OF BANGOR; lb=SENATOR; chapter=1",
   "optional": false,
-  "gid": "G167",
+  "gid": "G166",
   "word": 0
  },
  {
@@ -1676,7 +1666,7 @@
   "cue": "both were built in eighteen ninety",
   "desc": "split; a=city-of-bangor-loc-det-4a22094; b=senator-loc-det-4a16592; la=BUILT 1896; lb=BUILT 1896",
   "optional": false,
-  "gid": "G168",
+  "gid": "G167",
   "word": 14
  },
  {
@@ -1686,7 +1676,7 @@
   "cue": "both started out as ordinary freighters",
   "desc": "split; a=city-of-bangor-loc-det-4a22094; b=senator-loc-det-4a16592; la=FREIGHTER, THEN CAR CARRIER; lb=FREIGHTER, THEN CAR CARRIER",
   "optional": false,
-  "gid": "G169",
+  "gid": "G168",
   "word": 21
  },
  {
@@ -1696,7 +1686,7 @@
   "cue": "both were run by detroit companies",
   "desc": "split; a=city-of-bangor-loc-det-4a22094; b=senator-loc-det-4a16592; la=NICHOLSON TRANSIT CO.; lb=NICHOLSON UNIVERSAL STEAMSHIP CO.",
   "optional": false,
-  "gid": "G170",
+  "gid": "G169",
   "word": 34
  },
  {
@@ -1706,7 +1696,7 @@
   "cue": "and both cargoes were worth about",
   "desc": "split; a=city-of-bangor-loc-det-4a22094; b=senator-loc-det-4a16592; la=CARGO ABOUT $250,000; lb=CARGO ABOUT $250,000",
   "optional": false,
-  "gid": "G171",
+  "gid": "G170",
   "word": 52
  },
  {
@@ -1716,7 +1706,7 @@
   "cue": "one was thrown onto a wild",
   "desc": "photo; name=bangor-ice-locked-wirephoto-1927; fx=0.5; fy=0.5; z=1.0>1.12; tag=REAL PHOTO \u00b7 LAKE SUPERIOR, 1927",
   "optional": false,
-  "gid": "G172",
+  "gid": "G171",
   "word": 64
  },
  {
@@ -1726,7 +1716,7 @@
   "cue": "the other went down in fog",
   "desc": "draw; scene=wreck-deep; tag=DIAGRAM \u00b7 SIMPLIFIED",
   "optional": false,
-  "gid": "G173",
+  "gid": "G172",
   "word": 85
  },
  {
@@ -1736,7 +1726,7 @@
   "cue": "a hundred years on one chrysler",
   "desc": "map; view=keweenaw-tip; marks=Eagle Harbor/Copper Harbor; pin=Eagle Harbor; note=ONE CHRYSLER FROM THE CITY OF BANGOR",
   "optional": false,
-  "gid": "G174",
+  "gid": "G173",
   "word": 100
  },
  {
@@ -1746,7 +1736,7 @@
   "cue": "and about two hundred and fifty",
   "desc": "draw; scene=wreck-hold; tag=DIAGRAM \u00b7 SIMPLIFIED",
   "optional": false,
-  "gid": "G175",
+  "gid": "G174",
   "word": 120
  },
  {
@@ -1756,7 +1746,7 @@
   "cue": "if you had been one of",
   "desc": "photo; name=bangor-ice-locked-wirephoto-1927; fx=0.56; fy=0.42; z=1.6>1.9; tag=REAL PHOTO \u00b7 1927",
   "optional": false,
-  "gid": "G176",
+  "gid": "G175",
   "word": 144
  },
  {
@@ -1766,7 +1756,7 @@
   "cue": "and for another lake superior november",
   "desc": "end",
   "optional": false,
-  "gid": "G177",
+  "gid": "G176",
   "word": 177
  }
 ]

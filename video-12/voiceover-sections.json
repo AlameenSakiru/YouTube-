@@ -71,7 +71,6 @@
   "Three dots are not used in this script; the pauses are in the directions for each section.",
   "The subscribe, like and comment asks and the one Atlas line are part of the script on purpose, and each is new for this video. There is no ask in the first three minutes.",
   "Quotes are word for word from the 1926 to 1929 newspapers and the sources named in the script. Read them as quotes, a little slower, without acting them.",
-  "Section 9, paragraph 7 (NOAA's 2025 and 2026 robot survey) rests on NOAA's own pages, which could not be opened from the research machine. Record it as its own paragraph. It will be cut if it cannot be confirmed before the edit.",
   "Save each section as its own file, named 01.mp3 to 10.mp3, in the order of this script. One long recording also works: say so and it will be cut into sections."
  ],
  "sections": [
@@ -199,7 +198,7 @@
   },
   {
    "title": "Still in the hold",
-   "dir": "Measured, like a careful reporter. Lift slightly on the historical society quote. The NOAA paragraph is marked in the notes: record it as its own paragraph so it can be cut cleanly if it isn't confirmed.",
+   "dir": "Measured, like a careful reporter. Lift slightly on the historical society quote.",
    "paras": [
     "The inquiry in Milwaukee went on for weeks. Survivors and officers gave different accounts of what had happened in the fog, and of whether the Marquette had done enough to help. In November, according to the Milwaukee Leader, the federal inspectors found both captains guilty of \"inattention to duty and negligence,\" for running at full speed in fog.",
     "The Senator stayed where she was, on the bottom of Lake Michigan, with her cargo still aboard.",
@@ -207,7 +206,6 @@
     "She sits upright, more than four hundred feet down, about fifteen miles off Port Washington. According to the Wisconsin Historical Society, her pilot house and engine spaces are intact. The cars in her hold are still chained in place. The cars that rode on her deck slid off toward the stern, onto the sand of the lake floor.",
     "The historical society calls them \"the largest unmodified collection of early Wisconsin-built automobiles known to exist.\"",
     "The wreck is now on the National Register of Historic Places. And in twenty twenty-one, the waters around her became part of a new national marine sanctuary, the Wisconsin Shipwreck Coast.",
-    "NOAA reports that in the summers of twenty twenty-five and twenty twenty-six, it sent a robot back down to the Senator, with sonar and lasers, to map the whole wreck in three dimensions, in enough detail to pick out single mussels on her hull.",
     "One of the other ships Lake Michigan took that October, the car ferry Milwaukee, is number thirty in our Great Lakes Shipwreck Atlas, a wall map and guidebook of fifty wrecks. The link is in the description."
    ]
   },
@@ -226,6 +224,7 @@
  "edits": [
   "14 Dec 2026: the full recording (voice/original/full-recording.mp3, 17:59) was cut into 01-10.mp3 with tools/voice/split-long.py.",
   "14 Dec 2026: the voice tool had inserted \"Well hello there, it's good to be back with you tonight\" three times. Section 1: cut out (nothing lost). Sections 9 and 10: the lost sentences were re-recorded by the user as voice/original/patch-09.mp3 and patch-10.mp3 and spliced in at paragraph silences; the glitched cuts are kept as voice/original/09-glitched.mp3 and 10-glitched.mp3.",
-  "Voice total after the fixes: about 17:31 (1,051 s). With the end card and section pauses, the video should come to about 18:10."
+  "Voice total after the fixes: about 17:31 (1,051 s). With the end card and section pauses, the video should come to about 18:10.",
+  "15 Dec 2026: cut from section 9 (as planned): \"NOAA reports that in the summers of twenty twenty-five and twenty twenty-six, it sent a robot back down to the Senator, with sonar and lasers, to map the whole wreck in three dimensions, in enough detail to pick out single mussels on her hull.\" NOAA's own pages could not be opened to confirm it. The uncut file is voice/original/09-with-noaa-paragraph.mp3."
  ]
 }

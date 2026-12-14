@@ -58,7 +58,7 @@ G|B|according to the gazette's report at|draw; scene=driven-ashore; tag=ILLUSTRA
 G|B|high and dry on the shore|quote; text=high and dry on the shore; who=The Daily Mining Gazette, December 1926; over=driven-ashore
 G|B|she was not the only one|map; view=keweenaw; marks=Keweenaw Point/Point Isabelle/Eagle Harbor/Copper Harbor; wrecks=bangor/maytham
 G|B|a second freighter the thomas maytham|card; rows=SHIP/THOMAS MAYTHAM/CARGO/120,000 BUSHELS OF WHEAT/ROUTE/DULUTH TO TOLEDO
-G|B|and at the other end of|map; view=soo; marks=Soo/Neebish Island; ice=1
+G|B|and at the other end of|map; view=superior; marks=Soo/Keweenaw Point; ice=1
 G|B|within days the count had reached|clip; name=c04-soo-ice-blockade; find=worst ship blockade in the history
 G|B|the milwaukee leader called it the|clip; name=c17-snarl; find=worst traffic snarl in Great Lakes history
 G|B|on the city of bangor the|draw; scene=deck-cars; tag=ILLUSTRATION · A RECONSTRUCTION
@@ -185,7 +185,6 @@ G|S|the cars that rode on her|draw; scene=wreck-sand; tag=DIAGRAM · FROM THE WI
 G|S|the historical society calls them the|quote; text=the largest unmodified collection of early Wisconsin-built automobiles known to exist; who=Wisconsin Historical Society
 G|S|the wreck is now on the|card; big=NATIONAL REGISTER; sub=OF HISTORIC PLACES; note=The Senator shipwreck, Lake Michigan
 G|S|and in twenty twenty one the|map; view=michigan; marks=Port Washington/Milwaukee/Sheboygan/Manitowoc; sanctuary=1; collision=1
-G|S|noaa reports that in the summers|draw; scene=laser; tag=ILLUSTRATION · AS NOAA DESCRIBES ITS 2025-26 SURVEY
 G|X|one of the other ships lake|atlas
 == 10
 G|X|put the two ships side by|split; a=city-of-bangor-loc-det-4a22094; b=senator-loc-det-4a16592; la=CITY OF BANGOR; lb=SENATOR; chapter=1
