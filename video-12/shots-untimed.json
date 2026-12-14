@@ -1,0 +1,1772 @@
+[
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "B",
+  "cue": "in february nineteen twenty seven",
+  "desc": "photo; name=bangor-ice-locked-wirephoto-1927; fx=0.55; fy=0.35; z=1.0>1.18; tag=REAL PHOTO \u00b7 LAKE SUPERIOR, FEBRUARY 1927 \u00b7 PACIFIC & ATLANTIC PHOTOS",
+  "optional": false,
+  "gid": "G01",
+  "word": 0
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "B",
+  "cue": "they come down a ramp",
+  "desc": "photo; name=bangor-ice-locked-wirephoto-1927; fx=0.42; fy=0.55; z=1.55>1.75; tag=REAL PHOTO \u00b7 ONE OF THE CARS COMING OFF THE SHIP, 1927",
+  "optional": false,
+  "gid": "G02",
+  "word": 21
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "B",
+  "cue": "behind them the ship sits locked",
+  "desc": "photo; name=bangor-ice-locked-wirephoto-1927; fx=0.25; fy=0.40; z=1.6>1.45; tag=REAL PHOTO \u00b7 THE SHIP IN THE ICE, 1927",
+  "optional": false,
+  "gid": "G03",
+  "word": 41
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "B",
+  "cue": "on the night of that blizzard",
+  "desc": "draw; scene=storm; tag=ILLUSTRATION \u00b7 NO PHOTOGRAPHS EXIST OF THE WRECK THAT NIGHT",
+  "optional": false,
+  "gid": "G04",
+  "word": 59
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "B",
+  "cue": "afterward the coast guard feared",
+  "desc": "clip; name=c06-pounded; find=pounded to pieces",
+  "optional": false,
+  "gid": "G05",
+  "word": 69
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "B",
+  "cue": "a car dealer out west was",
+  "desc": "clip; name=c02-shipment-lost; find=Shipment of Cars For Local Firm Is Lost in Shipwreck; z=1.0>1.12",
+  "optional": false,
+  "gid": "G06",
+  "word": 85
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "B",
+  "cue": "instead the lake did something nobody",
+  "desc": "photo; name=chryslers-copper-harbor-1927-postcard; fx=0.45; fy=0.55; z=1.0>1.12; tag=REAL PHOTO \u00b7 THE SAVED CARS AT COPPER HARBOR, 1927 \u00b7 PELLETHEPOET / FLICKR, CC BY 2.0",
+  "optional": false,
+  "gid": "G07",
+  "word": 96
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "S",
+  "cue": "three years later another ship full",
+  "desc": "photo; name=senator-loc-det-4a16592; fx=0.45; fy=0.48; z=1.25>1.4; tag=REAL PHOTO \u00b7 THE SENATOR, ABOUT 1900 \u00b7 LIBRARY OF CONGRESS",
+  "optional": false,
+  "gid": "G08",
+  "word": 109
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "S",
+  "cue": "her cars never came off",
+  "desc": "draw; scene=wreck-deep; tag=DIAGRAM \u00b7 THE SENATOR TODAY, FROM THE WISCONSIN HISTORICAL SOCIETY'S DESCRIPTION",
+  "optional": false,
+  "gid": "G09",
+  "word": 125
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "X",
+  "cue": "this is the story of both",
+  "desc": "split; a=city-of-bangor-loc-det-4a22094; b=senator-loc-det-4a16592; la=THE CARGO THE LAKE GAVE BACK; lb=THE CARGO IT KEPT",
+  "optional": false,
+  "gid": "G10",
+  "word": 141
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "B",
+  "cue": "it starts in detroit in the",
+  "desc": "title; text=A SHIP FULL OF NEW CARS; sub=Lake Superior, 1926 \u00b7 Lake Michigan, 1929",
+  "optional": false,
+  "gid": "G11",
+  "word": 159
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "B",
+  "cue": "in the nineteen twenties detroit's car",
+  "desc": "photo; name=detroit-dc-steamers-loc; fx=0.5; fy=0.5; z=1.05>1.18; tag=REAL PHOTO \u00b7 DETROIT RIVERFRONT, 1900-1920 \u00b7 LIBRARY OF CONGRESS; chapter=1",
+  "optional": false,
+  "gid": "G12",
+  "word": 0
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "B",
+  "cue": "but more and more went by",
+  "desc": "map; view=lakes; marks=Detroit/Duluth/Soo; route=detroit-duluth",
+  "optional": false,
+  "gid": "G13",
+  "word": 23
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "B",
+  "cue": "two years after this story in",
+  "desc": "clip; name=c09-auto-makers-boats; find=AUTO MAKERS USE BOATS MUCH MORE; focus=top",
+  "optional": false,
+  "gid": "G14",
+  "word": 30
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "B",
+  "cue": "because they had found water transportation",
+  "desc": "clip; name=c09-auto-makers-boats; find=Find Water Transportation Is Decidedly Cheaper",
+  "optional": false,
+  "gid": "G15",
+  "word": 55
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "B",
+  "cue": "one of the ships in that",
+  "desc": "photo; name=city-of-bangor-loc-det-4a22094; fx=0.55; fy=0.55; z=1.0>1.12; tag=REAL PHOTO \u00b7 THE CITY OF BANGOR, ABOUT 1900 \u00b7 LIBRARY OF CONGRESS; label=CITY OF BANGOR",
+  "optional": false,
+  "gid": "G16",
+  "word": 63
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "B",
+  "cue": "she was a steel freighter built",
+  "desc": "card; rows=BUILT/1896, BAY CITY, MICHIGAN/LENGTH/MORE THAN 400 FEET/HULL/STEEL; photo=city-of-bangor-loc-det-4a22094",
+  "optional": false,
+  "gid": "G17",
+  "word": 75
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "B",
+  "cue": "she had been built for ordinary",
+  "desc": "photo; name=city-of-bangor-loc-det-4a05521; fx=0.42; fy=0.48; z=1.35>1.55; tag=REAL PHOTO \u00b7 THE CITY OF BANGOR, 1896-1901 \u00b7 LIBRARY OF CONGRESS",
+  "optional": false,
+  "gid": "G18",
+  "word": 96
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "B",
+  "cue": "cars filled her hold and more",
+  "desc": "draw; scene=bangor-cutaway; tag=DIAGRAM \u00b7 HOW A CAR CARRIER WAS LOADED (SIMPLIFIED)",
+  "optional": false,
+  "gid": "G19",
+  "word": 115
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "B",
+  "cue": "one wire report said the deck",
+  "desc": "clip; name=c01-18-autos-overboard; find=spiked to the deck of the City of Bangor",
+  "optional": false,
+  "gid": "G20",
+  "word": 126
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "B",
+  "cue": "at the end of november nineteen",
+  "desc": "map; view=lakes; marks=Detroit/Duluth/Soo/Keweenaw Point; route=detroit-duluth; ship=1",
+  "optional": false,
+  "gid": "G21",
+  "word": 136
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "B",
+  "cue": "she was carrying new chryslers",
+  "desc": "photo; name=sales-1926-chrysler-70-sedan; fx=0.5; fy=0.30; z=1.5>1.7; tag=PERIOD PRINT \u00b7 CHRYSLER \"70\", 1926 \u00b7 ALDEN JEWELL / FLICKR, CC BY 2.0",
+  "optional": false,
+  "gid": "G22",
+  "word": 161
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "B",
+  "cue": "the number given most often is",
+  "desc": "card; big=248; sub=NEW CHRYSLERS; note=The figure most often given. Some accounts say 220 or 240.",
+  "optional": false,
+  "gid": "G23",
+  "word": 166
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "B",
+  "cue": "that autumn chrysler's newspaper ads carried",
+  "desc": "clip; name=c03-chrysler-50-ad; find=CHRYSLER MODEL NUMBERS MEAN MILES PER HOUR; focus=bottom",
+  "optional": false,
+  "gid": "G24",
+  "word": 177
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "B",
+  "cue": "the chrysler fifty could do fifty",
+  "desc": "clip; name=c03-chrysler-50-ad; find=Startling Contrast between; focus=top",
+  "optional": false,
+  "gid": "G25",
+  "word": 192
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "B",
+  "cue": "one of those ads ran in",
+  "desc": "clip; name=c03-chrysler-50-ad; z=1.0>1.06",
+  "optional": false,
+  "gid": "G26",
+  "word": 211
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "B",
+  "cue": "it was paid for by a",
+  "desc": "clip; name=c03-chrysler-50-ad; find=Corwin-Churchill Motors, Inc; focus=bottom",
+  "optional": false,
+  "gid": "G27",
+  "word": 229
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "B",
+  "cue": "that same dealer had a shipment",
+  "desc": "map; view=west; marks=Detroit/Duluth/Bismarck; route=detroit-duluth",
+  "optional": false,
+  "gid": "G28",
+  "word": 238
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "B",
+  "cue": "altogether her cargo was worth about",
+  "desc": "card; big=$250,000; sub=THE CARGO'S VALUE; note=Associated Press, 5 December 1926",
+  "optional": false,
+  "gid": "G29",
+  "word": 254
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "B",
+  "cue": "the bismarck paper reported that it",
+  "desc": "clip; name=c02-shipment-lost; find=most costly cargo of its kind ever consigned to a Great Lakes vessel",
+  "optional": false,
+  "gid": "G30",
+  "word": 266
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "B",
+  "cue": "three days after that ad ran",
+  "desc": "map; view=superior; marks=Duluth/Keweenaw Point/Soo; route=soo-duluth; ship=0.55",
+  "optional": false,
+  "gid": "G31",
+  "word": 290
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "B",
+  "cue": "ships bound for duluth cross the",
+  "desc": "map; view=superior; marks=Duluth/Soo/Keweenaw Point/Copper Harbor; route=soo-duluth; chapter=1",
+  "optional": false,
+  "gid": "G32",
+  "word": 0
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "B",
+  "cue": "a long arm of rock and",
+  "desc": "map; view=keweenaw; marks=Keweenaw Point/Copper Harbor/Eagle Harbor",
+  "optional": false,
+  "gid": "G33",
+  "word": 19
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "B",
+  "cue": "at its tip is keweenaw point",
+  "desc": "map; view=keweenaw; marks=Keweenaw Point/Copper Harbor/Eagle Harbor/Calumet",
+  "optional": false,
+  "gid": "G34",
+  "word": 37
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "B",
+  "cue": "on the night of tuesday the",
+  "desc": "draw; scene=storm; stamp=TUESDAY 30 NOVEMBER 1926 \u00b7 NIGHT; tag=ILLUSTRATION \u00b7 A BLIZZARD ON LAKE SUPERIOR",
+  "optional": false,
+  "gid": "G35",
+  "word": 43
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "B",
+  "cue": "ship captains told the local paper",
+  "desc": "quote; text=One of the worst storms in years.; who=Ship captains, as reported by the Daily Mining Gazette, December 1926",
+  "optional": false,
+  "gid": "G36",
+  "word": 58
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "B",
+  "cue": "the city of bangor was riding",
+  "desc": "draw; scene=riding-high; tag=DIAGRAM \u00b7 A SHIP CARRYING CARS RIDES HIGH IN THE WATER",
+  "optional": false,
+  "gid": "G37",
+  "word": 78
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "B",
+  "cue": "a hold full of cars weighs",
+  "desc": "draw; scene=hulls; tag=DIAGRAM \u00b7 SIMPLIFIED",
+  "optional": false,
+  "gid": "G38",
+  "word": 88
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "B",
+  "cue": "and the wind had a great",
+  "desc": "draw; scene=riding-high; step=1; tag=DIAGRAM \u00b7 MORE HULL ABOVE WATER, MORE FOR THE WIND TO PUSH",
+  "optional": false,
+  "gid": "G39",
+  "word": 109
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "B",
+  "cue": "according to the gazette's report at",
+  "desc": "draw; scene=driven-ashore; tag=ILLUSTRATION \u00b7 A RECONSTRUCTION",
+  "optional": false,
+  "gid": "G40",
+  "word": 121
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "B",
+  "cue": "high and dry on the shore",
+  "desc": "quote; text=high and dry on the shore; who=The Daily Mining Gazette, December 1926; over=driven-ashore",
+  "optional": false,
+  "gid": "G41",
+  "word": 138
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "B",
+  "cue": "she was not the only one",
+  "desc": "map; view=keweenaw; marks=Keweenaw Point/Point Isabelle/Eagle Harbor/Copper Harbor; wrecks=bangor/maytham",
+  "optional": false,
+  "gid": "G42",
+  "word": 150
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "B",
+  "cue": "a second freighter the thomas maytham",
+  "desc": "card; rows=SHIP/THOMAS MAYTHAM/CARGO/120,000 BUSHELS OF WHEAT/ROUTE/DULUTH TO TOLEDO",
+  "optional": false,
+  "gid": "G43",
+  "word": 159
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "B",
+  "cue": "and at the other end of",
+  "desc": "map; view=soo; marks=Soo/Neebish Island; ice=1",
+  "optional": false,
+  "gid": "G44",
+  "word": 184
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "B",
+  "cue": "within days the count had reached",
+  "desc": "clip; name=c04-soo-ice-blockade; find=worst ship blockade in the history",
+  "optional": false,
+  "gid": "G45",
+  "word": 211
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "B",
+  "cue": "the milwaukee leader called it the",
+  "desc": "clip; name=c17-snarl; find=worst traffic snarl in Great Lakes history",
+  "optional": false,
+  "gid": "G46",
+  "word": 228
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "B",
+  "cue": "on the city of bangor the",
+  "desc": "draw; scene=deck-cars; tag=ILLUSTRATION \u00b7 A RECONSTRUCTION",
+  "optional": false,
+  "gid": "G47",
+  "word": 241
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "B",
+  "cue": "eighteen of them went over the",
+  "desc": "clip; name=c01-18-autos-overboard; find=18 AUTOS GO OVERBOARD; focus=top",
+  "optional": false,
+  "gid": "G48",
+  "word": 254
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "B",
+  "cue": "most reports say they slipped or",
+  "desc": "clip; name=c01-18-autos-overboard; find=slipped overboard when the ship grounded",
+  "optional": false,
+  "gid": "G49",
+  "word": 268
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "B",
+  "cue": "one milwaukee paper said the crew",
+  "desc": "clip; name=c05c-crew-tipped-18; find=the crew tipped 18 automobiles from the deck",
+  "optional": false,
+  "gid": "G50",
+  "word": 279
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "B",
+  "cue": "either way within days they were",
+  "desc": "draw; scene=shore-ice-cars; tag=ILLUSTRATION \u00b7 NO PHOTOGRAPH OF THE DECK CARS IS KNOWN",
+  "optional": false,
+  "gid": "G51",
+  "word": 292
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "B",
+  "cue": "but the cars could wait",
+  "desc": "draw; scene=storm-dawn; tag=ILLUSTRATION",
+  "optional": false,
+  "gid": "G52",
+  "word": 309
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "B",
+  "cue": "the city of bangor's crew twenty",
+  "desc": "card; big=29; sub=MEN ABOARD; note=Twenty-eight crew and their captain; chapter=1",
+  "optional": false,
+  "gid": "G53",
+  "word": 0
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "B",
+  "cue": "got away from the ship in",
+  "desc": "draw; scene=lifeboats; tag=ILLUSTRATION \u00b7 A RECONSTRUCTION",
+  "optional": false,
+  "gid": "G54",
+  "word": 11
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "B",
+  "cue": "the gazette described the forest they",
+  "desc": "quote; text=almost virgin timberland, barren of all but animal life; who=The Daily Mining Gazette, December 1926",
+  "optional": false,
+  "gid": "G55",
+  "word": 26
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "B",
+  "cue": "it was deep in snow and",
+  "desc": "draw; scene=forest; tag=ILLUSTRATION",
+  "optional": false,
+  "gid": "G56",
+  "word": 44
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "B",
+  "cue": "they had no shelter and nothing",
+  "desc": "quote; text=wandered about in a storm; who=Associated Press, 5 December 1926",
+  "optional": false,
+  "gid": "G57",
+  "word": 56
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "B",
+  "cue": "how long they were out there",
+  "desc": "card; rows=LOCAL PAPER, 2 DEC 1926/2 DAYS WITHOUT FOOD OR SHELTER/ASSOCIATED PRESS, FEB 1927/THREE DAYS",
+  "optional": false,
+  "gid": "G58",
+  "word": 77
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "B",
+  "cue": "a later associated press story said",
+  "desc": "clip; name=c07-140-cars-ice; find=held on the Superior shore for three days",
+  "optional": false,
+  "gid": "G59",
+  "word": 105
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "B",
+  "cue": "either way the gazette wrote if",
+  "desc": "quote; text=the fate of the men, had they not been discovered in time by the coast guard vessel is problematical.; who=The Daily Mining Gazette, December 1926; hl=problematical",
+  "optional": false,
+  "gid": "G60",
+  "word": 112
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "B",
+  "cue": "help came from an unexpected direction",
+  "desc": "map; view=keweenaw; marks=Point Isabelle/Keweenaw Point; wrecks=bangor/maytham",
+  "optional": false,
+  "gid": "G61",
+  "word": 133
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "B",
+  "cue": "two men from the other wreck",
+  "desc": "map; view=keweenaw; marks=Point Isabelle/Eagle Harbor; wrecks=bangor/maytham; route=maytham-help; step=1",
+  "optional": false,
+  "gid": "G62",
+  "word": 139
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "B",
+  "cue": "a coast guard boat went out",
+  "desc": "clip; name=c05-rescued-by-cutter; z=1.0>1.08",
+  "optional": false,
+  "gid": "G63",
+  "word": 166
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "B",
+  "cue": "on the way back along the",
+  "desc": "map; view=keweenaw; marks=Eagle Harbor/Copper Harbor/Keweenaw Point; wrecks=bangor/maytham; route=coastguard",
+  "optional": false,
+  "gid": "G64",
+  "word": 180
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "B",
+  "cue": "they landed the maytham's crew at",
+  "desc": "map; view=keweenaw; marks=Copper Harbor/Keweenaw Point; wrecks=bangor; route=copper-bangor",
+  "optional": false,
+  "gid": "G65",
+  "word": 209
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "B",
+  "cue": "the milwaukee leader wrote that making",
+  "desc": "clip; name=c05b-transfer-perilous; find=Making the transfer was perilous",
+  "optional": false,
+  "gid": "G66",
+  "word": 223
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "B",
+  "cue": "the men were in what the",
+  "desc": "quote; text=pitiable condition from exposure; who=The Daily Mining Gazette, December 1926",
+  "optional": false,
+  "gid": "G67",
+  "word": 249
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "B",
+  "cue": "but every one of them was",
+  "desc": "card; big=29 OF 29; sub=ALIVE",
+  "optional": false,
+  "gid": "G68",
+  "word": 261
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "B",
+  "cue": "as the paper put it no",
+  "desc": "quote; text=No lives were lost in either wreck.; who=The Daily Mining Gazette, December 1926",
+  "optional": false,
+  "gid": "G69",
+  "word": 268
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "X",
+  "cue": "that is the kind of story",
+  "desc": "desk; clips=c01-18-autos-overboard/c05-rescued-by-cutter/c08-250000-salvaged/c14-anchor-saves-two",
+  "optional": false,
+  "gid": "G70",
+  "word": 280
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "B",
+  "cue": "if you want more of them",
+  "desc": "photo; name=chryslers-copper-harbor-1927-postcard; fx=0.7; fy=0.5; z=1.3>1.45; tag=REAL PHOTO \u00b7 COPPER HARBOR, 1927 \u00b7 PELLETHEPOET / FLICKR, CC BY 2.0",
+  "optional": false,
+  "gid": "G71",
+  "word": 302
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "B",
+  "cue": "back in duluth the news was",
+  "desc": "map; view=superior; marks=Duluth/Keweenaw Point; chapter=1",
+  "optional": false,
+  "gid": "G72",
+  "word": 0
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "B",
+  "cue": "the bismarck tribune explained why the",
+  "desc": "clip; name=c02-shipment-lost; find=in such a wilderness that word of the wreck was not",
+  "optional": false,
+  "gid": "G73",
+  "word": 9
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "B",
+  "cue": "on the sixth of december the",
+  "desc": "clip; name=c02-shipment-lost; find=Shipment of Cars For Local Firm Is Lost in Shipwreck; focus=top",
+  "optional": false,
+  "gid": "G74",
+  "word": 37
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "B",
+  "cue": "the dealer had been told that",
+  "desc": "clip; name=c03-chrysler-50-ad; find=Corwin-Churchill Motors, Inc; focus=bottom",
+  "optional": false,
+  "gid": "G75",
+  "word": 64
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "B",
+  "cue": "that was what everyone assumed the",
+  "desc": "card; rows=THE SHIP/VALUED AT $1,000,000/THE CARGO/VALUED AT $250,000/SOURCE/ASSOCIATED PRESS, 5 DEC 1926",
+  "optional": false,
+  "gid": "G76",
+  "word": 82
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "B",
+  "cue": "the coast guard feared that both",
+  "desc": "clip; name=c06-pounded; find=feared they have pounded to pieces",
+  "optional": false,
+  "gid": "G77",
+  "word": 96
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "B",
+  "cue": "but inside the ship something had",
+  "desc": "draw; scene=bulkhead; tag=DIAGRAM \u00b7 SIMPLIFIED",
+  "optional": false,
+  "gid": "G78",
+  "word": 120
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "B",
+  "cue": "across her hull was a watertight",
+  "desc": "draw; scene=bulkhead; step=1; tag=DIAGRAM \u00b7 A WATERTIGHT BULKHEAD",
+  "optional": false,
+  "gid": "G79",
+  "word": 127
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "B",
+  "cue": "according to the gazette it kept",
+  "desc": "draw; scene=bulkhead; step=2; tag=DIAGRAM \u00b7 SIMPLIFIED",
+  "optional": false,
+  "gid": "G80",
+  "word": 144
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "B",
+  "cue": "months later the associated press would",
+  "desc": "clip; name=c08-250000-salvaged; find=only slightly damaged",
+  "optional": false,
+  "gid": "G81",
+  "word": 163
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "B",
+  "cue": "so there were still more than",
+  "desc": "card; big=200+; sub=NEW CARS STILL ABOARD; note=on a wilderness shore, at the start of winter",
+  "optional": false,
+  "gid": "G82",
+  "word": 175
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "B",
+  "cue": "there was no road to the",
+  "desc": "map; view=keweenaw; marks=Keweenaw Point/Copper Harbor/Calumet; wrecks=bangor; rail=1",
+  "optional": false,
+  "gid": "G83",
+  "word": 200
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "B",
+  "cue": "and then the lake made its",
+  "desc": "draw; scene=ice-forms; tag=ILLUSTRATION",
+  "optional": false,
+  "gid": "G84",
+  "word": 221
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "B",
+  "cue": "to be exact lake superior did",
+  "desc": "map; view=superior; marks=Keweenaw Point/Duluth/Soo; shoreice=1; chapter=1",
+  "optional": false,
+  "gid": "G85",
+  "word": 0
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "B",
+  "cue": "but in the shallow water along",
+  "desc": "draw; scene=ice-forms; step=1; tag=ILLUSTRATION",
+  "optional": false,
+  "gid": "G86",
+  "word": 26
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "B",
+  "cue": "a photograph taken that february shows",
+  "desc": "photo; name=bangor-ice-locked-wirephoto-1927; fx=0.5; fy=0.45; z=1.0>1.1; tag=REAL PHOTO \u00b7 FEBRUARY 1927 \u00b7 PACIFIC & ATLANTIC PHOTOS, VIA LIBRARY OF CONGRESS",
+  "optional": false,
+  "gid": "G87",
+  "word": 50
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "B",
+  "cue": "the lake had frozen around her",
+  "desc": "photo; name=bangor-ice-locked-wirephoto-1927; fx=0.2; fy=0.45; z=1.7>1.9; tag=REAL PHOTO \u00b7 ICE ON THE SHIP'S SIDE, 1927",
+  "optional": false,
+  "gid": "G88",
+  "word": 62
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "B",
+  "cue": "according to the gazette they built",
+  "desc": "photo; name=bangor-ice-locked-wirephoto-1927; fx=0.40; fy=0.72; z=1.6>1.8; tag=REAL PHOTO \u00b7 THE RAMP, 1927",
+  "optional": false,
+  "gid": "G89",
+  "word": 74
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "B",
+  "cue": "then they started the cars and",
+  "desc": "photo; name=bangor-ice-locked-wirephoto-1927; fx=0.56; fy=0.40; z=1.9>2.3; tag=REAL PHOTO \u00b7 1927",
+  "optional": false,
+  "gid": "G90",
+  "word": 99
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "B",
+  "cue": "picture it brand new chryslers built",
+  "desc": "photo; name=ad-1927-chrysler-apr1927; fx=0.5; fy=0.5; z=1.0>1.1; tag=PERIOD ADVERTISEMENT \u00b7 CHRYSLER, 1927 \u00b7 DON O'BRIEN / FLICKR, CC BY 2.0",
+  "optional": false,
+  "gid": "G91",
+  "word": 109
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "B",
+  "cue": "rolling off a shipwreck and onto",
+  "desc": "photo; name=bangor-ice-locked-wirephoto-1927; fx=0.5; fy=0.5; z=1.15>1.0; tag=REAL PHOTO \u00b7 LAKE SUPERIOR, 1927",
+  "optional": false,
+  "gid": "G92",
+  "word": 121
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "B",
+  "cue": "from the ship they drove to",
+  "desc": "map; view=keweenaw-tip; marks=Keweenaw Point/Copper Harbor; wrecks=bangor; route=ice-road; miles=8",
+  "optional": false,
+  "gid": "G93",
+  "word": 132
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "B",
+  "cue": "the associated press gave the distance",
+  "desc": "clip; name=c07-140-cars-ice; find=driven eight miles across the ice to Copper Harbor",
+  "optional": false,
+  "gid": "G94",
+  "word": 140
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "B",
+  "cue": "it was not ice anyone fully",
+  "desc": "draw; scene=ice-breaks; tag=ILLUSTRATION",
+  "optional": false,
+  "gid": "G95",
+  "word": 151
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "B",
+  "cue": "at one point that winter the",
+  "desc": "clip; name=c07-140-cars-ice; find=waves tore her from the ice lock",
+  "optional": false,
+  "gid": "G96",
+  "word": 158
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "B",
+  "cue": "by late february the associated press",
+  "desc": "clip; name=c07-140-cars-ice; find=The cargo of 140 motor cars was salvaged",
+  "optional": false,
+  "gid": "G97",
+  "word": 187
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "B",
+  "cue": "according to the gazette they were",
+  "desc": "photo; name=chryslers-copper-harbor-1927-postcard; fx=0.5; fy=0.5; z=1.0>1.15; tag=REAL PHOTO \u00b7 SALVAGED CHRYSLERS AT COPPER HARBOR, 1927 \u00b7 PELLETHEPOET / FLICKR, CC BY 2.0",
+  "optional": false,
+  "gid": "G98",
+  "word": 205
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "B",
+  "cue": "getting them out of copper harbor",
+  "desc": "photo; name=chryslers-copper-harbor-1927-postcard; fx=0.25; fy=0.6; z=1.5>1.7; tag=REAL PHOTO \u00b7 COPPER HARBOR, 1927",
+  "optional": false,
+  "gid": "G99",
+  "word": 226
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "B",
+  "cue": "crews cut a road four miles",
+  "desc": "clip; name=c08-250000-salvaged; find=Snowplows and Four-Mile Forest Highway Clear Path to Lake Superior",
+  "optional": false,
+  "gid": "G100",
+  "word": 236
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "B",
+  "cue": "on the sixth of march nineteen",
+  "desc": "clip; name=c08-250000-salvaged; find=$250,000 AUTO CARGO SALVAGED FROM SHIP",
+  "optional": false,
+  "gid": "G101",
+  "word": 264
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "B",
+  "cue": "sixty days were required to remove",
+  "desc": "clip; name=c08-250000-salvaged; find=Sixty days were required to remove the machines from the stranded ship",
+  "optional": false,
+  "gid": "G102",
+  "word": 283
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "B",
+  "cue": "they went back to detroit by",
+  "desc": "map; view=lakes; marks=Calumet/Detroit; route=rail-home",
+  "optional": false,
+  "gid": "G103",
+  "word": 310
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "B",
+  "cue": "according to the gazette a few",
+  "desc": "photo; name=car-1926-chrysler-70-today; fx=0.5; fy=0.55; z=1.0>1.1; tag=A 1926 CHRYSLER 70 TODAY \u00b7 NOT ONE OF THE BANGOR'S CARS \u00b7 STAFFAN ANDERSSON / FLICKR, CC0",
+  "optional": false,
+  "gid": "G104",
+  "word": 322
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "B",
+  "cue": "how many were saved in the",
+  "desc": "card; rows=BY LATE FEBRUARY 1927/140 CARS (ASSOCIATED PRESS)/LATER ACCOUNTS/AROUND 200/A FINAL COUNT FROM 1927/NOT FOUND",
+  "optional": false,
+  "gid": "G105",
+  "word": 335
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "B",
+  "cue": "what is certain is this most",
+  "desc": "photo; name=chryslers-copper-harbor-1927-postcard; fx=0.55; fy=0.5; z=1.12>1.0; tag=REAL PHOTO \u00b7 COPPER HARBOR, 1927 \u00b7 PELLETHEPOET / FLICKR, CC BY 2.0",
+  "optional": false,
+  "gid": "G106",
+  "word": 363
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "B",
+  "cue": "the city of bangor herself never",
+  "desc": "photo; name=city-of-bangor-loc-det-4a22094; fx=0.5; fy=0.5; z=1.1>1.0; tag=REAL PHOTO \u00b7 THE CITY OF BANGOR, ABOUT 1900 \u00b7 LIBRARY OF CONGRESS; stamp=TOTAL LOSS; chapter=1",
+  "optional": false,
+  "gid": "G107",
+  "word": 0
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "B",
+  "cue": "according to the gazette her hull",
+  "desc": "timeline; events=1896/BUILT AT BAY CITY/1926/WRECKED AT KEWEENAW POINT/1929/HULL PARTLY CUT DOWN/1940s/REMAINS SCRAPPED FOR THE WAR",
+  "optional": false,
+  "gid": "G108",
+  "word": 14
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "B",
+  "cue": "what remains of her lies inside",
+  "desc": "map; view=keweenaw-tip; marks=Keweenaw Point/Copper Harbor/Eagle Harbor; wrecks=bangor; preserve=1",
+  "optional": false,
+  "gid": "G109",
+  "word": 45
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "B",
+  "cue": "and one of her cars survived",
+  "desc": "map; view=keweenaw-tip; marks=Eagle Harbor/Copper Harbor; pin=Eagle Harbor; note=ONE OF THE BANGOR'S CHRYSLERS IS KEPT HERE BY THE KEWEENAW COUNTY HISTORICAL SOCIETY",
+  "optional": false,
+  "gid": "G110",
+  "word": 64
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "B",
+  "cue": "this winter is the hundredth since",
+  "desc": "card; big=100 YEARS; sub=30 NOVEMBER 1926 - 30 NOVEMBER 2026",
+  "optional": false,
+  "gid": "G111",
+  "word": 93
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "B",
+  "cue": "on the first of december the",
+  "desc": "card; rows=THE MINING GAZETTE/HOUGHTON, MICHIGAN/1 DECEMBER 1926/THE WRECK REPORTED/1 DECEMBER 2026/THE HUNDREDTH ANNIVERSARY",
+  "optional": false,
+  "gid": "G112",
+  "word": 101
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "B",
+  "cue": "if you didn't know that cars",
+  "desc": "photo; name=bangor-ice-locked-wirephoto-1927; fx=0.5; fy=0.45; z=1.25>1.1; tag=REAL PHOTO \u00b7 1927",
+  "optional": false,
+  "gid": "G113",
+  "word": 134
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "S",
+  "cue": "the city of bangor's cargo came",
+  "desc": "photo; name=senator-loc-det-4a16592; fx=0.5; fy=0.5; z=1.0>1.12; tag=REAL PHOTO \u00b7 THE SENATOR, ABOUT 1900 \u00b7 LIBRARY OF CONGRESS",
+  "optional": false,
+  "gid": "G114",
+  "word": 164
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "the senator was built the same",
+  "desc": "photo; name=senator-loc-det-4a16592; fx=0.45; fy=0.48; z=1.35>1.55; tag=REAL PHOTO \u00b7 THE SENATOR, 1896-1905 \u00b7 LIBRARY OF CONGRESS; label=SENATOR; chapter=1",
+  "optional": false,
+  "gid": "G115",
+  "word": 0
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "she was a steel freighter about",
+  "desc": "card; rows=BUILT/1896, WYANDOTTE, MICHIGAN/LENGTH/ABOUT 400 FEET/SIZE/4,048 GROSS TONS; photo=senator-loc-det-4a16592",
+  "optional": false,
+  "gid": "G116",
+  "word": 22
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "she had already sunk once in",
+  "desc": "card; rows=21 AUGUST 1909/RAMMED BY ANOTHER STEAMER/WHERE/THE ST. MARYS RIVER/LIVES LOST/NONE/RAISED/THREE WEEKS LATER",
+  "optional": false,
+  "gid": "G117",
+  "word": 39
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "in the summer of nineteen twenty",
+  "desc": "draw; scene=senator-cutaway; tag=DIAGRAM \u00b7 A CAR CARRIER WITH A CARGO ELEVATOR (SIMPLIFIED)",
+  "optional": false,
+  "gid": "G118",
+  "word": 66
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "her cargo that fall was nash",
+  "desc": "photo; name=ad-1928-nash-oct1928; fx=0.5; fy=0.5; z=1.0>1.1; tag=PERIOD ADVERTISEMENT \u00b7 NASH, 1928 \u00b7 DON O'BRIEN / FLICKR, CC BY 2.0",
+  "optional": false,
+  "gid": "G119",
+  "word": 98
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "nash motors had plants in kenosha",
+  "desc": "map; view=michigan; marks=Kenosha/Racine/Milwaukee/Port Washington",
+  "optional": false,
+  "gid": "G120",
+  "word": 108
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "october nineteen twenty nine was a",
+  "desc": "calendar; days=22/29/31",
+  "optional": false,
+  "gid": "G121",
+  "word": 117
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "on the twenty second the car",
+  "desc": "card; rows=22 OCTOBER 1929/THE CAR FERRY MILWAUKEE IS LOST/29 OCTOBER 1929/THE STEAMER WISCONSIN GOES DOWN",
+  "optional": false,
+  "gid": "G122",
+  "word": 128
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "that same day on wall street",
+  "desc": "card; big=29 OCTOBER 1929; sub=THE STOCK MARKET CRASHES",
+  "optional": false,
+  "gid": "G123",
+  "word": 150
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "two days later on the morning",
+  "desc": "map; view=michigan; marks=Milwaukee/Port Washington; route=senator-out",
+  "optional": false,
+  "gid": "G124",
+  "word": 160
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "she was carrying about two hundred",
+  "desc": "clip; name=c10-nash-1930-ad; z=1.0>1.08",
+  "optional": false,
+  "gid": "G125",
+  "word": 183
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "the papers at the time counted",
+  "desc": "card; rows=ASSOCIATED PRESS, 1929/241 CARS/MILWAUKEE LEADER, 1929/249 CARS/TODAY'S RECORDS/268 CARS",
+  "optional": false,
+  "gid": "G126",
+  "word": 194
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "there were twenty seven people aboard",
+  "desc": "card; big=27; sub=PEOPLE ABOARD",
+  "optional": false,
+  "gid": "G127",
+  "word": 219
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "the lake was covered in fog",
+  "desc": "draw; scene=fog; tag=ILLUSTRATION \u00b7 LAKE MICHIGAN IN FOG",
+  "optional": false,
+  "gid": "G128",
+  "word": 225
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "the associated press called it one",
+  "desc": "quote; text=one of the worst that has enveloped the lake in years; who=Associated Press, 31 October 1929; over=fog",
+  "optional": false,
+  "gid": "G129",
+  "word": 231
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "federal inspectors later said it was",
+  "desc": "draw; scene=fog-200; tag=DIAGRAM \u00b7 ABOUT 200 FEET OF VISIBILITY",
+  "optional": false,
+  "gid": "G130",
+  "word": 247
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "somewhere in that fog was another",
+  "desc": "photo; name=marquette-towed-milwaukee-1929; fx=0.45; fy=0.42; z=1.5>1.65; tag=REAL PHOTO \u00b7 THE MARQUETTE, NOVEMBER 1929 \u00b7 ASSOCIATED PRESS, VIA LIBRARY OF CONGRESS; label=MARQUETTE",
+  "optional": false,
+  "gid": "G131",
+  "word": 261
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "her captain later said that when",
+  "desc": "draw; scene=fog-loom; tag=ILLUSTRATION \u00b7 A RECONSTRUCTION",
+  "optional": false,
+  "gid": "G132",
+  "word": 282
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "i remarked to the second mate",
+  "desc": "quote; text=I remarked to the second mate it must be a carferry going across the lake.; who=The Marquette's captain, Milwaukee Leader, 1 November 1929",
+  "optional": false,
+  "gid": "G133",
+  "word": 304
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "the senator blew one whistle the",
+  "desc": "draw; scene=whistles; tag=DIAGRAM \u00b7 ONE SHORT BLAST EACH",
+  "optional": false,
+  "gid": "G134",
+  "word": 321
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "late that morning about twenty miles",
+  "desc": "map; view=michigan; marks=Milwaukee/Port Washington; collision=1",
+  "optional": false,
+  "gid": "G135",
+  "word": 331
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "the marquette's bow hit the senator's",
+  "desc": "draw; scene=collision; tag=DIAGRAM \u00b7 FROM THE 1929 TESTIMONY (SIMPLIFIED)",
+  "optional": false,
+  "gid": "G136",
+  "word": 344
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "the senator sank in about eight",
+  "desc": "card; big=8 MINUTES; sub=ABOUT HOW LONG SHE STAYED AFLOAT",
+  "optional": false,
+  "gid": "G137",
+  "word": 358
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "there was no time to launch",
+  "desc": "draw; scene=fog-empty; tag=ILLUSTRATION",
+  "optional": false,
+  "gid": "G138",
+  "word": 365
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "two young crewmen jumped for the",
+  "desc": "clip; name=c14-anchor-saves-two; find=ANCHOR SAVES TWO IN JUMP FROM SENATOR; focus=top",
+  "optional": false,
+  "gid": "G139",
+  "word": 373
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "i jumped first and bill right",
+  "desc": "clip; name=c14-anchor-saves-two; find=I jumped first and Bill right after me",
+  "optional": false,
+  "gid": "G140",
+  "word": 384
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "from the marquette a radio call",
+  "desc": "wire; lines=S O S, S O S, S O S./COLLISION WITH SENATOR 20 MILES OFF PORT WASHINGTON./RUSH AID./SIGNED: MARQUETTE",
+  "optional": false,
+  "gid": "G141",
+  "word": 410
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "collision with senator twenty miles off",
+  "desc": "clip; name=c13-radio-log; find=Collision with Senator 20 miles off Port Washington",
+  "optional": false,
+  "gid": "G142",
+  "word": 427
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "the marquette was in trouble too",
+  "desc": "photo; name=marquette-towed-milwaukee-1929; fx=0.48; fy=0.45; z=1.9>2.1; tag=REAL PHOTO \u00b7 THE MARQUETTE'S DAMAGED BOW, NOVEMBER 1929",
+  "optional": false,
+  "gid": "G143",
+  "word": 437
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "when the coast guard asked how",
+  "desc": "wire; lines=HOW LONG CAN YOU STAY AFLOAT?/  SHEBOYGAN COAST GUARD STATION/HALF AN HOUR TO AN HOUR./PERHAPS SOMEWHAT LONGER./  MARQUETTE",
+  "optional": false,
+  "gid": "G144",
+  "word": 454
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "with help from tugs she made",
+  "desc": "photo; name=marquette-towed-milwaukee-1929; fx=0.5; fy=0.5; z=1.0>1.1; tag=EVENING STAR, 4 NOVEMBER 1929 \u00b7 ASSOCIATED PRESS PHOTO, VIA LIBRARY OF CONGRESS",
+  "optional": false,
+  "gid": "G145",
+  "word": 476
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "the first boat to reach the",
+  "desc": "photo; name=port-washington-1909-birdseye; fx=0.5; fy=0.55; z=1.1>1.25; tag=REAL PHOTO \u00b7 PORT WASHINGTON, 1909 \u00b7 R.L. BATTELL, LIBRARY OF CONGRESS; label=PORT WASHINGTON",
+  "optional": false,
+  "gid": "G146",
+  "word": 486
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "the fog was so thick that",
+  "desc": "clip; name=c15-tug-fog; find=through fog too dense to distinguish one from the other",
+  "optional": false,
+  "gid": "G147",
+  "word": 508
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "for forty minutes the leader wrote",
+  "desc": "draw; scene=fog-tug; tag=ILLUSTRATION \u00b7 A RECONSTRUCTION",
+  "optional": false,
+  "gid": "G148",
+  "word": 523
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "it picked up fifteen people and",
+  "desc": "quote; text=the coats and sweaters of the crew; who=Milwaukee Leader, 1 November 1929",
+  "optional": false,
+  "gid": "G149",
+  "word": 534
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "fifteen were saved by the tug",
+  "desc": "card; rows=SAVED BY THE TUG/15/REACHED THE MARQUETTE/3/LOST/9 OF THE 27 ABOARD",
+  "optional": false,
+  "gid": "G150",
+  "word": 550
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "in the first confused hours one",
+  "desc": "clip; name=c12-coal-boat-headline; z=1.0>1.08",
+  "optional": false,
+  "gid": "G151",
+  "word": 574
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "S",
+  "cue": "in fact she was carrying new",
+  "desc": "card; rows=NOT A COAL BOAT/NEW NASH CARS/NOT 24/NINE LIVES LOST/SOURCE/THE FEDERAL INQUIRY, 1929",
+  "optional": false,
+  "gid": "G152",
+  "word": 593
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "S",
+  "cue": "the inquiry in milwaukee went on",
+  "desc": "card; big=THE INQUIRY; sub=MILWAUKEE \u00b7 NOVEMBER 1929; note=Federal steamboat inspectors heard the survivors and both crews; chapter=1",
+  "optional": false,
+  "gid": "G153",
+  "word": 0
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "S",
+  "cue": "survivors and officers gave different accounts",
+  "desc": "card; rows=THE SURVIVORS/THE MARQUETTE TURNED AWAY/THE MARQUETTE'S CAPTAIN/WE LAUNCHED BOATS AND SEARCHED/THE QUESTION/WHO HAD DONE ENOUGH?",
+  "optional": false,
+  "gid": "G154",
+  "word": 8
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "S",
+  "cue": "in november according to the milwaukee",
+  "desc": "clip; name=c16-verdict; find=inattention to duty and negligence",
+  "optional": false,
+  "gid": "G155",
+  "word": 31
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "S",
+  "cue": "the senator stayed where she was",
+  "desc": "draw; scene=wreck-deep; tag=DIAGRAM \u00b7 SIMPLIFIED",
+  "optional": false,
+  "gid": "G156",
+  "word": 58
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "S",
+  "cue": "in late twenty fifteen researchers sent",
+  "desc": "draw; scene=rov; tag=ILLUSTRATION \u00b7 AN UNDERWATER ROBOT (2015)",
+  "optional": false,
+  "gid": "G157",
+  "word": 75
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "S",
+  "cue": "she sits upright more than four",
+  "desc": "draw; scene=depth; tag=DIAGRAM \u00b7 DEPTH ABOUT 415 TO 450 FEET, BY SOURCE",
+  "optional": false,
+  "gid": "G158",
+  "word": 98
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "S",
+  "cue": "according to the wisconsin historical society",
+  "desc": "draw; scene=wreck-detail; tag=DIAGRAM \u00b7 FROM THE WISCONSIN HISTORICAL SOCIETY'S DESCRIPTION",
+  "optional": false,
+  "gid": "G159",
+  "word": 113
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "S",
+  "cue": "the cars in her hold are",
+  "desc": "draw; scene=wreck-hold; tag=DIAGRAM \u00b7 FROM THE WISCONSIN HISTORICAL SOCIETY'S DESCRIPTION",
+  "optional": false,
+  "gid": "G160",
+  "word": 127
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "S",
+  "cue": "the cars that rode on her",
+  "desc": "draw; scene=wreck-sand; tag=DIAGRAM \u00b7 FROM THE WISCONSIN HISTORICAL SOCIETY'S DESCRIPTION",
+  "optional": false,
+  "gid": "G161",
+  "word": 137
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "S",
+  "cue": "the historical society calls them the",
+  "desc": "quote; text=the largest unmodified collection of early Wisconsin-built automobiles known to exist; who=Wisconsin Historical Society",
+  "optional": false,
+  "gid": "G162",
+  "word": 156
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "S",
+  "cue": "the wreck is now on the",
+  "desc": "card; big=NATIONAL REGISTER; sub=OF HISTORIC PLACES; note=The Senator shipwreck, Lake Michigan",
+  "optional": false,
+  "gid": "G163",
+  "word": 173
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "S",
+  "cue": "and in twenty twenty one the",
+  "desc": "map; view=michigan; marks=Port Washington/Milwaukee/Sheboygan/Manitowoc; sanctuary=1; collision=1",
+  "optional": false,
+  "gid": "G164",
+  "word": 184
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "S",
+  "cue": "noaa reports that in the summers",
+  "desc": "draw; scene=laser; tag=ILLUSTRATION \u00b7 AS NOAA DESCRIBES ITS 2025-26 SURVEY",
+  "optional": false,
+  "gid": "G165",
+  "word": 205
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "X",
+  "cue": "one of the other ships lake",
+  "desc": "atlas",
+  "optional": false,
+  "gid": "G166",
+  "word": 251
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "X",
+  "cue": "put the two ships side by",
+  "desc": "split; a=city-of-bangor-loc-det-4a22094; b=senator-loc-det-4a16592; la=CITY OF BANGOR; lb=SENATOR; chapter=1",
+  "optional": false,
+  "gid": "G167",
+  "word": 0
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "X",
+  "cue": "both were built in eighteen ninety",
+  "desc": "split; a=city-of-bangor-loc-det-4a22094; b=senator-loc-det-4a16592; la=BUILT 1896; lb=BUILT 1896",
+  "optional": false,
+  "gid": "G168",
+  "word": 14
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "X",
+  "cue": "both started out as ordinary freighters",
+  "desc": "split; a=city-of-bangor-loc-det-4a22094; b=senator-loc-det-4a16592; la=FREIGHTER, THEN CAR CARRIER; lb=FREIGHTER, THEN CAR CARRIER",
+  "optional": false,
+  "gid": "G169",
+  "word": 21
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "X",
+  "cue": "both were run by detroit companies",
+  "desc": "split; a=city-of-bangor-loc-det-4a22094; b=senator-loc-det-4a16592; la=NICHOLSON TRANSIT CO.; lb=NICHOLSON UNIVERSAL STEAMSHIP CO.",
+  "optional": false,
+  "gid": "G170",
+  "word": 34
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "X",
+  "cue": "and both cargoes were worth about",
+  "desc": "split; a=city-of-bangor-loc-det-4a22094; b=senator-loc-det-4a16592; la=CARGO ABOUT $250,000; lb=CARGO ABOUT $250,000",
+  "optional": false,
+  "gid": "G171",
+  "word": 52
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "B",
+  "cue": "one was thrown onto a wild",
+  "desc": "photo; name=bangor-ice-locked-wirephoto-1927; fx=0.5; fy=0.5; z=1.0>1.12; tag=REAL PHOTO \u00b7 LAKE SUPERIOR, 1927",
+  "optional": false,
+  "gid": "G172",
+  "word": 64
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "S",
+  "cue": "the other went down in fog",
+  "desc": "draw; scene=wreck-deep; tag=DIAGRAM \u00b7 SIMPLIFIED",
+  "optional": false,
+  "gid": "G173",
+  "word": 85
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "B",
+  "cue": "a hundred years on one chrysler",
+  "desc": "map; view=keweenaw-tip; marks=Eagle Harbor/Copper Harbor; pin=Eagle Harbor; note=ONE CHRYSLER FROM THE CITY OF BANGOR",
+  "optional": false,
+  "gid": "G174",
+  "word": 100
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "S",
+  "cue": "and about two hundred and fifty",
+  "desc": "draw; scene=wreck-hold; tag=DIAGRAM \u00b7 SIMPLIFIED",
+  "optional": false,
+  "gid": "G175",
+  "word": 120
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "B",
+  "cue": "if you had been one of",
+  "desc": "photo; name=bangor-ice-locked-wirephoto-1927; fx=0.56; fy=0.42; z=1.6>1.9; tag=REAL PHOTO \u00b7 1927",
+  "optional": false,
+  "gid": "G176",
+  "word": 144
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "X",
+  "cue": "and for another lake superior november",
+  "desc": "end",
+  "optional": false,
+  "gid": "G177",
+  "word": 177
+ }
+]

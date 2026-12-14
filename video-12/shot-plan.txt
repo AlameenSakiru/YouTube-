@@ -1,0 +1,201 @@
+# kind | style | cue (first words of the line it starts on) | description
+# Video 12: the City of Bangor (1926-27) and the Senator (1929). Every shot is a graphic drawn by tools/gfx/video12.py.
+# The description is a spec read by that module: "type; key=value; ...". Types:
+#   photo  a real photo from video-12/footage/photos (name, fx, fy, z=start>end zoom, tag, sepia)
+#   clip   a real newspaper clipping from video-12/footage/clippings (name, find = words to underline in red)
+#   split  two real photos side by side (a, b, la, lb)
+#   map    a drawn map (view, marks, route)
+#   card   numbers and words (big, sub, note, rows)
+#   quote  a quotation typeset on newsprint (text, who)
+#   wire   a radio message typed on a telegram form (lines)
+#   draw   a labelled illustration or diagram, for scenes no camera saw (scene)
+# Real photos and clippings carry a source tag. Drawings carry ILLUSTRATION or DIAGRAM. No one is shown in the water,
+# no dead are shown, no real person's face is drawn. Headlines that blame the Senator's dead captain are not shown.
+# style: B = the City of Bangor, 1926-27; S = the Senator, 1929; X = now
+== 1
+G|B|in february nineteen twenty seven|photo; name=bangor-ice-locked-wirephoto-1927; fx=0.55; fy=0.35; z=1.0>1.18; tag=REAL PHOTO · LAKE SUPERIOR, FEBRUARY 1927 · PACIFIC & ATLANTIC PHOTOS
+G|B|they come down a ramp|photo; name=bangor-ice-locked-wirephoto-1927; fx=0.42; fy=0.55; z=1.55>1.75; tag=REAL PHOTO · ONE OF THE CARS COMING OFF THE SHIP, 1927
+G|B|behind them the ship sits locked|photo; name=bangor-ice-locked-wirephoto-1927; fx=0.25; fy=0.40; z=1.6>1.45; tag=REAL PHOTO · THE SHIP IN THE ICE, 1927
+G|B|on the night of that blizzard|draw; scene=storm; tag=ILLUSTRATION · NO PHOTOGRAPHS EXIST OF THE WRECK THAT NIGHT
+G|B|afterward the coast guard feared|clip; name=c06-pounded; find=pounded to pieces
+G|B|a car dealer out west was|clip; name=c02-shipment-lost; find=Shipment of Cars For Local Firm Is Lost in Shipwreck; z=1.0>1.12
+G|B|instead the lake did something nobody|photo; name=chryslers-copper-harbor-1927-postcard; fx=0.45; fy=0.55; z=1.0>1.12; tag=REAL PHOTO · THE SAVED CARS AT COPPER HARBOR, 1927 · PELLETHEPOET / FLICKR, CC BY 2.0
+G|S|three years later another ship full|photo; name=senator-loc-det-4a16592; fx=0.45; fy=0.48; z=1.25>1.4; tag=REAL PHOTO · THE SENATOR, ABOUT 1900 · LIBRARY OF CONGRESS
+G|S|her cars never came off|draw; scene=wreck-deep; tag=DIAGRAM · THE SENATOR TODAY, FROM THE WISCONSIN HISTORICAL SOCIETY'S DESCRIPTION
+G|X|this is the story of both|split; a=city-of-bangor-loc-det-4a22094; b=senator-loc-det-4a16592; la=THE CARGO THE LAKE GAVE BACK; lb=THE CARGO IT KEPT
+G|B|it starts in detroit in the|title; text=A SHIP FULL OF NEW CARS; sub=Lake Superior, 1926 · Lake Michigan, 1929
+== 2
+G|B|in the nineteen twenties detroit's car|photo; name=detroit-dc-steamers-loc; fx=0.5; fy=0.5; z=1.05>1.18; tag=REAL PHOTO · DETROIT RIVERFRONT, 1900-1920 · LIBRARY OF CONGRESS; chapter=1
+G|B|but more and more went by|map; view=lakes; marks=Detroit/Duluth/Soo; route=detroit-duluth
+G|B|two years after this story in|clip; name=c09-auto-makers-boats; find=AUTO MAKERS USE BOATS MUCH MORE; focus=top
+G|B|because they had found water transportation|clip; name=c09-auto-makers-boats; find=Find Water Transportation Is Decidedly Cheaper
+G|B|one of the ships in that|photo; name=city-of-bangor-loc-det-4a22094; fx=0.55; fy=0.55; z=1.0>1.12; tag=REAL PHOTO · THE CITY OF BANGOR, ABOUT 1900 · LIBRARY OF CONGRESS; label=CITY OF BANGOR
+G|B|she was a steel freighter built|card; rows=BUILT/1896, BAY CITY, MICHIGAN/LENGTH/MORE THAN 400 FEET/HULL/STEEL; photo=city-of-bangor-loc-det-4a22094
+G|B|she had been built for ordinary|photo; name=city-of-bangor-loc-det-4a05521; fx=0.42; fy=0.48; z=1.35>1.55; tag=REAL PHOTO · THE CITY OF BANGOR, 1896-1901 · LIBRARY OF CONGRESS
+G|B|cars filled her hold and more|draw; scene=bangor-cutaway; tag=DIAGRAM · HOW A CAR CARRIER WAS LOADED (SIMPLIFIED)
+G|B|one wire report said the deck|clip; name=c01-18-autos-overboard; find=spiked to the deck of the City of Bangor
+G|B|at the end of november nineteen|map; view=lakes; marks=Detroit/Duluth/Soo/Keweenaw Point; route=detroit-duluth; ship=1
+G|B|she was carrying new chryslers|photo; name=sales-1926-chrysler-70-sedan; fx=0.5; fy=0.30; z=1.5>1.7; tag=PERIOD PRINT · CHRYSLER "70", 1926 · ALDEN JEWELL / FLICKR, CC BY 2.0
+G|B|the number given most often is|card; big=248; sub=NEW CHRYSLERS; note=The figure most often given. Some accounts say 220 or 240.
+G|B|that autumn chrysler's newspaper ads carried|clip; name=c03-chrysler-50-ad; find=CHRYSLER MODEL NUMBERS MEAN MILES PER HOUR; focus=bottom
+G|B|the chrysler fifty could do fifty|clip; name=c03-chrysler-50-ad; find=Startling Contrast between; focus=top
+G|B|one of those ads ran in|clip; name=c03-chrysler-50-ad; z=1.0>1.06
+G|B|it was paid for by a|clip; name=c03-chrysler-50-ad; find=Corwin-Churchill Motors, Inc; focus=bottom
+G|B|that same dealer had a shipment|map; view=west; marks=Detroit/Duluth/Bismarck; route=detroit-duluth
+G|B|altogether her cargo was worth about|card; big=$250,000; sub=THE CARGO'S VALUE; note=Associated Press, 5 December 1926
+G|B|the bismarck paper reported that it|clip; name=c02-shipment-lost; find=most costly cargo of its kind ever consigned to a Great Lakes vessel
+G|B|three days after that ad ran|map; view=superior; marks=Duluth/Keweenaw Point/Soo; route=soo-duluth; ship=0.55
+== 3
+G|B|ships bound for duluth cross the|map; view=superior; marks=Duluth/Soo/Keweenaw Point/Copper Harbor; route=soo-duluth; chapter=1
+G|B|a long arm of rock and|map; view=keweenaw; marks=Keweenaw Point/Copper Harbor/Eagle Harbor
+G|B|at its tip is keweenaw point|map; view=keweenaw; marks=Keweenaw Point/Copper Harbor/Eagle Harbor/Calumet
+G|B|on the night of tuesday the|draw; scene=storm; stamp=TUESDAY 30 NOVEMBER 1926 · NIGHT; tag=ILLUSTRATION · A BLIZZARD ON LAKE SUPERIOR
+G|B|ship captains told the local paper|quote; text=One of the worst storms in years.; who=Ship captains, as reported by the Daily Mining Gazette, December 1926
+G|B|the city of bangor was riding|draw; scene=riding-high; tag=DIAGRAM · A SHIP CARRYING CARS RIDES HIGH IN THE WATER
+G|B|a hold full of cars weighs|draw; scene=hulls; tag=DIAGRAM · SIMPLIFIED
+G|B|and the wind had a great|draw; scene=riding-high; step=1; tag=DIAGRAM · MORE HULL ABOVE WATER, MORE FOR THE WIND TO PUSH
+G|B|according to the gazette's report at|draw; scene=driven-ashore; tag=ILLUSTRATION · A RECONSTRUCTION
+G|B|high and dry on the shore|quote; text=high and dry on the shore; who=The Daily Mining Gazette, December 1926; over=driven-ashore
+G|B|she was not the only one|map; view=keweenaw; marks=Keweenaw Point/Point Isabelle/Eagle Harbor/Copper Harbor; wrecks=bangor/maytham
+G|B|a second freighter the thomas maytham|card; rows=SHIP/THOMAS MAYTHAM/CARGO/120,000 BUSHELS OF WHEAT/ROUTE/DULUTH TO TOLEDO
+G|B|and at the other end of|map; view=soo; marks=Soo/Neebish Island; ice=1
+G|B|within days the count had reached|clip; name=c04-soo-ice-blockade; find=worst ship blockade in the history
+G|B|the milwaukee leader called it the|clip; name=c17-snarl; find=worst traffic snarl in Great Lakes history
+G|B|on the city of bangor the|draw; scene=deck-cars; tag=ILLUSTRATION · A RECONSTRUCTION
+G|B|eighteen of them went over the|clip; name=c01-18-autos-overboard; find=18 AUTOS GO OVERBOARD; focus=top
+G|B|most reports say they slipped or|clip; name=c01-18-autos-overboard; find=slipped overboard when the ship grounded
+G|B|one milwaukee paper said the crew|clip; name=c05c-crew-tipped-18; find=the crew tipped 18 automobiles from the deck
+G|B|either way within days they were|draw; scene=shore-ice-cars; tag=ILLUSTRATION · NO PHOTOGRAPH OF THE DECK CARS IS KNOWN
+G|B|but the cars could wait|draw; scene=storm-dawn; tag=ILLUSTRATION
+== 4
+G|B|the city of bangor's crew twenty|card; big=29; sub=MEN ABOARD; note=Twenty-eight crew and their captain; chapter=1
+G|B|got away from the ship in|draw; scene=lifeboats; tag=ILLUSTRATION · A RECONSTRUCTION
+G|B|the gazette described the forest they|quote; text=almost virgin timberland, barren of all but animal life; who=The Daily Mining Gazette, December 1926
+G|B|it was deep in snow and|draw; scene=forest; tag=ILLUSTRATION
+G|B|they had no shelter and nothing|quote; text=wandered about in a storm; who=Associated Press, 5 December 1926
+G|B|how long they were out there|card; rows=LOCAL PAPER, 2 DEC 1926/2 DAYS WITHOUT FOOD OR SHELTER/ASSOCIATED PRESS, FEB 1927/THREE DAYS
+G|B|a later associated press story said|clip; name=c07-140-cars-ice; find=held on the Superior shore for three days
+G|B|either way the gazette wrote if|quote; text=the fate of the men, had they not been discovered in time by the coast guard vessel is problematical.; who=The Daily Mining Gazette, December 1926; hl=problematical
+G|B|help came from an unexpected direction|map; view=keweenaw; marks=Point Isabelle/Keweenaw Point; wrecks=bangor/maytham
+G|B|two men from the other wreck|map; view=keweenaw; marks=Point Isabelle/Eagle Harbor; wrecks=bangor/maytham; route=maytham-help; step=1
+G|B|a coast guard boat went out|clip; name=c05-rescued-by-cutter; z=1.0>1.08
+G|B|on the way back along the|map; view=keweenaw; marks=Eagle Harbor/Copper Harbor/Keweenaw Point; wrecks=bangor/maytham; route=coastguard
+G|B|they landed the maytham's crew at|map; view=keweenaw; marks=Copper Harbor/Keweenaw Point; wrecks=bangor; route=copper-bangor
+G|B|the milwaukee leader wrote that making|clip; name=c05b-transfer-perilous; find=Making the transfer was perilous
+G|B|the men were in what the|quote; text=pitiable condition from exposure; who=The Daily Mining Gazette, December 1926
+G|B|but every one of them was|card; big=29 OF 29; sub=ALIVE
+G|B|as the paper put it no|quote; text=No lives were lost in either wreck.; who=The Daily Mining Gazette, December 1926
+G|X|that is the kind of story|desk; clips=c01-18-autos-overboard/c05-rescued-by-cutter/c08-250000-salvaged/c14-anchor-saves-two
+G|B|if you want more of them|photo; name=chryslers-copper-harbor-1927-postcard; fx=0.7; fy=0.5; z=1.3>1.45; tag=REAL PHOTO · COPPER HARBOR, 1927 · PELLETHEPOET / FLICKR, CC BY 2.0
+== 5
+G|B|back in duluth the news was|map; view=superior; marks=Duluth/Keweenaw Point; chapter=1
+G|B|the bismarck tribune explained why the|clip; name=c02-shipment-lost; find=in such a wilderness that word of the wreck was not
+G|B|on the sixth of december the|clip; name=c02-shipment-lost; find=Shipment of Cars For Local Firm Is Lost in Shipwreck; focus=top
+G|B|the dealer had been told that|clip; name=c03-chrysler-50-ad; find=Corwin-Churchill Motors, Inc; focus=bottom
+G|B|that was what everyone assumed the|card; rows=THE SHIP/VALUED AT $1,000,000/THE CARGO/VALUED AT $250,000/SOURCE/ASSOCIATED PRESS, 5 DEC 1926
+G|B|the coast guard feared that both|clip; name=c06-pounded; find=feared they have pounded to pieces
+G|B|but inside the ship something had|draw; scene=bulkhead; tag=DIAGRAM · SIMPLIFIED
+G|B|across her hull was a watertight|draw; scene=bulkhead; step=1; tag=DIAGRAM · A WATERTIGHT BULKHEAD
+G|B|according to the gazette it kept|draw; scene=bulkhead; step=2; tag=DIAGRAM · SIMPLIFIED
+G|B|months later the associated press would|clip; name=c08-250000-salvaged; find=only slightly damaged
+G|B|so there were still more than|card; big=200+; sub=NEW CARS STILL ABOARD; note=on a wilderness shore, at the start of winter
+G|B|there was no road to the|map; view=keweenaw; marks=Keweenaw Point/Copper Harbor/Calumet; wrecks=bangor; rail=1
+G|B|and then the lake made its|draw; scene=ice-forms; tag=ILLUSTRATION
+== 6
+G|B|to be exact lake superior did|map; view=superior; marks=Keweenaw Point/Duluth/Soo; shoreice=1; chapter=1
+G|B|but in the shallow water along|draw; scene=ice-forms; step=1; tag=ILLUSTRATION
+G|B|a photograph taken that february shows|photo; name=bangor-ice-locked-wirephoto-1927; fx=0.5; fy=0.45; z=1.0>1.1; tag=REAL PHOTO · FEBRUARY 1927 · PACIFIC & ATLANTIC PHOTOS, VIA LIBRARY OF CONGRESS
+G|B|the lake had frozen around her|photo; name=bangor-ice-locked-wirephoto-1927; fx=0.2; fy=0.45; z=1.7>1.9; tag=REAL PHOTO · ICE ON THE SHIP'S SIDE, 1927
+G|B|according to the gazette they built|photo; name=bangor-ice-locked-wirephoto-1927; fx=0.40; fy=0.72; z=1.6>1.8; tag=REAL PHOTO · THE RAMP, 1927
+G|B|then they started the cars and|photo; name=bangor-ice-locked-wirephoto-1927; fx=0.56; fy=0.40; z=1.9>2.3; tag=REAL PHOTO · 1927
+G|B|picture it brand new chryslers built|photo; name=ad-1927-chrysler-apr1927; fx=0.5; fy=0.5; z=1.0>1.1; tag=PERIOD ADVERTISEMENT · CHRYSLER, 1927 · DON O'BRIEN / FLICKR, CC BY 2.0
+G|B|rolling off a shipwreck and onto|photo; name=bangor-ice-locked-wirephoto-1927; fx=0.5; fy=0.5; z=1.15>1.0; tag=REAL PHOTO · LAKE SUPERIOR, 1927
+G|B|from the ship they drove to|map; view=keweenaw-tip; marks=Keweenaw Point/Copper Harbor; wrecks=bangor; route=ice-road; miles=8
+G|B|the associated press gave the distance|clip; name=c07-140-cars-ice; find=driven eight miles across the ice to Copper Harbor
+G|B|it was not ice anyone fully|draw; scene=ice-breaks; tag=ILLUSTRATION
+G|B|at one point that winter the|clip; name=c07-140-cars-ice; find=waves tore her from the ice lock
+G|B|by late february the associated press|clip; name=c07-140-cars-ice; find=The cargo of 140 motor cars was salvaged
+G|B|according to the gazette they were|photo; name=chryslers-copper-harbor-1927-postcard; fx=0.5; fy=0.5; z=1.0>1.15; tag=REAL PHOTO · SALVAGED CHRYSLERS AT COPPER HARBOR, 1927 · PELLETHEPOET / FLICKR, CC BY 2.0
+G|B|getting them out of copper harbor|photo; name=chryslers-copper-harbor-1927-postcard; fx=0.25; fy=0.6; z=1.5>1.7; tag=REAL PHOTO · COPPER HARBOR, 1927
+G|B|crews cut a road four miles|clip; name=c08-250000-salvaged; find=Snowplows and Four-Mile Forest Highway Clear Path to Lake Superior
+G|B|on the sixth of march nineteen|clip; name=c08-250000-salvaged; find=$250,000 AUTO CARGO SALVAGED FROM SHIP
+G|B|sixty days were required to remove|clip; name=c08-250000-salvaged; find=Sixty days were required to remove the machines from the stranded ship
+G|B|they went back to detroit by|map; view=lakes; marks=Calumet/Detroit; route=rail-home
+G|B|according to the gazette a few|photo; name=car-1926-chrysler-70-today; fx=0.5; fy=0.55; z=1.0>1.1; tag=A 1926 CHRYSLER 70 TODAY · NOT ONE OF THE BANGOR'S CARS · STAFFAN ANDERSSON / FLICKR, CC0
+G|B|how many were saved in the|card; rows=BY LATE FEBRUARY 1927/140 CARS (ASSOCIATED PRESS)/LATER ACCOUNTS/AROUND 200/A FINAL COUNT FROM 1927/NOT FOUND
+G|B|what is certain is this most|photo; name=chryslers-copper-harbor-1927-postcard; fx=0.55; fy=0.5; z=1.12>1.0; tag=REAL PHOTO · COPPER HARBOR, 1927 · PELLETHEPOET / FLICKR, CC BY 2.0
+== 7
+G|B|the city of bangor herself never|photo; name=city-of-bangor-loc-det-4a22094; fx=0.5; fy=0.5; z=1.1>1.0; tag=REAL PHOTO · THE CITY OF BANGOR, ABOUT 1900 · LIBRARY OF CONGRESS; stamp=TOTAL LOSS; chapter=1
+G|B|according to the gazette her hull|timeline; events=1896/BUILT AT BAY CITY/1926/WRECKED AT KEWEENAW POINT/1929/HULL PARTLY CUT DOWN/1940s/REMAINS SCRAPPED FOR THE WAR
+G|B|what remains of her lies inside|map; view=keweenaw-tip; marks=Keweenaw Point/Copper Harbor/Eagle Harbor; wrecks=bangor; preserve=1
+G|B|and one of her cars survived|map; view=keweenaw-tip; marks=Eagle Harbor/Copper Harbor; pin=Eagle Harbor; note=ONE OF THE BANGOR'S CHRYSLERS IS KEPT HERE BY THE KEWEENAW COUNTY HISTORICAL SOCIETY
+G|B|this winter is the hundredth since|card; big=100 YEARS; sub=30 NOVEMBER 1926 - 30 NOVEMBER 2026
+G|B|on the first of december the|card; rows=THE MINING GAZETTE/HOUGHTON, MICHIGAN/1 DECEMBER 1926/THE WRECK REPORTED/1 DECEMBER 2026/THE HUNDREDTH ANNIVERSARY
+G|B|if you didn't know that cars|photo; name=bangor-ice-locked-wirephoto-1927; fx=0.5; fy=0.45; z=1.25>1.1; tag=REAL PHOTO · 1927
+G|S|the city of bangor's cargo came|photo; name=senator-loc-det-4a16592; fx=0.5; fy=0.5; z=1.0>1.12; tag=REAL PHOTO · THE SENATOR, ABOUT 1900 · LIBRARY OF CONGRESS
+== 8
+G|S|the senator was built the same|photo; name=senator-loc-det-4a16592; fx=0.45; fy=0.48; z=1.35>1.55; tag=REAL PHOTO · THE SENATOR, 1896-1905 · LIBRARY OF CONGRESS; label=SENATOR; chapter=1
+G|S|she was a steel freighter about|card; rows=BUILT/1896, WYANDOTTE, MICHIGAN/LENGTH/ABOUT 400 FEET/SIZE/4,048 GROSS TONS; photo=senator-loc-det-4a16592
+G|S|she had already sunk once in|card; rows=21 AUGUST 1909/RAMMED BY ANOTHER STEAMER/WHERE/THE ST. MARYS RIVER/LIVES LOST/NONE/RAISED/THREE WEEKS LATER
+G|S|in the summer of nineteen twenty|draw; scene=senator-cutaway; tag=DIAGRAM · A CAR CARRIER WITH A CARGO ELEVATOR (SIMPLIFIED)
+G|S|her cargo that fall was nash|photo; name=ad-1928-nash-oct1928; fx=0.5; fy=0.5; z=1.0>1.1; tag=PERIOD ADVERTISEMENT · NASH, 1928 · DON O'BRIEN / FLICKR, CC BY 2.0
+G|S|nash motors had plants in kenosha|map; view=michigan; marks=Kenosha/Racine/Milwaukee/Port Washington
+G|S|october nineteen twenty nine was a|calendar; days=22/29/31
+G|S|on the twenty second the car|card; rows=22 OCTOBER 1929/THE CAR FERRY MILWAUKEE IS LOST/29 OCTOBER 1929/THE STEAMER WISCONSIN GOES DOWN
+G|S|that same day on wall street|card; big=29 OCTOBER 1929; sub=THE STOCK MARKET CRASHES
+G|S|two days later on the morning|map; view=michigan; marks=Milwaukee/Port Washington; route=senator-out
+G|S|she was carrying about two hundred|clip; name=c10-nash-1930-ad; z=1.0>1.08
+G|S|the papers at the time counted|card; rows=ASSOCIATED PRESS, 1929/241 CARS/MILWAUKEE LEADER, 1929/249 CARS/TODAY'S RECORDS/268 CARS
+G|S|there were twenty seven people aboard|card; big=27; sub=PEOPLE ABOARD
+G|S|the lake was covered in fog|draw; scene=fog; tag=ILLUSTRATION · LAKE MICHIGAN IN FOG
+G|S|the associated press called it one|quote; text=one of the worst that has enveloped the lake in years; who=Associated Press, 31 October 1929; over=fog
+G|S|federal inspectors later said it was|draw; scene=fog-200; tag=DIAGRAM · ABOUT 200 FEET OF VISIBILITY
+G|S|somewhere in that fog was another|photo; name=marquette-towed-milwaukee-1929; fx=0.45; fy=0.42; z=1.5>1.65; tag=REAL PHOTO · THE MARQUETTE, NOVEMBER 1929 · ASSOCIATED PRESS, VIA LIBRARY OF CONGRESS; label=MARQUETTE
+G|S|her captain later said that when|draw; scene=fog-loom; tag=ILLUSTRATION · A RECONSTRUCTION
+G|S|i remarked to the second mate|quote; text=I remarked to the second mate it must be a carferry going across the lake.; who=The Marquette's captain, Milwaukee Leader, 1 November 1929
+G|S|the senator blew one whistle the|draw; scene=whistles; tag=DIAGRAM · ONE SHORT BLAST EACH
+G|S|late that morning about twenty miles|map; view=michigan; marks=Milwaukee/Port Washington; collision=1
+G|S|the marquette's bow hit the senator's|draw; scene=collision; tag=DIAGRAM · FROM THE 1929 TESTIMONY (SIMPLIFIED)
+G|S|the senator sank in about eight|card; big=8 MINUTES; sub=ABOUT HOW LONG SHE STAYED AFLOAT
+G|S|there was no time to launch|draw; scene=fog-empty; tag=ILLUSTRATION
+G|S|two young crewmen jumped for the|clip; name=c14-anchor-saves-two; find=ANCHOR SAVES TWO IN JUMP FROM SENATOR; focus=top
+G|S|i jumped first and bill right|clip; name=c14-anchor-saves-two; find=I jumped first and Bill right after me
+G|S|from the marquette a radio call|wire; lines=S O S, S O S, S O S./COLLISION WITH SENATOR 20 MILES OFF PORT WASHINGTON./RUSH AID./SIGNED: MARQUETTE
+G|S|collision with senator twenty miles off|clip; name=c13-radio-log; find=Collision with Senator 20 miles off Port Washington
+G|S|the marquette was in trouble too|photo; name=marquette-towed-milwaukee-1929; fx=0.48; fy=0.45; z=1.9>2.1; tag=REAL PHOTO · THE MARQUETTE'S DAMAGED BOW, NOVEMBER 1929
+G|S|when the coast guard asked how|wire; lines=HOW LONG CAN YOU STAY AFLOAT?/  SHEBOYGAN COAST GUARD STATION/HALF AN HOUR TO AN HOUR./PERHAPS SOMEWHAT LONGER./  MARQUETTE
+G|S|with help from tugs she made|photo; name=marquette-towed-milwaukee-1929; fx=0.5; fy=0.5; z=1.0>1.1; tag=EVENING STAR, 4 NOVEMBER 1929 · ASSOCIATED PRESS PHOTO, VIA LIBRARY OF CONGRESS
+G|S|the first boat to reach the|photo; name=port-washington-1909-birdseye; fx=0.5; fy=0.55; z=1.1>1.25; tag=REAL PHOTO · PORT WASHINGTON, 1909 · R.L. BATTELL, LIBRARY OF CONGRESS; label=PORT WASHINGTON
+G|S|the fog was so thick that|clip; name=c15-tug-fog; find=through fog too dense to distinguish one from the other
+G|S|for forty minutes the leader wrote|draw; scene=fog-tug; tag=ILLUSTRATION · A RECONSTRUCTION
+G|S|it picked up fifteen people and|quote; text=the coats and sweaters of the crew; who=Milwaukee Leader, 1 November 1929
+G|S|fifteen were saved by the tug|card; rows=SAVED BY THE TUG/15/REACHED THE MARQUETTE/3/LOST/9 OF THE 27 ABOARD
+G|S|in the first confused hours one|clip; name=c12-coal-boat-headline; z=1.0>1.08
+G|S|in fact she was carrying new|card; rows=NOT A COAL BOAT/NEW NASH CARS/NOT 24/NINE LIVES LOST/SOURCE/THE FEDERAL INQUIRY, 1929
+== 9
+G|S|the inquiry in milwaukee went on|card; big=THE INQUIRY; sub=MILWAUKEE · NOVEMBER 1929; note=Federal steamboat inspectors heard the survivors and both crews; chapter=1
+G|S|survivors and officers gave different accounts|card; rows=THE SURVIVORS/THE MARQUETTE TURNED AWAY/THE MARQUETTE'S CAPTAIN/WE LAUNCHED BOATS AND SEARCHED/THE QUESTION/WHO HAD DONE ENOUGH?
+G|S|in november according to the milwaukee|clip; name=c16-verdict; find=inattention to duty and negligence
+G|S|the senator stayed where she was|draw; scene=wreck-deep; tag=DIAGRAM · SIMPLIFIED
+G|S|in late twenty fifteen researchers sent|draw; scene=rov; tag=ILLUSTRATION · AN UNDERWATER ROBOT (2015)
+G|S|she sits upright more than four|draw; scene=depth; tag=DIAGRAM · DEPTH ABOUT 415 TO 450 FEET, BY SOURCE
+G|S|according to the wisconsin historical society|draw; scene=wreck-detail; tag=DIAGRAM · FROM THE WISCONSIN HISTORICAL SOCIETY'S DESCRIPTION
+G|S|the cars in her hold are|draw; scene=wreck-hold; tag=DIAGRAM · FROM THE WISCONSIN HISTORICAL SOCIETY'S DESCRIPTION
+G|S|the cars that rode on her|draw; scene=wreck-sand; tag=DIAGRAM · FROM THE WISCONSIN HISTORICAL SOCIETY'S DESCRIPTION
+G|S|the historical society calls them the|quote; text=the largest unmodified collection of early Wisconsin-built automobiles known to exist; who=Wisconsin Historical Society
+G|S|the wreck is now on the|card; big=NATIONAL REGISTER; sub=OF HISTORIC PLACES; note=The Senator shipwreck, Lake Michigan
+G|S|and in twenty twenty one the|map; view=michigan; marks=Port Washington/Milwaukee/Sheboygan/Manitowoc; sanctuary=1; collision=1
+G|S|noaa reports that in the summers|draw; scene=laser; tag=ILLUSTRATION · AS NOAA DESCRIBES ITS 2025-26 SURVEY
+G|X|one of the other ships lake|atlas
+== 10
+G|X|put the two ships side by|split; a=city-of-bangor-loc-det-4a22094; b=senator-loc-det-4a16592; la=CITY OF BANGOR; lb=SENATOR; chapter=1
+G|X|both were built in eighteen ninety|split; a=city-of-bangor-loc-det-4a22094; b=senator-loc-det-4a16592; la=BUILT 1896; lb=BUILT 1896
+G|X|both started out as ordinary freighters|split; a=city-of-bangor-loc-det-4a22094; b=senator-loc-det-4a16592; la=FREIGHTER, THEN CAR CARRIER; lb=FREIGHTER, THEN CAR CARRIER
+G|X|both were run by detroit companies|split; a=city-of-bangor-loc-det-4a22094; b=senator-loc-det-4a16592; la=NICHOLSON TRANSIT CO.; lb=NICHOLSON UNIVERSAL STEAMSHIP CO.
+G|X|and both cargoes were worth about|split; a=city-of-bangor-loc-det-4a22094; b=senator-loc-det-4a16592; la=CARGO ABOUT $250,000; lb=CARGO ABOUT $250,000
+G|B|one was thrown onto a wild|photo; name=bangor-ice-locked-wirephoto-1927; fx=0.5; fy=0.5; z=1.0>1.12; tag=REAL PHOTO · LAKE SUPERIOR, 1927
+G|S|the other went down in fog|draw; scene=wreck-deep; tag=DIAGRAM · SIMPLIFIED
+G|B|a hundred years on one chrysler|map; view=keweenaw-tip; marks=Eagle Harbor/Copper Harbor; pin=Eagle Harbor; note=ONE CHRYSLER FROM THE CITY OF BANGOR
+G|S|and about two hundred and fifty|draw; scene=wreck-hold; tag=DIAGRAM · SIMPLIFIED
+G|B|if you had been one of|photo; name=bangor-ice-locked-wirephoto-1927; fx=0.56; fy=0.42; z=1.6>1.9; tag=REAL PHOTO · 1927
+G|X|and for another lake superior november|end
