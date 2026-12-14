@@ -26,3 +26,6 @@ video-11/footage/audio/uscg-radio-1975-11-10.mp3
 video-11/build/
 video-11/footage/video/
 video-11/video-11.mp4
+video-12/build/
+video-12/*.mp4
+video-12/footage/newspapers/
