@@ -68,7 +68,8 @@ The user asked to keep a note of repeated patterns. The two-in-a-row rule (rule 
 | 8 | Journey down (geology and a mine today) | Water Has Broken Into Ohio's Salt Mine Under Lake Erie (retitled 10 Dec; first "The Great Lakes Are Hiding an Ancient Sea of Salt, and Water Has Broken Into It") | Plain statement of a news event with a named place (first: "The [place] Are Hiding [X], and [twist]") |
 | 9 | Three visits and a missing time capsule (two timelines, 1985 to 1987 and 2026) | A Robot Reached the Very Bottom of Lake Superior. Nobody Had Been There in 40 Years (first published as "People Reached the Moon Before the Very Bottom of Lake Superior") | Two sentences (first: "[A] happened before [B]") |
 | 10 | A wreck found standing, with a reveal at the stern (the rope and the lifeboat) | A Ship From 1894, Perfectly Preserved at the Bottom of Lake Huron | "A [thing] from [year], [state] at [place]" |
-| 11 (planned, 15 Dec) | Two ships, one week: the ending first, then both stories, back to the start | The Last Ship to Talk to the Edmund Fitzgerald Is in Dry Dock | "The last [ship] to [do X] is [where she is now]" |
+| 11 (published 12 Dec) | Two ships, one week: the ending first, then both stories, back to the start | The Last Ship to Talk to the Edmund Fitzgerald Is in Dry Dock | "The last [ship] to [do X] is [where she is now]" |
+| 12 (planned, 18 Dec) | Two ships, two cargoes: a story told from the newspapers of the time (the morgue look: real clippings, real photos, no AI images) | A Ship Full of New Cars Wrecked on Lake Superior. Then the Lake Froze. | Two sentences: "A [ship] [did X] on [lake]. Then [twist]." (like video 6 and 7's shape: video 13 must use a different title shape) |
 
 **Same-pattern warning for video 8:** videos 6 and 7 share both the format (investigation) and the title shape (two sentences: a ship, a place, then a twist). Video 8 must use a **different format** (for example a history explainer or a "how it works" story; the WWII carriers on Lake Michigan suit this) **and a different title shape** (not "A [ship] [verb] … . [Twist]."). Video 9 can return to an investigation.
 
@@ -95,6 +96,7 @@ From a creator's video on how channels are reviewed for "inauthentic or repetiti
 | 9 | A left-right split: "1969" over an astronaut on the Moon, "1985" over the submarine at the bottom (years across the top, not big text on the left) |
 | 10 | Big two-colour text across the top ("STILL STANDING", white and yellow, red underline) over a full-frame wreck lit by a robot's lights. A first try, "125 YEARS LOST", was dropped because it repeated video 6's "100 YEARS LOST". Video 11 should not use big text across the top: pick a split, no text, a small boxed label, a close-up detail or a map with one mark |
 | 11 (planned) | The user's own design: the Anderson's bow (the Buffalo 2024 photo, CC0, AI-enhanced: stormy sky, open water) on the left, and big two-colour text on the right, "WILL SHE / SAIL AGAIN?" (white, then yellow). Test & Compare against thumb-1 (bow photo with a small corner label) and thumb-3 (the radar with one dot). Video 12 should avoid big text in any position: pick no text, a close-up detail, a map with one mark, or a split |
+| 12 (planned) | A real 1927 photo with one small typed label and no big text: the saved Chryslers in the snow at Copper Harbor (first choice); Test & Compare against the 1927 wire photo of a car on the ramp and a split (the ship's pilothouse with her name, beside the car). Video 13 may use one short headline again, or a map with one mark |
 
 ## Sources
 
