@@ -457,67 +457,14 @@ Here's our question for you. Should wrecks like Houston be left exactly as they 
 
 ---
 
-## Description (draft)
+## Description and pinned comment
 
-```
-In June 2014, U.S. Navy divers went down to the wreck of the heavy cruiser USS Houston (CA-30), sunk with HMAS Perth in the Battle of Sunda Strait on 1 March 1942. It was the Navy's first formal assessment of the wreck. They found missing rivets, missing portholes, a dredge weighted down on the seabed, a surface air line for divers, and a new hacksaw. Someone had been there first.
-
-This film tells who Houston was: flagship of the Asiatic Fleet, the cruiser that carried President Roosevelt four times, and the "Galloping Ghost of the Java Coast". It tells her last battle in Sunda Strait from her survivors' own reports, and how those reports reached the Navy on scraps of paper hidden for three and a half years. It covers what the 2014 survey found, what happened to the other Java Sea wrecks, and the protection programme and plaque of November 2026.
-
-No one is accused in this film. The Navy's report records unauthorized disturbance and doesn't say who did it.
-
-Where the records disagree, we say so. See the pinned comment.
-
-Chapters
-0:00 The divers find the tools
-1:55 Houston, 1930
-4:00 War in the East Indies
-6:25 The Battle of the Java Sea
-8:15 Sunda Strait
-11:45 "Nothing further has been heard"
-15:15 A known wreck
-17:15 What the Navy found
-21:40 The Java Sea wrecks
-23:25 The plaque, 2026
-
-Sources
-- U.S. Navy, Naval History and Heritage Command: USS Houston (CA-30) site assessment and final report, 2014
-- Stars and Stripes, "Report calls for protection of wreck of USS Houston", 8 December 2014
-- U.S. Navy News, CARAT 2014 dive on USS Houston, June 2014
-- U.S. Navy records: reports and statements of USS Houston's survivors, Calcutta, September 1945
-- The Official Chronology of the U.S. Navy in World War II, 1942
-- Office of Naval Intelligence, Combat Narrative: The Java Sea Campaign, 1943
-- U.S. Navy release on the USS Houston assessment, August 2014 (via Maritime Executive)
-- Naval History and Heritage Command, Online Library: USS Houston (CA-30); Captain Albert H. Rooks
-- Maritime Executive, "U.S. Honors USS Houston War Grave Wreck With Plaque", November 2026
-- Divernet: Java Sea wrecks (November 2016), HMAS Perth survey (June 2017), USS Houston protection programme (November 2026)
-- Military.com, wrecks raided for scrap, August 2018
-- Dictionary of American Naval Fighting Ships, "Houston II (CA-30)"
-
-Pictures: U.S. Navy and Naval History and Heritage Command photographs, U.S. National Archives. Maps and charts are illustrations made for this film and don't show the wreck's real position.
-
-Narration: AI voice.
-```
-
-⚠ The chapter times change with the recording. Re-time from the built film, as in video 01. Add any source used to clear a ⚠ line.
-
-## Pinned comment
-
-```
-Where the records disagree, and what we chose:
-
-• How many were lost? The Navy's own figures differ: "more than seven hundred" (June 2014), "approximately 700" (August 2014), "approximately 650" (as quoted in 2018), and "more than 650" in 2026. An Australian memorial report gives 696. We say between 650 and 700. About 1,100 were aboard and 368 survived as prisoners of war.
-• What time did she sink? The survivors' own records disagree, so we give no time: Perth went down first, Houston after midnight on 1 March.
-• 28 February or 1 March? Both appear. The battle began on the night of 28 February; Houston sank after midnight, on 1 March.
-• Was she "discovered in 2014"? No. Her position was known for decades and she was a dive site. 2014 was the Navy's first formal assessment.
-• Who was salvaging her? The Navy's report doesn't say, and neither do we.
-
-Every fact in the film is checked against the sources in the description. If you have a record we missed, or a correction, post it here and we'll pin it.
-
-And if someone in your family served in USS Houston or HMAS Perth, tell us about them below. We read every comment.
-```
-
-⚠ Add the November 2026 assessment results here if they're published before upload.
+Final text, with chapter times from the built film, is in `YOUTUBE-UPLOAD.md`. Changes from the draft that was here:
+- "a surface air line" is now "a hose line", as the narration says;
+- the chapter times come from the film;
+- the 696 figure is credited to the Maritime Executive report it comes from (the HMAS Perth ceremony article), not to "an Australian memorial report";
+- the picture credits are listed;
+- there is a note in the pinned comment for the November 2026 results.
 
 ## Fact check
 
