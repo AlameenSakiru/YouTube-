@@ -1,5 +1,12 @@
 # Video 13 notes
 
+## Decisions (15 December)
+
+- **Story:** the Carl D. Bradley (Lake Michigan, 18 November 1958), told as a reconstruction from the real records. The user said go ahead.
+- **Look:** darker. The user preferred dark to the light "weather office" test, so the reconstruction keeps the same tags, data and type in a dark palette (graphite, not the navy of videos 3 to 11).
+- **Flow:** the user has access and credits.
+- **Real photos:** first search public-domain sources (photos published before 1931, federal Coast Guard and NOAA photos, CC BY photos of the bell, the memorial and the Sundew). Email the Alpena library and BGSU only if that search comes up short.
+
 ## Publish time (the user's rule, 15 December)
 
 Schedule it about 2 hours before the nightly peak on Studio's "When your viewers are on YouTube" card: **10:00 PM Nigeria time** (21:00 UTC, 4 PM in New York) Monday to Saturday, or **8:00 PM** (19:00 UTC) on a Sunday. Check the box says PM. If the user sends a newer card, read it again first. Details: [research/publish-timing-2026-11-19.md](../research/publish-timing-2026-11-19.md).
