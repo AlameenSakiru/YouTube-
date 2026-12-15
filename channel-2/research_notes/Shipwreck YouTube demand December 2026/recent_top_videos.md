@@ -120,3 +120,6 @@ I found no verified Sep–Dec 2026 outlier with both video views and channel bas
 
 ### Gaps
 - Proper outlier detection needs access to vidIQ, Social Blade or youtubers.me (blocked in this session) or YouTube itself (out of bounds). Allowing vidiq.com and noodletomato.com in the session's network settings would unblock this.
+
+## Coordinator note (checked against the channel's own files)
+The research brief wrongly said the Navy found the cutting tools "in 2026". Last Sounding's Video 02 already says correctly that the hacksaw was found in the June 2014 Navy assessment (script.md, YOUTUBE-UPLOAD.md, opening card "10 JUNE 2014"). The 2026 events are the US–Indonesia protection programme and the November 2026 plaque. There is no accuracy problem in the published video on this point.
