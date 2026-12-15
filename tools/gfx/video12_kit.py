@@ -332,8 +332,21 @@ def masthead(cr, t, s='THE CLIPPINGS FILE', y=120):
     rule(cr, 140, W - 140, y + 22, INK, a, double=False)
 
 
-def card(cr, t, d, big=None, sub=None, note=None, rows=None, photo_name=None):
-    paper_bg(cr)
+def card(cr, t, d, big=None, sub=None, note=None, rows=None, photo_name=None, dark=False):
+    global INK, GREY, RED
+    _save = (INK, GREY, RED)
+    if dark:
+        cr.set_source_rgba(0.02, 0.02, 0.02, 0.62); cr.paint()
+        INK, GREY, RED = (0.97, 0.95, 0.90), (0.80, 0.78, 0.74), (0.98, 0.52, 0.45)
+    else:
+        paper_bg(cr)
+    try:
+        _card_body(cr, t, d, big, sub, note, rows, photo_name)
+    finally:
+        INK, GREY, RED = _save
+
+
+def _card_body(cr, t, d, big, sub, note, rows, photo_name):
     if photo_name:
         im = load(photo_name)
         if im is not None:
@@ -575,13 +588,136 @@ def rocks(cr, x, y, w, col=INK, a=1.0, fill=(0.16, 0.16, 0.15), seed=2, rise=220
 
 
 def trees(cr, x0, x1, y, n, h=120, col=INK, a=1.0, seed=3, snowy=False, ground=None):
-    """Conifers between x0 and x1 standing on y, or on ground(x) when given."""
+    """Conifers between x0 and x1 standing on y (or on ground(x)): each a trunk and four jagged tiers, snow on the tiers."""
     rng = np.random.default_rng(seed)
     for k in range(n):
-        x = x0 + (x1 - x0) * rng.random(); hh = h * rng.uniform(0.6, 1.2); ww = hh * 0.34
+        x = x0 + (x1 - x0) * rng.random(); hh = h * rng.uniform(0.6, 1.2); ww = hh * 0.42
         if ground: y = ground(x) + 6
-        cr.move_to(x, y - hh); cr.line_to(x + ww / 2, y); cr.line_to(x - ww / 2, y); cr.close_path()
-        cr.set_source_rgba(*col, a); cr.fill()
-        if snowy:
-            cr.move_to(x, y - hh); cr.line_to(x + ww * 0.18, y - hh * 0.62); cr.line_to(x - ww * 0.18, y - hh * 0.62); cr.close_path()
-            cr.set_source_rgba(*SNOW, a * 0.9); cr.fill()
+        cr.rectangle(x - ww * 0.04, y - hh * 0.12, ww * 0.08, hh * 0.14); cr.set_source_rgba(*col, a); cr.fill()
+        for tier in range(4):
+            tb = y - hh * (0.08 + 0.22 * tier); tt = tb - hh * 0.38; tw = ww * (1 - 0.2 * tier) * rng.uniform(0.9, 1.1)
+            cr.move_to(x, tt); cr.line_to(x + tw / 2, tb); cr.line_to(x + tw * 0.18, tb - hh * 0.03)
+            cr.line_to(x - tw * 0.18, tb - hh * 0.03); cr.line_to(x - tw / 2, tb); cr.close_path()
+            cr.set_source_rgba(*col, a); cr.fill()
+            if snowy:
+                cr.move_to(x, tt + 2); cr.line_to(x + tw * 0.22, tt + hh * 0.17); cr.line_to(x - tw * 0.22, tt + hh * 0.17); cr.close_path()
+                cr.set_source_rgba(*SNOW, a * 0.75); cr.fill()
+
+
+# ---------------------------------------------------------------- textures that move (clouds, fog, foam)
+_NZ = {}
+
+
+def noise(w, h, seed=1, scales=(160, 64, 24, 9), weights=(0.5, 0.28, 0.15, 0.07)):
+    """Smooth fractal noise in 0..1, cached by size and seed."""
+    key = (w, h, seed, scales)
+    if key in _NZ: return _NZ[key]
+    rng = np.random.default_rng(seed); acc = np.zeros((h, w), np.float32)
+    for s, wt in zip(scales, weights):
+        g = rng.random((h // s + 3, w // s + 3)).astype(np.float32)
+        im = Image.fromarray((g * 255).astype(np.uint8)).resize(((w // s + 3) * s, (h // s + 3) * s), Image.BICUBIC)
+        acc += np.asarray(im, np.float32)[:h, :w] / 255.0 * wt
+    acc /= sum(weights)
+    acc = (acc - acc.min()) / max(1e-6, acc.max() - acc.min())
+    _NZ[key] = acc
+    return acc
+
+
+def scroll(tex, x0, y0, w, h):
+    """A w x h window of a tiling texture, starting at (x0, y0), wrapping around."""
+    th, tw = tex.shape
+    xs = (np.arange(w) + int(x0)) % tw; ys = (np.arange(h) + int(y0)) % th
+    return tex[np.ix_(ys, xs)]
+
+
+def paint_rgba(cr, rgb, alpha, x=0, y=0):
+    """Paint a float RGB image (0..255) with a per-pixel alpha (0..1)."""
+    h, w = alpha.shape
+    a = np.clip(alpha, 0, 1)
+    pre = (np.asarray(rgb, np.float32) * a[..., None]).clip(0, 255).astype(np.uint8)
+    bgra = np.dstack([pre[..., 2], pre[..., 1], pre[..., 0], (a * 255).astype(np.uint8)]).copy()
+    s = cairo.ImageSurface.create_for_data(bgra, cairo.FORMAT_ARGB32, w, h)
+    from video11_kit import _KEEP
+    _KEEP.append(bgra)
+    if len(_KEEP) > 12: del _KEEP[:-12]
+    cr.set_source_surface(s, x, y); cr.paint()
+
+
+def clouds(cr, t, top, bottom, dark=(0.05, 0.06, 0.07), light=(0.32, 0.34, 0.37), speed=30, seed=11, height=None, contrast=1.6):
+    """A sky of moving clouds from y=0 to `height` (default the whole frame)."""
+    hh = height or H
+    tex = noise(W * 2, H, seed)
+    n = scroll(tex, t * speed, 0, W, hh)
+    n = np.clip((n - 0.5) * contrast + 0.5, 0, 1)
+    g = np.linspace(0, 1, hh, dtype=np.float32)[:, None]
+    base = np.array(top, np.float32) * (1 - g[..., None]) + np.array(bottom, np.float32) * g[..., None]
+    rgb = (base * (1 - n[..., None] * 0.6) + np.array(light, np.float32) * n[..., None] * 0.6) * 255
+    rgb = rgb * (1 - 0.35 * (1 - n[..., None])) + np.array(dark, np.float32) * 255 * 0.35 * (1 - n[..., None])
+    cr.set_source_surface(to_surface(np.repeat(rgb[None], 1, 0)[0].clip(0, 255).astype(np.uint8)), 0, 0); cr.paint()
+
+
+def fog_drift(cr, t, a=0.75, col=(0.86, 0.87, 0.87), speed=40, seed=21, y0=0, h=H, contrast=1.8):
+    """Banks of fog drifting across, denser low down."""
+    tex = noise(W * 2, H, seed, (220, 90, 30, 10))
+    n = scroll(tex, t * speed, 0, W, h)
+    n = np.clip((n - 0.5) * contrast + 0.55, 0, 1)
+    r_ = np.linspace(0, 1, h, dtype=np.float32)[:, None]
+    ramp_ = np.clip(r_ / 0.35, 0, 1) ** 2 * (3 - 2 * np.clip(r_ / 0.35, 0, 1)) * (0.55 + 0.45 * r_)
+    paint_rgba(cr, np.full((h, W, 3), np.array(col) * 255, np.float32), n * a * ramp_, 0, y0)
+
+
+def sea(cr, t, y0, col_top, col_bot, foam=(0.85, 0.88, 0.9), foam_a=0.5, speed=1.0, rough=1.0):
+    """Moving water from y0 to the bottom: rows of waves that get bigger nearer the camera, with foam on the crests."""
+    g = cairo.LinearGradient(0, y0, 0, H); g.add_color_stop_rgb(0, *col_top); g.add_color_stop_rgb(1, *col_bot)
+    cr.set_source(g); cr.rectangle(0, y0, W, H - y0); cr.fill()
+    rows = 16
+    for k in range(rows):
+        f = k / rows; y = y0 + (H - y0) * (f ** 1.6)
+        amp = (3 + 26 * f) * rough; wl = 60 + 420 * f; ph = t * (1.0 + 1.6 * f) * speed + k * 1.7
+        cr.move_to(0, y)
+        pts = [(x, y + amp * math.sin(x / wl * 6.283 + ph) + amp * 0.4 * math.sin(x / (wl * 0.37) * 6.283 - ph * 1.3)) for x in range(0, W + 24, 24)]
+        for p_ in pts: cr.line_to(*p_)
+        cr.set_source_rgba(*foam, foam_a * (0.25 + 0.75 * f)); cr.set_line_width(1 + 3.2 * f); cr.stroke()
+        if rough > 0.8 and f > 0.3:
+            rng = np.random.default_rng(k)
+            for x, yy in pts[::3]:
+                if rng.random() < 0.25 and math.sin(x / wl * 6.283 + ph) > 0.7:
+                    dot(cr, x, yy - 2, 2 + 6 * f, foam, foam_a * 0.8)
+
+
+def godrays(cr, t, a=0.12):
+    for k in range(6):
+        x = W * (0.1 + 0.16 * k) + 60 * math.sin(t * 0.2 + k)
+        g = cairo.LinearGradient(x, 0, x + 300, H * 0.8)
+        g.add_color_stop_rgba(0, 0.8, 0.95, 1.0, a); g.add_color_stop_rgba(1, 0.8, 0.95, 1.0, 0)
+        cr.move_to(x - 40, 0); cr.line_to(x + 80, 0); cr.line_to(x + 420, H * 0.85); cr.line_to(x + 180, H * 0.85); cr.close_path()
+        cr.set_source(g); cr.fill()
+
+
+def particles(cr, t, n=220, col=(0.85, 0.92, 0.95), a=0.5, seed=8, drift=6):
+    rng = np.random.default_rng(seed); P = rng.random((n, 3))
+    for (u, v_, z) in P:
+        x = (u * W + math.sin(t * 0.4 + z * 7) * 20 + t * drift * (0.3 + z)) % W
+        y = (v_ * H + t * (4 + 10 * z)) % H
+        dot(cr, x, y, 0.8 + 2.2 * z, col, a * (0.2 + 0.8 * z))
+
+
+def ship_lights(cr, x, y, L, ang, t, a=1.0):
+    """Warm lights in the pilothouse and aft cabins of a steamer drawn with steamer() at night."""
+    cr.save(); cr.translate(x, y); cr.rotate(ang)
+    hh = L * 0.075; above = hh * 1.6
+    flick = 0.85 + 0.15 * math.sin(t * 7.0)
+    for lx, ly, r in ((L * 0.905, -above - hh * 1.28, 22), (L * 0.09, -above - hh * 0.45, 14)):
+        g = cairo.RadialGradient(lx, ly, 1, lx, ly, r * 2.4)
+        g.add_color_stop_rgba(0, 1.0, 0.82, 0.45, 0.55 * a * flick); g.add_color_stop_rgba(1, 1.0, 0.82, 0.45, 0)
+        cr.set_source(g); cr.arc(lx, ly, r * 2.4, 0, 2 * math.pi); cr.fill()
+    for k in range(3):
+        cr.rectangle(L * (0.88 + 0.018 * k), -above - hh * 1.4, L * 0.01, hh * 0.25)
+        cr.set_source_rgba(1.0, 0.85, 0.55, a * flick); cr.fill()
+    cr.restore()
+
+
+def smoke(cr, x, y, t, wind=1.0, col=(0.5, 0.52, 0.55), a=0.3, n=9):
+    for k in range(n):
+        ph = (t * 0.6 + k / n) % 1.0
+        dot(cr, x + ph * 380 * wind, y - ph * 80 + 20 * math.sin(ph * 6 + k), 14 + ph * 46, col, a * (1 - ph))

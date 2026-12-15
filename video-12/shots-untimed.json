@@ -224,7 +224,7 @@
   "kind": "G",
   "style": "B",
   "cue": "the number given most often is",
-  "desc": "card; big=248; sub=NEW CHRYSLERS; note=The figure most often given. Some accounts say 220 or 240.",
+  "desc": "card; big=248; sub=NEW CHRYSLERS; note=The figure most often given. Some accounts say 220 or 240.; bg=photo:city-of-bangor-loc-det-4a05521",
   "optional": false,
   "gid": "G23",
   "word": 166
@@ -244,7 +244,7 @@
   "kind": "G",
   "style": "B",
   "cue": "the chrysler fifty could do fifty",
-  "desc": "clip; name=c03-chrysler-50-ad; find=Startling Contrast between; focus=top",
+  "desc": "card; big=$750; sub=A CHRYSLER \"50\" COUPE, 1926; note=Chrysler said the \"50\" could do fifty miles an hour; bg=photo:ad-1926-chrysler-country-gentleman-dec1926",
   "optional": false,
   "gid": "G25",
   "word": 192
@@ -254,7 +254,7 @@
   "kind": "G",
   "style": "B",
   "cue": "one of those ads ran in",
-  "desc": "clip; name=c03-chrysler-50-ad; z=1.0>1.06",
+  "desc": "page; name=c03-chrysler-50-ad",
   "optional": false,
   "gid": "G26",
   "word": 211
@@ -284,7 +284,7 @@
   "kind": "G",
   "style": "B",
   "cue": "altogether her cargo was worth about",
-  "desc": "card; big=$250,000; sub=THE CARGO'S VALUE; note=Associated Press, 5 December 1926",
+  "desc": "card; big=$250,000; sub=THE CARGO'S VALUE; note=Associated Press, 5 December 1926; bg=photo:ad-1927-chrysler-natgeo-may1927",
   "optional": false,
   "gid": "G29",
   "word": 254
@@ -354,7 +354,7 @@
   "kind": "G",
   "style": "B",
   "cue": "ship captains told the local paper",
-  "desc": "quote; text=One of the worst storms in years.; who=Ship captains, as reported by the Daily Mining Gazette, December 1926",
+  "desc": "quote; text=One of the worst storms in years.; who=Ship captains, as reported by the Daily Mining Gazette, December 1926; over=scene:storm",
   "optional": false,
   "gid": "G36",
   "word": 58
@@ -404,7 +404,7 @@
   "kind": "G",
   "style": "B",
   "cue": "high and dry on the shore",
-  "desc": "quote; text=high and dry on the shore; who=The Daily Mining Gazette, December 1926; over=driven-ashore",
+  "desc": "quote; text=high and dry on the shore; who=The Daily Mining Gazette, December 1926; over=scene:driven-ashore",
   "optional": false,
   "gid": "G41",
   "word": 138
@@ -424,7 +424,7 @@
   "kind": "G",
   "style": "B",
   "cue": "a second freighter the thomas maytham",
-  "desc": "card; rows=SHIP/THOMAS MAYTHAM/CARGO/120,000 BUSHELS OF WHEAT/ROUTE/DULUTH TO TOLEDO",
+  "desc": "card; rows=SHIP/THOMAS MAYTHAM/CARGO/120,000 BUSHELS OF WHEAT/ROUTE/DULUTH TO TOLEDO; bg=scene:storm-dawn",
   "optional": false,
   "gid": "G43",
   "word": 159
@@ -474,7 +474,7 @@
   "kind": "G",
   "style": "B",
   "cue": "eighteen of them went over the",
-  "desc": "clip; name=c01-18-autos-overboard; find=18 AUTOS GO OVERBOARD; focus=top",
+  "desc": "page; name=c01-18-autos-overboard",
   "optional": false,
   "gid": "G48",
   "word": 254
@@ -524,7 +524,7 @@
   "kind": "G",
   "style": "B",
   "cue": "the city of bangor's crew twenty",
-  "desc": "card; big=29; sub=MEN ABOARD; note=Twenty-eight crew and their captain; chapter=1",
+  "desc": "card; big=29; sub=MEN ABOARD; note=Twenty-eight crew and their captain; chapter=1; bg=photo:city-of-bangor-loc-det-4a22094",
   "optional": false,
   "gid": "G53",
   "word": 0
@@ -544,7 +544,7 @@
   "kind": "G",
   "style": "B",
   "cue": "the gazette described the forest they",
-  "desc": "quote; text=almost virgin timberland, barren of all but animal life; who=The Daily Mining Gazette, December 1926",
+  "desc": "quote; text=almost virgin timberland, barren of all but animal life; who=The Daily Mining Gazette, December 1926; over=scene:forest",
   "optional": false,
   "gid": "G55",
   "word": 26
@@ -564,7 +564,7 @@
   "kind": "G",
   "style": "B",
   "cue": "they had no shelter and nothing",
-  "desc": "quote; text=wandered about in a storm; who=Associated Press, 5 December 1926",
+  "desc": "quote; text=wandered about in a storm; who=Associated Press, 5 December 1926; over=scene:storm-dawn",
   "optional": false,
   "gid": "G57",
   "word": 56
@@ -574,7 +574,7 @@
   "kind": "G",
   "style": "B",
   "cue": "how long they were out there",
-  "desc": "card; rows=LOCAL PAPER, 2 DEC 1926/2 DAYS WITHOUT FOOD OR SHELTER/ASSOCIATED PRESS, FEB 1927/THREE DAYS",
+  "desc": "card; rows=LOCAL PAPER, 2 DEC 1926/2 DAYS WITHOUT FOOD OR SHELTER/ASSOCIATED PRESS, FEB 1927/THREE DAYS; bg=scene:forest",
   "optional": false,
   "gid": "G58",
   "word": 77
@@ -594,7 +594,7 @@
   "kind": "G",
   "style": "B",
   "cue": "either way the gazette wrote if",
-  "desc": "quote; text=the fate of the men, had they not been discovered in time by the coast guard vessel is problematical.; who=The Daily Mining Gazette, December 1926; hl=problematical",
+  "desc": "quote; text=the fate of the men, had they not been discovered in time by the coast guard vessel is problematical.; who=The Daily Mining Gazette, December 1926; hl=problematical; over=scene:storm-dawn",
   "optional": false,
   "gid": "G60",
   "word": 112
@@ -664,7 +664,7 @@
   "kind": "G",
   "style": "B",
   "cue": "the men were in what the",
-  "desc": "quote; text=pitiable condition from exposure; who=The Daily Mining Gazette, December 1926",
+  "desc": "quote; text=pitiable condition from exposure; who=The Daily Mining Gazette, December 1926; over=scene:lifeboats",
   "optional": false,
   "gid": "G67",
   "word": 249
@@ -674,7 +674,7 @@
   "kind": "G",
   "style": "B",
   "cue": "but every one of them was",
-  "desc": "card; big=29 OF 29; sub=ALIVE",
+  "desc": "card; big=29 OF 29; sub=ALIVE; bg=photo:city-of-bangor-loc-det-4a22094",
   "optional": false,
   "gid": "G68",
   "word": 261
@@ -684,7 +684,7 @@
   "kind": "G",
   "style": "B",
   "cue": "as the paper put it no",
-  "desc": "quote; text=No lives were lost in either wreck.; who=The Daily Mining Gazette, December 1926",
+  "desc": "quote; text=No lives were lost in either wreck.; who=The Daily Mining Gazette, December 1926; over=photo:chryslers-copper-harbor-1927-postcard",
   "optional": false,
   "gid": "G69",
   "word": 268
@@ -734,7 +734,7 @@
   "kind": "G",
   "style": "B",
   "cue": "on the sixth of december the",
-  "desc": "clip; name=c02-shipment-lost; find=Shipment of Cars For Local Firm Is Lost in Shipwreck; focus=top",
+  "desc": "page; name=c02-shipment-lost",
   "optional": false,
   "gid": "G74",
   "word": 37
@@ -744,7 +744,7 @@
   "kind": "G",
   "style": "B",
   "cue": "the dealer had been told that",
-  "desc": "clip; name=c03-chrysler-50-ad; find=Corwin-Churchill Motors, Inc; focus=bottom",
+  "desc": "map; view=west; marks=Duluth/Bismarck; pin=Bismarck; note=A SHIPMENT FOR A BISMARCK DEALER, REPORTED LOST",
   "optional": false,
   "gid": "G75",
   "word": 64
@@ -754,7 +754,7 @@
   "kind": "G",
   "style": "B",
   "cue": "that was what everyone assumed the",
-  "desc": "card; rows=THE SHIP/VALUED AT $1,000,000/THE CARGO/VALUED AT $250,000/SOURCE/ASSOCIATED PRESS, 5 DEC 1926",
+  "desc": "card; rows=THE SHIP/VALUED AT $1,000,000/THE CARGO/VALUED AT $250,000/SOURCE/ASSOCIATED PRESS, 5 DEC 1926; photo=city-of-bangor-loc-det-4a22094",
   "optional": false,
   "gid": "G76",
   "word": 82
@@ -814,7 +814,7 @@
   "kind": "G",
   "style": "B",
   "cue": "so there were still more than",
-  "desc": "card; big=200+; sub=NEW CARS STILL ABOARD; note=on a wilderness shore, at the start of winter",
+  "desc": "card; big=200+; sub=NEW CARS STILL ABOARD; note=on a wilderness shore, at the start of winter; bg=photo:bangor-ice-locked-wirephoto-1927",
   "optional": false,
   "gid": "G82",
   "word": 175
@@ -1004,7 +1004,7 @@
   "kind": "G",
   "style": "B",
   "cue": "on the sixth of march nineteen",
-  "desc": "clip; name=c08-250000-salvaged; find=$250,000 AUTO CARGO SALVAGED FROM SHIP",
+  "desc": "page; name=c08-250000-salvaged",
   "optional": false,
   "gid": "G101",
   "word": 264
@@ -1044,7 +1044,7 @@
   "kind": "G",
   "style": "B",
   "cue": "how many were saved in the",
-  "desc": "card; rows=BY LATE FEBRUARY 1927/140 CARS (ASSOCIATED PRESS)/LATER ACCOUNTS/AROUND 200/A FINAL COUNT FROM 1927/NOT FOUND",
+  "desc": "card; rows=BY LATE FEBRUARY 1927/140 CARS (ASSOCIATED PRESS)/LATER ACCOUNTS/AROUND 200/A FINAL COUNT FROM 1927/NOT FOUND; photo=chryslers-copper-harbor-1927-postcard",
   "optional": false,
   "gid": "G105",
   "word": 335
@@ -1104,7 +1104,7 @@
   "kind": "G",
   "style": "B",
   "cue": "this winter is the hundredth since",
-  "desc": "card; big=100 YEARS; sub=30 NOVEMBER 1926 - 30 NOVEMBER 2026",
+  "desc": "card; big=100 YEARS; sub=30 NOVEMBER 1926 - 30 NOVEMBER 2026; bg=photo:city-of-bangor-loc-det-4a22094",
   "optional": false,
   "gid": "G111",
   "word": 93
@@ -1114,7 +1114,7 @@
   "kind": "G",
   "style": "B",
   "cue": "on the first of december the",
-  "desc": "card; rows=THE MINING GAZETTE/HOUGHTON, MICHIGAN/1 DECEMBER 1926/THE WRECK REPORTED/1 DECEMBER 2026/THE HUNDREDTH ANNIVERSARY",
+  "desc": "card; rows=THE MINING GAZETTE/HOUGHTON, MICHIGAN/1 DECEMBER 1926/THE WRECK REPORTED/1 DECEMBER 2026/THE HUNDREDTH ANNIVERSARY; photo=chryslers-copper-harbor-1927-postcard",
   "optional": false,
   "gid": "G112",
   "word": 101
@@ -1164,7 +1164,7 @@
   "kind": "G",
   "style": "S",
   "cue": "she had already sunk once in",
-  "desc": "card; rows=21 AUGUST 1909/RAMMED BY ANOTHER STEAMER/WHERE/THE ST. MARYS RIVER/LIVES LOST/NONE/RAISED/THREE WEEKS LATER",
+  "desc": "card; rows=21 AUGUST 1909/RAMMED BY ANOTHER STEAMER/WHERE/THE ST. MARYS RIVER/LIVES LOST/NONE/RAISED/THREE WEEKS LATER; photo=senator-loc-det-4a16592",
   "optional": false,
   "gid": "G117",
   "word": 39
@@ -1214,7 +1214,7 @@
   "kind": "G",
   "style": "S",
   "cue": "on the twenty second the car",
-  "desc": "card; rows=22 OCTOBER 1929/THE CAR FERRY MILWAUKEE IS LOST/29 OCTOBER 1929/THE STEAMER WISCONSIN GOES DOWN",
+  "desc": "card; rows=22 OCTOBER 1929/THE CAR FERRY MILWAUKEE IS LOST/29 OCTOBER 1929/THE STEAMER WISCONSIN GOES DOWN; bg=scene:fog-empty",
   "optional": false,
   "gid": "G122",
   "word": 128
@@ -1254,7 +1254,7 @@
   "kind": "G",
   "style": "S",
   "cue": "the papers at the time counted",
-  "desc": "card; rows=ASSOCIATED PRESS, 1929/241 CARS/MILWAUKEE LEADER, 1929/249 CARS/TODAY'S RECORDS/268 CARS",
+  "desc": "card; rows=ASSOCIATED PRESS, 1929/241 CARS/MILWAUKEE LEADER, 1929/249 CARS/TODAY'S RECORDS/268 CARS; photo=ad-1928-nash-oct1928",
   "optional": false,
   "gid": "G126",
   "word": 194
@@ -1264,7 +1264,7 @@
   "kind": "G",
   "style": "S",
   "cue": "there were twenty seven people aboard",
-  "desc": "card; big=27; sub=PEOPLE ABOARD",
+  "desc": "card; big=27; sub=PEOPLE ABOARD; bg=photo:senator-loc-det-4a16592",
   "optional": false,
   "gid": "G127",
   "word": 219
@@ -1284,7 +1284,7 @@
   "kind": "G",
   "style": "S",
   "cue": "the associated press called it one",
-  "desc": "quote; text=one of the worst that has enveloped the lake in years; who=Associated Press, 31 October 1929; over=fog",
+  "desc": "quote; text=one of the worst that has enveloped the lake in years; who=Associated Press, 31 October 1929; over=scene:fog",
   "optional": false,
   "gid": "G129",
   "word": 231
@@ -1324,7 +1324,7 @@
   "kind": "G",
   "style": "S",
   "cue": "i remarked to the second mate",
-  "desc": "quote; text=I remarked to the second mate it must be a carferry going across the lake.; who=The Marquette's captain, Milwaukee Leader, 1 November 1929",
+  "desc": "quote; text=I remarked to the second mate it must be a carferry going across the lake.; who=The Marquette's captain, Milwaukee Leader, 1 November 1929; over=scene:fog-loom",
   "optional": false,
   "gid": "G133",
   "word": 304
@@ -1364,7 +1364,7 @@
   "kind": "G",
   "style": "S",
   "cue": "the senator sank in about eight",
-  "desc": "card; big=8 MINUTES; sub=ABOUT HOW LONG SHE STAYED AFLOAT",
+  "desc": "card; big=8 MINUTES; sub=ABOUT HOW LONG SHE STAYED AFLOAT; bg=scene:fog-empty",
   "optional": false,
   "gid": "G137",
   "word": 358
@@ -1484,7 +1484,7 @@
   "kind": "G",
   "style": "S",
   "cue": "it picked up fifteen people and",
-  "desc": "quote; text=the coats and sweaters of the crew; who=Milwaukee Leader, 1 November 1929",
+  "desc": "quote; text=the coats and sweaters of the crew; who=Milwaukee Leader, 1 November 1929; over=scene:fog-tug",
   "optional": false,
   "gid": "G149",
   "word": 534
@@ -1494,7 +1494,7 @@
   "kind": "G",
   "style": "S",
   "cue": "fifteen were saved by the tug",
-  "desc": "card; rows=SAVED BY THE TUG/15/REACHED THE MARQUETTE/3/LOST/9 OF THE 27 ABOARD",
+  "desc": "card; rows=SAVED BY THE TUG/15/REACHED THE MARQUETTE/3/LOST/9 OF THE 27 ABOARD; photo=port-washington-1909-glimpse",
   "optional": false,
   "gid": "G150",
   "word": 550
@@ -1504,7 +1504,7 @@
   "kind": "G",
   "style": "S",
   "cue": "in the first confused hours one",
-  "desc": "clip; name=c12-coal-boat-headline; z=1.0>1.08",
+  "desc": "page; name=c12-coal-boat-headline",
   "optional": false,
   "gid": "G151",
   "word": 574
@@ -1514,7 +1514,7 @@
   "kind": "G",
   "style": "S",
   "cue": "in fact she was carrying new",
-  "desc": "card; rows=NOT A COAL BOAT/NEW NASH CARS/NOT 24/NINE LIVES LOST/SOURCE/THE FEDERAL INQUIRY, 1929",
+  "desc": "card; rows=NOT A COAL BOAT/NEW NASH CARS/NOT 24/NINE LIVES LOST/SOURCE/THE FEDERAL INQUIRY, 1929; photo=ad-1930-nash-apr1930",
   "optional": false,
   "gid": "G152",
   "word": 593
@@ -1524,7 +1524,7 @@
   "kind": "G",
   "style": "S",
   "cue": "the inquiry in milwaukee went on",
-  "desc": "card; big=THE INQUIRY; sub=MILWAUKEE \u00b7 NOVEMBER 1929; note=Federal steamboat inspectors heard the survivors and both crews; chapter=1",
+  "desc": "card; big=THE INQUIRY; sub=MILWAUKEE \u00b7 NOVEMBER 1929; note=Federal steamboat inspectors heard the survivors and both crews; chapter=1; bg=photo:marquette-towed-milwaukee-1929",
   "optional": false,
   "gid": "G153",
   "word": 0
@@ -1534,7 +1534,7 @@
   "kind": "G",
   "style": "S",
   "cue": "survivors and officers gave different accounts",
-  "desc": "card; rows=THE SURVIVORS/THE MARQUETTE TURNED AWAY/THE MARQUETTE'S CAPTAIN/WE LAUNCHED BOATS AND SEARCHED/THE QUESTION/WHO HAD DONE ENOUGH?",
+  "desc": "card; rows=THE SURVIVORS/THE MARQUETTE TURNED AWAY/THE MARQUETTE'S CAPTAIN/WE LAUNCHED BOATS AND SEARCHED/THE QUESTION/WHO HAD DONE ENOUGH?; bg=scene:fog-empty",
   "optional": false,
   "gid": "G154",
   "word": 8
@@ -1614,7 +1614,7 @@
   "kind": "G",
   "style": "S",
   "cue": "the historical society calls them the",
-  "desc": "quote; text=the largest unmodified collection of early Wisconsin-built automobiles known to exist; who=Wisconsin Historical Society",
+  "desc": "quote; text=the largest unmodified collection of early Wisconsin-built automobiles known to exist; who=Wisconsin Historical Society; over=scene:wreck-deep",
   "optional": false,
   "gid": "G162",
   "word": 156
@@ -1624,7 +1624,7 @@
   "kind": "G",
   "style": "S",
   "cue": "the wreck is now on the",
-  "desc": "card; big=NATIONAL REGISTER; sub=OF HISTORIC PLACES; note=The Senator shipwreck, Lake Michigan",
+  "desc": "card; big=NATIONAL REGISTER; sub=OF HISTORIC PLACES; note=The Senator shipwreck, Lake Michigan; bg=scene:wreck-deep",
   "optional": false,
   "gid": "G163",
   "word": 173

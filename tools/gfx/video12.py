@@ -8,7 +8,7 @@ from PIL import Image
 from style import W, H, ease_out, ease_in_out, ramp
 from maps import View
 import video12_kit as K
-from video12_kit import (compass, paper_bg, headline, typed, txt, tag, stamp, photo, clipping, card, quote, wire, chart, place,
+from video12_kit import (clouds, fog_drift, sea, godrays, particles, ship_lights, smoke, compass, paper_bg, headline, typed, txt, tag, stamp, photo, clipping, card, quote, wire, chart, place,
                          cross, route, steamer, car, snow, waves, fog_layers, rocks, trees, pencil_line, pencil_box, rule,
                          vignette, fade, PAPER, DESK, INK, GREY, RED, LAKE, LAKE_D, LAND, NIGHT, FOG, SNOW, HEAD, BODY, TYPE)
 from video11_kit import dot, line, polyline, rrect, wrap, _font, _w
@@ -604,13 +604,18 @@ def _register(gid, kind, kv):
             clipping(cr, t, d, kv['name'], kv.get('find'), kv.get('focus'), z0, z1)
         elif kind == 'map': map_shot(cr, t, d, kv)
         elif kind == 'card':
-            card(cr, t, d, kv.get('big'), kv.get('sub'), kv.get('note'), kv['rows'].split('/') if kv.get('rows') else None, kv.get('photo'))
+            if kv.get('bg'): background(cr, t, d, kv['bg'])
+            card(cr, t, d, kv.get('big'), kv.get('sub'), kv.get('note'), kv['rows'].split('/') if kv.get('rows') else None, kv.get('photo'),
+                 dark=bool(kv.get('bg')))
+            if kv.get('bg'): tag(cr, bg_tag(kv['bg']), t, 0.4)
         elif kind == 'quote':
             if kv.get('over'):
-                SCENES[kv['over']](cr, t, d, {'tag': ''})
+                background(cr, t, d, kv['over'])
                 quote(cr, t, d, kv['text'], kv.get('who', ''), kv.get('hl'), dark=True)
+                tag(cr, bg_tag(kv['over']), t, 0.4)
             else:
                 quote(cr, t, d, kv['text'], kv.get('who', ''), kv.get('hl'))
+        elif kind == 'page': page_shot(cr, t, d, kv)
         elif kind == 'wire': wire(cr, t, d, kv['lines'].split('/'))
         elif kind == 'draw': SCENES[kv['scene']](cr, t, d, kv)
         elif kind == 'split': split(cr, t, d, kv)
@@ -633,5 +638,176 @@ def load_plan():
             kind, kv = spec(s['desc'])
             _register(s['gid'], kind, kv)
 
+
+
+# ---------------------------------------------------------------- backgrounds for cards and quotes, and whole pages
+BG_TAGS = {
+    'city-of-bangor-loc-det-4a22094': 'REAL PHOTO · THE CITY OF BANGOR, ABOUT 1900 · LIBRARY OF CONGRESS',
+    'city-of-bangor-loc-det-4a05521': 'REAL PHOTO · THE CITY OF BANGOR, 1896-1901 · LIBRARY OF CONGRESS',
+    'senator-loc-det-4a16592': 'REAL PHOTO · THE SENATOR, ABOUT 1900 · LIBRARY OF CONGRESS',
+    'chryslers-copper-harbor-1927-postcard': 'REAL PHOTO · COPPER HARBOR, 1927 · PELLETHEPOET / FLICKR, CC BY 2.0',
+    'bangor-ice-locked-wirephoto-1927': 'REAL PHOTO · 1927 · PACIFIC & ATLANTIC PHOTOS',
+    'marquette-towed-milwaukee-1929': 'REAL PHOTO · THE MARQUETTE, NOVEMBER 1929 · ASSOCIATED PRESS',
+    'ad-1926-chrysler-country-gentleman-dec1926': "PERIOD ADVERTISEMENT · CHRYSLER, 1926 · DON O'BRIEN / FLICKR, CC BY 2.0",
+    'ad-1927-chrysler-natgeo-may1927': "PERIOD ADVERTISEMENT · CHRYSLER, 1927 · DON O'BRIEN / FLICKR, CC BY 2.0",
+    'port-washington-1909-glimpse': 'REAL PHOTO · PORT WASHINGTON, 1909 · R.L. BATTELL, LIBRARY OF CONGRESS',
+}
+
+
+def bg_tag(spec_):
+    kind, _, name = spec_.partition(':')
+    if kind == 'photo': return BG_TAGS.get(name, 'REAL PHOTO')
+    return 'ILLUSTRATION'
+
+
+def background(cr, t, d, spec_):
+    """A full-frame background for a card or quote: photo:<name> (slow zoom, old print tone) or scene:<name> (a drawing)."""
+    kind, _, name = spec_.partition(':')
+    if kind == 'photo':
+        im = K.load(name)
+        if im is None: paper_bg(cr); return
+        zz = (1.40, 1.50, 0.42) if name.startswith('marquette') else (1.08, 1.18, 0.5)
+        fr = K.kenburns(im, t / max(d, 0.1), 0.5, zz[2], zz[0], zz[1])
+        rgb = np.asarray(fr, np.uint8) if K.is_color(im) else K.old_tone(fr, t)
+        cr.set_source_surface(K.to_surface(rgb), 0, 0); cr.paint()
+    else:
+        SCENES[name](cr, t, d, {'tag': ''})
+
+
+PAGES = None
+
+
+def page_shot(cr, t, d, kv):
+    """A whole real newspaper page: the camera starts on the page and moves in to the story, ringed in red pencil."""
+    global PAGES
+    name = kv['name']; idx = K.clip_index()[name]
+    if PAGES is None: PAGES = json.load(open(os.path.join(K.FOOT, 'clippings', 'pages', 'pages.json')))
+    pinfo = PAGES[idx['page']]; sc = pinfo['scale']
+    im = K.load(idx['page'], 'L', ('clippings/pages',))
+    if im is None: paper_bg(cr); return
+    key = ('np-page', idx['page'])
+    if key not in K._IMG: K._IMG[key] = K.newsprint(im)
+    src = K._IMG[key]; pw, ph = src.size
+    x0, y0, x1, y1 = [v * sc for v in idx['box']]
+    paper_bg(cr, DESK, seed=7, dark=0.25)
+    fit = min((W - 200) / pw, (H - 120) / ph)
+    zf = min((W * 0.85) / (x1 - x0), (H * 0.80) / (y1 - y0))
+    f = ease_in_out(ramp(t, d * 0.18, max(1.0, d * 0.5)))
+    s = fit + (zf - fit) * f
+    cx = pw / 2 + ((x0 + x1) / 2 - pw / 2) * f; cy = ph / 2 + ((y0 + y1) / 2 - ph / 2) * f
+    cr.save(); cr.translate(W / 2, H / 2); cr.rotate(-0.008); cr.scale(s, s); cr.translate(-cx, -cy)
+    cr.set_source_rgba(0, 0, 0, 0.45); cr.rectangle(8 / s, 12 / s, pw, ph); cr.fill()
+    cr.set_source_surface(K.to_surface(np.asarray(src)), 0, 0); cr.paint()
+    pencil_box(cr, x0, y0, x1, y1, ramp(t, 0.3, 0.9), width=max(4, 6 / s))
+    cr.restore()
+    vignette(cr, 0.35)
+    tag(cr, (idx['source'] + ', the whole page').upper() + ' · LIBRARY OF CONGRESS', t, 0.35)
+
+
+# ---------------------------------------------------------------- richer drawn scenes (they replace the first versions)
+def scene_storm2(cr, t, d, kv, dawn=False, ashore=False, deck=False, boats=False):
+    """A blizzard on Lake Superior. Moving clouds, rows of breaking waves, a heavy snowfall; the steamer's pilothouse
+    lit at night. Variants: ashore (she is driven toward the rocks), deck (her deck cars go over), boats (lifeboats)."""
+    if not dawn:
+        clouds(cr, t, (0.04, 0.05, 0.06), (0.10, 0.12, 0.14), (0.02, 0.02, 0.03), (0.22, 0.24, 0.27), 60, 11, H)
+    else:
+        clouds(cr, t, (0.32, 0.34, 0.36), (0.55, 0.57, 0.58), (0.20, 0.21, 0.22), (0.70, 0.72, 0.73), 20, 12, H)
+    horizon = H * 0.60
+    shore_fill = (0.02, 0.025, 0.03) if not dawn else (0.15, 0.16, 0.16)
+    lite = (0.80, 0.82, 0.85) if not dawn else (0.14, 0.14, 0.14)
+    sea(cr, t, horizon, (0.05, 0.065, 0.08) if not dawn else (0.25, 0.28, 0.30), (0.01, 0.015, 0.02) if not dawn else (0.12, 0.14, 0.15),
+        (0.80, 0.84, 0.88) if not dawn else (0.82, 0.84, 0.85), 0.32, 1.6 if not dawn else 0.6, 1.4 if not dawn else 0.6)
+    ground = rocks(cr, W * 0.58, H * 0.74, W * 0.44, lite, 1, shore_fill, rise=230)
+    trees(cr, W * 0.66, W + 40, 0, 34, 170, shore_fill, 1, 4, snowy=True, ground=ground)
+    x = W * 0.10 + (0 if dawn else t * 10); y = horizon + 60 + (0 if dawn else 8 * math.sin(t * 1.3))
+    ang = (math.sin(t * 1.6) * 0.035 - 0.02) if not dawn else 0.06
+    if ashore or dawn or deck or boats:
+        f = ease_in_out(ramp(t, 0.2, max(1.0, d * 0.8))) if ashore else 1.0
+        x = W * (0.10 + 0.20 * f); y = horizon + 60 - 26 * f; ang = -0.02 + 0.09 * f + (math.sin(t * 1.6) * 0.02 * (1 - f))
+    L = 800
+    smoke(cr, x + L * 0.09, y - L * 0.075 * 4.4, t, 1.4 if not dawn else 0.6, (0.42, 0.44, 0.47) if not dawn else (0.25, 0.25, 0.26), 0.35)
+    steamer(cr, x, y, L, lite, 1, ang, fill=(0.035, 0.045, 0.055) if not dawn else (0.30, 0.31, 0.32), draft=0.15)
+    if not dawn: ship_lights(cr, x, y, L, ang, t)
+    if deck:
+        for k in range(6):
+            ph = ramp(t, 0.4 + k * 0.35, 1.2)
+            cx_ = x + L * (0.30 + 0.07 * k) + ph * 40; cy_ = y - 40 + ph * ph * 180
+            car(cr, cx_, cy_, 70, lite, 1 - ph * 0.6, ph * 1.2, fill=(0.06, 0.06, 0.07))
+    if boats:
+        for k in range(2):
+            f2 = ramp(t, 0.3 + k * 0.6, max(1.0, d * 0.8))
+            bx = x + L * 0.6 + f2 * W * 0.20 + k * 60; by = horizon + 120 + k * 50 + f2 * 60
+            cr.move_to(bx, by); cr.line_to(bx + 90, by); cr.line_to(bx + 75, by + 22); cr.line_to(bx + 12, by + 22); cr.close_path()
+            cr.set_source_rgba(0.06, 0.06, 0.06, 1) if dawn else cr.set_source_rgba(*lite, 0.9); cr.fill()
+    for k in range(80 if not dawn else 0):
+        rng = np.random.default_rng(k); u, v_ = rng.random(2)
+        sx = (u * W + t * 900) % (W + 200) - 100; sy = (v_ * H + t * 300) % H
+        line(cr, sx, sy, sx - 70, sy - 24, (0.9, 0.92, 0.95), 0.22, 1.5)
+    snow(cr, t, 380 if not dawn else 160, 0.85, wind=280 if not dawn else 60)
+    vignette(cr, 0.5)
+    if kv.get('stamp'): typed(cr, kv['stamp'], 90, 140, 34, (0.95, 0.93, 0.88), 'left', t, 0.4)
+    tag(cr, kv.get('tag', 'ILLUSTRATION'), t, 0.3)
+
+
+def scene_forest2(cr, t, d, kv):
+    clouds(cr, t, (0.42, 0.44, 0.47), (0.74, 0.75, 0.76), (0.30, 0.31, 0.33), (0.85, 0.86, 0.87), 12, 14, H)
+    cr.set_source_rgba(0.91, 0.92, 0.93, 1); cr.rectangle(0, H * 0.72, W, H); cr.fill()
+    for layer, (y, h, a, n) in enumerate([(H * 0.60, 120, 0.25, 70), (H * 0.66, 170, 0.45, 50), (H * 0.74, 250, 0.7, 30), (H * 0.92, 420, 0.97, 14)]):
+        trees(cr, -150 + t * 5 * (layer + 1), W + 150, y, n, h, (0.10, 0.12, 0.11), a, 10 + layer, snowy=True)
+        if layer < 3:
+            cr.set_source_rgba(0.85, 0.86, 0.87, 0.18); cr.rectangle(0, 0, W, H); cr.fill()
+    snow(cr, t, 300, 0.85, wind=70)
+    vignette(cr, 0.4)
+    tag(cr, kv.get('tag'), t, 0.3)
+
+
+def scene_fog2(cr, t, d, kv, ship=None, tug=False):
+    clouds(cr, t, (0.62, 0.64, 0.64), (0.78, 0.79, 0.79), (0.55, 0.57, 0.57), (0.86, 0.87, 0.87), 8, 15, H, 0.8)
+    y = H * 0.60
+    sea(cr, t, y, (0.56, 0.59, 0.60), (0.38, 0.41, 0.43), (0.70, 0.73, 0.74), 0.35, 0.4, 0.4)
+    if ship == 'loom':
+        a = 0.15 + 0.6 * ramp(t, 0.2, d * 0.8)
+        steamer(cr, W * 0.22 - 200 * (1 - ramp(t, 0, d)), y + 22, 1200, (0.22, 0.24, 0.25), a, 0, fill=(0.36, 0.38, 0.39), draft=0.8)
+    elif ship == 'far':
+        steamer(cr, W * 0.55, y + 8, 420, (0.30, 0.32, 0.33), 0.45, 0, fill=(0.48, 0.50, 0.51), draft=0.2)
+    if tug:
+        x = W * 0.28 + t * 30; k = 2.2
+        cr.move_to(x, y + 40 * k); cr.line_to(x + 170 * k, y + 40 * k); cr.line_to(x + 150 * k, y + 70 * k); cr.line_to(x + 10 * k, y + 70 * k); cr.close_path()
+        cr.set_source_rgba(0.18, 0.19, 0.20, 0.9); cr.fill()
+        cr.rectangle(x + 50 * k, y + 8 * k, 60 * k, 32 * k); cr.fill(); cr.rectangle(x + 72 * k, y - 16 * k, 14 * k, 26 * k); cr.fill()
+        smoke(cr, x + 79 * k, y - 20 * k, t, -0.4, (0.55, 0.57, 0.58), 0.3)
+    fog_drift(cr, t, 0.85, (0.86, 0.87, 0.87), 30, 21, int(H * 0.25), int(H * 0.75))
+    fog_drift(cr, t * 1.7, 0.45, (0.90, 0.91, 0.91), 22, 22, 0, H)
+    vignette(cr, 0.25)
+    tag(cr, kv.get('tag'), t, 0.3)
+
+
+_lakebed1 = lakebed
+
+
+def lakebed2(cr, t, **k):
+    _lakebed1(cr, t, **k)
+    godrays(cr, t, 0.10)
+    particles(cr, t, 260, (0.80, 0.90, 0.92), 0.45)
+    g = cairo.LinearGradient(0, H * 0.75, 0, H)
+    g.add_color_stop_rgba(0, 0, 0, 0, 0); g.add_color_stop_rgba(1, 0, 0, 0, 0.35); cr.set_source(g); cr.paint()
+
+
+lakebed = lakebed2
+SCENES.update({
+    'storm': lambda cr, t, d, kv: scene_storm2(cr, t, d, kv),
+    'storm-dawn': lambda cr, t, d, kv: scene_storm2(cr, t, d, kv, dawn=True),
+    'driven-ashore': lambda cr, t, d, kv: scene_storm2(cr, t, d, kv, ashore=True),
+    'deck-cars': lambda cr, t, d, kv: scene_storm2(cr, t, d, kv, deck=True),
+    'lifeboats': lambda cr, t, d, kv: scene_storm2(cr, t, d, kv, dawn=True, boats=True),
+    'forest': scene_forest2,
+    'fog': lambda cr, t, d, kv: scene_fog2(cr, t, d, kv, ship='far'),
+    'fog-loom': lambda cr, t, d, kv: scene_fog2(cr, t, d, kv, ship='loom'),
+    'fog-empty': lambda cr, t, d, kv: scene_fog2(cr, t, d, kv),
+    'fog-tug': lambda cr, t, d, kv: scene_fog2(cr, t, d, kv, tug=True),
+})
+
+
+scene_fog = scene_fog2
 
 load_plan()
