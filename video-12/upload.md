@@ -61,10 +61,10 @@ Where the sources disagree, the video says so: the number of Chryslers (248 is t
 ## Tags
 
 ```
-city of bangor shipwreck, ss city of bangor, city of bangor chryslers, ss senator shipwreck, senator shipwreck nash, cars at the bottom of lake michigan, lake superior shipwrecks, lake michigan shipwrecks, lake superior shipwreck dive, keweenaw peninsula, keweenaw point, copper harbor michigan, port washington wisconsin, wisconsin shipwreck coast, great lakes shipwrecks, 1920s chrysler, nash automobile, shipwreck documentary, great lakes history
+lake superior shipwreck, lake superior shipwrecks, great lakes shipwrecks, great lakes shipwreck documentary, lake michigan shipwrecks, lake michigan sunken ships, michigan shipwrecks, frozen lake superior, city of bangor shipwreck, ss city of bangor, ss senator shipwreck, keweenaw peninsula, keweenaw history, copper harbor michigan, port washington wisconsin, wisconsin shipwreck coast, 1926 chrysler, nash 1929, great lakes history, great lakes freighters
 ```
 
-From YouTube's own search suggestions on 14 December 2026 ("ss senator shipwreck", "lake superior shipwrecks", "lake michigan shipwrecks", "keweenaw point", "lake superior shipwreck dive"), then the names in the story. Under YouTube's 500-character limit.
+Researched on 15 December 2026 from YouTube's autocomplete (163 queries) and search demand (28 phrases): see `video-12/research/tags.md`. 480 characters by YouTube's count (limit 500). Tags matter less than the title, thumbnail and description; these match real searches and describe the video truthfully.
 
 ## Settings
 
