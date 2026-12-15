@@ -14,7 +14,7 @@ A Lake Superior Shipwreck Full of New Cars. Then the Lake Froze.
 ## Description
 
 ```
-A Lake Superior shipwreck full of brand-new cars, and a winter rescue across the ice. In February 1927, new Chryslers were driven off the wrecked freighter City of Bangor, down a ramp of timber and ice, and eight miles across the frozen shore to Copper Harbor. She had been thrown onto the rocks near Keweenaw Point in a blizzard on 30 November 1926, on her way from Detroit to Duluth with a hold full of new cars. All 29 men survived a freezing ordeal on a wilderness shore. Then the ice came, and most of the cargo everyone had written off came home.
+A Lake Superior shipwreck full of brand-new cars, and a winter rescue across the ice. In February 1927, new Chryslers were driven off the wrecked freighter City of Bangor, down a ramp of timber and ice, and eight miles across the ice to Copper Harbor. She had been thrown onto the rocks near Keweenaw Point in a blizzard on 30 November 1926, on her way from Detroit to Duluth with a hold full of new cars. All 29 men survived a freezing ordeal on a wilderness shore. Then the ice came, and most of the cargo everyone had written off came home.
 
 Three years later, on 31 October 1929, the steamer Senator sank in eight minutes in fog off Port Washington, Wisconsin, with about 250 new Nash cars. Nine of the 27 people aboard were lost. Her cars are still there, more than 400 feet down on the bottom of Lake Michigan. Two Great Lakes shipwrecks, two cargoes of new cars: the one the lake gave back, and the one it kept.
 
