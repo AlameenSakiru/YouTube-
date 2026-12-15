@@ -8,7 +8,7 @@ Narration lines now carry ✓ notes naming their sources. Where only one source 
 
 - **Title:** Navy Divers Went Down to USS Houston. Someone Had Been There First (66 characters)
 - **Backup title:** Someone Was Taking USS Houston Apart, Rivet by Rivet (52 characters)
-- **Thumbnail text:** A WAR GRAVE, STRIPPED
+- **Thumbnail text:** WHO CUT IT OPEN? (final, over NH 53588; file `thumbnail.jpg`). Earlier idea: A WAR GRAVE, STRIPPED
 - **Thumbnail picture:** NHHC photo NH 53588 (Houston in the 1930s), dark-toned, on the chart-paper look. A torn strip runs across the hull, with the text set in it. A small "No. 02" tag. No AI picture of the wreck, and no diver who isn't in a real survey photo.
 - **Length:** about 3,500 words of narration. At 150 words a minute that is about 23 minutes of voice. With cards, pauses and archive holds, the film runs **about 26–27 minutes**.
 

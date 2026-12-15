@@ -78,6 +78,10 @@ Paste into YouTube Studio's Tags box (under the 500-character limit):
 USS Houston, USS Houston CA-30, Galloping Ghost of the Java Coast, HMAS Perth, Battle of Sunda Strait, Battle of the Java Sea, WW2 shipwreck, war grave, illegal salvage, shipwreck looting, Banten Bay, Java, Indonesia, US Navy divers, Albert Rooks, Asiatic Fleet, naval history, maritime history, World War II, Last Sounding
 ```
 
+## Thumbnail
+
+`thumbnail.jpg` (1280×720, 290 KB). It's the owner's design: "WHO CUT IT OPEN?" over U.S. Navy photo NH 53588 of Houston in the 1930s. The photo has been sharpened and its sky darkened, but the ship matches the original: masts, funnel, crane, turrets and the anchor on the bow. Fine details such as some portholes and the figures on deck were filled in by the sharpening.
+
 ## Settings
 
 - Altered or synthetic content: **Yes** (AI narration voice).
