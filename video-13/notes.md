@@ -4,6 +4,17 @@
 
 Schedule it about 2 hours before the nightly peak on Studio's "When your viewers are on YouTube" card: **10:00 PM Nigeria time** (21:00 UTC, 4 PM in New York) Monday to Saturday, or **8:00 PM** (19:00 UTC) on a Sunday. Check the box says PM. If the user sends a newer card, read it again first. Details: [research/publish-timing-2026-11-19.md](../research/publish-timing-2026-11-19.md).
 
+## Pictures: real material plus Flow images (the user's idea, 15 December)
+
+Video 12 used only real material (photos, clippings, adverts) and our own drawings. Video 13 mixes them with Flow images:
+
+- **Real first.** Wherever a real photo, clipping, map or document exists, use it. This answers the "not one authentic picture" complaint on video 11. Download and credit it the same way as video 12.
+- **Flow fills the gaps.** Use Flow for the scenes no camera saw: the storm at night, the moment she went down, the deck and pilothouse, the wreck on the lake bed today if no free photos exist, and moody scenes between chapters. Aim for about 25 to 35 Flow images out of about 170 shots, used at the big moments.
+- **How it works.** When the script is done, I write the shot plan and mark the Flow shots. I give the user a numbered prompt document (like `video-11/flow/flow-prompts.docx`). The user makes the images in Flow and sends them back named by number. I check each one before it goes in the video.
+- **Accuracy.** Each ship prompt describes the real ship's layout, checked against real photos of her: a laker has her pilothouse at the bow and her funnel at the stern, with no bridge in the middle. I reject any image with the wrong ship type, modern details for the period, lettering or a mangled hull.
+- **Labels and rules.** Every Flow image says ILLUSTRATION on screen, and the description says which pictures are AI. Altered or synthetic content stays Yes. No real person is drawn, there are no faces of the crew, no one is shown hurt or in the water, and there is no lettering in the images. Our labels go on top.
+- If the user wants motion, a few of the key moments can be Flow video clips instead of stills. They use more Flow credits, so only for the 3 or 4 biggest moments.
+
 ## Reminder: put the Atlas link in a QR code (the user's idea, 15 December)
 
 Show a QR code on screen that opens the Great Lakes Shipwreck Atlas page:
