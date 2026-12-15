@@ -1,5 +1,9 @@
 # Video 13 notes
 
+## Publish time (the user's rule, 15 December)
+
+Schedule it about 2 hours before the nightly peak on Studio's "When your viewers are on YouTube" card: **10:00 PM Nigeria time** (21:00 UTC, 4 PM in New York) Monday to Saturday, or **8:00 PM** (19:00 UTC) on a Sunday. Check the box says PM. If the user sends a newer card, read it again first. Details: [research/publish-timing-2026-11-19.md](../research/publish-timing-2026-11-19.md).
+
 ## Reminder: put the Atlas link in a QR code (the user's idea, 15 December)
 
 Show a QR code on screen that opens the Great Lakes Shipwreck Atlas page:

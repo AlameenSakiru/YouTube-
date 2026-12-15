@@ -76,7 +76,7 @@ Researched on 15 December 2026 from YouTube's autocomplete (163 queries) and sea
 - **Category:** Education
 - **Playlist:** "Great Lakes Mysteries and Disasters"
 - **End screen:** the last 20 seconds show a plain card with an empty box on the right. Put a **Video** element there pointing to **video 6** ("A Ship Vanished in Lake Superior in 1913. It Was Found 100 Years Later.", https://youtu.be/kaMXB_y4msU): the narration says "for another Lake Superior November, the ship that vanished in nineteen thirteen... watch this one next." Add a Subscribe element on the left if you like.
-- **Visibility:** schedule for **Friday 18 December, 8:00 PM Nigeria time (PM, not AM)**, which is 19:00 UTC and 2:00 PM in New York. Check the box says **PM** before you click Schedule.
+- **Visibility:** published by the user on Tuesday 15 December, between 02:37 and 03:36 UTC (the plan was Friday 18 December at 19:00 UTC). From video 13, publish 2 hours before the nightly peak: 10 PM Nigeria time Monday to Saturday, 8 PM on Sunday.
 
 ## After it goes live
 

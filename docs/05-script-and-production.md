@@ -41,7 +41,7 @@ The timings in the template below are for a 12-minute video. For 15 minutes, giv
 3. **Voiceover (1 hour).** Record in a quiet room, close to the microphone. Remove long pauses.
 4. **Edit (3–5 hours).** Change the picture every 3–6 seconds: maps, fly-over shots, archive photographs, diagrams, key numbers as large text. Add quiet background music.
 5. **Package (1 hour).** Three thumbnail versions. Final title. A description with a two-sentence summary and your sources.
-6. **Publish.** Add chapters, an end screen pointing to another video, and a pinned comment that asks viewers a question.
+6. **Publish.** Add chapters, an end screen pointing to another video, and a pinned comment that asks viewers a question. Schedule it about 2 hours before the nightly peak on Studio's "When your viewers are on YouTube" card: 10 PM Nigeria time Monday to Saturday, 8 PM on Sunday (see [research/publish-timing-2026-11-19.md](../research/publish-timing-2026-11-19.md)).
 
 ## Upload checklist
 

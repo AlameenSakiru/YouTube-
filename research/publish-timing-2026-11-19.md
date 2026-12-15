@@ -1,5 +1,14 @@
 # When to publish, 19 November 2026
 
+> **Current rule (the user's, 15 December 2026; use it for every video):** publish about **2 hours before the nightly peak** on Studio's "When your viewers are on YouTube" card. On the card of 15 December ([when-viewers-are-on-youtube-2026-12-15.png](when-viewers-are-on-youtube-2026-12-15.png)) that means:
+>
+> - **Monday to Saturday: 10:00 PM Nigeria time** (21:00 UTC, 4:00 PM in New York). The peak is midnight to about 4 AM Nigeria time (6 to 10 PM in New York).
+> - **Sunday: 8:00 PM Nigeria time** (19:00 UTC, 2:00 PM in New York). On Sundays the peak already starts at 10 PM Nigeria time.
+> - On Wednesday and Thursday nights midnight is a little quieter and the peak starts at about 1 AM, so 10 PM still leaves at least 2 hours.
+> - Whenever the user sends a newer card, read it again and move the time to 2 hours before its peak. Always check the Schedule box says PM.
+>
+> The older decision below (8 PM weekdays, 4 PM weekends) is replaced by this rule.
+
 ## 1. Our own channel: when views arrive
 
 Public view gains from tracker/public-stats.csv (12 to 19 November, all three videos), grouped by US Eastern time:
