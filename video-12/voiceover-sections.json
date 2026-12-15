@@ -1,6 +1,6 @@
 {
  "video": 12,
- "title": "A Ship Full of New Cars Wrecked on Lake Superior. Then the Lake Froze.",
+ "title": "A Lake Superior Shipwreck Full of New Cars. Then the Lake Froze.",
  "folder": "video-12/voice",
  "voice": "A male narrator: the voice made from the prompt in docs/10-voice-design-prompt.md (calm, deep, Upper Midwest), the same voice as videos 9, 10 and 11. Use exactly the same voice and settings for the whole video.",
  "pronNote": "These are the words an AI voice is most likely to say wrong. If a word comes out wrong, type it the way the last column shows and generate that section again. Sault Ste. Marie is already written \"Soo Saint Marie\" in the script, and the Saint Marys River is written out. Names marked as a best guess could not be confirmed from a pronunciation source.",

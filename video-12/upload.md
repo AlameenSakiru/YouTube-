@@ -1,11 +1,12 @@
 # Video 12 upload details
 
-Copy these into YouTube Studio when you upload `A Ship Full of New Cars Wrecked on Lake Superior. Then the Lake Froze.mp4` (the file `video-12/video-12.mp4`, renamed). Chapter times match the final cut (18:07 long).
+Copy these into YouTube Studio when you upload the video file you were sent (`A Ship Full of New Cars Wrecked on Lake Superior. Then the Lake Froze.mp4`, the file `video-12/video-12.mp4`, renamed; the file name does not need to match the new title). Chapter times match the final cut (18:07 long).
 
 ## Title
 
-A Ship Full of New Cars Wrecked on Lake Superior. Then the Lake Froze.
+A Lake Superior Shipwreck Full of New Cars. Then the Lake Froze.
 
+- **Changed on 15 December** from "A Ship Full of New Cars Wrecked on Lake Superior. Then the Lake Froze." to put the most-searched phrase first: "lake superior shipwrecks" is YouTube's top suggestion for the topic (14 December), and "frozen lake superior" is a suggestion too. "Shipwreck cars" was avoided (GTA 6 videos own it), and "bottom of Lake Michigan" was not used in the title because the video has no underwater footage of the cars.
 - **Backup:** They Drove 248 New Cars Off a Shipwreck Across Frozen Lake Superior. Swap it in if the click rate is under 4% after about 1,000 impressions.
 - **Why it is true:** the City of Bangor was driven ashore near Keweenaw Point with new Chryslers aboard on 30 November 1926 (The Mining Gazette; Associated Press, 3 December 1926). That winter the ice along the shore locked around her, and the cars were "driven eight miles across the ice to Copper Harbor" (Associated Press, February 1927).
 - **The caveat, said in the video:** the whole lake did not freeze over. "The lake froze" means it froze around her, and the narration says so plainly.
@@ -13,9 +14,9 @@ A Ship Full of New Cars Wrecked on Lake Superior. Then the Lake Froze.
 ## Description
 
 ```
-In February 1927, brand-new Chryslers were driven off a shipwreck on Lake Superior, down a ramp of timber and ice, and eight miles across the ice to Copper Harbor. The steel freighter City of Bangor had been thrown onto the rocks near Keweenaw Point in a blizzard on 30 November 1926, on her way from Detroit to Duluth with a hold full of new cars. All 29 men survived a freezing ordeal on a wilderness shore. Then the ice came, and most of the cargo everyone had written off came home.
+A Lake Superior shipwreck full of brand-new cars, and a winter rescue across the ice. In February 1927, new Chryslers were driven off the wrecked freighter City of Bangor, down a ramp of timber and ice, and eight miles across the frozen shore to Copper Harbor. She had been thrown onto the rocks near Keweenaw Point in a blizzard on 30 November 1926, on her way from Detroit to Duluth with a hold full of new cars. All 29 men survived a freezing ordeal on a wilderness shore. Then the ice came, and most of the cargo everyone had written off came home.
 
-Three years later, on 31 October 1929, the steamer Senator sank in eight minutes in fog off Port Washington, Wisconsin, with about 250 new Nash cars. Nine of the 27 people aboard were lost. Her cars are still there, more than 400 feet down.
+Three years later, on 31 October 1929, the steamer Senator sank in eight minutes in fog off Port Washington, Wisconsin, with about 250 new Nash cars. Nine of the 27 people aboard were lost. Her cars are still there, more than 400 feet down on the bottom of Lake Michigan. Two Great Lakes shipwrecks, two cargoes of new cars: the one the lake gave back, and the one it kept.
 
 The pictures: real photographs, real 1926-1929 newspaper clippings and real period advertisements, each labelled on screen and credited below, with our own maps and drawings for the scenes no camera saw (labelled ILLUSTRATION or DIAGRAM). The narration is an AI voice reading a script written and checked against the sources below.
 
@@ -67,7 +68,7 @@ From YouTube's own search suggestions on 14 December 2026 ("ss senator shipwreck
 
 ## Settings
 
-- **File:** upload `A Ship Full of New Cars Wrecked on Lake Superior. Then the Lake Froze.mp4`
+- **File:** upload `A Ship Full of New Cars Wrecked on Lake Superior. Then the Lake Froze.mp4` (the improved version sent on 15 December; its name can stay as it is)
 - **Thumbnail:** first choice `video-12/thumbnails/thumb-2-cars-in-the-snow.jpg` (the real 1927 postcard of the saved Chryslers lined up in the snow; one small label). Use Test & Compare with `thumb-1-car-on-the-ramp.jpg` (the 1927 wire photo of a car coming down the ramp) and `thumb-3-ship-and-car.jpg` (the ship with her name on the pilothouse, beside the car on the ramp). No big text, as the format log asks for video 12.
 - **Audience:** No, it's not made for kids
 - **Altered or synthetic content:** Yes (the AI narration voice). This video uses no AI images: every picture is a real photo, a real clipping, a real advertisement, or our own labelled drawing.
