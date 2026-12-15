@@ -26,7 +26,7 @@ Read this before writing every new script. Each lesson comes from real viewer co
 - **Theory debates with a verdict:** what really sank a ship. Present the evidence fairly, name the official finding, let viewers vote.
 - **Documented details viewers love:** the steward's testimony about the Fitzgerald's keel, the raised load line, Captain Cooper's account, the radar and beacon failures that night.
 - **Geology under the water:** viewers added that glacial lakes drained across the Upper Peninsula; there is appetite for how the lakes formed.
-- **Ideas viewers raised for future videos:** the salt mines under Detroit and Lake Huron, left by an ancient sea (a 64-year-old Michigander subscribed over it); World War II planes in Lake Michigan; the Mackinac Bridge's own history; the Straits' other wrecks; more lost ships "found years later".
+- **Ideas viewers raised for future videos:** the salt mines under Detroit and Lake Huron, left by an ancient sea (a 64-year-old Michigander subscribed over it); World War II planes in Lake Michigan; the Mackinac Bridge's own history; the Straits' other wrecks; more lost ships "found years later"; something older (a viewer on video 4, 14 December); the Savona and "another ship that sank off the Apostle Islands in September 1913" with 12 sailors (a viewer on video 12, 15 December; not yet checked against sources).
 
 ## Handle with care
 
