@@ -19,7 +19,7 @@ from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 V = os.path.join(ROOT, 'video-13')
 OUT = os.path.join(V, 'style-test')
-BUILD = os.path.join(V, 'build', 'style-test')
+BUILD = os.path.join(V, 'build', 'style-test-dark' if os.environ.get('LOOK') == 'dark' else 'style-test')
 os.makedirs(OUT, exist_ok=True); os.makedirs(BUILD, exist_ok=True)
 sys.path.insert(0, os.path.join(ROOT, 'tools', 'edit'))
 import sound as SND  # noqa: E402
@@ -38,6 +38,14 @@ BG = hexc('#E3E7EB'); WATER = hexc('#EDF0F3'); LAND = hexc('#D3D9DF'); COAST = h
 BORDER = hexc('#9EA8B2'); INK = hexc('#21262B'); INK2 = hexc('#59626B'); ISO = hexc('#3D444C'); RED = hexc('#E03A22')
 WSTOPS = [(0, hexc('#BAC7D3')), (15, hexc('#86A0BA')), (30, hexc('#466A96')), (45, hexc('#20406C')), (60, hexc('#0F1D38'))]
 SANS, MONO = 'Inter', 'JetBrains Mono'
+
+# LOOK=dark: the same reconstruction at night. Neutral graphite (not the navy of videos 3 to 11), light lines,
+# a wind scale that gets brighter as it gets stronger, and the same signal red for the ship.
+DARK = os.environ.get('LOOK') == 'dark'
+if DARK:
+    BG = hexc('#121416'); WATER = hexc('#0B0E11'); LAND = hexc('#1B1F23'); COAST = hexc('#8E98A2')
+    BORDER = hexc('#3B434B'); INK = hexc('#E9ECEE'); INK2 = hexc('#9BA4AD'); ISO = hexc('#B7BFC7'); RED = hexc('#FF4B33')
+    WSTOPS = [(0, hexc('#28323D')), (15, hexc('#3F5A73')), (30, hexc('#6C98BC')), (45, hexc('#B3D4EC')), (60, hexc('#F4F8FB'))]
 
 
 def wcol(mph):
@@ -228,7 +236,7 @@ for _ in range(4):
     GRAIN.append(surf)
 
 
-def grain(cr, k, amt=0.035):
+def grain(cr, k, amt=0.045):
     cr.save(); cr.scale(2, 2); cr.set_source_surface(GRAIN[k % 4], 0, 0)
     cr.get_source().set_filter(cairo.FILTER_FAST); cr.paint_with_alpha(amt); cr.restore()
 
@@ -244,6 +252,9 @@ def doc_surface(f):
     cw = math.exp(math.log(DA[2]) + (math.log(DB[2]) - math.log(DA[2])) * f); ch = cw * H / W
     im = DOC.resize((W, H), Image.BICUBIC, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
     a = np.asarray(im)
+    if DARK:
+        yy, xx = np.mgrid[0:H, 0:W]; r = np.hypot((xx - W / 2) / (W / 2), (yy - H / 2) / (H / 2))
+        a = (a * (0.92 - 0.38 * np.clip(r - 0.55, 0, 1))[..., None]).astype(np.uint8)
     bgra = np.dstack([a[:, :, 2], a[:, :, 1], a[:, :, 0], np.full(a.shape[:2], 255, np.uint8)])
     return cairo.ImageSurface.create_for_data(bytearray(bgra.tobytes()), cairo.FORMAT_ARGB32, W, H, W * 4)
 
@@ -442,7 +453,7 @@ def frame(fi, spd):
             font(cr, SANS, 13, True)
             if 220 < xw < W - 220:
                 cr.set_source_rgba(*INK, 0.9); text(cr, 'REBUILT FROM DATA', xw - 16 - text_w(cr, 'REBUILT FROM DATA', 1.8), H / 2, 1.8)
-                text(cr, 'THE 1958 MAP', xw + 16, H / 2, 1.8)
+                cr.set_source_rgba(*hexc('#21262B'), 0.9); text(cr, 'THE 1958 MAP', xw + 16, H / 2, 1.8)
         a_in = 1 - ease(seg(t, 0, 0.8))
         if a_in > 0:
             cr.set_source_rgba(*BG, a_in); cr.paint()
@@ -498,7 +509,7 @@ def main():
     wav = os.path.join(BUILD, 'bed.wav')
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af',
                     'aresample=48000,loudnorm=I=-20:TP=-2,pan=stereo|c0=c0|c1=c0', wav], input=bed.astype(np.float32).tobytes(), check=True)
-    final = os.path.join(OUT, 'style-test.mp4')
+    final = os.path.join(OUT, 'style-test-dark.mp4' if DARK else 'style-test.mp4')
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', vid, '-i', wav, '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', final], check=True)
     print('wrote', final)
 
