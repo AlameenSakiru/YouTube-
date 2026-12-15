@@ -4,6 +4,14 @@
 
 Schedule it about 2 hours before the nightly peak on Studio's "When your viewers are on YouTube" card: **10:00 PM Nigeria time** (21:00 UTC, 4 PM in New York) Monday to Saturday, or **8:00 PM** (19:00 UTC) on a Sunday. Check the box says PM. If the user sends a newer card, read it again first. Details: [research/publish-timing-2026-11-19.md](../research/publish-timing-2026-11-19.md).
 
+## Title (if the Bradley is chosen; revised 15 December)
+
+- **First choice:** The Carl D. Bradley and the Michigan Town That Lost 23 Men in One Night
+- **Backup:** One Michigan Town Lost 23 Men When the Carl D. Bradley Went Down
+- The report's "The Carl D. Bradley's Last Storm, Rebuilt From the 1958 Weather Records" was dropped. It sells the method, which nobody searches for. The method goes in the thumbnail, the first 30 seconds and the description instead.
+- Why: the ship's name comes first because people search for it (the lesson of video 3). Competitors this month used "broke in two", "two men lived" and "longest ship"; nobody leads with Rogers City. It is one sentence, a new shape for the log.
+- Before locking it: confirm "23 of the 33 from Rogers City" in two real sources (so far only search summaries of NOAA and NWS pages).
+
 ## Pictures: real material plus Flow images (the user's idea, 15 December)
 
 Video 12 used only real material (photos, clippings, adverts) and our own drawings. Video 13 mixes them with Flow images:
