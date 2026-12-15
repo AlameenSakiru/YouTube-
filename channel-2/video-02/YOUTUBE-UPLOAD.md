@@ -1,5 +1,7 @@
 # Video 02 · YouTube upload text
 
+**Published:** https://www.youtube.com/watch?v=KiIZ2D9hRx4 (link given 15 December 2026)
+
 ## Title
 
 Navy Divers Went Down to USS Houston. Someone Had Been There First
