@@ -23,6 +23,7 @@ Every shot is filled. None of the 2014 dive photos are in yet, so where the scri
 ```bash
 python3 channel-2/tools/make_maps_v02.py NATURAL_EARTH_DIR channel-2/video-02/images/made
 python3 channel-2/tools/make_cards_v02.py channel-2/video-02/images/made
+python3 channel-2/tools/make_motion_v02.py channel-2/video-02/images/made
 python3 channel-2/tools/assemble_video.py VOICE.wav channel-2/video-02/voiceover-timing.json WORK_DIR OUT.mp4 --video=video-02
 ```
 
@@ -41,7 +42,7 @@ All of these are U.S. Navy work (MDSU-1 and NHHC, June 2014). Before using any o
 
 | Save as | What it shows | Where it goes (film time) | Used until it's added |
 |---|---|---|---|
-| `survey-descent.jpg` | A diver going down the shot line | Opening, 0:03 | Dark card: BANTEN BAY, JAVA, INDONESIA · 10 JUNE 2014 |
+| `survey-descent.jpg` | A diver going down the shot line | Opening, 0:03 | Left out; the sounding-line clip fills the shot (see below) |
 | `survey-hacksaw.jpg` | The hacksaw | 0:58 | Quote card: "a new hacksaw, which indicated recent vandalism" |
 | `survey-buoy.jpg` | Divers marking the wreck with buoys | 14:00 | Left out; the shot keeps the MDSU-1 card, the Safeguard photo and the brief |
 | `survey-hull-damage.jpg` | Missing rivets and portholes | 14:43 | The "What they found" text card |
@@ -59,6 +60,17 @@ All of these are U.S. Navy work (MDSU-1 and NHHC, June 2014). Before using any o
 When you save one, check its credit says U.S. Navy (or "public domain" on DVIDS) before using it.
 
 **The opening:** the six "what the divers found" lines (0:25) stay as text cards by design. If you'd rather show a photo for each find, say which, and I'll put them there as well.
+
+## The opening: no dive video, so a sounding line
+
+There is no 2014 dive video we can use: the Navy published stills and news stories, and no footage turned up. The opening shot (0:03–0:25) is the channel-made clip `images/made/motion/v01_sounding-line_22s.mp4` (`tools/make_motion_v02.py`):
+- a sounding line drops through dark water and lands on the seabed, nearly 40 metres down, as the narration says "USS Houston";
+- the channel's X marks the spot, with "USS HOUSTON (CA-30) · LOST 1 MARCH 1942 · NEARLY 40 METRES";
+- the "Banten Bay, Java, Indonesia · 10 June 2014" card is on screen from the start.
+
+It shows no diver and no wreck, and is labelled ILLUSTRATION. If Navy footage or a survey photo of the descent turns up later, it goes in straight after the clip.
+
+The script also asks for the sound of water under the opening. There is none yet: the film has narration only.
 
 ## Archive photos already in
 

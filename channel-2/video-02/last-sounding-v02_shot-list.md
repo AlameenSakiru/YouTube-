@@ -3,7 +3,7 @@
 | # | Start | Length | Picture | Script note |
 |---|---|---|---|---|
 | 1 | 0:00.0 | 3.0s | cards/c00_section-01_10-june-2014.png | 01 · LOG ENTRY · 10 JUNE 2014 |
-| 2 | 0:03.0 | 22.1s | cards/c01_banten-bay_10-june-2014.png<br>(stand-in until archive/survey-descent.jpg is added) | Black. Water sound. U.S. Navy survey footage from June 2014 (MDSU-1, downloaded by hand; federal work): a dive |
+| 2 | 0:03.0 | 22.1s | motion/v01_sounding-line_22s.mp4<br>(stand-in until archive/survey-descent.jpg is added) | Black. Water sound. U.S. Navy survey footage from June 2014 (MDSU-1, downloaded by hand; federal work): a dive |
 | 3 | 0:25.1 | 32.7s | cards/c01_found_1.png<br>cards/c01_found_2.png<br>cards/c01_found_3.png<br>cards/c01_found_4.png<br>cards/c01_found_5.png<br>cards/c01_found_6.png | Survey stills, one per sentence where the pictures exist. Captions in small type: "U.S. Navy photo, 2014". If  |
 | 4 | 0:57.8 | 8.0s | cards/c01_quote-hacksaw.png<br>(stand-in until archive/survey-hacksaw.jpg is added) | Hold on the hacksaw still if the survey has one; otherwise a text card: "a new hacksaw, which indicated recent |
 | 5 | 1:05.8 | 19.1s | motion/v00_sting_3s.mp4<br>cards/c01_title_0.png<br>cards/c01_title_1.png<br>cards/c01_title_2.png<br>cards/c01_title_3.png | Title card: LAST SOUNDING. Then three lines appear one by one on chart paper. |

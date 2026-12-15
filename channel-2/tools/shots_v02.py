@@ -34,8 +34,8 @@ SAFEGUARD = A("140611-N-NT265-824.jpg", "Wreath-laying aboard USNS Safeguard, 11
               "overlays/o07_safeguard.png")
 
 SHOTS = [
-    ("diver descending a shot line", [A("survey-descent.jpg", "U.S. Navy survey photo, 2014: a diver on the shot line"),
-                                      C("c01_banten-bay_10-june-2014")]),
+    ("diver descending a shot line", [M("motion/v01_sounding-line_22s.mp4"),
+                                      A("survey-descent.jpg", "U.S. Navy survey photo, 2014: a diver on the shot line")]),
     ("Survey stills, one per sentence", [C(f"c01_found_{k}") for k in range(1, 7)]),
     ("Hold on the hacksaw still", [A("survey-hacksaw.jpg", "U.S. Navy survey photo, 2014: the hacksaw"),
                                    C("c01_quote-hacksaw")]),
