@@ -50,12 +50,13 @@ All of these are U.S. Navy work (MDSU-1 and NHHC, June 2014). Before using any o
 | `survey-sheen.jpg` | Oil on the surface | 16:11 | The 350,000-gallon card |
 | `survey-hull.jpg` | Houston's hull | 18:42, 20:22, 21:00 | The Banten Bay chart with the channel's X (no coordinates) |
 
-**Where to look for them:**
-- NHHC's Underwater Archaeology pages on USS Houston, and its image gallery;
-- the June and August 2014 Navy News stories about the survey;
-- DVIDS (search "USS Houston survey 2014").
+**Where to look for them (download by hand):** I searched again on 15 December 2026. None of these photos are on a site this session may download from:
+- **DVIDS:** "CARAT 2014 Indonesia" photos, Banten Bay, June 2014, marked public domain. Search results point to images 1416989, 1417103, 1417148 and 1417202, e.g. https://www.dvidshub.net/image/1417148/carat-2014-indonesia. One shows MDSU-1 preparing a boat for the survey dive; another shows a Navy diver at the wreck site. DVIDS is on the do-not-automate list.
+- **NHHC's image gallery** (the "Dive on Houston" posts), e.g. https://usnhistory.navylive.dodlive.mil/Recent/Image-Gallery/igphoto/2002769526. It is not on this session's allowlist, and it runs on the same platform that refused us before.
+- **The NHHC report itself:** "The Galloping Ghost of the Java Coast: A Cursory Site Assessment of WWII Heavy Cruiser USS Houston", on tDAR: https://core.tdar.org/document/433818. It probably holds the underwater photos (hull, dredge, hacksaw). tDAR needs a free sign-in to download, which only you can do.
+- **What I checked and ruled out:** the 2014 news pages that can be reached here (Stars and Stripes, Military.com, Maritime Executive, Divernet) carry only 1940s photos, the trumpet, and the one Safeguard wreath-laying photo already in the film. None carries an underwater survey photo.
 
-These sites block automated downloads (see START-HERE.md), so they have to be downloaded by hand.
+When you save one, check its credit says U.S. Navy (or "public domain" on DVIDS) before using it.
 
 **The opening:** the six "what the divers found" lines (0:25) stay as text cards by design. If you'd rather show a photo for each find, say which, and I'll put them there as well.
 
@@ -91,7 +92,13 @@ Quotes on typewritten slips are words from Navy records, quoted exactly as in th
 
 - [ ] Add the 2014 survey photos above, checking each credit, and add each one to `images/source-log.csv`.
 - [ ] Check the November 2026 assessment results. If they're out, update chapters 09–10 and the pinned comment.
-- [ ] Listen to the four splice points: 5:56, 12:51, 13:33 and 17:47 in the narration, which are later in the film because of the added gaps.
+- [x] The four corrected lines in the film, checked by measurement (not by ear) on 15 December 2026, at 6:09 (HMAS Perth), 13:18 (2013 diver), 14:04 (USNS Safeguard) and 18:22 (HMAS Perth). In each:
+  - the recogniser hears "HMAS" / "USNS" correctly;
+  - loudness is within 0.6 dB of the lines around it;
+  - the pauses at the joins are 0.4–0.5 s;
+  - there are no clicks.
+  - H1 starts with a short breath (−35 dB), as 23 of the narration's own pauses do.
+- [ ] Still worth one listen by ear at those four times.
 - [ ] Watch the whole film once at full screen, with captions on.
 - [ ] Upload `last-sounding-v02.srt` as English captions.
 - [ ] In YouTube Studio, set the end-screen elements over the two outlined boxes (from 21:40): video 01 on the left, subscribe on the right.
