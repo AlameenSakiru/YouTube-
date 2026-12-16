@@ -1134,6 +1134,41 @@ def card_text(cr, kv, t, top=None):
         cr.set_source_rgba(*RED, c); cr.rectangle(W / 2 - 32, H - 150, 64, 3); cr.fill()
 
 
+_LUM = {}
+
+
+def bg_layer(cr, t, d, spec_, dim=0.64):
+    """A darkened picture behind a card or quote. Returns its label (kind, line) for the small top-right tag."""
+    kind, _, name = spec_.partition(':')
+    if kind == 'flow':
+        path_ = os.path.join(V13, 'images', '%03d.jpg' % int(name)); lab = ('ILLUSTRATION', 'BACKGROUND: MADE WITH AI')
+    elif kind == 'doc':
+        path_ = DOCS[name]; lab = ('DOCUMENT', 'BACKGROUND: THE 1958 WEATHER MAP')
+    else:
+        path_ = os.path.join(V13, 'footage', 'photos', name + '.jpg'); lab = ('ARCHIVE', 'BACKGROUND: REAL PHOTO')
+    if not os.path.exists(path_):
+        ground(cr); return None
+    im = pil(path_)
+    lum = _LUM.setdefault(path_, float(np.asarray(im.convert('L').resize((64, 36))).mean()))
+    if lum > 95: dim = min(0.86, dim + 0.10)
+    kenburns(cr, im, t, d, 1.02, 1.08, 0.5, 0.5)
+    cr.set_source_rgba(*BG, dim); cr.paint()
+    vignette(cr, 0.6)
+    return lab
+
+
+def bg_tag(cr, lab, t):
+    if not lab: return
+    a = ease(seg(t, 0.3, 0.9)) * 0.9
+    font(cr, SANS, 13, True); kw = tw(cr, lab[0], 2.0)
+    font(cr, SANS, 13); lw = tw(cr, lab[1], 1.4)
+    x = W - 56 - (kw + lw + 44); y = 52
+    cr.set_source_rgba(*BG, 0.7 * a); rrect(cr, x - 8, y - 6, kw + lw + 56, 38, 7); cr.fill()
+    cr.set_source_rgba(*INK2, a); rrect(cr, x, y, kw + 20, 26, 5); cr.fill()
+    font(cr, SANS, 13, True); cr.set_source_rgba(*BG, a); text(cr, lab[0], x + 10, y + 18, 2.0)
+    font(cr, SANS, 13); cr.set_source_rgba(*INK2, a); text(cr, lab[1], x + kw + 32, y + 18, 1.4)
+
+
 ROWS_REAL = [('ARCHIVE', 'Real photographs, with the source on screen.'),
              ('DOCUMENT', 'Real papers and maps: the Weather Bureau, newspapers, the Coast Guard record.'),
              ('DATA', 'Real weather and lake records, redrawn by us. Nothing in them is invented.'),
@@ -1141,7 +1176,16 @@ ROWS_REAL = [('ARCHIVE', 'Real photographs, with the source on screen.'),
 
 
 def card_shot(cr, t, d, kv):
-    ground(cr); gridlines(cr, 0.035)
+    lab = None
+    if kv.get('bg'):
+        table = any(kv.get(k) for k in ('verdict', 'conflicts', 'rows', 'compare', 'bell'))
+        lab = bg_layer(cr, t, d, kv['bg'], dim=0.78 if table else 0.64)
+    else: ground(cr); gridlines(cr, 0.035)
+    _card(cr, t, d, kv)
+    bg_tag(cr, lab, t)
+
+
+def _card(cr, t, d, kv):
     kind_tag = ('DOCUMENT' if 'COAST GUARD' in (kv.get('src') or '') else 'RECORD') if kv.get('src') else ''
     if kv.get('tags'):
         a = ease(seg(t, 0.2, 0.9))
@@ -1285,7 +1329,14 @@ def card_shot(cr, t, d, kv):
 
 
 def quote_shot(cr, t, d, kv):
-    ground(cr)
+    lab = None
+    if kv.get('bg'): lab = bg_layer(cr, t, d, kv['bg'])
+    else: ground(cr)
+    _quote(cr, t, d, kv)
+    bg_tag(cr, lab, t)
+
+
+def _quote(cr, t, d, kv):
     a = ease(seg(t, 0.2, 1.0)) * (0.6 if kv.get('dim') else 1.0)
     if kv.get('beside'):
         items = [(kv['text'], kv.get('who', '')), ('...an undetected structural weakness or defect.', 'VICE ADMIRAL A. C. RICHMOND, 7 JULY 1959')]

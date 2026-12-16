@@ -74,7 +74,7 @@
   "kind": "G",
   "style": "-",
   "cue": "and nine days before she sailed",
-  "desc": "card; big=8 NOVEMBER 1958; sub=THE CAPTAIN WRITES A LETTER; src=WE'LL COME TO WHAT HE WROTE",
+  "desc": "card; big=8 NOVEMBER 1958; sub=THE CAPTAIN WRITES A LETTER; src=WE'LL COME TO WHAT HE WROTE; bg=flow:8",
   "optional": false,
   "gid": "G08",
   "word": 122
@@ -164,7 +164,7 @@
   "kind": "G",
   "style": "-",
   "cue": "it was called the largest in",
-  "desc": "card; big=THE LARGEST LIMESTONE QUARRY IN THE WORLD; src=AS THE ASSOCIATED PRESS PUT IT, 1928",
+  "desc": "card; big=THE LARGEST LIMESTONE QUARRY IN THE WORLD; src=AS THE ASSOCIATED PRESS PUT IT, 1928; bg=photo:calcite-quarry-rogers-city-from-iss-2006-ccby-rawpixel",
   "optional": false,
   "gid": "G17",
   "word": 84
@@ -204,7 +204,7 @@
   "kind": "G",
   "style": "-",
   "cue": "by the nineteen fifties the fleet",
-  "desc": "card; big=U.S. STEEL; sub=BRADLEY TRANSPORTATION CO.  \u00b7  MICHIGAN LIMESTONE DIVISION; src=COAST GUARD RECORD; ASSOCIATED PRESS, 1958",
+  "desc": "card; big=U.S. STEEL; sub=BRADLEY TRANSPORTATION CO.  \u00b7  MICHIGAN LIMESTONE DIVISION; src=COAST GUARD RECORD; ASSOCIATED PRESS, 1958; bg=photo:rogers-city-steamer-fraser-shipyard-1978-cc0",
   "optional": false,
   "gid": "G21",
   "word": 140
@@ -254,7 +254,7 @@
   "kind": "G",
   "style": "-",
   "cue": "her master was captain roland bryan",
-  "desc": "card; big=CAPT. ROLAND BRYAN, 52; sub=MASTER  \u00b7  LOUDONVILLE, NEW YORK",
+  "desc": "card; big=CAPT. ROLAND BRYAN, 52; sub=MASTER  \u00b7  LOUDONVILLE, NEW YORK; bg=flow:16",
   "optional": false,
   "gid": "G26",
   "word": 272
@@ -264,7 +264,7 @@
   "kind": "G",
   "style": "-",
   "cue": "her first mate was elmer fleming",
-  "desc": "card; big=ELMER FLEMING, 43; sub=FIRST MATE  \u00b7  ROGERS CITY",
+  "desc": "card; big=ELMER FLEMING, 43; sub=FIRST MATE  \u00b7  ROGERS CITY; bg=flow:17",
   "optional": false,
   "gid": "G27",
   "word": 286
@@ -274,7 +274,7 @@
   "kind": "G",
   "style": "-",
   "cue": "and among her deck crew was",
-  "desc": "card; big=FRANK MAYS, 26; sub=DECK WATCHMAN  \u00b7  ROGERS CITY",
+  "desc": "card; big=FRANK MAYS, 26; sub=DECK WATCHMAN  \u00b7  ROGERS CITY; bg=flow:3",
   "optional": false,
   "gid": "G28",
   "word": 297
@@ -334,7 +334,7 @@
   "kind": "G",
   "style": "-",
   "cue": "she was named for carl d",
-  "desc": "card; big=CARL D. BRADLEY; sub=PRESIDENT OF THE QUARRY COMPANY AND OF THE FLEET  \u00b7  1860-1928; src=MARINE REVIEW, MAY 1927 AND APRIL 1928",
+  "desc": "card; big=CARL D. BRADLEY; sub=PRESIDENT OF THE QUARRY COMPANY AND OF THE FLEET  \u00b7  1860-1928; src=MARINE REVIEW, MAY 1927 AND APRIL 1928; bg=photo:bradley-1927-marine-review-cover",
   "optional": false,
   "gid": "G34",
   "word": 47
@@ -374,7 +374,7 @@
   "kind": "G",
   "style": "-",
   "cue": "by the autumn of nineteen fifty",
-  "desc": "card; big=31 YEARS OLD; sub=1927 - 1958",
+  "desc": "card; big=31 YEARS OLD; sub=1927 - 1958; bg=flow:5",
   "optional": false,
   "gid": "G38",
   "word": 130
@@ -414,7 +414,7 @@
   "kind": "G",
   "style": "-",
   "cue": "her owners had planned a major",
-  "desc": "card; big=WINTER 1958-59; sub=A MAJOR REBUILD WAS PLANNED, INCLUDING A NEW CARGO HOLD; src=NOAA MARINERS WEATHER LOG, 2004; ALPENA NEWS, 2023",
+  "desc": "card; big=WINTER 1958-59; sub=A MAJOR REBUILD WAS PLANNED, INCLUDING A NEW CARGO HOLD; src=NOAA MARINERS WEATHER LOG, 2004; ALPENA NEWS, 2023; bg=flow:7",
   "optional": false,
   "gid": "G42",
   "word": 201
@@ -434,7 +434,7 @@
   "kind": "G",
   "style": "-",
   "cue": "this boat is getting pretty ripe",
-  "desc": "quote; text=This boat is getting pretty ripe for too much weather. I'll be glad when they get her fixed up.; who=CAPT. ROLAND BRYAN, LETTER OF 8 NOVEMBER 1958 (AS QUOTED IN THE DETROIT FREE PRESS, 1959)",
+  "desc": "quote; text=This boat is getting pretty ripe for too much weather. I'll be glad when they get her fixed up.; who=CAPT. ROLAND BRYAN, LETTER OF 8 NOVEMBER 1958 (AS QUOTED IN THE DETROIT FREE PRESS, 1959); bg=flow:8",
   "optional": false,
   "gid": "G44",
   "word": 230
@@ -444,7 +444,7 @@
   "kind": "G",
   "style": "-",
   "cue": "those are his words about his",
-  "desc": "quote; text=This boat is getting pretty ripe for too much weather.; who=CAPT. ROLAND BRYAN, 8 NOVEMBER 1958; dim=1",
+  "desc": "quote; text=This boat is getting pretty ripe for too much weather.; who=CAPT. ROLAND BRYAN, 8 NOVEMBER 1958; dim=1; bg=flow:8",
   "optional": false,
   "gid": "G45",
   "word": 249
@@ -514,7 +514,7 @@
   "kind": "G",
   "style": "-",
   "cue": "according to the coast guard's report",
-  "desc": "card; big=25-35 MPH FROM THE SOUTH; sub=THE WIND WHEN SHE SAILED, ABOUT 10 P.M., 17 NOVEMBER; src=COAST GUARD MARINE BOARD REPORT, 1959",
+  "desc": "card; big=25-35 MPH FROM THE SOUTH; sub=THE WIND WHEN SHE SAILED, ABOUT 10 P.M., 17 NOVEMBER; src=COAST GUARD MARINE BOARD REPORT, 1959; bg=flow:10",
   "optional": false,
   "gid": "G52",
   "word": 82
@@ -524,7 +524,7 @@
   "kind": "G",
   "style": "-",
   "cue": "and the forecast called for a",
-  "desc": "card; big=WHOLE GALE  \u00b7  50-65 MPH; sub=THE FORECAST: FROM THE SOUTH, SHIFTING TO THE SOUTHWEST; src=COAST GUARD MARINE BOARD REPORT, 1959",
+  "desc": "card; big=WHOLE GALE  \u00b7  50-65 MPH; sub=THE FORECAST: FROM THE SOUTH, SHIFTING TO THE SOUTHWEST; src=COAST GUARD MARINE BOARD REPORT, 1959; bg=flow:11",
   "optional": false,
   "gid": "G53",
   "word": 106
@@ -554,7 +554,7 @@
   "kind": "G",
   "style": "-",
   "cue": "it's called a reanalysis",
-  "desc": "card; big=REANALYSIS; sub=NOT A RECORDING OF THAT DAY, BUT THE CLOSEST REBUILD OF IT THAT THE RECORDS ALLOW; src=ERA5, COPERNICUS CLIMATE CHANGE SERVICE / ECMWF",
+  "desc": "card; big=REANALYSIS; sub=NOT A RECORDING OF THAT DAY, BUT THE CLOSEST REBUILD OF IT THAT THE RECORDS ALLOW; src=ERA5, COPERNICUS CLIMATE CHANGE SERVICE / ECMWF; bg=doc:dwm",
   "optional": false,
   "gid": "G56",
   "word": 174
@@ -674,7 +674,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the men who were out there",
-  "desc": "card; compare=1",
+  "desc": "card; compare=1; bg=flow:12",
   "optional": false,
   "gid": "G68",
   "word": 456
@@ -814,7 +814,7 @@
   "kind": "G",
   "style": "-",
   "cue": "we heard a thud fleming told",
-  "desc": "quote; text=We heard a thud.; who=ELMER FLEMING, FIRST MATE (ASSOCIATED PRESS, 20 NOVEMBER 1958)",
+  "desc": "quote; text=We heard a thud.; who=ELMER FLEMING, FIRST MATE (ASSOCIATED PRESS, 20 NOVEMBER 1958); bg=flow:16",
   "optional": false,
   "gid": "G82",
   "word": 71
@@ -834,7 +834,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the stern was sagging",
-  "desc": "quote; text=The stern was sagging.; who=ELMER FLEMING (ASSOCIATED PRESS, 20 NOVEMBER 1958)",
+  "desc": "quote; text=The stern was sagging.; who=ELMER FLEMING (ASSOCIATED PRESS, 20 NOVEMBER 1958); bg=flow:17",
   "optional": false,
   "gid": "G84",
   "word": 98
@@ -844,7 +844,7 @@
   "kind": "G",
   "style": "-",
   "cue": "from the pilothouse a mayday went",
-  "desc": "card; mayday=1",
+  "desc": "card; mayday=1; bg=flow:23",
   "optional": false,
   "gid": "G85",
   "word": 102
@@ -894,7 +894,7 @@
   "kind": "G",
   "style": "-",
   "cue": "some of the first newspaper reports",
-  "desc": "quote; text=...she apparently exploded...; who=THE FIRST WIRE REPORT, 19 NOVEMBER 1958 (ASSOCIATED PRESS)",
+  "desc": "quote; text=...she apparently exploded...; who=THE FIRST WIRE REPORT, 19 NOVEMBER 1958 (ASSOCIATED PRESS); bg=flow:19",
   "optional": false,
   "gid": "G90",
   "word": 183
@@ -904,7 +904,7 @@
   "kind": "G",
   "style": "-",
   "cue": "she had not the inquiry found",
-  "desc": "card; big=NOT AN EXPLOSION; sub=THE FLASH CAME AFTER SHE HAD BROKEN, AS WATER RUSHED INTO HER BOILERS; src=COAST GUARD MARINE BOARD, CONCLUSION 7",
+  "desc": "card; big=NOT AN EXPLOSION; sub=THE FLASH CAME AFTER SHE HAD BROKEN, AS WATER RUSHED INTO HER BOILERS; src=COAST GUARD MARINE BOARD, CONCLUSION 7; bg=flow:19",
   "optional": false,
   "gid": "G91",
   "word": 194
@@ -934,7 +934,7 @@
   "kind": "G",
   "style": "-",
   "cue": "four of the bradley's men reached",
-  "desc": "card; big=FOUR MEN REACHED A LIFE RAFT; sub=ELMER FLEMING AND FRANK MAYS AMONG THEM",
+  "desc": "card; big=FOUR MEN REACHED A LIFE RAFT; sub=ELMER FLEMING AND FRANK MAYS AMONG THEM; bg=flow:23",
   "optional": false,
   "gid": "G94",
   "word": 238
@@ -944,7 +944,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the air was about forty degrees",
-  "desc": "card; rows=AIR  \u00b7  ABOUT 40\u00b0F|WATER  \u00b7  ABOUT 50\u00b0F; src=ASSOCIATED PRESS; NATIONAL WEATHER SERVICE",
+  "desc": "card; rows=AIR  \u00b7  ABOUT 40\u00b0F|WATER  \u00b7  ABOUT 50\u00b0F; src=ASSOCIATED PRESS; NATIONAL WEATHER SERVICE; bg=flow:23",
   "optional": false,
   "gid": "G95",
   "word": 259
@@ -994,7 +994,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the alarm reached her at about",
-  "desc": "card; rows=5:40 P.M.  \u00b7  ALERTED|6:20 P.M.  \u00b7  UNDERWAY|10:40 P.M.  \u00b7  IN THE SEARCH AREA; src=COAST GUARD MARINE BOARD REPORT, 1959",
+  "desc": "card; rows=5:40 P.M.  \u00b7  ALERTED|6:20 P.M.  \u00b7  UNDERWAY|10:40 P.M.  \u00b7  IN THE SEARCH AREA; src=COAST GUARD MARINE BOARD REPORT, 1959; bg=flow:20",
   "optional": false,
   "gid": "G100",
   "word": 30
@@ -1084,7 +1084,7 @@
   "kind": "G",
   "style": "-",
   "cue": "at eight twenty five on the",
-  "desc": "card; rows=8:25 A.M.  \u00b7  THE RAFT IS LOCATED|8:37 A.M.  \u00b7  FLEMING AND MAYS TAKEN ABOARD THE SUNDEW; src=COAST GUARD MARINE BOARD REPORT, 1959",
+  "desc": "card; rows=8:25 A.M.  \u00b7  THE RAFT IS LOCATED|8:37 A.M.  \u00b7  FLEMING AND MAYS TAKEN ABOARD THE SUNDEW; src=COAST GUARD MARINE BOARD REPORT, 1959; bg=flow:24",
   "optional": false,
   "gid": "G109",
   "word": 164
@@ -1114,7 +1114,7 @@
   "kind": "G",
   "style": "-",
   "cue": "they had been on the raft",
-  "desc": "card; big=ABOUT 15 HOURS; sub=ON THE RAFT, FROM DUSK TO 8:37 THE NEXT MORNING",
+  "desc": "card; big=ABOUT 15 HOURS; sub=ON THE RAFT, FROM DUSK TO 8:37 THE NEXT MORNING; bg=flow:24",
   "optional": false,
   "gid": "G112",
   "word": 206
@@ -1144,7 +1144,7 @@
   "kind": "G",
   "style": "-",
   "cue": "in the days that followed the",
-  "desc": "card; big=A SORROWING COMMUNITY OF 4,000; src=ASSOCIATED PRESS, 22 NOVEMBER 1958",
+  "desc": "card; big=A SORROWING COMMUNITY OF 4,000; src=ASSOCIATED PRESS, 22 NOVEMBER 1958; bg=flow:1",
   "optional": false,
   "gid": "G115",
   "word": 239
@@ -1154,7 +1154,7 @@
   "kind": "G",
   "style": "-",
   "cue": "it was the worst shipping disaster",
-  "desc": "card; big=THE WORST GREAT LAKES SHIPPING DISASTER IN 18 YEARS; src=ASSOCIATED PRESS, 20 NOVEMBER 1958",
+  "desc": "card; big=THE WORST GREAT LAKES SHIPPING DISASTER IN 18 YEARS; src=ASSOCIATED PRESS, 20 NOVEMBER 1958; bg=flow:4",
   "optional": false,
   "gid": "G116",
   "word": 256
@@ -1184,7 +1184,7 @@
   "kind": "G",
   "style": "-",
   "cue": "both men said the same thing",
-  "desc": "card; big=SHE BROKE IN TWO; src=THE SURVIVORS' TESTIMONY",
+  "desc": "card; big=SHE BROKE IN TWO; src=THE SURVIVORS' TESTIMONY; bg=flow:25",
   "optional": false,
   "gid": "G119",
   "word": 26
@@ -1194,7 +1194,7 @@
   "kind": "G",
   "style": "-",
   "cue": "to follow what the board concluded",
-  "desc": "card; big=HOGGING",
+  "desc": "card; big=HOGGING; bg=flow:15",
   "optional": false,
   "gid": "G120",
   "word": 38
@@ -1224,7 +1224,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the board found that the bradley",
-  "desc": "quote; text=...due to the excessive hogging stresses imposed upon the vessel by reason of her placement in a ballasted condition upon the waves encountered at the particular instant of breaking.; who=THE MARINE BOARD'S CONCLUSION (COAST GUARD RECORD, AS REPRINTED IN 1978); doc=1",
+  "desc": "quote; text=...due to the excessive hogging stresses imposed upon the vessel by reason of her placement in a ballasted condition upon the waves encountered at the particular instant of breaking.; who=THE MARINE BOARD'S CONCLUSION (COAST GUARD RECORD, AS REPRINTED IN 1978); doc=1; bg=flow:25",
   "optional": false,
   "gid": "G123",
   "word": 116
@@ -1234,7 +1234,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the board went further it gave",
-  "desc": "card; big=AN OPINION: \"POOR JUDGMENT\"; sub=THE BOARD'S VIEW OF THE CAPTAIN'S DECISION TO CROSS THE LAKE; src=DISAPPROVED BY THE COMMANDANT OF THE COAST GUARD, 7 JULY 1959",
+  "desc": "card; big=AN OPINION: \"POOR JUDGMENT\"; sub=THE BOARD'S VIEW OF THE CAPTAIN'S DECISION TO CROSS THE LAKE; src=DISAPPROVED BY THE COMMANDANT OF THE COAST GUARD, 7 JULY 1959; bg=flow:25",
   "optional": false,
   "gid": "G124",
   "word": 141
@@ -1244,7 +1244,7 @@
   "kind": "G",
   "style": "-",
   "cue": "but the board did not have",
-  "desc": "card; big=7 JULY 1959; sub=THE COMMANDANT'S ACTION",
+  "desc": "card; big=7 JULY 1959; sub=THE COMMANDANT'S ACTION; bg=flow:26",
   "optional": false,
   "gid": "G125",
   "word": 162
@@ -1264,7 +1264,7 @@
   "kind": "G",
   "style": "-",
   "cue": "he approved it but not all",
-  "desc": "card; big=APPROVED, SUBJECT TO HIS REMARKS; sub=VICE ADMIRAL A. C. RICHMOND, COMMANDANT OF THE COAST GUARD",
+  "desc": "card; big=APPROVED, SUBJECT TO HIS REMARKS; sub=VICE ADMIRAL A. C. RICHMOND, COMMANDANT OF THE COAST GUARD; bg=flow:26",
   "optional": false,
   "gid": "G127",
   "word": 195
@@ -1274,7 +1274,7 @@
   "kind": "G",
   "style": "-",
   "cue": "he agreed that she had probably",
-  "desc": "card; verdict=1",
+  "desc": "card; verdict=1; bg=flow:26",
   "optional": false,
   "gid": "G128",
   "word": 203
@@ -1284,7 +1284,7 @@
   "kind": "G",
   "style": "-",
   "cue": "his own conclusion was that she",
-  "desc": "quote; text=...leads inevitably to the conclusion that the vessel had developed an undetected structural weakness or defect.; who=VICE ADMIRAL A. C. RICHMOND, 7 JULY 1959 (COAST GUARD RECORD, AS REPRINTED IN 1978); doc=1",
+  "desc": "quote; text=...leads inevitably to the conclusion that the vessel had developed an undetected structural weakness or defect.; who=VICE ADMIRAL A. C. RICHMOND, 7 JULY 1959 (COAST GUARD RECORD, AS REPRINTED IN 1978); doc=1; bg=flow:26",
   "optional": false,
   "gid": "G129",
   "word": 249
@@ -1304,7 +1304,7 @@
   "kind": "G",
   "style": "-",
   "cue": "and he said a program had",
-  "desc": "card; big=OTHER SHIPS CHECKED; sub=A PROGRAM TO LOOK FOR STRUCTURAL DEFECTS IN THE GREAT LAKES FLEET HAD BEGUN; src=COMMANDANT'S ACTION, 7 JULY 1959",
+  "desc": "card; big=OTHER SHIPS CHECKED; sub=A PROGRAM TO LOOK FOR STRUCTURAL DEFECTS IN THE GREAT LAKES FLEET HAD BEGUN; src=COMMANDANT'S ACTION, 7 JULY 1959; bg=flow:13",
   "optional": false,
   "gid": "G131",
   "word": 317
@@ -1314,7 +1314,7 @@
   "kind": "G",
   "style": "-",
   "cue": "set that beside captain bryan's letter",
-  "desc": "quote; text=This boat is getting pretty ripe for too much weather.; who=CAPT. ROLAND BRYAN, 8 NOVEMBER 1958; beside=1",
+  "desc": "quote; text=This boat is getting pretty ripe for too much weather.; who=CAPT. ROLAND BRYAN, 8 NOVEMBER 1958; beside=1; bg=flow:8",
   "optional": false,
   "gid": "G132",
   "word": 337
@@ -1324,7 +1324,7 @@
   "kind": "G",
   "style": "-",
   "cue": "in nineteen sixty",
-  "desc": "card; big=$1,250,000; sub=THE FAMILIES' SETTLEMENT, 1960; src=ASSOCIATED PRESS, 1960; ALPENA NEWS, 2023",
+  "desc": "card; big=$1,250,000; sub=THE FAMILIES' SETTLEMENT, 1960; src=ASSOCIATED PRESS, 1960; ALPENA NEWS, 2023; bg=flow:1",
   "optional": false,
   "gid": "G133",
   "word": 349
@@ -1354,7 +1354,7 @@
   "kind": "G",
   "style": "-",
   "cue": "and the company announced that she",
-  "desc": "card; big=ONE PIECE; sub=THE OWNERS' ANNOUNCEMENT, 1959; src=AS REPORTED BY FRANK MAYS (2003) AND MICHAEL SCHUMACHER (2008)",
+  "desc": "card; big=ONE PIECE; sub=THE OWNERS' ANNOUNCEMENT, 1959; src=AS REPORTED BY FRANK MAYS (2003) AND MICHAEL SCHUMACHER (2008); bg=flow:27",
   "optional": false,
   "gid": "G136",
   "word": 400
@@ -1364,7 +1364,7 @@
   "kind": "G",
   "style": "-",
   "cue": "according to frank mays those pictures",
-  "desc": "card; big=NEVER MADE PUBLIC; src=FRANK MAYS, IF WE MAKE IT 'TIL DAYLIGHT (2003)",
+  "desc": "card; big=NEVER MADE PUBLIC; src=FRANK MAYS, IF WE MAKE IT 'TIL DAYLIGHT (2003); bg=flow:27",
   "optional": false,
   "gid": "G137",
   "word": 413
@@ -1374,7 +1374,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the two survivors never changed their",
-  "desc": "card; big=TWO PIECES; sub=THE SURVIVORS' ACCOUNT, 1958 TO THE END",
+  "desc": "card; big=TWO PIECES; sub=THE SURVIVORS' ACCOUNT, 1958 TO THE END; bg=flow:30",
   "optional": false,
   "gid": "G138",
   "word": 423
@@ -1444,7 +1444,7 @@
   "kind": "G",
   "style": "-",
   "cue": "that is the thing about this",
-  "desc": "card; conflicts=1",
+  "desc": "card; conflicts=1; bg=flow:30",
   "optional": false,
   "gid": "G145",
   "word": 571
@@ -1484,7 +1484,7 @@
   "kind": "G",
   "style": "-",
   "cue": "in its place on the ship",
-  "desc": "card; big=A NEW BELL; sub=ENGRAVED WITH THE NAMES OF THE 33 MEN, LEFT ON THE WRECK IN 2007; src=MPR NEWS, 2007; SCHUMACHER, 2008",
+  "desc": "card; big=A NEW BELL; sub=ENGRAVED WITH THE NAMES OF THE 33 MEN, LEFT ON THE WRECK IN 2007; src=MPR NEWS, 2007; SCHUMACHER, 2008; bg=flow:32",
   "optional": false,
   "gid": "G149",
   "word": 14
@@ -1504,7 +1504,7 @@
   "kind": "G",
   "style": "-",
   "cue": "every november at the town's memorial",
-  "desc": "card; bell=1",
+  "desc": "card; bell=1; bg=flow:33",
   "optional": false,
   "gid": "G151",
   "word": 49
@@ -1524,7 +1524,7 @@
   "kind": "G",
   "style": "-",
   "cue": "frank mays later told the story",
-  "desc": "card; big=IF WE MAKE IT 'TIL DAYLIGHT; sub=FRANK MAYS'S OWN ACCOUNT, 2003",
+  "desc": "card; big=IF WE MAKE IT 'TIL DAYLIGHT; sub=FRANK MAYS'S OWN ACCOUNT, 2003; bg=flow:24",
   "optional": false,
   "gid": "G153",
   "word": 102
@@ -1544,7 +1544,7 @@
   "kind": "G",
   "style": "-",
   "cue": "this past august for the first",
-  "desc": "card; big=5 AUGUST 2026; sub=THE SUNDEW TIES UP AT ROGERS CITY, FOR THE FIRST TIME SINCE 1958; src=WCMU, 10 AUGUST 2026; BOATNERD, 4 AUGUST 2026",
+  "desc": "card; big=5 AUGUST 2026; sub=THE SUNDEW TIES UP AT ROGERS CITY, FOR THE FIRST TIME SINCE 1958; src=WCMU, 10 AUGUST 2026; BOATNERD, 4 AUGUST 2026; bg=photo:sundew-flickr-cc0-pier-b-duluth",
   "optional": false,
   "gid": "G155",
   "word": 140
@@ -1554,7 +1554,7 @@
   "kind": "G",
   "style": "-",
   "cue": "two sisters of men lost on",
-  "desc": "card; bell=33",
+  "desc": "card; bell=33; bg=flow:34",
   "optional": false,
   "gid": "G156",
   "word": 156
@@ -1594,7 +1594,7 @@
   "kind": "G",
   "style": "-",
   "cue": "at this november's memorial the mayor",
-  "desc": "quote; text=There were over 50 children who lost their fathers that particular day.; who=SCOTT McLENNAN, MAYOR OF ROGERS CITY (WCMU, 18 NOVEMBER 2026)",
+  "desc": "quote; text=There were over 50 children who lost their fathers that particular day.; who=SCOTT McLENNAN, MAYOR OF ROGERS CITY (WCMU, 18 NOVEMBER 2026); bg=flow:31",
   "optional": false,
   "gid": "G160",
   "word": 274
