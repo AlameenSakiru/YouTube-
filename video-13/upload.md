@@ -35,6 +35,7 @@ Photographs of the Carl D. Bradley, 1927: Marine Review, May and September 1927 
 The cutter Sundew, 2000: Historic American Engineering Record, HAER MN-98, Library of Congress (public domain)
 The Calcite quarry from the International Space Station: NASA, enhanced by rawpixel, CC BY 2.0: https://www.flickr.com/photos/vintage_illustration/46363639701/
 The self-unloader Rogers City, 1978: Gary Lee Todd, CC0: https://www.flickr.com/photos/101561334@N08/15832622873/
+The Sundew at Duluth: Gary Lee Todd, CC0: https://www.flickr.com/photos/101561334@N08/35339725933/
 (CC BY 2.0: https://creativecommons.org/licenses/by/2.0/ ; CC BY 4.0: https://creativecommons.org/licenses/by/4.0/)
 Coastlines: GSHHS. Illustrations and four short clips: made with Google Flow, labelled ILLUSTRATION.
 
