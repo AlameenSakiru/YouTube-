@@ -348,3 +348,34 @@ None of these could be checked against an audio source in this session. "Local" 
 - **Single-source: 15** (3, 19, 24, 27, 32, 38, 40, 52, 66, 71, 73, 80, 87, 89, 90).
 - **Unverified (search summary only): 1** (88, the 18 Nov 2026 commemoration).
 - **Unresolved conflicts as the whole row: 3** (7 length, 9 tonnage, 43 Mayday words and speaker). Section 4 lists all 13 conflicts, including those inside confirmed rows.
+
+---
+
+## 9. Update, 16 December 2026 (after the network change)
+
+Opened directly:
+- **WCMU, 10 Aug 2026,** "Nearly 68 years after saving two Rogers City shipmates, the Sundew cutter returns": https://www.wcmu.org/local-regional-news/2026-08-10/nearly-68-years-after-saving-two-rogers-city-shipmates-the-sundew-cutter-returns [O]
+  - The Sundew "arrived in Roger's City, Wednesday" (5 Aug 2026).
+  - "This is the first time since the sinking of the Bradley, that the Sundew has ported in Rogers City."
+  - "Two sisters of men who passed on the Bradley rang a bell 33 times, once for each of the men who lost his life."
+  - The Sundew is privately owned (Jeff Foster) and based in Duluth.
+  - The yearly ceremony is on 18 November.
+- **WCMU, 18 Nov 2026,** "'They were a part of us': Rogers City commemorates the S.S. Carl D. Bradley": https://www.wcmu.org/local-regional-news/2026-11-18/they-were-a-part-of-us-rogers-city-commemorates-the-s-s-carl-d-bradley [O]
+  - People gathered at the Great Lakes Lore Maritime Museum.
+  - The director "read out the names of the crew who died on the ship. As each name was called, residents rang a bell recovered from the wreck."
+  - "Twenty-three members of the crew who perished were from Rogers City."
+  - Mayor Scott McLennan: "There were over 50 children who lost their fathers that particular day." He gave the town's population as "about 4,500".
+  - The same story says the survivors waited "over 16 hours"; the Coast Guard times give about 15 hours, and the NWS says "nearly 15 hours".
+
+Status changes:
+- **#83 (the bell at the museum, rung at memorials):** now **Confirmed** (WCMU Nov 2026 + BN-26 + Schumacher).
+- **#86 (the Sundew privately owned, based in Duluth):** now **Confirmed** (WCMU Aug 2026 + Boatnerd).
+- **#87 (the Sundew at Rogers City on 5 Aug 2026):** now **Confirmed** (WCMU 10 Aug 2026 + BN-26). "First time since the sinking" rests on WCMU.
+- **#88 (the 18 Nov 2026 commemoration):** now **Confirmed** by an opened source (WCMU 18 Nov 2026), and WCMU Aug 2026 calls it a yearly tradition.
+- **#60 (23 from Rogers City):** a third source (WCMU).
+- **New, single:** the mayor's "over 50 children". It is used in the script only as his attributed words.
+- **Still single:** the 5:20 p.m. radio message "arriving 2 a.m." (AP only). It is left out of the script.
+
+Photos: five public-domain 1927 photos of the Bradley were downloaded from the Internet Archive (*Marine Review* May and Sept 1927; *Pit and Quarry* 17 Aug 1927). See credits.json.
+
+Atlas: GL25 length corrected to 638 ft, and the guide text no longer cites Wikipedia (product/atlas/wrecks.csv, guide.json). The published Atlas PDF still says 639 ft until it is rebuilt and re-uploaded.
