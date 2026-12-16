@@ -844,7 +844,7 @@
   "kind": "G",
   "style": "-",
   "cue": "crossing the lake the coast guard's",
-  "desc": "flow; clip=1",
+  "desc": "flow; clip=1; still=15",
   "optional": false,
   "gid": "G85",
   "word": 0
@@ -964,7 +964,7 @@
   "kind": "G",
   "style": "-",
   "cue": "there was a flash of flame",
-  "desc": "flow; clip=2",
+  "desc": "flow; clip=2; still=19",
   "optional": false,
   "gid": "G97",
   "word": 175
@@ -1114,7 +1114,7 @@
   "kind": "G",
   "style": "-",
   "cue": "overhead a coast guard plane from",
-  "desc": "flow; n=22; z=1.0>1.08",
+  "desc": "flow; n=22; z=1.6>1.66; fx=0.30; fy=0.35",
   "optional": false,
   "gid": "G112",
   "word": 86
@@ -1124,7 +1124,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the sundew's commander captain harold muth",
-  "desc": "flow; clip=3",
+  "desc": "flow; clip=3; still=20",
   "optional": false,
   "gid": "G113",
   "word": 103
@@ -1684,7 +1684,7 @@
   "kind": "G",
   "style": "-",
   "cue": "that is what the bradley's bell",
-  "desc": "flow; clip=4",
+  "desc": "flow; clip=4; still=31",
   "optional": false,
   "gid": "G169",
   "word": 294

@@ -110,7 +110,7 @@ G|-|coming from behind her|flow; n=14; z=1.0>1.08
 G|-|rebuilding a day like this from|card; subscribe=1
 
 == 5
-G|-|crossing the lake the coast guard's|flow; clip=1
+G|-|crossing the lake the coast guard's|flow; clip=1; still=15
 G|-|with fifty to seventy five feet|card; waves=1
 G|-|and yet the survivors said the|flow; n=15; z=1.0>1.08
 G|-|in the pilothouse first mate elmer|flow; n=16; z=1.0>1.06
@@ -122,7 +122,7 @@ G|-|from the pilothouse a mayday went|card; mayday=1
 G|-|about twelve miles southwest of gull|map; view=gull; ring=1
 G|-|within two or three minutes the|hull; mode=break
 G|-|the bow section rolled over and|hull; mode=sink
-G|-|there was a flash of flame|flow; clip=2
+G|-|there was a flash of flame|flow; clip=2; still=19
 G|-|some of the first newspaper reports|doc; file=star1958; view=explode
 G|-|she had not the inquiry found|card; big=NOT AN EXPLOSION; sub=THE FLASH CAME AFTER SHE HAD BROKEN, AS WATER RUSHED INTO HER BOILERS; src=COAST GUARD MARINE BOARD, CONCLUSION 7
 G|-|a few miles away the crew|flow; n=18; z=1.0>1.08
@@ -139,8 +139,8 @@ G|-|the alarm reached her at about|card; rows=5:40 P.M.  ·  ALERTED|6:20 P.M.  
 G|-|by twenty past six she was|flow; n=20; z=1.0>1.08
 G|-|a smaller coast guard boat tried|flow; n=21; z=1.0>1.06
 G|-|it took the sundew about four|search; stage=1
-G|-|overhead a coast guard plane from|flow; n=22; z=1.0>1.08
-G|-|the sundew's commander captain harold muth|flow; clip=3
+G|-|overhead a coast guard plane from|flow; n=22; z=1.6>1.66; fx=0.30; fy=0.35
+G|-|the sundew's commander captain harold muth|flow; clip=3; still=20
 G|-|with the german freighter christian sartori|search; stage=2
 G|-|out on the raft the waves|flow; n=23; z=1.0>1.05
 G|-|we won't go further into that|card; quiet=1
@@ -200,5 +200,5 @@ G|-|the carl d bradley is number|qr
 G|-|at the start of this film|doc; file=dwm; view=low; split=1
 G|-|what neither of them can show|map; view=rogers; marks=ROGERS CITY; glow=1
 G|-|at this november's memorial the mayor|quote; text=There were over 50 children who lost their fathers that particular day.; who=SCOTT McLENNAN, MAYOR OF ROGERS CITY (WCMU, 18 NOVEMBER 2026)
-G|-|that is what the bradley's bell|flow; clip=4
+G|-|that is what the bradley's bell|flow; clip=4; still=31
 G|-|six and a half years later|end

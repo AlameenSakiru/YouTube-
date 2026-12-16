@@ -238,7 +238,12 @@ def pending(cr, label):
 def flow_shot(cr, t, d, kv):
     if kv.get('clip'):
         n = int(kv['clip']); fr = clip_frames(n)
-        if fr is None:
+        if fr is None and kv.get('still') and os.path.exists(os.path.join(V13, 'images', '%03d.jpg' % int(kv['still']))):
+            im = pil(os.path.join(V13, 'images', '%03d.jpg' % int(kv['still'])))
+            kenburns(cr, im, t, d, 1.0, 1.10, 0.5, 0.5)
+            cr.set_source_rgba(*hexc('#14202b'), 0.16); cr.set_operator(cairo.OPERATOR_SOFT_LIGHT); cr.paint(); cr.set_operator(cairo.OPERATOR_OVER)
+            vignette(cr, 0.5)
+        elif fr is None:
             pending(cr, 'FLOW CLIP %d  ·  PENDING' % n)
         else:
             k = min(len(fr) - 1, int((t / max(d, 0.01)) * (len(fr) - 1)))
