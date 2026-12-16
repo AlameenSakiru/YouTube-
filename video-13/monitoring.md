@@ -19,3 +19,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | When (UTC) | Age | Views | Notes |
 |---|---|---|---|
 | 16 Dec 21:00 | 0 | 0 | Scheduled to go public |
+| 16 Dec 21:48 | 48 min | 9 (Studio), 1 (public counter) | Studio: "Ranking by views 8 of 10"; click rate and view duration not shown yet. Slower first hour than videos 8, 10, 11 (16 to 54 at 30 to 60 min); video 12 also started slowly (59 at 1 h, 533 at 7 h) and is now at 4,647. No changes: let Test & Compare run. Suggested a Community post and a card on videos 4 and 12 |
