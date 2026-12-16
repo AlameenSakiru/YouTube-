@@ -84,6 +84,7 @@
         "By that evening, it had reached a ship in the north of Lake Michigan. Her name was the Carl D. Bradley. Thirty-five men were aboard her. Two came home.",
         "Twenty-three of the men who were lost came from one small town in Michigan.",
         "And for almost forty years afterward, nobody could even settle how she lay on the bottom of the lake. Her owners announced that she was in one piece. The two survivors always said she broke in two.",
+        "And nine days before she sailed, her captain had put a worry about her into a letter. We'll come to what he wrote.",
         "This is the same morning, rebuilt from the weather records, hour by hour.",
         "In this film, we'll rebuild the Bradley's last day from the record itself: the weather of that day, the Coast Guard's own report, and what was finally found on the bottom. Every picture is labelled, so you will always know what is real.",
         "It starts in a town built on a quarry."
@@ -93,6 +94,7 @@
       "title": "One town",
       "dir": "Warm and unhurried, like a local history. Lighter here than the rest of the film. A small pause before \"Before we go on\" and read that paragraph plainly, as a note to the viewer.",
       "paras": [
+        "On the night of the seventeenth of November, nineteen fifty-eight, the Bradley sailed from the south end of Lake Michigan, heading home. Home was a town at the far end of the lake, and around the corner, on Lake Huron.",
         "Rogers City sits on the northeast shore of Michigan's Lower Peninsula, on Lake Huron. In nineteen fifty-eight, about four thousand people lived there.",
         "Just outside the town is the reason it exists: a limestone quarry so big that, in the nineteen twenties, it was called the largest in the world. Its harbor is called Calcite.",
         "Limestone is not a glamorous cargo. But steel mills need it to make steel, and cement plants need it to make cement. So from Calcite, the stone went out by ship: west through the Straits of Mackinaw, and south to the mills and plants around the lakes.",
@@ -125,7 +127,7 @@
       "title": "A storm crosses the continent",
       "dir": "This is the reconstruction: clear and measured, like walking someone through a chart. Numbers slowly. The subscribe ask at the end is plain and short, not salesy.",
       "paras": [
-        "On the evening of the seventeenth of November, the Bradley was at Gary, Indiana, at the south end of Lake Michigan. She had just delivered her stone to the steel mills at Buffington.",
+        "Back to that evening, the seventeenth of November. The Bradley was at Gary, Indiana, at the south end of Lake Michigan. She had just delivered her stone to the steel mills at Buffington.",
         "She was going home empty. An empty freighter rides high and light, so ships like her take on lake water as ballast to keep them steady. The Bradley was in ballast.",
         "At about ten that night, she sailed north, bound for Calcite.",
         "Gale warnings were up on Lake Michigan. According to the Coast Guard's report, when she sailed, the wind was already twenty-five to thirty-five miles an hour from the south, and the forecast called for a whole gale: fifty to sixty-five miles an hour, from the south, swinging to the southwest.",
@@ -198,6 +200,7 @@
         "In nineteen sixty, U.S. Steel settled the families' claims, for one and a quarter million dollars.",
         "And the wreck itself? In nineteen fifty-nine, the Bradley's owners sponsored a search with sonar, and then a survey with cameras. They found her in about three hundred and sixty feet of water. And the company announced that she lay on the bottom in one piece. According to Frank Mays, those pictures were never made public.",
         "The two survivors never changed their account.",
+        "Why did it matter so much? Because how she lay on the bottom was evidence. A ship that breaks clean in two, in seas she should have handled, points back at the ship herself.",
         "Nobody could check it for decades. Then, in nineteen ninety-five, an expedition led by Jim Clary and Fred Shannon took a small two-man submarine down to her. And in May nineteen ninety-seven, they went back with a remotely operated camera. Frank Mays went out with them.",
         "The pictures showed two sections, the bow and the stern, both upright, lined up almost perfectly, and roughly a hundred feet apart.",
         "Two pieces. Just as the survivors had said.",
@@ -223,5 +226,7 @@
       ]
     }
   ],
-  "edits": []
+  "edits": [
+    "16 Dec 2026, before recording: added an open loop in the cold open (the captain's letter), started section 2 on the night she sailed so the background runs against the clock, and said in section 7 why 'one piece or two' mattered."
+  ]
 }
