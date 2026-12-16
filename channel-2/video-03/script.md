@@ -108,13 +108,19 @@ She came to rest about a hundred and eighty feet down. And she landed upright, a
 
 > VISUAL: Text card: "SS UNITED STATES · 1952–2026". Then a real photo of her (DVIDS, Norfolk Naval Shipyard, 1952).
 
-Her name was the SS United States. [PAUSE] Seventy-four years earlier, she had crossed the Atlantic faster than any ocean liner before her. No liner carrying passengers has beaten that crossing since. ✓ [Wikipedia, "Blue Riband": "remains unbroken by any passenger liner"; PhillyVoice: "holds the record to this day"; NPR, March 2024]
+Her name was the SS United States.
+
+[PAUSE]
+
+Seventy-four years earlier, she had crossed the Atlantic faster than any ocean liner before her. No liner carrying passengers has beaten that crossing since. ✓ [Wikipedia, "Blue Riband": "remains unbroken by any passenger liner"; PhillyVoice: "holds the record to this day"; NPR, March 2024]
 
 Four American presidents sailed on her, before or after their time in office. ✓ [Statue of Liberty–Ellis Island Foundation; SS United States Conservancy, "Fast Facts"] She was built with the help of the U.S. government, so that in a war she could carry an army. ✓ [Stripes, Oct 2026, quoting a retired Navy officer; Marine Link]
 
 And then, for fifty-seven years, she went nowhere at all. ✓ [out of service from 1969: Wikipedia; Conservancy. Sunk 2026: above]
 
-So why would anyone sink her? [PAUSE]
+So why would anyone sink her?
+
+[PAUSE]
 
 This film answers three questions. What made this ship so special? How did the fastest liner ever built end up rusting at a pier for decades? And why, in the end, was she sent to the bottom on purpose?
 
@@ -194,7 +200,9 @@ But the Navy kept an eye on her. According to the Norfolk Naval Shipyard's own h
 
 The shipyard's photographs from that week show her out of the water, her huge hull resting on blocks. ✓ [DVIDS images 7524091–7524095: check each caption before using this line]
 
-[PAUSE] But all that came after the voyage that made her famous.
+[PAUSE]
+
+But all that came after the voyage that made her famous.
 
 ---
 
@@ -284,7 +292,11 @@ While she was there, the company announced that she would not sail again. ✓ [W
 
 In June 1970, she was moved across the river to a terminal in Norfolk, Virginia. ✓ [Wikipedia; WHYY/PlanPhilly PDF] For a few years, her company still paid to keep her. Then, in 1973, she passed to the U.S. government's Maritime Administration. ✓ [Wikipedia; MARAD heritage asset record]
 
-She was still, on paper, a reserve troopship. [PAUSE] But by 1978, the Navy had decided she no longer had any military value, and the government put her up for sale. ✓ [Wikipedia; WHYY/PlanPhilly PDF]
+She was still, on paper, a reserve troopship.
+
+[PAUSE]
+
+But by 1978, the Navy had decided she no longer had any military value, and the government put her up for sale. ✓ [Wikipedia; WHYY/PlanPhilly PDF]
 
 > VISUAL: Text card: "1978: the Navy says she has no further military value. The government sells her."
 
@@ -434,7 +446,11 @@ Because, after fifty-seven years, nobody found a way to save her that paid for i
 
 Not everything of hers went down. Her funnels, her mast and her propellers were kept back for the museum, so that people who will never dive can still stand next to a piece of her. ✓ [Cruise Industry News, Aug 2025; Yahoo/Delaware News Journal]
 
-Some people see a reef as a sad end for the fastest liner ever built. Others see it as the only end that kept her in one piece. [PAUSE] Both have a point.
+Some people see a reef as a sad end for the fastest liner ever built. Others see it as the only end that kept her in one piece.
+
+[PAUSE]
+
+Both have a point.
 
 > VISUAL: Final photo of her (DVIDS 1952). Slow fade.
 
@@ -444,7 +460,11 @@ Her last sounding came on the eleventh of November, 2026. One hundred and eighty
 
 She was built to cross the Atlantic faster than anyone. Now she lies still, off the coast of Florida, as fish and divers find their way into her empty rooms.
 
-Her record still stands. [PAUSE] So does she.
+Her record still stands.
+
+[PAUSE]
+
+So does she.
 
 > VISUAL: End screen from about 20 seconds before the end: "No. 03 · SS UNITED STATES"; boxes for No. 02 USS HOUSTON and No. 01 USCGC TAMPA.
 
