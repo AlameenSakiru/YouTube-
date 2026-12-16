@@ -1,5 +1,7 @@
 # Rules and targets
 
+> **Status, 16 December 2026: the channel is in the YouTube Partner Program.** Studio showed "Congrats, you're a YouTube Partner!" and offered Watch Page Ads ("You're likely to make money in the first 30 days"). Accepted well before the reported 1 February 2027 change to 8,000 watch hours. Next steps for the user: accept Watch Page Ads, set up AdSense for YouTube (tax info, personal info, bank details). Earnings start from then; past views are not paid. The rules that got the channel accepted (original scripts, our own graphics, AI labelled and disclosed) stay, because partner channels can be reviewed again.
+
 Checked on 11 November 2026 from third-party guides and news reports. I could not open YouTube's own Help Center, so confirm every number in **YouTube Studio → Earn** before you rely on it.
 
 ## What YouTube requires today
