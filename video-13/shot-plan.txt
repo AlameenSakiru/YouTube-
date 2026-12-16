@@ -1,0 +1,200 @@
+# kind | style | cue (words in the script where the shot starts) | description
+# Video 13: the Carl D. Bradley (18 November 1958), "the reconstruction". Every shot is drawn by tools/gfx/video13.py.
+# The description is a spec read by that module: "type; key=value; ...". Types:
+#   doc     a real document (the 1958 weather map, newspaper and magazine pages): file, view (preset), ul (underline)
+#   photo   a real photo from video-13/footage/photos: file, z (start>end zoom), fx, fy, tag
+#   flow    a Flow illustration from video-13/images (n = image number), or a Flow clip (clip = number)
+#   wx      the storm rebuilt from ERA5: view, h0, h1 (hours after 17 Nov 1958 18Z), layers
+#   map     a dark chart: view, marks, route, ring
+#   route   the Bradley's last voyage from the Coast Guard record: upto (stage)
+#   search  the night search: stage
+#   hull    a diagram of the ship drawn from her register dimensions: mode
+#   wreck   the wreck on the lake bed: mode
+#   card    words and numbers on the dark ground: big, sub, rows, src
+#   quote   a quotation: text, who
+#   count   35 (or 33) marks: n, keep, town
+#   qr      the Atlas QR card;  end  the end card
+# Every frame carries a source tag: ARCHIVE, DOCUMENT, DATA, DIAGRAM or ILLUSTRATION. Nobody is shown in the water,
+# no one is hurt, no faces of the crew, and the wreck is only ever an approximate area.
+
+== 1
+G|-|this weather map was drawn by|doc; file=dwm; view=full>lakes
+G|-|that storm wound tight over minnesota|doc; file=dwm; view=low; ring=976
+G|-|by that evening it had reached|wx; view=north; h0=27.5; h1=28.5; layers=iso,wind,wreck
+G|-|her name was the carl d|photo; file=bradley-1927-07-unloading-buffington-marine-review; z=1.0>1.10; fx=0.35; fy=0.5
+G|-|thirty five men were aboard her|count; n=35; keep=2
+G|-|twenty three of the men who|count; n=33; town=23
+G|-|and for almost forty years afterward|wreck; mode=question
+G|-|and nine days before she sailed|card; big=8 NOVEMBER 1958; sub=THE CAPTAIN WRITES A LETTER; src=WE'LL COME TO WHAT HE WROTE
+G|-|this is the same morning rebuilt|wx; view=wide; h0=12; h1=15; layers=iso,wind,low; wipe=dwm
+G|-|in this film we'll rebuild the|wx; view=wide>lakes; h0=15; h1=20; layers=iso,wind,low
+G|-|every picture is labelled so you|card; tags=1
+G|-|it starts in a town built|map; view=lakes>rogers; marks=ROGERS CITY
+
+== 2
+G|-|on the night of the seventeenth|map; view=michigan; route=home
+G|-|rogers city sits on the northeast|map; view=rogers; marks=ROGERS CITY,CALCITE; note=ABOUT 4,000 PEOPLE IN 1958
+G|-|in nineteen fifty eight about four|flow; n=1; z=1.0>1.08
+G|-|just outside the town is the|photo; file=calcite-quarry-rogers-city-from-iss-2006-ccby-rawpixel; z=1.0>1.15; fx=0.5; fy=0.5
+G|-|it was called the largest in|card; big=THE LARGEST LIMESTONE QUARRY IN THE WORLD; src=AS THE ASSOCIATED PRESS PUT IT, 1928
+G|-|its harbor is called calcite|flow; n=2; z=1.05>1.0
+G|-|limestone is not a glamorous cargo|card; rows=LIMESTONE > STEEL MILLS|LIMESTONE > CEMENT PLANTS; big=STONE FOR STEEL
+G|-|so from calcite the stone went|map; view=lakes; route=stone
+G|-|the ships that carried it belonged|photo; file=rogers-city-steamer-fraser-shipyard-1978-cc0; z=1.0>1.08; fx=0.5; fy=0.5
+G|-|by the nineteen fifties the fleet|card; big=U.S. STEEL; sub=BRADLEY TRANSPORTATION CO.  ·  MICHIGAN LIMESTONE DIVISION; src=COAST GUARD RECORD; ASSOCIATED PRESS, 1958
+G|-|and the men who sailed the|flow; n=3; z=1.0>1.08
+G|-|so when one of those ships|flow; n=4; z=1.06>1.0
+G|-|before we go on a word|card; tags=1
+G|-|in november nineteen fifty eight one|flow; n=5; z=1.0>1.08
+G|-|her master was captain roland bryan|card; big=CAPT. ROLAND BRYAN, 52; sub=MASTER  ·  LOUDONVILLE, NEW YORK
+G|-|her first mate was elmer fleming|card; big=ELMER FLEMING, 43; sub=FIRST MATE  ·  ROGERS CITY
+G|-|and among her deck crew was|card; big=FRANK MAYS, 26; sub=DECK WATCHMAN  ·  ROGERS CITY
+G|-|the ship they sailed carried the|photo; file=bradley-1927-marine-review-cover; z=1.0>1.12; fx=0.5; fy=0.45
+
+== 3
+G|-|the carl d bradley was launched|photo; file=bradley-1927-04-on-the-ways-lorain; z=1.0>1.10; fx=0.6; fy=0.5
+G|-|at lorain ohio|photo; file=bradley-1927-04-09-launch-lorain; z=1.05>1.0; fx=0.5; fy=0.5
+G|-|when she was new the trade|doc; file=mr1927; view=para; ul=longest vessel ever built on the Great Lakes
+G|-|about six hundred and forty feet|hull; mode=profile
+G|-|she was named for carl d|photo; file=carl-d-bradley-and-wf-white-calcite-1919-ccby; z=1.0>1.10; fx=0.5; fy=0.45; caption=CARL D. BRADLEY (1860-1928), PRESIDENT OF THE QUARRY COMPANY AND THE FLEET
+G|-|the associated press called him the|card; big=THE OPERATOR OF THE LARGEST LIMESTONE QUARRY IN THE WORLD; src=ASSOCIATED PRESS, 22 MARCH 1928
+G|-|and she was a self unloader|hull; mode=unloader
+G|-|the bradley carried her own unloading|hull; mode=unloader2
+G|-|she could unload herself almost anywhere|photo; file=bradley-1927-07-unloading-buffington-marine-review; z=1.0>1.12; fx=0.7; fy=0.45
+G|-|at the end of july nineteen|map; view=lakes; route=maiden
+G|-|to a new harbor at buffington|photo; file=bradley-1927-07-unloading-buffington-pit-and-quarry; z=1.0>1.10; fx=0.4; fy=0.5
+G|-|one trade magazine called her the|doc; file=pq1927; view=para; ul=The biggest boat that ever plowed the Great Lakes
+G|-|remember buffington|card; rows=FIRST CARGO  ·  BUFFINGTON, JULY 1927|LAST CARGO  ·  BUFFINGTON, NOVEMBER 1958
+G|-|in her first season she set|card; big=ABOUT 15,000 TONS; sub=A RECORD LOAD OF LIMESTONE, 1927; src=MARINE REVIEW, 1928; NOAA MARINERS WEATHER LOG, 2004
+G|-|in nineteen forty three she was|flow; n=6; z=1.0>1.08
+G|-|by the autumn of nineteen fifty|card; big=31 YEARS OLD; sub=1927 - 1958
+G|-|according to the coast guard's own|flow; n=7; z=1.0>1.08
+G|-|hairline cracks had been found in|hull; mode=marks1
+G|-|and in nineteen fifty eight she|hull; mode=marks2
+G|-|her owners had planned a major|card; big=WINTER 1958-59; sub=A MAJOR REBUILD WAS PLANNED, INCLUDING A NEW CARGO HOLD; src=NOAA MARINERS WEATHER LOG, 2004; ALPENA NEWS, 2023
+G|-|on the eighth of november captain|flow; n=8; z=1.0>1.10
+G|-|this boat is getting pretty ripe|quote; text=This boat is getting pretty ripe for too much weather. I'll be glad when they get her fixed up.; who=CAPT. ROLAND BRYAN, LETTER OF 8 NOVEMBER 1958 (AS QUOTED IN THE DETROIT FREE PRESS, 1959)
+G|-|those are his words about his|quote; text=This boat is getting pretty ripe for too much weather.; who=CAPT. ROLAND BRYAN, 8 NOVEMBER 1958; dim=1
+
+== 4
+G|-|back to that evening the seventeenth|flow; n=9; z=1.0>1.08
+G|-|the bradley was at gary indiana|map; view=south; marks=GARY,BUFFINGTON; note=17 NOVEMBER 1958
+G|-|she was going home empty|flow; n=10; z=1.05>1.0
+G|-|an empty freighter rides high and|hull; mode=ballast
+G|-|at about ten that night she|route; upto=0
+G|-|gale warnings were up on lake|flow; n=11; z=1.0>1.10
+G|-|according to the coast guard's report|card; big=WHOLE GALE  ·  50-65 MPH; sub=THE FORECAST: FROM THE SOUTH, SHIFTING TO THE SOUTHWEST  ·  WIND AT SAILING 25-35 MPH; src=COAST GUARD MARINE BOARD REPORT, 1959
+G|-|here is that storm rebuilt from|wx; view=continent; h0=0; h1=12; layers=iso,wind,low
+G|-|a word on how this works|card; explain=1
+G|-|this is the same low that|wx; view=wide; h0=12; h1=12.5; layers=iso,wind,low; lowlabel=1
+G|-|the map of the time put|doc; file=dwm; view=low; ring=976
+G|-|the rebuilt record puts it at|wx; view=wide; h0=12.5; h1=13; layers=iso,wind,low; lowlabel=1
+G|-|the tighter those lines the stronger|wx; view=wide; h0=13; h1=14; layers=iso,wind,low; spacing=1
+G|-|look back at the old map|doc; file=dwm; view=front
+G|-|through the day the storm moved|wx; view=continent; h0=12; h1=26; layers=iso,wind,low,track
+G|-|that front swept east across the|wx; view=lakes; h0=16; h1=24; layers=iso,wind
+G|-|that is the direction of the|wx; view=michigan; h0=24; h1=26; layers=wind,axis
+G|-|and the longer a wind blows|card; fetch=1
+G|-|this box shows the wind in|wx; view=north; h0=12; h1=28.5; layers=iso,wind,readout,wreck
+G|-|the men who were out there|card; compare=1
+G|-|a model like this one smooths|flow; n=12; z=1.0>1.08
+G|-|now the ship this is her|route; upto=2
+G|-|she ran north close along the|flow; n=13; z=1.0>1.08
+G|-|then early in the afternoon off|route; upto=3
+G|-|early that morning the coast guard's|hull; mode=ballast2
+G|-|on that course the southwest wind|route; upto=4; wind=1
+G|-|coming from behind her|flow; n=14; z=1.0>1.08
+G|-|rebuilding a day like this from|card; subscribe=1
+
+== 5
+G|-|crossing the lake the coast guard's|flow; clip=1
+G|-|with fifty to seventy five feet|card; waves=1
+G|-|and yet the survivors said the|flow; n=15; z=1.0>1.08
+G|-|in the pilothouse first mate elmer|flow; n=16; z=1.0>1.06
+G|-|at about half past five just|wx; view=north; h0=28.3; h1=28.6; layers=iso,wind,readout,wreck
+G|-|we heard a thud fleming told|quote; text=We heard a thud.; who=ELMER FLEMING, FIRST MATE (ASSOCIATED PRESS, 20 NOVEMBER 1958)
+G|-|fleming looked aft down the length|flow; n=17; z=1.0>1.08
+G|-|the stern was sagging|quote; text=The stern was sagging.; who=ELMER FLEMING (ASSOCIATED PRESS, 20 NOVEMBER 1958)
+G|-|from the pilothouse a mayday went|card; mayday=1
+G|-|about twelve miles southwest of gull|map; view=gull; ring=1
+G|-|within two or three minutes the|hull; mode=break
+G|-|the bow section rolled over and|hull; mode=sink
+G|-|there was a flash of flame|flow; clip=2
+G|-|some of the first newspaper reports|doc; file=star1958; view=front
+G|-|she had not the inquiry found|card; big=NOT AN EXPLOSION; sub=THE FLASH CAME AFTER SHE HAD BROKEN, AS WATER RUSHED INTO HER BOILERS; src=COAST GUARD MARINE BOARD, CONCLUSION 7
+G|-|a few miles away the crew|flow; n=18; z=1.0>1.08
+G|-|her captain turned toward the spot|map; view=gull; ring=1; sartori=1
+G|-|four of the bradley's men reached|card; big=FOUR MEN REACHED A LIFE RAFT; sub=ELMER FLEMING AND FRANK MAYS AMONG THEM
+G|-|the air was about forty degrees|card; rows=AIR  ·  ABOUT 40°F|WATER  ·  ABOUT 50°F; src=ASSOCIATED PRESS; NATIONAL WEATHER SERVICE
+G|-|and night was falling|flow; n=19; z=1.0>1.06
+
+== 6
+G|-|at sharlavoy on the michigan shore|photo; file=sundew-haer-2000-01-bow-quarter-duluth; z=1.0>1.08; fx=0.5; fy=0.5
+G|-|the coast guard cutter sundew was|map; view=gull; charlevoix=1
+G|-|she was a buoy tender a|photo; file=sundew-haer-2000-04-port-bow-general; z=1.05>1.0; fx=0.5; fy=0.5
+G|-|the alarm reached her at about|card; rows=5:40 P.M.  ·  ALERTED|6:20 P.M.  ·  UNDERWAY|10:40 P.M.  ·  IN THE SEARCH AREA; src=COAST GUARD MARINE BOARD REPORT, 1959
+G|-|by twenty past six she was|flow; n=20; z=1.0>1.08
+G|-|a smaller coast guard boat tried|flow; n=21; z=1.0>1.06
+G|-|it took the sundew about four|search; stage=1
+G|-|overhead a coast guard plane from|flow; n=22; z=1.0>1.08
+G|-|the sundew's commander captain harold muth|flow; clip=3
+G|-|with the german freighter christian sartori|search; stage=2
+G|-|out on the raft the waves|flow; n=23; z=1.0>1.05
+G|-|we won't go further into that|card; quiet=1
+G|-|at eight twenty five on the|card; rows=8:25 A.M.  ·  THE RAFT IS LOCATED|8:37 A.M.  ·  FLEMING AND MAYS TAKEN ABOARD THE SUNDEW; src=COAST GUARD MARINE BOARD REPORT, 1959
+G|-|off high island north and east|flow; n=24; z=1.0>1.08
+G|-|at eight thirty seven the sundew|search; stage=3
+G|-|they had been on the raft|card; big=ABOUT 15 HOURS; sub=ON THE RAFT, FROM DUSK TO 8:37 THE NEXT MORNING
+G|-|that morning rogers city learned what|doc; file=star1958; view=photo
+G|-|thirty three men were lost twenty|count; n=33; town=23
+G|-|in the days that followed the|card; big=A SORROWING COMMUNITY OF 4,000; src=ASSOCIATED PRESS, 22 NOVEMBER 1958
+G|-|it was the worst shipping disaster|card; big=THE WORST GREAT LAKES SHIPPING DISASTER IN 18 YEARS; src=ASSOCIATED PRESS, 20 NOVEMBER 1958
+
+== 7
+G|-|within days the coast guard convened|flow; n=25; z=1.0>1.08
+G|-|it took testimony in rogers city|map; view=north; marks=ROGERS CITY,CHARLEVOIX; note=THE MARINE BOARD'S HEARINGS
+G|-|both men said the same thing|card; big=SHE BROKE IN TWO; src=THE SURVIVORS' TESTIMONY
+G|-|to follow what the board concluded|card; big=HOGGING
+G|-|a long ship riding through waves|hull; mode=hog
+G|-|the opposite with her ends held|hull; mode=sag
+G|-|the board found that the bradley|quote; text=...due to the excessive hogging stresses imposed upon the vessel by reason of her placement in a ballasted condition upon the waves encountered at the particular instant of breaking.; who=THE MARINE BOARD'S CONCLUSION (COAST GUARD RECORD, AS REPRINTED IN 1978); doc=1
+G|-|the board went further it gave|card; big=AN OPINION: "POOR JUDGMENT"; sub=THE BOARD'S VIEW OF THE CAPTAIN'S DECISION TO CROSS THE LAKE; src=DISAPPROVED BY THE COMMANDANT OF THE COAST GUARD, 7 JULY 1959
+G|-|but the board did not have|card; big=7 JULY 1959; sub=THE COMMANDANT'S ACTION
+G|-|on the seventh of july nineteen|flow; n=26; z=1.0>1.08
+G|-|he approved it but not all|card; big=APPROVED, SUBJECT TO HIS REMARKS; sub=VICE ADMIRAL A. C. RICHMOND, COMMANDANT OF THE COAST GUARD
+G|-|he agreed that she had probably|card; verdict=1
+G|-|his own conclusion was that she|quote; text=...leads inevitably to the conclusion that the vessel had developed an undetected structural weakness or defect.; who=VICE ADMIRAL A. C. RICHMOND, 7 JULY 1959 (COAST GUARD RECORD, AS REPRINTED IN 1978); doc=1
+G|-|he pointed to two things in|hull; mode=marks2
+G|-|and he said a program had|card; big=OTHER SHIPS CHECKED; sub=A PROGRAM TO LOOK FOR STRUCTURAL DEFECTS IN THE GREAT LAKES FLEET HAD BEGUN; src=COMMANDANT'S ACTION, 7 JULY 1959
+G|-|set that beside captain bryan's letter|quote; text=This boat is getting pretty ripe for too much weather.; who=CAPT. ROLAND BRYAN, 8 NOVEMBER 1958; beside=1
+G|-|in nineteen sixty|card; big=$1,250,000; sub=THE FAMILIES' SETTLEMENT, 1960; src=ASSOCIATED PRESS, 1960; ALPENA NEWS, 2023
+G|-|and the wreck itself in nineteen|flow; n=27; z=1.0>1.08
+G|-|they found her in about three|wreck; mode=depth
+G|-|and the company announced that she|card; big=ONE PIECE; sub=THE OWNERS' ANNOUNCEMENT, 1959; src=AS REPORTED BY FRANK MAYS (2003) AND MICHAEL SCHUMACHER (2008)
+G|-|according to frank mays those pictures|card; big=NEVER MADE PUBLIC; src=FRANK MAYS, IF WE MAKE IT 'TIL DAYLIGHT (2003)
+G|-|the two survivors never changed their|card; big=TWO PIECES; sub=THE SURVIVORS' ACCOUNT, 1958 TO THE END
+G|-|why did it matter so much|wreck; mode=why
+G|-|nobody could check it for decades|flow; n=28; z=1.0>1.08
+G|-|and in may nineteen ninety seven|flow; n=29; z=1.0>1.08
+G|-|the pictures showed two sections the|wreck; mode=two
+G|-|two pieces just as the survivors|flow; n=30; z=1.0>1.06
+G|-|not everyone is convinced even now|wreck; mode=joined
+G|-|that is the thing about this|card; conflicts=1
+G|-|if your family has a connection|flow; n=31; z=1.0>1.06
+
+== 8
+G|-|in two thousand seven divers went|flow; n=32; z=1.0>1.08
+G|-|in its place on the ship|card; big=A NEW BELL; sub=ENGRAVED WITH THE NAMES OF THE 33 MEN, LEFT ON THE WRECK IN 2007; src=MPR NEWS, 2007; SCHUMACHER, 2008
+G|-|the original bell went home to|flow; n=33; z=1.0>1.06
+G|-|every november at the town's memorial|card; bell=1
+G|-|at lakeside park on the shore|flow; n=34; z=1.0>1.06
+G|-|frank mays later told the story|card; big=IF WE MAKE IT 'TIL DAYLIGHT; sub=FRANK MAYS'S OWN ACCOUNT, 2003
+G|-|and the sundew the cutter that|photo; file=sundew-haer-2000-40-port-bow-colour; z=1.0>1.08; fx=0.5; fy=0.5
+G|-|this past august for the first|card; big=5 AUGUST 2026; sub=THE SUNDEW TIES UP AT ROGERS CITY, FOR THE FIRST TIME SINCE 1958; src=WCMU, 10 AUGUST 2026; BOATNERD, 4 AUGUST 2026
+G|-|two sisters of men lost on|card; bell=33
+G|-|the carl d bradley is number|qr
+G|-|at the start of this film|doc; file=dwm; view=low; split=1
+G|-|what neither of them can show|map; view=rogers; marks=ROGERS CITY; glow=1
+G|-|at this november's memorial the mayor|quote; text=There were over 50 children who lost their fathers that particular day.; who=SCOTT McLENNAN, MAYOR OF ROGERS CITY (WCMU, 18 NOVEMBER 2026)
+G|-|that is what the bradley's bell|flow; clip=4
+G|-|six and a half years later|end
