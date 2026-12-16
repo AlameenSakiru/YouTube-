@@ -20,6 +20,7 @@ Written 26 November 2026, after the user asked how to avoid YouTube flagging the
 6. **Honest metadata.** Tags only for what is in the video; no copied descriptions; hypothetical titles ("We Drained…") explained in the first minute.
 7. **Always tick "Altered or synthetic content: Yes"** while the pictures are AI illustrations, and say so in the description.
 8. **Keep the human side visible:** reply to comments, and bring viewers' knowledge into scripts (with permission when naming anyone).
+   - **Atlas link in replies (16 Dec 2026):** only when a viewer asks something the Atlas actually answers (where a wreck lies, a map or list of wrecks, a gift idea). Write that reply fresh, once per thread, a few a day at most. Never paste the link under "great video" comments. The link already sits in the pinned comment, the description and the QR code. Repeated or untargeted comments with links fall under YouTube's spam rules, and sales replies to thank-yous cost goodwill.
 9. **Consider a distinct narrator voice** (a custom voice or the user's own) instead of a widely used stock voice, before the Partner Program application.
 10. **Never** work around YouTube's bot checks, buy views or subscribers, or use automated engagement.
 
