@@ -15,7 +15,7 @@ The Carl D. Bradley and the Michigan Town That Lost 23 Men in One Night
 ```
 The Carl D. Bradley broke in two in a Lake Michigan storm on 18 November 1958. Thirty-five men were aboard; two came home. Twenty-three of the men lost were from one small town, Rogers City, Michigan. This film rebuilds the Bradley's last day from the record itself: the U.S. Weather Bureau's own weather map of that morning, the storm rebuilt hour by hour from the ERA5 weather reanalysis, her route from the Coast Guard's 1959 report, and the 1997 survey that finally showed how she lies on the bottom of Lake Michigan: in one piece, as her owners announced, or in two, as the survivors always said.
 
-How this film was made: real photographs, documents and newspaper pages are labelled ARCHIVE or DOCUMENT. The storm maps are labelled DATA: they are drawn by us from ERA5, a modern reanalysis built from the weather observations of the time (not a recording of that day). Diagrams are labelled DIAGRAM. Scenes no camera recorded were made with AI (Google Flow) and are labelled ILLUSTRATION on screen every time. The narration is an AI voice reading a script written and checked against the sources below.
+How this film was made: real photographs and documents are labelled ARCHIVE or DOCUMENT. The storm maps are labelled DATA: they are drawn by us from ERA5, a modern reanalysis built from the weather observations of the time (not a recording of that day). Diagrams are labelled DIAGRAM. Scenes no camera recorded were made with AI (Google Flow) and are labelled ILLUSTRATION on screen every time. The narration is an AI voice reading a script written and checked against the sources below.
 
 The Carl D. Bradley is No. 25 in our Great Lakes Shipwreck Atlas, a wall map and guidebook of 50 wrecks: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas
 
@@ -37,7 +37,7 @@ The Calcite quarry from the International Space Station: NASA, enhanced by rawpi
 The self-unloader Rogers City, 1978: Gary Lee Todd, CC0: https://www.flickr.com/photos/101561334@N08/15832622873/
 The Sundew at Duluth: Gary Lee Todd, CC0: https://www.flickr.com/photos/101561334@N08/35339725933/
 (CC BY 2.0: https://creativecommons.org/licenses/by/2.0/ ; CC BY 4.0: https://creativecommons.org/licenses/by/4.0/)
-Coastlines: GSHHS. Illustrations and four short clips: made with Google Flow, labelled ILLUSTRATION.
+Coastlines: GSHHS. Illustrations: made with Google Flow, labelled ILLUSTRATION.
 
 Sources:
 U.S. Coast Guard, Marine Board of Investigation and Commandant's Action, Foundering of the SS Carl D. Bradley, Lake Michigan, 18 November 1958 (7 July 1959), as reprinted in Wrecks, Rescues & Investigations (1978)
@@ -64,7 +64,7 @@ carl d bradley, carl d bradley shipwreck, ss carl d bradley, carl d bradley wrec
 
 - **Thumbnail:** run Test & Compare with these three: `video-13/thumbnails/thumb-4-only-2-came-home.jpg` (your own Flow image with "ONLY 2 CAME HOME", no tag; the "Altered or synthetic content: Yes" setting covers it; checked: 35 aboard, 33 died, 2 survived, so the claim is true, and it adds a fact the title does not say), `thumb-1-storm-map.jpg` (the storm map with one red mark, no text) and `thumb-2-photo-1927.jpg` (the real 1927 photo, small label). `thumb-3-flow-23-men.jpg` is the spare: its text repeats the title. Your Studio card (16 Dec) shows 4 clicks per 100 impressions against up to 10 for popular videos, so this test matters: let the watch-time share decide.
 - **Audience:** No, it's not made for kids.
-- **Altered or synthetic content:** **Yes** (the AI narration voice, and the realistic Flow illustrations and clips, which are labelled ILLUSTRATION on screen).
+- **Altered or synthetic content:** **Yes** (the AI narration voice, and the realistic Flow illustrations, which are labelled ILLUSTRATION on screen).
 - **Subtitles:** upload `video-13/subtitles-en.srt` (English, Upload file, With timing).
 - **Category:** Education.  **Playlist:** "Great Lakes Mysteries and Disasters".
 - **End screen:** the last 20 seconds show an empty box on the right. Put a **Video** element there pointing to **video 7**, "A Freighter Sank Near the Mackinac Bridge. Her Captain Took the Blame." (https://youtu.be/6ok4PligU7U): the narration says "Rogers City lost another ship: the Cedarville". Add Subscribe on the left if you like.
