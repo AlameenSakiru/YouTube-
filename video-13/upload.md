@@ -56,8 +56,10 @@ Where the sources disagree, the film says so: her length (638 ft overall, 623 ft
 
 ## Tags
 
+Research: [research/tags.md](research/tags.md) (487 characters by YouTube's count, limit 500).
+
 ```
-carl d bradley, carl d bradley shipwreck, ss carl d bradley, carl d bradley wreck, lake michigan shipwrecks, lake michigan shipwreck, great lakes shipwrecks, great lakes shipwreck documentary, michigan shipwrecks, rogers city michigan, rogers city, lake michigan storm, great lakes storm, november storm, beaver island, charlevoix michigan, uscgc sundew, great lakes freighters, great lakes history, 1958 shipwreck
+carl d bradley, carl d bradley shipwreck, ss carl d bradley, carl d bradley sinking, carl d bradley wreck, carl d bradley documentary, carl d bradley survivor, carl bradley shipwreck, frank mays carl d bradley, rogers city michigan, rogers city mi, lake michigan shipwrecks, lake michigan storm, lake michigan sunken ships, great lakes shipwrecks, great lakes shipwreck documentary, michigan shipwrecks, freighter breaks in half, great lakes freighters, uscgc sundew
 ```
 
 ## Settings
