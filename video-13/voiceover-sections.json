@@ -1,0 +1,227 @@
+{
+  "video": 13,
+  "title": "The Carl D. Bradley and the Michigan Town That Lost 23 Men in One Night",
+  "folder": "video-13/voice",
+  "voice": "A male narrator: the voice made from the prompt in docs/10-voice-design-prompt.md (calm, deep, Upper Midwest), the same voice as videos 9 to 12. Use exactly the same voice and settings for the whole video. This film is quieter than video 12: slower, lower, with more space after the hard lines.",
+  "pronNote": "These are the words an AI voice is most likely to say wrong. Charlevoix and Mackinac are already written the way they are said (Sharlavoy, Mackinaw), so read the script as written. If a word comes out wrong, type it the way the last column shows and generate that section again. Names marked as a best guess could not be confirmed from a pronunciation source.",
+  "pron": [
+    [
+      "Rogers City",
+      "RAH-jerz SIT-ee",
+      "Rah-jerz City"
+    ],
+    [
+      "Calcite",
+      "KAL-site",
+      "Kal-site"
+    ],
+    [
+      "Sharlavoy (Charlevoix)",
+      "SHAR-luh-voy",
+      "Already spelled for the ear"
+    ],
+    [
+      "Mackinaw (Mackinac)",
+      "MACK-in-aw",
+      "Already spelled for the ear"
+    ],
+    [
+      "Sundew",
+      "SUN-doo",
+      "Sun-doo"
+    ],
+    [
+      "Christian Sartori",
+      "KRIS-chun sar-TOR-ee (best guess)",
+      "Kris-chun Sar-tor-ee"
+    ],
+    [
+      "Lorain",
+      "luh-RAYN",
+      "Luh-rain"
+    ],
+    [
+      "Buffington",
+      "BUFF-ing-tun",
+      "Buff-ing-tun"
+    ],
+    [
+      "Loudonville",
+      "LOW-dun-vil (best guess)",
+      "Low-dun-vil"
+    ],
+    [
+      "Elmer Fleming",
+      "EL-mer FLEM-ing",
+      "El-mer Flem-ing"
+    ],
+    [
+      "hogging",
+      "HOG-ing",
+      "Hog-ing"
+    ],
+    [
+      "millibars",
+      "MIL-ih-barz",
+      "Milli-bars"
+    ]
+  ],
+  "done": [
+    "Every number, year and time is written out in words, so the AI reads them the way a person would.",
+    "Three dots are not used in this script; the pauses are in the directions for each section.",
+    "There is no ask in the first five minutes. The subscribe, comment and like asks come after a payoff, and the one Atlas line goes with the QR code near the end.",
+    "Quotes are word for word from the Coast Guard's 1959 report and from Captain Bryan's letter of 8 November 1958. Read them as quotes, a little slower, without acting them.",
+    "Nothing in the script describes the men who died beyond the count. Keep the delivery plain and respectful; no dramatic voice on the hard lines.",
+    "Save each section as its own file, named 01.mp3 to 08.mp3, in the order of this script. One long recording also works: say so and it will be cut into sections."
+  ],
+  "sections": [
+    {
+      "title": "Two maps of one afternoon",
+      "dir": "Calm and close, as if laying a document on the table. Leave a full beat after \"Two came home.\" Slow down for the last line.",
+      "paras": [
+        "This weather map was drawn by hand, by the United States Weather Bureau, for one o'clock in the morning on Tuesday, the eighteenth of November, nineteen fifty-eight.",
+        "That storm, wound tight over Minnesota, is heading for the Great Lakes.",
+        "By that evening, it had reached a ship in the north of Lake Michigan. Her name was the Carl D. Bradley. Thirty-five men were aboard her. Two came home.",
+        "Twenty-three of the men who were lost came from one small town in Michigan.",
+        "And for almost forty years afterward, nobody could even settle how she lay on the bottom of the lake. Her owners announced that she was in one piece. The two survivors always said she broke in two.",
+        "This is the same morning, rebuilt from the weather records, hour by hour.",
+        "In this film, we'll rebuild the Bradley's last day from the record itself: the weather of that day, the Coast Guard's own report, and what was finally found on the bottom. Every picture is labelled, so you will always know what is real.",
+        "It starts in a town built on a quarry."
+      ]
+    },
+    {
+      "title": "One town",
+      "dir": "Warm and unhurried, like a local history. Lighter here than the rest of the film. A small pause before \"Before we go on\" and read that paragraph plainly, as a note to the viewer.",
+      "paras": [
+        "Rogers City sits on the northeast shore of Michigan's Lower Peninsula, on Lake Huron. In nineteen fifty-eight, about four thousand people lived there.",
+        "Just outside the town is the reason it exists: a limestone quarry so big that, in the nineteen twenties, it was called the largest in the world. Its harbor is called Calcite.",
+        "Limestone is not a glamorous cargo. But steel mills need it to make steel, and cement plants need it to make cement. So from Calcite, the stone went out by ship: west through the Straits of Mackinaw, and south to the mills and plants around the lakes.",
+        "The ships that carried it belonged to a fleet run from Rogers City itself, the Bradley Transportation Company. By the nineteen fifties, the fleet and the quarry were part of the United States Steel Corporation. And the men who sailed the boats were very often men from Rogers City and the towns around it.",
+        "So when one of those ships went out onto the lakes, the town had family aboard.",
+        "Before we go on, a word about what you'll see in this film. Anything marked archive or document is real, and from the time. Anything marked data comes from real weather and lake records, redrawn by us. And anything marked illustration is a scene that no camera recorded, made with AI to help you picture it. Those are always labelled.",
+        "In November nineteen fifty-eight, one of the fleet's ships was making one of her last runs of the season. Her master was Captain Roland Bryan, fifty-two years old, from Loudonville, New York. Her first mate was Elmer Fleming, forty-three, of Rogers City. And among her deck crew was Frank Mays, twenty-six, also of Rogers City.",
+        "The ship they sailed carried the fleet's own name: the Carl D. Bradley."
+      ]
+    },
+    {
+      "title": "The ship",
+      "dir": "Steady and factual, a little brighter for the record-setting years. Read the captain's letter slowly, as a quote, then leave a clear pause after it.",
+      "paras": [
+        "The Carl D. Bradley was launched on the ninth of April, nineteen twenty-seven, at Lorain, Ohio.",
+        "When she was new, the trade press called her the longest vessel ever built on the Great Lakes: about six hundred and forty feet long, and sixty-five feet wide.",
+        "She was named for Carl D. Bradley, the president of both the quarry company and the fleet that would carry its stone. He died the following spring, in March nineteen twenty-eight. The Associated Press called him the operator of the largest limestone quarry in the world.",
+        "And she was a self-unloader. Most freighters of her day needed cranes and men on the dock to empty them. The Bradley carried her own unloading gear: conveyor belts beneath her cargo holds, and a long boom on her deck that could swing out over a dock and pour her cargo of stone ashore. She could unload herself, almost anywhere.",
+        "At the end of July, nineteen twenty-seven, she finished her maiden trip. She had loaded stone at Calcite and carried it the length of Lake Michigan, to a new harbor at Buffington, Indiana, beside the cement works and steel mills at the south end of the lake. One trade magazine called her the biggest boat that ever plowed the Great Lakes.",
+        "Remember Buffington. Her first cargo went there. Thirty-one years later, so did her last.",
+        "In her first season, she set records for the biggest cargo of limestone ever carried on the lakes, about fifteen thousand tons in a single load. In nineteen forty-three, she was the first ship through the new MacArthur Lock at the Soo.",
+        "By the autumn of nineteen fifty-eight, she was thirty-one years old. And her record had some marks in it.",
+        "According to the Coast Guard's own records, in May nineteen fifty-seven, in drydock at Chicago, hairline cracks had been found in the plating of her bottom, near the middle of the ship. And in nineteen fifty-eight, she touched bottom twice: once in the spring, and once that November.",
+        "Her owners had planned a major rebuild for that winter, including a new cargo hold.",
+        "On the eighth of November, Captain Bryan wrote a letter. In it, he said: \"This boat is getting pretty ripe for too much weather. I'll be glad when they get her fixed up.\"",
+        "Those are his words about his ship. They will matter later."
+      ]
+    },
+    {
+      "title": "A storm crosses the continent",
+      "dir": "This is the reconstruction: clear and measured, like walking someone through a chart. Numbers slowly. The subscribe ask at the end is plain and short, not salesy.",
+      "paras": [
+        "On the evening of the seventeenth of November, the Bradley was at Gary, Indiana, at the south end of Lake Michigan. She had just delivered her stone to the steel mills at Buffington.",
+        "She was going home empty. An empty freighter rides high and light, so ships like her take on lake water as ballast to keep them steady. The Bradley was in ballast.",
+        "At about ten that night, she sailed north, bound for Calcite.",
+        "Gale warnings were up on Lake Michigan. According to the Coast Guard's report, when she sailed, the wind was already twenty-five to thirty-five miles an hour from the south, and the forecast called for a whole gale: fifty to sixty-five miles an hour, from the south, swinging to the southwest.",
+        "Here is that storm, rebuilt from the weather records.",
+        "A word on how this works, because it matters. Weather records from that time, from land stations, ships at sea and weather balloons, are fed into a modern weather model, which fills in the gaps between them. It's called a reanalysis. It is not a recording of that day. It's the closest rebuild of it that the records allow.",
+        "This is the same low that was on the Weather Bureau's map, over Minnesota, in the early hours of the eighteenth. The map of the time put its center at nine hundred and seventy-six millibars. The rebuilt record puts it at nine hundred and seventy-three. Either way, it was a deep storm, and the pressure lines around it are packed tight. The tighter those lines, the stronger the wind.",
+        "Look back at the old map for a moment. Running down through Lake Michigan, at one in the morning, is a line with triangles along it. That is a cold front, the leading edge of colder air pushing in behind the storm. When a front like that passes, the wind swings around. The forecasters of nineteen fifty-eight had drawn it in by hand.",
+        "Through the day, the storm moved north, into Canada. That front swept east across the lakes, and the wind over Lake Michigan swung around to the southwest.",
+        "That is the direction of the lake's long axis. A southwest wind there blows up the length of the lake, over a long stretch of open water. And the longer a wind blows over open water, the bigger the waves it builds.",
+        "This box shows the wind in the area where the Bradley would be lost, hour by hour, from the rebuilt record. At one in the morning, about thirty miles an hour. By late morning, about forty, with gusts in the high fifties. By half past five in the afternoon, about forty-two, with gusts near sixty.",
+        "The men who were out there put it higher. The Coast Guard's report says the wind reached sixty to sixty-five miles an hour from the southwest, with waves of about twenty feet. A model like this one smooths out the peaks, so it reads lower. But both tell the same story: a gale that built all day, and was at its strongest by evening.",
+        "Now the ship. This is her route, from the Coast Guard's own record. She ran north close along the Wisconsin shore. Then, early in the afternoon, off Wisconsin's Door Peninsula, she turned northeast, to cross the top of the lake toward the Straits.",
+        "Early that morning, the Coast Guard's report says, her crew had filled her ballast tanks about as full as was practical, to settle her deeper in the water.",
+        "On that course, the southwest wind and the sea were coming from behind her.",
+        "Rebuilding a day like this from the real records takes us a long time. If you'd like to see the next one, subscribing is how you tell YouTube to show it to you."
+      ]
+    },
+    {
+      "title": "The last afternoon",
+      "dir": "Slower and quieter. No drama in the voice: let the facts carry it. Leave a long pause after \"broke in two.\" and another after the last line.",
+      "paras": [
+        "Crossing the lake, the Coast Guard's report says, she met seas about twenty feet high, with fifty to seventy-five feet between the crests. And yet, the survivors said, the Bradley was riding smoothly, both in her roll and in her pitch.",
+        "In the pilothouse, First Mate Elmer Fleming was on watch with the captain.",
+        "At about half past five, just at dusk, there was a thud, and then a vibration. \"We heard a thud,\" Fleming told reporters afterward.",
+        "Fleming looked aft, down the length of the ship, more than six hundred feet of it. In his words: \"The stern was sagging.\"",
+        "From the pilothouse, a Mayday went out over the radio, giving her position: about twelve miles southwest of Gull Island.",
+        "Within two or three minutes, the Coast Guard found, the Bradley heaved upward near her middle, close to hatch number ten, and broke in two: two halves, each about three hundred feet long.",
+        "The bow section rolled over and sank. The stern went down after it, and as the water reached her boilers, there was a flash of flame and smoke.",
+        "Some of the first newspaper reports said that she had exploded. She had not. The inquiry found that the flash came after she had broken, when the lake rushed into her boiler fires.",
+        "A few miles away, the crew of a German freighter, the Christian Sartori, saw her go. Her captain turned toward the spot.",
+        "Four of the Bradley's men reached one of her life rafts. Elmer Fleming was one of them. Frank Mays was another.",
+        "The air was about forty degrees. The water was about fifty.",
+        "And night was falling."
+      ]
+    },
+    {
+      "title": "The longest night",
+      "dir": "Low and even. This is the hardest section: read it simply. Pause after \"than that.\" The two rescue times are the turning point; let a little warmth in there.",
+      "paras": [
+        "At Sharlavoy, on the Michigan shore, the Coast Guard cutter Sundew was tied up on standby.",
+        "She was a buoy tender, a working ship built in Duluth during the war.",
+        "The alarm reached her at about twenty to six. By twenty past six, she was out of the harbor and into the storm.",
+        "A smaller Coast Guard boat tried to follow her out, and was driven back.",
+        "It took the Sundew about four and a half hours to reach the area where the Bradley went down. Overhead, a Coast Guard plane from Traverse City went back and forth through the night, dropping flares.",
+        "The Sundew's commander, Captain Harold Muth, searched the dark water back and forth, with the German freighter Christian Sartori searching nearby.",
+        "Out on the raft, the waves turned it over again and again, in the dark. Of the four men who reached it, two were still with it when the morning came.",
+        "We won't go further into that night than that.",
+        "At eight twenty-five on the morning of the nineteenth, the raft was found, off High Island, north and east of where the Bradley went down. At eight thirty-seven, the Sundew took the two men aboard: Elmer Fleming and Frank Mays.",
+        "They had been on the raft for about fifteen hours.",
+        "That morning, Rogers City learned what the lake had taken. Thirty-three men were lost. Twenty-three of them were from Rogers City. In the days that followed, the Associated Press called it a sorrowing community of four thousand people.",
+        "It was the worst shipping disaster on the Great Lakes in eighteen years."
+      ]
+    },
+    {
+      "title": "One piece or two",
+      "dir": "Clear and careful, like reading a report aloud to someone who matters. Read the quotes slowly and exactly. A beat after \"Two pieces.\" The comment ask at the end is gentle.",
+      "paras": [
+        "Within days, the Coast Guard convened a Marine Board of Investigation. It took testimony in Rogers City, then moved to Sharlavoy to hear the two survivors.",
+        "Both men said the same thing. The ship had broken in two.",
+        "To follow what the Board concluded, you need one word: hogging.",
+        "A long ship riding through waves is held up in different places as the waves pass under her. When a crest is under her middle, and her two ends hang out over the troughs, the middle is pushed up and the ends droop, like a plank balanced on a rock. That is hogging. The opposite, with her ends held up and her middle hanging, is called sagging.",
+        "The Board found that the Bradley broke because of excessive hogging stresses, riding light in ballast, on the waves she met at that particular moment.",
+        "The Board went further. It gave its opinion that Captain Bryan had shown poor judgment in crossing the lake that afternoon.",
+        "But the Board did not have the last word.",
+        "On the seventh of July, nineteen fifty-nine, the head of the Coast Guard, Vice Admiral Alfred Richmond, issued his action on the report. He approved it, but not all of it.",
+        "He agreed that she had probably broken in hogging. But he rejected the idea that she had met some unusual wave, because the survivors had described how smoothly she was riding. And with that, he disapproved the Board's conclusion that the captain had shown poor judgment.",
+        "His own conclusion was that she had broken up under conditions which, while severe, she should easily have been able to weather. That, he wrote, \"leads inevitably to the conclusion that the vessel had developed an undetected structural weakness or defect.\"",
+        "He pointed to two things in her record: the hairline cracks found in her bottom in nineteen fifty-seven, and the two groundings of nineteen fifty-eight. And he said a program had begun to check the other ships of the Great Lakes fleet for structural defects.",
+        "Set that beside Captain Bryan's letter, written nine days before she sailed.",
+        "In nineteen sixty, U.S. Steel settled the families' claims, for one and a quarter million dollars.",
+        "And the wreck itself? In nineteen fifty-nine, the Bradley's owners sponsored a search with sonar, and then a survey with cameras. They found her in about three hundred and sixty feet of water. And the company announced that she lay on the bottom in one piece. According to Frank Mays, those pictures were never made public.",
+        "The two survivors never changed their account.",
+        "Nobody could check it for decades. Then, in nineteen ninety-five, an expedition led by Jim Clary and Fred Shannon took a small two-man submarine down to her. And in May nineteen ninety-seven, they went back with a remotely operated camera. Frank Mays went out with them.",
+        "The pictures showed two sections, the bow and the stern, both upright, lined up almost perfectly, and roughly a hundred feet apart.",
+        "Two pieces. Just as the survivors had said.",
+        "Not everyone is convinced, even now. One author notes a minority view: that the halves line up so well because they are still joined, down in the mud.",
+        "That is the thing about this story: even the numbers argue. Her length is given as six hundred and thirty-eight feet, or six hundred and twenty-three. The waves that evening, as twenty feet, or far more. The depth of the wreck, as anything from three hundred and thirty to three hundred and seventy-five feet. Wherever the sources disagree, we've put them on the screen, side by side, so you can see for yourself.",
+        "If your family has a connection to Rogers City, or to the ships of the Bradley fleet, we would be honored to read about it in the comments."
+      ]
+    },
+    {
+      "title": "What came home",
+      "dir": "Quiet close. Slow, warm, never sentimental. The Atlas line is plain and practical. Leave a long pause before \"That is what the Bradley's bell is rung for.\" and let it end softly. The last paragraph is lighter: it points to the next video.",
+      "paras": [
+        "In two thousand seven, divers went down to the Bradley and raised her bell. In its place on the ship, they left a new bell, engraved with the names of the thirty-three men.",
+        "The original bell went home to Rogers City, to the Great Lakes Lore Maritime Museum, and it is rung at the town's memorials.",
+        "At Lakeside Park, on the shore of Lake Huron, there is a memorial to the men of the Bradley, and to the men of another Rogers City ship.",
+        "Frank Mays later told the story of that night in a book of his own.",
+        "And the Sundew, the cutter that brought him home, is still afloat. She is privately owned now, and based in Duluth, the city where she was built, more than eighty years ago.",
+        "The Carl D. Bradley is number twenty-five in our Great Lakes Shipwreck Atlas, with her story and her sources on one page. Scan the code on the screen, or find the link in the description.",
+        "At the start of this film, we put two maps side by side: one drawn by hand in nineteen fifty-eight, and one rebuilt from the records today. They agree about the storm.",
+        "What neither of them can show is the town at the other end of that night: a town of four thousand people, that lost twenty-three of its men.",
+        "That is what the Bradley's bell is rung for.",
+        "Six and a half years later, in May nineteen sixty-five, Rogers City lost another ship: the Cedarville, in fog, near the Mackinaw Bridge. Her story is on the screen now. And if this film was worth your time, a like helps it reach the people who'd want to see it."
+      ]
+    }
+  ],
+  "edits": []
+}
