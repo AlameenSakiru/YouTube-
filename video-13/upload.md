@@ -70,7 +70,7 @@ carl d bradley, carl d bradley shipwreck, ss carl d bradley, carl d bradley sink
 - **Subtitles:** upload `video-13/subtitles-en.srt` (English, Upload file, With timing).
 - **Category:** Education.  **Playlist:** "Great Lakes Mysteries and Disasters".
 - **End screen:** the last 20 seconds show an empty box on the right. Put a **Video** element there pointing to **video 7**, "A Freighter Sank Near the Mackinac Bridge. Her Captain Took the Blame." (https://youtu.be/6ok4PligU7U): the narration says "Rogers City lost another ship: the Cedarville". Add Subscribe on the left if you like.
-- **Visibility:** schedule it, don't publish straight away: **10:00 PM Nigeria time Monday to Saturday, or 8:00 PM on a Sunday** (the rule from your Studio card). Check the box says PM.
+- **Visibility:** schedule it, don't publish straight away: **10:00 PM Nigeria time Monday to Saturday, or 8:00 PM on a Sunday** (the rule from your Studio card). Check the box says PM. **Done:** the user scheduled it for Wed 16 Dec 2026, 10:00 PM GMT+1 (21:00 UTC): https://youtu.be/oGEILwCFGCc (18:59 in Studio).
 
 ## After it goes live
 
