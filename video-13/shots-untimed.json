@@ -234,7 +234,7 @@
   "kind": "G",
   "style": "-",
   "cue": "before we go on a word",
-  "desc": "card; tags=1",
+  "desc": "card; tags=1; qr=corner",
   "optional": false,
   "gid": "G24",
   "word": 192

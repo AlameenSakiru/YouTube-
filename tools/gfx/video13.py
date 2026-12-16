@@ -1170,7 +1170,7 @@ def bg_tag(cr, lab, t):
 
 
 ROWS_REAL = [('ARCHIVE', 'Real photographs, with the source on screen.'),
-             ('DOCUMENT', 'Real papers and maps: the Weather Bureau, newspapers, the Coast Guard record.'),
+             ('DOCUMENT', 'Real papers and maps: the Weather Bureau, a 1927 magazine, the Coast Guard record.'),
              ('DATA', 'Real weather and lake records, redrawn by us. Nothing in them is invented.'),
              ('ILLUSTRATION', 'Scenes no camera recorded, made with AI, and labelled every time.')]
 
@@ -1183,6 +1183,46 @@ def card_shot(cr, t, d, kv):
     else: ground(cr); gridlines(cr, 0.035)
     _card(cr, t, d, kv)
     bg_tag(cr, lab, t)
+    if kv.get('qr') == 'corner': qr_corner(cr, t)
+
+
+def qr_matrix():
+    import segno
+    if 'm' not in _QR:
+        q = segno.make('https://greatlakesfiles.gumroad.com/l/shipwreck-atlas', error='m')
+        _QR['m'] = [[bool(c) for c in row] for row in q.matrix]
+    return _QR['m']
+
+
+def draw_qr(cr, x0, y0, size, a):
+    """Plain black on white, with a 4-module white border, so phones read it."""
+    m = qr_matrix(); quiet = 4; cell = size / (len(m) + 2 * quiet)
+    cr.set_source_rgba(1, 1, 1, a); cr.rectangle(x0, y0, size, size); cr.fill()
+    cr.set_source_rgba(0, 0, 0, a)
+    for r, row in enumerate(m):
+        for c, on in enumerate(row):
+            if on: cr.rectangle(x0 + (c + quiet) * cell, y0 + (r + quiet) * cell, cell + 0.4, cell + 0.4)
+    cr.fill()
+
+
+QR_CORNER = (1.0, 12.2)   # seconds into the shot: in, out (about 10 s fully on screen)
+
+
+def qr_corner(cr, t):
+    """The early Atlas code: top right, silent, over the 'what's real' card at 2:33. Words sit to its left."""
+    a = ease(seg(t, QR_CORNER[0], QR_CORNER[0] + 0.6)) * (1 - ease(seg(t, QR_CORNER[1] - 0.6, QR_CORNER[1])))
+    if a <= 0: return
+    size = 360; x0 = W - 60 - size; y0 = 44
+    draw_qr(cr, x0, y0, size, a)
+    xr = x0 - 32
+
+    def rtext(s_, y, ls):
+        text(cr, s_, xr - tw(cr, s_, ls), y, ls)
+    font(cr, SANS, 16, True); cr.set_source_rgba(*INK2, a); rtext('THE SHIPWRECK ATLAS', y0 + 120, 2.2)
+    font(cr, SANS, 40, True); cr.set_source_rgba(*INK, a); rtext('NO. 25', y0 + 172, 3)
+    cr.set_source_rgba(*RED, a); cr.rectangle(xr - 64, y0 + 196, 64, 4); cr.fill()
+    font(cr, SANS, 14, True); cr.set_source_rgba(*INK2, a)
+    rtext('SCAN THE CODE,', y0 + 238, 1.8); rtext('OR SEE THE DESCRIPTION', y0 + 262, 1.8)
 
 
 def _card(cr, t, d, kv):
@@ -1395,20 +1435,10 @@ _QR = {}
 
 
 def qr_shot(cr, t, d, kv):
-    import segno
     ground(cr); gridlines(cr, 0.03)
-    url = 'https://greatlakesfiles.gumroad.com/l/shipwreck-atlas'
-    if 'm' not in _QR:
-        q = segno.make(url, error='m'); _QR['m'] = [[bool(c) for c in row] for row in q.matrix]
-    m = _QR['m']; nmod = len(m); size = 580; quiet = 4; cell = size / (nmod + 2 * quiet)
-    x0, y0 = W - 160 - size, H / 2 - size / 2
+    size = 580; x0, y0 = W - 160 - size, H / 2 - size / 2
     a = ease(seg(t, 0.3, 0.9))
-    cr.set_source_rgba(1, 1, 1, a); cr.rectangle(x0, y0, size, size); cr.fill()
-    cr.set_source_rgba(0, 0, 0, a)
-    for r, row in enumerate(m):
-        for c, on in enumerate(row):
-            if on: cr.rectangle(x0 + (c + quiet) * cell, y0 + (r + quiet) * cell, cell + 0.4, cell + 0.4)
-    cr.fill()
+    draw_qr(cr, x0, y0, size, a)
     font(cr, SANS, 22, True); cr.set_source_rgba(*INK2, a); text(cr, 'THE GREAT LAKES SHIPWRECK ATLAS', 200, 380, 2.4)
     font(cr, SANS, 76, True); cr.set_source_rgba(*INK, a); text(cr, 'NO. 25', 200, 480, 4)
     font(cr, SANS, 30, True); cr.set_source_rgba(*INK, a); text(cr, 'THE CARL D. BRADLEY', 200, 540, 3)

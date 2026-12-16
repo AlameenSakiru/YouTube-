@@ -43,7 +43,7 @@ G|-|the ships that carried it belonged|photo; file=rogers-city-steamer-fraser-sh
 G|-|by the nineteen fifties the fleet|card; big=U.S. STEEL; sub=BRADLEY TRANSPORTATION CO.  ·  MICHIGAN LIMESTONE DIVISION; src=COAST GUARD RECORD; ASSOCIATED PRESS, 1958; bg=photo:rogers-city-steamer-fraser-shipyard-1978-cc0
 G|-|and the men who sailed the|flow; n=3; z=1.0>1.08
 G|-|so when one of those ships|flow; n=4; z=1.06>1.0
-G|-|before we go on a word|card; tags=1
+G|-|before we go on a word|card; tags=1; qr=corner
 G|-|in november nineteen fifty eight one|flow; n=5; z=1.0>1.08
 G|-|her master was captain roland bryan|card; big=CAPT. ROLAND BRYAN, 52; sub=MASTER  ·  LOUDONVILLE, NEW YORK; bg=flow:16
 G|-|her first mate was elmer fleming|card; big=ELMER FLEMING, 43; sub=FIRST MATE  ·  ROGERS CITY; bg=flow:17
