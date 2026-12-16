@@ -7,7 +7,7 @@ Everything here was drawn from scratch for Last Sounding:
 - **Size:** every still is 3840×2160.
 - **To rebuild:** run `tools/make_maps_v03.py`, `tools/make_cards_v03.py` and `tools/make_motion_v03.py` (each file's header says how).
 - **Brand sting:** `motion/v00_sting_3s.mp4` is the same one used in videos 01 and 02.
-- **Sounding-line clips:** `motion/v01_sounding-line_30s.mp4` (the opening) and `motion/v10_sounding-line_10s.mp4` (chapter 10). A line drops to the seabed, about 180 feet down. They show no ship, no wreck and no diver, and are labelled ILLUSTRATION.
+- **Sounding-line clips:** `motion/v01_sounding-line_22s.mp4` (the opening, after the bow photo) and `motion/v10_sounding-line_10s.mp4` (chapter 10). A line drops to the seabed, about 180 feet down. They show no ship, no wreck and no diver, and are labelled ILLUSTRATION.
 
 | Folder | What's in it |
 |---|---|

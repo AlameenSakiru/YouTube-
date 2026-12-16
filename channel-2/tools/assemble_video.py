@@ -51,6 +51,7 @@ OW, OH = 1920, 1080
 SECTION_GAP = 3.0
 PAUSE_GAP = 1.0
 LAST_PAUSE_GAP = 4.0
+OPEN_CARD = True  # a chapter card (and 3 s of silence) before the first line
 END_SCREEN_MIN = 20.0
 XF = 0.5  # dissolve between steps inside a shot
 VIDEO = "video-01"
@@ -462,6 +463,8 @@ def build_timeline(script_path, timing):
         if nxt is None:
             continue
         if e["k"] == "section" and e["n"] == "01":
+            if not OPEN_CARD:
+                continue  # the film opens straight on its first picture and the voice: no card, no silence
             gt = 0.0
         else:
             gt = al.gap_point(nxt["seg"]) if nxt["seg"] else nxt["t"] - 0.15
@@ -478,6 +481,8 @@ def build_timeline(script_path, timing):
     shots = []
     for i, e in enumerate(ev):
         if e["k"] == "section":
+            if "gap" not in e:
+                continue
             gt, sec = e["gap"]
             st = remap(gt, include_at=False)
             cards = sorted(glob.glob(os.path.join(MADE, "cards", f"c00_section-{e['n']}_*.png")))
@@ -500,6 +505,8 @@ def build_timeline(script_path, timing):
                     st -= ev[j]["gap"][1]
             # a section card between: never
             shots.append({"start": max(0.0, st - 0.2), "frames": spec, "note": e["text"]})
+    if shots and shots[0]["start"] < 1.0:
+        shots[0]["start"] = 0.0
     # captions
     caps = []
     for e in paras:
@@ -705,7 +712,7 @@ def write_srt(caps, path, total):
 
 def configure(video):
     """Point the build at another film: its folders, and its shot table from tools/shots_vNN.py."""
-    global VIDEO, VID, MADE, ARCH, SHOTS, STAND_INS, MAX_SCALE, END_TITLE, END_LINE, END_BOX, LAST_PAUSE_GAP
+    global VIDEO, VID, MADE, ARCH, SHOTS, STAND_INS, MAX_SCALE, END_TITLE, END_LINE, END_BOX, LAST_PAUSE_GAP, OPEN_CARD
     VIDEO = video
     VID = os.path.join(HERE, "..", video)
     MADE = os.path.join(VID, "images", "made")
@@ -718,6 +725,7 @@ def configure(video):
         END_LINE = getattr(cfg, "END_LINE", END_LINE)
         END_BOX = getattr(cfg, "END_BOX", END_BOX)
         LAST_PAUSE_GAP = getattr(cfg, "LAST_PAUSE_GAP", LAST_PAUSE_GAP)
+        OPEN_CARD = getattr(cfg, "OPEN_CARD", True)
 
 
 def main(voice, timing, work, out_mp4, draft=False):

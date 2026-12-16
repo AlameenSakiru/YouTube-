@@ -2,7 +2,7 @@
 
 usage: python3 make_motion_v03.py OUT_DIR
 Writes, under OUT_DIR/motion/:
-  v01_sounding-line_30s.mp4  the opening: a sounding line drops through dark water to the seabed,
+  v01_sounding-line_22s.mp4  the opening: a sounding line drops through dark water to the seabed,
                              about 180 feet down, off Destin, Florida, on 11 November 2026.
   v10_sounding-line_10s.mp4  chapter 10: the same line drops to 180 ft and stops.
 No ship, no wreck, no diver: the depth is the only fact either clip shows
@@ -101,7 +101,7 @@ def with_alpha(lay, a):
     return Image.merge("RGBA", (r, g, b, al.point(lambda v: int(v * max(0.0, a)))))
 
 
-def sounding_line(path, dur, t_drop0, t_drop1, card=None, labels=()):
+def sounding_line(path, dur, t_drop0, t_drop1, card=None, labels=(), card_t=0.6, fade_in=True):
     """labels: (time, layer) pairs that fade in after the landing."""
     bg = water()
     ray = rays()
@@ -140,9 +140,9 @@ def sounding_line(path, dur, t_drop0, t_drop1, card=None, labels=()):
             if t > t0:
                 img.alpha_composite(with_alpha(lay, ease((t - t0) / 0.9)))
         if card is not None:
-            img.alpha_composite(with_alpha(card, ease((t - 0.6) / 1.4)))
+            img.alpha_composite(with_alpha(card, ease((t - card_t) / 1.4)))
         img = img.convert("RGB")
-        if t < 1.0:
+        if fade_in and t < 1.0:
             img = Image.blend(Image.new("RGB", (W, H), (0, 0, 0)), img, ease(t / 1.0))
         clip.add(img)
     clip.close()
@@ -156,9 +156,10 @@ def build(out):
     upright = text_layer([("LANDED UPRIGHT", font(COND, 72), PALE, 14, 0)], lx, ly - 330)
     card = text_layer([("Off Destin, Florida", font(SERIF, 150), PALE, 0, 0),
                        ("11 NOVEMBER 2026", font(COND, 66), WARM, 14, 120)], 620, 640)
-    # opening: lands at 23 s, as the narration reaches "a hundred and eighty feet down"
-    sounding_line(os.path.join(mdir, "v01_sounding-line_30s.mp4"), 30.0, 3.0, 23.0, card,
-                  [(23.3, depth), (26.4, upright)])
+    # opening: follows the photo of her bow (about 8 s in), so it starts mid-scene with no fade from black.
+    # The line drops as the narration says "went under" and lands on "about 180 feet down".
+    sounding_line(os.path.join(mdir, "v01_sounding-line_22s.mp4"), 22.0, 0.4, 15.2, card,
+                  [(15.5, depth), (18.9, upright)], card_t=0.2, fade_in=False)
     gone = text_layer([("11 NOVEMBER 2026", font(COND, 72), PALE, 14, 0),
                        ("BY ABOUT 9 P.M. LOCAL TIME", font(COND_M, 50), WARM, 10, 80)], lx, ly - 330)
     sounding_line(os.path.join(mdir, "v10_sounding-line_10s.mp4"), 10.0, 0.8, 6.5, None,

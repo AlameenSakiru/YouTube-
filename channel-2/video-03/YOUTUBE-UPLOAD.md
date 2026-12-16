@@ -15,15 +15,15 @@ In 1952 she crossed the Atlantic in 3 days, 10 hours and 40 minutes and took the
 
 Chapters
 0:00 Her last night
-1:28 The man who dreamed her
-4:07 The secret trial
-5:43 The record
-7:50 The jet age
-9:44 Withdrawn
-10:46 Fifty-seven years of waiting
-12:29 The last owners
-14:42 The last tow
-16:49 Her last sounding
+1:26 The man who dreamed her
+4:04 The secret trial
+5:40 The record
+7:47 The jet age
+9:42 Withdrawn
+10:44 Fifty-seven years of waiting
+12:26 The last owners
+14:40 The last tow
+16:46 Her last sounding
 
 Sources
 Okaloosa County: SS United States reef project FAQ and project updates
@@ -44,6 +44,8 @@ SS United States at Pier 82, Philadelphia, January 2012: photos by Jet Lowe, His
 Her interiors, February 1953: Gottscho-Schleisner Collection, Library of Congress (no known restrictions on publication)
 At her pier, New York, November 1964: Angelo Rizzuto, Anthony Angel Collection, Library of Congress (no known restrictions on publication)
 William Francis Gibbs at a Shipping Board meeting, 1924: Harris & Ewing Collection, Library of Congress (no known restrictions on publication)
+"Europe to America" poster, about 1955: John S. Smith for United States Lines, Library of Congress (published without copyright notice)
+A Liberty ship before her launch, Baltimore, 1943: Arthur S. Siegel, Office of War Information, Library of Congress (U.S. government work)
 Maps, charts, the depth diagram and the sounding-line clips are illustrations made by Last Sounding, with Natural Earth data. None shows the reef's exact position.
 
 Narration in this film uses an AI-generated voice.
@@ -83,5 +85,5 @@ SS United States, SS United States sinking, USS United States, SS United States 
 
 - Altered or synthetic content: **Yes** (AI narration voice).
 - Captions: upload `last-sounding-v03.srt` as English.
-- End screen: from 20:36, over the two outlined boxes: video 02 (USS Houston) on the left, subscribe on the right.
+- End screen: from 20:33, over the two outlined boxes: video 02 (USS Houston) on the left, subscribe on the right.
 - Category: Education. Made for kids: No.

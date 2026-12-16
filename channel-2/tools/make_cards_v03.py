@@ -177,6 +177,25 @@ def build(out):
         "o_dining-1953": ("THE FIRST-CLASS DINING ROOM", GOTT),
         "o_cabin-lounge-1953": ("THE CABIN-CLASS LOUNGE", GOTT),
         "o_stateroom-1953": ("A STATEROOM", GOTT),
+        # added in the second cut
+        "o_poster-1955": ("A UNITED STATES LINES POSTER · ABOUT 1955", "JOHN S. SMITH · LIBRARY OF CONGRESS"),
+        "o_liberty-1943": ("A LIBERTY SHIP'S BOW BEFORE HER LAUNCH · BALTIMORE, 1943",
+                           "ARTHUR S. SIEGEL · OFFICE OF WAR INFORMATION · LIBRARY OF CONGRESS"),
+        "o_gibbs-detail-1924": ("WILLIAM FRANCIS GIBBS, CENTRE · 1924", "HARRIS & EWING · LIBRARY OF CONGRESS"),
+        "o_name-2012": ("HER NAME, STILL ON HER HULL · PIER 82 · JANUARY 2012", HAER),
+        "o_hull-2012": ("HER BOW · PIER 82, PHILADELPHIA · JANUARY 2012", HAER),
+        "o_funnels-detail-2012": ("HER FUNNELS · PIER 82 · JANUARY 2012", HAER),
+        "o_pier-2012": ("PIER 82, PHILADELPHIA · JANUARY 2012", HAER),
+        "o_restaurant-detail-2012": ("THE FIRST-CLASS RESTAURANT, STRIPPED · 2012", HAER),
+        "o_nyc-detail-1964": ("NEW YORK · NOVEMBER 1964", "ANGELO RIZZUTO · LIBRARY OF CONGRESS"),
+        "o_lounge2-1953": ("THE OBSERVATION LOUNGE", GOTT),
+        "o_ballroom2-1953": ("THE BALLROOM", GOTT),
+        "o_cabin-cocktail-1953": ("THE CABIN-CLASS COCKTAIL ROOM", GOTT),
+        "o_suite-m69-1953": ("SUITE M69", GOTT),
+        "o_stateroom-s71-1953": ("STATEROOM S71", GOTT),
+        "o_suite-u78-1953": ("SUITE U78", GOTT),
+        "o_writing-1953": ("THE CABIN-CLASS WRITING ROOM", GOTT),
+        "o_cocktail-1953": ("THE COCKTAIL ROOM", GOTT),
     }
     for name, (a, b) in labels.items():
         put(tab(a, b), f"overlays/{name}.png", rgb=False)
