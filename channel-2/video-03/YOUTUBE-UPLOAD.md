@@ -79,7 +79,13 @@ SS United States, SS United States sinking, SS United States reef, SS United Sta
 
 ## Thumbnail
 
-`thumbnail.jpg` (1280×720): "NOW A REEF" over Jet Lowe's 2012 HAER photo of her bow and name at Pier 82 (Library of Congress, U.S. government work), darkened on the left for the text. It's a real photo, unaltered apart from the crop, contrast and the dark gradient. If the DVIDS Norfolk Naval Shipyard photos from 1952 are downloaded, one of them can replace it.
+Text: **SUNK TO SAVE HER?** Two versions, both on real pictures (no AI picture of the ship):
+
+- `thumbnail-sunk-to-save-her-poster.jpg`: the 1955 United States Lines poster (John S. Smith, Library of Congress, published without copyright notice). The poster's own lettering ("Europe to America", "by") is covered with its own sea, and the yellowed paper is colour-corrected. Marked "1955 POSTER".
+- `thumbnail-sunk-to-save-her.jpg`: Jet Lowe's 2012 HAER photo of her bow, with her name on the hull.
+- (`thumbnail.jpg` is the first draft, "NOW A REEF".)
+
+Made with `tools/thumb_v03_poster_clean.py` and `tools/thumb_v03_poster.py`.
 
 ## Settings
 
