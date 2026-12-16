@@ -14,19 +14,19 @@ The Carl D. Bradley and the Michigan Town That Lost 23 Men in One Night
 ## Description
 
 ```
-The Carl D. Bradley broke in two in a Lake Michigan storm on 18 November 1958. Thirty-five men were aboard; two came home. Twenty-three of the men lost were from one small town, Rogers City, Michigan. This film rebuilds the Bradley's last day from the record itself: the U.S. Weather Bureau's own weather map of that morning, the storm rebuilt hour by hour from the ERA5 weather reanalysis, her route from the Coast Guard's 1959 report, and the 1997 survey that finally showed how she lies on the bottom of Lake Michigan: in one piece, as her owners announced, or in two, as the survivors always said.
+The SS Carl D. Bradley shipwreck, 18 November 1958: the freighter broke in two in a Lake Michigan storm. Thirty-five men were aboard; two came home. Twenty-three of the men lost were from one small town, Rogers City, Michigan. This film rebuilds the Bradley's last day from the record itself: the U.S. Weather Bureau's own weather map of that morning, the storm rebuilt hour by hour from the ERA5 weather reanalysis, her route from the Coast Guard's 1959 report, and the 1997 survey that finally showed how she lies on the bottom of Lake Michigan: in one piece, as her owners announced, or in two, as the survivors always said.
 
 How this film was made: real photographs and documents are labelled ARCHIVE or DOCUMENT. The storm maps are labelled DATA: they are drawn by us from ERA5, a modern reanalysis built from the weather observations of the time (not a recording of that day). Diagrams are labelled DIAGRAM. Scenes no camera recorded were made with AI (Google Flow) and are labelled ILLUSTRATION on screen every time. The narration is an AI voice reading a script written and checked against the sources below.
 
 The Carl D. Bradley is No. 25 in our Great Lakes Shipwreck Atlas, a wall map and guidebook of 50 wrecks: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas
 
 0:00 Two maps of one afternoon
-1:20 One town
+1:20 One town: Rogers City
 3:25 The ship
 5:01 A storm crosses the continent
 8:53 The last afternoon
 10:45 The longest night
-12:29 One piece or two
+12:29 The wreck: one piece or two?
 16:46 What came home
 
 Pictures and data:
