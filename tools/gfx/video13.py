@@ -161,7 +161,7 @@ def kenburns(cr, im, t, d, z0, z1, fx, fy, box=(0, 0, W, H), dim=0.0):
     s = max(bw / iw, bh / ih) * z
     cw, ch = bw / s, bh / s
     cx = min(max(fx * iw, cw / 2), iw - cw / 2); cy = min(max(fy * ih, ch / 2), ih - ch / 2)
-    crop = im.resize((int(bw), int(bh)), Image.BICUBIC, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
+    crop = im.transform((int(bw), int(bh)), Image.EXTENT, (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2), Image.BICUBIC, fillcolor=(18, 20, 22))
     cr.save(); cr.rectangle(bx, by, bw, bh); cr.clip()
     cr.set_source_surface(surf_from_pil(crop), bx, by); cr.paint()
     if dim: cr.set_source_rgba(*BG, dim); cr.paint()
