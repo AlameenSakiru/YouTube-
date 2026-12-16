@@ -83,14 +83,17 @@ G|-|she was going home empty|flow; n=10; z=1.05>1.0
 G|-|an empty freighter rides high and|hull; mode=ballast
 G|-|at about ten that night she|route; upto=0
 G|-|gale warnings were up on lake|flow; n=11; z=1.0>1.10
-G|-|according to the coast guard's report|card; big=WHOLE GALE  ·  50-65 MPH; sub=THE FORECAST: FROM THE SOUTH, SHIFTING TO THE SOUTHWEST  ·  WIND AT SAILING 25-35 MPH; src=COAST GUARD MARINE BOARD REPORT, 1959
+G|-|according to the coast guard's report|card; big=25-35 MPH FROM THE SOUTH; sub=THE WIND WHEN SHE SAILED, ABOUT 10 P.M., 17 NOVEMBER; src=COAST GUARD MARINE BOARD REPORT, 1959
+G|-|and the forecast called for a|card; big=WHOLE GALE  ·  50-65 MPH; sub=THE FORECAST: FROM THE SOUTH, SHIFTING TO THE SOUTHWEST; src=COAST GUARD MARINE BOARD REPORT, 1959
 G|-|here is that storm rebuilt from|wx; view=continent; h0=0; h1=12; layers=iso,wind,low
 G|-|a word on how this works|card; explain=1
+G|-|it's called a reanalysis|card; big=REANALYSIS; sub=NOT A RECORDING OF THAT DAY, BUT THE CLOSEST REBUILD OF IT THAT THE RECORDS ALLOW; src=ERA5, COPERNICUS CLIMATE CHANGE SERVICE / ECMWF
 G|-|this is the same low that|wx; view=wide; h0=12; h1=12.5; layers=iso,wind,low; lowlabel=1
 G|-|the map of the time put|doc; file=dwm; view=low; ring=976
 G|-|the rebuilt record puts it at|wx; view=wide; h0=12.5; h1=13; layers=iso,wind,low; lowlabel=1
 G|-|the tighter those lines the stronger|wx; view=wide; h0=13; h1=14; layers=iso,wind,low; spacing=1
 G|-|look back at the old map|doc; file=dwm; view=front
+G|-|when a front like that passes|wx; view=lakes; h0=12; h1=20; layers=iso,wind
 G|-|through the day the storm moved|wx; view=continent; h0=12; h1=26; layers=iso,wind,low,track
 G|-|that front swept east across the|wx; view=lakes; h0=16; h1=24; layers=iso,wind
 G|-|that is the direction of the|wx; view=michigan; h0=24; h1=26; layers=wind,axis
@@ -120,7 +123,7 @@ G|-|about twelve miles southwest of gull|map; view=gull; ring=1
 G|-|within two or three minutes the|hull; mode=break
 G|-|the bow section rolled over and|hull; mode=sink
 G|-|there was a flash of flame|flow; clip=2
-G|-|some of the first newspaper reports|doc; file=star1958; view=front
+G|-|some of the first newspaper reports|doc; file=star1958; view=explode
 G|-|she had not the inquiry found|card; big=NOT AN EXPLOSION; sub=THE FLASH CAME AFTER SHE HAD BROKEN, AS WATER RUSHED INTO HER BOILERS; src=COAST GUARD MARINE BOARD, CONCLUSION 7
 G|-|a few miles away the crew|flow; n=18; z=1.0>1.08
 G|-|her captain turned toward the spot|map; view=gull; ring=1; sartori=1
@@ -145,7 +148,7 @@ G|-|at eight twenty five on the|card; rows=8:25 A.M.  ·  THE RAFT IS LOCATED|8:
 G|-|off high island north and east|flow; n=24; z=1.0>1.08
 G|-|at eight thirty seven the sundew|search; stage=3
 G|-|they had been on the raft|card; big=ABOUT 15 HOURS; sub=ON THE RAFT, FROM DUSK TO 8:37 THE NEXT MORNING
-G|-|that morning rogers city learned what|doc; file=star1958; view=photo
+G|-|that morning rogers city learned what|photo; file=bradley-ap-wirephoto-evening-star-1958-11-19-p1; z=1.12>1.2; fx=0.56; fy=0.42
 G|-|thirty three men were lost twenty|count; n=33; town=23
 G|-|in the days that followed the|card; big=A SORROWING COMMUNITY OF 4,000; src=ASSOCIATED PRESS, 22 NOVEMBER 1958
 G|-|it was the worst shipping disaster|card; big=THE WORST GREAT LAKES SHIPPING DISASTER IN 18 YEARS; src=ASSOCIATED PRESS, 20 NOVEMBER 1958
@@ -180,6 +183,7 @@ G|-|the pictures showed two sections the|wreck; mode=two
 G|-|two pieces just as the survivors|flow; n=30; z=1.0>1.06
 G|-|not everyone is convinced even now|wreck; mode=joined
 G|-|that is the thing about this|card; conflicts=1
+G|-|the depth of the wreck as|wreck; mode=depth
 G|-|if your family has a connection|flow; n=31; z=1.0>1.06
 
 == 8

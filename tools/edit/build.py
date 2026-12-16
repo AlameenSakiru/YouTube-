@@ -424,6 +424,40 @@ def watermark_morgue(path):
     s.write_to_png(path)
 
 
+def chapter_overlay_recon(sec, title):
+    """Video 13 (the reconstruction): a dark band across the top, the chapter number small, the title in Inter, a
+    letter-spaced dateline under it. CHAPTERS values may carry a dateline after a '|'."""
+    import cairo
+    title, _, dateline = title.partition('|')
+    def draw(cr):
+        g = cairo.LinearGradient(0, 0, 0, 250); g.add_color_stop_rgba(0, 0.07, 0.08, 0.09, 0.92); g.add_color_stop_rgba(1, 0.07, 0.08, 0.09, 0)
+        cr.set_source(g); cr.rectangle(0, 0, W, 250); cr.fill()
+        cr.select_font_face('Inter', 0, 1); cr.set_font_size(18)
+        lab = 'CHAPTER %d' % (sec - 1)
+        x = 120
+        for ch in lab:
+            cr.set_source_rgba(1.0, 0.29, 0.2, 1); cr.move_to(x, 92); cr.show_text(ch); x += cr.text_extents(ch).x_advance + 3
+        cr.set_font_size(64); cr.set_source_rgba(0.91, 0.93, 0.93, 1); cr.move_to(118, 160); cr.show_text(title)
+        if dateline:
+            cr.set_font_size(18); x = 122
+            for ch in dateline:
+                cr.set_source_rgba(0.61, 0.64, 0.68, 1); cr.move_to(x, 200); cr.show_text(ch); x += cr.text_extents(ch).x_advance + 2.6
+    return overlay(draw)
+
+
+def watermark_recon(path):
+    """Video 13: the channel name, letter-spaced, small and light, bottom right."""
+    import cairo
+    s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); cr = cairo.Context(s)
+    cr.select_font_face('Inter', 0, 1); cr.set_font_size(15)
+    label = CHANNEL.upper(); w = sum(cr.text_extents(c).x_advance + 2.6 for c in label)
+    x = W - 56 - w; y = H - 44
+    cr.set_source_rgba(0.07, 0.08, 0.09, 0.55); cr.rectangle(x - 12, y - 22, w + 24, 34); cr.fill()
+    for c in label:
+        cr.set_source_rgba(0.75, 0.78, 0.81, 0.85); cr.move_to(x, y); cr.show_text(c); x += cr.text_extents(c).x_advance + 2.6
+    s.write_to_png(path)
+
+
 def chapter_overlay_survey(sec, title):
     """Video 10: the chapter low in the middle, over a sounding line with depth ticks: CHART 03 OF 12."""
     import cairo
@@ -607,6 +641,8 @@ def render_shot(job):
     if g.get('chapter'):
         if FORMAT == 'morgue':
             ch = chapter_overlay_morgue(g['sec'], g['chapter']); ch = (ch[0][:340], ch[1][:340])
+        elif FORMAT == 'reconstruction':
+            ch = chapter_overlay_recon(g['sec'], g['chapter']); ch = (ch[0][:340], ch[1][:340])
         elif FORMAT in ('log', 'survey', 'record'):
             ch = (chapter_overlay_record if FORMAT == 'record' else chapter_overlay_survey if FORMAT == 'survey' else chapter_overlay_log)(g['sec'], g['chapter'])
             ch = (ch[0][H - 400:], ch[1][H - 400:])
@@ -668,11 +704,11 @@ def shots(only=None):
     seq = tl['shots']
     first = {}
     for g in seq:
-        if g['kind'] != 'G' or FORMAT in ('record', 'morgue'): first.setdefault(g['sec'], g['F0'])
+        if g['kind'] != 'G' or FORMAT in ('record', 'morgue', 'reconstruction'): first.setdefault(g['sec'], g['F0'])
     jobs = []
     for k, g in enumerate(seq):
         g = dict(g)
-        if first.get(g['sec']) == g['F0'] and g['sec'] in CHAPTERS and g['sec'] not in CHAPTER_SKIP and (g['kind'] != 'G' or FORMAT in ('record', 'morgue')):
+        if first.get(g['sec']) == g['F0'] and g['sec'] in CHAPTERS and g['sec'] not in CHAPTER_SKIP and (g['kind'] != 'G' or FORMAT in ('record', 'morgue', 'reconstruction')):
             g['chapter'] = CHAPTERS[g['sec']]
         g['last'] = k == len(seq) - 1
         prev = seq[k - 1] if k > 0 else None
@@ -830,7 +866,7 @@ def video(out, to=None):
             f.write("file '%s'\n" % os.path.join(BUILD, 'clips', 'S%04d.mp4' % g['F0']))
     vid = os.path.join(BUILD, 'video-only.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', vid], check=True)
-    wm = os.path.join(BUILD, 'watermark.png'); (watermark_morgue if FORMAT == 'morgue' else watermark_record if FORMAT == 'record' else watermark_survey if FORMAT == 'survey' else watermark_log if FORMAT == 'log'
+    wm = os.path.join(BUILD, 'watermark.png'); (watermark_recon if FORMAT == 'reconstruction' else watermark_morgue if FORMAT == 'morgue' else watermark_record if FORMAT == 'record' else watermark_survey if FORMAT == 'survey' else watermark_log if FORMAT == 'log'
                                               else watermark_casefile if FORMAT == 'casefile' else watermark_png)(wm)
     aud = os.path.join(BUILD, 'mix.wav') if os.path.exists(os.path.join(BUILD, 'mix.wav')) else os.path.join(BUILD, 'voice.wav')
     end_card_start = tl['shots'][-1]['T']
