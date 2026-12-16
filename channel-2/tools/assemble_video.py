@@ -705,7 +705,7 @@ def write_srt(caps, path, total):
 
 def configure(video):
     """Point the build at another film: its folders, and its shot table from tools/shots_vNN.py."""
-    global VIDEO, VID, MADE, ARCH, SHOTS, STAND_INS, MAX_SCALE, END_TITLE, END_LINE, END_BOX
+    global VIDEO, VID, MADE, ARCH, SHOTS, STAND_INS, MAX_SCALE, END_TITLE, END_LINE, END_BOX, LAST_PAUSE_GAP
     VIDEO = video
     VID = os.path.join(HERE, "..", video)
     MADE = os.path.join(VID, "images", "made")
@@ -717,6 +717,7 @@ def configure(video):
         END_TITLE = getattr(cfg, "END_TITLE", END_TITLE)
         END_LINE = getattr(cfg, "END_LINE", END_LINE)
         END_BOX = getattr(cfg, "END_BOX", END_BOX)
+        LAST_PAUSE_GAP = getattr(cfg, "LAST_PAUSE_GAP", LAST_PAUSE_GAP)
 
 
 def main(voice, timing, work, out_mp4, draft=False):

@@ -106,15 +106,21 @@ By about nine o'clock that night, local time, she had disappeared. ✓ [gCaptain
 
 She came to rest about a hundred and eighty feet down. And she landed upright, as if she were still under way. ✓ [Stripes; Fox13; City of Destin via Fox10, 12 Nov 2026: "landed upright"]
 
-> VISUAL: Text card: "SS UNITED STATES · 1952–2026". Then a real photo of her (DVIDS, Norfolk Naval Shipyard, 1952).
+> VISUAL: Text card: "SS UNITED STATES · 1952–2026". Then the HAER photo of her bow and name, Pier 82, Philadelphia, January 2012 (Library of Congress).
 
 Her name was the SS United States.
 
 [PAUSE]
 
+> VISUAL: Library of Congress photo: the United States at her New York pier, November 1964 (Angelo Rizzuto).
+
 Seventy-four years earlier, she had crossed the Atlantic faster than any ocean liner before her. No liner carrying passengers has beaten that crossing since. ✓ [Wikipedia, "Blue Riband": "remains unbroken by any passenger liner"; PhillyVoice: "holds the record to this day"; NPR, March 2024]
 
+> VISUAL: Library of Congress photos of her interiors, February 1953 (Gottscho-Schleisner): observation lounge, ballroom.
+
 Four American presidents sailed on her, before or after their time in office. ✓ [Statue of Liberty–Ellis Island Foundation; SS United States Conservancy, "Fast Facts"] She was built with the help of the U.S. government, so that in a war she could carry an army. ✓ [Stripes, Oct 2026, quoting a retired Navy officer; Marine Link]
+
+> VISUAL: HAER photo, January 2012: Pier 82 from Columbus Avenue.
 
 And then, for fifty-seven years, she went nowhere at all. ✓ [out of service from 1969: Wikipedia; Conservancy. Sunk 2026: above]
 
@@ -122,17 +128,19 @@ So why would anyone sink her?
 
 [PAUSE]
 
+> VISUAL: Three questions appear one by one.
+
 This film answers three questions. What made this ship so special? How did the fastest liner ever built end up rusting at a pier for decades? And why, in the end, was she sent to the bottom on purpose?
 
-To answer the first, we have to go back to a man who had spent most of his life dreaming of this one ship.
-
 > VISUAL: Sting. Title card.
+
+To answer the first, we have to go back to a man who had spent most of his life dreaming of this one ship.
 
 ---
 
 ## 02 · LOG ENTRY · 1950
 
-> VISUAL: Chapter card. Map: Newport News, Virginia (illustration).
+> VISUAL: Chapter card. Library of Congress photo, 1924 (Harris & Ewing): William Francis Gibbs at a Shipping Board meeting, second from right.
 
 His name was William Francis Gibbs. He was born in Philadelphia in 1886. ✓ [Wikipedia; Harvard Magazine, 2012; National Academy of Sciences memoir]
 
@@ -140,29 +148,43 @@ As a boy, he watched a great liner being launched, and he never got over it. ✓
 
 He went to Harvard, but left without a degree. Then, to please his father, he studied law, and worked as a lawyer for two years. ✓ [Wikipedia: left Harvard 1910; Columbia Law School 1911–1913; "practiced law for the next two years at his father's request"; Harvard Magazine]
 
+> VISUAL: Typed quote slip (FreeMono): "I studied engineering at night out of books. That's the way to really learn things—by yourself." · William Francis Gibbs, quoted in Harvard Magazine, 2012.
+
 All the while, he was teaching himself to design ships, from books, at night. "That's the way to really learn things," he said later, "by yourself." ✓ [Harvard Magazine, quoting Gibbs: "I studied engineering at night out of books ... That's the way to really learn things—by yourself"; Wikipedia: "self-taught naval architect"]
 
-> VISUAL: Typed quote slip (FreeMono): "I studied engineering at night out of books. That's the way to really learn things—by yourself." · William Francis Gibbs, quoted in Harvard Magazine, 2012.
+> VISUAL: Card: 1922 · the Gibbs brothers' firm, later Gibbs & Cox.
 
 In 1922, he and his younger brother, Frederic, started their own ship-design firm. It became Gibbs and Cox. ✓ [Wikipedia: "Gibbs Brothers" 1922, renamed Gibbs & Cox 1929; Fortune, 1957: "founded, owned, and run by himself and his younger brother Frederic"]
 
+> VISUAL: Card: the firm's wartime ships.
+
 During the Second World War, the firm drew the plans for thousands of American ships: destroyers, landing ships, tankers, and the famous Liberty ships, built faster than the enemy could sink them. ✓ [Wikipedia, "Gibbs & Cox"; Harvard Magazine: "a means to mass-produce Liberty Ship cargo vessels faster than the enemy could sink them"; Time, 1940s]
+
+> VISUAL: Card: the ship he really wanted.
 
 But the ship he really wanted to build was a liner. In 1957, Fortune magazine called his feelings for her a love affair. ✓ [Fortune, 1957: "The Love Affair of William Francis Gibbs"; Harvard Magazine]
 
-> VISUAL: DVIDS Norfolk Naval Shipyard photos, November 1952 (images 7524091–7524095), if their credits check out.
+> VISUAL: Map: Newport News, Virginia (illustration). Then the DVIDS Norfolk Naval Shipyard photos, November 1952 (images 7524091–7524095), if their credits check out.
 
 She was built at Newport News, in Virginia, between 1950 and 1952. ✓ [DVIDS, Norfolk Naval Shipyard history, 2022; WHYY/PlanPhilly history PDF]
+
+> VISUAL: Card: FIRE · Morro Castle, 1934 · Normandie, 1942.
 
 Two things shaped her.
 
 The first was fire. Gibbs had seen what fire could do to a passenger ship: the liner Morro Castle, which burned off New Jersey in 1934, and the great French liner Normandie, which caught fire at her pier in New York in 1942. ✓ [Wikipedia (both, as influences on Gibbs); Harvard Magazine/biographical account: "deeply affected by the 1934 burning of the S.S. Morro Castle"; Normandie fire at her New York pier: Wikipedia]
 
+> VISUAL: Library of Congress photos, February 1953 (Gottscho-Schleisner): staircase, A deck foyer, corridor.
+
 So he built a ship with almost no wood in her at all. ✓ [Wikipedia; Smithsonian] Her furniture was aluminum. Her fabrics and paints were made to resist fire. ✓ [Popular Science, 1952: "furniture is aluminum", "both fabrics and paints are fire-retardant"; Wikipedia]
 
 The only wooden things on board, the story goes, were the butchers' blocks in the galley and the pianos, and even those were made from a special fire-resistant mahogany. ✓ [Smithsonian; Wikipedia]
 
+> VISUAL: HAER photo, 2012: her aluminium funnels and mast. Card: 8,000–10,000 tons saved.
+
 To keep her light, her upper structure and her two great funnels were made of aluminum, not steel. ✓ [MARAD heritage page; Wikipedia] By the estimate of the government's own Maritime Administration, that saved eight to ten thousand tons. ✓ [MARAD: "saved 8,000-10,000 tons of weight". One source, attributed]
+
+> VISUAL: Card: THE COLD WAR · about $79 million · the government paid more than two-thirds.
 
 The second thing that shaped her was the Cold War.
 
@@ -178,19 +200,25 @@ That's why so much about her was kept quiet. And the biggest secret of all was h
 
 ## 03 · LOG ENTRY · 10 JUNE 1952
 
-> VISUAL: Chapter card. Dark card with the speed figure.
+> VISUAL: Chapter card. Dark card: 10 June 1952, full-power trial, result kept secret.
 
 On the tenth of June, 1952, before she had carried a single paying passenger, she was taken out to sea for her full-power trial. ✓ [Wikipedia; National Interest]
 
 The figure from that day was not made public. The Navy treated her top speed as a secret. ✓ [Invention & Technology: the Navy considered her maximum speed "top secret"; Slashgear: "classified throughout the '60s"]
 
+> VISUAL: Figure card: a little over 38 knots, about 44 mph.
+
 Years later, the number came out. On that trial run, she had reached a little over thirty-eight knots. That's about forty-four miles an hour. ✓ [Wikipedia: 38.32 knots; John R. Kane, "The Speed of the S.S. United States", 1978 (TRID): 38.3 knots on builder's trials]
+
+> VISUAL: Card: one knot = one nautical mile an hour.
 
 A knot is one nautical mile an hour, the way speed is measured at sea. Forty-four miles an hour doesn't sound fast for a car. But this was a ship nearly a thousand feet long, weighing tens of thousands of tons, pushing through the open Atlantic. ✓ [length: Visit Florida; shiphistory.org. Weight: Smithsonian, "the 53,330-ton SS United States"]
 
-> VISUAL: Text card: "Trial run, 10 June 1952: a little over 38 knots (about 44 mph)".
+> VISUAL: Text card: "Trial run, 10 June 1952: a little over 38 knots" · 43 or 45 knots: claims the records don't prove.
 
 You'll sometimes hear bigger numbers: forty-three knots, even forty-five. ✓ [Wikipedia mentions a leaked 43-knot claim; Stripes cites Conservancy claims of 45 knots] Those are claims, and the records we could check don't prove them. What the records do show is enough. No other liner of her day could match her. ✓ [her 1952 records, below]
+
+> VISUAL: Card: her war never came.
 
 She was never needed as a troopship. ✓ [Wikipedia; Marine Link] Her war never came.
 
@@ -212,31 +240,43 @@ But all that came after the voyage that made her famous.
 
 On the third of July, 1952, the SS United States sailed from Pier 86 in New York on her maiden voyage. ✓ [Guinness World Records: "between July 3 and 7, 1952"; Wikipedia; Conservancy and Columbia Magazine (Pier 86)] Big crowds came to see her off. ✓ [Conservancy; Columbia Magazine; Shipping Tandy. The estimates differ widely, so the film gives no number]
 
-Her captain was Harry Manning. ✓ [Wikipedia; Statue of Liberty–Ellis Island Foundation] Born in Germany in 1897, he had become one of America's best-known merchant officers. And in 1937, he had flown as navigator for Amelia Earhart, on her first attempt to fly around the world. ✓ [Wikipedia, "Harry Manning": born Hamburg, 3 Feb 1897; TIGHAR biography; both on the Earhart flight]
-
 > VISUAL: Text card: "Captain Harry Manning · navigator on Amelia Earhart's first round-the-world attempt, 1937".
 
-For years, the fastest ships across the Atlantic had been European: above all the British liner Queen Mary. ✓ [Wikipedia, "Blue Riband"; PhillyVoice] The unofficial title for the fastest crossing was called the Blue Riband. ✓ [Wikipedia; Guinness]
+Her captain was Harry Manning. ✓ [Wikipedia; Statue of Liberty–Ellis Island Foundation] Born in Germany in 1897, he had become one of America's best-known merchant officers. And in 1937, he had flown as navigator for Amelia Earhart, on her first attempt to fly around the world. ✓ [Wikipedia, "Harry Manning": born Hamburg, 3 Feb 1897; TIGHAR biography; both on the Earhart flight]
 
 > VISUAL: Text card: "THE BLUE RIBAND: the unofficial title for the fastest Atlantic crossing by a passenger liner".
 
+For years, the fastest ships across the Atlantic had been European: above all the British liner Queen Mary. ✓ [Wikipedia, "Blue Riband"; PhillyVoice] The unofficial title for the fastest crossing was called the Blue Riband. ✓ [Wikipedia; Guinness]
+
+> VISUAL: Chart: the eastbound record (illustration).
+
 The United States crossed from the Ambrose light vessel, off New York, to the Bishop Rock lighthouse, off the southwest tip of England, in three days, ten hours and forty minutes. ✓ [Guinness World Records: "from the Ambrose light vessel to the Bishop Rock lighthouse"; Wikipedia; time also NPR, 2024, and PhillyVoice]
+
+> VISUAL: Card: 3 days, 10 hours, 40 minutes · about ten hours faster than Queen Mary (1938).
 
 That was about ten hours faster than the Queen Mary's record, set in 1938. ✓ [PhillyVoice; NPR; Wikipedia]
 
 She was the first American ship to hold the Blue Riband in about a hundred years. ✓ [Maritime Reporter, Feb 2014: "the first American ship in 100 years"; Wikipedia, "Blue Riband": the last American holder before her was the Collins liner Baltic, in the 1850s]
 
+> VISUAL: Chart: the westbound record (illustration).
+
 On the way home, she set the westbound record too: three days, twelve hours and twelve minutes. ✓ [Maritime Reporter, Feb 2014; Wikipedia]
+
+> VISUAL: Typed card: "18 July 1952 · Ticker-tape parade, Broadway · Commodore Harry Manning and the crew of the SS United States". (NYC Municipal Archives photos are not federal: use only if their terms allow.)
 
 According to one account, fireboats sprayed arches of water as she came back into New York, and thousands of people lined the waterfront. ✓ [Maritime Reporter, Feb 2014. One source, attributed]
 
 On the eighteenth of July, Captain Manning and his crew marched up Broadway in a ticker-tape parade, the honour New York gives to its heroes. ✓ [NYC Municipal Archives: "marched up Broadway with his crew to celebrate a new transatlantic speed record", with a photo captioned "ticker-tape parade, Broadway, July 18, 1952"; Wikipedia, "List of ticker-tape parades in New York City": 18 July 1952; Maritime Reporter]
 
-> VISUAL: Typed card: "18 July 1952 · Ticker-tape parade, Broadway · Commodore Harry Manning and the crew of the SS United States". (NYC Municipal Archives photos are not federal: use only if their terms allow.)
+> VISUAL: Card: 1952 · the record still stands.
 
 And here is the remarkable part. That 1952 record still stands. ✓ [Wikipedia, "Blue Riband"; PhillyVoice]
 
+> VISUAL: Card: 1990 · a catamaran ferry on its delivery trip, no paying passengers.
+
 There is an argument about this, and it's fair to say so. In 1990, a brand-new high-speed catamaran ferry crossed faster, on its delivery trip with no paying passengers on board. A different trophy has gone to boats like it since. ✓ [Guinness via Maritime Reporter: "an empty wave-piercing catamaran passenger/car ferry", 1990; Wikipedia, "Blue Riband", on the Hales Trophy]
+
+> VISUAL: Card: the fastest ocean liner ever built.
 
 But none of them was an ocean liner carrying passengers on a regular Atlantic service. Among ocean liners, she is still the fastest ever built. ✓ [Wikipedia, "Blue Riband": the historian Arnold Kludas "dismisses any claims since the United States won", because none of the later "winners" carried passengers; PhillyVoice]
 
@@ -244,21 +284,25 @@ But none of them was an ocean liner carrying passengers on a regular Atlantic se
 
 ## 05 · LOG ENTRY · 1952–1969
 
-> VISUAL: Chapter card. Archive photos of her in service, if free ones are found; otherwise typed cards in the passenger-list style (FreeMono, like Video 02's quote slips).
+> VISUAL: Chapter card. Library of Congress photos: New York, 1964 (Rizzuto); observation lounge, 1953 (Gottscho-Schleisner).
 
 For the next seventeen years, she was the pride of the American merchant fleet. ✓ [service 1952–1969: CBS; Wikipedia]
 
+> VISUAL: Typed card: "About 1,900 passengers · about 900 crew · three classes: First, Cabin, Tourist".
+
 She could carry about nineteen hundred passengers, looked after by a crew of about nine hundred. ✓ [Popular Science: 1,928 passengers and 900 crew; Wikipedia. Other sources give 1,972 or 1,984 passengers, so the narration says "about"]
+
+> VISUAL: Library of Congress photos, 1953 (Gottscho-Schleisner): first-class dining room, cabin lounge, stateroom U141.
 
 Like the great liners before her, she was divided into three classes: first class, cabin class and tourist class, each with its own dining rooms and lounges. ✓ [Wikipedia; beyondships]
 
-> VISUAL: Typed card: "About 1,900 passengers · about 900 crew · three classes: First, Cabin, Tourist".
+> VISUAL: Typed card: "Passengers included: Harry S. Truman · Dwight D. Eisenhower · Senator John F. Kennedy (1955) · Bill Clinton (1968) · Marilyn Monroe · Salvador Dalí".
 
 Her passengers included Harry Truman, Dwight Eisenhower, and John F. Kennedy, who crossed on her in 1955, while he was still a senator. ✓ [Statue of Liberty–Ellis Island Foundation; Conservancy] In 1968, a young student named Bill Clinton sailed on her to England, on his way to Oxford as a Rhodes Scholar. ✓ [Statue of Liberty–Ellis Island Foundation; Conservancy, "Fast Facts"]
 
 Marilyn Monroe sailed on her, and so did the painter Salvador Dalí. ✓ [Columbia Magazine; Statue of Liberty–Ellis Island Foundation] Walt Disney's studio filmed scenes for its 1962 comedy "Bon Voyage!" on board. ✓ [Turner Classic Movies; AFI Catalog: location scenes "filmed on the S.S. United States"]
 
-> VISUAL: Typed card: "Passengers included: Harry S. Truman · Dwight D. Eisenhower · Senator John F. Kennedy (1955) · Bill Clinton (1968) · Marilyn Monroe · Salvador Dalí".
+> VISUAL: Figure card: more than 900,000 passengers by 1970.
 
 By 1970, according to the U.S. Naval Institute's journal, more than nine hundred thousand passengers had travelled on her. ✓ [USNI Proceedings, March 1970. One source, attributed]
 
@@ -268,9 +312,13 @@ But while she was setting records at sea, something was changing over her head.
 
 In October 1958, the first jet airliners began carrying passengers across the Atlantic. ✓ [Guinness World Records, "First transatlantic jet service": BOAC Comet 4, 4 October 1958; Flightglobal; IEEE Spectrum: Pan Am Boeing 707, 26 October 1958] A crossing that took her three and a half days now took a few hours.
 
+> VISUAL: Card: fewer passengers, higher costs: wages, fuel, strikes.
+
 At first, she still sailed full in the summer. ✓ [Conservancy, "The Glory Years": "operated at capacity during the summer high season"] But as the 1960s went on, more and more travellers chose to fly. ✓ [Conservancy; Wikipedia: "By 1958 the ship started to lose passengers to the airlines"]
 
 Her costs went the other way. Her crew's wages rose, and so did the price of fuel. ✓ [Wikipedia; WHYY/PlanPhilly PDF] There were strikes, and each one made her a little less reliable in the eyes of travellers. ✓ [Wikipedia: "a series of strikes damaged the ship's reputation for dependability"; Maritime Reporter, 1980, on tug strikes] One history says that on some crossings, there were more crew on board than paying passengers. ✓ [one source, attributed]
+
+> VISUAL: Card: United States Lines, losing money on her.
 
 By the end of the 1960s, the company that ran her, United States Lines, was losing money on her. ✓ [Wikipedia: "By 1969 the losses became unsustainable"; Conservancy, "History: Retirement"]
 
@@ -278,13 +326,13 @@ By the end of the 1960s, the company that ran her, United States Lines, was losi
 
 ## 06 · LOG ENTRY · NOVEMBER 1969
 
-> VISUAL: Chapter card.
+> VISUAL: Chapter card. Card: November 1969 · Newport News · her yearly overhaul.
 
 In November 1969, she went into the shipyard at Newport News for her usual yearly overhaul. ✓ [Wikipedia; Conservancy, "History: Retirement"; USNI Proceedings, March 1970]
 
-While she was there, the company announced that she would not sail again. ✓ [Wikipedia; Conservancy] It came without warning. The Navy's own journal said she had been withdrawn "abruptly and permanently". ✓ [USNI Proceedings, March 1970: "abruptly and permanently withdrawn from service"; Wikipedia: "withdrawn from service in a surprise announcement"]
-
 > VISUAL: Typed quote slip: "abruptly and permanently withdrawn from service" · U.S. Naval Institute Proceedings, March 1970.
+
+While she was there, the company announced that she would not sail again. ✓ [Wikipedia; Conservancy] It came without warning. The Navy's own journal said she had been withdrawn "abruptly and permanently". ✓ [USNI Proceedings, March 1970: "abruptly and permanently withdrawn from service"; Wikipedia: "withdrawn from service in a surprise announcement"]
 
 > VISUAL: Subscribe card (small, lower third, 4 s).
 
@@ -296,9 +344,11 @@ She was still, on paper, a reserve troopship.
 
 [PAUSE]
 
+> VISUAL: Text card: "1978: the Navy says she has no further military value. The government sells her."
+
 But by 1978, the Navy had decided she no longer had any military value, and the government put her up for sale. ✓ [Wikipedia; WHYY/PlanPhilly PDF]
 
-> VISUAL: Text card: "1978: the Navy says she has no further military value. The government sells her."
+> VISUAL: Library of Congress photo, 1924: Gibbs. Card: William Francis Gibbs, 1886–1967.
 
 William Francis Gibbs never saw any of this. He had died in 1967, two years before his ship was taken out of service. ✓ [Wikipedia (1886–1967); National Academy of Sciences memoir]
 
@@ -306,57 +356,75 @@ William Francis Gibbs never saw any of this. He had died in 1967, two years befo
 
 ## 07 · LOG ENTRY · 1984–2010
 
-> VISUAL: Chapter card.
+> VISUAL: Chapter card. HAER photo, 2012: her port side at Pier 82 (a ship with no future).
 
 Over the next thirty years, she passed from one owner to another. Each had a plan to bring her back: as a cruise ship, a floating hotel, or something else. None of the plans worked. ✓ [Wikipedia; Conservancy]
 
-In 1984, after one owner's money ran out, her furniture and fittings were sold at auction in Norfolk to pay his debts: thousands of lots, from chairs to artwork. ✓ [UPI, 8 Oct 1984; Maritime Reporter, Sept 1984 (auction 8–14 October 1984 at Norfolk International Terminal); WHYY ("3,500 lots"); Wikipedia (owner Richard Hadley's financing collapsed)]
-
 > VISUAL: Typed card: "October 1984 · Norfolk, Virginia · Her furniture and art sold at auction" · UPI; Maritime Reporter.
 
+In 1984, after one owner's money ran out, her furniture and fittings were sold at auction in Norfolk to pay his debts: thousands of lots, from chairs to artwork. ✓ [UPI, 8 Oct 1984; Maritime Reporter, Sept 1984 (auction 8–14 October 1984 at Norfolk International Terminal); WHYY ("3,500 lots"); Wikipedia (owner Richard Hadley's financing collapsed)]
+
+> VISUAL: Card: asbestos.
+
 What was left inside her was full of asbestos, a fireproof material known by then to be dangerous. ✓ [Wikipedia; CBS]
+
+> VISUAL: Chart: 1992–1996, to Turkey, to Ukraine and back to Philadelphia (illustration).
 
 In 1992, a new owner bought her at auction for two point six million dollars. ✓ [Wikipedia; Mobile Bay Magazine: "$2.6 million in April 1992"] That summer, she was towed across the ocean she used to cross in three days, to a shipyard at Tuzla, near Istanbul, in Turkey. ✓ [Mobile Bay Magazine ("towed to Turkey two months later"); Sea History, 2004 (Tuzla)]
 
 There were protests over her asbestos, and Greenpeace campaigned against the work being done there. ✓ [Sea History, 2004: "After Greenpeace protests ... United States had to be towed to Sevastopol"; Green Left Weekly, "US asbestos bound for Turkey"] So she was towed on, to Sevastopol, in Ukraine. ✓ [Wikipedia; Sea History]
 
-In 1993 and 1994, workers at Sevastopol stripped out the asbestos, and with it, almost everything that was left of her interior. ✓ [Wikipedia: "asbestos removal which lasted from 1993 to 1994"; AP via Washington Times, 2011: "gutted"; Sea History: the interiors were gutted "to the bulkhead"]
+> VISUAL: HAER photo, 2012: the stripped first-class restaurant.
 
-In 1996, she was towed to Philadelphia, and tied up at Pier 82 on the Delaware River. ✓ [Conservancy, "History: Retirement"; CBS; Wikipedia]
+In 1993 and 1994, workers at Sevastopol stripped out the asbestos, and with it, almost everything that was left of her interior. ✓ [Wikipedia: "asbestos removal which lasted from 1993 to 1994"; AP via Washington Times, 2011: "gutted"; Sea History: the interiors were gutted "to the bulkhead"]
 
 > VISUAL: Map: Philadelphia, Delaware River, Pier 82 marked (illustration).
 
+In 1996, she was towed to Philadelphia, and tied up at Pier 82 on the Delaware River. ✓ [Conservancy, "History: Retirement"; CBS; Wikipedia]
+
+> VISUAL: Card: 2003 · Norwegian Cruise Line · a plan for Hawaii.
+
 Even there, the plans kept coming. In 2003, Norwegian Cruise Line bought her, with the idea of rebuilding her for cruises around Hawaii. ✓ [WHYY; Columbia Magazine; ABC News: "sought to restore it for cruises to Hawaii"] But the cost of rebuilding her proved too great. ✓ [ABC News: "The expense of retrofitting proved too great"; Wikipedia]
 
-By 2009, Norwegian was trying to sell her. When no buyer came forward, scrapyards were invited to bid. ✓ [WHYY, Feb 2009; Wikipedia: "NCL began accepting bids from scrappers"]
-
 > VISUAL: Text card: "2009: her owner takes bids from scrapyards".
+
+By 2009, Norwegian was trying to sell her. When no buyer came forward, scrapyards were invited to bid. ✓ [WHYY, Feb 2009; Wikipedia: "NCL began accepting bids from scrappers"]
 
 ---
 
 ## 08 · LOG ENTRY · 2011–2024
 
-> VISUAL: Chapter card.
+> VISUAL: Chapter card. Figure card: February 2011, sold for $3 million (a scrapyard had offered nearly $6 million).
 
 A scrapyard offered nearly six million dollars. ✓ [Wikipedia: "an offer of nearly $6 million from scrappers"; AP via Washington Times, 2011 (the scrap threat)] Instead, Norwegian sold her for three million to a nonprofit group, the SS United States Conservancy, whose aim was to save her. ✓ [Wikipedia; Maritime Reporter, Feb 2014 ("purchase ($3M)")] A Philadelphia businessman, Gerry Lenfest, gave the money to buy her. The sale went through in February 2011. ✓ [WHYY, "Lenfest keeps Big U alive"; AP via Washington Times, 2 Feb 2011; Maritime Reporter]
 
+> VISUAL: Card: Susan Gibbs, the designer's granddaughter.
+
 The Conservancy's president and co-founder was Susan Gibbs: the granddaughter of the man who had designed her. ✓ [Conservancy board page; Inquirer, Jan 2024; CBS, Oct 2015 (then executive director); Columbia Magazine]
 
+> VISUAL: HAER photo, 2012: her bow at Pier 82.
+
 For years, the Conservancy raised money, drew up plans, and talked to developers. ✓ [Conservancy; Wikipedia]
+
+> VISUAL: Text card: "Feb 2016: a cruise line agrees to bring her back to sea · Aug 2016: plan cancelled" · Conservancy; Maritime Executive.
 
 In February 2016, it looked as though she was saved. A cruise company, Crystal Cruises, signed a deal to buy her and put her back into service, as a modern cruise ship. ✓ [Conservancy news release, 4 Feb 2016; Maritime Executive; Marine Log] The company said the work could cost around seven hundred million dollars. ✓ [Maritime Executive; TravelPulse; CBS] It even talked of her sailing again by 2018. ✓ [Marine Log; Philadelphia Magazine]
 
 Six months later, it was over. In August 2016, Crystal said its study had found the plan wouldn't work. ✓ [Maritime Executive, "Crystal cancels SS United States restoration"; gCaptain; CBS Philadelphia] The ship went back to waiting.
 
-> VISUAL: Text card: "Feb 2016: a cruise line agrees to bring her back to sea · Aug 2016: plan cancelled" · Conservancy; Maritime Executive.
+> VISUAL: Card: August 2021 · rent doubled, $850 to $1,700 a day.
 
 Then came a fight over rent. In August 2021, the company that owned Pier 82 doubled her rent, from eight hundred and fifty dollars a day to seventeen hundred. ✓ [PBS NewsHour; NPR, March 2024; Inquirer, Jan 2023] The Conservancy said the increase wasn't allowed under their agreement, and kept paying the old rate. The landlord ended the lease, and the case went to a federal court. ✓ [NPR; Inquirer; ABC News]
 
-In June 2024, the judge split the difference. The landlord couldn't charge the higher rent, she ruled, but it did have the right to end the lease. The ship had to leave the pier by September. ✓ [Inquirer, 14 June 2024: "must leave its South Philadelphia berth by mid-September"; WHYY: the landlord "couldn't collect the increased rent" but "did have the right to terminate"; Axios]
-
 > VISUAL: Text card: "June 2024: a federal court orders the ship to leave Pier 82."
 
+In June 2024, the judge split the difference. The landlord couldn't charge the higher rent, she ruled, but it did have the right to end the lease. The ship had to leave the pier by September. ✓ [Inquirer, 14 June 2024: "must leave its South Philadelphia berth by mid-September"; WHYY: the landlord "couldn't collect the increased rent" but "did have the right to terminate"; Axios]
+
+> VISUAL: Card: scrapped, or taken in one piece.
+
 With nowhere to go, the Conservancy faced a choice: let her be scrapped, or find someone who would take her in one piece. ✓ [USNI, Sept 2024; CBS: the Conservancy and the county called sinking her the only way to keep her from being scrapped]
+
+> VISUAL: Map: Okaloosa County, Florida (illustration). Card: $1 million, to sink her as an artificial reef.
 
 Someone did. Okaloosa County, in Florida, offered to buy her for one million dollars. Not to sail her, or to restore her, but to sink her, as an artificial reef. ✓ [Inquirer, 3 Sept 2024; Axios; 6abc]
 
@@ -366,17 +434,21 @@ In October 2024, the deal was done. ✓ [6abc; USNI, Oct 2024: title transfer ce
 
 ## 09 · LOG ENTRY · 19 FEBRUARY 2025
 
-> VISUAL: Chapter card. Chart: the tow from Philadelphia, down the Atlantic coast, around Florida, to Mobile (illustration). Real photos of the departure only if DVIDS or the Coast Guard has any.
+> VISUAL: Chapter card. Typed quote slip: "may not have suitable stability for the intended transit" · U.S. Coast Guard, December 2024, as reported by the AP.
 
 Even leaving Philadelphia was a struggle.
 
 The tow was first planned for late 2024. But in December, the Coast Guard stopped it. It said the ship "may not have suitable stability for the intended transit", and called her a hazard to the port. ✓ [Military.com/AP, 20 Dec 2024 (quote); Yahoo/6abc]
 
+> VISUAL: Card: tests accepted, January 2025 · departure dates come and go.
+
 Engineers ran tests on her ballast and her structure. The Coast Guard accepted the tests in January, then asked for more detail on how the tow would be done. ✓ [Inquirer, 6 Feb 2025; CBS Philadelphia] Departure dates came and went. ✓ [Maritime Executive; PhillyVoice]
+
+> VISUAL: Chart: the Delaware River from Pier 82 to the sea (illustration).
 
 On the nineteenth of February, 2025, tugboats finally pulled her away from Philadelphia, for the last time. ✓ [USNI, 19 Feb 2025; Washington Times, 20 Feb 2025] Traffic on the river's bridges was stopped as she passed beneath them. ✓ [Delaware River Port Authority, via 6abc/CBS: traffic suspended on the bridges as the liner passed; Maritime Executive: "several bridges that will be temporarily closed"]
 
-> VISUAL: Chart: the Delaware River from Pier 82 to the sea (illustration).
+> VISUAL: Chart: the tow from Philadelphia, down the Atlantic coast and around Florida, to Mobile (illustration). Real photos of the departure only if DVIDS or the Coast Guard has any.
 
 She was towed south, down the Atlantic coast and around the tip of Florida. After twelve days, on the third of March, she reached Mobile, in Alabama. ✓ [Maritime Executive: "completing the 12-day tow from Philadelphia"; Fox10, 3 March 2025; county slide deck]
 
@@ -384,19 +456,21 @@ She was towed south, down the Atlantic coast and around the tip of Florida. Afte
 
 There, the work began. An artificial reef has to be clean. Everything that could harm sea life had to come out: fuel, oils, and materials containing chemicals called PCBs. ✓ [county update: "99% of PCB containing materials had been removed, with fuel tanks emptied"; Fox10 and WLOX, 7 July 2026: "cleanup of the ship is complete"]
 
+> VISUAL: Text card: "August 2025: her funnels are removed, to be kept for a museum".
+
 In August 2025, cranes lifted off her famous funnels, each about sixty-five feet tall. They were kept, with her mast and her propellers, for the Conservancy's museum. ✓ [Cruise Industry News, Aug 2025 (forward funnel 4 Aug, aft funnel 8 Aug, "65-foot"); Fox10, 4 and 9 Aug 2025; Yahoo/Delaware News Journal]
 
-> VISUAL: Text card: "August 2025: her funnels are removed, to be kept for a museum".
+> VISUAL: Card: cleaning finished · waiting for the Army Corps of Engineers.
 
 By the summer of 2026, the county said the cleaning was finished. ✓ [Fox10 and WLOX, 7 July 2026]
 
 The last step was a sign-off from the U.S. Army Corps of Engineers. It took months. ✓ [Fox10, 7 July and 29 Sept 2026; Axios, 26 Aug 2026] The sinking, once hoped for in the spring of 2026, slipped again and again. ✓ [Patch; Fox10]
 
+> VISUAL: Text card, both sides on screen: "Opponents: risk of pollution · The county: the project meets the standards · 6 Nov 2026: the court refuses to stop the sinking".
+
 Not everyone wanted her sunk. A group called the SS United States Preservation Foundation went to federal court to stop it. It argued that materials left in the ship could pollute the Gulf and its seafood. ✓ [Fox10, 30 April 2026; 6abc; Fox10, 7 Nov 2026] The county said the project met the standards that applied to it. ✓ [Fox10, 7 Nov 2026; 6abc]
 
 On the sixth of November, 2026, five days before the sinking, a federal judge in Pensacola refused to stop it. ✓ [6abc: "Judge denies preservation group's request to stop sinking"; Fox10, 7 Nov 2026; Get The Coast]
-
-> VISUAL: Text card, both sides on screen: "Opponents: risk of pollution · The county: the project meets the standards · 6 Nov 2026: the court refuses to stop the sinking".
 
 ---
 
@@ -408,7 +482,11 @@ On the ninth of November, she was towed out of Mobile for the last time. ✓ [US
 
 The plan was to sink her on the twelfth. But strong winds were forecast, so the county moved it a day earlier. ✓ [WEAR: "moves SS United States sinking up to Wednesday amid heavy wind forecast"; OKC Fox]
 
+> VISUAL: Card: holes cut in chosen places.
+
 Sinking a ship this size, so that she lands the right way up, takes planning. Engineers surveyed her whole structure, and holes were cut through her hull in chosen places, so that she would take on water in a way they could predict, and so that fish could later swim through. ✓ [NBC News, 2025; Hackaday, "How to sink a ship", Aug 2025; WEAR]
+
+> VISUAL: Card: no explosives · her own valves.
 
 No explosives were used. Instead, the crews used valves already built into her, from her working days, to let the sea in. ✓ [WEAR, quoting a county official: "never use explosives, but always use the flooding method", and the ship "already had valves in place from its working days"; NBC News, 2025]
 
@@ -424,27 +502,43 @@ The next day, the City of Destin shared the news: she had landed upright on the 
 
 Her highest deck is less than sixty feet below the surface, within reach of ordinary recreational divers. The seabed is about a hundred and eighty feet down. ✓ [Okaloosa County: top deck 57 ft (17.5 m), seabed about 180 ft; Fox13: upper decks about 60 ft]
 
+> VISUAL: Card: the largest artificial reef in the world, by length.
+
 Within two days, the first dive boats were heading out to her. ✓ [WEAR, 16 Nov 2026: "less than 48 hours"; 6abc: first divers explore] She is now, by length, the largest artificial reef in the world. ✓ [CNN; NPR; Visit Florida]
 
-> VISUAL: U.S. Navy photo of the aircraft carrier Oriskany going down off Pensacola, 17 May 2006 (U.S. Navy; find the original on DVIDS or navy.mil and check the credit).
+> VISUAL: U.S. Navy photo of the aircraft carrier Oriskany going down off Pensacola, 17 May 2006 (U.S. Navy; find the original on DVIDS or navy.mil and check the credit). Until then: chart, Pensacola and Destin (illustration).
 
 She took that title from a U.S. Navy ship that lies on the same stretch of coast. In May 2006, the Navy sank the old aircraft carrier Oriskany, about twenty-two nautical miles off Pensacola, to make a reef. ✓ [Florida Fish and Wildlife Conservation Commission: 17 May 2006, about 22.5 nm off Pensacola Pass; NBC News, 2006; Visit Florida]
 
+> VISUAL: Card: Oriskany, 888 feet · the United States, about a hundred feet longer.
+
 The Oriskany is eight hundred and eighty-eight feet long. For twenty years, she was the biggest artificial reef in the world. ✓ [FWC (888 ft); Visit Florida: "for two decades, the Oriskany held the title"; Guinness, "Largest artificial reef"] The United States is a hundred feet longer. ✓ [990 ft vs 888 ft]
+
+> VISUAL: Card: Florida's artificial reefs.
 
 Reefs like these are part of a long Florida tradition. For decades, the state's coastal counties have sunk old ships, concrete and other materials on purpose, so that fish have somewhere to live, and divers and fishermen have somewhere to go. ✓ [Florida Fish and Wildlife Conservation Commission, Artificial Reef Program; University of Florida IFAS: 37 coastal counties have artificial reef programs]
 
+> VISUAL: HAER photo, 2012: her superstructure, starboard side.
+
 In time, the sea will cover her. The aluminum and steel that once carried presidents will carry life instead.
+
+> VISUAL: Figure card: about $13 million for the whole project.
 
 The county set aside about thirteen million dollars for the whole project: buying her, cleaning her, towing her, sinking her, and helping to pay for the museum. ✓ [Okaloosa County FAQ: "$13 million to the entire project, covering towing, remediation, the purchase, and museum funding"; TDI/SDI: $13.5 million]
 
 [PAUSE]
 
+> VISUAL: Card: sink her, or scrap her.
+
 So, why sink her?
 
 Because, after fifty-seven years, nobody found a way to save her that paid for itself. ✓ [USNI; CBS; the Conservancy's own statements] At the end, the choice wasn't between saving her and sinking her. It was between sinking her and scrapping her. ✓ [CBS; USNI, Sept 2024]
 
+> VISUAL: HAER photo, 2012: her funnels. Card: kept for the museum.
+
 Not everything of hers went down. Her funnels, her mast and her propellers were kept back for the museum, so that people who will never dive can still stand next to a piece of her. ✓ [Cruise Industry News, Aug 2025; Yahoo/Delaware News Journal]
+
+> VISUAL: Card: two views.
 
 Some people see a reef as a sad end for the fastest liner ever built. Others see it as the only end that kept her in one piece.
 
@@ -452,13 +546,19 @@ Some people see a reef as a sad end for the fastest liner ever built. Others see
 
 Both have a point.
 
-> VISUAL: Final photo of her (DVIDS 1952). Slow fade.
+> VISUAL: Final photo: the Library of Congress photo, New York, 1964. Slow push.
 
 When sailors take a sounding, they measure how deep the water is beneath their ship. For seventeen years, her crews took soundings across the Atlantic, at a speed no other liner could match.
 
+> VISUAL: Dark card: 11 November 2026 · 180 feet.
+
 Her last sounding came on the eleventh of November, 2026. One hundred and eighty feet.
 
+> VISUAL: HAER photo, 2012: her bow and name.
+
 She was built to cross the Atlantic faster than anyone. Now she lies still, off the coast of Florida, as fish and divers find their way into her empty rooms.
+
+> VISUAL: Dark card: SS United States · 1952–2026.
 
 Her record still stands.
 
