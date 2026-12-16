@@ -40,6 +40,7 @@ The timings in the template below are for a 12-minute video. For 15 minutes, giv
 2. **Script (2–3 hours).** Follow the template. Mark where each fact came from.
 3. **Voiceover (1 hour).** Record in a quiet room, close to the microphone. Remove long pauses.
 4. **Edit (3–5 hours).** Change the picture every 3–6 seconds: maps, fly-over shots, archive photographs, diagrams, key numbers as large text. Add quiet background music.
+   - **Atlas QR code (from video 14, the user's rule of 16 December):** show it early, where most viewers are still watching, not only at the end. Put a small QR tag in a corner (about 300 px tall on the 1080p frame, plain black on white with its white border) for about 10 seconds, somewhere in the first 3 minutes: after the opening hook (never in the first 60 seconds, when viewers decide whether to stay), at a calm moment such as the "how this film was made" aside or a chapter change, never over a big story moment. Keep it silent or give it one short line ("the Atlas link is on screen and in the description"); don't stop the story for it. Keep the full-screen Atlas card near the end as well. Same single link both times. Studio's cards (16 Dec) show viewers stay about 5 minutes on average, so the early spot reaches far more people than the end.
 5. **Package (1 hour).** Three thumbnail versions. Final title. A description with a two-sentence summary and your sources.
 6. **Publish.** Add chapters, an end screen pointing to another video, and a pinned comment that asks viewers a question. Schedule it about 2 hours before the nightly peak on Studio's "When your viewers are on YouTube" card: 10 PM Nigeria time Monday to Saturday, 8 PM on Sunday (see [research/publish-timing-2026-11-19.md](../research/publish-timing-2026-11-19.md)).
 
@@ -53,6 +54,7 @@ The timings in the template below are for a 12-minute video. For 15 minutes, giv
 - [ ] Audience set to "not made for kids"
 - [ ] If the video uses realistic AI-generated voices or images of real people or events, the altered-content disclosure is ticked
 - [ ] Pinned comment posted
+- [ ] Atlas QR code shown early (first 3 minutes, small corner tag) and at the end; scanned from the final file
 
 ## Using AI well
 
