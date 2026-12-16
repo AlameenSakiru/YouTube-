@@ -38,7 +38,6 @@ G|-|in nineteen fifty eight about four|flow; n=1; z=1.0>1.08
 G|-|just outside the town is the|photo; file=calcite-quarry-rogers-city-from-iss-2006-ccby-rawpixel; z=1.0>1.15; fx=0.5; fy=0.5
 G|-|it was called the largest in|card; big=THE LARGEST LIMESTONE QUARRY IN THE WORLD; src=AS THE ASSOCIATED PRESS PUT IT, 1928
 G|-|its harbor is called calcite|flow; n=2; z=1.05>1.0
-G|-|limestone is not a glamorous cargo|card; rows=LIMESTONE > STEEL MILLS|LIMESTONE > CEMENT PLANTS; big=STONE FOR STEEL
 G|-|so from calcite the stone went|map; view=lakes; route=stone
 G|-|the ships that carried it belonged|photo; file=rogers-city-steamer-fraser-shipyard-1978-cc0; z=1.0>1.08; fx=0.5; fy=0.5
 G|-|by the nineteen fifties the fleet|card; big=U.S. STEEL; sub=BRADLEY TRANSPORTATION CO.  ·  MICHIGAN LIMESTONE DIVISION; src=COAST GUARD RECORD; ASSOCIATED PRESS, 1958
@@ -56,17 +55,10 @@ G|-|the carl d bradley was launched|photo; file=bradley-1927-04-on-the-ways-lora
 G|-|at lorain ohio|photo; file=bradley-1927-04-09-launch-lorain; z=1.05>1.0; fx=0.5; fy=0.5
 G|-|when she was new the trade|doc; file=mr1927; view=para; ul=longest vessel ever built on the Great Lakes
 G|-|about six hundred and forty feet|hull; mode=profile
-G|-|she was named for carl d|photo; file=carl-d-bradley-and-wf-white-calcite-1919-ccby; z=1.0>1.10; fx=0.5; fy=0.45; caption=CARL D. BRADLEY (1860-1928), PRESIDENT OF THE QUARRY COMPANY AND THE FLEET
-G|-|the associated press called him the|card; big=THE OPERATOR OF THE LARGEST LIMESTONE QUARRY IN THE WORLD; src=ASSOCIATED PRESS, 22 MARCH 1928
+G|-|she was named for carl d|card; big=CARL D. BRADLEY; sub=PRESIDENT OF THE QUARRY COMPANY AND OF THE FLEET  ·  1860-1928; src=MARINE REVIEW, MAY 1927 AND APRIL 1928
 G|-|and she was a self unloader|hull; mode=unloader
 G|-|the bradley carried her own unloading|hull; mode=unloader2
 G|-|she could unload herself almost anywhere|photo; file=bradley-1927-07-unloading-buffington-marine-review; z=1.0>1.12; fx=0.7; fy=0.45
-G|-|at the end of july nineteen|map; view=lakes; route=maiden
-G|-|to a new harbor at buffington|photo; file=bradley-1927-07-unloading-buffington-pit-and-quarry; z=1.0>1.10; fx=0.4; fy=0.5
-G|-|one trade magazine called her the|doc; file=pq1927; view=para; ul=The biggest boat that ever plowed the Great Lakes
-G|-|remember buffington|card; rows=FIRST CARGO  ·  BUFFINGTON, JULY 1927|LAST CARGO  ·  BUFFINGTON, NOVEMBER 1958
-G|-|in her first season she set|card; big=ABOUT 15,000 TONS; sub=A RECORD LOAD OF LIMESTONE, 1927; src=MARINE REVIEW, 1928; NOAA MARINERS WEATHER LOG, 2004
-G|-|in nineteen forty three she was|flow; n=6; z=1.0>1.08
 G|-|by the autumn of nineteen fifty|card; big=31 YEARS OLD; sub=1927 - 1958
 G|-|according to the coast guard's own|flow; n=7; z=1.0>1.08
 G|-|hairline cracks had been found in|hull; mode=marks1
@@ -123,7 +115,7 @@ G|-|about twelve miles southwest of gull|map; view=gull; ring=1
 G|-|within two or three minutes the|hull; mode=break
 G|-|the bow section rolled over and|hull; mode=sink
 G|-|there was a flash of flame|flow; clip=2; still=19
-G|-|some of the first newspaper reports|doc; file=star1958; view=explode
+G|-|some of the first newspaper reports|quote; text=...she apparently exploded...; who=THE FIRST WIRE REPORT, 19 NOVEMBER 1958 (ASSOCIATED PRESS)
 G|-|she had not the inquiry found|card; big=NOT AN EXPLOSION; sub=THE FLASH CAME AFTER SHE HAD BROKEN, AS WATER RUSHED INTO HER BOILERS; src=COAST GUARD MARINE BOARD, CONCLUSION 7
 G|-|a few miles away the crew|flow; n=18; z=1.0>1.08
 G|-|her captain turned toward the spot|map; view=gull; ring=1; sartori=1
@@ -148,7 +140,7 @@ G|-|at eight twenty five on the|card; rows=8:25 A.M.  ·  THE RAFT IS LOCATED|8:
 G|-|off high island north and east|flow; n=24; z=1.0>1.08
 G|-|at eight thirty seven the sundew|search; stage=3
 G|-|they had been on the raft|card; big=ABOUT 15 HOURS; sub=ON THE RAFT, FROM DUSK TO 8:37 THE NEXT MORNING
-G|-|that morning rogers city learned what|photo; file=bradley-ap-wirephoto-evening-star-1958-11-19-p1; z=1.12>1.2; fx=0.56; fy=0.42
+G|-|that morning rogers city learned what|flow; n=1; z=1.25>1.32; fx=0.35; fy=0.5
 G|-|thirty three men were lost twenty|count; n=33; town=23
 G|-|in the days that followed the|card; big=A SORROWING COMMUNITY OF 4,000; src=ASSOCIATED PRESS, 22 NOVEMBER 1958
 G|-|it was the worst shipping disaster|card; big=THE WORST GREAT LAKES SHIPPING DISASTER IN 18 YEARS; src=ASSOCIATED PRESS, 20 NOVEMBER 1958

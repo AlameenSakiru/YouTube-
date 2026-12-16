@@ -28,7 +28,7 @@ PAUSES = [
     (1, 'two came home', 1.2), (1, 'one small town in michigan', 0.8), (1, 'said she broke in two', 0.8),
     (1, "we'll come to what he wrote", 0.8), (1, 'always know what is real', 0.6), (1, 'built on a quarry', 1.0),
     (2, 'the town had family aboard', 1.0), (2, 'those are always labelled', 0.8),
-    (3, 'so did her last', 1.0), (3, 'some marks in it', 0.8), (3, 'when they get her fixed up', 1.2), (3, 'they will matter later', 1.2),
+    (3, 'some marks in it', 0.8), (3, 'when they get her fixed up', 1.2), (3, 'they will matter later', 1.2),
     (4, 'the closest rebuild of it that the records allow', 0.8), (4, 'the stronger the wind', 0.6), (4, 'at its strongest by evening', 0.8),
     (4, 'coming from behind her', 1.0),
     (5, 'each about three hundred feet long', 1.4), (5, 'a flash of flame and smoke', 1.0), (5, 'turned toward the spot', 0.8),

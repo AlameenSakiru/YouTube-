@@ -1,6 +1,6 @@
 # Video 13 upload details
 
-Upload `video-13/video-13.mp4` (about 20:03). Chapter times match the timeline of 16 December.
+Upload `video-13/video-13.mp4` (about 18:58). Chapter times match the final timeline of 16 December (after the background was tightened so the storm starts at 5:01).
 
 ## Title
 
@@ -21,20 +21,18 @@ The Carl D. Bradley is No. 25 in our Great Lakes Shipwreck Atlas, a wall map and
 
 0:00 Two maps of one afternoon
 1:20 One town
-3:33 The ship
-6:06 A storm crosses the continent
-9:58 The last afternoon
-11:49 The longest night
-13:33 One piece or two
-17:50 What came home
+3:25 The ship
+5:01 A storm crosses the continent
+8:53 The last afternoon
+10:45 The longest night
+12:29 One piece or two
+16:46 What came home
 
 Pictures and data:
 The Daily Weather Map, 1:00 a.m. EST, 18 November 1958: U.S. Weather Bureau, NOAA Central Library, U.S. Daily Weather Maps (public domain)
 Storm maps: contains modified Copernicus Climate Change Service information 2026. Hersbach et al. (2020), ERA5 hourly data, Copernicus Climate Change Service / ECMWF (CC BY 4.0), read from Google's public ARCO-ERA5 copy; drawn by Great Lakes Files
-Photographs of the Carl D. Bradley, 1927: Marine Review, May and September 1927, and Pit and Quarry, 17 August 1927 (public domain; University of Michigan copies digitized by Google, via the Internet Archive)
-The Evening Star, Washington, 19 November 1958, front page and Associated Press Wirephoto: Library of Congress, Chronicling America
+Photographs of the Carl D. Bradley, 1927: Marine Review, May and September 1927 (public domain; University of Michigan copies digitized by Google, via the Internet Archive)
 The cutter Sundew, 2000: Historic American Engineering Record, HAER MN-98, Library of Congress (public domain)
-Carl D. Bradley at Calcite, 1919: Doug Caldwell, CC BY 2.0: https://www.flickr.com/photos/22738816@N07/6938106470/
 The Calcite quarry from the International Space Station: NASA, enhanced by rawpixel, CC BY 2.0: https://www.flickr.com/photos/vintage_illustration/46363639701/
 The self-unloader Rogers City, 1978: Gary Lee Todd, CC0: https://www.flickr.com/photos/101561334@N08/15832622873/
 (CC BY 2.0: https://creativecommons.org/licenses/by/2.0/ ; CC BY 4.0: https://creativecommons.org/licenses/by/4.0/)
@@ -49,7 +47,7 @@ Frank Mays, If We Make It 'til Daylight (2003); Michael Schumacher, Wreck of the
 MPR News, 21 November 2007 (the bell): https://www.mprnews.org/story/2007/11/21/janzen
 WCMU, 10 August 2026 (the Sundew returns): https://www.wcmu.org/local-regional-news/2026-08-10/nearly-68-years-after-saving-two-rogers-city-shipmates-the-sundew-cutter-returns
 WCMU, 18 November 2026 (the memorial): https://www.wcmu.org/local-regional-news/2026-11-18/they-were-a-part-of-us-rogers-city-commemorates-the-s-s-carl-d-bradley
-Boatnerd and the Alpena News, 2022-2026; Marine Review, 1927-1928; Pit and Quarry, 1927
+Boatnerd and the Alpena News, 2022-2026; Marine Review, 1927-1928; Pit and Quarry, 1927 (text)
 Where the sources disagree, the film says so: her length (638 ft overall, 623 ft registered), the waves (20 ft in the Coast Guard report, more in later accounts), the depth of the wreck (330 to 375 ft) and the gap between the two halves (about 90 or 120 ft). Times are as printed in the record. The wreck is shown only as an approximate area.
 
 #CarlDBradley #LakeMichigan #Shipwreck
@@ -63,7 +61,7 @@ carl d bradley, carl d bradley shipwreck, ss carl d bradley, carl d bradley wrec
 
 ## Settings
 
-- **Thumbnail:** run Test & Compare with `video-13/thumbnails/thumb-1-storm-map.jpg` (the storm map with one red mark) and `thumb-2-photo-1927.jpg` (the real 1927 photo). If you make the Flow thumbnail (the last page of the Flow prompts), add it as the third option. No big text this time (the format log).
+- **Thumbnail:** run Test & Compare with all three: `video-13/thumbnails/thumb-3-flow-23-men.jpg` (Flow image 013 with "23 MEN / ONE TOWN" and a small ILLUSTRATION tag), `thumb-1-storm-map.jpg` (the storm map with one red mark, no text) and `thumb-2-photo-1927.jpg` (the real 1927 photo, small label). Your Studio card (16 Dec) shows 4 clicks per 100 impressions against up to 10 for popular videos, so this test matters: let the watch-time share decide.
 - **Audience:** No, it's not made for kids.
 - **Altered or synthetic content:** **Yes** (the AI narration voice, and the realistic Flow illustrations and clips, which are labelled ILLUSTRATION on screen).
 - **Subtitles:** upload `video-13/subtitles-en.srt` (English, Upload file, With timing).

@@ -60,6 +60,23 @@ def photo():
     out.resize((1280, 720), Image.LANCZOS).save(os.path.join(OUT, 'thumb-2-photo-1927.jpg'), quality=92)
 
 
+def flow_text():
+    """Arm C, for the click-rate problem (Studio card, 16 Dec: 4 clicks per 100, popular videos up to 10): the Flow
+    illustration of the Bradley along the shore, two short lines of text on the left, and a small ILLUSTRATION tag."""
+    s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); cr = cairo.Context(s)
+    im = K.pil(os.path.join(K.V13, 'images', '013.jpg'))
+    K.kenburns(cr, im, 0, 1, 1.0, 1.0, 0.5, 0.5)
+    g = cairo.LinearGradient(0, 0, 0, H * 0.55); g.add_color_stop_rgba(0, *K.BG, 0.85); g.add_color_stop_rgba(1, *K.BG, 0)
+    cr.set_source(g); cr.paint()
+    K.font(cr, K.SANS, 140, True); cr.set_source_rgba(1, 1, 1, 1); K.text(cr, '23 MEN', 90, 210, 4)
+    K.font(cr, K.SANS, 104, True); cr.set_source_rgba(*K.hexc('#FFC83D'), 1); K.text(cr, 'ONE TOWN', 94, 330, 4)
+    K.font(cr, K.SANS, 26, True); w = K.tw(cr, 'ILLUSTRATION', 2.4)
+    cr.set_source_rgba(*K.BG, 0.85); K.rrect(cr, W - 90 - w - 24, H - 100, w + 24, 44, 6); cr.fill()
+    cr.set_source_rgba(*K.INK, 1); K.text(cr, 'ILLUSTRATION', W - 90 - w - 12, H - 69, 2.4)
+    s.flush(); out = to_pil(s)
+    out.resize((1280, 720), Image.LANCZOS).save(os.path.join(OUT, 'thumb-3-flow-23-men.jpg'), quality=92)
+
+
 if __name__ == '__main__':
-    storm_map(); photo()
+    storm_map(); photo(); flow_text()
     print('wrote', sorted(os.listdir(OUT)))

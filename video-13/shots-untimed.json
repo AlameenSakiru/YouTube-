@@ -183,8 +183,8 @@
   "sec": 2,
   "kind": "G",
   "style": "-",
-  "cue": "limestone is not a glamorous cargo",
-  "desc": "card; rows=LIMESTONE > STEEL MILLS|LIMESTONE > CEMENT PLANTS; big=STONE FOR STEEL",
+  "cue": "so from calcite the stone went",
+  "desc": "map; view=lakes; route=stone",
   "optional": false,
   "gid": "G19",
   "word": 97
@@ -193,21 +193,11 @@
   "sec": 2,
   "kind": "G",
   "style": "-",
-  "cue": "so from calcite the stone went",
-  "desc": "map; view=lakes; route=stone",
-  "optional": false,
-  "gid": "G20",
-  "word": 119
- },
- {
-  "sec": 2,
-  "kind": "G",
-  "style": "-",
   "cue": "the ships that carried it belonged",
   "desc": "photo; file=rogers-city-steamer-fraser-shipyard-1978-cc0; z=1.0>1.08; fx=0.5; fy=0.5",
   "optional": false,
-  "gid": "G21",
-  "word": 144
+  "gid": "G20",
+  "word": 122
  },
  {
   "sec": 2,
@@ -216,8 +206,8 @@
   "cue": "by the nineteen fifties the fleet",
   "desc": "card; big=U.S. STEEL; sub=BRADLEY TRANSPORTATION CO.  \u00b7  MICHIGAN LIMESTONE DIVISION; src=COAST GUARD RECORD; ASSOCIATED PRESS, 1958",
   "optional": false,
-  "gid": "G22",
-  "word": 162
+  "gid": "G21",
+  "word": 140
  },
  {
   "sec": 2,
@@ -226,8 +216,8 @@
   "cue": "and the men who sailed the",
   "desc": "flow; n=3; z=1.0>1.08",
   "optional": false,
-  "gid": "G23",
-  "word": 179
+  "gid": "G22",
+  "word": 157
  },
  {
   "sec": 2,
@@ -236,8 +226,8 @@
   "cue": "so when one of those ships",
   "desc": "flow; n=4; z=1.06>1.0",
   "optional": false,
-  "gid": "G24",
-  "word": 198
+  "gid": "G23",
+  "word": 176
  },
  {
   "sec": 2,
@@ -246,8 +236,8 @@
   "cue": "before we go on a word",
   "desc": "card; tags=1",
   "optional": false,
-  "gid": "G25",
-  "word": 214
+  "gid": "G24",
+  "word": 192
  },
  {
   "sec": 2,
@@ -256,8 +246,8 @@
   "cue": "in november nineteen fifty eight one",
   "desc": "flow; n=5; z=1.0>1.08",
   "optional": false,
-  "gid": "G26",
-  "word": 274
+  "gid": "G25",
+  "word": 252
  },
  {
   "sec": 2,
@@ -266,8 +256,8 @@
   "cue": "her master was captain roland bryan",
   "desc": "card; big=CAPT. ROLAND BRYAN, 52; sub=MASTER  \u00b7  LOUDONVILLE, NEW YORK",
   "optional": false,
-  "gid": "G27",
-  "word": 294
+  "gid": "G26",
+  "word": 272
  },
  {
   "sec": 2,
@@ -276,8 +266,8 @@
   "cue": "her first mate was elmer fleming",
   "desc": "card; big=ELMER FLEMING, 43; sub=FIRST MATE  \u00b7  ROGERS CITY",
   "optional": false,
-  "gid": "G28",
-  "word": 308
+  "gid": "G27",
+  "word": 286
  },
  {
   "sec": 2,
@@ -286,8 +276,8 @@
   "cue": "and among her deck crew was",
   "desc": "card; big=FRANK MAYS, 26; sub=DECK WATCHMAN  \u00b7  ROGERS CITY",
   "optional": false,
-  "gid": "G29",
-  "word": 319
+  "gid": "G28",
+  "word": 297
  },
  {
   "sec": 2,
@@ -296,8 +286,8 @@
   "cue": "the ship they sailed carried the",
   "desc": "photo; file=bradley-1927-marine-review-cover; z=1.0>1.12; fx=0.5; fy=0.45",
   "optional": false,
-  "gid": "G30",
-  "word": 333
+  "gid": "G29",
+  "word": 311
  },
  {
   "sec": 3,
@@ -306,7 +296,7 @@
   "cue": "the carl d bradley was launched",
   "desc": "photo; file=bradley-1927-04-on-the-ways-lorain; z=1.0>1.10; fx=0.6; fy=0.5",
   "optional": false,
-  "gid": "G31",
+  "gid": "G30",
   "word": 0
  },
  {
@@ -316,7 +306,7 @@
   "cue": "at lorain ohio",
   "desc": "photo; file=bradley-1927-04-09-launch-lorain; z=1.05>1.0; fx=0.5; fy=0.5",
   "optional": false,
-  "gid": "G32",
+  "gid": "G31",
   "word": 14
  },
  {
@@ -326,7 +316,7 @@
   "cue": "when she was new the trade",
   "desc": "doc; file=mr1927; view=para; ul=longest vessel ever built on the Great Lakes",
   "optional": false,
-  "gid": "G33",
+  "gid": "G32",
   "word": 17
  },
  {
@@ -336,7 +326,7 @@
   "cue": "about six hundred and forty feet",
   "desc": "hull; mode=profile",
   "optional": false,
-  "gid": "G34",
+  "gid": "G33",
   "word": 35
  },
  {
@@ -344,20 +334,10 @@
   "kind": "G",
   "style": "-",
   "cue": "she was named for carl d",
-  "desc": "photo; file=carl-d-bradley-and-wf-white-calcite-1919-ccby; z=1.0>1.10; fx=0.5; fy=0.45; caption=CARL D. BRADLEY (1860-1928), PRESIDENT OF THE QUARRY COMPANY AND THE FLEET",
+  "desc": "card; big=CARL D. BRADLEY; sub=PRESIDENT OF THE QUARRY COMPANY AND OF THE FLEET  \u00b7  1860-1928; src=MARINE REVIEW, MAY 1927 AND APRIL 1928",
   "optional": false,
-  "gid": "G35",
+  "gid": "G34",
   "word": 47
- },
- {
-  "sec": 3,
-  "kind": "G",
-  "style": "-",
-  "cue": "the associated press called him the",
-  "desc": "card; big=THE OPERATOR OF THE LARGEST LIMESTONE QUARRY IN THE WORLD; src=ASSOCIATED PRESS, 22 MARCH 1928",
-  "optional": false,
-  "gid": "G36",
-  "word": 79
  },
  {
   "sec": 3,
@@ -366,8 +346,8 @@
   "cue": "and she was a self unloader",
   "desc": "hull; mode=unloader",
   "optional": false,
-  "gid": "G37",
-  "word": 94
+  "gid": "G35",
+  "word": 69
  },
  {
   "sec": 3,
@@ -376,8 +356,8 @@
   "cue": "the bradley carried her own unloading",
   "desc": "hull; mode=unloader2",
   "optional": false,
-  "gid": "G38",
-  "word": 115
+  "gid": "G36",
+  "word": 90
  },
  {
   "sec": 3,
@@ -386,68 +366,8 @@
   "cue": "she could unload herself almost anywhere",
   "desc": "photo; file=bradley-1927-07-unloading-buffington-marine-review; z=1.0>1.12; fx=0.7; fy=0.45",
   "optional": false,
-  "gid": "G39",
-  "word": 149
- },
- {
-  "sec": 3,
-  "kind": "G",
-  "style": "-",
-  "cue": "at the end of july nineteen",
-  "desc": "map; view=lakes; route=maiden",
-  "optional": false,
-  "gid": "G40",
-  "word": 155
- },
- {
-  "sec": 3,
-  "kind": "G",
-  "style": "-",
-  "cue": "to a new harbor at buffington",
-  "desc": "photo; file=bradley-1927-07-unloading-buffington-pit-and-quarry; z=1.0>1.10; fx=0.4; fy=0.5",
-  "optional": false,
-  "gid": "G41",
-  "word": 182
- },
- {
-  "sec": 3,
-  "kind": "G",
-  "style": "-",
-  "cue": "one trade magazine called her the",
-  "desc": "doc; file=pq1927; view=para; ul=The biggest boat that ever plowed the Great Lakes",
-  "optional": false,
-  "gid": "G42",
-  "word": 203
- },
- {
-  "sec": 3,
-  "kind": "G",
-  "style": "-",
-  "cue": "remember buffington",
-  "desc": "card; rows=FIRST CARGO  \u00b7  BUFFINGTON, JULY 1927|LAST CARGO  \u00b7  BUFFINGTON, NOVEMBER 1958",
-  "optional": false,
-  "gid": "G43",
-  "word": 217
- },
- {
-  "sec": 3,
-  "kind": "G",
-  "style": "-",
-  "cue": "in her first season she set",
-  "desc": "card; big=ABOUT 15,000 TONS; sub=A RECORD LOAD OF LIMESTONE, 1927; src=MARINE REVIEW, 1928; NOAA MARINERS WEATHER LOG, 2004",
-  "optional": false,
-  "gid": "G44",
-  "word": 232
- },
- {
-  "sec": 3,
-  "kind": "G",
-  "style": "-",
-  "cue": "in nineteen forty three she was",
-  "desc": "flow; n=6; z=1.0>1.08",
-  "optional": false,
-  "gid": "G45",
-  "word": 258
+  "gid": "G37",
+  "word": 124
  },
  {
   "sec": 3,
@@ -456,8 +376,8 @@
   "cue": "by the autumn of nineteen fifty",
   "desc": "card; big=31 YEARS OLD; sub=1927 - 1958",
   "optional": false,
-  "gid": "G46",
-  "word": 275
+  "gid": "G38",
+  "word": 130
  },
  {
   "sec": 3,
@@ -466,8 +386,8 @@
   "cue": "according to the coast guard's own",
   "desc": "flow; n=7; z=1.0>1.08",
   "optional": false,
-  "gid": "G47",
-  "word": 296
+  "gid": "G39",
+  "word": 151
  },
  {
   "sec": 3,
@@ -476,8 +396,8 @@
   "cue": "hairline cracks had been found in",
   "desc": "hull; mode=marks1",
   "optional": false,
-  "gid": "G48",
-  "word": 312
+  "gid": "G40",
+  "word": 167
  },
  {
   "sec": 3,
@@ -486,8 +406,8 @@
   "cue": "and in nineteen fifty eight she",
   "desc": "hull; mode=marks2",
   "optional": false,
-  "gid": "G49",
-  "word": 329
+  "gid": "G41",
+  "word": 184
  },
  {
   "sec": 3,
@@ -496,8 +416,8 @@
   "cue": "her owners had planned a major",
   "desc": "card; big=WINTER 1958-59; sub=A MAJOR REBUILD WAS PLANNED, INCLUDING A NEW CARGO HOLD; src=NOAA MARINERS WEATHER LOG, 2004; ALPENA NEWS, 2023",
   "optional": false,
-  "gid": "G50",
-  "word": 346
+  "gid": "G42",
+  "word": 201
  },
  {
   "sec": 3,
@@ -506,8 +426,8 @@
   "cue": "on the eighth of november captain",
   "desc": "flow; n=8; z=1.0>1.10",
   "optional": false,
-  "gid": "G51",
-  "word": 361
+  "gid": "G43",
+  "word": 216
  },
  {
   "sec": 3,
@@ -516,8 +436,8 @@
   "cue": "this boat is getting pretty ripe",
   "desc": "quote; text=This boat is getting pretty ripe for too much weather. I'll be glad when they get her fixed up.; who=CAPT. ROLAND BRYAN, LETTER OF 8 NOVEMBER 1958 (AS QUOTED IN THE DETROIT FREE PRESS, 1959)",
   "optional": false,
-  "gid": "G52",
-  "word": 375
+  "gid": "G44",
+  "word": 230
  },
  {
   "sec": 3,
@@ -526,8 +446,8 @@
   "cue": "those are his words about his",
   "desc": "quote; text=This boat is getting pretty ripe for too much weather.; who=CAPT. ROLAND BRYAN, 8 NOVEMBER 1958; dim=1",
   "optional": false,
-  "gid": "G53",
-  "word": 394
+  "gid": "G45",
+  "word": 249
  },
  {
   "sec": 4,
@@ -536,7 +456,7 @@
   "cue": "back to that evening the seventeenth",
   "desc": "flow; n=9; z=1.0>1.08",
   "optional": false,
-  "gid": "G54",
+  "gid": "G46",
   "word": 0
  },
  {
@@ -546,7 +466,7 @@
   "cue": "the bradley was at gary indiana",
   "desc": "map; view=south; marks=GARY,BUFFINGTON; note=17 NOVEMBER 1958",
   "optional": false,
-  "gid": "G55",
+  "gid": "G47",
   "word": 8
  },
  {
@@ -556,7 +476,7 @@
   "cue": "she was going home empty",
   "desc": "flow; n=10; z=1.05>1.0",
   "optional": false,
-  "gid": "G56",
+  "gid": "G48",
   "word": 33
  },
  {
@@ -566,7 +486,7 @@
   "cue": "an empty freighter rides high and",
   "desc": "hull; mode=ballast",
   "optional": false,
-  "gid": "G57",
+  "gid": "G49",
   "word": 38
  },
  {
@@ -576,7 +496,7 @@
   "cue": "at about ten that night she",
   "desc": "route; upto=0",
   "optional": false,
-  "gid": "G58",
+  "gid": "G50",
   "word": 64
  },
  {
@@ -586,7 +506,7 @@
   "cue": "gale warnings were up on lake",
   "desc": "flow; n=11; z=1.0>1.10",
   "optional": false,
-  "gid": "G59",
+  "gid": "G51",
   "word": 75
  },
  {
@@ -596,7 +516,7 @@
   "cue": "according to the coast guard's report",
   "desc": "card; big=25-35 MPH FROM THE SOUTH; sub=THE WIND WHEN SHE SAILED, ABOUT 10 P.M., 17 NOVEMBER; src=COAST GUARD MARINE BOARD REPORT, 1959",
   "optional": false,
-  "gid": "G60",
+  "gid": "G52",
   "word": 82
  },
  {
@@ -606,7 +526,7 @@
   "cue": "and the forecast called for a",
   "desc": "card; big=WHOLE GALE  \u00b7  50-65 MPH; sub=THE FORECAST: FROM THE SOUTH, SHIFTING TO THE SOUTHWEST; src=COAST GUARD MARINE BOARD REPORT, 1959",
   "optional": false,
-  "gid": "G61",
+  "gid": "G53",
   "word": 106
  },
  {
@@ -616,7 +536,7 @@
   "cue": "here is that storm rebuilt from",
   "desc": "wx; view=continent; h0=0; h1=12; layers=iso,wind,low",
   "optional": false,
-  "gid": "G62",
+  "gid": "G54",
   "word": 128
  },
  {
@@ -626,7 +546,7 @@
   "cue": "a word on how this works",
   "desc": "card; explain=1",
   "optional": false,
-  "gid": "G63",
+  "gid": "G55",
   "word": 137
  },
  {
@@ -636,7 +556,7 @@
   "cue": "it's called a reanalysis",
   "desc": "card; big=REANALYSIS; sub=NOT A RECORDING OF THAT DAY, BUT THE CLOSEST REBUILD OF IT THAT THE RECORDS ALLOW; src=ERA5, COPERNICUS CLIMATE CHANGE SERVICE / ECMWF",
   "optional": false,
-  "gid": "G64",
+  "gid": "G56",
   "word": 174
  },
  {
@@ -646,7 +566,7 @@
   "cue": "this is the same low that",
   "desc": "wx; view=wide; h0=12; h1=12.5; layers=iso,wind,low; lowlabel=1",
   "optional": false,
-  "gid": "G65",
+  "gid": "G57",
   "word": 196
  },
  {
@@ -656,7 +576,7 @@
   "cue": "the map of the time put",
   "desc": "doc; file=dwm; view=low; ring=976",
   "optional": false,
-  "gid": "G66",
+  "gid": "G58",
   "word": 217
  },
  {
@@ -666,7 +586,7 @@
   "cue": "the rebuilt record puts it at",
   "desc": "wx; view=wide; h0=12.5; h1=13; layers=iso,wind,low; lowlabel=1",
   "optional": false,
-  "gid": "G67",
+  "gid": "G59",
   "word": 232
  },
  {
@@ -676,7 +596,7 @@
   "cue": "the tighter those lines the stronger",
   "desc": "wx; view=wide; h0=13; h1=14; layers=iso,wind,low; spacing=1",
   "optional": false,
-  "gid": "G68",
+  "gid": "G60",
   "word": 259
  },
  {
@@ -686,7 +606,7 @@
   "cue": "look back at the old map",
   "desc": "doc; file=dwm; view=front",
   "optional": false,
-  "gid": "G69",
+  "gid": "G61",
   "word": 267
  },
  {
@@ -696,7 +616,7 @@
   "cue": "when a front like that passes",
   "desc": "wx; view=lakes; h0=12; h1=20; layers=iso,wind",
   "optional": false,
-  "gid": "G70",
+  "gid": "G62",
   "word": 309
  },
  {
@@ -706,7 +626,7 @@
   "cue": "through the day the storm moved",
   "desc": "wx; view=continent; h0=12; h1=26; layers=iso,wind,low,track",
   "optional": false,
-  "gid": "G71",
+  "gid": "G63",
   "word": 331
  },
  {
@@ -716,7 +636,7 @@
   "cue": "that front swept east across the",
   "desc": "wx; view=lakes; h0=16; h1=24; layers=iso,wind",
   "optional": false,
-  "gid": "G72",
+  "gid": "G64",
   "word": 340
  },
  {
@@ -726,7 +646,7 @@
   "cue": "that is the direction of the",
   "desc": "wx; view=michigan; h0=24; h1=26; layers=wind,axis",
   "optional": false,
-  "gid": "G73",
+  "gid": "G65",
   "word": 358
  },
  {
@@ -736,7 +656,7 @@
   "cue": "and the longer a wind blows",
   "desc": "card; fetch=1",
   "optional": false,
-  "gid": "G74",
+  "gid": "G66",
   "word": 385
  },
  {
@@ -746,7 +666,7 @@
   "cue": "this box shows the wind in",
   "desc": "wx; view=north; h0=12; h1=28.5; layers=iso,wind,readout,wreck",
   "optional": false,
-  "gid": "G75",
+  "gid": "G67",
   "word": 400
  },
  {
@@ -756,7 +676,7 @@
   "cue": "the men who were out there",
   "desc": "card; compare=1",
   "optional": false,
-  "gid": "G76",
+  "gid": "G68",
   "word": 456
  },
  {
@@ -766,7 +686,7 @@
   "cue": "a model like this one smooths",
   "desc": "flow; n=12; z=1.0>1.08",
   "optional": false,
-  "gid": "G77",
+  "gid": "G69",
   "word": 489
  },
  {
@@ -776,7 +696,7 @@
   "cue": "now the ship this is her",
   "desc": "route; upto=2",
   "optional": false,
-  "gid": "G78",
+  "gid": "G70",
   "word": 521
  },
  {
@@ -786,7 +706,7 @@
   "cue": "she ran north close along the",
   "desc": "flow; n=13; z=1.0>1.08",
   "optional": false,
-  "gid": "G79",
+  "gid": "G71",
   "word": 534
  },
  {
@@ -796,7 +716,7 @@
   "cue": "then early in the afternoon off",
   "desc": "route; upto=3",
   "optional": false,
-  "gid": "G80",
+  "gid": "G72",
   "word": 542
  },
  {
@@ -806,7 +726,7 @@
   "cue": "early that morning the coast guard's",
   "desc": "hull; mode=ballast2",
   "optional": false,
-  "gid": "G81",
+  "gid": "G73",
   "word": 564
  },
  {
@@ -816,7 +736,7 @@
   "cue": "on that course the southwest wind",
   "desc": "route; upto=4; wind=1",
   "optional": false,
-  "gid": "G82",
+  "gid": "G74",
   "word": 592
  },
  {
@@ -826,7 +746,7 @@
   "cue": "coming from behind her",
   "desc": "flow; n=14; z=1.0>1.08",
   "optional": false,
-  "gid": "G83",
+  "gid": "G75",
   "word": 602
  },
  {
@@ -836,7 +756,7 @@
   "cue": "rebuilding a day like this from",
   "desc": "card; subscribe=1",
   "optional": false,
-  "gid": "G84",
+  "gid": "G76",
   "word": 606
  },
  {
@@ -846,7 +766,7 @@
   "cue": "crossing the lake the coast guard's",
   "desc": "flow; clip=1; still=15",
   "optional": false,
-  "gid": "G85",
+  "gid": "G77",
   "word": 0
  },
  {
@@ -856,7 +776,7 @@
   "cue": "with fifty to seventy five feet",
   "desc": "card; waves=1",
   "optional": false,
-  "gid": "G86",
+  "gid": "G78",
   "word": 15
  },
  {
@@ -866,7 +786,7 @@
   "cue": "and yet the survivors said the",
   "desc": "flow; n=15; z=1.0>1.08",
   "optional": false,
-  "gid": "G87",
+  "gid": "G79",
   "word": 24
  },
  {
@@ -876,7 +796,7 @@
   "cue": "in the pilothouse first mate elmer",
   "desc": "flow; n=16; z=1.0>1.06",
   "optional": false,
-  "gid": "G88",
+  "gid": "G80",
   "word": 42
  },
  {
@@ -886,7 +806,7 @@
   "cue": "at about half past five just",
   "desc": "wx; view=north; h0=28.3; h1=28.6; layers=iso,wind,readout,wreck",
   "optional": false,
-  "gid": "G89",
+  "gid": "G81",
   "word": 55
  },
  {
@@ -896,7 +816,7 @@
   "cue": "we heard a thud fleming told",
   "desc": "quote; text=We heard a thud.; who=ELMER FLEMING, FIRST MATE (ASSOCIATED PRESS, 20 NOVEMBER 1958)",
   "optional": false,
-  "gid": "G90",
+  "gid": "G82",
   "word": 71
  },
  {
@@ -906,7 +826,7 @@
   "cue": "fleming looked aft down the length",
   "desc": "flow; n=17; z=1.0>1.08",
   "optional": false,
-  "gid": "G91",
+  "gid": "G83",
   "word": 79
  },
  {
@@ -916,7 +836,7 @@
   "cue": "the stern was sagging",
   "desc": "quote; text=The stern was sagging.; who=ELMER FLEMING (ASSOCIATED PRESS, 20 NOVEMBER 1958)",
   "optional": false,
-  "gid": "G92",
+  "gid": "G84",
   "word": 98
  },
  {
@@ -926,7 +846,7 @@
   "cue": "from the pilothouse a mayday went",
   "desc": "card; mayday=1",
   "optional": false,
-  "gid": "G93",
+  "gid": "G85",
   "word": 102
  },
  {
@@ -936,7 +856,7 @@
   "cue": "about twelve miles southwest of gull",
   "desc": "map; view=gull; ring=1",
   "optional": false,
-  "gid": "G94",
+  "gid": "G86",
   "word": 115
  },
  {
@@ -946,7 +866,7 @@
   "cue": "within two or three minutes the",
   "desc": "hull; mode=break",
   "optional": false,
-  "gid": "G95",
+  "gid": "G87",
   "word": 122
  },
  {
@@ -956,7 +876,7 @@
   "cue": "the bow section rolled over and",
   "desc": "hull; mode=sink",
   "optional": false,
-  "gid": "G96",
+  "gid": "G88",
   "word": 155
  },
  {
@@ -966,7 +886,7 @@
   "cue": "there was a flash of flame",
   "desc": "flow; clip=2; still=19",
   "optional": false,
-  "gid": "G97",
+  "gid": "G89",
   "word": 175
  },
  {
@@ -974,9 +894,9 @@
   "kind": "G",
   "style": "-",
   "cue": "some of the first newspaper reports",
-  "desc": "doc; file=star1958; view=explode",
+  "desc": "quote; text=...she apparently exploded...; who=THE FIRST WIRE REPORT, 19 NOVEMBER 1958 (ASSOCIATED PRESS)",
   "optional": false,
-  "gid": "G98",
+  "gid": "G90",
   "word": 183
  },
  {
@@ -986,7 +906,7 @@
   "cue": "she had not the inquiry found",
   "desc": "card; big=NOT AN EXPLOSION; sub=THE FLASH CAME AFTER SHE HAD BROKEN, AS WATER RUSHED INTO HER BOILERS; src=COAST GUARD MARINE BOARD, CONCLUSION 7",
   "optional": false,
-  "gid": "G99",
+  "gid": "G91",
   "word": 194
  },
  {
@@ -996,7 +916,7 @@
   "cue": "a few miles away the crew",
   "desc": "flow; n=18; z=1.0>1.08",
   "optional": false,
-  "gid": "G100",
+  "gid": "G92",
   "word": 216
  },
  {
@@ -1006,7 +926,7 @@
   "cue": "her captain turned toward the spot",
   "desc": "map; view=gull; ring=1; sartori=1",
   "optional": false,
-  "gid": "G101",
+  "gid": "G93",
   "word": 232
  },
  {
@@ -1016,7 +936,7 @@
   "cue": "four of the bradley's men reached",
   "desc": "card; big=FOUR MEN REACHED A LIFE RAFT; sub=ELMER FLEMING AND FRANK MAYS AMONG THEM",
   "optional": false,
-  "gid": "G102",
+  "gid": "G94",
   "word": 238
  },
  {
@@ -1026,7 +946,7 @@
   "cue": "the air was about forty degrees",
   "desc": "card; rows=AIR  \u00b7  ABOUT 40\u00b0F|WATER  \u00b7  ABOUT 50\u00b0F; src=ASSOCIATED PRESS; NATIONAL WEATHER SERVICE",
   "optional": false,
-  "gid": "G103",
+  "gid": "G95",
   "word": 259
  },
  {
@@ -1036,7 +956,7 @@
   "cue": "and night was falling",
   "desc": "flow; n=19; z=1.0>1.06",
   "optional": false,
-  "gid": "G104",
+  "gid": "G96",
   "word": 270
  },
  {
@@ -1046,7 +966,7 @@
   "cue": "at sharlavoy on the michigan shore",
   "desc": "photo; file=sundew-haer-2000-01-bow-quarter-duluth; z=1.0>1.08; fx=0.5; fy=0.5",
   "optional": false,
-  "gid": "G105",
+  "gid": "G97",
   "word": 0
  },
  {
@@ -1056,7 +976,7 @@
   "cue": "the coast guard cutter sundew was",
   "desc": "map; view=gull; charlevoix=1",
   "optional": false,
-  "gid": "G106",
+  "gid": "G98",
   "word": 6
  },
  {
@@ -1066,7 +986,7 @@
   "cue": "she was a buoy tender a",
   "desc": "photo; file=sundew-haer-2000-04-port-bow-general; z=1.05>1.0; fx=0.5; fy=0.5",
   "optional": false,
-  "gid": "G107",
+  "gid": "G99",
   "word": 16
  },
  {
@@ -1076,7 +996,7 @@
   "cue": "the alarm reached her at about",
   "desc": "card; rows=5:40 P.M.  \u00b7  ALERTED|6:20 P.M.  \u00b7  UNDERWAY|10:40 P.M.  \u00b7  IN THE SEARCH AREA; src=COAST GUARD MARINE BOARD REPORT, 1959",
   "optional": false,
-  "gid": "G108",
+  "gid": "G100",
   "word": 30
  },
  {
@@ -1086,7 +1006,7 @@
   "cue": "by twenty past six she was",
   "desc": "flow; n=20; z=1.0>1.08",
   "optional": false,
-  "gid": "G109",
+  "gid": "G101",
   "word": 39
  },
  {
@@ -1096,7 +1016,7 @@
   "cue": "a smaller coast guard boat tried",
   "desc": "flow; n=21; z=1.0>1.06",
   "optional": false,
-  "gid": "G110",
+  "gid": "G102",
   "word": 53
  },
  {
@@ -1106,7 +1026,7 @@
   "cue": "it took the sundew about four",
   "desc": "search; stage=1",
   "optional": false,
-  "gid": "G111",
+  "gid": "G103",
   "word": 67
  },
  {
@@ -1116,7 +1036,7 @@
   "cue": "overhead a coast guard plane from",
   "desc": "flow; n=22; z=1.6>1.66; fx=0.30; fy=0.35",
   "optional": false,
-  "gid": "G112",
+  "gid": "G104",
   "word": 86
  },
  {
@@ -1126,7 +1046,7 @@
   "cue": "the sundew's commander captain harold muth",
   "desc": "flow; clip=3; still=20",
   "optional": false,
-  "gid": "G113",
+  "gid": "G105",
   "word": 103
  },
  {
@@ -1136,7 +1056,7 @@
   "cue": "with the german freighter christian sartori",
   "desc": "search; stage=2",
   "optional": false,
-  "gid": "G114",
+  "gid": "G106",
   "word": 116
  },
  {
@@ -1146,7 +1066,7 @@
   "cue": "out on the raft the waves",
   "desc": "flow; n=23; z=1.0>1.05",
   "optional": false,
-  "gid": "G115",
+  "gid": "G107",
   "word": 124
  },
  {
@@ -1156,7 +1076,7 @@
   "cue": "we won't go further into that",
   "desc": "card; quiet=1",
   "optional": false,
-  "gid": "G116",
+  "gid": "G108",
   "word": 155
  },
  {
@@ -1166,7 +1086,7 @@
   "cue": "at eight twenty five on the",
   "desc": "card; rows=8:25 A.M.  \u00b7  THE RAFT IS LOCATED|8:37 A.M.  \u00b7  FLEMING AND MAYS TAKEN ABOARD THE SUNDEW; src=COAST GUARD MARINE BOARD REPORT, 1959",
   "optional": false,
-  "gid": "G117",
+  "gid": "G109",
   "word": 164
  },
  {
@@ -1176,7 +1096,7 @@
   "cue": "off high island north and east",
   "desc": "flow; n=24; z=1.0>1.08",
   "optional": false,
-  "gid": "G118",
+  "gid": "G110",
   "word": 178
  },
  {
@@ -1186,7 +1106,7 @@
   "cue": "at eight thirty seven the sundew",
   "desc": "search; stage=3",
   "optional": false,
-  "gid": "G119",
+  "gid": "G111",
   "word": 190
  },
  {
@@ -1196,7 +1116,7 @@
   "cue": "they had been on the raft",
   "desc": "card; big=ABOUT 15 HOURS; sub=ON THE RAFT, FROM DUSK TO 8:37 THE NEXT MORNING",
   "optional": false,
-  "gid": "G120",
+  "gid": "G112",
   "word": 206
  },
  {
@@ -1204,9 +1124,9 @@
   "kind": "G",
   "style": "-",
   "cue": "that morning rogers city learned what",
-  "desc": "photo; file=bradley-ap-wirephoto-evening-star-1958-11-19-p1; z=1.12>1.2; fx=0.56; fy=0.42",
+  "desc": "flow; n=1; z=1.25>1.32; fx=0.35; fy=0.5",
   "optional": false,
-  "gid": "G121",
+  "gid": "G113",
   "word": 216
  },
  {
@@ -1216,7 +1136,7 @@
   "cue": "thirty three men were lost twenty",
   "desc": "count; n=33; town=23",
   "optional": false,
-  "gid": "G122",
+  "gid": "G114",
   "word": 226
  },
  {
@@ -1226,7 +1146,7 @@
   "cue": "in the days that followed the",
   "desc": "card; big=A SORROWING COMMUNITY OF 4,000; src=ASSOCIATED PRESS, 22 NOVEMBER 1958",
   "optional": false,
-  "gid": "G123",
+  "gid": "G115",
   "word": 239
  },
  {
@@ -1236,7 +1156,7 @@
   "cue": "it was the worst shipping disaster",
   "desc": "card; big=THE WORST GREAT LAKES SHIPPING DISASTER IN 18 YEARS; src=ASSOCIATED PRESS, 20 NOVEMBER 1958",
   "optional": false,
-  "gid": "G124",
+  "gid": "G116",
   "word": 256
  },
  {
@@ -1246,7 +1166,7 @@
   "cue": "within days the coast guard convened",
   "desc": "flow; n=25; z=1.0>1.08",
   "optional": false,
-  "gid": "G125",
+  "gid": "G117",
   "word": 0
  },
  {
@@ -1256,7 +1176,7 @@
   "cue": "it took testimony in rogers city",
   "desc": "map; view=north; marks=ROGERS CITY,CHARLEVOIX; note=THE MARINE BOARD'S HEARINGS",
   "optional": false,
-  "gid": "G126",
+  "gid": "G118",
   "word": 11
  },
  {
@@ -1266,7 +1186,7 @@
   "cue": "both men said the same thing",
   "desc": "card; big=SHE BROKE IN TWO; src=THE SURVIVORS' TESTIMONY",
   "optional": false,
-  "gid": "G127",
+  "gid": "G119",
   "word": 26
  },
  {
@@ -1276,7 +1196,7 @@
   "cue": "to follow what the board concluded",
   "desc": "card; big=HOGGING",
   "optional": false,
-  "gid": "G128",
+  "gid": "G120",
   "word": 38
  },
  {
@@ -1286,7 +1206,7 @@
   "cue": "a long ship riding through waves",
   "desc": "hull; mode=hog",
   "optional": false,
-  "gid": "G129",
+  "gid": "G121",
   "word": 49
  },
  {
@@ -1296,7 +1216,7 @@
   "cue": "the opposite with her ends held",
   "desc": "hull; mode=sag",
   "optional": false,
-  "gid": "G130",
+  "gid": "G122",
   "word": 102
  },
  {
@@ -1306,7 +1226,7 @@
   "cue": "the board found that the bradley",
   "desc": "quote; text=...due to the excessive hogging stresses imposed upon the vessel by reason of her placement in a ballasted condition upon the waves encountered at the particular instant of breaking.; who=THE MARINE BOARD'S CONCLUSION (COAST GUARD RECORD, AS REPRINTED IN 1978); doc=1",
   "optional": false,
-  "gid": "G131",
+  "gid": "G123",
   "word": 116
  },
  {
@@ -1316,7 +1236,7 @@
   "cue": "the board went further it gave",
   "desc": "card; big=AN OPINION: \"POOR JUDGMENT\"; sub=THE BOARD'S VIEW OF THE CAPTAIN'S DECISION TO CROSS THE LAKE; src=DISAPPROVED BY THE COMMANDANT OF THE COAST GUARD, 7 JULY 1959",
   "optional": false,
-  "gid": "G132",
+  "gid": "G124",
   "word": 141
  },
  {
@@ -1326,7 +1246,7 @@
   "cue": "but the board did not have",
   "desc": "card; big=7 JULY 1959; sub=THE COMMANDANT'S ACTION",
   "optional": false,
-  "gid": "G133",
+  "gid": "G125",
   "word": 162
  },
  {
@@ -1336,7 +1256,7 @@
   "cue": "on the seventh of july nineteen",
   "desc": "flow; n=26; z=1.0>1.08",
   "optional": false,
-  "gid": "G134",
+  "gid": "G126",
   "word": 171
  },
  {
@@ -1346,7 +1266,7 @@
   "cue": "he approved it but not all",
   "desc": "card; big=APPROVED, SUBJECT TO HIS REMARKS; sub=VICE ADMIRAL A. C. RICHMOND, COMMANDANT OF THE COAST GUARD",
   "optional": false,
-  "gid": "G135",
+  "gid": "G127",
   "word": 195
  },
  {
@@ -1356,7 +1276,7 @@
   "cue": "he agreed that she had probably",
   "desc": "card; verdict=1",
   "optional": false,
-  "gid": "G136",
+  "gid": "G128",
   "word": 203
  },
  {
@@ -1366,7 +1286,7 @@
   "cue": "his own conclusion was that she",
   "desc": "quote; text=...leads inevitably to the conclusion that the vessel had developed an undetected structural weakness or defect.; who=VICE ADMIRAL A. C. RICHMOND, 7 JULY 1959 (COAST GUARD RECORD, AS REPRINTED IN 1978); doc=1",
   "optional": false,
-  "gid": "G137",
+  "gid": "G129",
   "word": 249
  },
  {
@@ -1376,7 +1296,7 @@
   "cue": "he pointed to two things in",
   "desc": "hull; mode=marks2",
   "optional": false,
-  "gid": "G138",
+  "gid": "G130",
   "word": 290
  },
  {
@@ -1386,7 +1306,7 @@
   "cue": "and he said a program had",
   "desc": "card; big=OTHER SHIPS CHECKED; sub=A PROGRAM TO LOOK FOR STRUCTURAL DEFECTS IN THE GREAT LAKES FLEET HAD BEGUN; src=COMMANDANT'S ACTION, 7 JULY 1959",
   "optional": false,
-  "gid": "G139",
+  "gid": "G131",
   "word": 317
  },
  {
@@ -1396,7 +1316,7 @@
   "cue": "set that beside captain bryan's letter",
   "desc": "quote; text=This boat is getting pretty ripe for too much weather.; who=CAPT. ROLAND BRYAN, 8 NOVEMBER 1958; beside=1",
   "optional": false,
-  "gid": "G140",
+  "gid": "G132",
   "word": 337
  },
  {
@@ -1406,7 +1326,7 @@
   "cue": "in nineteen sixty",
   "desc": "card; big=$1,250,000; sub=THE FAMILIES' SETTLEMENT, 1960; src=ASSOCIATED PRESS, 1960; ALPENA NEWS, 2023",
   "optional": false,
-  "gid": "G141",
+  "gid": "G133",
   "word": 349
  },
  {
@@ -1416,7 +1336,7 @@
   "cue": "and the wreck itself in nineteen",
   "desc": "flow; n=27; z=1.0>1.08",
   "optional": false,
-  "gid": "G142",
+  "gid": "G134",
   "word": 366
  },
  {
@@ -1426,7 +1346,7 @@
   "cue": "they found her in about three",
   "desc": "wreck; mode=depth",
   "optional": false,
-  "gid": "G143",
+  "gid": "G135",
   "word": 388
  },
  {
@@ -1436,7 +1356,7 @@
   "cue": "and the company announced that she",
   "desc": "card; big=ONE PIECE; sub=THE OWNERS' ANNOUNCEMENT, 1959; src=AS REPORTED BY FRANK MAYS (2003) AND MICHAEL SCHUMACHER (2008)",
   "optional": false,
-  "gid": "G144",
+  "gid": "G136",
   "word": 400
  },
  {
@@ -1446,7 +1366,7 @@
   "cue": "according to frank mays those pictures",
   "desc": "card; big=NEVER MADE PUBLIC; src=FRANK MAYS, IF WE MAKE IT 'TIL DAYLIGHT (2003)",
   "optional": false,
-  "gid": "G145",
+  "gid": "G137",
   "word": 413
  },
  {
@@ -1456,7 +1376,7 @@
   "cue": "the two survivors never changed their",
   "desc": "card; big=TWO PIECES; sub=THE SURVIVORS' ACCOUNT, 1958 TO THE END",
   "optional": false,
-  "gid": "G146",
+  "gid": "G138",
   "word": 423
  },
  {
@@ -1466,7 +1386,7 @@
   "cue": "why did it matter so much",
   "desc": "wreck; mode=why",
   "optional": false,
-  "gid": "G147",
+  "gid": "G139",
   "word": 430
  },
  {
@@ -1476,7 +1396,7 @@
   "cue": "nobody could check it for decades",
   "desc": "flow; n=28; z=1.0>1.08",
   "optional": false,
-  "gid": "G148",
+  "gid": "G140",
   "word": 464
  },
  {
@@ -1486,7 +1406,7 @@
   "cue": "and in may nineteen ninety seven",
   "desc": "flow; n=29; z=1.0>1.08",
   "optional": false,
-  "gid": "G149",
+  "gid": "G141",
   "word": 493
  },
  {
@@ -1496,7 +1416,7 @@
   "cue": "the pictures showed two sections the",
   "desc": "wreck; mode=two",
   "optional": false,
-  "gid": "G150",
+  "gid": "G142",
   "word": 513
  },
  {
@@ -1506,7 +1426,7 @@
   "cue": "two pieces just as the survivors",
   "desc": "flow; n=30; z=1.0>1.06",
   "optional": false,
-  "gid": "G151",
+  "gid": "G143",
   "word": 535
  },
  {
@@ -1516,7 +1436,7 @@
   "cue": "not everyone is convinced even now",
   "desc": "wreck; mode=joined",
   "optional": false,
-  "gid": "G152",
+  "gid": "G144",
   "word": 543
  },
  {
@@ -1526,7 +1446,7 @@
   "cue": "that is the thing about this",
   "desc": "card; conflicts=1",
   "optional": false,
-  "gid": "G153",
+  "gid": "G145",
   "word": 571
  },
  {
@@ -1536,7 +1456,7 @@
   "cue": "the depth of the wreck as",
   "desc": "wreck; mode=depth",
   "optional": false,
-  "gid": "G154",
+  "gid": "G146",
   "word": 609
  },
  {
@@ -1546,7 +1466,7 @@
   "cue": "if your family has a connection",
   "desc": "flow; n=31; z=1.0>1.06",
   "optional": false,
-  "gid": "G155",
+  "gid": "G147",
   "word": 647
  },
  {
@@ -1556,7 +1476,7 @@
   "cue": "in two thousand seven divers went",
   "desc": "flow; n=32; z=1.0>1.08",
   "optional": false,
-  "gid": "G156",
+  "gid": "G148",
   "word": 0
  },
  {
@@ -1566,7 +1486,7 @@
   "cue": "in its place on the ship",
   "desc": "card; big=A NEW BELL; sub=ENGRAVED WITH THE NAMES OF THE 33 MEN, LEFT ON THE WRECK IN 2007; src=MPR NEWS, 2007; SCHUMACHER, 2008",
   "optional": false,
-  "gid": "G157",
+  "gid": "G149",
   "word": 14
  },
  {
@@ -1576,7 +1496,7 @@
   "cue": "the original bell went home to",
   "desc": "flow; n=33; z=1.0>1.06",
   "optional": false,
-  "gid": "G158",
+  "gid": "G150",
   "word": 34
  },
  {
@@ -1586,7 +1506,7 @@
   "cue": "every november at the town's memorial",
   "desc": "card; bell=1",
   "optional": false,
-  "gid": "G159",
+  "gid": "G151",
   "word": 49
  },
  {
@@ -1596,7 +1516,7 @@
   "cue": "at lakeside park on the shore",
   "desc": "flow; n=34; z=1.0>1.06",
   "optional": false,
-  "gid": "G160",
+  "gid": "G152",
   "word": 74
  },
  {
@@ -1606,7 +1526,7 @@
   "cue": "frank mays later told the story",
   "desc": "card; big=IF WE MAKE IT 'TIL DAYLIGHT; sub=FRANK MAYS'S OWN ACCOUNT, 2003",
   "optional": false,
-  "gid": "G161",
+  "gid": "G153",
   "word": 102
  },
  {
@@ -1616,7 +1536,7 @@
   "cue": "and the sundew the cutter that",
   "desc": "photo; file=sundew-haer-2000-40-port-bow-colour; z=1.0>1.08; fx=0.5; fy=0.5",
   "optional": false,
-  "gid": "G162",
+  "gid": "G154",
   "word": 117
  },
  {
@@ -1626,7 +1546,7 @@
   "cue": "this past august for the first",
   "desc": "card; big=5 AUGUST 2026; sub=THE SUNDEW TIES UP AT ROGERS CITY, FOR THE FIRST TIME SINCE 1958; src=WCMU, 10 AUGUST 2026; BOATNERD, 4 AUGUST 2026",
   "optional": false,
-  "gid": "G163",
+  "gid": "G155",
   "word": 140
  },
  {
@@ -1636,7 +1556,7 @@
   "cue": "two sisters of men lost on",
   "desc": "card; bell=33",
   "optional": false,
-  "gid": "G164",
+  "gid": "G156",
   "word": 156
  },
  {
@@ -1646,7 +1566,7 @@
   "cue": "the carl d bradley is number",
   "desc": "qr",
   "optional": false,
-  "gid": "G165",
+  "gid": "G157",
   "word": 175
  },
  {
@@ -1656,7 +1576,7 @@
   "cue": "at the start of this film",
   "desc": "doc; file=dwm; view=low; split=1",
   "optional": false,
-  "gid": "G166",
+  "gid": "G158",
   "word": 211
  },
  {
@@ -1666,7 +1586,7 @@
   "cue": "what neither of them can show",
   "desc": "map; view=rogers; marks=ROGERS CITY; glow=1",
   "optional": false,
-  "gid": "G167",
+  "gid": "G159",
   "word": 244
  },
  {
@@ -1676,7 +1596,7 @@
   "cue": "at this november's memorial the mayor",
   "desc": "quote; text=There were over 50 children who lost their fathers that particular day.; who=SCOTT McLENNAN, MAYOR OF ROGERS CITY (WCMU, 18 NOVEMBER 2026)",
   "optional": false,
-  "gid": "G168",
+  "gid": "G160",
   "word": 274
  },
  {
@@ -1686,7 +1606,7 @@
   "cue": "that is what the bradley's bell",
   "desc": "flow; clip=4; still=31",
   "optional": false,
-  "gid": "G169",
+  "gid": "G161",
   "word": 294
  },
  {
@@ -1696,7 +1616,7 @@
   "cue": "six and a half years later",
   "desc": "end",
   "optional": false,
-  "gid": "G170",
+  "gid": "G162",
   "word": 303
  }
 ]
