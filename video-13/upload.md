@@ -62,7 +62,7 @@ carl d bradley, carl d bradley shipwreck, ss carl d bradley, carl d bradley wrec
 
 ## Settings
 
-- **Thumbnail:** run Test & Compare with these three: `video-13/thumbnails/thumb-4-only-2-came-home.jpg` (your own Flow image with "ONLY 2 CAME HOME" and the ILLUSTRATION tag; checked: 35 aboard, 33 died, 2 survived, so the claim is true, and it adds a fact the title does not say), `thumb-1-storm-map.jpg` (the storm map with one red mark, no text) and `thumb-2-photo-1927.jpg` (the real 1927 photo, small label). `thumb-3-flow-23-men.jpg` is the spare: its text repeats the title. Your Studio card (16 Dec) shows 4 clicks per 100 impressions against up to 10 for popular videos, so this test matters: let the watch-time share decide.
+- **Thumbnail:** run Test & Compare with these three: `video-13/thumbnails/thumb-4-only-2-came-home.jpg` (your own Flow image with "ONLY 2 CAME HOME", no tag; the "Altered or synthetic content: Yes" setting covers it; checked: 35 aboard, 33 died, 2 survived, so the claim is true, and it adds a fact the title does not say), `thumb-1-storm-map.jpg` (the storm map with one red mark, no text) and `thumb-2-photo-1927.jpg` (the real 1927 photo, small label). `thumb-3-flow-23-men.jpg` is the spare: its text repeats the title. Your Studio card (16 Dec) shows 4 clicks per 100 impressions against up to 10 for popular videos, so this test matters: let the watch-time share decide.
 - **Audience:** No, it's not made for kids.
 - **Altered or synthetic content:** **Yes** (the AI narration voice, and the realistic Flow illustrations and clips, which are labelled ILLUSTRATION on screen).
 - **Subtitles:** upload `video-13/subtitles-en.srt` (English, Upload file, With timing).
