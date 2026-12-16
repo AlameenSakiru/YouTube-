@@ -71,10 +71,10 @@ So: should she have been saved, or was a reef the right end for her? Tell us bel
 
 ## Tags
 
-Paste into YouTube Studio's Tags box (under the 500-character limit):
+Built from YouTube's own search suggestions for this story (checked 16 December 2026). Searches the film can't honestly answer (live, underwater footage, drone footage, time-lapse) are left out. 474 of YouTube's 500 characters, most important first:
 
 ```
-SS United States, SS United States sinking, USS United States, SS United States reef, artificial reef, Destin, Okaloosa County, fastest ocean liner, Blue Riband, ocean liner, ship sinking for reef, SS United States wreck, SS United States dive, William Francis Gibbs, Pier 82 Philadelphia, Oriskany, largest artificial reef, maritime history, shipwreck, Last Sounding
+SS United States, SS United States sinking, SS United States reef, SS United States sunk, USS United States, SS United States sunk off Florida, SS United States wreck, SS United States Destin, world's largest artificial reef, SS United States final voyage, fastest ocean liner, ocean liner sinks off Florida, SS United States history, SS United States documentary, SS United States dive, Okaloosa County, Blue Riband, William Francis Gibbs, Last Sounding
 ```
 
 ## Thumbnail
