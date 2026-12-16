@@ -7,6 +7,7 @@ Upload `video-13/video-13.mp4` (about 18:58). Chapter times match the final time
 The Carl D. Bradley and the Michigan Town That Lost 23 Men in One Night
 
 - **Backup:** One Michigan Town Lost 23 Men When the Carl D. Bradley Went Down. Swap it in if the click rate is under 4% after about 1,000 impressions.
+- **SEO recheck, 16 Dec 23:30 UTC (2.5 h after launch):** the ship's name is first (good), but the title has neither "shipwreck" nor "Lake Michigan". Search check: 15th for "carl d bradley"; not in the first 20 for "carl d bradley shipwreck" (suggested after 7 letters, 29%), "ss carl d bradley" or "carl d bradley sinking", where the top results put "shipwreck" in the title. Recommended change: **Carl D. Bradley Shipwreck: The Michigan Town That Lost 23 Men in One Night** (74 characters; the exact phrase "carl d bradley shipwreck", and the town and the one night kept). Alternative: "Carl D. Bradley: A Lake Michigan Shipwreck That Took 23 Men From One Town" (73).
 - **Why it is true:** 33 of the 35 men aboard were lost on the night of 18 November 1958, and 23 of them were from Rogers City (National Weather Service Gaylord; Rogers City's mayor in 2025; WCMU, 18 November 2026).
 - **Title-shape log:** one sentence, "The [ship] and the [place] that [fact]", new for the channel.
 
