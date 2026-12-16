@@ -1349,8 +1349,8 @@ def qr_shot(cr, t, d, kv):
     url = 'https://greatlakesfiles.gumroad.com/l/shipwreck-atlas'
     if 'm' not in _QR:
         q = segno.make(url, error='m'); _QR['m'] = [[bool(c) for c in row] for row in q.matrix]
-    m = _QR['m']; nmod = len(m); size = 420; quiet = 4; cell = size / (nmod + 2 * quiet)
-    x0, y0 = W - 200 - size, H / 2 - size / 2
+    m = _QR['m']; nmod = len(m); size = 580; quiet = 4; cell = size / (nmod + 2 * quiet)
+    x0, y0 = W - 160 - size, H / 2 - size / 2
     a = ease(seg(t, 0.3, 0.9))
     cr.set_source_rgba(1, 1, 1, a); cr.rectangle(x0, y0, size, size); cr.fill()
     cr.set_source_rgba(0, 0, 0, a)

@@ -28,7 +28,7 @@ G|-|and for almost forty years afterward|wreck; mode=question
 G|-|and nine days before she sailed|card; big=8 NOVEMBER 1958; sub=THE CAPTAIN WRITES A LETTER; src=WE'LL COME TO WHAT HE WROTE
 G|-|this is the same morning rebuilt|wx; view=wide; h0=12; h1=15; layers=iso,wind,low; wipe=dwm
 G|-|in this film we'll rebuild the|wx; view=wide>lakes; h0=15; h1=20; layers=iso,wind,low
-G|-|every picture is labelled so you|card; tags=1
+G|-|every picture is labelled so you|photo; file=bradley-1927-04-on-the-ways-lorain; z=1.0>1.08; fx=0.6; fy=0.5
 G|-|it starts in a town built|map; view=lakes>rogers; marks=ROGERS CITY
 
 == 2
