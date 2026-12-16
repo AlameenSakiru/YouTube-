@@ -56,3 +56,14 @@ Rules from now on:
 - **Asks after a payoff,** in the flat middle of the video, short.
 - **End fast:** once the last reveal is done, wrap up in under a minute.
 
+
+## Studio's "What influences recommendations" cards (16 December 2026)
+
+The user sent two cards from YouTube Studio:
+- **Clicks:** out of every 100 times a thumbnail is shown, viewers click 4 times. Popular videos are clicked up to 10 times on their first day.
+- **Watch time:** on 15-minute videos, the average viewer watches 5:00. On popular 15-minute videos it is 7:20.
+
+What this changes:
+- **Hook early.** The strongest part of a film must start before about 5:00. Video 13 was re-cut so the storm reconstruction starts at 5:01 instead of 6:06; about 63 seconds of background were cut from the recording.
+- **Open loops.** Keep a question open from the first minute (video 13: the captain's letter, and "one piece or two").
+- **Thumbnails.** Always run Test & Compare with a bolder option. Video 13 tests a Flow image with short text, the data map with no text, and a real photo.
