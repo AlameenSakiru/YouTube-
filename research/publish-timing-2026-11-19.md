@@ -8,6 +8,9 @@
 > - Whenever the user sends a newer card, read it again and move the time to 2 hours before its peak. Always check the Schedule box says PM.
 >
 > The older decision below (8 PM weekdays, 4 PM weekends) is replaced by this rule.
+>
+> **How often (17 December 2026):** at least **3 to 4 days between uploads**, about two a week. Video 13 went out only 1.75 days after video 12, while video 12 was still climbing to 455 views an hour with the same viewers, and its own start was slow. A gap of 3 or more days also lets each Test & Compare finish (about 48 hours) before the next upload.
+> **Next dates:** video 14 on **Tuesday 22 December, 10 PM Nigeria time** (21:00 UTC), before Christmas, when people are home and watching. If research or recording slips, **Saturday 26 December, 10 PM**. Video 15 about 3 to 4 days after video 14 (around Tuesday 29 December). Avoid New Year's Eve night; 1 and 2 January are good.
 
 ## 1. Our own channel: when views arrive
 
