@@ -2,7 +2,9 @@
 
 ## Title
 
-SS United States Sinking: Why America's Fastest Liner Is Now a Reef
+SS United States Sinking: Why a County Bought Her for $1 Million
+
+(Changed on 17 December 2026, about 11 hours after publishing, with 15 impressions. First title: "SS United States Sinking: Why America's Fastest Liner Is Now a Reef". Judge the change after about a week.)
 
 (If real footage of the sinking is added later: SS United States Sinking: The Full Story, and the Wreck Underwater)
 
