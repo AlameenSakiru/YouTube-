@@ -9,8 +9,10 @@
 >
 > The older decision below (8 PM weekdays, 4 PM weekends) is replaced by this rule.
 >
+> **New card, 17 December 2026** ([when-viewers-are-on-youtube-2026-12-17.jpg](when-viewers-are-on-youtube-2026-12-17.jpg), last 28 days, Nigeria time). Lighter = more viewers. The daily peak is unchanged: about **10 PM to 4 AM**, lightest **midnight to 3 AM**; quietest 7 AM to 2 PM (night in the US). **By day:** Sunday evening is the strongest block on the card (9 to 11 PM almost white), then the nights into Saturday, Sunday, Monday and Friday. The small hours of **Wednesday and Thursday** are the weakest (brighter blue, not lavender). **So the best publishing slots, in order:** Sunday 8 PM; Friday, Saturday, Monday and Thursday 10 PM. **Avoid Tuesday and Wednesday nights**, because the hours after them are the weaker ones. The time rule itself (10 PM Monday to Saturday, 8 PM Sunday) stands. Studio adds that publish time "is not known to directly affect the long-term performance of a video", so a good video is never held back just for the day.
+>
 > **How often (17 December 2026):** at least **3 to 4 days between uploads**, about two a week. Video 13 went out only 1.75 days after video 12, while video 12 was still climbing to 455 views an hour with the same viewers, and its own start was slow. A gap of 3 or more days also lets each Test & Compare finish (about 48 hours) before the next upload.
-> **Next dates:** video 14 on **Tuesday 22 December, 10 PM Nigeria time** (21:00 UTC), before Christmas, when people are home and watching. If research or recording slips, **Saturday 26 December, 10 PM**. Video 15 about 3 to 4 days after video 14 (around Tuesday 29 December). Avoid New Year's Eve night; 1 and 2 January are good.
+> **Next dates (revised 17 December with the new card):** video 14 on **Monday 21 December, 10 PM Nigeria time** if ready (the night into Tuesday is a strong one); otherwise **Sunday 27 December, 8 PM** (the best slot of the week, in the holiday week). Not Tuesday 22 December (the night into Wednesday is weaker). Video 15 3 to 4 days after video 14: Friday 1 January 2027, 10 PM (a holiday, people at home), or Thursday 31 December is out (New Year's Eve).
 
 ## 1. Our own channel: when views arrive
 
