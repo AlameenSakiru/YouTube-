@@ -50,3 +50,4 @@ Same rules as [video 1's monitoring](../video-01/monitoring.md): change one thin
 | 2026-12-12 06:36 | No change | The channel passed 5,000 subscribers (public counter "5K", up from 4,990 two hours earlier), 13 days after passing 1,000. This video is at 367,165 public views, 673 an hour | Milestone |
 | 2026-12-12 20:36 | No change | Passed 370,000 public views (370,263); about 390 an hour over the last 2 hours | Milestone |
 | 2026-12-17 04:36 | No change | 398,480 public views; **378 an hour**, up from 50 to 220 an hour on 16 December. Rising with video 12's surge (they share viewers); about 1,500 to go to 400,000 | Second wind; change nothing |
+| 2026-12-17 20:36 | No change | **Passed 400,000 public views (400,125)**, about 3 weeks after launch; 108 an hour | Milestone |
