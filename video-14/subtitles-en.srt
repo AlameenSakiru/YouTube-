@@ -855,441 +855,421 @@ NOAA notes that the weight of mussels has been known to sink buoys,
 and says "similar forces are surely at play" on shipwrecks.
 
 215
-00:12:56,132 --> 00:13:02,372
+00:12:56,132 --> 00:13:02,522
 The AP reported that the layers can grow so thick they "will eventually crush walls and decks."
 
 216
-00:13:02,442 --> 00:13:03,632
-They worry about iron.
-
-217
-00:13:03,702 --> 00:13:06,530
-NOAA cites research on wrecks in Lake Champlain,
-
-218
-00:13:06,550 --> 00:13:10,682
-which is not one of the Great Lakes but has similar cold, fresh water.
-
-219
-00:13:11,622 --> 00:13:13,165
-That research, NOAA says,
-
-220
-00:13:13,185 --> 00:13:18,602
-"strongly suggests" that zebra mussels are speeding up the corrosion of iron fasteners.
-
-221
-00:13:19,182 --> 00:13:21,142
+00:13:02,592 --> 00:13:04,562
 How fast is all this happening?
 
-222
-00:13:21,212 --> 00:13:22,782
+217
+00:13:04,632 --> 00:13:06,192
 Here the sources are careful.
 
-223
-00:13:22,852 --> 00:13:29,832
+218
+00:13:06,262 --> 00:13:13,242
 NOAA wrote that the long-term effect on the wrecks' structure "is still not clear," though "it is reasonable to expect that some degree of physical integrity is being lost."
 
-224
-00:13:33,622 --> 00:13:36,727
+219
+00:13:17,042 --> 00:13:20,147
 In 2010, Parks Canada found the wrecks of Fathom Five National Marine Park,
 
-225
-00:13:36,747 --> 00:13:37,311
+220
+00:13:20,167 --> 00:13:20,731
 in Lake Huron,
 
-226
-00:13:37,331 --> 00:13:40,602
+221
+00:13:20,751 --> 00:13:24,022
 "deteriorating at a natural expected rate," even with mussels there since 1992.
 
-227
-00:13:45,412 --> 00:13:47,152
+222
+00:13:28,832 --> 00:13:30,572
 What is certain is the cover.
 
-228
-00:13:47,222 --> 00:13:48,668
+223
+00:13:30,642 --> 00:13:32,088
 In Lake Ontario, 300 feet down,
 
-229
-00:13:48,688 --> 00:13:52,831
+224
+00:13:32,108 --> 00:13:36,251
 Parks Canada reports that crusts of mussels "threaten to completely cover" two warships,
 
-230
-00:13:52,851 --> 00:13:54,202
+225
+00:13:36,271 --> 00:13:37,622
 the Hamilton and the Scourge.
 
-231
-00:13:58,397 --> 00:14:01,152
+226
+00:13:41,817 --> 00:13:44,572
 And when the AP spoke to Michigan's state maritime archaeologist,
 
-232
-00:14:01,172 --> 00:14:05,377
+227
+00:13:44,592 --> 00:13:48,797
 he gave a long list of wreck sites in the lower lakes that the AP described as consumed by quaggas.
 
-233
-00:14:09,272 --> 00:14:13,207
+228
+00:13:52,692 --> 00:13:56,627
 Two of them have had their own films on this channel: the Cedarville,
 
-234
-00:14:13,227 --> 00:14:15,672
+229
+00:13:56,647 --> 00:13:59,092
 in the Straits of Mackinac, and the Carl D.
 
-235
-00:14:15,742 --> 00:14:17,922
+230
+00:13:59,162 --> 00:14:01,342
 Bradley, in northern Lake Michigan.
 
-236
-00:14:17,992 --> 00:14:20,892
+231
+00:14:01,412 --> 00:14:04,312
 Can the mussels be removed?
 
-237
-00:14:20,962 --> 00:14:24,962
+232
+00:14:04,382 --> 00:14:08,382
 On a shallow reef in northern Lake Michigan, researchers have tried taking them away,
 
-238
-00:14:24,982 --> 00:14:27,942
+233
+00:14:08,402 --> 00:14:11,362
 and NOAA says early results suggest that few of them come back.
 
-239
-00:14:29,842 --> 00:14:34,554
+234
+00:14:13,262 --> 00:14:17,974
 But when Great Lakes Now asked whether the same could protect shipwrecks,
 
-240
-00:14:34,574 --> 00:14:36,822
+235
+00:14:17,994 --> 00:14:20,242
 the answer was: "It's complicated."
 
-241
-00:14:37,812 --> 00:14:42,072
+236
+00:14:21,232 --> 00:14:25,492
 On a wreck, taking them away is exactly what tears the wood.
 
-242
-00:14:42,142 --> 00:14:47,661
+237
+00:14:25,562 --> 00:14:31,081
 Unless the wreck lies in the one lake the mussels have never conquered.
 
-243
-00:14:47,731 --> 00:14:51,426
+238
+00:14:31,151 --> 00:14:34,846
 Lake Superior is the exception, at least for now.
 
-244
-00:14:51,496 --> 00:14:54,961
+239
+00:14:34,916 --> 00:14:38,381
 Mussels do live there, but only in small numbers.
 
-245
-00:14:55,031 --> 00:14:58,061
+240
+00:14:38,451 --> 00:14:41,481
 Biologists believe the reason is calcium.
 
-246
-00:14:58,131 --> 00:15:00,463
+241
+00:14:41,551 --> 00:14:43,883
 The mussels need it to build their shells,
 
-247
-00:15:00,483 --> 00:15:05,111
+242
+00:14:43,903 --> 00:14:48,531
 and they struggle in water with less than about 20 milligrams of it in every litre.
 
-248
-00:15:05,181 --> 00:15:08,901
+243
+00:14:48,601 --> 00:14:52,321
 Lake Superior, Bridge Michigan reports, averages 12.
 
-249
-00:15:08,971 --> 00:15:13,001
+244
+00:14:52,391 --> 00:14:56,421
 Its water is also very cold, which holds back their breeding.
 
-250
-00:15:13,071 --> 00:15:18,701
+245
+00:14:56,491 --> 00:15:02,121
 So far, the National Park Service says, they have only taken hold in busy harbours.
 
-251
-00:15:18,771 --> 00:15:24,121
+246
+00:15:02,191 --> 00:15:07,541
 And the AP wrote that the wreck of the Edmund Fitzgerald is "safe, at least for now."
 
-252
-00:15:24,191 --> 00:15:26,361
+247
+00:15:07,611 --> 00:15:09,781
 Safe isn't the same as untouched.
 
-253
-00:15:26,431 --> 00:15:29,036
+248
+00:15:09,851 --> 00:15:12,456
 Researchers have found zebra mussels in low numbers on the Sevona,
 
-254
-00:15:29,056 --> 00:15:30,269
+249
+00:15:12,476 --> 00:15:13,689
 a wreck in the Apostle Islands,
 
-255
-00:15:30,289 --> 00:15:33,411
+250
+00:15:13,709 --> 00:15:16,831
 and the Park Service reports live zebra and quagga mussels on shipwrecks there.
 
-256
-00:15:37,061 --> 00:15:39,731
+251
+00:15:20,481 --> 00:15:23,151
 But look at what Lake Superior can still show you.
 
-257
-00:15:39,801 --> 00:15:40,717
+252
+00:15:23,221 --> 00:15:24,137
 On 16 December, 2026,
 
-258
-00:15:40,737 --> 00:15:43,928
+253
+00:15:24,157 --> 00:15:27,348
 the Great Lakes Shipwreck Historical Society announced a find from 2025,
 
-259
-00:15:43,948 --> 00:15:46,781
+254
+00:15:27,368 --> 00:15:30,201
 near Marquette, Michigan: a 50-foot schooner called the Tom Boy.
 
-260
-00:15:51,601 --> 00:15:54,543
+255
+00:15:35,021 --> 00:15:37,963
 She sank in a summer gale on 1 August, 1880,
 
-261
-00:15:54,563 --> 00:15:58,581
+256
+00:15:37,983 --> 00:15:42,001
 carrying more than 2,000 kegs of black powder for the mines.
 
-262
-00:15:59,901 --> 00:16:06,881
+257
+00:15:43,321 --> 00:15:50,301
 Her captain and his teenage crewman got away in their small boat and were picked up by a passing steamer.
 
-263
-00:16:07,101 --> 00:16:11,487
+258
+00:15:50,521 --> 00:15:54,907
 Nearly a hundred and fifty years later, she sits upright on the bottom,
 
-264
-00:16:11,507 --> 00:16:13,411
+259
+00:15:54,927 --> 00:15:56,831
 with both masts still standing.
 
-265
-00:16:13,481 --> 00:16:18,722
+260
+00:15:56,901 --> 00:16:02,142
 The society's director of marine operations said: "It's pretty exciting to see this little schooner that sank in 1880,
 
-266
-00:16:18,742 --> 00:16:20,461
+261
+00:16:02,162 --> 00:16:03,881
 totally intact, still with paint on it.
 
-267
-00:16:23,481 --> 00:16:26,701
+262
+00:16:06,901 --> 00:16:10,121
 You just don't get that kind of view in the other Great Lakes anymore."
 
-268
-00:16:26,771 --> 00:16:30,211
+263
+00:16:10,191 --> 00:16:13,631
 The society's announcement doesn't mention mussels at all.
 
-269
-00:16:30,281 --> 00:16:31,886
+264
+00:16:13,701 --> 00:16:15,306
 But think back to Green Bay,
 
-270
-00:16:31,906 --> 00:16:35,251
+265
+00:16:15,326 --> 00:16:18,671
 where the painted areas of a wreck were hidden under them.
 
-271
-00:16:35,321 --> 00:16:38,581
+266
+00:16:18,741 --> 00:16:22,001
 Here, the paint can still be seen.
 
-272
-00:16:38,651 --> 00:16:42,751
+267
+00:16:22,071 --> 00:16:26,171
 Which brings us back to Lake Huron, and to the ship with no name.
 
-273
-00:16:42,821 --> 00:16:46,201
+268
+00:16:26,241 --> 00:16:29,621
 Because the clue the team needed was never on the wreck.
 
-274
-00:16:46,271 --> 00:16:50,634
+269
+00:16:29,691 --> 00:16:34,054
 It was in the story of a fire.
 
-275
-00:16:50,704 --> 00:16:56,084
+270
+00:16:34,124 --> 00:16:39,504
 The Africa was built in Kingston, Ontario, in 1873, as a passenger steamer.
 
-276
-00:16:56,154 --> 00:17:01,814
+271
+00:16:39,574 --> 00:16:45,234
 A Toledo newspaper wrote that she compared "favorably to the finest passenger boats afloat."
 
-277
-00:17:01,884 --> 00:17:05,834
+272
+00:16:45,304 --> 00:16:49,254
 She was 41 metres long, about 135 feet.
 
-278
-00:17:05,904 --> 00:17:10,178
+273
+00:16:49,324 --> 00:16:53,598
 In 1886, while she was tied up at Owen Sound, she caught fire and burned,
 
-279
-00:17:10,198 --> 00:17:12,884
+274
+00:16:53,618 --> 00:16:56,304
 in one history's words, "to the water's edge."
 
-280
-00:17:15,304 --> 00:17:16,754
+275
+00:16:58,724 --> 00:17:00,174
 She wasn't scrapped.
 
-281
-00:17:16,824 --> 00:17:21,694
+276
+00:17:00,244 --> 00:17:05,114
 She was sold and rebuilt as a steam barge, to carry lumber and coal.
 
-282
-00:17:21,764 --> 00:17:24,034
+277
+00:17:05,184 --> 00:17:07,454
 Her passenger cabins came off.
 
-283
-00:17:24,104 --> 00:17:28,454
+278
+00:17:07,524 --> 00:17:11,874
 And her builders added about 4 metres, some 13 feet, to her length.
 
-284
-00:17:28,524 --> 00:17:30,924
+279
+00:17:11,944 --> 00:17:14,344
 41 metres, plus four.
 
-285
-00:17:30,994 --> 00:17:32,974
+280
+00:17:14,414 --> 00:17:16,394
 45.
 
-286
-00:17:33,044 --> 00:17:35,624
+281
+00:17:16,464 --> 00:17:19,044
 The length the team had measured through the mussels.
 
-287
-00:17:35,694 --> 00:17:39,764
+282
+00:17:19,114 --> 00:17:23,184
 A coal carrier, and a ship that was made longer after a fire.
 
-288
-00:17:39,834 --> 00:17:43,454
+283
+00:17:23,254 --> 00:17:26,874
 Of the three names on the list, only one fit both clues.
 
-289
-00:17:43,524 --> 00:17:46,004
+284
+00:17:26,944 --> 00:17:29,424
 The Africa.
 
-290
-00:17:46,074 --> 00:17:53,004
+285
+00:17:29,494 --> 00:17:36,424
 In early October, 1895, the Africa left Ashtabula, Ohio, bound for Owen Sound.
 
-291
-00:17:53,074 --> 00:17:59,104
+286
+00:17:36,494 --> 00:17:42,524
 She had the schooner Severn in tow, and 1,270 tons of coal between them.
 
-292
-00:17:59,174 --> 00:18:02,414
+287
+00:17:42,594 --> 00:17:45,834
 On the way, a gale caught them off the peninsula.
 
-293
-00:18:02,484 --> 00:18:07,674
+288
+00:17:45,904 --> 00:17:51,094
 As it grew worse, the Africa's captain, Hans Larsen, let the Severn go.
 
-294
-00:18:07,744 --> 00:18:10,442
+289
+00:17:51,164 --> 00:17:53,862
 The Severn's captain, James Silversides,
 
-295
-00:18:10,462 --> 00:18:14,724
+290
+00:17:53,882 --> 00:17:58,144
 told a newspaper afterwards: "That was the last we saw of her."
 
-296
-00:18:15,524 --> 00:18:20,004
+291
+00:17:58,944 --> 00:18:03,424
 The Severn struck a reef that night, and her crew was rescued the next day.
 
-297
-00:18:20,074 --> 00:18:22,094
+292
+00:18:03,494 --> 00:18:05,514
 The Africa was never seen again.
 
-298
-00:18:22,164 --> 00:18:25,844
+293
+00:18:05,584 --> 00:18:09,264
 Eleven people had been aboard.
 
-299
-00:18:25,914 --> 00:18:30,794
+294
+00:18:09,334 --> 00:18:14,214
 The filmmakers had set out that June afternoon from near their home in Larsen Cove.
 
-300
-00:18:30,864 --> 00:18:36,856
+295
+00:18:14,284 --> 00:18:20,276
 According to Canadian Geographic, the cove is named for the same captain,
 
-301
-00:18:36,876 --> 00:18:37,844
+296
+00:18:20,296 --> 00:18:21,264
 Hans Larsen.
 
-302
-00:18:38,304 --> 00:18:41,130
+297
+00:18:21,724 --> 00:18:24,550
 The team is, in the magazine's words,
 
-303
-00:18:41,150 --> 00:18:45,284
+298
+00:18:24,570 --> 00:18:28,704
 "almost 100 per cent certain" that this is the Africa.
 
-304
-00:18:45,384 --> 00:18:51,844
+299
+00:18:28,804 --> 00:18:35,264
 "The only way to confirm," it wrote, "is hidden under tens of thousands of mussels."
 
-305
-00:18:51,914 --> 00:18:54,110
+300
+00:18:35,334 --> 00:18:37,530
 If you didn't see that clue coming,
 
-306
-00:18:54,130 --> 00:18:57,846
+301
+00:18:37,550 --> 00:18:41,266
 a like helps this film find the next person who'd enjoy it.
 
-307
-00:18:57,916 --> 00:19:02,514
+302
+00:18:41,336 --> 00:18:45,934
 On wrecks like these, the name may still be there, under the crust,
 
-308
-00:19:02,534 --> 00:19:04,306
+303
+00:18:45,954 --> 00:18:47,726
 or it may already be gone.
 
-309
-00:19:04,376 --> 00:19:07,046
+304
+00:18:47,796 --> 00:18:50,466
 Finding out could damage it.
 
-310
-00:19:07,116 --> 00:19:12,576
+305
+00:18:50,536 --> 00:18:55,996
 That's why historians are racing to find and record the wrecks while there is still something to record.
 
-311
-00:19:12,646 --> 00:19:16,019
+306
+00:18:56,066 --> 00:18:59,439
 The historian who found the Trinidad told the AP: "When we lose those tangible,
 
-312
-00:19:16,039 --> 00:19:19,626
+307
+00:18:59,459 --> 00:19:03,046
 preserved time capsules of our history, we lose our tangible connection to the past.
 
-313
-00:19:23,576 --> 00:19:26,546
+308
+00:19:06,996 --> 00:19:09,966
 Once they're gone, it's all just a memory.
 
-314
-00:19:26,616 --> 00:19:29,591
+309
+00:19:10,036 --> 00:19:13,011
 It's all just stuff in books."
 
-315
-00:19:29,661 --> 00:19:33,896
+310
+00:19:13,081 --> 00:19:17,316
 Our Shipwreck Atlas, a map and guide to 50 Great Lakes wrecks,
 
-316
-00:19:33,916 --> 00:19:36,641
+311
+00:19:17,336 --> 00:19:20,061
 is on screen now and in the description.
 
-317
-00:19:37,676 --> 00:19:39,156
+312
+00:19:21,096 --> 00:19:22,576
 Here's my question for you.
 
-318
-00:19:39,226 --> 00:19:43,512
+313
+00:19:22,646 --> 00:19:26,932
 If you could learn a lost ship's name, but finding out might damage her forever,
 
-319
-00:19:43,532 --> 00:19:45,126
+314
+00:19:26,952 --> 00:19:28,546
 would you leave her untouched?
 
-320
-00:19:45,196 --> 00:19:46,856
+315
+00:19:28,616 --> 00:19:30,276
 Or would you try to find out?
 
-321
-00:19:46,926 --> 00:19:48,906
+316
+00:19:30,346 --> 00:19:32,326
 Tell me what you'd choose in the comments.
 
-322
-00:19:48,976 --> 00:19:52,436
+317
+00:19:32,396 --> 00:19:35,856
 And one of the wrecks on that archaeologist's list was the Carl D.
 
-323
-00:19:52,506 --> 00:19:53,256
+318
+00:19:35,926 --> 00:19:36,676
 Bradley.
 
-324
-00:19:53,326 --> 00:19:52,756
+319
+00:19:36,746 --> 00:19:39,339
 Her story is in the film on screen now.

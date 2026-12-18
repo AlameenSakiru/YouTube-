@@ -294,7 +294,7 @@
   "kind": "G",
   "style": "-",
   "cue": "a quick word on the pictures",
-  "desc": "card; tags=1",
+  "desc": "card; tags=1; dy=50",
   "optional": false,
   "gid": "G30",
   "word": 0
@@ -544,7 +544,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the kyle spangler had a name",
-  "desc": "noaa; file=spangler; caption=THE KYLE SPANGLER, SANK 1860, 185 FEET DOWN: A NOAA DRAWING",
+  "desc": "noaa; file=spangler; caption=THE KYLE SPANGLER, SANK 1860, 185 FEET DOWN: A NOAA DRAWING; maxh=560; dy=70",
   "optional": false,
   "gid": "G55",
   "word": 0

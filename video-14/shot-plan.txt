@@ -43,7 +43,7 @@ G|-|and her length measured even through|length; mode=measure
 G|-|the coal narrowed the list|list; mode=clues
 G|-|first it's worth asking why a|flow; n=9; z=1.0>1.08
 == 3
-G|-|a quick word on the pictures|card; tags=1
+G|-|a quick word on the pictures|card; tags=1; dy=50
 G|-|for a long time there was|footage; file=diver2; z=1.0>1.05
 G|-|noah says lake huron's cold fresh|quote; text=Lake Huron's cold, fresh water ensures that Thunder Bay's shipwrecks are among the best preserved in the world.; who=NOAA, THUNDER BAY NATIONAL MARINE SANCTUARY; kind=DOCUMENT; bg=flow:9
 G|-|in salt water wood boring shipworms|flow; n=23; z=1.0>1.08
@@ -70,7 +70,7 @@ G|-|in two thousand three it had|card; big=2003: A FEW MUSSELS; sub=ON THE KYLE 
 G|-|by two thousand eight noah wrote|noaa; file=anchor2008; sub=MUSSELS "COMPLETELY COVER THE IRON SHANK AND FLUKES"  ·  NOAA
 G|-|an anchor is easy to recognize|footage; file=beam; z=1.0>1.05
 == 5
-G|-|the kyle spangler had a name|noaa; file=spangler; caption=THE KYLE SPANGLER, SANK 1860, 185 FEET DOWN: A NOAA DRAWING
+G|-|the kyle spangler had a name|noaa; file=spangler; caption=THE KYLE SPANGLER, SANK 1860, 185 FEET DOWN: A NOAA DRAWING; maxh=560; dy=70
 G|-|in a diver's photograph from two|card; big=2003: "VIVID IN ITS DETAIL"; sub=THE KYLE SPANGLER'S CARVED NAMEBOARD, AS NOAA DESCRIBES IT; src=NOAA, 2013 CONDITION REPORT  ·  THE 2003 PHOTO IS A PRIVATE DIVER'S, SO IT IS NOT SHOWN
 G|-|by two thousand eleven the carved|noaa; file=nameboard2011; sub="VISIBLE SIGNS OF WEAR"  ·  NOAA
 G|-|the mussels didn't wear them down|flow; n=12; z=1.12>1.24; fx=0.62

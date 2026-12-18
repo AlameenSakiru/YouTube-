@@ -219,10 +219,10 @@ def noaa_shot(cr, t, d, kv):
     im = pil(os.path.join(V14, 'footage', 'noaa', f))
     if box: im = im.crop(box)
     if kv['file'] == 'spread': im = im.convert('RGB')
-    maxw, maxh = (1600, 620) if kv['file'] == 'spread' else (1180, 760)
+    maxw, maxh = (1600, 620) if kv['file'] == 'spread' else (1180, float(kv.get('maxh', 760)))
     s = min(maxw / im.width, maxh / im.height); z = 1.0 + 0.04 * seg(t, 0, d)
     w_, h_ = im.width * s * z, im.height * s * z
-    x0, y0 = (W - w_) / 2, (H - h_) / 2 - 30
+    x0, y0 = (W - w_) / 2, (H - h_) / 2 - 30 + float(kv.get('dy', 0))   # dy: room for a chapter title above
     big = im.resize((int(w_), int(h_)), Image.LANCZOS)
     a = ease(seg(t, 0.2, 0.9))
     cr.set_source_rgba(0, 0, 0, 0.5 * a); rrect(cr, x0 - 14, y0 - 14, w_ + 28, h_ + 28, 10); cr.fill()
@@ -563,16 +563,17 @@ def card_shot(cr, t, d, kv):
     else: ground(cr); gridlines(cr, 0.035)
     a = ease(seg(t, 0.2, 0.9))
     if kv.get('tags'):
-        font(cr, SANS, 40, True); cr.set_source_rgba(*INK, a); text(cr, "WHAT'S REAL IN THIS FILM", 160, 300, 4)
-        cr.set_source_rgba(*AMB, a); cr.rectangle(160, 330, 64, 4); cr.fill()
+        dy = float(kv.get('dy', 0))   # room for a chapter title above
+        font(cr, SANS, 40, True); cr.set_source_rgba(*INK, a); text(cr, "WHAT'S REAL IN THIS FILM", 160, 300 + dy, 4)
+        cr.set_source_rgba(*AMB, a); cr.rectangle(160, 330 + dy, 64, 4); cr.fill()
         for i, (k, s) in enumerate(ROWS_REAL):
-            b = ease(seg(t, 0.6 + i * 0.7, 1.2 + i * 0.7)); y = 430 + i * 110; dx = (1 - b) * 24
+            b = ease(seg(t, 0.6 + i * 0.7, 1.2 + i * 0.7)); y = 430 + dy + i * 110; dx = (1 - b) * 24
             font(cr, SANS, 18, True); kw = tw(cr, k, 2.6)
             cr.set_source_rgba(*INK, b); rrect(cr, 160 + dx, y - 26, kw + 30, 40, 6); cr.fill()
             cr.set_source_rgba(*BG, b); text(cr, k, 175 + dx, y + 1, 2.6)
             font(cr, SANS, 26); cr.set_source_rgba(*INK, b); text(cr, s, 460 + dx, y + 4)
         font(cr, SANS, 18, True); cr.set_source_rgba(*INK2, ease(seg(t, 3.4, 4.0)))
-        text(cr, 'THE REAL FOOTAGE OF THE LAKE HURON WRECK BELONGS TO INSPIRED PLANET PRODUCTIONS ("ALL TOO CLEAR")', 160, 900, 1.6)
+        text(cr, 'THE REAL FOOTAGE OF THE LAKE HURON WRECK BELONGS TO INSPIRED PLANET PRODUCTIONS ("ALL TOO CLEAR")', 160, 900 + dy, 1.6)
         if kv.get('qr') == 'corner': qr_corner(cr, t)
         fadeio(cr, t, d); return
     if kv.get('rows'):

@@ -983,5 +983,5 @@ another collision on Lake Huron sank a freighter called the Cedarville, in fog,
 near the Mackinac Bridge.
 
 247
-00:15:15,681 --> 00:15:10,274
+00:15:15,681 --> 00:15:17,385
 That story is right here.

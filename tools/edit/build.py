@@ -430,18 +430,21 @@ def chapter_overlay_recon(sec, title):
     import cairo
     title, _, dateline = title.partition('|')
     def draw(cr):
-        g = cairo.LinearGradient(0, 0, 0, 250); g.add_color_stop_rgba(0, *RECON_BAND, 0.92); g.add_color_stop_rgba(1, *RECON_BAND, 0)
-        cr.set_source(g); cr.rectangle(0, 0, W, 250); cr.fill()
+        y0 = RECON_Y; bh = 250 + y0
+        g = cairo.LinearGradient(0, 0, 0, bh); g.add_color_stop_rgba(0, *RECON_BAND, 0.92)
+        if y0: g.add_color_stop_rgba(0.72, *RECON_BAND, 0.62)   # keeps the dateline readable on bright skies
+        g.add_color_stop_rgba(1, *RECON_BAND, 0)
+        cr.set_source(g); cr.rectangle(0, 0, W, bh); cr.fill()
         cr.select_font_face('Inter', 0, 1); cr.set_font_size(18)
         lab = 'CHAPTER %d' % (sec - 1)
         x = 120
         for ch in lab:
-            cr.set_source_rgba(*RECON_ACCENT, 1); cr.move_to(x, 92); cr.show_text(ch); x += cr.text_extents(ch).x_advance + 3
-        cr.set_font_size(64); cr.set_source_rgba(0.91, 0.93, 0.93, 1); cr.move_to(118, 160); cr.show_text(title)
+            cr.set_source_rgba(*RECON_ACCENT, 1); cr.move_to(x, 92 + y0); cr.show_text(ch); x += cr.text_extents(ch).x_advance + 3
+        cr.set_font_size(64); cr.set_source_rgba(0.91, 0.93, 0.93, 1); cr.move_to(118, 160 + y0); cr.show_text(title)
         if dateline:
             cr.set_font_size(18); x = 122
             for ch in dateline:
-                cr.set_source_rgba(0.61, 0.64, 0.68, 1); cr.move_to(x, 200); cr.show_text(ch); x += cr.text_extents(ch).x_advance + 2.6
+                cr.set_source_rgba(*RECON_DATE, 1); cr.move_to(x, 200 + y0); cr.show_text(ch); x += cr.text_extents(ch).x_advance + 2.6
     return overlay(draw)
 
 
@@ -810,6 +813,8 @@ AMB_RULES = {}          # per-video ambience: style -> [(keywords or None, (wind
 BW_CUES = set()         # reused pictures shown in black and white, by cue
 RECON_ACCENT = (1.0, 0.29, 0.2)   # 'reconstruction' chapter number colour (video 13: signal red)
 RECON_BAND = (0.07, 0.08, 0.09)   # 'reconstruction' chapter band and watermark ground (video 13: graphite)
+RECON_DATE = (0.61, 0.64, 0.68)   # 'reconstruction' dateline colour
+RECON_Y = 0                       # 'reconstruction' chapter text moved down by this many pixels (clears a source tag above it)
 _cfg = os.path.join(V, 'edit_config.py')
 if os.path.exists(_cfg):
     exec(open(_cfg).read())
@@ -835,7 +840,9 @@ def subs():
             T0 = shift(tl['sections'], sec, t0, k)
             cues.append([T0, se.strip(), sec]); k += n
     for i, c in enumerate(cues):
-        nxt = cues[i + 1][0] if i + 1 < len(cues) else tl['end'] - END_CARD + 4
+        # the last line: at least until the voice stops (video 14's last line runs past the end-card start + 4 s)
+        last = tl['sections'][-1]
+        nxt = cues[i + 1][0] if i + 1 < len(cues) else max(tl['end'] - END_CARD + 4, last['start'] + last['dur'] + 0.3)
         c.append(min(nxt - 0.05, c[0] + 7.0))
     def fmt(x):
         ms = int(round(x * 1000)); return '%02d:%02d:%02d,%03d' % (ms // 3600000, ms // 60000 % 60, ms // 1000 % 60, ms % 1000)
