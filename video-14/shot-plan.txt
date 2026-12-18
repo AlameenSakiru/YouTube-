@@ -127,10 +127,10 @@ G|-|how fast is all this happening|card; big=HOW FAST?; sub=HERE THE SOURCES ARE
 G|-|noah wrote that the long term|quote; text=Although the long-term implications of the findings on the structural integrity of shipwrecks is still not clear, it is reasonable to expect that some degree of physical integrity is being lost.; who=NOAA, 2013 CONDITION REPORT; kind=DOCUMENT
 G|-|in twenty ten parks canada found|map; view=huron; area=fathom; note=PARKS CANADA, 2010: "DETERIORATING AT A NATURAL EXPECTED RATE"
 G|-|what is certain is the cover|map; view=ontario; area=hamilton
-G|-|parks canada reports that crusts of|flow; n=19; z=1.12>1.24; fx=0.6
+G|-|parks canada reports that crusts of|footage; file=deck2; z=1.0>1.06
 G|-|and when the ap spoke to|card; big=A LONG LIST; sub=WRECK SITES IN THE LOWER LAKES "CONSUMED BY QUAGGAS", AS THE AP PUT IT; src=THE ASSOCIATED PRESS, 2023; bg=flow:13
 G|-|two of them have had their|card; big=ON THIS CHANNEL; rows=THE CEDARVILLE  ·  STRAITS OF MACKINAC|THE CARL D. BRADLEY  ·  LAKE MICHIGAN; src=ON MICHIGAN'S STATE MARITIME ARCHAEOLOGIST'S LIST (THE ASSOCIATED PRESS, 2023)
-G|-|can the mussels be removed|flow; n=10; z=1.0>1.10; fx=0.35
+G|-|can the mussels be removed|footage; file=divers; z=1.0>1.05
 G|-|and noah says early results suggest|card; big=FEW COME BACK; sub=EARLY RESULTS FROM A SHALLOW REEF IN NORTHERN LAKE MICHIGAN, WHERE MUSSELS WERE TAKEN AWAY; src=NOAA, GREAT LAKES RESTORATION INITIATIVE, 2026; bg=flow:10
 G|-|but when great lakes now asked|quote; text=It's complicated.; who=GREAT LAKES NOW (DETROIT PBS), 2021, ON CLEARING MUSSELS FROM SHIPWRECKS
 G|-|on a wreck taking them away|flow; n=12; z=1.14>1.04; fx=0.55

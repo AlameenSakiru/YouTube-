@@ -828,6 +828,7 @@ NOAAV = {
     'overhang': (41.0, 43.8, FULL), 'beam': (52.6, 54.8, FULL), 'pillar': (62.8, 64.8, FULL), 'diverdark': (104.8, 106.8, FULL),
     'overhangfish': (45.0, 51.0, UR), 'beamlight': (55.2, 59.8, LM), 'pillar2': (65.2, 68.6, LM), 'diver': (97.2, 103.4, UR),
     'diver2': (9.0, 14.4, UR), 'deck': (25.2, 30.8, LM), 'wall': (80.4, 86.4, LM), 'carpet': (87.6, 93.8, UR),
+    'divers': (1.6, 7.9, (360, 36, 720, 404)), 'deck2': (25.4, 30.6, (600, 36, 680, 382)),   # clear of NOAA's captions and logo
 }
 _NVC = {}
 
