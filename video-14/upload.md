@@ -15,9 +15,9 @@ They Found a Lost Ship in Lake Huron. They Couldn't Read Her Name.
 
 ## Thumbnails
 
-- **First choice:** `thumbnails/thumb-2-dont-scrape-it-diver.jpg`: a diver brushing a mussel crust, DON'T / SCRAPE IT (white, then amber). Two sources say brushing or scraping tears the wood (AP; Canadian Geographic).
-- **Test & Compare with:** `thumb-1-dont-scrape-it-stern.jpg` (the crusted stern) and `thumb-3-dont-scrape-it-wreck.jpg` (the whole wreck).
-- All three are Flow illustrations, without the ILLUSTRATION tag on the thumbnail (the user's choice; YouTube does not require it). The video labels every AI picture.
+- **First choice (the user's, 18 Dec):** `thumbnails/thumb-4-dont-scrape-it-nameboard-noaa.jpg`: NOAA's real 2011 photo of the Kyle Spangler's nameboard under its mussel crust, DON'T / SCRAPE IT, red arrow on the nameboard. Public domain (NOAA Thunder Bay National Marine Sanctuary); the same photo is in the film at 6:56 and 12:18, where NOAA explains that divers brushing the mussels away wore down the carved letters. It is the Kyle Spangler, not the Africa; the thumbnail does not claim otherwise.
+- **Test & Compare with:** `thumb-2-dont-scrape-it-diver.jpg` (a diver brushing a mussel crust) and `thumb-1-dont-scrape-it-stern.jpg` (the crusted stern). Spare: `thumb-3-dont-scrape-it-wreck.jpg`.
+- Thumbnails 1 to 3 are Flow illustrations, without the ILLUSTRATION tag on the thumbnail (the user's choice; YouTube does not require it). The video labels every AI picture.
 
 ## Description
 
@@ -43,7 +43,7 @@ Our Great Lakes Shipwreck Atlas, a wall map and guidebook of 50 wrecks: https://
 Pictures and data:
 Underwater footage: NOAA Office of National Marine Sanctuaries, "Earth is Blue" (Thunder Bay National Marine Sanctuary, February 2020), public domain; shown without its soundtrack, and not of the Lake Huron wreck in this story: https://sanctuaries.noaa.gov/earthisblue/wk273-tbnms-invasive-mussels.html
 Archive photographs, Library of Congress (no known restrictions on publication): Ashtabula harbour, Kingston, a Michigan lumber barge, Marquette harbour and a Harbor Point lighthouse, all about 1900 (Detroit Publishing Co.); Owen Sound, 1906 (H. C. White Co. stereograph); Chicago after the fire, 1871. None of them shows the Africa, the Severn or the G.L. Newman.
-NOAA Thunder Bay National Marine Sanctuary, 2013 Condition Report: the Kyle Spangler's nameboard (NOAA, 2011), anchor (NOAA, 2008) and site drawing; zebra and quagga mussel maps of Lake Michigan (NOAA GLERL). Public domain. The 2003 photos in the same figures belong to a private diver and are not shown.
+NOAA Thunder Bay National Marine Sanctuary, 2013 Condition Report: the Kyle Spangler's nameboard (NOAA, 2011; also the thumbnail), anchor (NOAA, 2008) and site drawing; zebra and quagga mussel maps of Lake Michigan (NOAA GLERL). Public domain. The 2003 photos in the same figures belong to a private diver and are not shown.
 Coastlines: GSHHS. Illustrations: made with Google Flow, labelled ILLUSTRATION.
 
 Sources:
