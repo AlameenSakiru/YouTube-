@@ -1,6 +1,6 @@
 # Video 14 script: sources for every claim
 
-Title: **They Found a Lost Ship in Lake Huron. They Couldn't Read Her Name.** (66 characters; the user's wording, 18 December 2026). Script: [voiceover-sections.json](voiceover-sections.json), recording document [voiceover-script.docx](voiceover-script.docx). 11 sections, 3,221 words, about 19.5 minutes of voice (revised 18 December after the user's review).
+Title: **They Found a Lost Ship in Lake Huron. They Couldn't Read Her Name.** (66 characters; the user's wording, 18 December 2026). Script: [voiceover-sections.json](voiceover-sections.json), recording document [voiceover-script.docx](voiceover-script.docx). 11 sections, 3,178 words after the 18 December cut, about 19 minutes of voice.
 
 Full quotes and links are in [research/facts-draft.md](research/facts-draft.md) (sections A to H). [O] = opened and read. "1 source" = attributed in the script.
 
@@ -43,7 +43,6 @@ Full quotes and links are in [research/facts-draft.md](research/facts-draft.md) 
 | 7 | Janusas: easier to find, measurements nearly impossible; "It's a good and bad scenario." | Canadian Geographic [O] | Paraphrase plus her only direct quote |
 | 7 | "encrusted with several inches of mussels … will not yield an accurate measurement" | NOAA 2013 [O] | Quote |
 | 8 | Weight sinks buoys, "similar forces are surely at play"; AP "will eventually crush walls and decks" | NOAA 2013 [O]; AP [O] | 2 sources, as expectation |
-| 8 | Lake Champlain research "strongly suggests" faster iron corrosion; not a Great Lake | NOAA 2013 [O] (Watzin et al. 2001 not read) | 1 source, attributed |
 | 8 | NOAA "is still not clear … reasonable to expect"; Fathom Five "deteriorating at a natural expected rate", mussels since 1992 | NOAA 2013 [O]; Parks Canada 2010 [O] | Both quoted |
 | 8 | Hamilton and Scourge, 300 ft, crusts "threaten to completely cover" | Parks Canada [O] | Quote |
 | 8 | Lusardi's list (AP: "consumed by quaggas") includes the Cedarville and the Carl D. Bradley | AP [O] | Attributed to the AP |
@@ -63,6 +62,8 @@ Full quotes and links are in [research/facts-draft.md](research/facts-draft.md) 
 | 6 | Length puzzle repeated at the end of section 6: about 45 m measured, one listed ship built 41 m | Canadian Geographic [O] | 1 source |
 
 ## Left out on purpose
+
+- **The Lake Champlain paragraph** (cut from the recording on 18 December to tighten chapter 7; it was one source about a lake outside the Great Lakes).
 
 - **Living people's names** (rule 12: named only with permission). The script names their role and the publication instead: the filmmakers, a local marine historian, a marine archaeologist, a Great Lakes historian from Madison, Wisconsin's and Michigan's state maritime archaeologists, a NOAA scientist, a Thunder Bay sanctuary staff member, the Tom Boy society's director of marine operations. The table above keeps the names so the quotes can be checked. People from 1871 to 1895 are named.
 

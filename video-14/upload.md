@@ -1,6 +1,6 @@
 # Video 14 upload details
 
-Upload `video-14/video-14.mp4` (about 20:08 with the 20-second end screen). Chapter times match the final timeline of 18 December.
+Upload `video-14/video-14.mp4` (about 19:52 with the 20-second end screen). Chapter times match the final timeline of 18 December (version 2: real NOAA footage and archive photos added, the Lake Champlain paragraph cut).
 
 **Schedule:** Sunday 20 December 2026, **8:00 PM Nigeria time** (19:00 UTC, 2 PM in New York). Backup: Monday 21 December, 10 PM.
 
@@ -24,7 +24,7 @@ They Found a Lost Ship in Lake Huron. They Couldn't Read Her Name.
 ```
 In June 2023, a film crew found a wooden ship 280 feet down in Lake Huron, almost perfectly intact, with a teacup lying unbroken in the sand beside her. They couldn't read her name: quagga mussels had covered her stern. This is how the team worked out who she probably was, without scraping off the one clue that would settle it, and why invasive mussels are hiding the names of shipwrecks across the Great Lakes.
 
-How this film was made: real photographs and reports are labelled ARCHIVE or DOCUMENT; maps and charts drawn by us from real figures are labelled DATA or DIAGRAM. Pictures of scenes no camera recorded are illustrations made with Google Flow and labelled ILLUSTRATION every time. The real footage of the Lake Huron wreck belongs to the filmmakers, Inspired Planet Productions, whose documentary is "All Too Clear". Living people are named by their role only. The Lake Huron wreck's exact site has not been made public; all wreck positions in the film are approximate areas.
+How this film was made: real footage, photographs and reports are labelled ARCHIVE or DOCUMENT (the underwater footage is NOAA's, from other Thunder Bay wrecks, shown without sound); maps and charts drawn by us from real figures are labelled DATA or DIAGRAM. Pictures of scenes no camera recorded are illustrations made with Google Flow and labelled ILLUSTRATION every time. The real footage of the Lake Huron wreck belongs to the filmmakers, Inspired Planet Productions, whose documentary is "All Too Clear". Living people are named by their role only. The Lake Huron wreck's exact site has not been made public; all wreck positions in the film are approximate areas.
 
 Our Great Lakes Shipwreck Atlas, a wall map and guidebook of 50 wrecks: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas
 
@@ -36,11 +36,13 @@ Our Great Lakes Shipwreck Atlas, a wall map and guidebook of 50 wrecks: https://
 8:29 A father and a daughter
 10:59 All too clear
 12:37 What the crust does
-14:47 The one lake
-16:50 The fire
-18:57 Stuff in books
+14:30 The one lake
+16:33 The fire
+18:41 Stuff in books
 
 Pictures and data:
+Underwater footage: NOAA Office of National Marine Sanctuaries, "Earth is Blue" (Thunder Bay National Marine Sanctuary, February 2020), public domain; shown without its soundtrack, and not of the Lake Huron wreck in this story: https://sanctuaries.noaa.gov/earthisblue/wk273-tbnms-invasive-mussels.html
+Archive photographs, Library of Congress (no known restrictions on publication): Ashtabula harbour, Kingston, a Michigan lumber barge, Marquette harbour and a Harbor Point lighthouse, all about 1900 (Detroit Publishing Co.); Owen Sound, 1906 (H. C. White Co. stereograph); Chicago after the fire, 1871. None of them shows the Africa, the Severn or the G.L. Newman.
 NOAA Thunder Bay National Marine Sanctuary, 2013 Condition Report: the Kyle Spangler's nameboard (NOAA, 2011), anchor (NOAA, 2008) and site drawing; zebra and quagga mussel maps of Lake Michigan (NOAA GLERL). Public domain. The 2003 photos in the same figures belong to a private diver and are not shown.
 Coastlines: GSHHS. Illustrations: made with Google Flow, labelled ILLUSTRATION.
 
@@ -78,16 +80,16 @@ quagga mussels, zebra mussels great lakes, great lakes shipwrecks, lake huron sh
 
 - Audience: not made for kids. Altered or synthetic content: **Yes** (AI illustrations of real events and places).
 - Category: Education. Subtitles: upload `video-14/subtitles-en.srt` (English).
-- **End screen (19:49 to 20:08):** the Carl D. Bradley (video 13) in the box on the right, plus Subscribe.
-- **Cards:** 6:10 "If you saw our film about the Ironton" → video 10; 14:09 "Two of them have had their own films" → video 7 (the Cedarville) or video 13 (the Carl D. Bradley).
-- **QR code:** small corner tag 1:49 to 2:00 (over the Lake Huron map), full Atlas card 19:30.
+- **End screen (19:32 to 19:52):** the Carl D. Bradley (video 13) in the box on the right, plus Subscribe.
+- **Cards:** 6:10 "If you saw our film about the Ironton" → video 10; 13:52 "Two of them have had their own films" → video 7 (the Cedarville) or video 13 (the Carl D. Bradley).
+- **QR code:** small corner tag 1:49 to 2:00 (over the Lake Huron map), full Atlas card 19:13.
 
 ## Pinned comment
 
 ```
 If you could learn a lost ship's name, but finding out might damage her forever, would you leave her untouched, or try to find out?
 
-Everything in this film is from the sources in the description: Canadian Geographic, the AP, NOAA, the Wisconsin Historical Society, Parks Canada and the Great Lakes Shipwreck Historical Society. The pictures of the Lake Huron wreck are illustrations; the real footage belongs to the filmmakers of "All Too Clear".
+Everything in this film is from the sources in the description: Canadian Geographic, the AP, NOAA, the Wisconsin Historical Society, Parks Canada and the Great Lakes Shipwreck Historical Society. The underwater footage is NOAA's, from other wrecks in Lake Huron. The pictures of the Lake Huron wreck itself are illustrations; the real footage of her belongs to the filmmakers of "All Too Clear".
 
 Our Great Lakes Shipwreck Atlas (50 wrecks, a wall map and guidebook): https://greatlakesfiles.gumroad.com/l/shipwreck-atlas
 ```
