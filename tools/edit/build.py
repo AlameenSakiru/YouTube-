@@ -430,13 +430,13 @@ def chapter_overlay_recon(sec, title):
     import cairo
     title, _, dateline = title.partition('|')
     def draw(cr):
-        g = cairo.LinearGradient(0, 0, 0, 250); g.add_color_stop_rgba(0, 0.07, 0.08, 0.09, 0.92); g.add_color_stop_rgba(1, 0.07, 0.08, 0.09, 0)
+        g = cairo.LinearGradient(0, 0, 0, 250); g.add_color_stop_rgba(0, *RECON_BAND, 0.92); g.add_color_stop_rgba(1, *RECON_BAND, 0)
         cr.set_source(g); cr.rectangle(0, 0, W, 250); cr.fill()
         cr.select_font_face('Inter', 0, 1); cr.set_font_size(18)
         lab = 'CHAPTER %d' % (sec - 1)
         x = 120
         for ch in lab:
-            cr.set_source_rgba(1.0, 0.29, 0.2, 1); cr.move_to(x, 92); cr.show_text(ch); x += cr.text_extents(ch).x_advance + 3
+            cr.set_source_rgba(*RECON_ACCENT, 1); cr.move_to(x, 92); cr.show_text(ch); x += cr.text_extents(ch).x_advance + 3
         cr.set_font_size(64); cr.set_source_rgba(0.91, 0.93, 0.93, 1); cr.move_to(118, 160); cr.show_text(title)
         if dateline:
             cr.set_font_size(18); x = 122
@@ -452,7 +452,7 @@ def watermark_recon(path):
     cr.select_font_face('Inter', 0, 1); cr.set_font_size(15)
     label = CHANNEL.upper(); w = sum(cr.text_extents(c).x_advance + 2.6 for c in label)
     x = W - 56 - w; y = H - 44
-    cr.set_source_rgba(0.07, 0.08, 0.09, 0.55); cr.rectangle(x - 12, y - 22, w + 24, 34); cr.fill()
+    cr.set_source_rgba(*RECON_BAND, 0.55); cr.rectangle(x - 12, y - 22, w + 24, 34); cr.fill()
     for c in label:
         cr.set_source_rgba(0.75, 0.78, 0.81, 0.85); cr.move_to(x, y); cr.show_text(c); x += cr.text_extents(c).x_advance + 2.6
     s.write_to_png(path)
@@ -808,6 +808,8 @@ DEPTH_MAX = 295
 SOUND = None
 AMB_RULES = {}          # per-video ambience: style -> [(keywords or None, (wind, waves, rumble)), ...]
 BW_CUES = set()         # reused pictures shown in black and white, by cue
+RECON_ACCENT = (1.0, 0.29, 0.2)   # 'reconstruction' chapter number colour (video 13: signal red)
+RECON_BAND = (0.07, 0.08, 0.09)   # 'reconstruction' chapter band and watermark ground (video 13: graphite)
 _cfg = os.path.join(V, 'edit_config.py')
 if os.path.exists(_cfg):
     exec(open(_cfg).read())
