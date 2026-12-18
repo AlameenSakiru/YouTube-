@@ -41,3 +41,14 @@ Every Flow picture is labelled ILLUSTRATION on screen. Real NOAA and USGS photos
 - clip-3: the gale, October 1895 (from image 028)
 
 **Thumbnail backgrounds** (the first choice is a real NOAA photo): 2 prompts in flow-thumbnails.txt.
+
+## Received (18 December 2026, 09:28 UTC)
+
+All 31 images arrived (1376 × 768). Checked one by one:
+
+- **006:** garbled numbers on the boat's screen ("7?48 61F") painted out; a faint smudge remains at screen size, invisible at video size.
+- **027:** the word "UNMARKED" on the barge's bow painted out (Flow wrote the word from the prompt).
+- **017:** the child reads as a boy in a blue jacket; the script says "daughter". The figures are small and from the side; acceptable, but re-roll if a better one comes.
+- **008:** the "coal" looks like dark boulders; acceptable at video size.
+- No faces in close-up; divers are masked; no other lettering found.
+- The 3 clips and 2 thumbnail backgrounds have not arrived yet (optional).
