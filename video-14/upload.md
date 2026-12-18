@@ -44,7 +44,7 @@ Pictures and data:
 Underwater footage: NOAA Office of National Marine Sanctuaries, "Earth is Blue" (Thunder Bay National Marine Sanctuary, February 2020), public domain; shown without its soundtrack, and not of the Lake Huron wreck in this story: https://sanctuaries.noaa.gov/earthisblue/wk273-tbnms-invasive-mussels.html
 Archive photographs, Library of Congress (no known restrictions on publication): Ashtabula harbour, Kingston, a Michigan lumber barge, Marquette harbour and a Harbor Point lighthouse, all about 1900 (Detroit Publishing Co.); Owen Sound, 1906 (H. C. White Co. stereograph); Chicago after the fire, 1871. None of them shows the Africa, the Severn or the G.L. Newman.
 NOAA Thunder Bay National Marine Sanctuary, 2013 Condition Report: the Kyle Spangler's nameboard (NOAA, 2011; also the thumbnail), anchor (NOAA, 2008) and site drawing; zebra and quagga mussel maps of Lake Michigan (NOAA GLERL). Public domain. The 2003 photos in the same figures belong to a private diver and are not shown.
-Coastlines: GSHHS. Illustrations: made with Google Flow, labelled ILLUSTRATION.
+Coastlines: GSHHG shoreline database (Wessel and Smith, 1996), GNU LGPL v3: https://github.com/GenericMappingTools/gshhg-gmt. Illustrations: made with Google Flow, labelled ILLUSTRATION.
 
 Sources:
 Canadian Geographic, 6 Oct 2023: https://canadiangeographic.ca/articles/documentary-filmmakers-find-1895-steamship-wreck-in-lake-huron/
