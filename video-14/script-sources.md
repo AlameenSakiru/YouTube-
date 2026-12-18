@@ -1,6 +1,6 @@
 # Video 14 script: sources for every claim
 
-Title: **They Found a Lost Ship in Lake Huron. They Couldn't Read Her Name.** (66 characters; the user's wording, 18 December 2026). Script: [voiceover-sections.json](voiceover-sections.json), recording document [voiceover-script.docx](voiceover-script.docx). 11 sections, 3,195 words, about 19 minutes of voice.
+Title: **They Found a Lost Ship in Lake Huron. They Couldn't Read Her Name.** (66 characters; the user's wording, 18 December 2026). Script: [voiceover-sections.json](voiceover-sections.json), recording document [voiceover-script.docx](voiceover-script.docx). 11 sections, 3,221 words, about 19.5 minutes of voice (revised 18 December after the user's review).
 
 Full quotes and links are in [research/facts-draft.md](research/facts-draft.md) (sections A to H). [O] = opened and read. "1 source" = attributed in the script.
 
@@ -13,7 +13,7 @@ Full quotes and links are in [research/facts-draft.md](research/facts-draft.md) 
 | 1 | About 280 ft (85 m) down; almost perfectly intact; teacup without a crack; crust "over the stern where the boat should have borne her name" | Canadian Geographic [O] | 1 source |
 | 2 | Three candidates: *Eclipse* (1883), *Africa* (1895), *Saturn* (1901) | Canadian Geographic [O] | 1 source |
 | 2 | Folkes: at least 100 lost off that coast 1848–1930; 40 to 50 never found or identified | Canadian Geographic [O] | Attributed estimate |
-| 2 | Scraping would rip the wood; registered as an archaeological site; fines up to $1 million or a year; cleaning would breach the Ontario Heritage Act | Canadian Geographic [O]; scraping also AP (Baillod) [O] | Scraping: 2 sources |
+| 2 | Scraping would rip the wood; registered as an archaeological site; fines up to $1 million or a year; cleaning would breach the Ontario Heritage Act (worded as "nobody can simply scrape clean", since licensed archaeological work is allowed in Ontario) | Canadian Geographic [O]; scraping also AP (Baillod) [O] | Scraping: 2 sources |
 | 2 | Coal in the silt; length "perhaps as long as 45 metres" | Canadian Geographic [O] | 1 source, given as "perhaps" |
 | 3 | Footage belongs to Inspired Planet Productions; their film is *All Too Clear*; our pictures of her are illustrations | Canadian Geographic photo credits [O] | Disclosure |
 | 3 | "among the best preserved in the world" (Thunder Bay) | NOAA Thunder Bay history page [O]; AP [O] for the general point | 2 sources |
@@ -32,7 +32,7 @@ Full quotes and links are in [research/facts-draft.md](research/facts-draft.md) 
 | 5 | *Trinidad*: grain schooner, sank 1881; found July 2023 off Algoma, Wis., by Baillod (five years searching) and Jaeck | AP [O] | 1 source, attributed |
 | 5 | Robot photos: rigging intact, dishes in cabins (AP narration); "fully carpeted" and the nameboard quote (Baillod) | AP [O] | Quotes as printed; dishes credited to the AP, not Baillod |
 | 6 | Father and six-year-old daughter fishing, August 2023, Green Bay near Green Island, 8–20 ft; surveyed May 2024 | Wisconsin Historical Society report 25-001 (2025), PDF p. 23 [O] | Primary report. Child not named |
-| 6 | 8 Oct 1871, smoke from the forest fires (week of the Chicago and Peshtigo fires), aground 9 PM on Green Island reef; keeper sheltered the crew; total loss | WHS report pp. 22–23 [O] (citing 1871 newspapers) | Primary report |
+| 6 | 8 Oct 1871, sailing nearly blind in smoke from the forest fires (week of the Chicago and Peshtigo fires), aground 9 PM on Green Island reef; keeper sheltered the crew; total loss. (The report's "captain became disoriented" is left out: rule 10) | WHS report pp. 22–23 [O] (citing 1871 newspapers) | Primary report |
 | 6 | Deck, rigging, machinery gone; keel, keelson, hull pieces remain | WHS report p. 23 [O] | Primary report |
 | 6 | "The first objective … was not achieved. The ship's nameboards were not present, and painted areas and identifying marks were covered with quagga mussels." Only "likely" the *G.L. Newman* | WHS report PDF pp. 23, 137 [O] | Quote |
 | 6 | *Mojave*, 295 ft: mussels "obscured many of the smaller artifacts" | WHS report PDF p. 99 [O] | Quote |
@@ -44,24 +44,27 @@ Full quotes and links are in [research/facts-draft.md](research/facts-draft.md) 
 | 7 | "encrusted with several inches of mussels … will not yield an accurate measurement" | NOAA 2013 [O] | Quote |
 | 8 | Weight sinks buoys, "similar forces are surely at play"; AP "will eventually crush walls and decks" | NOAA 2013 [O]; AP [O] | 2 sources, as expectation |
 | 8 | Lake Champlain research "strongly suggests" faster iron corrosion; not a Great Lake | NOAA 2013 [O] (Watzin et al. 2001 not read) | 1 source, attributed |
-| 8 | Storms tear mussels off with wood (Cuhel) | Great Lakes Now 2021 [O] | 1 source, attributed |
 | 8 | NOAA "is still not clear … reasonable to expect"; Fathom Five "deteriorating at a natural expected rate", mussels since 1992 | NOAA 2013 [O]; Parks Canada 2010 [O] | Both quoted |
 | 8 | Hamilton and Scourge, 300 ft, crusts "threaten to completely cover" | Parks Canada [O] | Quote |
 | 8 | Lusardi's list (AP: "consumed by quaggas") includes the Cedarville and the Carl D. Bradley | AP [O] | Attributed to the AP |
 | 8 | Reef removals in northern Lake Michigan, few return; "It's complicated" | NOAA GLRI 2026 [O]; Great Lakes Now 2021 [O] | 2 sources |
-| 9 | Quaggas no foothold in Superior; calcium | AP (Bootsma) [O]; Bridge Michigan via Great Lakes Now 2025 [O]; WPR 2018 [O] | 2+ sources |
+| 9 | Mussels live in Superior only in small numbers; calcium | AP (Bootsma) [O]; Bridge Michigan via Great Lakes Now 2025 [O]; WPR 2018 [O] | 2+ sources |
 | 9 | Threshold about 20 mg/L; Superior averages 12 | Bridge [O]; USGS Kirkendall 2021 (22 mg/L) [O]; 12 mg/L Bridge only | Threshold 2 sources; 12 attributed |
 | 9 | Cold water holds back breeding | Bridge [O] | 1 source |
 | 9 | Only in busy harbours; Edmund Fitzgerald "safe, at least for now" | NPS 2021 [O]; Bridge [O]; AP [O] | 2 sources; quote |
-| 9 | Zebra mussels in low numbers on the *Sevona*; live mussels on Apostle Islands wrecks | WPR 2018 [O]; NPS 2021 [O] | 2 sources |
+| 9 | Zebra mussels in low numbers on the *Sevona*; live zebra and quagga mussels on Apostle Islands wrecks | WPR 2018 [O]; NPS 2021 [O] | 2 sources |
 | 9 | *Tom Boy*: found 2025, announced 16 Dec 2026, near Marquette, 50 ft, sank 1 Aug 1880 with 2,000+ kegs of black powder, two men rescued, upright, both masts; Ertel quote | GLSHS release, 16 Dec 2026 [O] | 1 source (the finders), attributed. **No mussel claim made** |
 | 10 | *Africa*: built Kingston 1873 as a passenger steamer, 41 m; Toledo paper quote; 1886 fire at Owen Sound "to the water's edge"; rebuilt as a steam barge, +4 m | Canadian Geographic [O] (from 1890s newspapers and Ouderkirk's 1997 booklet) | 1 source, attributed |
-| 10 | 5 Oct 1895 Ashtabula to Owen Sound, *Severn* in tow, 1,270 tons of coal; gale two days later; Larsen released the *Severn*; Silversides quote; *Severn* crew rescued; eleven aboard the *Africa* | Canadian Geographic [O] | 1 source. Count only, no detail of the dead |
+| 10 | Early October 1895 (Canadian Geographic: 5 October; the user's review says the filmmakers give 4 October, not checked here, so no date is given) Ashtabula to Owen Sound, *Severn* in tow, 1,270 tons of coal; a gale on the way; Larsen released the *Severn*; Silversides quote; *Severn* crew rescued; eleven aboard the *Africa* | Canadian Geographic [O] | 1 source. Count only, no detail of the dead |
 | 10 | Larsen Cove named for Captain Hans Larsen | Canadian Geographic [O] | 1 source, attributed |
 | 10 | "almost 100 per cent certain"; "only way to confirm is hidden under tens of thousands of mussels" | Canadian Geographic [O] | Quotes; never "confirmed" |
+| 11 | The name "may still be there … or may already be gone" (the *G.L. Newman*'s boards were missing; the *Kyle Spangler*'s were worn) | WHS report [O]; NOAA [O] | Worded as uncertain |
 | 11 | Historians racing to record; Baillod's "stuff in books" quote | AP [O] | Quote |
+| 6 | Length puzzle repeated at the end of section 6: about 45 m measured, one listed ship built 41 m | Canadian Geographic [O] | 1 source |
 
 ## Left out on purpose
+
+- **Living people's names** (rule 12: named only with permission). The script names their role and the publication instead: the filmmakers, a local marine historian, a marine archaeologist, a Great Lakes historian from Madison, Wisconsin's and Michigan's state maritime archaeologists, a NOAA scientist, a Thunder Bay sanctuary staff member, the Tom Boy society's director of marine operations. The table above keeps the names so the quotes can be checked. People from 1871 to 1895 are named.
 
 - Any claim that mussel numbers are rising or falling (the 2021 and 2022 survey reports could not be read here).
 - "Almost every shipwreck" (one source), "nobody has measured it" (cannot be shown), any decay rate or deadline, the "acid" chemistry, quadrillions, 4.5 trillion.

@@ -16,39 +16,9 @@
       "kwagga"
     ],
     [
-      "Yvonne Drebert",
-      "ee-VON DREB-ert (surname a best guess)",
-      "Ee-von Dreb-ert"
-    ],
-    [
-      "Zach Melnick",
-      "ZACK MEL-nik",
-      "Zack Mel-nick"
-    ],
-    [
-      "Scarlett Janusas",
-      "SCAR-let JAN-uh-sus (best guess)",
-      "Scarlet Jan-uh-sus"
-    ],
-    [
-      "Patrick Folkes",
-      "PAT-rick FOKES",
-      "Patrick Fokes"
-    ],
-    [
       "Saturn",
       "SAT-urn",
       "Sat-urn"
-    ],
-    [
-      "Brendon Baillod",
-      "BREN-dun BAY-lod (best guess)",
-      "Bren-dun Bay-lod"
-    ],
-    [
-      "Bob Jaeck",
-      "BOB JACK (best guess)",
-      "Bob Jack"
     ],
     [
       "Algoma",
@@ -76,36 +46,6 @@
       "Mo-hah-vee"
     ],
     [
-      "Tamara Thomsen",
-      "tuh-MAR-uh TOM-sen",
-      "Tuh-mar-uh Tom-sen"
-    ],
-    [
-      "Andi Yoxsimer",
-      "AN-dee YOCK-sim-er (best guess)",
-      "Andy Yock-simmer"
-    ],
-    [
-      "Tom Nalepa",
-      "TOM nuh-LEP-uh (best guess)",
-      "Tom Nuh-lep-uh"
-    ],
-    [
-      "Dan Egan",
-      "DAN EE-gun",
-      "Dan Ee-gun"
-    ],
-    [
-      "Russell Cuhel",
-      "RUSS-ul KYOO-ul (best guess)",
-      "Russell Kyoo-ul"
-    ],
-    [
-      "Wayne Lusardi",
-      "WAYN loo-SAR-dee",
-      "Wayne Loo-sar-dee"
-    ],
-    [
       "Champlain",
       "sham-PLAYN",
       "Sham-plain"
@@ -129,11 +69,6 @@
       "Marquette",
       "mar-KET",
       "Mar-kett"
-    ],
-    [
-      "Darryl Ertel",
-      "DARE-ul UR-tul",
-      "Dare-ul Ur-tul"
     ],
     [
       "Ashtabula",
@@ -165,37 +100,40 @@
     "Every number, year and date is written out in words, so the AI reads them the way a person would.",
     "Three dots are not used in this script; the pauses are in the directions for each section.",
     "There is no ask in the first five minutes. The subscribe line comes after the Trinidad quote, the like line after the Africa reveal, and the Atlas line and comment question at the very end.",
-    "Quotes are word for word from the sources: Canadian Geographic (the Lake Huron find), the Associated Press (Brendon Baillod, Tamara Thomsen, the Edmund Fitzgerald line), NOAA, the Wisconsin Historical Society's 2025 report, Parks Canada and the Great Lakes Shipwreck Historical Society. Read them as quotes, a little slower, without acting them.",
+    "Quotes are word for word from the sources: Canadian Geographic (the Lake Huron find), the Associated Press, NOAA, the Wisconsin Historical Society's 2025 report, Parks Canada, Michigan Public and the Great Lakes Shipwreck Historical Society. Read them as quotes, a little slower, without acting them.",
     "Nothing describes the people who died beyond the count. The Africa's crew is given only as 'eleven people'. Keep the delivery plain on that line.",
+    "Living people are named by their role only (the filmmakers, a Great Lakes historian, Wisconsin's state maritime archaeologist), following the channel's rule on naming living people. People from 1871 to 1895 (Hans Larsen, James Silversides) are named.",
     "The pictures of the Lake Huron wreck are illustrations; the real footage belongs to the filmmakers (Inspired Planet Productions). Section 3 says so once.",
     "Save each section as its own file, named 01.mp3 to 11.mp3, in the order of this script. One long recording also works: say so and it will be cut into sections."
   ],
   "sections": [
     {
       "title": "We have mussels",
-      "dir": "Quiet and close, like telling a friend something you just read. Let the two quotes land lightly, almost amused. Leave a full beat after \"It's a shipwreck.\" Slow down for the last paragraph.",
+      "dir": "Start straight in, calm and clear, no build-up. Leave a beat after \"Her name.\" Slightly faster through the discovery, light and almost amused on the two quotes. A full beat after \"It's a shipwreck.\"",
       "paras": [
-        "On a Saturday afternoon in June, twenty twenty-three, a married couple took their boat out onto Lake Huron, from near their home on the Bruce Peninsula in Ontario.",
-        "Yvonne Drebert and Zach Melnick make documentaries. That summer they were making one about an invader: the quagga mussel. A tip from the United States Geological Survey had sent them to look at a strange mound on the flat bottom of the lake.",
-        "Everyone on board expected rocks. They lowered a small underwater robot on a cable, and Melnick watched its pictures on a screen.",
-        "According to Canadian Geographic, he said, \"Surprise, surprise. We have mussels.\" Drebert answered, \"Shocking.\"",
+        "Two hundred and eighty feet down in Lake Huron, two filmmakers found a wooden ship, almost perfectly intact. A teacup lay in the sand beside her without a single crack.",
+        "But there was one thing they couldn't see.",
+        "Her name.",
+        "A crust of mussels covered her stern, where a ship carries her name. And scraping them off could tear apart the very wood the name was on.",
+        "The answer would have to come from other clues: a scatter of coal, a strange measurement, and a fire more than a century ago.",
+        "And she was not the only one. The same crust is spreading over wreck after wreck in the Great Lakes.",
+        "It began on a Saturday afternoon in June, twenty twenty-three. A married couple who make documentaries took their boat out from near their home on the Bruce Peninsula, in Ontario. That summer they were filming an invader, the quagga mussel, and a tip from the United States Geological Survey had sent them to look at a strange mound on the flat bottom of the lake.",
+        "Everyone on board expected rocks. They lowered a small underwater robot on a cable, and the husband watched its pictures on a screen.",
+        "According to Canadian Geographic, he said, \"Surprise, surprise. We have mussels.\" His wife answered, \"Shocking.\"",
         "Then he swore. \"Oh my God,\" he said. \"It's a shipwreck.\"",
-        "About two hundred and eighty feet down sat a large wooden ship, almost perfectly intact. A teacup lay half sunk in the sand beside her, without a crack.",
-        "There was one catch. Every part of her outside was covered in a crust of quagga mussels, including the stern, where a ship carries her name.",
-        "They had found a lost ship. They couldn't read her name. And they couldn't simply clean it off, either. To learn who she was, they would need another way, and the answer would turn out to lie in a fire, years before she ever sank.",
-        "She is not the only one. The same crust is spreading over wreck after wreck in the Great Lakes. This is the story of what it hides, and of how you name a ship you're not allowed to touch."
+        "This is the story of what that crust hides, and of how you name a ship you can't simply clean."
       ]
     },
     {
       "title": "Three names on a list",
       "dir": "Even and methodical, like laying cards on a table. A small pause after each of the three ship names. Say \"is the one clue nobody can touch\" slowly.",
       "paras": [
-        "Who was she? Drebert and Melnick went through the ships lost in those waters and narrowed it down to three: the Eclipse, last seen in eighteen eighty-three. The Africa, lost in eighteen ninety-five. And the Saturn, lost in nineteen oh one.",
-        "That coast has plenty of missing ships. A local historian, Patrick Folkes, estimates that at least a hundred went down off it between eighteen forty-eight and nineteen thirty, and that forty to fifty of them have never been found or identified.",
+        "Who was she? The filmmakers went through the ships lost in those waters and narrowed it down to three: the Eclipse, last seen in eighteen eighty-three. The Africa, lost in eighteen ninety-five. And the Saturn, lost in nineteen oh one.",
+        "That coast has plenty of missing ships. A local marine historian estimates that at least a hundred went down off it between eighteen forty-eight and nineteen thirty, and that forty to fifty of them have never been found or identified.",
         "The simplest test would be to read the name. Clear the mussels from the stern, and the letters should be there.",
         "But the mussels don't just sit on the wood. They anchor themselves with tough threads, layer upon layer. Canadian Geographic reported that any effort to scrape them away would rip the wood to pieces.",
-        "And there was the law. With a marine archaeologist, Scarlett Janusas, the couple registered the wreck as an archaeological site. That protects her from looters, with fines of up to a million dollars or a year in prison. It also protects her surface. Cleaning off the mussels would change the ship's natural exterior, and that would break the Ontario Heritage Act.",
-        "So the one clue that would settle it is the one clue nobody can touch.",
+        "And there was the law. With a marine archaeologist, the couple registered the wreck as an archaeological site. That protects her from looters, with fines of up to a million dollars or a year in prison. It also protects her surface. Canadian Geographic reported that cleaning off the mussels would change the ship's natural exterior, and that this would break the Ontario Heritage Act, which now protects her.",
+        "So the one clue that would settle it is the one clue nobody can simply scrape clean.",
         "They went back a few weeks later and looked for other clues. In the silt beside the ship lay pieces of coal: what was left of her last cargo. And her length, measured even through the crust, came out unusually long. Perhaps as long as forty-five metres, close to a hundred and fifty feet.",
         "The coal narrowed the list. The length would take a little more explaining, and we'll come back to it.",
         "First, it's worth asking why a wooden ship more than a hundred years old should still be standing down there at all, teacup and all."
@@ -223,7 +161,7 @@
         "Both are native to Russia and Ukraine. Scientists believe they arrived in the ballast water of ocean freighters, pumped out in Great Lakes ports.",
         "The zebra mussel likes a hard surface. The quagga, the Associated Press says, is hungrier, hardier and more tolerant of cold, and it can attach to soft bottoms at greater depths.",
         "It took over. According to figures reported by the AP, zebra mussels made up more than ninety-eight percent of the mussels in Lake Michigan in two thousand. Five years later, quaggas made up ninety-seven point seven percent.",
-        "How many are there now? In twenty eleven, a Noah scientist, Tom Nalepa, estimated four hundred and thirty-seven trillion in Lake Michigan alone. Other estimates range from tens of trillions to hundreds of trillions.",
+        "How many are there now? In twenty eleven, a Noah scientist estimated four hundred and thirty-seven trillion in Lake Michigan alone. Other estimates range from tens of trillions to hundreds of trillions.",
         "And the deep wrecks? Noah says they were once thought to be beyond the mussels' reach. Since about two thousand three, they too have been colonized.",
         "If you saw our film about the Ironton, you'll remember an anchor in the same sanctuary. It belongs to the schooner Kyle Spangler, a hundred and eighty-five feet down. In two thousand three, it had only a few mussels on it. By two thousand eight, Noah wrote, mussels completely covered the iron shank, the flukes and the chain, and two small iron rings were \"nearly undetectable.\"",
         "An anchor is easy to recognize, even under a crust. A name is not."
@@ -237,8 +175,8 @@
         "In a diver's photograph from two thousand three, Noah says, that nameboard was vivid in its detail. By two thousand eleven, the carved letters showed visible signs of wear.",
         "The mussels didn't wear them down. People did, by accident. Noah says divers had been brushing the stubborn mussels away to get a photograph. The wear came from the cleaning.",
         "That is the trap. Leave the mussels, and the name stays hidden. Brush them off, and the name starts to go.",
-        "In July twenty twenty-three, a month after the Lake Huron find, two historians found another schooner, in Lake Michigan, off Algoma, Wisconsin. Brendon Baillod had spent five years searching for the Trinidad, a grain schooner that sank in eighteen eighty-one. He found her with a fellow historian, Bob Jaeck.",
-        "The robot's first photographs, the AP reported, showed a ship in unusually good shape, with her rigging intact and dishes still in her cabins. But Baillod said the site was \"fully carpeted\" with quagga mussels.",
+        "In July twenty twenty-three, a month after the Lake Huron find, two historians found another schooner, in Lake Michigan, off Algoma, Wisconsin. A Great Lakes historian from Madison, Wisconsin, had spent five years searching for the Trinidad, a grain schooner that sank in eighteen eighty-one. He found her with a fellow historian.",
+        "The robot's first photographs, the AP reported, showed a ship in unusually good shape, with her rigging intact and dishes still in her cabins. But he said the site was \"fully carpeted\" with quagga mussels.",
         "He told the Associated Press: \"It has been completely colonized. Twenty years ago, even fifteen years ago, that site would have been clean. Now you can't even recognize the bell. You can't see the nameboard. If you brush those mussels off, it tears the wood off with it.\"",
         "If puzzles like this one are your kind of thing, subscribing is how you'll catch the next one.",
         "The Trinidad lies in deep water, where the old rule said a wreck would be safe. That same summer, a father and his young daughter found a wreck where the rule never applied at all."
@@ -246,31 +184,32 @@
     },
     {
       "title": "A father and a daughter",
-      "dir": "Warmer at the start, then matter-of-fact for the archaeologists' report. Read the report's sentence slowly and exactly, like reading from the page. Give Thomsen's \"Everything.\" its own beat.",
+      "dir": "Warmer at the start, then matter-of-fact for the archaeologists' report. Read the report's sentence slowly and exactly, like reading from the page. Give Thomsen's \"Everything.\" its own beat. Turn quieter and more curious for the last paragraph, the Lake Huron number: it is a question, not an answer.",
       "paras": [
         "In August twenty twenty-three, a man was out fishing with his six-year-old daughter in Green Bay, the long arm of Lake Michigan in Wisconsin. Near Green Island, in water only eight to twenty feet deep, they came across pieces of an old wooden ship. They reported it to the Wisconsin Historical Society's maritime archaeologists, who surveyed the site the next spring.",
         "Old newspapers pointed to one candidate. In October eighteen seventy-one, forest fires were burning across the region. It was the week of the Great Chicago Fire and the Peshtigo Fire, and thick smoke hung over Green Bay.",
-        "On the eighth of October, the schooner G.L. Newman sailed into that smoke, nearly blind. Her captain lost his bearings, and at nine that night she ran onto the reef off Green Island. The lighthouse keeper helped her crew ashore and sheltered them in the lighthouse. The ship was given up as a total loss.",
+        "On the eighth of October, the schooner G.L. Newman sailed into that smoke, nearly blind, and at nine that night she ran onto the reef off Green Island. The lighthouse keeper helped her crew ashore and sheltered them in the lighthouse. The ship was given up as a total loss.",
         "More than a century and a half of waves and ice did what the old rule warned about. Her deck, her rigging and her machinery are gone. What is left is the bottom of the ship: the keel, the keelson, pieces of the hull.",
         "The archaeologists' first goal was to prove her name. In their report, they wrote: \"The first objective, to provide positive vessel identification through identifying marks or artifacts, was not achieved. The ship's nameboards were not present, and painted areas and identifying marks were covered with quagga mussels.\"",
         "So the wreck is only likely to be the G.L. Newman, judged by her size, her location and the old newspaper accounts.",
         "It wasn't the only wreck in that report with the same problem. Two hundred and ninety-five feet down, at the wreck of the Mojave, the mussels have \"obscured many of the smaller artifacts.\"",
-        "Wisconsin's state maritime archaeologist, Tamara Thomsen, put it bluntly to the AP: \"What you need to understand is every shipwreck is covered with quagga mussels in the lower Great Lakes. Everything. If you drain the lakes, you'll get a bowl of quagga mussels.\"",
-        "And in Lake Huron's Thunder Bay sanctuary, Andi Yoxsimer of Noah told Michigan Public: \"Most of our shipwrecks are covered in mussels.\""
+        "Wisconsin's state maritime archaeologist put it bluntly to the AP: \"What you need to understand is every shipwreck is covered with quagga mussels in the lower Great Lakes. Everything. If you drain the lakes, you'll get a bowl of quagga mussels.\"",
+        "And at Noah's Thunder Bay sanctuary in Lake Huron, a staff member told Michigan Public: \"Most of our shipwrecks are covered in mussels.\"",
+        "Back in Lake Huron, the filmmakers had a number that didn't fit. Through the crust, they measured their ship at perhaps forty-five metres. But one of the three ships on their list had been built only forty-one metres long. Was the measurement wrong? Or had four metres come from somewhere?"
       ]
     },
     {
       "title": "All too clear",
-      "dir": "Curious, a little lighter: this is the twist. Slow down on the last two short lines, \"You can see the ship. You can't read her.\"",
+      "dir": "Curious, a little lighter: this is the twist. Slow down on \"You can see the ship. You can't read her.\" and land \"Hold on to that forty-five metres\" with a small smile in the voice.",
       "paras": [
         "There's a strange twist in all this. The mussels that hide the wrecks have also made them easier to find.",
-        "A mussel feeds by filtering the water. Together, they have stripped out so much plankton that large parts of the lakes have turned clear. In Lake Michigan, in the late nineteen eighties, you could see about twenty feet down on average. By twenty ten, the journalist Dan Egan writes, that average had tripled. The Noah scientist Tom Nalepa called it a two- or three-fold increase in clarity.",
+        "A mussel feeds by filtering the water. Together, they have stripped out so much plankton that large parts of the lakes have turned clear. In Lake Michigan, in the late nineteen eighties, you could see about twenty feet down on average. By twenty ten, according to the book The Death and Life of the Great Lakes, that average had tripled. A Noah scientist called it a two- or three-fold increase in clarity.",
         "That clear water is how the Lake Huron wreck came up on the robot's screen looking, in Canadian Geographic's words, \"like a toy ship preserved in a bottle.\"",
-        "Scarlett Janusas, the marine archaeologist on that wreck, describes the mussels as a blessing and a curse. They've made shipwrecks easier to find, she told the magazine, but they've also encrusted everything, which makes accurate measurements nearly impossible. As she put it, \"It's a good and bad scenario.\"",
+        "The marine archaeologist working on that wreck describes the mussels as a blessing and a curse. They've made shipwrecks easier to find, she told the magazine, but they've also encrusted everything, which makes accurate measurements nearly impossible. As she put it, \"It's a good and bad scenario.\"",
         "Noah makes the same point about measuring. A timber or an artifact \"encrusted with several inches of mussels,\" it says, \"will not yield an accurate measurement without removing the covering mussels.\"",
         "So the clear water shows you more of a wreck than ever before: the whole shape of a hull, from farther away. What it can't show you is the surface. The letters, the carvings, the paint.",
         "You can see the ship. You can't read her.",
-        "And that matters, because a measurement taken through the crust was exactly the clue the Lake Huron team had to rely on."
+        "So any length measured through the crust comes with a perhaps. Hold on to that forty-five metres. It will matter more than it seems."
       ]
     },
     {
@@ -280,10 +219,9 @@
         "Hiding a name is the part everyone agrees on. What the crust does to a wreck over the years is harder to pin down, and it's worth being careful here.",
         "Archaeologists worry about weight. Noah notes that the weight of mussels has been known to sink buoys, and says \"similar forces are surely at play\" on shipwrecks. The AP reported that the layers can grow so thick they \"will eventually crush walls and decks.\"",
         "They worry about iron. Noah cites research on wrecks in Lake Champlain, which is not one of the Great Lakes but has similar cold, fresh water. That research, Noah says, \"strongly suggests\" that zebra mussels are speeding up the corrosion of iron fasteners.",
-        "And they worry about storms. Russell Cuhel, a scientist at the University of Wisconsin Milwaukee, told Great Lakes Now that when storms tear mussels loose, they pull a small piece of wood along with them.",
         "How fast is all this happening? Here the sources are careful. Noah wrote that the long-term effect on the wrecks' structure \"is still not clear,\" though \"it is reasonable to expect that some degree of physical integrity is being lost.\" In twenty ten, Parks Canada found the wrecks of Fathom Five National Marine Park, in Lake Huron, \"deteriorating at a natural expected rate,\" even with mussels there since nineteen ninety-two.",
         "What is certain is the cover. In Lake Ontario, three hundred feet down, Parks Canada reports that crusts of mussels \"threaten to completely cover\" two warships, the Hamilton and the Scourge.",
-        "And when the AP spoke to Michigan's state maritime archaeologist, Wayne Lusardi, he gave a long list of wreck sites in the lower lakes that the AP described as consumed by quaggas. Two of them have had their own films on this channel: the Cedarville, in the Straits of Mackinaw, and the Carl D. Bradley, in northern Lake Michigan.",
+        "And when the AP spoke to Michigan's state maritime archaeologist, he gave a long list of wreck sites in the lower lakes that the AP described as consumed by quaggas. Two of them have had their own films on this channel: the Cedarville, in the Straits of Mackinaw, and the Carl D. Bradley, in northern Lake Michigan.",
         "Can the mussels be removed? On a shallow reef in northern Lake Michigan, researchers have tried taking them away, and Noah says early results suggest that few of them come back. But when Great Lakes Now asked whether the same could protect shipwrecks, the answer was: \"It's complicated.\"",
         "On a wreck, taking them away is exactly what tears the wood. Unless the wreck lies in the one lake the mussels have never conquered."
       ]
@@ -293,11 +231,11 @@
       "dir": "Open and a little brighter: good news, with a caution. Read Ertel's quote with quiet pleasure, not triumph. Pause before \"Still with paint on it.\" Lower the voice for the last paragraph, which turns back to the mystery.",
       "paras": [
         "Lake Superior is the exception, at least for now.",
-        "Quagga mussels have yet to establish a foothold there. Biologists believe the reason is calcium. The mussels need it to build their shells, and they struggle in water with less than about twenty milligrams of it in every litre. Lake Superior, Bridge Michigan reports, averages twelve. Its water is also very cold, which holds back their breeding.",
+        "Mussels do live there, but only in small numbers. Biologists believe the reason is calcium. The mussels need it to build their shells, and they struggle in water with less than about twenty milligrams of it in every litre. Lake Superior, Bridge Michigan reports, averages twelve. Its water is also very cold, which holds back their breeding.",
         "So far, the National Park Service says, they have only taken hold in busy harbours. And the AP wrote that the wreck of the Edmund Fitzgerald is \"safe, at least for now.\"",
-        "Safe isn't the same as untouched. Researchers have found zebra mussels in low numbers on the Sevona, a wreck in the Apostle Islands, and the Park Service reports live mussels on shipwrecks there.",
+        "Safe isn't the same as untouched. Researchers have found zebra mussels in low numbers on the Sevona, a wreck in the Apostle Islands, and the Park Service reports live zebra and quagga mussels on shipwrecks there.",
         "But look at what Lake Superior can still show you. On the sixteenth of December, twenty twenty-six, the Great Lakes Shipwreck Historical Society announced a find from twenty twenty-five, near Marquette, Michigan: a fifty-foot schooner called the Tom Boy. She sank in a summer gale on the first of August, eighteen eighty, carrying more than two thousand kegs of black powder for the mines. Her captain and his teenage crewman got away in their small boat and were picked up by a passing steamer.",
-        "Nearly a hundred and fifty years later, she sits upright on the bottom, with both masts still standing. The society's director of marine operations, Darryl Ertel, said: \"It's pretty exciting to see this little schooner that sank in eighteen eighty, totally intact, still with paint on it. You just don't get that kind of view in the other Great Lakes anymore.\"",
+        "Nearly a hundred and fifty years later, she sits upright on the bottom, with both masts still standing. The society's director of marine operations said: \"It's pretty exciting to see this little schooner that sank in eighteen eighty, totally intact, still with paint on it. You just don't get that kind of view in the other Great Lakes anymore.\"",
         "The society's announcement doesn't mention mussels at all. But think back to Green Bay, where the painted areas of a wreck were hidden under them. Here, the paint can still be seen.",
         "Which brings us back to Lake Huron, and to the ship with no name. Because the clue the team needed was never on the wreck. It was in the story of a fire."
       ]
@@ -311,7 +249,7 @@
         "She wasn't scrapped. She was sold and rebuilt as a steam barge, to carry lumber and coal. Her passenger cabins came off. And her builders added about four metres, some thirteen feet, to her length.",
         "Forty-one metres, plus four. Forty-five. The length the team had measured through the mussels.",
         "A coal carrier, and a ship that was made longer after a fire. Of the three names on the list, only one fit both clues. The Africa.",
-        "On the fifth of October, eighteen ninety-five, the Africa left Ashtabula, Ohio, bound for Owen Sound. She had the schooner Severn in tow, and one thousand two hundred and seventy tons of coal between them. Two days later, a gale caught them off the peninsula. As it grew worse, the Africa's captain, Hans Larsen, let the Severn go.",
+        "In early October, eighteen ninety-five, the Africa left Ashtabula, Ohio, bound for Owen Sound. She had the schooner Severn in tow, and one thousand two hundred and seventy tons of coal between them. On the way, a gale caught them off the peninsula. As it grew worse, the Africa's captain, Hans Larsen, let the Severn go.",
         "The Severn's captain, James Silversides, told a newspaper afterwards: \"That was the last we saw of her.\" The Severn struck a reef that night, and her crew was rescued the next day. The Africa was never seen again. Eleven people had been aboard.",
         "The filmmakers had set out that June afternoon from near their home in Larsen Cove. According to Canadian Geographic, the cove is named for the same captain, Hans Larsen.",
         "The team is, in the magazine's words, \"almost one hundred per cent certain\" that this is the Africa. \"The only way to confirm,\" it wrote, \"is hidden under tens of thousands of mussels.\"",
@@ -322,13 +260,15 @@
       "title": "Stuff in books",
       "dir": "Quiet and unhurried, but keep it moving: this section is under a minute. Read Baillod's last words slowly. Brighten slightly for the question and the last line.",
       "paras": [
-        "On wrecks like these, the name is still there, under the crust. Reading it would mean damaging it.",
-        "That's why historians are racing to find and record the wrecks while there is still something to record. Brendon Baillod told the AP: \"When we lose those tangible, preserved time capsules of our history, we lose our tangible connection to the past. Once they're gone, it's all just a memory. It's all just stuff in books.\"",
+        "On wrecks like these, the name may still be there, under the crust, or it may already be gone. Finding out could damage it.",
+        "That's why historians are racing to find and record the wrecks while there is still something to record. The historian who found the Trinidad told the AP: \"When we lose those tangible, preserved time capsules of our history, we lose our tangible connection to the past. Once they're gone, it's all just a memory. It's all just stuff in books.\"",
         "Our Shipwreck Atlas, a map and guide to fifty Great Lakes wrecks, is on screen now and in the description.",
-        "Here's my question for you: have you ever found an old name, on a boat, a sign or a building, that was almost too worn to read? Tell me where in the comments.",
+        "Here's my question for you. If you could learn a lost ship's name, but finding out might damage her forever, would you leave her untouched? Or would you try to find out? Tell me what you'd choose in the comments.",
         "And one of the wrecks on that archaeologist's list was the Carl D. Bradley. Her story is in the film on screen now."
       ]
     }
   ],
-  "edits": []
+  "edits": [
+    "18 Dec 2026, after the user's review: new 35-second opening (ship, teacup, no name, the clues) before the discovery; the length puzzle raised again at the end of section 6; the law softened (no scraping clean, not 'nobody can touch'); the G.L. Newman captain line removed; Lake Superior described as having mussels in small numbers, zebra and quagga on Apostle Islands wrecks; the Africa's departure date dropped (sources differ: 4 or 5 October); the ending no longer says the names are certainly still there; new comment question; living people named by role only. Also cut the storm paragraph in section 8 for length."
+  ]
 }
