@@ -16,3 +16,4 @@ Same rules as the earlier videos: change one thing at a time, judge after 48 hou
 | Date (UTC) | Change | Why | Result after 48 hours |
 |---|---|---|---|
 | 2026-12-18 10:33 | Built: 20:09, 159 shots, -14 LUFS; both QR codes scan at 1/3 size | | |
+| 2026-12-18 11:00 | Upload copy sent to the user (370 MiB, two-pass x264 2400k, AAC 160k, faststart); corner QR scans at 1/3 size in it | | |
