@@ -1,6 +1,8 @@
 # Video 14 monitoring
 
-"They Found a Lost Ship in Lake Huron. They Couldn't Read Her Name." Publishing on Friday 18 December 2026, 8 PM Nigeria time (19:00 UTC): moved forward by the user from Sunday 20 December (about 2 days after video 13, not the usual 3 to 4). Thumbnail at publishing: the user's NOAA nameboard photo (thumb-4).
+"They Found a Lost Ship in Lake Huron. They Couldn't Read Her Name." https://youtu.be/jcsAx-YTCMo
+
+Published on Friday 18 December 2026 at about 10:20 PM Nigeria time (about 21:20 UTC), after YouTube's copyright check took over an hour: moved forward by the user from Sunday 20 December (about 2 days after video 13, not the usual 3 to 4). Thumbnail at publishing: the user's NOAA nameboard photo (thumb-4).
 
 Same rules as the earlier videos: change one thing at a time, judge after 48 hours, and if the click rate is under 4% after about 1,000 impressions, switch to the backup title in [upload.md](upload.md) (keep the thumbnail), or run Test & Compare on the three thumbnails.
 
@@ -21,3 +23,4 @@ Same rules as the earlier videos: change one thing at a time, judge after 48 hou
 | 2026-12-18 15:55 | v2.1 built and sent: two more NOAA footage shots at 13:33 and 14:01 replace reused AI images; real pictures 16.6% of screen time, longest stretch without a real picture about 1.6 min (was 2.5). Same length and timings (19:52). -14.0 LUFS; both QR codes scan at 1, 1/2 and 1/3 size; 365 MiB | The user asked for the 2.5-minute stretch to be broken up | |
 | 2026-12-18 17:10 | The user moved publishing to today, 8 PM Nigeria time, and is thinking of publishing every day | Video 13's title test (until about 20 Dec 05:00 UTC) and video 12's climb may be affected | |
 | 2026-12-18 21:18 | YouTube's initial check passed: Copyright, Ad suitability and Community Guidelines all "No issues found" (the copyright check took over an hour). Saved as private, ready to publish | | |
+| 2026-12-18 22:36 | First check after publishing: **44 public views at about 1.3 hours** (video 13 had 25 at 3.6 hours). Video 12 at 257 an hour and video 4 at 115 an hour kept rising; most older counters did not move (lag). Subscribers 5,420 | | |
