@@ -21,3 +21,13 @@ Hundreds of feet under Lake Huron, a robot's lights reach a ship that should not
 - Stability about 55%, similarity about 75%, style or exaggeration 0 to 10%, speed 0.95, speaker boost on.
 - If choosing from a voice library instead, search "documentary narrator, deep, calm, American", sort by least used, and avoid the most popular voices.
 - Never describe or imitate a real, named person's voice.
+
+## Preview text for video 14 (18 December 2026)
+
+Use this only if the saved voice is lost and has to be designed again with the prompt above. It holds the opening and the hardest words of video 14.
+
+```
+Two hundred and eighty feet down in Lake Huron, two filmmakers found a wooden ship, almost perfectly intact. But there was one thing they couldn't see. Her name. A crust of quagga mussels covered her stern. In early October, eighteen ninety-five, the Africa left Ashtabula, Ohio, bound for Owen Sound, with the schooner Severn in tow. The Severn's captain, James Silversides, said: "That was the last we saw of her."
+```
+
+Check: quagga (KWAH-guh), Ashtabula (ash-tuh-BYOO-luh), Owen Sound (OH-in), Severn (SEV-ern), Silversides.
