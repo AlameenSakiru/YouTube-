@@ -1,6 +1,6 @@
 # Video 14 monitoring
 
-"They Found a Lost Ship in Lake Huron. They Couldn't Read Her Name." Scheduled for Sunday 20 December 2026, 8 PM Nigeria time (19:00 UTC).
+"They Found a Lost Ship in Lake Huron. They Couldn't Read Her Name." Publishing on Friday 18 December 2026, 8 PM Nigeria time (19:00 UTC): moved forward by the user from Sunday 20 December (about 2 days after video 13, not the usual 3 to 4). Thumbnail at publishing: the user's NOAA nameboard photo (thumb-4).
 
 Same rules as the earlier videos: change one thing at a time, judge after 48 hours, and if the click rate is under 4% after about 1,000 impressions, switch to the backup title in [upload.md](upload.md) (keep the thumbnail), or run Test & Compare on the three thumbnails.
 
@@ -19,3 +19,4 @@ Same rules as the earlier videos: change one thing at a time, judge after 48 hou
 | 2026-12-18 11:00 | Upload copy sent to the user (370 MiB, two-pass x264 2400k, AAC 160k, faststart); corner QR scans at 1/3 size in it | | |
 | 2026-12-18 13:05 | v2 built and sent: 19:52, 161 shots. Real NOAA footage (12 places) and Library of Congress photos; real pictures about 15% of screen time (was 2%), AI illustrations 33% (was 44%); Lake Champlain paragraph cut from section 8; chapter titles moved below the source tags; last subtitle cue fixed. -14.0 LUFS; end QR scans at 1, 1/2 and 1/3 size, corner QR at full and 1/3 size throughout and at all three sizes from 1:53; upload copy 365 MiB | The user asked for the weak spots of v1 to be fixed without new Flow images | |
 | 2026-12-18 15:55 | v2.1 built and sent: two more NOAA footage shots at 13:33 and 14:01 replace reused AI images; real pictures 16.6% of screen time, longest stretch without a real picture about 1.6 min (was 2.5). Same length and timings (19:52). -14.0 LUFS; both QR codes scan at 1, 1/2 and 1/3 size; 365 MiB | The user asked for the 2.5-minute stretch to be broken up | |
+| 2026-12-18 17:10 | The user moved publishing to today, 8 PM Nigeria time, and is thinking of publishing every day | Video 13's title test (until about 20 Dec 05:00 UTC) and video 12's climb may be affected | |
