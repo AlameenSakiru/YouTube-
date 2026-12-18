@@ -1,12 +1,23 @@
 ---
 title: "Video 14 research pack"
-subtitle: "Something Is Covering Almost Every Shipwreck in the Great Lakes"
-date: "18 December 2026"
+subtitle: "Something Is Hiding the Names of Great Lakes Shipwrecks"
+date: "18 December 2026 (updated after the editorial review)"
 ---
 
 **What this is.** Everything we have on video 14 in one place: the idea, why it was chosen, the competition, the title, every checked fact with its sources, the pictures we may use, what is still unread, and a list of questions for more research. Use it to check the topic yourself before we write the script.
 
 **Status.** Topic and title chosen. Facts checked once (draft). Script not written yet. Plan: you record on Saturday, I build Saturday night and Sunday, publish **Sunday 20 December, 8 PM Nigeria time** (backup: Monday 21 December, 10 PM).
+
+> **Update, 18 December (after your editorial review PDF).** Its main points were checked against the pages themselves:
+>
+> - **New recommended title: "Something Is Hiding the Names of Great Lakes Shipwrecks"** (56 characters). Four independent cases back it: the *Trinidad* (AP), the likely *Africa* (Canadian Geographic), the *G.L. Newman* site (Wisconsin Historical Society) and the *Kyle Spangler* nameboard (NOAA). See section 6.8.
+> - **"Almost every" is dropped.** It rests on one archaeologist and one AP line, which is one source under our rule.
+> - **The idea has been done in Shorts** (51,366 and 3,025 views), not in a long investigation (section 3.2).
+> - **The *Africa* is "likely", not confirmed**; the *Trinidad*'s dishes are AP's narration, not the finder's words.
+> - **Script length is 2,900 to 3,000 words**, not 2,450 (we read at 154 to 159 words a minute).
+> - **Still unchecked (blocked for my session):** the 2021 Lake Michigan and 2022 Lake Huron mussel surveys, the 1999 Lake Erie study, the Mills biology paper, CKNX and the Guardian. No claim about mussel numbers rising or falling until they are read.
+> - **Pictures:** NOAA's 2011 nameboard and 2008 anchor photos may be used; the 2003 ones are by a private diver. NOAA's mussel video has licensed music: never its soundtrack.
+> - Sections 1 to 5 below are the 17 December version, apart from these corrections.
 
 **Tags used below.** [O] = the page was opened and read. [S] = only seen in a search summary because the page was blocked; it never counts as a source. Wikipedia was not used.
 
@@ -17,13 +28,13 @@ date: "18 December 2026"
 Why it is the best we have:
 
 - **It answers the hottest idea in the niche with a true twist.** "Cold fresh water preserves the wrecks forever" is pulling 425K and 198K views right now. Our video says: not any more, and here is what changed. That puts us next to those videos in recommendations, where the viewer already believes the opposite.
-- **The space between the two hot topics is empty.** Mussel videos get 160K to 293K. Preserved-wreck videos get 198K to 425K. Videos about mussels *on shipwrecks*: three short Detroit PBS segments from 2021 (823 to 7,562 views). Rechecked today (18 December): still nobody.
+- **The space between the two hot topics is almost empty in long form.** Mussel videos get 160K to 293K. Preserved-wreck videos get 198K to 425K. Long videos about mussels *on shipwrecks*: only three Detroit PBS segments from 2021 (823 to 7,562 views). In Shorts the idea has been done: a 2023 Short got 51,366 views and Great Lakes Now posted one in July 2026 (3,025). So there is room for a long investigation, but the idea is not brand new.
 - **We have real material.** Public-domain NOAA and USGS photos of mussel-covered wrecks, AP and NOAA quotes, and survey data for our own maps. The AI copy channels cannot match that.
 
 The three biggest risks:
 
 - **Almost nobody searches it.** The views must come from the home page and suggested videos. Video 9 shows a big curiosity frame alone does not guarantee that (1,612 views).
-- **The scariest claim is not proven.** Nobody has measured how much faster mussels make the wrecks decay. The video can say "archaeologists say", never "scientists have shown". The honest hook is that the wrecks are *covered and hidden*.
+- **The scariest claim is not proven.** No study we found measures how much faster mussels make the wrecks decay; NOAA says the long-term effect "is still not clear". The video can say "archaeologists say", never "scientists have shown". The honest hook is that the wrecks are *covered and hidden*.
 - **Pictures are mostly stills.** Five NOAA photos and three USGS items are safe to use; the rest will be our maps and labelled illustrations.
 
 # 2. The idea
@@ -57,15 +68,17 @@ Dozens of AI copies of the preserved idea ("6,000 Shipwrecks Sit Perfectly Prese
 | Loosening Up the Mussels | Great Lakes Now | 1,978 | 5 years | Clearing mussels from the lake bed |
 | Trailer: All Too Clear (TVO) | TVO Docs | 24,364 | 2 years | Mussels in general (a full documentary, not on YouTube) |
 | Film crew accidentally discovers 1800s shipwreck off Lake Huron | CTV News | 257,251 | 3 years | The *Africa* (1895), found by the mussel documentary crew. A news clip, but it shows people care |
+| *Short:* The Iconic Great Lakes Shipwrecks Are Being Destroyed By Invasive Mussels | Wide Open Spaces | 51,366 | 3 years (Oct 2023) | Same idea in 36 seconds. Says "being destroyed", which our sources do not support as fact |
+| *Short:* Mussels are Destroying Shipwrecks | Great Lakes Now | 3,025 | 5 months (16 Jul 2026) | Same idea in 71 seconds, built on the wreck "believed to be the steamship Africa" |
 | What the Great Lakes Are REALLY Hiding Beneath 6000 Shipwrecks and Cold Water | Hidden Geography of America | 750 | 11 days | A list video; mussels are one part. The only new partial overlap |
 | Something Has Covered the Bottom of Lake Michigan — And It Wasn't There 30 Years Ago | The Quiet Wild | 327 | 1 month | Mussels on the lake floor, not wrecks. Closest title shape |
 | One Ship Dumped Ballast Water in 1988 — Now 1 Million Mussels Per Square Metre Own the Great Lakes | WildHavock | 362 | 1 month | Mussels in general |
 | The Forgotten Shipwreck of Lake Huron — Lost for 128 Years | Chronaveil | 239 | 2 months | The *Africa* find |
 | Lake Michigan Has Swallowed 1,500 Ships — Its Cold Water Keeps Them Like New | Jack Suzi | 23 | 1 month | The opposite claim (the old preserved line) |
 
-**Reading:** no one has made our video. Search "quagga mussels shipwrecks" (last 12 months, by views): the top result has 110 views. The gap is still open, but expect AI copies within weeks once ours works.
+**Reading:** no one has made a long investigation like ours, but two Shorts (found by the 18 December editorial review; my first searches were filtered to long videos and missed them) show the idea itself has been done. Search "quagga mussels shipwrecks" (last 12 months, by views): the top long video has 110 views. Expect AI copies within weeks once ours works.
 
-**A new hook found today:** in 2023 a film crew making a documentary about invasive mussels found the 1895 steamer *Africa* in Lake Huron, "completely encrusted in quagga mussels" (Canadian Geographic [O]). CTV's 2-minute clip of the find has 257,251 views. It could open the video, once a second independent source confirms the find story (see section 9).
+**A new hook found today:** in 2023 a film crew making a documentary about invasive mussels found a wreck in Lake Huron that the team believes is the 1895 steamer *Africa*, "completely encrusted in quagga mussels" (Canadian Geographic [O]). Say "believed to be", never "confirmed". CTV's 2-minute clip of the find has 257,251 views. It could open the video, once a second independent source confirms the find story (see section 9).
 
 ## 3.3 Search (YouTube autocomplete, 16 December)
 
@@ -95,7 +108,7 @@ People search the mussels, not mussels-on-wrecks. This is a browse video: the ti
 
 # 4. Title
 
-**Chosen: Something Is Covering Almost Every Shipwreck in the Great Lakes** (63 characters)
+**Chosen on 17 December: Something Is Covering Almost Every Shipwreck in the Great Lakes** (63 characters). *Replaced on 18 December by "Something Is Hiding the Names of Great Lakes Shipwrecks": see the update box at the top.*
 
 - It rests only on the best-sourced fact: the wrecks are covered (AP 2023; Wisconsin's state maritime archaeologist; Great Lakes Now 2021).
 - "Almost" leaves room for Lake Superior, so it is true.
@@ -125,7 +138,7 @@ People search the mussels, not mussels-on-wrecks. This is a browse video: the ti
 - "most likely in ships' ballast water" / "scientists believe"
 - "archaeologists say the mussels are speeding up the damage"
 - "hundreds of trillions" in Lake Michigan; if a number is needed: "437 trillion, according to a 2011 estimate by NOAA scientist Tom Nalepa"
-- "nobody has measured how fast" (NOAA: the long-term effect "is still not clear")
+- "NOAA says the long-term effect on the wrecks' structure is still not clear" (not "nobody has measured it", which we cannot prove)
 - "research in Lake Champlain", which is not a Great Lake, for the iron corrosion
 - Lake Superior: "largely spared, at least for now"
 - clarity: "about 20 feet in the late 1980s, about three times that by 2010" (Lake Michigan)
@@ -137,7 +150,7 @@ People search the mussels, not mussels-on-wrecks. This is a browse video: the ti
 **Do not say:**
 
 - "Superior has no mussels", "Superior's wrecks are untouched", "Superior's wrecks are the best preserved", "mussels cannot survive in Superior"
-- "scientists have shown…" or any decay rate
+- "scientists have shown…", "nobody has measured it", or any decay rate or deadline
 - "4.5 trillion" (a slip in a 2021 segment) or "quadrillions" (unattributed)
 - low oxygen or darkness as reasons for preservation (no source)
 - "mussels protect wrecks" (no source)
@@ -420,6 +433,72 @@ Verdict: **Contested**
 - *Notes:* Michigan Public 2017 [O] says "four to six days". Optional; if used, say "in a matter of days to weeks".
 
 
+## 6.8 Mussels hide the names (added 18 December, from the editorial review's sources)
+
+**Mussels hide the names and identifying marks of Great Lakes wrecks**  
+Verdict: **Confirmed (4 independent cases)**
+
+- *Source 1:* AP 2023 [O] <https://www.michiganpublic.org/environment-climate-change/2023-09-25/historians-race-to-find-great-lakes-shipwrecks-before-quagga-mussels-destroy-the-sites> : Brendon Baillod (historian, Madison) on the schooner *Trinidad*, Lake Michigan: "Now you can't even recognize the bell. You can't see the nameboard. If you brush those mussels off, it tears the wood off with it."
+- *Source 2:* Canadian Geographic (Christina Frangou), 6 Oct 2023 [O] <https://canadiangeographic.ca/articles/documentary-filmmakers-find-1895-steamship-wreck-in-lake-huron/> : the quagga crust covered every part of the exterior, "including over the stern where the boat should have borne her name."
+- *Notes:* Also Wisconsin Historical Society, Tech. Report 25-001 (2025) [O] <https://wisconsinshipwrecks.org/Files/2023-2024_Field_Report.pdf> , PDF p. 137 (printed p. 129), *G.L. Newman* site: "The first objective, to provide positive vessel identification through identifying marks or artifacts, was not achieved. The ship's nameboards were not present, and painted areas and identifying marks were covered with quagga mussels." (The same sentence appears for the *Mojave*, PDF p. 140: quote the right one.) And NOAA (below).
+
+**The *Trinidad*: robot photos showed dishes still in the cabins, but the site was "fully carpeted"**  
+Verdict: **One source only** (attribute to AP)
+
+- *Source 1:* AP 2023 [O]: "The first photos of the site, taken by a robot vehicle, showed the ship was in unusually good shape, with intact rigging and dishes still in cabins. But the site was "fully carpeted" with quagga mussels, Baillod said."
+- *Notes:* **The dishes are the reporter's narration, not Baillod's words**; only "fully carpeted" and the nameboard lines are his. Baillod found the wreck with fellow historian Bob Jaeck. The AP opening line ("divers could see dishes in the cupboards") is general, not about the *Trinidad*.
+
+**The Lake Huron wreck found by the *All Too Clear* film crew is "likely" the *Africa* (1895); the proof is under the mussels**  
+Verdict: **One source only** (attribute)
+
+- *Source 1:* Canadian Geographic 2023 [O]: "they found the wreck of what is likely the steamship Africa"; "They are almost 100 per cent certain that this shipwreck is the Africa. The only way to confirm is hidden under tens of thousands of mussels."; "One way to confirm the ship's identity would be to clear the mussels covering her name. But any effort to scrape away the mussels would rip the wood to pieces". Clues: coal in the silt beside the ship; a length "perhaps as long as 45 metres"; "Only one ship fit the bill: the Africa, which disappeared while carrying coal" (originally 41 m, lengthened by about 4 m).
+- *Source 2:* Great Lakes Now Short "Mussels are Destroying Shipwrecks" (16 Jul 2026), description: "believed to be the steamship Africa" (a video description; not counted as a fact source).
+- *Notes:* Filmmakers Yvonne Drebert and Zach Melnick (Inspired Planet Productions) were making *All Too Clear* about quagga mussels. Say "the team believes", never "confirmed"; no exact dimensions. CKNX (local interview on the unreadable nameplate) was blocked [S]. Wreck photos are credited to Inspired Planet Productions: not usable.
+
+***G.L. Newman*: identified only as "likely"**  
+Verdict: **One source only** (primary report)
+
+- *Source 1:* Wisconsin Historical Society 2025 [O], PDF p. 23 (printed p. 15): "Given the wreck dimensions, location, and a comparison of vessel losses in the vicinity based on historic newspaper accounts, the vessel remains were determined to likely belong to the schooner G.L. Newman."
+- *Notes:* Lies in 8 to 20 ft of water; reported by Tim Wollak and his daughter in August 2023. A shallow site, so it is also a good example of other forces (sand, missing boards) besides mussels.
+
+**The *Kyle Spangler*'s carved nameboard has worn because divers brushed mussels off it**  
+Verdict: **One source only** (NOAA)
+
+- *Source 1:* NOAA 2013 Condition Report [O] <https://sanctuaries.noaa.gov/science/condition/tbnms/pressures.html> , Figures 30–31: "Left: The nameboard of the schooner Kyle Spangler (1854-1860; 185-foot depth), pictured in 2003, was vivid in its detail. Right: In 2011, the carved relief of the wooden nameboard shows visible signs of wear, as divers have brushed away stubbornly attached quagga mussels to get a photo opportunity (Stan Stock, 2003; NOAA, 2011)."
+- *Notes:* The damage is from people brushing, not mussels eating the wood: keep that distinction. **Pictures:** the 2011 photo (NOAA) may be usable; the 2003 photo is by Stan Stock, a private diver: not usable without permission.
+
+**The *Kyle Spangler*'s anchor: a few mussels in 2003, completely covered by 2008**  
+Verdict: **One source only** (NOAA)
+
+- *Source 1:* NOAA 2013 [O], Figures 37–38: "Many features are now obscured and have been since 2005. Quagga mussels completely cover the iron shank and flukes, as well as the iron anchor chain. Notably, the two small iron rings … are nearly undetectable (Left: Stan Stock; right: NOAA Thunder Bay NMS)."
+- *Notes:* Video 10 already used this (short callback only). The 2008 photo (NOAA) may be usable; the 2003 photo (Stan Stock) is not.
+
+**"Virtually every shipwreck … except Lake Superior"**  
+Verdict: **One source only** (AP), on reflection
+
+- *Source 1:* AP 2023 [O]: "The creatures have covered virtually every shipwreck and downed plane in all of the lakes except Lake Superior, archaeologists say." Thomsen in the same article: "every shipwreck is covered with quagga mussels in the lower Great Lakes … Everything."
+- *Notes:* The broad line is the reporter's, attributed to "archaeologists", and Thomsen is in the same article; Great Lakes Now 2021 quotes the same expert about Lake Michigan. A repeated expert is one source, so **"almost every shipwreck" is not a two-source fact. Do not use it in the title.** Safe: "in Lake Michigan and Lake Huron, most wrecks are covered" (Thomsen, Great Lakes Now 2021; NOAA's Andi Yoxsimer, Michigan Public 2026).
+
+**The schooner *Tom Boy* (sank 1880) found upright in Lake Superior**  
+Verdict: **One source only** (the finders' release)
+
+- *Source 1:* Great Lakes Shipwreck Historical Society, release of 16 Dec 2026 [O] <https://shipwreckmuseum.com/the-black-powder-captain-and-the-wreck-of-the-tom-boy/> : found "in Lake Superior, near Marquette, MI"; "The vessel was found in 2025"; "a 50-foot wooden vessel that sank on August 1, 1880"; "Both masts are still standing, her bowsprit is intact, and an anchor still hangs off the side." Quote from the society's Ertel: "totally intact, still with paint on it. You just don't get that kind of view in the other Great Lakes anymore."
+- *Source 2:* The Guardian, 17 Dec 2026 (blocked [S]).
+- *Notes:* **The release never mentions mussels.** Use it only as "a 2025 find, announced this week"; never imply it was surveyed for mussels or that the society blames mussels for the other lakes.
+
+**Mussels on shipwrecks have been covered in Shorts**  
+Verdict: —
+
+- *Source 1:* Wide Open Spaces, "The Iconic Great Lakes Shipwrecks Are Being Destroyed By Invasive Mussels" (Short, Oct 2023, 51,366 views, Nexlev). Great Lakes Now, "Mussels are Destroying Shipwrecks" (Short, 16 Jul 2026, 3,025 views).
+- *Notes:* Competition note, not a script fact. No long investigation found.
+
+**Pictures from NOAA's "Earth is Blue" mussel video**  
+Verdict: —
+
+- *Source 1:* NOAA [O] <https://sanctuaries.noaa.gov/earthisblue/wk273-tbnms-invasive-mussels.html> (Feb 2020) credits: "Cinematography: Nick Zachar/ NOAA / Editor: David Ruck/ NOAA / Music: Matt McIntosh/ NOAA / Shannon Shikles/ NOAA / Universal Production Music"
+- *Notes:* **Never use its soundtrack** (licensed music). Its pictures are NOAA staff work; use them only muted, if at all, and prefer the stills.
+
+
 # 7. Pictures we may use
 
 Only images whose page says public domain, from US federal agencies. Each photo still has to be looked at before use. Credit lines as the page gives them.
@@ -518,7 +597,7 @@ In order of how much they matter. If you research with another tool, ask it for 
 # 10. Plan and production notes
 
 - **Publish:** Sunday 20 December, 8 PM Nigeria time (19:00 UTC), the best slot on your "When your viewers are on YouTube" card. Backup: Monday 21 December, 10 PM.
-- **Length:** at least 18 minutes, about 2,450 words at our reading speed.
+- **Length:** at least 18 minutes: about 2,900 to 3,000 words (our narration runs at 154 to 159 words a minute, pauses included; video 13 was 2,872 words for 18:58).
 - **Format:** an investigation (video 3's shape), not the video 13 storm reconstruction. Real NOAA/USGS photos labelled ARCHIVE or PHOTO, our own maps of the spread, illustrations labelled ILLUSTRATION.
 - **QR code:** a small corner QR in the first 3 minutes (not the first 60 seconds) and the full Atlas card at the end.
 - **Comments:** no reply or heart on ballast-water or other politics.
