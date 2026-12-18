@@ -816,12 +816,79 @@ def end_shot(cr, t, d, kv):
     cr.set_source_rgba(*AMB, a); cr.rectangle(160, 710, 64, 4); cr.fill()
 
 
+
+# ---------------------------------------------------------------- real NOAA footage (silent) and archive photos
+# NOAA ONMS "Earth is Blue" video wk273 (Feb 2020): NOAA staff footage, public domain. Its soundtrack is licensed music
+# and is never used. Captions and the logo are burned in, so only clean moments are used, or crops that leave them out:
+# FULL excludes the logo (x >= 1093); UR excludes lower-left captions (y >= 447); LM excludes upper-left captions (y < 240).
+NV = os.path.join(V14, 'footage', 'noaa-video', 'wk273-tbnms-invasive-mussels.mp4')
+FULL, UR, LM = (0, 36, 1080, 606), (560, 36, 720, 404), (380, 246, 700, 394)   # even sizes (yuv420)
+NOAAV = {
+    'overhang': (41.0, 43.8, FULL), 'beam': (52.6, 54.8, FULL), 'pillar': (62.8, 64.8, FULL), 'diverdark': (104.8, 106.8, FULL),
+    'overhangfish': (45.0, 51.0, UR), 'beamlight': (55.2, 59.8, LM), 'pillar2': (65.2, 68.6, LM), 'diver': (97.2, 103.4, UR),
+    'diver2': (9.0, 14.4, UR), 'deck': (25.2, 30.8, LM), 'wall': (80.4, 86.4, LM), 'carpet': (87.6, 93.8, UR),
+}
+_NVC = {}
+
+
+def nv_frames(key):
+    if key not in _NVC:
+        _NVC.clear()
+        t0, t1, (x, y, w, h) = NOAAV[key]
+        raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(t0), '-t', str(t1 - t0), '-i', NV, '-an', '-vf', 'crop=%d:%d:%d:%d' % (w, h, x, y),
+                              '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True, stdin=subprocess.DEVNULL).stdout
+        _NVC[key] = np.frombuffer(raw, np.uint8).reshape(-1, h, w, 3)
+    return _NVC[key]
+
+
+def footage_shot(cr, t, d, kv):
+    fr = nv_frames(kv['file'])
+    k = min(len(fr) - 1, int((t / max(d, 0.01)) * (len(fr) - 1)))
+    im = Image.fromarray(fr[k])
+    z0, z1 = (float(x) for x in kv.get('z', '1.0>1.04').split('>'))
+    kenburns(cr, im, t, d, z0, z1, 0.5, 0.5)
+    vignette(cr, 0.45)
+    if kv.get('note'): note(cr, kv['note'], ease(seg(t, 0.8, 1.4)))
+    tag(cr, 'ARCHIVE', kv.get('line', 'REAL FOOTAGE: NOAA, THUNDER BAY NATIONAL MARINE SANCTUARY, LAKE HURON  ·  PUBLIC DOMAIN  ·  NOT THE WRECK IN THIS STORY'),
+        ease(seg(t, 0.3, 0.9)))
+    fadeio(cr, t, d)
+
+
+# Library of Congress photos (no known restrictions; published before 1929). crop: fractions of the scan (borders and
+# etched captions removed). line: what the tag says, including what the picture is NOT.
+LOC = {
+    'ashtabula-harbor-1900': ((0.05, 0.05, 0.95, 0.86), 'ASHTABULA HARBOUR, OHIO, ABOUT 1900  ·  DETROIT PUBLISHING CO.  ·  LIBRARY OF CONGRESS'),
+    'kingston-1900': ((0.05, 0.12, 0.95, 0.85), 'KINGSTON, ONTARIO, ABOUT 1900  ·  DETROIT PUBLISHING CO.  ·  LIBRARY OF CONGRESS'),
+    'lumber-barge-1900': ((0.05, 0.10, 0.95, 0.86), 'A LUMBER BARGE IN MICHIGAN, ABOUT 1900 (NOT THE AFRICA)  ·  DETROIT PUBLISHING CO.  ·  LIBRARY OF CONGRESS'),
+    'marquette-coal-docks-1900': ((0.06, 0.10, 0.94, 0.86), 'THE HARBOUR AT MARQUETTE, MICHIGAN, ABOUT 1900  ·  DETROIT PUBLISHING CO.  ·  LIBRARY OF CONGRESS'),
+    'marquette-steamer-coal-1905': ((0.06, 0.06, 0.93, 0.90), 'A STEAMER UNLOADING COAL, MARQUETTE, 1905  ·  DETROIT PUBLISHING CO.  ·  LIBRARY OF CONGRESS'),
+    'escanaba-coal-docks-1898': ((0.05, 0.08, 0.95, 0.88), 'COAL DOCKS, ESCANABA, MICHIGAN, 1898  ·  DETROIT PUBLISHING CO.  ·  LIBRARY OF CONGRESS'),
+    'chicago-fire-1871-plate2': ((0.07, 0.14, 0.92, 0.94), 'CHICAGO AFTER THE FIRE, OCTOBER 1871  ·  LIBRARY OF CONGRESS'),
+    'lighthouse-harbor-point-1900': ((0.04, 0.06, 0.96, 0.86), 'A LAKE MICHIGAN LIGHTHOUSE, ABOUT 1900 (HARBOR POINT, NOT GREEN ISLAND)  ·  LIBRARY OF CONGRESS'),
+    'leaving-owen-sound-1906': ((0.10, 0.08, 0.47, 0.78), 'LEAVING OWEN SOUND, 1906  ·  STEREOGRAPH, H. C. WHITE CO.  ·  LIBRARY OF CONGRESS'),
+    'lake-huron-freighters-1906': ((0.10, 0.08, 0.47, 0.78), 'CROSSING LAKE HURON, 1906  ·  STEREOGRAPH, H. C. WHITE CO.  ·  LIBRARY OF CONGRESS'),
+}
+
+
+def loc_shot(cr, t, d, kv):
+    ground(cr)
+    name = kv['file']; (a, b, c, e), line = LOC[name]
+    im = pil(os.path.join(V14, 'footage', 'loc', name + '.jpg'))
+    key = name + '#crop'
+    if key not in _IMG: _IMG[key] = im.crop((int(a * im.width), int(b * im.height), int(c * im.width), int(e * im.height)))
+    z0, z1 = (float(x) for x in kv.get('z', '1.0>1.08').split('>'))
+    kenburns(cr, _IMG[key], t, d, z0, z1, float(kv.get('fx', 0.5)), float(kv.get('fy', 0.5)))
+    vignette(cr, 0.5)
+    if kv.get('note'): note(cr, kv['note'], ease(seg(t, 0.8, 1.4)))
+    tag(cr, 'ARCHIVE', line, ease(seg(t, 0.3, 0.9)))
+    fadeio(cr, t, d)
+
 # ---------------------------------------------------------------- registry
 def _register(gid, kind, kv):
     def fn(cr, t, d, kind=kind, kv=kv, gid=gid):
         f = {'flow': flow_shot, 'noaa': noaa_shot, 'map': map_shot, 'card': card_shot, 'quote': quote_shot,
              'list': list_shot, 'length': length_shot, 'switch': switch_shot, 'clarity': clarity_shot,
-             'calcium': calcium_shot, 'qr': qr_shot, 'end': end_shot}.get(kind)
+             'calcium': calcium_shot, 'qr': qr_shot, 'end': end_shot, 'footage': footage_shot, 'loc': loc_shot}.get(kind)
         if f is None: pending(cr, kind.upper())
         else: f(cr, t, d, kv)
     G[gid] = fn

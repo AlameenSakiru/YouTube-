@@ -20,22 +20,22 @@ G|-|and scraping them off could tear|flow; n=12; z=1.0>1.08; fx=0.6
 G|-|the answer would have to come|card; big=THE CLUES; rows=A SCATTER OF COAL|A STRANGE MEASUREMENT|*A FIRE, MORE THAN A CENTURY AGO; src=CANADIAN GEOGRAPHIC, 2023; bg=flow:31
 G|-|and she was not the only|map; view=lakes; lower=1; legend=AMBER: LAKES WHERE QUAGGA MUSSELS ARE NOW THE MAIN MUSSEL
 G|-|it began on a saturday afternoon|flow; n=30; z=1.0>1.06; note=THE BRUCE PENINSULA, LAKE HURON  ·  JUNE 2023
-G|-|that summer they were filming an|flow; n=7; z=1.0>1.10
+G|-|that summer they were filming an|footage; file=pillar; z=1.0>1.06
 G|-|and a tip from the united|map; view=huron; area=africa; marks=OWEN SOUND
 G|-|they lowered a small underwater robot|flow; n=4; z=1.0>1.08; fx=0.6
 G|-|according to canadian geographic he said|flow; n=6; z=1.0>1.06; fx=0.6
 G|-|then he swore|flow; clip=1; still=1; z=1.18>1.0
-G|-|this is the story of what|flow; n=20; z=1.0>1.08
+G|-|this is the story of what|footage; file=diver; z=1.0>1.05
 == 2
 G|-|who was she|flow; n=3; z=1.04>1.12; fx=0.55
 G|-|narrowed it down to three|list; mode=list
 G|-|that coast has plenty of missing|map; view=bruce; area=africa; marks=TOBERMORY,OWEN SOUND; note=AT LEAST 100 LOST OFF THIS COAST, 1848 TO 1930: 40 TO 50 NEVER FOUND (A LOCAL HISTORIAN'S ESTIMATE); qr=corner
 G|-|the simplest test would be to|flow; n=3; z=1.06>1.22; fx=0.5; fy=0.45
-G|-|but the mussels don't just sit|flow; n=7; z=1.10>1.24; fx=0.4
+G|-|but the mussels don't just sit|footage; file=pillar2; z=1.0>1.06
 G|-|canadian geographic reported that any effort|flow; n=12; z=1.06>1.16; fx=0.65
 G|-|and there was the law|card; big=AN ARCHAEOLOGICAL SITE; sub=REGISTERED BY THE COUPLE, WITH A MARINE ARCHAEOLOGIST; src=CANADIAN GEOGRAPHIC, 2023; bg=flow:1
 G|-|that protects her from looters|card; big=PROTECTED; sub=FINES OF UP TO $1 MILLION, OR A YEAR IN PRISON; src=CANADIAN GEOGRAPHIC, 2023; bg=flow:31
-G|-|canadian geographic reported that cleaning off|card; big=THE ONTARIO HERITAGE ACT; sub=CLEANING OFF THE MUSSELS WOULD CHANGE THE SHIP'S NATURAL EXTERIOR; src=CANADIAN GEOGRAPHIC, 2023; bg=flow:3
+G|-|canadian geographic reported that cleaning off|card; big=THE ONTARIO HERITAGE ACT; sub=CLEANING OFF THE MUSSELS WOULD CHANGE THE SHIP'S NATURAL EXTERIOR; src=CANADIAN GEOGRAPHIC, 2023
 G|-|so the one clue that would|card; big=THE ONE CLUE THAT WOULD SETTLE IT; sub=IS THE ONE CLUE NOBODY CAN SIMPLY SCRAPE CLEAN; bg=flow:3
 G|-|they went back a few weeks|flow; n=5; z=1.08>1.0; fx=0.4
 G|-|in the silt beside the ship|flow; n=8; z=1.0>1.10
@@ -44,13 +44,13 @@ G|-|the coal narrowed the list|list; mode=clues
 G|-|first it's worth asking why a|flow; n=9; z=1.0>1.08
 == 3
 G|-|a quick word on the pictures|card; tags=1
-G|-|for a long time there was|flow; n=9; z=1.10>1.0; fx=0.4
+G|-|for a long time there was|footage; file=diver2; z=1.0>1.05
 G|-|noah says lake huron's cold fresh|quote; text=Lake Huron's cold, fresh water ensures that Thunder Bay's shipwrecks are among the best preserved in the world.; who=NOAA, THUNDER BAY NATIONAL MARINE SANCTUARY; kind=DOCUMENT; bg=flow:9
 G|-|in salt water wood boring shipworms|flow; n=23; z=1.0>1.08
 G|-|even paper leather and bone can|flow; n=14; z=1.0>1.10
 G|-|the associated press put it this|quote; text=The Great Lakes' frigid fresh water used to keep shipwrecks so well preserved that divers could see dishes in the cupboards.; who=THE ASSOCIATED PRESS, SEPTEMBER 2023; bg=flow:14
 G|-|and there are a lot of|card; big=ABOUT 6,000; sub=SHIPWRECKS IN THE GREAT LAKES: AN ESTIMATE, THERE IS NO OFFICIAL COUNT; src=GREAT LAKES NOW, 2020; WPR, 2026; kind=DATA; bg=flow:20
-G|-|the rule always had limits|flow; n=10; z=1.0>1.08
+G|-|the rule always had limits|footage; file=deck; z=1.0>1.06
 G|-|and it notes that the deeper|flow; n=9; z=1.0>1.12; fx=0.6
 G|-|so the real time capsules were|flow; n=23; z=1.08>1.18; fx=0.6
 G|-|then at the end of the|flow; n=11; z=1.0>1.08
@@ -58,19 +58,19 @@ G|-|then at the end of the|flow; n=11; z=1.0>1.08
 G|-|in nineteen eighty eight zebra mussels|map; view=stclair; area=stclair
 G|-|a year later came a close|map; view=stclair; area=stclair,erie
 G|-|both are native to russia and|flow; n=11; z=1.08>1.18; fx=0.45
-G|-|the zebra mussel likes a hard|flow; n=7; z=1.0>1.08; fx=0.6
-G|-|the quagga the associated press says|card; big=HUNGRIER, HARDIER; sub=MORE TOLERANT OF COLD, AND ABLE TO SETTLE ON SOFT BOTTOMS AT GREATER DEPTHS; src=THE ASSOCIATED PRESS, 2023; bg=flow:7
+G|-|the zebra mussel likes a hard|footage; file=overhang; z=1.0>1.05
+G|-|the quagga the associated press says|card; big=HUNGRIER, HARDIER; sub=MORE TOLERANT OF COLD, AND ABLE TO SETTLE ON SOFT BOTTOMS AT GREATER DEPTHS; src=THE ASSOCIATED PRESS, 2023
 G|-|it took over|switch
 G|-|how many are there now|card; big=437 TRILLION; sub=QUAGGA MUSSELS IN LAKE MICHIGAN ALONE: AN ESTIMATE BY A NOAA SCIENTIST, 2011; src=PBS NEWSHOUR, 2011; kind=DATA
-G|-|other estimates range from tens of|flow; n=20; z=1.0>1.10; note=OTHER ESTIMATES: TENS TO HUNDREDS OF TRILLIONS (MICHIGAN PUBLIC, 2018)
+G|-|other estimates range from tens of|footage; file=carpet; z=1.0>1.06; note=OTHER ESTIMATES: TENS TO HUNDREDS OF TRILLIONS (MICHIGAN PUBLIC, 2018)
 G|-|and the deep wrecks|noaa; file=spread
 G|-|if you saw our film about|map; view=thunder; area=spangler; marks=ALPENA
 G|-|it belongs to the schooner kyle|noaa; file=spangler
 G|-|in two thousand three it had|card; big=2003: A FEW MUSSELS; sub=ON THE KYLE SPANGLER'S ANCHOR, 185 FEET DOWN; src=NOAA, 2013 CONDITION REPORT  ·  THE 2003 PHOTO IS A PRIVATE DIVER'S, SO IT IS NOT SHOWN; bg=flow:22
 G|-|by two thousand eight noah wrote|noaa; file=anchor2008; sub=MUSSELS "COMPLETELY COVER THE IRON SHANK AND FLUKES"  ·  NOAA
-G|-|an anchor is easy to recognize|flow; n=3; z=1.0>1.14; fx=0.5
+G|-|an anchor is easy to recognize|footage; file=beam; z=1.0>1.05
 == 5
-G|-|the kyle spangler had a name|flow; n=12; z=1.0>1.06
+G|-|the kyle spangler had a name|noaa; file=spangler; caption=THE KYLE SPANGLER, SANK 1860, 185 FEET DOWN: A NOAA DRAWING
 G|-|in a diver's photograph from two|card; big=2003: "VIVID IN ITS DETAIL"; sub=THE KYLE SPANGLER'S CARVED NAMEBOARD, AS NOAA DESCRIBES IT; src=NOAA, 2013 CONDITION REPORT  ·  THE 2003 PHOTO IS A PRIVATE DIVER'S, SO IT IS NOT SHOWN
 G|-|by two thousand eleven the carved|noaa; file=nameboard2011; sub="VISIBLE SIGNS OF WEAR"  ·  NOAA
 G|-|the mussels didn't wear them down|flow; n=12; z=1.12>1.24; fx=0.62
@@ -82,17 +82,17 @@ G|-|the robot's first photographs the ap|flow; n=14; z=1.04>1.14; fx=0.4
 G|-|but he said the site was|flow; n=13; z=1.14>1.26; fx=0.3
 G|-|he told the associated press it|quote; text=It has been completely colonized. Twenty years ago, even 15 years ago, that site would have been clean. Now you can't even recognize the bell. You can't see the nameboard. If you brush those mussels off, it tears the wood off with it.; who=A GREAT LAKES HISTORIAN WHO FOUND THE TRINIDAD, TO THE ASSOCIATED PRESS, 2023; bg=flow:13
 G|-|if puzzles like this one are|card; subscribe=1; big=TOLD FROM THE REAL RECORDS; bg=flow:31
-G|-|the trinidad lies in deep water|flow; n=20; z=1.06>1.0
+G|-|the trinidad lies in deep water|footage; file=diverdark; z=1.0>1.05
 G|-|that same summer a father and|flow; n=17; z=1.0>1.06
 == 6
 G|-|in august twenty twenty three a|flow; n=17; z=1.08>1.0; fx=0.45
 G|-|near green island in water only|map; view=greenbay; area=newman
 G|-|they reported it to the wisconsin|flow; n=18; z=1.0>1.08
 G|-|old newspapers pointed to one candidate|card; big=OCTOBER 1871; sub=FOREST FIRES ACROSS THE REGION: THE WEEK OF THE GREAT CHICAGO FIRE AND THE PESHTIGO FIRE; src=WISCONSIN HISTORICAL SOCIETY, 2025 REPORT (FROM 1871 NEWSPAPERS); bg=flow:15
-G|-|it was the week of the|flow; n=15; z=1.0>1.08
+G|-|it was the week of the|loc; file=chicago-fire-1871-plate2; z=1.0>1.08
 G|-|on the eighth of october the|flow; n=15; z=1.10>1.22; fx=0.62
 G|-|and at nine that night she|flow; n=16; z=1.0>1.08
-G|-|the lighthouse keeper helped her crew|flow; n=16; z=1.14>1.26; fx=0.78
+G|-|the lighthouse keeper helped her crew|loc; file=lighthouse-harbor-point-1900; z=1.0>1.08
 G|-|more than a century and a|flow; n=10; z=1.10>1.0; fx=0.45
 G|-|what is left is the bottom|flow; n=18; z=1.10>1.20; fx=0.62
 G|-|the archaeologists' first goal was to|card; big=GOAL ONE: PROVE HER NAME; src=WISCONSIN HISTORICAL SOCIETY, TECHNICAL REPORT 25-001, 2025; kind=DOCUMENT
@@ -100,13 +100,13 @@ G|-|in their report they wrote the|quote; text=The first objective, to provide p
 G|-|so the wreck is only likely|card; big=LIKELY; sub=THE G.L. NEWMAN, JUDGED BY HER SIZE, HER LOCATION AND OLD NEWSPAPER ACCOUNTS; src=WISCONSIN HISTORICAL SOCIETY, 2025; bg=flow:10
 G|-|it wasn't the only wreck in|flow; n=19; z=1.0>1.08
 G|-|two hundred and ninety five feet|flow; n=19; z=1.10>1.22; fx=0.35; note=THE MOJAVE  ·  295 FEET DOWN
-G|-|wisconsin's state maritime archaeologist put it|quote; text=What you need to understand is every shipwreck is covered with quagga mussels in the lower Great Lakes. Everything. If you drain the lakes, you'll get a bowl of quagga mussels.; who=WISCONSIN'S STATE MARITIME ARCHAEOLOGIST, TO THE ASSOCIATED PRESS, 2023; bg=flow:20
+G|-|wisconsin's state maritime archaeologist put it|quote; text=What you need to understand is every shipwreck is covered with quagga mussels in the lower Great Lakes. Everything. If you drain the lakes, you'll get a bowl of quagga mussels.; who=WISCONSIN'S STATE MARITIME ARCHAEOLOGIST, TO THE ASSOCIATED PRESS, 2023; bg=flow:19
 G|-|and at noah's thunder bay sanctuary|quote; text=Most of our shipwrecks are covered in mussels.; who=A STAFF MEMBER AT NOAA'S THUNDER BAY SANCTUARY, TO MICHIGAN PUBLIC, 2026; bg=flow:13
 G|-|back in lake huron the filmmakers|map; view=bruce; area=africa
 G|-|through the crust they measured their|length; mode=puzzle
 == 7
-G|-|there's a strange twist in all|flow; n=20; z=1.0>1.10
-G|-|a mussel feeds by filtering the|flow; n=7; z=1.06>1.18; fx=0.35
+G|-|there's a strange twist in all|footage; file=overhangfish; z=1.0>1.05
+G|-|a mussel feeds by filtering the|footage; file=wall; z=1.0>1.06
 G|-|in lake michigan in the late|clarity
 G|-|a noah scientist called it a|flow; n=5; z=1.0>1.10; fx=0.5
 G|-|that clear water is how the|flow; n=1; z=1.0>1.12; fx=0.4
@@ -115,16 +115,14 @@ G|-|they've made shipwrecks easier to find|flow; n=20; z=1.06>1.16; fx=0.4
 G|-|but they've also encrusted everything which|flow; n=21; z=1.10>1.22; fx=0.35
 G|-|as she put it it's a|quote; text=It's a good and bad scenario.; who=THE MARINE ARCHAEOLOGIST ON THE LAKE HURON WRECK, IN CANADIAN GEOGRAPHIC, 2023; bg=flow:21
 G|-|noah makes the same point about|quote; text=A timber, feature, or artifact that is encrusted with several inches of mussels will not yield an accurate measurement without removing the covering mussels.; who=NOAA, 2013 CONDITION REPORT; kind=DOCUMENT; bg=flow:21
-G|-|so the clear water shows you|flow; n=20; z=1.10>1.22; fx=0.7
-G|-|what it can't show you is|flow; n=3; z=1.0>1.16
+G|-|so the clear water shows you|footage; file=diver2; z=1.08>1.0
+G|-|what it can't show you is|noaa; file=nameboard2011; caption=THE KYLE SPANGLER'S NAMEBOARD, 2011: THE LETTERS UNDER THE CRUST; sub=REAL PHOTO  ·  NOAA
 G|-|you can see the ship|flow; n=1; z=1.22>1.04; fx=0.5
 G|-|so any length measured through the|length; mode=measure
 == 8
-G|-|hiding a name is the part|flow; n=13; z=1.0>1.08; fx=0.6
+G|-|hiding a name is the part|footage; file=beamlight; z=1.0>1.05
 G|-|archaeologists worry about weight|flow; n=19; z=1.04>1.14
 G|-|the ap reported that the layers|quote; text=The mussels burrow into wooden vessels, building upon themselves in layers so thick they will eventually crush walls and decks.; who=THE ASSOCIATED PRESS, 2023 (AN EXPECTATION, NOT A MEASUREMENT); bg=flow:19
-G|-|they worry about iron|flow; n=22; z=1.0>1.10
-G|-|that research noah says strongly suggests|card; big=LAKE CHAMPLAIN; sub=NOT ONE OF THE GREAT LAKES: RESEARCH THERE "STRONGLY SUGGESTS" ZEBRA MUSSELS SPEED UP THE CORROSION OF IRON FASTENERS; src=NOAA, 2013 CONDITION REPORT; bg=flow:22
 G|-|how fast is all this happening|card; big=HOW FAST?; sub=HERE THE SOURCES ARE CAREFUL
 G|-|noah wrote that the long term|quote; text=Although the long-term implications of the findings on the structural integrity of shipwrecks is still not clear, it is reasonable to expect that some degree of physical integrity is being lost.; who=NOAA, 2013 CONDITION REPORT; kind=DOCUMENT
 G|-|in twenty ten parks canada found|map; view=huron; area=fathom; note=PARKS CANADA, 2010: "DETERIORATING AT A NATURAL EXPECTED RATE"
@@ -134,7 +132,7 @@ G|-|and when the ap spoke to|card; big=A LONG LIST; sub=WRECK SITES IN THE LOWER
 G|-|two of them have had their|card; big=ON THIS CHANNEL; rows=THE CEDARVILLE  ·  STRAITS OF MACKINAC|THE CARL D. BRADLEY  ·  LAKE MICHIGAN; src=ON MICHIGAN'S STATE MARITIME ARCHAEOLOGIST'S LIST (THE ASSOCIATED PRESS, 2023)
 G|-|can the mussels be removed|flow; n=10; z=1.0>1.10; fx=0.35
 G|-|and noah says early results suggest|card; big=FEW COME BACK; sub=EARLY RESULTS FROM A SHALLOW REEF IN NORTHERN LAKE MICHIGAN, WHERE MUSSELS WERE TAKEN AWAY; src=NOAA, GREAT LAKES RESTORATION INITIATIVE, 2026; bg=flow:10
-G|-|but when great lakes now asked|quote; text=It's complicated.; who=GREAT LAKES NOW (DETROIT PBS), 2021, ON CLEARING MUSSELS FROM SHIPWRECKS; bg=flow:12
+G|-|but when great lakes now asked|quote; text=It's complicated.; who=GREAT LAKES NOW (DETROIT PBS), 2021, ON CLEARING MUSSELS FROM SHIPWRECKS
 G|-|on a wreck taking them away|flow; n=12; z=1.14>1.04; fx=0.55
 G|-|unless the wreck lies in the|map; view=lakes; lower=1; superior=1; legend=AMBER: QUAGGAS NOW THE MAIN MUSSEL  ·  LAKE SUPERIOR: SMALL NUMBERS
 == 9
@@ -145,10 +143,11 @@ G|-|its water is also very cold|flow; n=23; z=1.10>1.22; fx=0.3
 G|-|so far the national park service|map; view=superior; marks=DULUTH; note=MUSSELS HAVE TAKEN HOLD ONLY IN BUSY HARBOURS (NATIONAL PARK SERVICE)
 G|-|and the ap wrote that the|quote; text=That means the remains of the Edmund Fitzgerald ... are safe, at least for now.; who=THE ASSOCIATED PRESS, 2023; bg=flow:23
 G|-|safe isn't the same as untouched|map; view=superior; area=sevona
-G|-|and the park service reports live|flow; n=7; z=1.10>1.0
+G|-|and the park service reports live|footage; file=pillar; z=1.06>1.0
 G|-|but look at what lake superior|map; view=superior; area=tomboy; marks=MARQUETTE
 G|-|a fifty foot schooner called the|card; big=THE TOM BOY; sub=A 50-FOOT SCHOONER, LOST ON 1 AUGUST 1880; src=GREAT LAKES SHIPWRECK HISTORICAL SOCIETY, 16 DECEMBER 2026; bg=flow:24
 G|-|she sank in a summer gale|flow; n=24; z=1.0>1.08
+G|-|carrying more than two thousand kegs|loc; file=marquette-coal-docks-1900; z=1.0>1.08
 G|-|her captain and his teenage crewman|flow; n=24; z=1.12>1.24; fx=0.8
 G|-|nearly a hundred and fifty years|card; big=UPRIGHT, BOTH MASTS STANDING; sub=THE TOM BOY: FOUND IN 2025, ANNOUNCED ON 16 DECEMBER 2026; src=GREAT LAKES SHIPWRECK HISTORICAL SOCIETY, 16 DECEMBER 2026; bg=flow:23
 G|-|the society's director of marine operations|quote; text=It's pretty exciting to see this little schooner that sank in 1880, totally intact, still with paint on it. You just don't get that kind of view in the other Great Lakes anymore.; who=THE GREAT LAKES SHIPWRECK HISTORICAL SOCIETY'S DIRECTOR OF MARINE OPERATIONS, 16 DECEMBER 2026; bg=flow:23
@@ -156,14 +155,17 @@ G|-|the society's announcement doesn't mention mussels|card; rows=GREEN BAY: PAI
 G|-|which brings us back to lake|flow; n=1; z=1.10>1.0; fx=0.5
 G|-|because the clue the team needed|flow; n=26; z=1.0>1.08
 == 10
-G|-|the africa was built in kingston|flow; n=25; z=1.0>1.08
+G|-|the africa was built in kingston|loc; file=kingston-1900; z=1.0>1.08
 G|-|a toledo newspaper wrote that she|quote; text=...comparing favorably to the finest passenger boats afloat.; who=A TOLEDO NEWSPAPER, AS QUOTED IN CANADIAN GEOGRAPHIC; bg=flow:25
-G|-|she was forty one metres long|card; big=41 METRES; sub=ABOUT 135 FEET, AS BUILT IN 1873; src=CANADIAN GEOGRAPHIC, 2023; bg=flow:25
-G|-|in eighteen eighty six while she|flow; n=26; z=1.0>1.10
+G|-|she was forty one metres long|flow; n=25; z=1.0>1.08; note=AS BUILT: 41 METRES, ABOUT 135 FEET (CANADIAN GEOGRAPHIC)
+G|-|in eighteen eighty six while she|loc; file=leaving-owen-sound-1906; z=1.0>1.06
+G|-|she caught fire and burned in|flow; n=26; z=1.0>1.10
 G|-|she wasn't scrapped|flow; n=27; z=1.0>1.08
+G|-|to carry lumber and coal|loc; file=lumber-barge-1900; z=1.0>1.08
 G|-|and her builders added about four|length; mode=reveal
 G|-|a coal carrier and a ship|list; mode=reveal
-G|-|in early october eighteen ninety five|map; view=voyage; route=voyage
+G|-|in early october eighteen ninety five|loc; file=ashtabula-harbor-1900; z=1.0>1.08
+G|-|she had the schooner severn in|map; view=voyage; route=voyage
 G|-|on the way a gale caught|flow; clip=3; still=28; z=1.0>1.08
 G|-|as it grew worse the africa's|flow; n=28; z=1.12>1.26; fx=0.82
 G|-|the severn's captain james silversides told|flow; n=29; z=1.0>1.08
@@ -174,10 +176,10 @@ G|-|according to canadian geographic the cove|flow; n=30; z=1.10>1.20; fx=0.3; n
 G|-|the team is in the magazine's|quote; text=They are almost 100 per cent certain that this shipwreck is the Africa. The only way to confirm is hidden under tens of thousands of mussels.; who=CANADIAN GEOGRAPHIC, 2023; bg=flow:3
 G|-|if you didn't see that clue|card; like=1; big=THE SHIP WITH NO NAME; bg=flow:31
 == 11
-G|-|on wrecks like these the name|flow; clip=2; still=3; z=1.0>1.10
+G|-|on wrecks like these the name|footage; file=beam; z=1.06>1.0
 G|-|that's why historians are racing to|flow; n=18; z=1.04>1.14
 G|-|the historian who found the trinidad|quote; text=When we lose those tangible, preserved time capsules of our history, we lose our tangible connection to the past. Once they're gone, it's all just a memory. It's all just stuff in books.; who=THE HISTORIAN WHO FOUND THE TRINIDAD, TO THE ASSOCIATED PRESS, 2023; bg=flow:31
 G|-|our shipwreck atlas a map and|qr
 G|-|here's my question for you|flow; n=31; z=1.0>1.12
-G|-|or would you try to find|flow; n=3; z=1.04>1.16; fx=0.5
+G|-|or would you try to find|flow; n=13; z=1.06>1.16; fx=0.4
 G|-|and one of the wrecks on|end

@@ -84,7 +84,7 @@
   "kind": "G",
   "style": "-",
   "cue": "that summer they were filming an",
-  "desc": "flow; n=7; z=1.0>1.10",
+  "desc": "footage; file=pillar; z=1.0>1.06",
   "optional": false,
   "gid": "G09",
   "word": 142
@@ -134,7 +134,7 @@
   "kind": "G",
   "style": "-",
   "cue": "this is the story of what",
-  "desc": "flow; n=20; z=1.0>1.08",
+  "desc": "footage; file=diver; z=1.0>1.05",
   "optional": false,
   "gid": "G14",
   "word": 226
@@ -184,7 +184,7 @@
   "kind": "G",
   "style": "-",
   "cue": "but the mussels don't just sit",
-  "desc": "flow; n=7; z=1.10>1.24; fx=0.4",
+  "desc": "footage; file=pillar2; z=1.0>1.06",
   "optional": false,
   "gid": "G19",
   "word": 104
@@ -224,7 +224,7 @@
   "kind": "G",
   "style": "-",
   "cue": "canadian geographic reported that cleaning off",
-  "desc": "card; big=THE ONTARIO HERITAGE ACT; sub=CLEANING OFF THE MUSSELS WOULD CHANGE THE SHIP'S NATURAL EXTERIOR; src=CANADIAN GEOGRAPHIC, 2023; bg=flow:3",
+  "desc": "card; big=THE ONTARIO HERITAGE ACT; sub=CLEANING OFF THE MUSSELS WOULD CHANGE THE SHIP'S NATURAL EXTERIOR; src=CANADIAN GEOGRAPHIC, 2023",
   "optional": false,
   "gid": "G23",
   "word": 179
@@ -304,7 +304,7 @@
   "kind": "G",
   "style": "-",
   "cue": "for a long time there was",
-  "desc": "flow; n=9; z=1.10>1.0; fx=0.4",
+  "desc": "footage; file=diver2; z=1.0>1.05",
   "optional": false,
   "gid": "G31",
   "word": 47
@@ -364,7 +364,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the rule always had limits",
-  "desc": "flow; n=10; z=1.0>1.08",
+  "desc": "footage; file=deck; z=1.0>1.06",
   "optional": false,
   "gid": "G37",
   "word": 165
@@ -434,7 +434,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the zebra mussel likes a hard",
-  "desc": "flow; n=7; z=1.0>1.08; fx=0.6",
+  "desc": "footage; file=overhang; z=1.0>1.05",
   "optional": false,
   "gid": "G44",
   "word": 63
@@ -444,7 +444,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the quagga the associated press says",
-  "desc": "card; big=HUNGRIER, HARDIER; sub=MORE TOLERANT OF COLD, AND ABLE TO SETTLE ON SOFT BOTTOMS AT GREATER DEPTHS; src=THE ASSOCIATED PRESS, 2023; bg=flow:7",
+  "desc": "card; big=HUNGRIER, HARDIER; sub=MORE TOLERANT OF COLD, AND ABLE TO SETTLE ON SOFT BOTTOMS AT GREATER DEPTHS; src=THE ASSOCIATED PRESS, 2023",
   "optional": false,
   "gid": "G45",
   "word": 70
@@ -474,7 +474,7 @@
   "kind": "G",
   "style": "-",
   "cue": "other estimates range from tens of",
-  "desc": "flow; n=20; z=1.0>1.10; note=OTHER ESTIMATES: TENS TO HUNDREDS OF TRILLIONS (MICHIGAN PUBLIC, 2018)",
+  "desc": "footage; file=carpet; z=1.0>1.06; note=OTHER ESTIMATES: TENS TO HUNDREDS OF TRILLIONS (MICHIGAN PUBLIC, 2018)",
   "optional": false,
   "gid": "G48",
   "word": 155
@@ -534,7 +534,7 @@
   "kind": "G",
   "style": "-",
   "cue": "an anchor is easy to recognize",
-  "desc": "flow; n=3; z=1.0>1.14; fx=0.5",
+  "desc": "footage; file=beam; z=1.0>1.05",
   "optional": false,
   "gid": "G54",
   "word": 259
@@ -544,7 +544,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the kyle spangler had a name",
-  "desc": "flow; n=12; z=1.0>1.06",
+  "desc": "noaa; file=spangler; caption=THE KYLE SPANGLER, SANK 1860, 185 FEET DOWN: A NOAA DRAWING",
   "optional": false,
   "gid": "G55",
   "word": 0
@@ -664,7 +664,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the trinidad lies in deep water",
-  "desc": "flow; n=20; z=1.06>1.0",
+  "desc": "footage; file=diverdark; z=1.0>1.05",
   "optional": false,
   "gid": "G67",
   "word": 261
@@ -724,7 +724,7 @@
   "kind": "G",
   "style": "-",
   "cue": "it was the week of the",
-  "desc": "flow; n=15; z=1.0>1.08",
+  "desc": "loc; file=chicago-fire-1871-plate2; z=1.0>1.08",
   "optional": false,
   "gid": "G73",
   "word": 82
@@ -754,7 +754,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the lighthouse keeper helped her crew",
-  "desc": "flow; n=16; z=1.14>1.26; fx=0.78",
+  "desc": "loc; file=lighthouse-harbor-point-1900; z=1.0>1.08",
   "optional": false,
   "gid": "G76",
   "word": 131
@@ -834,7 +834,7 @@
   "kind": "G",
   "style": "-",
   "cue": "wisconsin's state maritime archaeologist put it",
-  "desc": "quote; text=What you need to understand is every shipwreck is covered with quagga mussels in the lower Great Lakes. Everything. If you drain the lakes, you'll get a bowl of quagga mussels.; who=WISCONSIN'S STATE MARITIME ARCHAEOLOGIST, TO THE ASSOCIATED PRESS, 2023; bg=flow:20",
+  "desc": "quote; text=What you need to understand is every shipwreck is covered with quagga mussels in the lower Great Lakes. Everything. If you drain the lakes, you'll get a bowl of quagga mussels.; who=WISCONSIN'S STATE MARITIME ARCHAEOLOGIST, TO THE ASSOCIATED PRESS, 2023; bg=flow:19",
   "optional": false,
   "gid": "G84",
   "word": 301
@@ -874,7 +874,7 @@
   "kind": "G",
   "style": "-",
   "cue": "there's a strange twist in all",
-  "desc": "flow; n=20; z=1.0>1.10",
+  "desc": "footage; file=overhangfish; z=1.0>1.05",
   "optional": false,
   "gid": "G88",
   "word": 0
@@ -884,7 +884,7 @@
   "kind": "G",
   "style": "-",
   "cue": "a mussel feeds by filtering the",
-  "desc": "flow; n=7; z=1.06>1.18; fx=0.35",
+  "desc": "footage; file=wall; z=1.0>1.06",
   "optional": false,
   "gid": "G89",
   "word": 20
@@ -974,7 +974,7 @@
   "kind": "G",
   "style": "-",
   "cue": "so the clear water shows you",
-  "desc": "flow; n=20; z=1.10>1.22; fx=0.7",
+  "desc": "footage; file=diver2; z=1.08>1.0",
   "optional": false,
   "gid": "G98",
   "word": 199
@@ -984,7 +984,7 @@
   "kind": "G",
   "style": "-",
   "cue": "what it can't show you is",
-  "desc": "flow; n=3; z=1.0>1.16",
+  "desc": "noaa; file=nameboard2011; caption=THE KYLE SPANGLER'S NAMEBOARD, 2011: THE LETTERS UNDER THE CRUST; sub=REAL PHOTO  \u00b7  NOAA",
   "optional": false,
   "gid": "G99",
   "word": 221
@@ -1014,7 +1014,7 @@
   "kind": "G",
   "style": "-",
   "cue": "hiding a name is the part",
-  "desc": "flow; n=13; z=1.0>1.08; fx=0.6",
+  "desc": "footage; file=beamlight; z=1.0>1.05",
   "optional": false,
   "gid": "G102",
   "word": 0
@@ -1043,8 +1043,8 @@
   "sec": 8,
   "kind": "G",
   "style": "-",
-  "cue": "they worry about iron",
-  "desc": "flow; n=22; z=1.0>1.10",
+  "cue": "how fast is all this happening",
+  "desc": "card; big=HOW FAST?; sub=HERE THE SOURCES ARE CAREFUL",
   "optional": false,
   "gid": "G105",
   "word": 74
@@ -1053,31 +1053,11 @@
   "sec": 8,
   "kind": "G",
   "style": "-",
-  "cue": "that research noah says strongly suggests",
-  "desc": "card; big=LAKE CHAMPLAIN; sub=NOT ONE OF THE GREAT LAKES: RESEARCH THERE \"STRONGLY SUGGESTS\" ZEBRA MUSSELS SPEED UP THE CORROSION OF IRON FASTENERS; src=NOAA, 2013 CONDITION REPORT; bg=flow:22",
-  "optional": false,
-  "gid": "G106",
-  "word": 100
- },
- {
-  "sec": 8,
-  "kind": "G",
-  "style": "-",
-  "cue": "how fast is all this happening",
-  "desc": "card; big=HOW FAST?; sub=HERE THE SOURCES ARE CAREFUL",
-  "optional": false,
-  "gid": "G107",
-  "word": 117
- },
- {
-  "sec": 8,
-  "kind": "G",
-  "style": "-",
   "cue": "noah wrote that the long term",
   "desc": "quote; text=Although the long-term implications of the findings on the structural integrity of shipwrecks is still not clear, it is reasonable to expect that some degree of physical integrity is being lost.; who=NOAA, 2013 CONDITION REPORT; kind=DOCUMENT",
   "optional": false,
-  "gid": "G108",
-  "word": 128
+  "gid": "G106",
+  "word": 85
  },
  {
   "sec": 8,
@@ -1086,8 +1066,8 @@
   "cue": "in twenty ten parks canada found",
   "desc": "map; view=huron; area=fathom; note=PARKS CANADA, 2010: \"DETERIORATING AT A NATURAL EXPECTED RATE\"",
   "optional": false,
-  "gid": "G109",
-  "word": 158
+  "gid": "G107",
+  "word": 115
  },
  {
   "sec": 8,
@@ -1096,8 +1076,8 @@
   "cue": "what is certain is the cover",
   "desc": "map; view=ontario; area=hamilton",
   "optional": false,
-  "gid": "G110",
-  "word": 189
+  "gid": "G108",
+  "word": 146
  },
  {
   "sec": 8,
@@ -1106,8 +1086,8 @@
   "cue": "parks canada reports that crusts of",
   "desc": "flow; n=19; z=1.12>1.24; fx=0.6",
   "optional": false,
-  "gid": "G111",
-  "word": 202
+  "gid": "G109",
+  "word": 159
  },
  {
   "sec": 8,
@@ -1116,8 +1096,8 @@
   "cue": "and when the ap spoke to",
   "desc": "card; big=A LONG LIST; sub=WRECK SITES IN THE LOWER LAKES \"CONSUMED BY QUAGGAS\", AS THE AP PUT IT; src=THE ASSOCIATED PRESS, 2023; bg=flow:13",
   "optional": false,
-  "gid": "G112",
-  "word": 220
+  "gid": "G110",
+  "word": 177
  },
  {
   "sec": 8,
@@ -1126,8 +1106,8 @@
   "cue": "two of them have had their",
   "desc": "card; big=ON THIS CHANNEL; rows=THE CEDARVILLE  \u00b7  STRAITS OF MACKINAC|THE CARL D. BRADLEY  \u00b7  LAKE MICHIGAN; src=ON MICHIGAN'S STATE MARITIME ARCHAEOLOGIST'S LIST (THE ASSOCIATED PRESS, 2023)",
   "optional": false,
-  "gid": "G113",
-  "word": 250
+  "gid": "G111",
+  "word": 207
  },
  {
   "sec": 8,
@@ -1136,8 +1116,8 @@
   "cue": "can the mussels be removed",
   "desc": "flow; n=10; z=1.0>1.10; fx=0.35",
   "optional": false,
-  "gid": "G114",
-  "word": 277
+  "gid": "G112",
+  "word": 234
  },
  {
   "sec": 8,
@@ -1146,18 +1126,18 @@
   "cue": "and noah says early results suggest",
   "desc": "card; big=FEW COME BACK; sub=EARLY RESULTS FROM A SHALLOW REEF IN NORTHERN LAKE MICHIGAN, WHERE MUSSELS WERE TAKEN AWAY; src=NOAA, GREAT LAKES RESTORATION INITIATIVE, 2026; bg=flow:10",
   "optional": false,
-  "gid": "G115",
-  "word": 296
+  "gid": "G113",
+  "word": 253
  },
  {
   "sec": 8,
   "kind": "G",
   "style": "-",
   "cue": "but when great lakes now asked",
-  "desc": "quote; text=It's complicated.; who=GREAT LAKES NOW (DETROIT PBS), 2021, ON CLEARING MUSSELS FROM SHIPWRECKS; bg=flow:12",
+  "desc": "quote; text=It's complicated.; who=GREAT LAKES NOW (DETROIT PBS), 2021, ON CLEARING MUSSELS FROM SHIPWRECKS",
   "optional": false,
-  "gid": "G116",
-  "word": 308
+  "gid": "G114",
+  "word": 265
  },
  {
   "sec": 8,
@@ -1166,8 +1146,8 @@
   "cue": "on a wreck taking them away",
   "desc": "flow; n=12; z=1.14>1.04; fx=0.55",
   "optional": false,
-  "gid": "G117",
-  "word": 325
+  "gid": "G115",
+  "word": 282
  },
  {
   "sec": 8,
@@ -1176,8 +1156,8 @@
   "cue": "unless the wreck lies in the",
   "desc": "map; view=lakes; lower=1; superior=1; legend=AMBER: QUAGGAS NOW THE MAIN MUSSEL  \u00b7  LAKE SUPERIOR: SMALL NUMBERS",
   "optional": false,
-  "gid": "G118",
-  "word": 337
+  "gid": "G116",
+  "word": 294
  },
  {
   "sec": 9,
@@ -1186,7 +1166,7 @@
   "cue": "lake superior is the exception at",
   "desc": "map; view=superior; marks=DULUTH,MARQUETTE",
   "optional": false,
-  "gid": "G119",
+  "gid": "G117",
   "word": 0
  },
  {
@@ -1196,7 +1176,7 @@
   "cue": "mussels do live there but only",
   "desc": "flow; n=23; z=1.0>1.08",
   "optional": false,
-  "gid": "G120",
+  "gid": "G118",
   "word": 9
  },
  {
@@ -1206,7 +1186,7 @@
   "cue": "the mussels need it to build",
   "desc": "calcium",
   "optional": false,
-  "gid": "G121",
+  "gid": "G119",
   "word": 24
  },
  {
@@ -1216,7 +1196,7 @@
   "cue": "its water is also very cold",
   "desc": "flow; n=23; z=1.10>1.22; fx=0.3",
   "optional": false,
-  "gid": "G122",
+  "gid": "G120",
   "word": 55
  },
  {
@@ -1226,7 +1206,7 @@
   "cue": "so far the national park service",
   "desc": "map; view=superior; marks=DULUTH; note=MUSSELS HAVE TAKEN HOLD ONLY IN BUSY HARBOURS (NATIONAL PARK SERVICE)",
   "optional": false,
-  "gid": "G123",
+  "gid": "G121",
   "word": 66
  },
  {
@@ -1236,7 +1216,7 @@
   "cue": "and the ap wrote that the",
   "desc": "quote; text=That means the remains of the Edmund Fitzgerald ... are safe, at least for now.; who=THE ASSOCIATED PRESS, 2023; bg=flow:23",
   "optional": false,
-  "gid": "G124",
+  "gid": "G122",
   "word": 81
  },
  {
@@ -1246,7 +1226,7 @@
   "cue": "safe isn't the same as untouched",
   "desc": "map; view=superior; area=sevona",
   "optional": false,
-  "gid": "G125",
+  "gid": "G123",
   "word": 98
  },
  {
@@ -1254,9 +1234,9 @@
   "kind": "G",
   "style": "-",
   "cue": "and the park service reports live",
-  "desc": "flow; n=7; z=1.10>1.0",
+  "desc": "footage; file=pillar; z=1.06>1.0",
   "optional": false,
-  "gid": "G126",
+  "gid": "G124",
   "word": 121
  },
  {
@@ -1266,7 +1246,7 @@
   "cue": "but look at what lake superior",
   "desc": "map; view=superior; area=tomboy; marks=MARQUETTE",
   "optional": false,
-  "gid": "G127",
+  "gid": "G125",
   "word": 134
  },
  {
@@ -1276,7 +1256,7 @@
   "cue": "a fifty foot schooner called the",
   "desc": "card; big=THE TOM BOY; sub=A 50-FOOT SCHOONER, LOST ON 1 AUGUST 1880; src=GREAT LAKES SHIPWRECK HISTORICAL SOCIETY, 16 DECEMBER 2026; bg=flow:24",
   "optional": false,
-  "gid": "G128",
+  "gid": "G126",
   "word": 168
  },
  {
@@ -1286,8 +1266,18 @@
   "cue": "she sank in a summer gale",
   "desc": "flow; n=24; z=1.0>1.08",
   "optional": false,
-  "gid": "G129",
+  "gid": "G127",
   "word": 176
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "carrying more than two thousand kegs",
+  "desc": "loc; file=marquette-coal-docks-1900; z=1.0>1.08",
+  "optional": false,
+  "gid": "G128",
+  "word": 189
  },
  {
   "sec": 9,
@@ -1296,7 +1286,7 @@
   "cue": "her captain and his teenage crewman",
   "desc": "flow; n=24; z=1.12>1.24; fx=0.8",
   "optional": false,
-  "gid": "G130",
+  "gid": "G129",
   "word": 201
  },
  {
@@ -1306,7 +1296,7 @@
   "cue": "nearly a hundred and fifty years",
   "desc": "card; big=UPRIGHT, BOTH MASTS STANDING; sub=THE TOM BOY: FOUND IN 2025, ANNOUNCED ON 16 DECEMBER 2026; src=GREAT LAKES SHIPWRECK HISTORICAL SOCIETY, 16 DECEMBER 2026; bg=flow:23",
   "optional": false,
-  "gid": "G131",
+  "gid": "G130",
   "word": 221
  },
  {
@@ -1316,7 +1306,7 @@
   "cue": "the society's director of marine operations",
   "desc": "quote; text=It's pretty exciting to see this little schooner that sank in 1880, totally intact, still with paint on it. You just don't get that kind of view in the other Great Lakes anymore.; who=THE GREAT LAKES SHIPWRECK HISTORICAL SOCIETY'S DIRECTOR OF MARINE OPERATIONS, 16 DECEMBER 2026; bg=flow:23",
   "optional": false,
-  "gid": "G132",
+  "gid": "G131",
   "word": 239
  },
  {
@@ -1326,7 +1316,7 @@
   "cue": "the society's announcement doesn't mention mussels",
   "desc": "card; rows=GREEN BAY: PAINTED AREAS \"COVERED WITH QUAGGA MUSSELS\"|*LAKE SUPERIOR: \"STILL WITH PAINT ON IT\"; src=WISCONSIN HISTORICAL SOCIETY, 2025  \u00b7  GREAT LAKES SHIPWRECK HISTORICAL SOCIETY, 2026",
   "optional": false,
-  "gid": "G133",
+  "gid": "G132",
   "word": 280
  },
  {
@@ -1336,7 +1326,7 @@
   "cue": "which brings us back to lake",
   "desc": "flow; n=1; z=1.10>1.0; fx=0.5",
   "optional": false,
-  "gid": "G134",
+  "gid": "G133",
   "word": 312
  },
  {
@@ -1346,7 +1336,7 @@
   "cue": "because the clue the team needed",
   "desc": "flow; n=26; z=1.0>1.08",
   "optional": false,
-  "gid": "G135",
+  "gid": "G134",
   "word": 326
  },
  {
@@ -1354,9 +1344,9 @@
   "kind": "G",
   "style": "-",
   "cue": "the africa was built in kingston",
-  "desc": "flow; n=25; z=1.0>1.08",
+  "desc": "loc; file=kingston-1900; z=1.0>1.08",
   "optional": false,
-  "gid": "G136",
+  "gid": "G135",
   "word": 0
  },
  {
@@ -1366,7 +1356,7 @@
   "cue": "a toledo newspaper wrote that she",
   "desc": "quote; text=...comparing favorably to the finest passenger boats afloat.; who=A TOLEDO NEWSPAPER, AS QUOTED IN CANADIAN GEOGRAPHIC; bg=flow:25",
   "optional": false,
-  "gid": "G137",
+  "gid": "G136",
   "word": 15
  },
  {
@@ -1374,9 +1364,9 @@
   "kind": "G",
   "style": "-",
   "cue": "she was forty one metres long",
-  "desc": "card; big=41 METRES; sub=ABOUT 135 FEET, AS BUILT IN 1873; src=CANADIAN GEOGRAPHIC, 2023; bg=flow:25",
+  "desc": "flow; n=25; z=1.0>1.08; note=AS BUILT: 41 METRES, ABOUT 135 FEET (CANADIAN GEOGRAPHIC)",
   "optional": false,
-  "gid": "G138",
+  "gid": "G137",
   "word": 29
  },
  {
@@ -1384,10 +1374,20 @@
   "kind": "G",
   "style": "-",
   "cue": "in eighteen eighty six while she",
+  "desc": "loc; file=leaving-owen-sound-1906; z=1.0>1.06",
+  "optional": false,
+  "gid": "G138",
+  "word": 42
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "she caught fire and burned in",
   "desc": "flow; n=26; z=1.0>1.10",
   "optional": false,
   "gid": "G139",
-  "word": 42
+  "word": 54
  },
  {
   "sec": 10,
@@ -1403,10 +1403,20 @@
   "sec": 10,
   "kind": "G",
   "style": "-",
+  "cue": "to carry lumber and coal",
+  "desc": "loc; file=lumber-barge-1900; z=1.0>1.08",
+  "optional": false,
+  "gid": "G141",
+  "word": 79
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
   "cue": "and her builders added about four",
   "desc": "length; mode=reveal",
   "optional": false,
-  "gid": "G141",
+  "gid": "G142",
   "word": 89
  },
  {
@@ -1416,7 +1426,7 @@
   "cue": "a coal carrier and a ship",
   "desc": "list; mode=reveal",
   "optional": false,
-  "gid": "G142",
+  "gid": "G143",
   "word": 118
  },
  {
@@ -1424,10 +1434,20 @@
   "kind": "G",
   "style": "-",
   "cue": "in early october eighteen ninety five",
+  "desc": "loc; file=ashtabula-harbor-1900; z=1.0>1.08",
+  "optional": false,
+  "gid": "G144",
+  "word": 145
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "she had the schooner severn in",
   "desc": "map; view=voyage; route=voyage",
   "optional": false,
-  "gid": "G143",
-  "word": 145
+  "gid": "G145",
+  "word": 160
  },
  {
   "sec": 10,
@@ -1436,7 +1456,7 @@
   "cue": "on the way a gale caught",
   "desc": "flow; clip=3; still=28; z=1.0>1.08",
   "optional": false,
-  "gid": "G144",
+  "gid": "G146",
   "word": 179
  },
  {
@@ -1446,7 +1466,7 @@
   "cue": "as it grew worse the africa's",
   "desc": "flow; n=28; z=1.12>1.26; fx=0.82",
   "optional": false,
-  "gid": "G145",
+  "gid": "G147",
   "word": 189
  },
  {
@@ -1456,7 +1476,7 @@
   "cue": "the severn's captain james silversides told",
   "desc": "flow; n=29; z=1.0>1.08",
   "optional": false,
-  "gid": "G146",
+  "gid": "G148",
   "word": 202
  },
  {
@@ -1466,7 +1486,7 @@
   "cue": "the severn struck a reef that",
   "desc": "flow; n=29; z=1.10>1.20; fx=0.3",
   "optional": false,
-  "gid": "G147",
+  "gid": "G149",
   "word": 219
  },
  {
@@ -1476,7 +1496,7 @@
   "cue": "the africa was never seen again",
   "desc": "card; big=NEVER SEEN AGAIN; sub=ELEVEN PEOPLE HAD BEEN ABOARD; src=CANADIAN GEOGRAPHIC, FROM 1895 NEWSPAPERS; bg=flow:28",
   "optional": false,
-  "gid": "G148",
+  "gid": "G150",
   "word": 234
  },
  {
@@ -1486,7 +1506,7 @@
   "cue": "the filmmakers had set out that",
   "desc": "flow; n=30; z=1.0>1.08",
   "optional": false,
-  "gid": "G149",
+  "gid": "G151",
   "word": 245
  },
  {
@@ -1496,7 +1516,7 @@
   "cue": "according to canadian geographic the cove",
   "desc": "flow; n=30; z=1.10>1.20; fx=0.3; note=NAMED FOR CAPTAIN HANS LARSEN (CANADIAN GEOGRAPHIC)",
   "optional": false,
-  "gid": "G150",
+  "gid": "G152",
   "word": 260
  },
  {
@@ -1506,7 +1526,7 @@
   "cue": "the team is in the magazine's",
   "desc": "quote; text=They are almost 100 per cent certain that this shipwreck is the Africa. The only way to confirm is hidden under tens of thousands of mussels.; who=CANADIAN GEOGRAPHIC, 2023; bg=flow:3",
   "optional": false,
-  "gid": "G151",
+  "gid": "G153",
   "word": 274
  },
  {
@@ -1516,7 +1536,7 @@
   "cue": "if you didn't see that clue",
   "desc": "card; like=1; big=THE SHIP WITH NO NAME; bg=flow:31",
   "optional": false,
-  "gid": "G152",
+  "gid": "G154",
   "word": 307
  },
  {
@@ -1524,9 +1544,9 @@
   "kind": "G",
   "style": "-",
   "cue": "on wrecks like these the name",
-  "desc": "flow; clip=2; still=3; z=1.0>1.10",
+  "desc": "footage; file=beam; z=1.06>1.0",
   "optional": false,
-  "gid": "G153",
+  "gid": "G155",
   "word": 0
  },
  {
@@ -1536,7 +1556,7 @@
   "cue": "that's why historians are racing to",
   "desc": "flow; n=18; z=1.04>1.14",
   "optional": false,
-  "gid": "G154",
+  "gid": "G156",
   "word": 24
  },
  {
@@ -1546,7 +1566,7 @@
   "cue": "the historian who found the trinidad",
   "desc": "quote; text=When we lose those tangible, preserved time capsules of our history, we lose our tangible connection to the past. Once they're gone, it's all just a memory. It's all just stuff in books.; who=THE HISTORIAN WHO FOUND THE TRINIDAD, TO THE ASSOCIATED PRESS, 2023; bg=flow:31",
   "optional": false,
-  "gid": "G155",
+  "gid": "G157",
   "word": 42
  },
  {
@@ -1556,7 +1576,7 @@
   "cue": "our shipwreck atlas a map and",
   "desc": "qr",
   "optional": false,
-  "gid": "G156",
+  "gid": "G158",
   "word": 84
  },
  {
@@ -1566,7 +1586,7 @@
   "cue": "here's my question for you",
   "desc": "flow; n=31; z=1.0>1.12",
   "optional": false,
-  "gid": "G157",
+  "gid": "G159",
   "word": 104
  },
  {
@@ -1574,9 +1594,9 @@
   "kind": "G",
   "style": "-",
   "cue": "or would you try to find",
-  "desc": "flow; n=3; z=1.04>1.16; fx=0.5",
+  "desc": "flow; n=13; z=1.06>1.16; fx=0.4",
   "optional": false,
-  "gid": "G158",
+  "gid": "G160",
   "word": 129
  },
  {
@@ -1586,7 +1606,7 @@
   "cue": "and one of the wrecks on",
   "desc": "end",
   "optional": false,
-  "gid": "G159",
+  "gid": "G161",
   "word": 144
  }
 ]
