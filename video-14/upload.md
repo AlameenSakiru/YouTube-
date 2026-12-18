@@ -2,7 +2,7 @@
 
 Upload `video-14/video-14.mp4` (about 19:52 with the 20-second end screen). Chapter times match the final timeline of 18 December (version 2: real NOAA footage and archive photos added, the Lake Champlain paragraph cut).
 
-**Schedule:** Sunday 20 December 2026, **8:00 PM Nigeria time** (19:00 UTC, 2 PM in New York). Backup: Monday 21 December, 10 PM.
+**Schedule:** Friday 18 December 2026, **8:00 PM Nigeria time** (19:00 UTC, 2 PM in New York): moved forward by the user from Sunday 20 December.
 
 ## Title
 
