@@ -1,0 +1,48 @@
+# Research rules for Great Lakes Files
+
+All the research rules in one place (collected 18 December 2026 from the channel safety rules, the fact sheets and the lessons of videos 1 to 14). Check every video against them.
+
+## 1. Facts
+
+1. **Two independent sources for every fact on screen.** If only one source has it, leave it out or say plainly whose claim it is ("according to Frank Mays...").
+2. **Wikipedia never counts as a source.** It can point to sources, but it is never one. The same goes for wreck-listing sites (Wrecksite, Shotline Diving and similar).
+3. **Independence:** two reports from the same wire service on the same day count as one source. A reprint counts as the original (Alpena News articles on Boatnerd are the Alpena News).
+4. **Only what was actually opened.** Each fact sheet marks what was read in full ([O]) and what came from machine-read newspaper text ([OCR]). Every quote shown on screen is checked against the page image first.
+5. **When sources disagree, the film says so,** on screen and in the description (lengths, depths, times, distances). We do not pick the most dramatic number.
+6. **Never overstate.** Uncertain or unmeasured claims are attributed ("archaeologists say..."), never stated as fact, and never put in a title.
+7. **Numbers carry their source and their range** ("an estimated 6,000 wrecks", "hundreds of trillions"). We drop big numbers that no source backs, even if other channels use them.
+8. **Wreck positions are shown as approximate areas only.**
+
+## 2. People and sensitive subjects
+
+9. **No detail about the dead:** no remains, no gore, no lingering on suffering. Deaths are told with respect.
+10. **Never blame a dead captain as fact.** Give what each inquiry found, including disagreements (for example, the Bradley's Board against the Commandant).
+11. **Stay neutral on politics:** Line 5, pipelines, the tunnel, climate arguments, ballast-water policy. Facts only, no side taken, no reply or heart on comments that argue them.
+12. **Living people** (viewers, families, divers) are named only with their permission.
+
+## 3. Pictures, film and sound
+
+13. **Allowed:** U.S. federal government work (public domain: NOAA, Coast Guard, Library of Congress, National Archives, USGS, NPS), works published before 1929, CC0, CC BY (with credit), the user's own Flow images, and written permissions.
+14. **Not allowed:** CC BY-SA, NC or ND; TV footage; other channels' videos; "fair use" as a reason; anything with an unclear owner.
+15. **Every picture's source and licence is recorded** (credits file) and credited in the description.
+16. **AI pictures** are labelled ILLUSTRATION on screen, must be historically right (ship type, era, layout, place), never show the crew's faces or people hurt or in the water, and "Altered or synthetic content" is always Yes.
+
+## 4. Titles, thumbnails and metadata
+
+17. **The title and thumbnail must be true, and the video must deliver them.** No shock that the film does not back ("what they found will shock you").
+18. **Tags only for what is in the video.** No other channels' names, no popular but unrelated topics.
+19. **Vary the format and the title shape:** never more than two in a row of either. "We Drained..." is retired (another channel's format).
+
+## 5. Choosing a topic
+
+20. **Measure demand,** using YouTube autocomplete, how early a phrase is suggested, and views of the top results.
+21. **Judge by recent uploads, not all-time hits.** Look at what videos on the topic earned in the last 12 months (the lesson of 17 December: the 1913 storm's 2.6 million views were old videos from big channels).
+22. **Check crowding in Nexlev's live search before choosing a title.** Most topics are copied by low-effort AI channels within weeks, so a topic must have real material that we can show and they cannot.
+23. **Learn from our own channel:** what our viewers clicked and watched (Studio's Reach and Engagement tabs).
+24. **Every video at least 18 minutes, with its own researched story** and a fact table in its notes.
+
+## 6. How the research is done
+
+25. **Never work around a website's bot checks, captchas or rate limits.** No automated fetching of Wikipedia or Wikimedia, and no fetching of YouTube watch pages.
+26. **If the network blocks a site,** ask the user to approve access, or use another official source. Never try other routes around the block.
+27. **Never put the user's personal details** (name, email, channel) in requests to outside sites.
