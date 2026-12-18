@@ -1,0 +1,272 @@
+{
+ "video": 3,
+ "title": "SS United States Sinking: Why America's Fastest Liner Is Now a Reef",
+ "folder": "channel-2/video-03/voice",
+ "voice": "The Last Sounding narrator: the same saved voice you used for videos 01 and 02 (made from the prompt in channel-2/branding/voice-design-prompt.md, a measured British male, mid-fifties). Use the same settings as video 02 so the three films sound like one channel.",
+ "pronNote": "These are the words an AI voice is most likely to say wrong. If a word comes out wrong, type it the way the last column shows and generate that paragraph again.",
+ "pron": [
+  [
+   "SS United States",
+   "ess ess, then United States",
+   "Already spelled for the ear"
+  ],
+  [
+   "U.S.",
+   "the letters one by one",
+   "U S"
+  ],
+  [
+   "Okaloosa",
+   "oh-kuh-LOO-suh",
+   "Oh-kuh-loo-suh"
+  ],
+  [
+   "Destin",
+   "DES-tin",
+   "Dess-tin"
+  ],
+  [
+   "Gibbs",
+   "GIBZ",
+   "Gibbz"
+  ],
+  [
+   "Blue Riband",
+   "RIB-und (not ribbon)",
+   "Blue Rib-und"
+  ],
+  [
+   "Newport News",
+   "NOO-port NOOZ",
+   "Noo-port Nooz"
+  ],
+  [
+   "Tuzla",
+   "TOOZ-lah",
+   "Tooz-lah"
+  ],
+  [
+   "Sevastopol",
+   "seh-VAS-tuh-pol",
+   "Seh-vas-tuh-pol"
+  ],
+  [
+   "Oriskany",
+   "oh-RIS-kuh-nee",
+   "Oh-riss-kuh-nee"
+  ],
+  [
+   "Bishop Rock",
+   "BISH-up ROCK",
+   "Already spelled for the ear"
+  ],
+  [
+   "Dalí",
+   "DAH-lee",
+   "Dah-lee"
+  ],
+  [
+   "Bon Voyage!",
+   "bon voy-AHZH",
+   "Bon voy-ahzh"
+  ],
+  [
+   "knots",
+   "nots (silent k)",
+   "nots"
+  ]
+ ],
+ "done": [
+  "Every number, year and date is written out in words, so the AI reads them the way a person would. Subtitles and on-screen text use the normal spellings.",
+  "Three dots are not used. Each section's \"How to read it\" line says where to leave a beat, and longer pauses are added in the edit.",
+  "The subscribe ask (section 06), the like ask (section 09) and the comment question (section 10) are part of the script on purpose. There is no ask in the first three minutes.",
+  "Quotes (Gibbs, the Navy journal, the Coast Guard) are set up to be read as quotes: a little slower, without acting them.",
+  "No sound effects, music or tags go into the voice. Sea, wind and music are added in the edit."
+ ],
+ "titles": [
+  "Her last night",
+  "The man who dreamed her",
+  "The secret trial",
+  "The record",
+  "The jet age",
+  "Withdrawn",
+  "Fifty-seven years of waiting",
+  "The last owners",
+  "The last tow",
+  "Her last sounding"
+ ],
+ "dirs": [
+  "Quiet and close, like a night watch. Even through the facts; let \"landed upright\" land. Leave a beat after \"Her name was the SS United States.\" A little pride on the record, never gushing. Read the three questions plainly: promises, not a trailer.",
+  "Warm and curious: this is a portrait of a man. A small smile on \"he never got over it\". Read the Gibbs quote as a quote, a little slower, without acting it. Firm and clear on \"Two things shaped her.\" The Cold War paragraph is plain and factual.",
+  "Lower, a touch of mystery on the secret, never dramatic. Read the numbers evenly. Calm and fair on \"Those are claims.\" Slow down on \"Her war never came.\"",
+  "Brighter and quicker: this is her greatest moment. Leave a beat before \"And here is the remarkable part.\" Fair and even on the 1990 ferry argument. Stress \"Among ocean liners, she is still the fastest ever built.\"",
+  "Warm on the famous names, read evenly one at a time, no celebrity voice. Then gradually more sober from \"something was changing over her head.\" Plain on the costs and strikes.",
+  "Subdued. Read the Navy journal quote slowly, as a quote. The subscribe ask is warm and brief. Leave a beat before \"William Francis Gibbs never saw any of this.\" and read that paragraph quietly.",
+  "Steady, a little weary, like a long wait. Clear on the place names (Tuzla, Sevastopol). Leave a beat before \"Even there, the plans kept coming.\" Read \"scrapyards were invited to bid\" low and plain.",
+  "Brisk on the money figures. A small lift on \"it looked as though she was saved\", then flat on \"Six months later, it was over.\" Neutral and fair on the rent fight: nobody is being blamed. Leave a beat before \"Someone did.\"",
+  "Practical and clear, like a report. The like ask is warm and brief. Even-handed on the court challenge: both sides read the same way. No relief or disappointment in the judge's decision.",
+  "Slow and careful on the sinking. Leave a long beat after \"By about nine o'clock that night, she was gone.\" Warmer on the divers and the reef. Leave a beat before \"So, why sink her?\" Read the sounding paragraph slowly and quietly. Leave a beat before the last line, \"So does she.\" The comment question is warm and direct."
+ ],
+ "replace": [
+  [
+   "1960s",
+   "nineteen sixties"
+  ],
+  [
+   "Pier 86",
+   "Pier eighty-six"
+  ],
+  [
+   "Pier 82",
+   "Pier eighty-two"
+  ],
+  [
+   "Dry Dock Number 8",
+   "Dry Dock Number Eight"
+  ],
+  [
+   "U.S. ",
+   "U S "
+  ],
+  [
+   "2026",
+   "twenty twenty-six"
+  ],
+  [
+   "2025",
+   "twenty twenty-five"
+  ],
+  [
+   "2024",
+   "twenty twenty-four"
+  ],
+  [
+   "2021",
+   "twenty twenty-one"
+  ],
+  [
+   "2018",
+   "twenty eighteen"
+  ],
+  [
+   "2016",
+   "twenty sixteen"
+  ],
+  [
+   "2011",
+   "twenty eleven"
+  ],
+  [
+   "2009",
+   "two thousand and nine"
+  ],
+  [
+   "2006",
+   "two thousand and six"
+  ],
+  [
+   "2003",
+   "two thousand and three"
+  ],
+  [
+   "1996",
+   "nineteen ninety-six"
+  ],
+  [
+   "1994",
+   "nineteen ninety-four"
+  ],
+  [
+   "1993",
+   "nineteen ninety-three"
+  ],
+  [
+   "1992",
+   "nineteen ninety-two"
+  ],
+  [
+   "1990",
+   "nineteen ninety"
+  ],
+  [
+   "1984",
+   "nineteen eighty-four"
+  ],
+  [
+   "1978",
+   "nineteen seventy-eight"
+  ],
+  [
+   "1973",
+   "nineteen seventy-three"
+  ],
+  [
+   "1970",
+   "nineteen seventy"
+  ],
+  [
+   "1969",
+   "nineteen sixty-nine"
+  ],
+  [
+   "1968",
+   "nineteen sixty-eight"
+  ],
+  [
+   "1967",
+   "nineteen sixty-seven"
+  ],
+  [
+   "1962",
+   "nineteen sixty-two"
+  ],
+  [
+   "1958",
+   "nineteen fifty-eight"
+  ],
+  [
+   "1957",
+   "nineteen fifty-seven"
+  ],
+  [
+   "1955",
+   "nineteen fifty-five"
+  ],
+  [
+   "1952",
+   "nineteen fifty-two"
+  ],
+  [
+   "1950",
+   "nineteen fifty"
+  ],
+  [
+   "1942",
+   "nineteen forty-two"
+  ],
+  [
+   "1938",
+   "nineteen thirty-eight"
+  ],
+  [
+   "1937",
+   "nineteen thirty-seven"
+  ],
+  [
+   "1934",
+   "nineteen thirty-four"
+  ],
+  [
+   "1922",
+   "nineteen twenty-two"
+  ],
+  [
+   "1897",
+   "eighteen ninety-seven"
+  ],
+  [
+   "1886",
+   "eighteen eighty-six"
+  ]
+ ]
+}

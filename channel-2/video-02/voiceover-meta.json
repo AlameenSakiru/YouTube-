@@ -1,0 +1,261 @@
+{
+ "video": 2,
+ "title": "Navy Divers Went Down to USS Houston. Someone Had Been There First",
+ "folder": "channel-2/video-02/voice",
+ "voice": "The Last Sounding narrator: the same saved voice you used for video 01 (made from the prompt in channel-2/branding/voice-design-prompt.md, a measured British male, mid-fifties). Use the same settings as video 01 so the two films sound like one channel.",
+ "pronNote": "These are the words an AI voice is most likely to say wrong. If a word comes out wrong, type it the way the last column shows and generate that paragraph again.",
+ "pron": [
+  [
+   "HMAS / USNS",
+   "the letters one by one: H M A S, U S N S (never as a word)",
+   "H M A S / U S N S"
+  ],
+  [
+   "Banten",
+   "BAHN-ten",
+   "Bahn-ten"
+  ],
+  [
+   "Sunda Strait",
+   "SOON-duh STRAIT",
+   "Soonda Strait"
+  ],
+  [
+   "Java",
+   "JAH-vuh",
+   "Jah-vuh"
+  ],
+  [
+   "Tjilatjap",
+   "chill-AH-chap",
+   "Chill-ah-chap"
+  ],
+  [
+   "Tandjong Priok",
+   "TAHN-jong PREE-ok",
+   "Tahn-jong Pree-ok"
+  ],
+  [
+   "Batavia",
+   "buh-TAY-vee-uh",
+   "Buh-tay-vee-uh"
+  ],
+  [
+   "Evertsen",
+   "AY-vert-sun",
+   "Ay-vert-sun"
+  ],
+  [
+   "Doorman",
+   "DOOR-mahn",
+   "Door-mahn"
+  ],
+  [
+   "De Ruyter",
+   "duh ROY-ter",
+   "Duh Roy-ter"
+  ],
+  [
+   "Kortenaer",
+   "KOR-tuh-nar",
+   "Kor-tuh-nar"
+  ],
+  [
+   "Mogami",
+   "moh-GAH-mee",
+   "Mo-gah-mee"
+  ],
+  [
+   "Toppers Island",
+   "TOP-ers",
+   "Already spelled for the ear"
+  ],
+  [
+   "Bandar Bakau Jaya",
+   "BAHN-dar BAH-cow JAH-yuh",
+   "Bahn-dar Bah-cow Jah-yuh"
+  ],
+  [
+   "Schroeter",
+   "SHROH-ter",
+   "Shroh-ter"
+  ],
+  [
+   "Calcutta",
+   "kal-KUT-uh",
+   "Kal-kut-uh"
+  ],
+  [
+   "CARAT",
+   "the word \"carat\", like a diamond",
+   "Carrot"
+  ],
+  [
+   "CA-30 / CL-30",
+   "the letters, then thirty: C A thirty, C L thirty",
+   "Already spelled for the ear"
+  ],
+  [
+   "U.S.S. / U.S.",
+   "the letters one by one",
+   "U S S / U S"
+  ]
+ ],
+ "done": [
+  "Every number, year and date is written out in words, and codes are spelled for the ear (C A thirty, Company one-five), so the AI reads them the way a person would. Subtitles and on-screen text use the normal spellings.",
+  "Three dots are not used. Each section's \"How to read it\" line says where to leave a beat, and longer pauses are added in the edit.",
+  "The subscribe ask (section 06), the like ask (section 08) and the comment question (section 10) are part of the script on purpose. There is no ask in the first three minutes.",
+  "Quotes from the Navy's reports and the survivors' notes are set up to be read as quotes: a little slower, without acting them.",
+  "No sound effects, music or tags go into the voice. Sea, wind and music are added in the edit."
+ ],
+ "titles": [
+  "Someone had been there first",
+  "A flagship",
+  "Under the bombs",
+  "The Java Sea",
+  "Sunda Strait",
+  "Nothing further has been heard",
+  "Never really lost",
+  "What the Navy found",
+  "The other wrecks",
+  "Still standing watch"
+ ],
+ "dirs": [
+  "Quiet and close, like a diver's first look. Even through the finds; let each one land. Leave a beat before \"Then they found the tools.\" Slow down on \"And a hacksaw. A new one.\" Leave a long beat before \"Someone had been there first.\" Read the three questions plainly: promises, not a trailer.",
+  "Warmer and lighter: this is her early life. Even through the dates. A little pride on the Roosevelt voyages, never gushing. Drop the voice slightly on the last line, \"He'd been in command only a few months when the war came to the Pacific.\"",
+  "Brisk and clear: the war arrives. Give the toll its weight, then move on; no lingering. A beat before \"So she stayed.\" A little warmth on the nickname, and a small smile on \"kept going back out.\"",
+  "Steady, like explaining a hard situation. Read the five ship names evenly, one at a time. Stress \"Keep those Dutch names in mind.\" Leave a beat before the last paragraph, and read \"Within two days\" low and quiet.",
+  "Lower and slower: the heart of the film. Read the times and the survivors' phrases (\"a melee\", the star shells) plainly, without drama. Leave a beat after \"the enemy was right in their path.\" The Mogami paragraph is a calm aside. Slow down from \"Houston was hit again and again\" to the end. Leave a long silence after \"Then the order came to abandon ship.\" Read the last part as careful, factual observations.",
+  "Subdued. Read the 1943 line as a quote, flat and slightly slower, then leave a long beat. Quietly moved, never sentimental, on the hidden notes. Read the Calcutta quote slowly. The toll paragraph is honest and level. The subscribe ask is warm and brief.",
+  "Engaged, like correcting a common myth. Clear on \"She wasn't.\" Even through the law. The trumpet paragraph is neutral: nobody is being blamed. Leave a beat before \"So in 2014, the Navy decided to go and look for itself.\"",
+  "Slow and careful on the dive. Let the list of finds come one item at a time, with a small beat between them. Read the report quotes as quotes, a little slower. Leave a beat after \"It was going on now.\" Quiet and respectful on the remains paragraph. Plain and fair on \"unknown persons\": no accusation. The like ask is warm and brief.",
+  "Measured. A small lift on \"Remember those Dutch names?\" Let \"The wrecks of the cruisers De Ruyter and Java were gone\" land, then a beat. Honest and even on \"has it stopped\": no false comfort.",
+  "Measured, then warm. Read the Navy diver's quote slowly. Leave a beat before \"So here are our three answers,\" then read each answer evenly. Slow and quiet for the sounding paragraph. Leave a beat before \"This is a grave.\" The comment question is warm and direct."
+ ],
+ "replace": [
+  [
+   "HMAS Perth",
+   "H M A S Perth"
+  ],
+  [
+   "USNS Safeguard",
+   "U S N S Safeguard"
+  ],
+  [
+   "\"rough notes on varied types of paper, which had been hoarded and hidden by officers and men since 1 March 1942.\"",
+   "\"rough notes on varied types of paper, which had been hoarded and hidden by officers and men since the first of March, nineteen forty-two.\""
+  ],
+  [
+   "Company 1-5",
+   "Company one-five"
+  ],
+  [
+   "from CL-30 to CA-30",
+   "from C L thirty to C A thirty"
+  ],
+  [
+   "Houston, CA-30.",
+   "Houston, C A thirty."
+  ],
+  [
+   "$227,000",
+   "two hundred and twenty-seven thousand dollars"
+  ],
+  [
+   "368 survived",
+   "Three hundred and sixty-eight survived"
+  ],
+  [
+   "216 of Houston's",
+   "two hundred and sixteen of Houston's"
+  ],
+  [
+   "more than 350 men",
+   "more than three hundred and fifty men"
+  ],
+  [
+   "mid-2028",
+   "mid twenty twenty-eight"
+  ],
+  [
+   "the 1970s",
+   "the nineteen seventies"
+  ],
+  [
+   "1930",
+   "nineteen thirty"
+  ],
+  [
+   "1931",
+   "nineteen thirty-one"
+  ],
+  [
+   "1933",
+   "nineteen thirty-three"
+  ],
+  [
+   "1934",
+   "nineteen thirty-four"
+  ],
+  [
+   "1935",
+   "nineteen thirty-five"
+  ],
+  [
+   "1938",
+   "nineteen thirty-eight"
+  ],
+  [
+   "1939",
+   "nineteen thirty-nine"
+  ],
+  [
+   "1940",
+   "nineteen forty"
+  ],
+  [
+   "1941",
+   "nineteen forty-one"
+  ],
+  [
+   "1942",
+   "nineteen forty-two"
+  ],
+  [
+   "1943",
+   "nineteen forty-three"
+  ],
+  [
+   "1945",
+   "nineteen forty-five"
+  ],
+  [
+   "2002",
+   "two thousand and two"
+  ],
+  [
+   "2013",
+   "twenty thirteen"
+  ],
+  [
+   "2014",
+   "twenty fourteen"
+  ],
+  [
+   "2016",
+   "twenty sixteen"
+  ],
+  [
+   "2017",
+   "twenty seventeen"
+  ],
+  [
+   "2018",
+   "twenty eighteen"
+  ],
+  [
+   "2026",
+   "twenty twenty-six"
+  ]
+ ]
+}

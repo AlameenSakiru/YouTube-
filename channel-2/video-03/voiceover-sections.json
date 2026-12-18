@@ -1,0 +1,268 @@
+{
+ "video": 3,
+ "title": "SS United States Sinking: Why America's Fastest Liner Is Now a Reef",
+ "folder": "channel-2/video-03/voice",
+ "voice": "The Last Sounding narrator: the same saved voice you used for videos 01 and 02 (made from the prompt in channel-2/branding/voice-design-prompt.md, a measured British male, mid-fifties). Use the same settings as video 02 so the three films sound like one channel.",
+ "pronNote": "These are the words an AI voice is most likely to say wrong. If a word comes out wrong, type it the way the last column shows and generate that paragraph again.",
+ "pron": [
+  [
+   "SS United States",
+   "ess ess, then United States",
+   "Already spelled for the ear"
+  ],
+  [
+   "U.S.",
+   "the letters one by one",
+   "U S"
+  ],
+  [
+   "Okaloosa",
+   "oh-kuh-LOO-suh",
+   "Oh-kuh-loo-suh"
+  ],
+  [
+   "Destin",
+   "DES-tin",
+   "Dess-tin"
+  ],
+  [
+   "Gibbs",
+   "GIBZ",
+   "Gibbz"
+  ],
+  [
+   "Blue Riband",
+   "RIB-und (not ribbon)",
+   "Blue Rib-und"
+  ],
+  [
+   "Newport News",
+   "NOO-port NOOZ",
+   "Noo-port Nooz"
+  ],
+  [
+   "Tuzla",
+   "TOOZ-lah",
+   "Tooz-lah"
+  ],
+  [
+   "Sevastopol",
+   "seh-VAS-tuh-pol",
+   "Seh-vas-tuh-pol"
+  ],
+  [
+   "Oriskany",
+   "oh-RIS-kuh-nee",
+   "Oh-riss-kuh-nee"
+  ],
+  [
+   "Bishop Rock",
+   "BISH-up ROCK",
+   "Already spelled for the ear"
+  ],
+  [
+   "Dalí",
+   "DAH-lee",
+   "Dah-lee"
+  ],
+  [
+   "Bon Voyage!",
+   "bon voy-AHZH",
+   "Bon voy-ahzh"
+  ],
+  [
+   "knots",
+   "nots (silent k)",
+   "nots"
+  ]
+ ],
+ "done": [
+  "Every number, year and date is written out in words, so the AI reads them the way a person would. Subtitles and on-screen text use the normal spellings.",
+  "Three dots are not used. Each section's \"How to read it\" line says where to leave a beat, and longer pauses are added in the edit.",
+  "The subscribe ask (section 06), the like ask (section 09) and the comment question (section 10) are part of the script on purpose. There is no ask in the first three minutes.",
+  "Quotes (Gibbs, the Navy journal, the Coast Guard) are set up to be read as quotes: a little slower, without acting them.",
+  "No sound effects, music or tags go into the voice. Sea, wind and music are added in the edit."
+ ],
+ "sections": [
+  {
+   "title": "Her last night",
+   "dir": "Quiet and close, like a night watch. Even through the facts; let \"landed upright\" land. Leave a beat after \"Her name was the SS United States.\" A little pride on the record, never gushing. Read the three questions plainly: promises, not a trailer.",
+   "paras": [
+    "On the night of the eleventh of November, twenty twenty-six, about twenty-two nautical miles off the coast of Florida's Panhandle, a ship nearly a thousand feet long went under.",
+    "Crews had spent the day flooding her on purpose. The Coast Guard told other boats to stay at least a mile away.",
+    "By about nine o'clock that night, local time, she had disappeared.",
+    "She came to rest about a hundred and eighty feet down. And she landed upright, as if she were still under way.",
+    "Her name was the SS United States.",
+    "Seventy-four years earlier, she had crossed the Atlantic faster than any ocean liner before her. No liner carrying passengers has beaten that crossing since.",
+    "Four American presidents sailed on her, before or after their time in office. She was built with the help of the U S government, so that in a war she could carry an army.",
+    "And then, for fifty-seven years, she went nowhere at all.",
+    "So why would anyone sink her?",
+    "This film answers three questions. What made this ship so special? How did the fastest liner ever built end up rusting at a pier for decades? And why, in the end, was she sent to the bottom on purpose?",
+    "To answer the first, we have to go back to a man who had spent most of his life dreaming of this one ship."
+   ]
+  },
+  {
+   "title": "The man who dreamed her",
+   "dir": "Warm and curious: this is a portrait of a man. A small smile on \"he never got over it\". Read the Gibbs quote as a quote, a little slower, without acting it. Firm and clear on \"Two things shaped her.\" The Cold War paragraph is plain and factual.",
+   "paras": [
+    "His name was William Francis Gibbs. He was born in Philadelphia in eighteen eighty-six.",
+    "As a boy, he watched a great liner being launched, and he never got over it.",
+    "He went to Harvard, but left without a degree. Then, to please his father, he studied law, and worked as a lawyer for two years.",
+    "All the while, he was teaching himself to design ships, from books, at night. \"That's the way to really learn things,\" he said later, \"by yourself.\"",
+    "In nineteen twenty-two, he and his younger brother, Frederic, started their own ship-design firm. It became Gibbs and Cox.",
+    "During the Second World War, the firm drew the plans for thousands of American ships: destroyers, landing ships, tankers, and the famous Liberty ships, built faster than the enemy could sink them.",
+    "But the ship he really wanted to build was a liner. In nineteen fifty-seven, Fortune magazine called his feelings for her a love affair.",
+    "She was built at Newport News, in Virginia, between nineteen fifty and nineteen fifty-two.",
+    "Two things shaped her.",
+    "The first was fire. Gibbs had seen what fire could do to a passenger ship: the liner Morro Castle, which burned off New Jersey in nineteen thirty-four, and the great French liner Normandie, which caught fire at her pier in New York in nineteen forty-two.",
+    "So he built a ship with almost no wood in her at all. Her furniture was aluminum. Her fabrics and paints were made to resist fire.",
+    "The only wooden things on board, the story goes, were the butchers' blocks in the galley and the pianos, and even those were made from a special fire-resistant mahogany.",
+    "To keep her light, her upper structure and her two great funnels were made of aluminum, not steel. By the estimate of the government's own Maritime Administration, that saved eight to ten thousand tons.",
+    "The second thing that shaped her was the Cold War.",
+    "She cost about seventy-nine million dollars, and the U S government paid more than two-thirds of it.",
+    "The government had its reasons. If war came, this luxury liner could be turned into a troopship, carrying around fourteen or fifteen thousand soldiers ten thousand miles without stopping for fuel.",
+    "That's why so much about her was kept quiet. And the biggest secret of all was how fast she could go."
+   ]
+  },
+  {
+   "title": "The secret trial",
+   "dir": "Lower, a touch of mystery on the secret, never dramatic. Read the numbers evenly. Calm and fair on \"Those are claims.\" Slow down on \"Her war never came.\"",
+   "paras": [
+    "On the tenth of June, nineteen fifty-two, before she had carried a single paying passenger, she was taken out to sea for her full-power trial.",
+    "The figure from that day was not made public. The Navy treated her top speed as a secret.",
+    "Years later, the number came out. On that trial run, she had reached a little over thirty-eight knots. That's about forty-four miles an hour.",
+    "A knot is one nautical mile an hour, the way speed is measured at sea. Forty-four miles an hour doesn't sound fast for a car. But this was a ship nearly a thousand feet long, weighing tens of thousands of tons, pushing through the open Atlantic.",
+    "You'll sometimes hear bigger numbers: forty-three knots, even forty-five. Those are claims, and the records we could check don't prove them. What the records do show is enough. No other liner of her day could match her.",
+    "She was never needed as a troopship. Her war never came.",
+    "But the Navy kept an eye on her. According to the Norfolk Naval Shipyard's own history, after her first months at sea, in late November nineteen fifty-two, she came into the yard's Dry Dock Number Eight, so that her propellers could be taken off and checked, and her hull looked over.",
+    "The shipyard's photographs from that week show her out of the water, her huge hull resting on blocks.",
+    "But all that came after the voyage that made her famous."
+   ]
+  },
+  {
+   "title": "The record",
+   "dir": "Brighter and quicker: this is her greatest moment. Leave a beat before \"And here is the remarkable part.\" Fair and even on the 1990 ferry argument. Stress \"Among ocean liners, she is still the fastest ever built.\"",
+   "paras": [
+    "On the third of July, nineteen fifty-two, the SS United States sailed from Pier eighty-six in New York on her maiden voyage. Big crowds came to see her off.",
+    "Her captain was Harry Manning. Born in Germany in eighteen ninety-seven, he had become one of America's best-known merchant officers. And in nineteen thirty-seven, he had flown as navigator for Amelia Earhart, on her first attempt to fly around the world.",
+    "For years, the fastest ships across the Atlantic had been European: above all the British liner Queen Mary. The unofficial title for the fastest crossing was called the Blue Riband.",
+    "The United States crossed from the Ambrose light vessel, off New York, to the Bishop Rock lighthouse, off the southwest tip of England, in three days, ten hours and forty minutes.",
+    "That was about ten hours faster than the Queen Mary's record, set in nineteen thirty-eight.",
+    "She was the first American ship to hold the Blue Riband in about a hundred years.",
+    "On the way home, she set the westbound record too: three days, twelve hours and twelve minutes.",
+    "According to one account, fireboats sprayed arches of water as she came back into New York, and thousands of people lined the waterfront.",
+    "On the eighteenth of July, Captain Manning and his crew marched up Broadway in a ticker-tape parade, the honour New York gives to its heroes.",
+    "And here is the remarkable part. That nineteen fifty-two record still stands.",
+    "There is an argument about this, and it's fair to say so. In nineteen ninety, a brand-new high-speed catamaran ferry crossed faster, on its delivery trip with no paying passengers on board. A different trophy has gone to boats like it since.",
+    "But none of them was an ocean liner carrying passengers on a regular Atlantic service. Among ocean liners, she is still the fastest ever built."
+   ]
+  },
+  {
+   "title": "The jet age",
+   "dir": "Warm on the famous names, read evenly one at a time, no celebrity voice. Then gradually more sober from \"something was changing over her head.\" Plain on the costs and strikes.",
+   "paras": [
+    "For the next seventeen years, she was the pride of the American merchant fleet.",
+    "She could carry about nineteen hundred passengers, looked after by a crew of about nine hundred.",
+    "Like the great liners before her, she was divided into three classes: first class, cabin class and tourist class, each with its own dining rooms and lounges.",
+    "Her passengers included Harry Truman, Dwight Eisenhower, and John F. Kennedy, who crossed on her in nineteen fifty-five, while he was still a senator. In nineteen sixty-eight, a young student named Bill Clinton sailed on her to England, on his way to Oxford as a Rhodes Scholar.",
+    "Marilyn Monroe sailed on her, and so did the painter Salvador Dalí. Walt Disney's studio filmed scenes for its nineteen sixty-two comedy \"Bon Voyage!\" on board.",
+    "By nineteen seventy, according to the U S Naval Institute's journal, more than nine hundred thousand passengers had travelled on her.",
+    "But while she was setting records at sea, something was changing over her head.",
+    "In October nineteen fifty-eight, the first jet airliners began carrying passengers across the Atlantic. A crossing that took her three and a half days now took a few hours.",
+    "At first, she still sailed full in the summer. But as the nineteen sixties went on, more and more travellers chose to fly.",
+    "Her costs went the other way. Her crew's wages rose, and so did the price of fuel. There were strikes, and each one made her a little less reliable in the eyes of travellers. One history says that on some crossings, there were more crew on board than paying passengers.",
+    "By the end of the nineteen sixties, the company that ran her, United States Lines, was losing money on her."
+   ]
+  },
+  {
+   "title": "Withdrawn",
+   "dir": "Subdued. Read the Navy journal quote slowly, as a quote. The subscribe ask is warm and brief. Leave a beat before \"William Francis Gibbs never saw any of this.\" and read that paragraph quietly.",
+   "paras": [
+    "In November nineteen sixty-nine, she went into the shipyard at Newport News for her usual yearly overhaul.",
+    "While she was there, the company announced that she would not sail again. It came without warning. The Navy's own journal said she had been withdrawn \"abruptly and permanently\".",
+    "In June nineteen seventy, she was moved across the river to a terminal in Norfolk, Virginia. For a few years, her company still paid to keep her. Then, in nineteen seventy-three, she passed to the U S government's Maritime Administration.",
+    "She was still, on paper, a reserve troopship.",
+    "But by nineteen seventy-eight, the Navy had decided she no longer had any military value, and the government put her up for sale.",
+    "William Francis Gibbs never saw any of this. He had died in nineteen sixty-seven, two years before his ship was taken out of service."
+   ]
+  },
+  {
+   "title": "Fifty-seven years of waiting",
+   "dir": "Steady, a little weary, like a long wait. Clear on the place names (Tuzla, Sevastopol). Leave a beat before \"Even there, the plans kept coming.\" Read \"scrapyards were invited to bid\" low and plain.",
+   "paras": [
+    "Over the next thirty years, she passed from one owner to another. Each had a plan to bring her back: as a cruise ship, a floating hotel, or something else. None of the plans worked.",
+    "In nineteen eighty-four, after one owner's money ran out, her furniture and fittings were sold at auction in Norfolk to pay his debts: thousands of lots, from chairs to artwork.",
+    "What was left inside her was full of asbestos, a fireproof material known by then to be dangerous.",
+    "In nineteen ninety-two, a new owner bought her at auction for two point six million dollars. That summer, she was towed across the ocean she used to cross in three days, to a shipyard at Tuzla, near Istanbul, in Turkey.",
+    "There were protests over her asbestos, and Greenpeace campaigned against the work being done there. So she was towed on, to Sevastopol, in Ukraine.",
+    "In nineteen ninety-three and nineteen ninety-four, workers at Sevastopol stripped out the asbestos, and with it, almost everything that was left of her interior.",
+    "In nineteen ninety-six, she was towed to Philadelphia, and tied up at Pier eighty-two on the Delaware River.",
+    "Even there, the plans kept coming. In two thousand and three, Norwegian Cruise Line bought her, with the idea of rebuilding her for cruises around Hawaii. But the cost of rebuilding her proved too great.",
+    "By two thousand and nine, Norwegian was trying to sell her. When no buyer came forward, scrapyards were invited to bid."
+   ]
+  },
+  {
+   "title": "The last owners",
+   "dir": "Brisk on the money figures. A small lift on \"it looked as though she was saved\", then flat on \"Six months later, it was over.\" Neutral and fair on the rent fight: nobody is being blamed. Leave a beat before \"Someone did.\"",
+   "paras": [
+    "A scrapyard offered nearly six million dollars. Instead, Norwegian sold her for three million to a nonprofit group, the SS United States Conservancy, whose aim was to save her. A Philadelphia businessman, Gerry Lenfest, gave the money to buy her. The sale went through in February twenty eleven.",
+    "The Conservancy's president and co-founder was Susan Gibbs: the granddaughter of the man who had designed her.",
+    "For years, the Conservancy raised money, drew up plans, and talked to developers.",
+    "In February twenty sixteen, it looked as though she was saved. A cruise company, Crystal Cruises, signed a deal to buy her and put her back into service, as a modern cruise ship. The company said the work could cost around seven hundred million dollars. It even talked of her sailing again by twenty eighteen.",
+    "Six months later, it was over. In August twenty sixteen, Crystal said its study had found the plan wouldn't work. The ship went back to waiting.",
+    "Then came a fight over rent. In August twenty twenty-one, the company that owned Pier eighty-two doubled her rent, from eight hundred and fifty dollars a day to seventeen hundred. The Conservancy said the increase wasn't allowed under their agreement, and kept paying the old rate. The landlord ended the lease, and the case went to a federal court.",
+    "In June twenty twenty-four, the judge split the difference. The landlord couldn't charge the higher rent, she ruled, but it did have the right to end the lease. The ship had to leave the pier by September.",
+    "With nowhere to go, the Conservancy faced a choice: let her be scrapped, or find someone who would take her in one piece.",
+    "Someone did. Okaloosa County, in Florida, offered to buy her for one million dollars. Not to sail her, or to restore her, but to sink her, as an artificial reef.",
+    "In October twenty twenty-four, the deal was done. The Conservancy would build a museum about her in the county."
+   ]
+  },
+  {
+   "title": "The last tow",
+   "dir": "Practical and clear, like a report. The like ask is warm and brief. Even-handed on the court challenge: both sides read the same way. No relief or disappointment in the judge's decision.",
+   "paras": [
+    "Even leaving Philadelphia was a struggle.",
+    "The tow was first planned for late twenty twenty-four. But in December, the Coast Guard stopped it. It said the ship \"may not have suitable stability for the intended transit\", and called her a hazard to the port.",
+    "Engineers ran tests on her ballast and her structure. The Coast Guard accepted the tests in January, then asked for more detail on how the tow would be done. Departure dates came and went.",
+    "On the nineteenth of February, twenty twenty-five, tugboats finally pulled her away from Philadelphia, for the last time. Traffic on the river's bridges was stopped as she passed beneath them.",
+    "She was towed south, down the Atlantic coast and around the tip of Florida. After twelve days, on the third of March, she reached Mobile, in Alabama.",
+    "There, the work began. An artificial reef has to be clean. Everything that could harm sea life had to come out: fuel, oils, and materials containing chemicals called PCBs.",
+    "In August twenty twenty-five, cranes lifted off her famous funnels, each about sixty-five feet tall. They were kept, with her mast and her propellers, for the Conservancy's museum.",
+    "By the summer of twenty twenty-six, the county said the cleaning was finished.",
+    "The last step was a sign-off from the U S Army Corps of Engineers. It took months. The sinking, once hoped for in the spring of twenty twenty-six, slipped again and again.",
+    "Not everyone wanted her sunk. A group called the SS United States Preservation Foundation went to federal court to stop it. It argued that materials left in the ship could pollute the Gulf and its seafood. The county said the project met the standards that applied to it.",
+    "On the sixth of November, twenty twenty-six, five days before the sinking, a federal judge in Pensacola refused to stop it."
+   ]
+  },
+  {
+   "title": "Her last sounding",
+   "dir": "Slow and careful on the sinking. Leave a long beat after \"By about nine o'clock that night, she was gone.\" Warmer on the divers and the reef. Leave a beat before \"So, why sink her?\" Read the sounding paragraph slowly and quietly. Leave a beat before the last line, \"So does she.\" The comment question is warm and direct.",
+   "paras": [
+    "On the ninth of November, she was towed out of Mobile for the last time.",
+    "The plan was to sink her on the twelfth. But strong winds were forecast, so the county moved it a day earlier.",
+    "Sinking a ship this size, so that she lands the right way up, takes planning. Engineers surveyed her whole structure, and holes were cut through her hull in chosen places, so that she would take on water in a way they could predict, and so that fish could later swim through.",
+    "No explosives were used. Instead, the crews used valves already built into her, from her working days, to let the sea in.",
+    "On the eleventh, the crews first filled several large extra tanks with water. Then they opened her valves. The county said there was a delay with a valve, and that air trapped inside her slowed the flooding.",
+    "By about nine o'clock that night, she was gone.",
+    "The next day, the City of Destin shared the news: she had landed upright on the bottom.",
+    "Her highest deck is less than sixty feet below the surface, within reach of ordinary recreational divers. The seabed is about a hundred and eighty feet down.",
+    "Within two days, the first dive boats were heading out to her. She is now, by length, the largest artificial reef in the world.",
+    "She took that title from a U S Navy ship that lies on the same stretch of coast. In May two thousand and six, the Navy sank the old aircraft carrier Oriskany, about twenty-two nautical miles off Pensacola, to make a reef.",
+    "The Oriskany is eight hundred and eighty-eight feet long. For twenty years, she was the biggest artificial reef in the world. The United States is a hundred feet longer.",
+    "Reefs like these are part of a long Florida tradition. For decades, the state's coastal counties have sunk old ships, concrete and other materials on purpose, so that fish have somewhere to live, and divers and fishermen have somewhere to go.",
+    "In time, the sea will cover her. The aluminum and steel that once carried presidents will carry life instead.",
+    "The county set aside about thirteen million dollars for the whole project: buying her, cleaning her, towing her, sinking her, and helping to pay for the museum.",
+    "So, why sink her?",
+    "Because, after fifty-seven years, nobody found a way to save her that paid for itself. At the end, the choice wasn't between saving her and sinking her. It was between sinking her and scrapping her.",
+    "Not everything of hers went down. Her funnels, her mast and her propellers were kept back for the museum, so that people who will never dive can still stand next to a piece of her.",
+    "Some people see a reef as a sad end for the fastest liner ever built. Others see it as the only end that kept her in one piece.",
+    "Both have a point.",
+    "When sailors take a sounding, they measure how deep the water is beneath their ship. For seventeen years, her crews took soundings across the Atlantic, at a speed no other liner could match.",
+    "Her last sounding came on the eleventh of November, twenty twenty-six. One hundred and eighty feet.",
+    "She was built to cross the Atlantic faster than anyone. Now she lies still, off the coast of Florida, as fish and divers find their way into her empty rooms.",
+    "Her record still stands.",
+    "So does she."
+   ]
+  }
+ ]
+}

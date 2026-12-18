@@ -1,0 +1,305 @@
+{
+ "video": 1,
+ "title": "A U-Boat Sank USCGC Tampa With All 131 Aboard. Divers Found Her in 2026",
+ "folder": "channel-2/video-01/voice",
+ "voice": "The Last Sounding narrator: the voice made from the prompt in channel-2/branding/voice-design-prompt.md (a measured British male, mid-fifties). It must not be the Great Lakes Files voice (Sawyer, or the Upper Midwest male from docs/10-voice-design-prompt.md), so the two channels never sound like one network.",
+ "pronNote": "These are the words an AI voice is most likely to say wrong. If a word comes out wrong, type it the way the last column shows and generate that paragraph again. Names marked as a best guess could not be confirmed by ear; ask the Gasperados how they say their name.",
+ "pron": [
+  [
+   "Newquay",
+   "NEW-key",
+   "New-key"
+  ],
+  [
+   "Porthcawl",
+   "porth-COWL (rhymes with \"owl\")",
+   "Porth-cowl"
+  ],
+  [
+   "Lamphey",
+   "LAM-fee",
+   "Lam-fee"
+  ],
+  [
+   "Pembrokeshire",
+   "PEM-bruk-sher",
+   "Pem-bruck-sher"
+  ],
+  [
+   "Hertwig",
+   "HAIRT-vig",
+   "Hairt-vig"
+  ],
+  [
+   "Kapitänleutnant",
+   "kap-ee-TAIN-loyt-nant",
+   "Kap-ee-tain-loyt-nant"
+  ],
+  [
+   "Satterlee",
+   "SAT-er-lee",
+   "Satter-lee"
+  ],
+  [
+   "Gasparilla",
+   "gas-puh-RILL-uh",
+   "Gas-puh-rilla"
+  ],
+  [
+   "Gasperados",
+   "gas-per-AH-dohs (best guess)",
+   "Gas-per-ah-dose"
+  ],
+  [
+   "Thiesen",
+   "TEE-sun (best guess)",
+   "Tee-sun"
+  ],
+  [
+   "Arundel Cove",
+   "uh-RUN-dul (as in Anne Arundel, Maryland)",
+   "Uh-run-dle Cove"
+  ],
+  [
+   "Newport News",
+   "NEW-port NEWS",
+   "New-port News"
+  ],
+  [
+   "Briton Ferry",
+   "BRIT-un FERRY",
+   "Britten Ferry"
+  ],
+  [
+   "Chepstow",
+   "CHEP-stoh",
+   "Chep-stoh"
+  ],
+  [
+   "Hirano Maru",
+   "hee-RAH-no MAH-roo",
+   "Hee-rah-no Mah-roo"
+  ],
+  [
+   "Ossipee",
+   "OSS-ih-pee",
+   "Oss-ih-pee"
+  ],
+  [
+   "Yamacraw",
+   "YAM-uh-craw",
+   "Yam-uh-craw"
+  ],
+  [
+   "Ticonderoga",
+   "tie-kon-der-OH-guh",
+   "Tie-con-der-oh-ga"
+  ],
+  [
+   "Serpens",
+   "SUR-penz",
+   "Sir-penz"
+  ],
+  [
+   "U.S.S. / U.S.C.G.",
+   "the letters one by one: U S S, U S C G",
+   "U S S / U S C G"
+  ],
+  [
+   "U B ninety-one",
+   "the letters U B, then ninety-one",
+   "Already spelled for the ear"
+  ],
+  [
+   "H G one oh seven",
+   "the letters H G, then one, oh, seven",
+   "Already spelled for the ear"
+  ]
+ ],
+ "done": [
+  "Every number, year and date is written out in words, and codes are spelled for the ear (U B ninety-one, H G one oh seven), so the AI reads them the way a person would. Subtitles and on-screen text use the normal spellings.",
+  "Three dots are not used. Each section's \"How to read it\" line says where to leave a beat, and longer pauses are added in the edit.",
+  "The subscribe ask (section 05), the like ask (section 09) and the comment question (section 10) are part of the script on purpose. There is no ask in the first three minutes.",
+  "Quotes are set up to be read as quotes: a little slower, without acting them.",
+  "No sound effects, music or tags go into the voice. Sea, wind and music are added in the edit."
+ ],
+ "checkFirst": "Do not record yet. Lines marked ⚠ in channel-2/video-01/script.md are facts and quotes still to be confirmed on the live source pages. Fix or cut them in script.md first, then rebuild this document, so the recording matches the checked script.",
+ "sections": [
+  {
+   "title": "A plate on the beach",
+   "dir": "Quiet and close, like turning over an object in a museum case. Leave a beat after \"a small brass plate.\" Slow down on the vice-consul's words. Leave a long beat before \"For most of the next century.\" Lift slightly on \"What they found was the United States Coast Guard cutter Tampa.\" Read the last paragraph plainly: three promises, not a trailer.",
+   "paras": [
+    "On the fourteenth of April, nineteen twenty-four, a piece of wood washed up at Rest Bay, on the coast of South Wales. Fixed to it was a small brass plate.",
+    "It had come from one of the boats of an American warship. Five and a half years earlier, that warship had been sunk by a German U-boat, with all one hundred and thirty-one people on board.",
+    "The American vice-consul in Wales called it the only known recovered distinguishing part of the ship.",
+    "For most of the next century, nobody knew where the rest of her lay.",
+    "Then, on a Sunday in April twenty twenty-six, a team of British volunteer divers went down more than three hundred feet into the sea off Cornwall. It was meant to be their last try.",
+    "What they found was the United States Coast Guard cutter Tampa.",
+    "This is the story of a ship that spent a year guarding other ships, and was alone on the night she was lost. Of the three minutes that ended her, known only from the other side's records. And of how it took a hundred and seven years, and ten trips to sea, to find her."
+   ]
+  },
+  {
+   "title": "A cutter called Miami",
+   "dir": "Warmer and lighter: this is her early life. A little curiosity on the Titanic link. Even pace through the dates. Leave a beat before the last line, \"Fourteen months after the renaming, America went to war,\" and drop the voice slightly on it.",
+   "paras": [
+    "To understand why she was alone on the night she was lost, start with what she was built to do.",
+    "She was not built as Tampa. She was launched on the tenth of February, nineteen twelve, at Newport News, Virginia, as the revenue cutter Miami.",
+    "The Revenue Cutter Service was America's oldest seagoing service. Its cutters enforced customs and maritime law, helped ships in trouble, and patrolled the coast.",
+    "Miami was about a hundred and ninety feet long and displaced around eleven hundred tons. She was commissioned that August, at the service's depot at Arundel Cove, in Maryland.",
+    "Her first famous job came out of the most famous shipwreck of the age.",
+    "In April nineteen twelve, two months after Miami was launched, the Titanic struck an iceberg in the North Atlantic. The next spring, the Navy could not spare ships to watch for ice along the shipping lanes. So the job went to two revenue cutters. One was called Seneca. The other was Miami.",
+    "That patrol became the start of a long tradition. The service that Miami belonged to went on to keep watch for ice in the North Atlantic for decades.",
+    "She went back north the following spring. Then, in August nineteen fourteen, war broke out in Europe. According to the Navy's history of the ship, her orders to hunt and destroy derelict wrecks in the Atlantic were suspended, and she was sent south to Key West, in Florida. There, for the next two and a half years, she did the ordinary work of a cutter: patrols, inspections, and helping ships in trouble along the coast.",
+    "In nineteen fifteen the Revenue Cutter Service merged with the Life-Saving Service, and a new name appeared on the cutters' records: the United States Coast Guard.",
+    "A year later, Miami got a new name of her own.",
+    "On the first of February, nineteen sixteen, she was renamed Tampa. The change was timed to the city's Gasparilla festival, and the cutter became, in the words of the Tampa Bay History Center, \"an early Gasparilla fixture.\"",
+    "Her captain by then was Charles Satterlee. He was a career officer of the service, from Connecticut, who had served on cutters in the Bering Sea before he was given Tampa. He would command her until the end. Years later, the Navy named a destroyer after him: U.S.S. Satterlee.",
+    "Fourteen months after the renaming, America went to war."
+   ]
+  },
+  {
+   "title": "Plan One, Acknowledge",
+   "dir": "Brisk and clear. Read \"Plan One, Acknowledge\" as a quoted signal, evenly. Steady through the convoy explanation. Stress \"Remember that code.\" Leave a beat before the final question, and ask it plainly.",
+   "paras": [
+    "On the sixth of April, nineteen seventeen, the United States entered the First World War. That day the Coast Guard received a short message: \"Plan One, Acknowledge.\"",
+    "It meant the whole service now came under the control of the Navy. The cutters kept their Coast Guard crews, but in wartime newspapers you will find this ship called \"U.S.S. Tampa.\"",
+    "That autumn she crossed the Atlantic. By late October nineteen seventeen she had reached her base for the rest of the war: Gibraltar, at the mouth of the Mediterranean.",
+    "She joined five other Coast Guard cutters: Algonquin, Manning, Ossipee, Seneca and Yamacraw. Together they formed Squadron Two, Division Six, of the Navy's Patrol Force.",
+    "Their job was convoys.",
+    "By nineteen seventeen, German submarines were sinking Allied merchant ships faster than they could be built. The answer was to sail merchant ships together, in groups, guarded by warships. Gibraltar was one of the great gathering points. Ships from the Mediterranean collected there, then made the long run north to Britain.",
+    "The convoys had codes. Those heading out from Britain toward Gibraltar were marked O M. Those coming home from Gibraltar to Britain were marked H G, for \"homeward, Gibraltar.\" Remember that code. It is the one on Tampa's last convoy.",
+    "The route crossed open ocean, and the most dangerous stretches were at either end: the approaches to Gibraltar, and the approaches to the British coast, where U-boats waited for ships coming in.",
+    "Tampa was one of their guards.",
+    "She was armed with three-inch guns, machine guns and depth charges. Her work was to sail around the edges of a convoy, watching for a periscope or the track of a torpedo, and to drive any submarine down before it could fire.",
+    "Her crew were mostly Coast Guardsmen. Eleven of them were Black, at a time when the armed services were segregated.",
+    "The work was relentless. Convoy after convoy, through the Bay of Biscay and up into the approaches to Britain, then back to Gibraltar for the next one.",
+    "In early September nineteen eighteen, Rear Admiral Albert Niblack, the American commander at Gibraltar, gave Tampa and her crew a special commendation, praising her war service and the high morale of the men aboard.",
+    "It was about three weeks before her last convoy ended.",
+    "And that convoy is where our first question begins: if her whole job was to stay with the ships, why was Tampa alone when she was lost?"
+   ]
+  },
+  {
+   "title": "Alone",
+   "dir": "Lower and slower. No drama: let the times and the plain words carry it. Give the 131, 111, four and sixteen an even weight. Slow down on \"But someone else was there.\" Leave a long silence after \"All one hundred and thirty-one people aboard were lost.\" Read the last two paragraphs as careful, factual observations.",
+   "paras": [
+    "In September nineteen eighteen, Tampa was escorting a convoy home from Gibraltar to Britain. Its code was H G one oh seven.",
+    "On the afternoon of the twenty-sixth of September, with the convoy nearing the British coast, she was detached. She was ordered to Milford Haven, in Wales, to take on coal.",
+    "That is the answer to the first question. She had not strayed. She was alone because she had been ordered away from the convoy, on her own, to refuel.",
+    "There were one hundred and thirty-one people aboard: one hundred and eleven Coast Guardsmen, four men of the U.S. Navy, and sixteen British passengers. Eleven were Royal Navy, and five were civilian employees.",
+    "She steamed on with no lights showing, as warships did at night in a war zone. No other ship was near enough to see her.",
+    "But someone else was there.",
+    "U B ninety-one was a German submarine of the U B three type, built in Hamburg. She had been in service for less than six months. Her commander was Kapitänleutnant Wolf Hans Hertwig.",
+    "Almost everything we know about what happened next comes from his boat's war diary.",
+    "At about half past seven that evening, as dusk came on, the U-boat's lookouts sighted what the log calls a \"single small steamer.\" The submarine dived.",
+    "At about a quarter past eight, U B ninety-one fired one torpedo, from her stern tube. According to the German record, it struck the ship amidships. About two minutes later there was a second explosion, most likely Tampa's own depth charges.",
+    "According to the German record and the U.S. Coast Guard, she sank in under three minutes.",
+    "All one hundred and thirty-one people aboard were lost.",
+    "No one aboard Tampa survived to say what happened in those three minutes. Everything in that account comes from the other side.",
+    "And there is a detail in that account worth noticing. Nothing in the war diary, as it has been quoted, suggests the U-boat's crew knew what they had sunk. To them she was a small steamer at dusk.",
+    "Miles away, ships of the convoy felt an underwater explosion. But their records put it about half an hour later than the German log does. That gap has never been explained."
+   ]
+  },
+  {
+   "title": "A week of silence",
+   "dir": "Subdued at first. Read the headline as a quote, flat and slightly slower. Steady and respectful through the Admiralty letter. Give the three numbers, eighteen, three hundred and fifty, two, a beat each. After the Armistice line, a short beat. The \"setting the record straight\" part is calm and fair, never mocking. The subscribe ask is warm and brief, and ends on a lift: \"it ended on the same coast as that brass plate.\"",
+   "paras": [
+    "Tampa never reached Milford Haven.",
+    "A search began. Ships found wreckage. Of the one hundred and thirty-one people aboard, very few were ever recovered.",
+    "For a week, the families knew nothing.",
+    "On the third of October, nineteen eighteen, the telegrams went out to their homes, barely ahead of the newspapers. That same day the story was on front pages across America. The Philadelphia Evening Public Ledger ran it under the headline: \"U-Boat sinks U.S.S. Tampa. One hundred and eighteen lives lost.\"",
+    "The first count was wrong. The final figure was one hundred and thirty-one. Some Coast Guard records still count one hundred and thirty, because the number of British passengers is recorded differently.",
+    "In Britain, the Admiralty wrote to the commander of American naval forces in Europe, Vice Admiral William Sims, expressing its deep regret at the loss of the ship.",
+    "And in that message it set out what Tampa had done.",
+    "Eighteen convoys out of Gibraltar. About three hundred and fifty ships in her care. And only two of them lost to the enemy.",
+    "Forty-six days after Tampa went down, on the eleventh of November, nineteen eighteen, the Armistice ended the fighting.",
+    "She remains the Coast Guard's greatest loss of the First World War.",
+    "You may have read bigger claims about Tampa since her wreck was found. Some say she was America's deadliest naval loss of the war. As worded, the records don't support that.",
+    "Four days after Tampa went down, on the thirtieth of September, a different U-boat sank the Navy cargo ship U.S.S. Ticonderoga, and two hundred and thirteen people were lost. The Navy's own historians give the largest American naval loss of life in the war to another ship, the collier Cyclops, which disappeared earlier that year.",
+    "Others call Tampa the worst loss in Coast Guard history. The Coast Guard's own historians give that to the ammunition ship Serpens, in nineteen forty-five. And you'll sometimes hear that she escorted eighteen convoys without losing a ship. The Admiralty's letter says two were lost.",
+    "None of that makes her story smaller. It just means the true version is the one worth telling.",
+    "If you want more stories like this, of lost ships told from the records and not from legend, subscribe to Last Sounding. There is more to this one, because the submarine that sank her had one more journey to make, and it ended on the same coast as that brass plate."
+   ]
+  },
+  {
+   "title": "The U-boat that came to Wales",
+   "dir": "Curious and quietly surprised: this is the strangest turn. Even through the patrol facts. Lift a little on \"What happened to her next is the strangest turn in this story.\" Neutral and factual about the U-boat's crew and commander. Slow the last two paragraphs.",
+   "paras": [
+    "Tampa was not U B ninety-one's only victim on that patrol. In ten days, between the twenty-fifth of September and the fourth of October, the submarine sank four ships. The last was the Japanese passenger liner Hirano Maru. On board her, two hundred and ninety-two people were lost.",
+    "Five weeks later, the war was over. The German submarine fleet was ordered to surrender.",
+    "On the twenty-first of November, nineteen eighteen, U B ninety-one sailed into Harwich, on England's east coast, and was handed over to the Royal Navy.",
+    "What happened to her next is the strangest turn in this story.",
+    "In nineteen nineteen, a British crew took her on a tour of the ports of South Wales: Newport, Cardiff, Swansea. People paid to look over a captured German submarine, and the money went to charities for seafarers.",
+    "The submarine that sank Tampa was put on show along the same coast where the cutter's brass plate would later wash ashore.",
+    "In nineteen twenty-one she was broken up for scrap at Briton Ferry, near Swansea. Her deck gun was kept. In January nineteen twenty-two it became part of the war memorial in the town of Chepstow, on the border between Wales and England.",
+    "Her commander, Wolf Hans Hertwig, survived the war.",
+    "So the U-boat ended her days on the Welsh coast. And so did some of what was left of Tampa."
+   ]
+  },
+  {
+   "title": "Remembered",
+   "dir": "Gentle and respectful, with no sentimentality. Even pace through the dates. Leave a beat after \"that brass plate.\" Read the recap evenly, then ask the last question with a little energy: the hunt starts here.",
+   "paras": [
+    "In the churchyard at Lamphey, in Pembrokeshire, there is a grave for an unknown member of Tampa's crew. The headstone was put up by a post of the American Legion. It says the ship was torpedoed in the Bristol Channel.",
+    "In twenty eighteen, a hundred years after the sinking, the U.S. Coast Guard came to Lamphey and presented a plaque.",
+    "In America, the crew's names are carved on the Coast Guard Memorial at Arlington National Cemetery, dedicated on the twenty-third of May, nineteen twenty-eight.",
+    "Recognition came slowly. In nineteen ninety-nine the crew were awarded the Purple Heart. In twenty nineteen, more of those medals were presented to the descendants of ten of the men.",
+    "Her name never left the Coast Guard. A cutter called Tampa entered service in nineteen twenty-one. Another, commissioned in nineteen eighty-four, carries the name today. And in twenty eighteen, the city of Tampa dedicated a mural to her on its Riverwalk.",
+    "But for the better part of a century, the only piece of the ship itself that anyone had was that brass plate.",
+    "So we know why she was alone: she had been sent off on her own to take on coal. We know what the German record says happened in those three minutes. And we know what became of the submarine.",
+    "The question was whether anyone would ever find the rest of the ship. That is our last question: how do you find a ship that sank with no witnesses, in the open sea, more than a hundred years ago?"
+   ]
+  },
+  {
+   "title": "Ten targets",
+   "dir": "Engaged, like explaining a puzzle. Clear on the method. Leave a beat after \"Let's take stock.\" Count down \"Nine trips. Nine wrong ships.\" slowly, with a beat between them. End on \"the tenth was meant to be the last\" quietly.",
+   "paras": [
+    "The answer starts with a group of British divers who call themselves the Gasperados.",
+    "They are volunteers. They are technical divers, trained to go far deeper than ordinary sport divers, and they had already found deep wrecks off the British coast. The team is led by Steve Mortimer. The archive research was led by Barbara Mortimer.",
+    "In twenty twenty-three, they contacted the U.S. Coast Guard's Historian's Office. Tampa had become their project. The Coast Guard's historian for the Atlantic Area, William Thiesen, would help them with the ship's records.",
+    "Let's take stock of what they had to work with. A ship last seen by her convoy in the late afternoon. A course toward Milford Haven. A German log that gives a time, but only a rough place. And a sea that, in the century since, had been fished, trawled and charted over and over.",
+    "The problem was simple to say and very hard to solve. No one had seen Tampa go down. There was no exact position. But according to Steve Mortimer, a document from the archives gave the place where she left the convoy, and the course she was steering.",
+    "That gave them a line on the chart. Somewhere along it, or near it, was Tampa.",
+    "The seabed off Cornwall is crowded with wrecks from two world wars and centuries of trade. Many of them are already on charts, as obstructions marked by survey ships, with a rough size but often no name.",
+    "So the team went through the charted wrecks near that line. For each one, they asked a simple question: is it the right length and the right width to be a cutter a hundred and ninety feet long? Most were not. In the end they narrowed the list down to about ten that might match.",
+    "Then they had to go and look.",
+    "These were not easy dives. Tampa lay, if she was there at all, more than three hundred feet down. At that depth, divers breathe special gas mixtures, and the slow climb back to the surface takes far longer than the time spent on the bottom. Each attempt meant waiting for the right weather, taking a boat out to the target, and a long dive for a short look.",
+    "The first target was not Tampa. Nor was the next. One after another, the candidates turned out to be fishing boats and other wrecks.",
+    "Nine trips. Nine wrong ships.",
+    "By the spring of twenty twenty-six, the tenth was meant to be the last."
+   ]
+  },
+  {
+   "title": "The weight of the evidence",
+   "dir": "Slow and careful on the dive. Let the list of finds come one item at a time, with a small beat between them. Be honest and plain on what was not found. Read the Coast Guard's location wording as a quote. The like ask is warm and brief. Leave a beat, then lift on \"the one almost nobody reported.\"",
+   "paras": [
+    "On Sunday the twenty-sixth of April, twenty twenty-six, the team went down on target number ten.",
+    "At the bottom was the broken wreck of a steel ship. Her stern had been blown apart.",
+    "Then the details started to match.",
+    "They found an anchor, and a water-tube boiler of the type Tampa carried. The helm. Brass portholes. Shells scattered across the seabed. A plate marked \"Trenton, New Jersey.\" And fire extinguishers. On one of them, a diver believes he saw the word \"Tampa,\" though that has not been confirmed.",
+    "What they did not find matters too. There was no nameplate on the stern. Nothing on the seabed spells out her name.",
+    "So the identification rests on the evidence taken together: the right size, in the right place, on the right line, with the right kind of fittings. In Steve Mortimer's words: \"Weight of evidence says that has to be Tampa.\"",
+    "That same day, Mortimer shared the news online. British newspapers and the BBC picked it up within days, and at first the Coast Guard said only that it was assessing the evidence. The Coast Guard's historians had given the team the ship's records and technical data, including archive photographs of her deck fittings, wheel, bell and guns. What the divers saw was checked against them, point by point.",
+    "Three days later, on Wednesday the twenty-ninth of April, the U.S. Coast Guard announced the discovery. The wreck lies, in its words, \"approximately fifty miles off Newquay, Cornwall, at a depth exceeding three hundred feet.\"",
+    "The exact position has not been published. We won't show it either.",
+    "Even then, the work was not finished. Through the summer of twenty twenty-six, efforts were still under way to confirm her identity beyond doubt. The Coast Guard says it plans a survey of its own with robotic systems.",
+    "If you think a team of volunteers who spent three years and ten trips on someone else's lost ship deserves the credit, a like on this film helps it reach more people.",
+    "But there is one more detail in this story, and it is the one almost nobody reported."
+   ]
+  },
+  {
+   "title": "Protected before she was found",
+   "dir": "Measured. Read the list entry as a quote. Leave a long beat after \"That was four weeks before anyone found her.\" Slow and quiet for the close. Leave a beat before \"Her last sounding.\" The comment question is warm and direct. Say \"This has been Last Sounding\" simply, with no flourish.",
+   "paras": [
+    "On the thirtieth of March, twenty twenty-six, a new British order came into force under the Protection of Military Remains Act. It renewed Britain's list of protected military wrecks, and it added twenty new names.",
+    "One of the new names was \"U S C G Tampa, twenty-sixth September, nineteen eighteen.\"",
+    "That was four weeks before anyone found her.",
+    "Britain had already listed her as a protected military wreck, before she had been seen. In the United States, the Coast Guard says it intends to have the site recognised as a war grave.",
+    "She sank in under three minutes on the twenty-sixth of September, nineteen eighteen. She was found on the twenty-sixth of April, twenty twenty-six. That is a hundred and seven years and seven months.",
+    "For most of that time, she was a name on a memorial, a grave in a Welsh churchyard, and a brass plate from a beach at Porthcawl.",
+    "Now she has a place again. Her last sounding: more than three hundred feet, about fifty miles off Newquay.",
+    "If someone in your family served in the Coast Guard, or at sea in the First World War, tell us about them in the comments. We read every one.",
+    "This has been Last Sounding."
+   ]
+  }
+ ]
+}
