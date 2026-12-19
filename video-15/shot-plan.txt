@@ -27,9 +27,9 @@ G|-|to understand why anyone would switch|photo; file=colour1898; z=1.0>1.14; fx
 G|-|the american falls drop about a|section; mode=drop
 G|-|that rock came down in pieces|photo; file=brink; z=1.0>1.1
 G|-|there was a big rockfall in|photo; file=canadian1908; z=1.0>1.06; news=TERRIFIC DETONATION MARKS SLIDE OF NIAGARA FALLS ROCK; paper=EVENING STAR, WASHINGTON; date=MONDAY, JANUARY 19, 1931
-G|-|then in july nineteen fifty four|photo; file=prospect1901; z=1.0>1.1; note=PROSPECT POINT, ABOUT 1901
-G|-|wire reports put it at about|photo; file=prospect1910; z=1.0>1.08; big=185,000 TONS; sub=OF ROCK, 28 JULY 1954; src=UNITED PRESS AND A SECOND WIRE REPORT, 29 JULY 1954; kind=RECORD
-G|-|one of them said most of|flow; n=9; z=1.0>1.1
+G|-|then in july nineteen fifty four|photo; file=prospect1910; z=1.0>1.1; note=PROSPECT POINT, 1905 TO 1920
+G|-|wire reports put it at about|photo; file=canadian1910; z=1.0>1.08; big=185,000 TONS; sub=OF ROCK, 28 JULY 1954; src=UNITED PRESS AND A SECOND WIRE REPORT, 29 JULY 1954; kind=RECORD
+G|-|one of them said most of|photo; file=prospect1901; z=1.12>1.24; fx=0.3; quote=most of the well known observation area, Prospect Point, and a huge pie-shaped chunk of the American Falls itself; hl=a huge pie-shaped chunk; src=WIRE REPORT, KEY WEST CITIZEN, 29 JULY 1954 (LIBRARY OF CONGRESS)
 G|-|the same report said countless visitors|photo; file=prospect1908; z=1.0>1.1
 G|-|a report to both governments in|photo; file=canadian1910; z=1.0>1.06; items=1931:JANUARY|1954:JULY|1959:DECEMBER; head=THREE BIG ROCKFALLS; src=IJC REPORT TO GOVERNMENTS, 1975; kind=RECORD; qr=corner
 G|-|by then it says the water|section; mode=plunge
@@ -72,9 +72,9 @@ G|-|but the real question was still|flow; n=6; z=1.0>1.1
 == 5
 G|-|question two on our ballot is|flow; n=7; z=1.0>1.08; bh=OUR BALLOT  ·  QUESTION 2; bq=Is the cliff safe?; bo=Yes|No|Nobody knows yet; bm=pen
 G|-|for about five months the engineers|flow; n=7; z=1.1>1.0; fx=0.4
-G|-|they drilled holes deep into the|flow; n=5; z=1.0>1.1
+G|-|they drilled holes deep into the|flow; n=5; z=1.0>1.1; alt=7
 G|-|the commission's report counts forty six|flow; n=6; z=1.0>1.08; big=46 HOLES; sub=NEARLY 5,000 FEET OF DRILLING (4,882 FT); src=IJC REPORT TO GOVERNMENTS, 1975; kind=DATA
-G|-|they ran pressure tests and tracer|flow; n=5; z=1.12>1.0; fx=0.4
+G|-|they ran pressure tests and tracer|flow; n=5; z=1.12>1.0; fx=0.4; alt=6
 G|-|they mapped the cracks and joints|section; mode=instruments
 G|-|they measured the rock pile too|section; mode=talus
 G|-|and they found weak spots the|photo; file=prospect1901; z=1.08>1.0; quote=The study undertaken during that time revealed areas of questionable stability, particularly in the vicinity of Prospect Point.; hl=areas of questionable stability
@@ -128,7 +128,7 @@ G|-|the board also looked at the|photo; file=canadian1910; z=1.08>1.0
 G|-|that would mean holding the cliff|stabilise
 G|-|the commission's verdict on that idea|photo; file=belowcolour; z=1.0>1.1; quote=would create, on a grand scale, an artificial waterfall in a formal park.; hl=an artificial waterfall in a formal park
 G|-|and the public their opinion had|flow; n=14; z=1.1>1.0; items=1967:MOST WANTED WORK DONE|1972:THE WINTER SCENE RAISED|1975:MOST SAID LEAVE IT; head=THE PUBLIC HEARINGS; src=IJC REPORT TO GOVERNMENTS, 1975; kind=RECORD
-G|-|a few even saw the dry|flow; n=8; z=1.0>1.1; quote=a potential and unique tourist attraction; hl=unique tourist attraction
+G|-|a few even saw the dry|flow; n=8; alt=1; z=1.0>1.1; quote=a potential and unique tourist attraction; hl=unique tourist attraction
 G|-|by the hearing of nineteen seventy|photo; file=winter1900; z=1.0>1.1; note=THE WINTER SCENE: THE AMERICAN FALLS, ABOUT 1900
 G|-|by the last hearing in march|flow; n=14; z=1.0>1.08; fx=0.6
 G|-|those hearings were small the report|photo; file=bridge1890; z=1.1>1.0; quote=the number of participants at the public hearings was a disappointment to the Commission; hl=a disappointment

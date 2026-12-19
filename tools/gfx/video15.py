@@ -223,7 +223,7 @@ PHOTOS = {
 }
 USACE_DIR = os.path.join(V15, 'photos', 'usace')
 # 1969 photographs (U.S. Army Corps of Engineers): until the owner adds them, a Flow image stands in, labelled as such.
-USACE = {'dry1': (4, 'THE DRY AMERICAN FALLS, 1969'), 'dry2': (1, 'THE DRY AMERICAN FALLS, 1969'), 'dry3': (8, 'THE DRY CHANNEL, 1969')}
+USACE = {'dry1': (4, 'THE DRY AMERICAN FALLS, 1969'), 'dry2': (1, 'THE DRY AMERICAN FALLS, 1969'), 'dry3': (7, 'THE DRY AMERICAN FALLS, 1969')}
 USACE_LINE = '  ·  U.S. ARMY CORPS OF ENGINEERS, BUFFALO DISTRICT  ·  PUBLIC DOMAIN'
 
 
@@ -494,7 +494,13 @@ def pic_shot(cr, t, d, kv, key):
 
 
 def photo_shot(cr, t, d, kv): pic_shot(cr, t, d, kv, kv['file'])
-def flow_shot(cr, t, d, kv): pic_shot(cr, t, d, kv, 'flow:' + kv['n'])
+REROLL = {5, 8, 9}   # wrong landscape (mountains, desert canyon): not shown until replaced
+
+
+def flow_shot(cr, t, d, kv):
+    n = int(kv['n'])
+    if n in REROLL and kv.get('alt'): n = int(kv['alt'])
+    pic_shot(cr, t, d, kv, 'flow:%d' % n)
 
 
 def dark_shot(cr, t, d, kv):
@@ -514,7 +520,9 @@ def pair_shot(cr, t, d, kv):
             s = max(bw / iw, bh / ih) * (1.0 + 0.04 * ease(t / d)); cw, ch = bw / s, bh / s
             cut = im.transform((int(bw), int(bh)), Image.EXTENT, ((iw - cw) / 2, (ih - ch) / 2, (iw + cw) / 2, (ih + ch) / 2), Image.BICUBIC)
             cr.save(); cr.rectangle(x0, 0, bw, bh); cr.clip(); cr.set_source_surface(surf_from_pil(cut), x0, 0); cr.paint_with_alpha(a); cr.restore()
-        font(cr, SANS, 30, True); cr.set_source_rgba(*MIST, a); ctext(cr, kv.get('llab' if k == 0 else 'rlab', ''), x0 + W / 4, 120, 4)
+        lab = kv.get('llab' if k == 0 else 'rlab', ''); font(cr, SANS, 30, True); lw = tw(cr, lab, 4)
+        cr.set_source_rgba(*NIGHT, 0.7 * a); rrect(cr, x0 + W / 4 - lw / 2 - 24, 78, lw + 48, 60, 6); cr.fill()
+        cr.set_source_rgba(*MIST, a); ctext(cr, lab, x0 + W / 4, 120, 4)
     vignette(cr, 0.4)
     font(cr, SERIF, 54, True); cr.set_source_rgba(*MIST, ease(seg(t, 1.8, 2.4))); ctext(cr, 'The same waterfall.', W / 2, H - 170)
     kinds = {s[1] for s in (L, R) if s}

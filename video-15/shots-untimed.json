@@ -164,7 +164,7 @@
   "kind": "G",
   "style": "-",
   "cue": "then in july nineteen fifty four",
-  "desc": "photo; file=prospect1901; z=1.0>1.1; note=PROSPECT POINT, ABOUT 1901",
+  "desc": "photo; file=prospect1910; z=1.0>1.1; note=PROSPECT POINT, 1905 TO 1920",
   "optional": false,
   "gid": "G17",
   "word": 80
@@ -174,7 +174,7 @@
   "kind": "G",
   "style": "-",
   "cue": "wire reports put it at about",
-  "desc": "photo; file=prospect1910; z=1.0>1.08; big=185,000 TONS; sub=OF ROCK, 28 JULY 1954; src=UNITED PRESS AND A SECOND WIRE REPORT, 29 JULY 1954; kind=RECORD",
+  "desc": "photo; file=canadian1910; z=1.0>1.08; big=185,000 TONS; sub=OF ROCK, 28 JULY 1954; src=UNITED PRESS AND A SECOND WIRE REPORT, 29 JULY 1954; kind=RECORD",
   "optional": false,
   "gid": "G18",
   "word": 88
@@ -184,7 +184,7 @@
   "kind": "G",
   "style": "-",
   "cue": "one of them said most of",
-  "desc": "flow; n=9; z=1.0>1.1",
+  "desc": "photo; file=prospect1901; z=1.12>1.24; fx=0.3; quote=most of the well known observation area, Prospect Point, and a huge pie-shaped chunk of the American Falls itself; hl=a huge pie-shaped chunk; src=WIRE REPORT, KEY WEST CITIZEN, 29 JULY 1954 (LIBRARY OF CONGRESS)",
   "optional": false,
   "gid": "G19",
   "word": 103
@@ -554,7 +554,7 @@
   "kind": "G",
   "style": "-",
   "cue": "they drilled holes deep into the",
-  "desc": "flow; n=5; z=1.0>1.1",
+  "desc": "flow; n=5; z=1.0>1.1; alt=7",
   "optional": false,
   "gid": "G56",
   "word": 26
@@ -574,7 +574,7 @@
   "kind": "G",
   "style": "-",
   "cue": "they ran pressure tests and tracer",
-  "desc": "flow; n=5; z=1.12>1.0; fx=0.4",
+  "desc": "flow; n=5; z=1.12>1.0; fx=0.4; alt=6",
   "optional": false,
   "gid": "G58",
   "word": 61
@@ -1054,7 +1054,7 @@
   "kind": "G",
   "style": "-",
   "cue": "a few even saw the dry",
-  "desc": "flow; n=8; z=1.0>1.1; quote=a potential and unique tourist attraction; hl=unique tourist attraction",
+  "desc": "flow; n=8; alt=1; z=1.0>1.1; quote=a potential and unique tourist attraction; hl=unique tourist attraction",
   "optional": false,
   "gid": "G106",
   "word": 139
