@@ -43,7 +43,7 @@ NOAA Ocean Explorer and PADI (diving depths)
 
 Pictures
 USS Houston, about 1930: U.S. Navy photo NH 53586, Naval History and Heritage Command (U.S. government work).
-Everything else is drawn by Last Sounding: the maps (Natural Earth data), diagrams, ship drawings, sonar pictures and seabed scenes. The ship drawings are simplified outlines, not plans of the real ships. The sonar and seabed pictures are reconstructions, not survey images. No map shows a wreck's position. No picture in this film is AI-generated.
+Everything else is drawn by Last Sounding: the maps (Natural Earth data), diagrams, ship drawings, sonar pictures and seabed scenes. The ship drawings are simplified outlines, not plans of the real ships. The sonar and seabed pictures are reconstructions, not survey images. No map shows a wreck's position. No picture in this film is AI-generated. The thumbnail is an AI illustration, not a photo of the wrecks.
 
 Narration in this film uses an AI-generated voice.
 
@@ -76,7 +76,11 @@ Battle of the Java Sea, Java Sea wrecks, De Ruyter wreck, HNLMS De Ruyter, HNLMS
 
 ## Thumbnail
 
-`thumbnail.jpg`, text **UP TO 95% GONE**. Channel-drawn: the film's simplified cruiser outline, dashed, on a dark seabed, with two small sections left. No photo, no AI picture. Small line: "DE RUYTER · JAVA · THE JAVA SEA". Made with `tools/thumb_v04.py`.
+**Use `thumbnail-ai.jpg`** (owner's choice, 19 Dec): an AI illustration, a wreck marked "2008" beside the empty, dashed outline marked "2016", with **UP TO 95% GONE**. Of the two AI versions the owner made, this is the darker one: the text and dashed outline stand out more, and it looks like deep water. Two changes for the channel's "honest thumbnails" rule:
+- **"UP TO"** added above "95% GONE";
+- a small **ILLUSTRATION** label, bottom-left, so the "2008" picture isn't taken for real footage of the wreck. The description says the thumbnail is an AI illustration.
+
+Backup: `thumbnail.jpg`, channel-drawn: the film's simplified cruiser outline, dashed, on a dark seabed, with two small sections left. No photo, no AI picture. Small line: "DE RUYTER · JAVA · THE JAVA SEA". Made with `tools/thumb_v04.py`.
 
 "Up to 95%" matches the official figure (5–15% left of three wrecks). A Dutch report estimates about 5% of the De Ruyter wreck is left.
 
