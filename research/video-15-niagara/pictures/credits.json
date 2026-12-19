@@ -1,0 +1,102 @@
+{
+  "downloaded": "2026-12-19",
+  "note": "All files are the Library of Congress 1024 px 'v' JPEG service copies, downloaded from tile.loc.gov. Each item page states 'No known restrictions on publication.' All are Detroit Publishing Co. photographs made before 1929. Credit every one in the description.",
+  "files": [
+    {
+      "file": "loc-det-4a12396-american-falls-c1905.jpg",
+      "title": "American Falls, Niagara Falls",
+      "date": "c1905",
+      "maker": "Detroit Publishing Co. (no. 018292)",
+      "item_page": "https://www.loc.gov/item/2016799871/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a12000/4a12300/4a12396v.jpg",
+      "reproduction_number": "LC-DIG-det-4a12396",
+      "rights": "No known restrictions on publication.",
+      "credit": "Library of Congress, Prints & Photographs Division, Detroit Publishing Company Collection, LC-DIG-det-4a12396",
+      "use": "Frontal view from the Canadian side with a Maid of the Mist boat. Best 'flowing' match for the 1969 dry photograph."
+    },
+    {
+      "file": "loc-det-4a31781-american-falls-from-canadian-shore-c1898-colour.jpg",
+      "title": "Niagara, American Falls from Canadian shore",
+      "date": "c1898",
+      "maker": "Detroit Photographic Co. (catalogue album, no. 53258)",
+      "item_page": "https://www.loc.gov/item/2016794136/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/det/4a30000/4a31000/4a31700/4a31781v.jpg",
+      "reproduction_number": "LC-DIG-det-4a31781",
+      "rights": "No known restrictions on publication.",
+      "credit": "Library of Congress, Prints & Photographs Division, Detroit Publishing Company Collection, LC-DIG-det-4a31781",
+      "use": "Colour (photochrom-style) frontal view. Before the 1931 rockfall."
+    },
+    {
+      "file": "loc-det-4a28381-american-falls-from-canadian-shore-c1908.jpg",
+      "title": "American Falls from Canadian shore, Niagara",
+      "date": "c1908",
+      "maker": "Detroit Publishing Co. (no. 0871)",
+      "item_page": "https://www.loc.gov/item/2016818531/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a28000/4a28300/4a28381v.jpg",
+      "reproduction_number": "LC-D428-871 (b&w glass neg.)",
+      "rights": "No known restrictions on publication.",
+      "credit": "Library of Congress, Prints & Photographs Division, Detroit Publishing Company Collection, LC-D428-871",
+      "use": "Frontal view, wide."
+    },
+    {
+      "file": "loc-det-4a18800-american-falls-from-canadian-shore-1905-1920.jpg",
+      "title": "[American Falls from Canadian shore, Niagara Falls, N.Y.]",
+      "date": "between 1905 and 1920",
+      "maker": "Detroit Publishing Co. (no. 036847)",
+      "item_page": "https://www.loc.gov/item/2016810424/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a18000/4a18800/4a18800v.jpg",
+      "reproduction_number": "LC-DIG-det-4a18800",
+      "rights": "No known restrictions on publication.",
+      "credit": "Library of Congress, Prints & Photographs Division, Detroit Publishing Company Collection, LC-DIG-det-4a18800",
+      "use": "Frontal view. The top edge of the glass negative is damaged: crop the sky."
+    },
+    {
+      "file": "loc-det-4a18796-falls-from-prospect-point-1905-1920.jpg",
+      "title": "[Niagara Falls from Prospect Point, Niagara Falls, N.Y.]",
+      "date": "between 1905 and 1920",
+      "maker": "Detroit Publishing Co. (no. 036843)",
+      "item_page": "https://www.loc.gov/item/2016810421/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a18000/4a18700/4a18796v.jpg",
+      "reproduction_number": "LC-DIG-det-4a18796",
+      "rights": "No known restrictions on publication.",
+      "credit": "Library of Congress, Prints & Photographs Division, Detroit Publishing Company Collection, LC-DIG-det-4a18796",
+      "use": "Prospect Point as it was before the 1954 rockfall (the point that fell). Check the angle before saying so on screen."
+    },
+    {
+      "file": "loc-det-4a19727-brink-of-american-falls-1900-1910.jpg",
+      "title": "[Niagara Falls, N.Y., brink of the American Falls]",
+      "date": "between 1900 and 1910",
+      "maker": "Detroit Publishing Co. (no. 039440)",
+      "item_page": "https://www.loc.gov/item/2016795636/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a19000/4a19700/4a19727v.jpg",
+      "reproduction_number": "LC-DIG-det-4a19727",
+      "rights": "No known restrictions on publication.",
+      "credit": "Library of Congress, Prints & Photographs Division, Detroit Publishing Company Collection, LC-DIG-det-4a19727",
+      "use": "The crest seen from the edge. Good for 'the water goes over this lip'."
+    },
+    {
+      "file": "loc-ppmsca-17830-american-falls-photochrom-c1900.jpg",
+      "title": "[American Falls, Niagara]",
+      "date": "c1900",
+      "maker": "Detroit Publishing Co. (photochrom no. 0045)",
+      "item_page": "https://www.loc.gov/item/2008676330/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/17800/17830v.jpg",
+      "reproduction_number": "LC-DIG-ppmsca-17830",
+      "rights": "No known restrictions on publication.",
+      "credit": "Library of Congress, Prints & Photographs Division, Photochrom Print Collection, LC-DIG-ppmsca-17830",
+      "use": "Colour view from below, with boulders. LOC note: the print's own title ('Horseshoe Fall, Niagara') misidentifies the waterfall; LOC staff identify it as the American Falls."
+    },
+    {
+      "file": "loc-det-4a03933-american-falls-from-goat-island-winter-c1900.jpg",
+      "title": "American Falls from Goat Island, Niagara",
+      "date": "c1900",
+      "maker": "Detroit Publishing Co. (no. 04391)",
+      "item_page": "https://www.loc.gov/item/2016799245/",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a03000/4a03900/4a03933v.jpg",
+      "reproduction_number": "LC-DIG-det-4a03933",
+      "rights": "No known restrictions on publication.",
+      "credit": "Library of Congress, Prints & Photographs Division, Detroit Publishing Company Collection, LC-DIG-det-4a03933",
+      "use": "Winter ice on the rocks: fits the IJC's 'majestic winter appearance of ice' reason for leaving the talus."
+    }
+  ]
+}
