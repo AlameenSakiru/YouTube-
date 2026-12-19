@@ -316,10 +316,6 @@ We're not saying this ship had anything to do with De Ruyter or Java. What it sh
 
 [PAUSE]
 
-> VISUAL: 06j+ · Dark card: why go to that much trouble?
-
-But why would anyone go to that much trouble?
-
 ## 07 · LOG ENTRY · 1945
 
 > VISUAL: 07a · DIAGRAM: what a cruiser is made of, steel, copper, bronze

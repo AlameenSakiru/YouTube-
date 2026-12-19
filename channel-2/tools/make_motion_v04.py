@@ -1,7 +1,7 @@
 """Motion clip for Last Sounding video 04 (3840x2160, 30 fps, H.264).
 
 usage: python3 make_motion_v04.py OUT_DIR
-Writes OUT_DIR/motion/v01_sounding-line_18s.mp4: the opening. A sounding line
+Writes OUT_DIR/motion/v01_sounding-line_14s.mp4: the opening. A sounding line
 drops through dark water to the seabed, "more than sixty metres down" in the
 Java Sea. No ship, no wreck, no diver: the depth is the only fact the clip
 shows. Labelled ILLUSTRATION. Same drawing as video 03's opening, with a scale
@@ -47,10 +47,11 @@ def build(out):
     depth = mv.text_layer([("MORE THAN 60 METRES", font(COND, 56), mv.PALE, 12, 0)], lx, ly - 130)
     card = mv.text_layer([("The Java Sea", font(SERIF, 150), mv.PALE, 0, 0),
                           ("NOVEMBER 2016", font(COND, 66), mv.WARM, 14, 120)], 620, 640)
-    # the film's first frame: fades up from black. The clip runs under the first two lines (about 17 s);
-    # the line lands as the narration reaches "more than sixty metres down"
-    mv.sounding_line(os.path.join(mdir, "v01_sounding-line_18s.mp4"), 18.0, 0.6, 15.0, card,
-                     [(15.3, depth)], card_t=0.8, fade_in=True)
+    # the film's first frame: fades up from black. Timed to the recorded voice: the clip runs under
+    # the first four lines (about 14 s) and the line lands as the narration reaches
+    # "more than sixty metres down" (12.0 s)
+    mv.sounding_line(os.path.join(mdir, "v01_sounding-line_14s.mp4"), 14.0, 0.6, 11.9, card,
+                     [(12.1, depth)], card_t=0.8, fade_in=True)
 
 
 if __name__ == "__main__":

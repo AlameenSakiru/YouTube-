@@ -381,6 +381,12 @@ class Aligner:
                 best, bj = r, j
         if bj is None or best < 0.5:
             return None, best
+        # A partial match also scores well a word or two early, where the window still holds the
+        # matched words: anchor on the first word that really matched, not the window's start.
+        sm = difflib.SequenceMatcher(None, target, self.words[bj:bj + len(target)])
+        first = next((m for m in sm.get_matching_blocks() if m.size), None)
+        if first is not None and first.b > first.a:
+            bj += first.b - first.a      # transcript has extra words in front: skip them
         self.cur = bj + 1
         return self.times[bj], best
 

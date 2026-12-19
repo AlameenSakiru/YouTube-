@@ -29,7 +29,7 @@ SECTIONS = [
     ("04", "1 DECEMBER 2002", "The ships were there"),
     ("05", "JUNE 2019", "What was left"),
     ("06", "MAY 2023", "How you steal a warship"),
-    ("07", "1945", "What they were worth"),
+    ("07", "1945", "Why go to that much trouble?"),
     ("08", "1 MARCH 1942", "Not just two ships"),
     ("09", "14 OCTOBER 2019", "Who did it?"),
     ("10", "DECEMBER 2026", "What's left"),

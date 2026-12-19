@@ -39,7 +39,7 @@ OPEN_CARD = False  # open on the sounding line and the voice at once; chapter 01
 
 SHOTS = [
     # 01
-    ("01a ·", [M("motion/v01_sounding-line_18s.mp4")]),
+    ("01a ·", [M("motion/v01_sounding-line_14s.mp4")]),
     ("01b ·", [C("c01_gone")]),
     ("01c ·", [C("c01_de-ruyter-profile")]),
     ("01d ·", [C("c01_nov-2016"), C("c01_theo-81")]),
@@ -95,7 +95,6 @@ SHOTS = [
     ("06h ·", [C("c06_grab-ship"), C("c06_shells")]),
     ("06i ·", [C("c06_again")]),
     ("06j ·", [C("c06_not-linked"), C("c06_grab-ship")]),
-    ("06j+ ·", [C("c06_why")]),
     # 07
     ("07a ·", [C("c07_metals")]),
     ("07b ·", [C("c07_weight")]),
