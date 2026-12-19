@@ -16,7 +16,8 @@ They Found a Lost Ship in Lake Huron. They Couldn't Read Her Name.
 ## Thumbnails
 
 - **First choice (the user's, 18 Dec):** `thumbnails/thumb-4-dont-scrape-it-nameboard-noaa.jpg`: NOAA's real 2011 photo of the Kyle Spangler's nameboard under its mussel crust, DON'T / SCRAPE IT, red arrow on the nameboard. Public domain (NOAA Thunder Bay National Marine Sanctuary); the same photo is in the film at 6:56 and 12:18, where NOAA explains that divers brushing the mussels away wore down the carved letters. It is the Kyle Spangler, not the Africa; the thumbnail does not claim otherwise.
-- **Test & Compare with:** `thumb-2-dont-scrape-it-diver.jpg` (a diver brushing a mussel crust) and `thumb-1-dont-scrape-it-stern.jpg` (the crusted stern). Spare: `thumb-3-dont-scrape-it-wreck.jpg`.
+- **Test & Compare with (the user's, 19 Dec):** `thumbnails/thumb-5-her-name-is-hidden.jpg`: an AI illustration of the wreck (labelled ILLUSTRATION on the thumbnail), mussels crusting the stern where her name would be, an ROV on its cable lighting it, HER NAME IS HIDDEN. True to the sources: the first pictures were taken by "a small underwater robot on a cable" (Canadian Geographic; AP: "a robot vehicle"), and the stern that carries the name is crusted over. Note: the real site was "fully carpeted" (AP); the illustration shows the crust mostly on the stern.
+- **Spares:** `thumb-2-dont-scrape-it-diver.jpg` (a diver brushing a mussel crust), `thumb-1-dont-scrape-it-stern.jpg` (the crusted stern), `thumb-3-dont-scrape-it-wreck.jpg`.
 - Thumbnails 1 to 3 are Flow illustrations, without the ILLUSTRATION tag on the thumbnail (the user's choice; YouTube does not require it). The video labels every AI picture.
 
 ## Description
