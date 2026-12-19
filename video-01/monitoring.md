@@ -24,6 +24,9 @@ Change one thing at a time and wait 48 hours before judging it, so we know what 
 |---|---|---|
 | Views per hour rising; "Browse features" and "Suggested videos" growing in traffic sources | YouTube is pushing it | Change nothing on video 1. Finish the follow-up video as fast as possible |
 | Click rate under 4% after at least 1,000 impressions | The thumbnail or title is not making people click | Thumbnail first: switch to thumb-b or thumb-c, or run all three in Studio's Test & compare. If still low 48 hours later, change the title (backups below) |
+
+**Updated 19 December 2026 (the owner):** no automatic switch at 4%. Judge the **Home and Suggested** click rate after the first 24 hours, with the traffic-source mix in mind (search and subscriber traffic click more than Browse, and the rate moves a lot in the first hours). Prefer Studio's Test & Compare, which picks the winner by watch time, to switching by hand. This applies to every video's monitoring file that says "same rules as video 1".
+
 | Under 65% still watching at 30 seconds | The opening does not deliver what the thumbnail and title promised, or starts slowly | Find the exact second of the drop on the retention graph. Fix it in the next videos' openings; on video 1, Studio's Editor can trim the start if the drop is in the first seconds |
 | Average view duration under about 6 minutes (40%) | The middle loses people | Find the steep drops on the retention graph and what is on screen at each one. Cut that kind of section from the next scripts. Studio's Editor can cut a section out of video 1 if one part is clearly slow |
 | Very few impressions | YouTube has not tested it widely yet. This is normal for a channel's first video | Keep publishing on schedule. Every new video gives YouTube another chance to find the audience |

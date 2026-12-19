@@ -59,6 +59,7 @@ The timings in the template below are for a 12-minute video. For 15 minutes, giv
 ## The owner's standing choices
 
 - **No Shorts** (the owner, 19 December 2026). Long videos only: do not suggest Shorts, cut-downs or vertical clips. A spike or dip in a retention graph is a lesson for the next long video, not material for a Short.
+- **Judging a title or thumbnail** (the owner, 19 December 2026): no automatic switch at 4% click rate. Judge the Home and Suggested click rate after the first 24 hours, with the traffic-source mix in mind, and prefer Test & Compare (decided by watch time) to switching by hand.
 
 ## Using AI well
 

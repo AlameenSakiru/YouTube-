@@ -1,5 +1,7 @@
 # Video 15: Niagara 1969 (the user's proposal, checked 19 Dec 2026)
 
+**Locked by the user, 19 Dec 2026:** title **"They Shut Off Part of Niagara Falls. Then Came the Sprinklers."** (62 characters; 1969 goes in the thumbnail, description and tags). Thumbnail: the user's "SAME WATERFALL?" (Great-Lakes-Files-15-Same-Waterfall.jpg, not yet seen here: check both photos' sources). The film is built around the sprinkler mystery; target 20 to 23 minutes (about 3,300 to 3,800 words).
+
 The user's research PDF (`Great-Lakes-Files-15-Niagara.pdf`) proposes replacing the Mackinac currents plan with the 1969 dewatering of the American Falls. Recommended title: "Why Engineers Put Sprinklers on Niagara Falls in 1969". Thumbnail text: WHERE'S THE WATER? Mackinac currents moves to a later episode.
 
 ## Quick checks (search results only; nothing below is [O] yet)
