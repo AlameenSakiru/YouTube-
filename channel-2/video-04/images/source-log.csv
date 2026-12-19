@@ -1,0 +1,4 @@
+file,what,credit,licence,source,size,notes
+archive/nh53586.jpg,"USS Houston (CL-30), probably 1930, at the time of her completion","U.S. Navy photo NH 53586, Naval History and Heritage Command",U.S. federal work: 'U.S. Naval Historical Center Photograph',https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/sh-usn/usnsh-h/ca30.htm,740x569,Copied from video-02/images/archive (same file); caption strip cropped
+made/*,"Maps, diagrams, ship drawings, sonar pictures, seabed scenes, cards and the opening clip",Last Sounding,Channel-made,tools/make_cards_v04.py; tools/make_maps_v04.py; tools/make_motion_v04.py,3840x2160,Maps use Natural Earth data (public domain). No AI. No wreck positions.
+made/motion/v00_sting_3s.mp4,Channel sting,Last Sounding,Channel-made,video-03/images/made/motion,3840x2160,Copied from film 03
