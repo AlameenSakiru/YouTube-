@@ -1,0 +1,183 @@
+{
+ "video": 4,
+ "title": "How Do You Steal Two WWII Warships From the Ocean Floor?",
+ "folder": "channel-2/video-04/voice",
+ "voice": "The Last Sounding narrator: the same saved voice you used for videos 01, 02 and 03 (made from the prompt in channel-2/branding/voice-design-prompt.md, a measured British male, mid-fifties). Use the same settings as video 03 so the films sound like one channel. Calm, authoritative and investigative: never hyped.",
+ "pronNote": "These are the words an AI voice is most likely to say wrong. If a word comes out wrong, type it the way the last column shows and generate that paragraph again.",
+ "pron": [
+  [
+   "De Ruyter",
+   "duh ROY-ter",
+   "Duh Royter"
+  ],
+  [
+   "Doorman",
+   "DOOR-mahn",
+   "Door-mahn"
+  ],
+  [
+   "Karel",
+   "KAH-rel",
+   "Kah-rel"
+  ],
+  [
+   "Theo",
+   "TAY-oh",
+   "Tay-oh"
+  ],
+  [
+   "Kortenaer",
+   "KOR-tuh-nar",
+   "Kor-tuh-nar"
+  ],
+  [
+   "Java",
+   "JAH-vuh",
+   "Already spelled for the ear"
+  ],
+  [
+   "Banten",
+   "BAHN-ten",
+   "Bahn-ten"
+  ],
+  [
+   "Johor",
+   "joh-HOR",
+   "Jo-hor"
+  ],
+  [
+   "Chuan Hong",
+   "CHWAHN HONG",
+   "Chwahn Hong"
+  ],
+  [
+   "Denlay",
+   "DEN-lay",
+   "Den-lay"
+  ],
+  [
+   "Den Helder",
+   "den HEL-der",
+   "Den Hel-der"
+  ],
+  [
+   "O sixteen, K seventeen",
+   "the letters O and K, then the numbers",
+   "Already spelled for the ear"
+  ],
+  [
+   "Perch, Perth",
+   "two different names: PURCH (the submarine), PURTH (the Australian cruiser)",
+   "Already spelled for the ear"
+  ]
+ ],
+ "done": [
+  "Every number, year and date is written out in words, so the AI reads them the way a person would. Subtitles and on-screen text use the normal spellings.",
+  "Three dots are not used. Each section's \"How to read it\" line says where to leave a beat, and longer pauses are added in the edit.",
+  "The only asks are at the very end (section 10): the comment question, then subscribe. There is no ask anywhere else.",
+  "Quotes (the joint report, the Dutch ministry) are set up to be read as quotes: a little slower, without acting them.",
+  "No sound effects, music or tags go into the voice. Water sound and music are added in the edit."
+ ],
+ "titles": [
+  "The disappearance",
+  "The wrong place?",
+  "The man who came looking",
+  "The ships were there",
+  "What was left",
+  "How you steal a warship",
+  "What they were worth",
+  "Not just two ships",
+  "Who did it?",
+  "What's left"
+ ],
+ "dirs": [
+  "Quiet and close, like opening a case file. Even through the facts. Leave a beat after \"She wasn't there.\" Let \"One of them was as ordinary as a length of rope\" land softly. Read the three questions plainly: promises, not a trailer.",
+  "Calm and reasonable, as if answering a fair objection. A touch firmer on \"These are certainly the shipwrecks\": read it as a quote, a little slower. Let the last line land: \"And now, almost all of them had gone.\"",
+  "Warm, steady and respectful: this is a portrait of a father and a son. Even and unhurried on the battle and the figures; never dramatic. Leave a beat after \"Theo was six years old when his father died.\"",
+  "Curious and clear. Explain the diving plainly, like a good teacher. A slight lift on \"That's longer than three football pitches.\" Firm and quiet on \"In 2008, the ships were there. Eight years later, they weren't.\"",
+  "Investigative, slowing a little for each clue: the trenches, the holes, the metal, the rope. Read the investigators' caution evenly. Leave a beat before \"So, how do you steal a warship?\"",
+  "The heart of the film: clear and confident, like walking someone through a method. \"That was the key.\" gets its own small beat. Read the Chuan Hong paragraphs as plain fact. Gentle and fair on \"We're not saying this ship had anything to do with De Ruyter or Java.\"",
+  "Matter-of-fact about money and metal. A hint of a raised eyebrow on \"a more exotic explanation\", then plain and fair. Even on the radiation dates.",
+  "Steady, a little sombre, listing the ships one by one without rushing. Warmer on the USS Houston paragraph: it points to our earlier film.",
+  "Measured and serious. Read the ministry's words as a quote. No accusation in the voice anywhere. Slow down on the last paragraph and give each sentence its own weight.",
+  "Slowest of all, and quiet. Leave a beat after \"He called it sad.\" and after \"And then they disappeared a second time.\" The list (\"A few sections of steel...\") is read slowly, one item at a time. Then warm and simple for the comment question and the subscribe line."
+ ],
+ "replace": [
+  [
+   "Chuan Hong 68",
+   "Chuan Hong sixty-eight"
+  ],
+  [
+   "O 16",
+   "O sixteen"
+  ],
+  [
+   "K XVII",
+   "K seventeen"
+  ],
+  [
+   "3D",
+   "three-D"
+  ],
+  [
+   "U.S. ",
+   "U S "
+  ],
+  [
+   "1941",
+   "nineteen forty-one"
+  ],
+  [
+   "1942",
+   "nineteen forty-two"
+  ],
+  [
+   "1945",
+   "nineteen forty-five"
+  ],
+  [
+   "1963",
+   "nineteen sixty-three"
+  ],
+  [
+   "2002",
+   "two thousand and two"
+  ],
+  [
+   "2006",
+   "two thousand and six"
+  ],
+  [
+   "2007",
+   "two thousand and seven"
+  ],
+  [
+   "2008",
+   "two thousand and eight"
+  ],
+  [
+   "2016",
+   "twenty sixteen"
+  ],
+  [
+   "2017",
+   "twenty seventeen"
+  ],
+  [
+   "2019",
+   "twenty nineteen"
+  ],
+  [
+   "2021",
+   "twenty twenty-one"
+  ],
+  [
+   "2022",
+   "twenty twenty-two"
+  ],
+  [
+   "2023",
+   "twenty twenty-three"
+  ]
+ ]
+}

@@ -86,13 +86,13 @@ Respell these in the voice text if the voice gets them wrong. Keep the normal sp
 ## 01 · LOG ENTRY · NOVEMBER 2016
 
 > VISUAL 0:00–0:30: a new picture every 3–5 seconds. No channel intro, no subscribe ask.
-> - 0:00 Black. Water sound. Then the 2008 survey video of a hull on the seabed, **only with written permission** (ARCHIVE · 2008 SURVEY, credit as agreed). Without permission: a RECONSTRUCTION drawing of a cruiser's outline on the seabed, non-photoreal.
+> - 0:00 Black. Water sound. A sounding line drops through dark water to a drawn cruiser outline on the seabed (RECONSTRUCTION, channel-made, non-photoreal).
 > - 0:04 Archive photo of De Ruyter afloat (ARCHIVE, licence checked). A ruler line runs along the hull: ABOUT 170 M · 558 FT.
 > - 0:08 Chart-paper card: 1942 → 2008. "66 YEARS ON THE SEABED".
 
-In 2008, divers went down into the Java Sea and filmed two warships lying on the seabed, more than sixty metres down. ✓ [JV17 (x): a "limited but systematic video survey" in 2008; JMA21 (x): "recorded on film… two well-preserved wrecks". Depth: PW (x) about 69 m; Theo Doorman's account (x) 65 m]
+In 2008, divers went down into the Java Sea and filmed two warships lying on the seabed, more than sixty metres down. ✓ [JV17 (x): a "limited but systematic video survey" in 2008; JMA21 (x): "recorded on film… two well-preserved wrecks". Depth: PW (x) and Wikipedia (x), 69 m]
 
-One of them was about a hundred and seventy metres long. More than five hundred and fifty feet. Both had been down there for more than sixty years. ✓ [NLGOV (x): about 170 m] ⚠ one source for the length; confirm in FA19 or RCE-MASS
+One of them was about a hundred and seventy metres long. More than five hundred and fifty feet. Both had been down there for more than sixty years. ✓ [NLGOV (x); Wikipedia (x): 170.9 m; Navypedia (x): 170.8 m]
 
 > VISUAL:
 > - 0:16 Card: NOVEMBER 2016. A small expedition boat on chart paper (RECONSTRUCTION). Use a real photo only if the Karel Doorman Fund gives one.
@@ -102,7 +102,7 @@ Eight years later, in November 2016, another expedition went back to the same pl
 
 They went looking for his father's ship first: the Dutch cruiser De Ruyter. ✓ [MAX17 (x): De Ruyter found missing on the expedition's first day; one source for "first"]
 
-When the first sonar pictures came back, they showed a groove in the seabed where she should have been. ✓ [AP report, Nov 2016, via HeraldNet (x) and NewsChannel5 (x): one news chain; the 2016 trip was a "duikexpeditie", a dive expedition: kst 32156 (x)]
+When the first sonar pictures came back, they showed only a groove in the seabed where she should have been. ✓ [AP16 (x): Theo Doorman, "only a groove"; NPR16 and others (x): sonar showed "imprints" of the missing ships; KST (x): a dive expedition]
 
 She wasn't there.
 
@@ -138,7 +138,7 @@ So, could the 2016 expedition have mixed them up? It wouldn't have mattered. Whi
 
 > VISUAL: DOCUMENT card: "these are certainly the shipwrecks of De Ruyter, Java and Kortenaer" · joint verification report, 2017.
 
-In February 2017, Dutch and Indonesian experts met in Jakarta to go through the survey data together. Their joint report didn't hedge. "These," it said, "are certainly the shipwrecks of De Ruyter, Java and Kortenaer." All three, it said, showed signs of salvage, including large trenches and leftover pieces of metal. ✓ [JV17 (x), verbatim; RCE-ID (x): the Jakarta meeting] ⚠ confirm the month and place in JV17
+In February 2017, Dutch and Indonesian experts met in Jakarta to go through the survey data together. Their joint report didn't hedge. "These," it said, "are certainly the shipwrecks of De Ruyter, Java and Kortenaer." All three, it said, showed signs of salvage, including large trenches and leftover pieces of metal. ✓ [JV17 (x), verbatim, report dated 9 Feb 2017; RCE-INV (x): the meeting, 6–9 Feb 2017, Jakarta]
 
 The divers hadn't got the place wrong. The ships had been there. And now, almost all of them had gone.
 
@@ -160,27 +160,26 @@ It went on for hours, into the night. The Allies lost both Dutch cruisers, De Ru
 
 More than nine hundred men died on those three Dutch ships. About three hundred and forty-five on De Ruyter. About five hundred on Java. ✓ [JMA21 (x): 915; Marinemuseum (x): 918 Dutch navy dead in the battle; PW (x), DEV, OLD: 345; SBO (x): 491 of 512; ZLD: 516, so "about five hundred"]
 
-They weren't all Dutch. Among the crews were sailors from Java and the other islands of what was then the Dutch East Indies. ⚠ [academic extract (x); SBO name list (x)]. Confirm in JMA21 or cut. If cut, also cut "and Indonesian" in chapter 10.
+They weren't all Dutch. Among the crews were sailors from Java and the other islands of what was then the Dutch East Indies. ✓ [LEI (x): "a significant number" came from Java and other Indonesian islands; TIRTO (x) and GNFI (x): the Indonesians who died in the battle]
 
 > VISUAL: Slow push-in on the Doorman portrait. Card: THEO DOORMAN · AGED SIX.
 
-Theo was six years old when his father died. ⚠ [owner's MAX Vandaag source; BRON (x): aged 83 in Dec 2018, so born about 1935. Confirm in MAX-TD]
+Theo was six years old when his father died. ✓ [MAX-TD (x): "pas 6 jaar"; BRON (x): aged 83 in Dec 2018]
 
-There's no grave on land for the men of De Ruyter and Java. For more than seventy years, the wrecks were their grave. A Dutch newspaper put it simply when they vanished: Doorman's grave had disappeared from the Java Sea. ✓ [RD (x): "Doormans graf verdween uit de Javazee"; RCE19 (x): war graves]
+There's no grave on land for the men who died on De Ruyter and Java. For more than seventy years, the wrecks were their grave. A Dutch newspaper put it simply when they vanished: Doorman's grave had disappeared from the Java Sea. ✓ [RD (x): "Doormans graf verdween uit de Javazee"; RCE19 (x): war graves]
 
 In 2016, at eighty-one, Theo joined an expedition organised by the Karel Doorman Fund, a Dutch naval foundation named after his father. It was going to record and film the wrecks ahead of the battle's seventy-fifth anniversary. The documentary made about the trip called it his first and last journey to the place where his father died. ✓ [MAX17 (x); MS16 (x); LS16 (x): the Fund hoped to capture video. "First and last": MAX17, attributed]
 
 ## 04 · LOG ENTRY · 1 DECEMBER 2002
 
-> VISUAL: Card: 1 DECEMBER 2002. A DIAGRAM of side-scan sonar: a boat towing a sensor, a fan of sound sweeping the seabed. Then a sonar-style drawing of a hull shape (RECONSTRUCTION). Use a real sonar image only with permission.
+> VISUAL: Card: 1 DECEMBER 2002. A DIAGRAM of side-scan sonar: a boat towing a sensor, a fan of sound sweeping the seabed. Then a sonar-style drawing of a hull shape (RECONSTRUCTION, channel-made).
 
 How do we know the ships were ever there to take? Because divers found them, and filmed them.
 
-On the first of December 2002, a team of wreck divers on the dive boat Empress found the two cruisers with side-scan sonar. One of the divers was Kevin Denlay. ✓ [PW (x): 1 Dec 2002, MV Empress, Denlay; LS16 (x): 2002; HA (x): Denlay interview] ⚠ Outside (x) says first found 2001, surveyed 2002. Check in JV17
+On the first of December 2002, a team of wreck divers on the dive boat Empress found the two cruisers with side-scan sonar. One of the divers was Kevin Denlay. ✓ [PW (x): 1 Dec 2002, MV Empress, Denlay; Wikipedia (x): 1 Dec 2002; LS16 (x): 2002; HA (x): Denlay interview]
 
 These were hard dives. Most sport divers stay above forty metres. Going deeper takes special breathing gas and long decompression stops on the way back up. So only a few people ever saw these ships. ✓ [NOAA Ocean Explorer (x) and PADI (x): 40 m recreational limit; Wikipedia "Deep diving" (x): special gas mixes below about 60 m]
 
-The larger wreck was sitting upright, leaning over at about thirty degrees. The other lay on her side. ✓ [JV17 (x): "intact and upright, tilted to starboard at approximately 30 degrees"; Java on her starboard side] ⚠ one source; JV17 uses the historical names, so check which wreck it means
 
 > VISUAL: DIAGRAM: the two cruisers drawn to scale, end to end, beside three football pitches. Labels: DE RUYTER · ABOUT 170 M (558 FT) · JAVA · ABOUT 155 M (509 FT).
 
@@ -188,15 +187,14 @@ They were big ships. Laid end to end, the two cruisers would have stretched more
 
 Over the next few years, small things started to go missing: portholes, brass fittings, ship's bells. Sadly, that happens on wrecks that divers can reach. ✓ [OUT (x); Dutch news (x): portholes, brass and bells taken over the years]
 
-A Dutch government letter later said bells bearing the names of Java and De Ruyter had turned up in places as far apart as an auction house in Australia and the war cemetery in Surabaya. ⚠ [KAMER (x): a letter to parliament, one source, attributed. Read it, and check the bells left the wrecks before 2016]
 
-> VISUAL: The 2008 survey video only with written permission (ARCHIVE · 2008 SURVEY). Otherwise a DOCUMENT card: "a limited but systematic video survey" · 2008, as described in the 2017 verification report.
+> VISUAL: DOCUMENT card: "a limited but systematic video survey" · 2008, as described in the 2017 verification report. Behind it, the drawn hull outline from the opening, whole.
 
 Then, in 2008, another team made a careful video survey of the wrecks. The pictures showed two well-preserved ships. ✓ [JV17 (x); JMA21 (x)]
 
 That's what makes this story so hard to explain away. In 2008, the ships were there. Eight years later, they weren't.
 
-Taking a porthole is one thing. Anyone with a wrench can do that. Taking two whole cruisers, thousands of tonnes of steel, from seventy metres down is something else entirely.
+Taking a porthole is one thing. Anyone with a wrench can do that. Taking two whole cruisers, thousands of tonnes of steel, from nearly seventy metres down is something else entirely.
 
 [PAUSE]
 
@@ -206,31 +204,26 @@ So when investigators went back down, what did they find?
 
 > VISUAL: Card: JUNE 2019. DIAGRAM: a survey ship over the seabed, a multibeam fan below it, and a small ROV on a cable.
 
-The first clues came from the 2016 expedition itself. Theo Doorman later said its divers had found marks in the mud like those left by the grab of a crane. ⚠ [Theo Doorman's account (x), "grijperafdrukken van een hijskraan", probably MAX-TD. One source, attributed. Read it]
 
-The expedition also found a few objects at the sites: two shell cases, a wine bottle and a valve. In 2022 they were brought to the Netherlands, to go on show at the navy museum in Den Helder. ✓ [NHN22 (x); RCE22 (x)]
+The first clues came from the 2016 expedition itself. It found a few objects at the sites: two shell cases, a wine bottle and a valve. In 2022 they were brought to the Netherlands, to go on show at the navy museum in Den Helder. ✓ [NHN22 (x); RCE22 (x)]
 
 After the disappearance, the Netherlands and Indonesia agreed to look into it together. In June 2019, a joint team went back to the sites with a multibeam echosounder, which maps the seabed in three dimensions, and a remotely operated vehicle: a small underwater camera robot. ✓ [FA19 (x); JMA21 (x); RCE-ID (x)]
 
-> VISUAL: DATA. The multibeam image of the Java site from the 2021 journal article, **only if its licence allows reuse** (credit in full). Otherwise a drawn chart-paper version labelled DIAGRAM · BASED ON THE 2019 SURVEY. Slow pan.
+> VISUAL: DIAGRAM · BASED ON THE 2019 SURVEY: a drawn, chart-paper multibeam-style view of an empty site, with trenches, holes and scattered marks. Slow pan. (The JMA21 figure itself is not used.)
 
-What they mapped wasn't a blank seabed. It was more like a scene. ✓
+About a fifth of Kortenaer was still there. Of the two cruisers, very little. ✓ [FA19 (x): about 20% of Kortenaer; KST 2016 letter (x): Kortenaer "voor 80 procent verdwenen"; RCE19 (x): 5–15% of the three wrecks]
+
+But what they mapped wasn't a blank seabed. It was more like a scene. ✓
 
 There were long trenches cut into the bottom, and holes. There were scattered pieces of metal. And there were large amounts of thick rope. ✓ [JV17 (x): "large trenches and remaining metal pieces"; RCE19 (x) and RCE-PR (x): "grote hoeveelheden dik touw en gaten in de bodem"]
 
-Some of it was a surprise. More of De Ruyter was left than anyone had expected. And about a fifth of Kortenaer was still there. ✓ [FA19 (x): "more remains of De Ruyter than expected"; about 20% of Kortenaer] ⚠ one source; confirm in JMA21
+Rope was found at all three sites, mostly near large steel plates. In places, thick rope had been tied around the plates. ✓ [JMA21 (x): rope at all three sites, mostly near large steel plates; FA17 (x), the 2017 field assessment: thick rope tied around steel plates]
 
-> **OPTIONAL: record only if JMA21, read in full, says each of these.** Cut any line it doesn't support. ⚠ none of these were found in any extract.
->
-> > In places, the rope seemed to have been tied around steel plates. The investigators were careful, though. Fishing boats lose rope and nets too, and they considered that.
-> >
-> > There were still a few large pieces of De Ruyter, some of them about ten metres long.
-> >
-> > In places, the seabed clay had been pushed aside, as if something heavy had been dragged through it.
+The investigators were careful about what it meant. It could be old fishing gear that had snagged on the wrecks before they were salvaged. Or it could be rope the salvagers used themselves. ✓ [JMA21 (x); a fishing net was found at one site only]
 
 > VISUAL: Close-up drawing of rope on the seabed (RECONSTRUCTION). Hold.
 
-The investigators thought the rope and the holes told them something important. Not who had been here, but how.
+Taken together with the holes in the seabed, the investigators thought it told them something important. Not who had been here, but how.
 
 [PAUSE]
 
@@ -258,7 +251,7 @@ That's what the Dutch investigators concluded. The rope and the holes in the sea
 
 Then the pieces come up, one at a time, onto a ship waiting above. Piece by piece, a warship turns into cargo. ✓ [RCE19 (x): "bergingsmethode" (salvage method); the lifting step is the plain meaning of salvage]
 
-It fits what Theo Doorman said the divers saw in 2016: marks like those of a crane's grab. ⚠ [same single source as chapter 05; cut both together if it can't be read]
+A joint Dutch and Indonesian expert meeting came to the same view: the wrecks had probably been broken up with heavy equipment. ✓ [RCE-INV (x): track II, "salvaged, probably by breaking them up with high-end equipment"]
 
 That's the investigators' reading of the evidence. Nobody filmed it being done here. But we do know what a ship doing this kind of work looks like, because one was caught.
 
@@ -270,10 +263,6 @@ It carried a large crane fitted with a grab. On board, officers found artillery 
 
 A year later, Malaysia detained the same ship again, this time over its paperwork. ✓ [ME23 (x): "arrested again"; DIVE (x): July 2024, off Perak; USNI24 (x)]
 
-> **OPTIONAL: record only if a second, independent source confirms it** (ideally an Indonesian official one). ⚠ one chain of reporting.
->
-> > One Malaysian newspaper reported that Indonesia also wanted the ship in connection with the Dutch wrecks. We couldn't find that confirmed by Indonesia itself, so it stays a report, not a finding. [NST, via DIVE (x)]
-
 We're not saying this ship had anything to do with De Ruyter or Java. What it shows is that the method is real. A crane, a grab and a ship to anchor over a wreck can do it, out in the open.
 
 [PAUSE]
@@ -282,7 +271,7 @@ But why would anyone go to that much trouble?
 
 ## 07 · LOG ENTRY · 1945
 
-> VISUAL: Archive photo of Java afloat (ARCHIVE, licence checked). Labels appear on parts of the ship: HULL · STEEL / CABLES · COPPER / PROPELLERS · BRONZE.
+> VISUAL: Profile drawing of a 1930s cruiser (DIAGRAM, channel-made). Labels appear on parts of the ship: HULL · STEEL / CABLES · COPPER / PROPELLERS · BRONZE.
 
 The simplest answer is metal.
 
@@ -292,13 +281,13 @@ Scrap is sold by weight, and these ships weighed thousands of tonnes. Even at sc
 
 When the losses were announced in 2016, illegal salvage for scrap was the only explanation anyone could find. The later Dutch and Indonesian investigation agreed: the wrecks had been illegally salvaged for the value of their iron and steel. ✓ [V02 / DN16: "illegally salvaged for their scrap metal"; RCE19 (x): "illegaal geborgen"; NHN22 (x): "illegaal waren geborgen voor de waarde van het ijzer en staal"]
 
-> VISUAL: Card: 1945. A DIAGRAM: a line graph of "atmospheric radiation" rising after 1945 and falling after the 1960s, **only if a scientific source gives the shape**. Otherwise a plain text card.
+> VISUAL: Card: 1945. DIAGRAM: "man-made background radiation" rising from 1945, peaking in 1963, falling back almost to zero by 2008. Two labelled points only: PEAK 1963 · NEAR NATURAL BY 2008.
 
-You may have heard a more exotic explanation. Steel made before the first atomic bomb tests in 1945 is said to be valuable, because it isn't contaminated by fallout. Some scientific instruments do need steel with very low radiation, so the story sounds right. ✓ [SCIFOC (x); SCMP17 (x)]
+You may have heard a more exotic explanation. Steel made before the first atomic bomb tests in 1945 is prized, because it isn't contaminated by fallout, and some very sensitive scientific instruments need it. The 2021 study of these wrecks mentions it as one reason warship wrecks are targeted. ✓ [SCIFOC (x); SCMP17 (x); JMA21 (x)]
 
-But it doesn't hold up well. Radiation in the air from the bomb tests peaked in 1963, and it has fallen almost back to natural levels since. New steel is now clean enough for most uses. Only the most sensitive instruments still need old steel, and some use other materials instead, such as very pure copper. ✓ [LBS-W (x): peak 1963, about 0.005 mSv a year above natural by 2008, "no longer necessary for most radiation-sensitive uses"; ED (x); HAD (x). Wikipedia-led: add a scientific source if one can be read]
+But it's only part of the picture. Radiation in the air from the bomb tests peaked in 1963, and it has fallen almost back to natural levels since. New steel is now clean enough for most uses. ✓ [LBS-W (x): peak 1963, about 0.005 mSv a year above natural by 2008, "no longer necessary for most radiation-sensitive uses"; ED (x); HAD (x)]
 
-There's no evidence that steel from these ships went to any laboratory. Researchers have pointed out that ordinary scrap value is reason enough. ✓ [CAMD (x); SCIFOC (x)]
+And there's no evidence that steel from these particular ships went to any laboratory. The investigators' own conclusion was plainer: iron and steel, taken for their value. ✓ [CAMD (x); NHN22 (x)]
 
 So here's the honest version. The metal was worth something, and someone took it. Who sold it, and where it went, nobody has shown.
 
@@ -318,7 +307,7 @@ The American submarine Perch was scuttled by her own crew that same week. Her wr
 
 In Banten Bay, at the western end of Java, archaeologists surveyed the Australian cruiser HMAS Perth in 2017. Only about forty per cent of her was left. ✓ [V02, ✓✓: DN17; Military.com]
 
-And off Malaysia, two Dutch submarines, O 16 and K XVII, were found to be largely gone too. ✓ [RCE19 (x), one organisation] ⚠ one source
+And off Malaysia, two Dutch submarines, O 16 and K XVII, were found to be largely gone too. ✓ [RCE19 (x); NOS19 (x): "Gezonken Nederlandse WO II-onderzeeërs bij Maleisië verdwenen"]
 
 > VISUAL: The USS Houston archive photo from film 02 (NHHC NH 53586, U.S. Navy, public domain). Small card: LAST SOUNDING · No. 02.
 
@@ -350,33 +339,35 @@ Since then, the two countries have agreed to manage the sites as war graves. Ind
 
 The investigators could describe the method. They couldn't name a single person.
 
-As far as we could find, no official report has named who took the Dutch ships, and nobody has been convicted for it. ✓ [NIEUWS (x): the joint inquiry "heeft geen spoor van de daders of de schepen opgeleverd" (found no trace of the culprits or the ships); no source names anyone] ⚠ check again just before upload
+As far as we could find, no official report has named who took the Dutch ships, and nobody has been convicted for it. ✓ [NIEUWS (x): the joint inquiry "heeft geen spoor van de daders of de schepen opgeleverd" (found no trace of the culprits or the ships); no source names anyone] ⚠ [check again just before upload]
 
 [PAUSE]
 
 So here's what can honestly be said. The ships were taken illegally. The evidence points to a heavy block and a crane. The metal had value. But who did it, and who bought what came up? That has never been proven.
 
-## 10 · LOG ENTRY · FEBRUARY 2027
+## 10 · LOG ENTRY · DECEMBER 2026
 
-> VISUAL: Card: FEBRUARY 2027 (if the film goes out in February 2027; otherwise use the release month and change the first line). Slower editing from here: 8–12 seconds a picture.
+> VISUAL: Card: DECEMBER 2026. Slower editing from here: 8–12 seconds a picture.
 
-This month, it's eighty-five years since the Battle of the Java Sea. ✓ [arithmetic: 27 Feb 1942]
+In February, it will be eighty-five years since the Battle of the Java Sea. ✓ [arithmetic: 27 Feb 1942]
 
 For the families, this was never about metal. ✓
 
-> VISUAL: Archive photo of De Ruyter afloat. Slow fade to the plain seabed drawing from chapter 01.
+> VISUAL: The De Ruyter profile drawing from chapter 03. Slow fade to the plain seabed drawing from chapter 01.
 
-The wrecks were the only graves the men had. Their families, Dutch and Indonesian, had a place where their men lay. ⚠ "and Indonesian": keep only if the crew line in chapter 03 is confirmed
+The wrecks were the only graves the men had. Their families, Dutch and Indonesian, had a place where their men lay. ✓ [chapter 03 sources: LEI; TIRTO; GNFI]
 
 Theo Doorman went to the Java Sea to see his father's grave, and found it gone. ✓ [MAX17 (x); RD (x)]
 
-> VISUAL: The Doorman portrait, held.
+> VISUAL: Quote card in the house style: "Ik berust erin." · "I accept it." · Theo Doorman, speaking to the Dutch broadcaster MAX.
 
-Afterwards, he was reported as saying he felt lucky, in one way. The expedition had found the loss for itself. He hadn't had to hear about it from someone else. ⚠ [GC (x): a forum repost of a 2016 English report. One source. Read MAX-TD and the original report; quote him directly only from them]
+When the sonar pictures came in, he said, he could hardly believe what he was seeing. He called it sad. ✓ [AP16 (x)]
+
+But afterwards, speaking to the Dutch broadcaster MAX, he said simply that he had accepted it. ✓ [MAX-TD (x): "Ik berust erin", aldus Theo Doorman. One source, quoted and attributed]
 
 [PAUSE]
 
-> VISUAL: Slow cross-fade between the 1942-era archive photo and the plain seabed drawing.
+> VISUAL: Slow cross-fade between the cruiser profile drawing and the plain seabed drawing.
 
 In February 1942, De Ruyter and Java went down in the Java Sea. For sixty years, nobody saw them. Then, for a few short years, divers could visit them. And then they disappeared a second time.
 
@@ -399,6 +390,10 @@ If you'd like to see what we look into next, subscribe.
 > VISUAL: End screen from about 0:20 before the end: film 02 (USS Houston) on the left, subscribe on the right. Card text: LAST SOUNDING · No. 04 · THE JAVA SEA WARSHIPS.
 
 ---
+
+## Description and pinned comment
+
+Final text, with chapter times from the built film, is in `YOUTUBE-UPLOAD.md`.
 
 ## Where this script departs from the brief
 
