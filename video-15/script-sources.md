@@ -1,6 +1,6 @@
 # Video 15 script: sources for every claim
 
-Title: **They Shut Off Part of Niagara Falls. Then Came the Sprinklers.** (62 characters; locked by the user, 19 December 2026). Script: [voiceover-sections.json](voiceover-sections.json), recording document [voiceover-script.docx](voiceover-script.docx). 11 sections, 3,259 words, about 20 to 21 minutes of voice.
+Title: **They Shut Off Part of Niagara Falls. Then Came the Sprinklers.** (62 characters; locked by the user, 19 December 2026). Script: [voiceover-sections.json](voiceover-sections.json), recording document [voiceover-script.docx](voiceover-script.docx). 11 sections, 3,230 words, about 20 minutes of voice. Revised 19 December after the user's review: sprinklers in the first 15 seconds, the sourcing note moved to the description and on-screen credits, the historian's count added to §8, the cost change explained, the reasons in §9 grouped.
 
 Full quotes and links: [research/video-15-niagara/facts-draft.md](../research/video-15-niagara/facts-draft.md) (sections A to J). Pictures: [pictures.md](../research/video-15-niagara/pictures.md). [O] = opened and read. "IJC" = the International Joint Commission's papers, counted as **one source family** (the 1975 report to governments, the June 1973 booklet, its letters of reference and web pages). Facts from the IJC alone are **attributed in the script** ("the Commission's report says").
 
@@ -9,8 +9,8 @@ Full quotes and links: [research/video-15-niagara/facts-draft.md](../research/vi
 ## Before recording: the owner checks these by hand
 
 1. **The sprinkler reason (§4).** Open the Army Corps story on DVIDS by hand (https://www.dvidshub.net/news/326866/buffalo-district-recalls-dewatering-american-falls) and check it says the sprinklers kept "the Rochester shale layers wet so they didn't crumble apart". If it does, keep §4's line "The Army Corps of Engineers says the sprinklers were there to keep the shale layers wet, so they wouldn't crumble apart." **If it doesn't**, replace that line with: "The report doesn't spell out the reason. But the cliff itself explains it."
-2. **The 1969 photographs.** Download the Corps photos by hand (DVIDS 5475549, 5475546, 5475540, and any sprinkler photo in the story's gallery) and copy each exact credit line. §2's line "The photographs of the dry falls in this film are real" depends on them.
-3. **Optional, the vote (§8).** If you can open a page that gives the 1973 postcard result (falzguy.com/improve-niagara.html, niagarafallsinfo.com, or the Board's 1974 public-involvement appendix), send it to me: §8 can then give the result instead of "we won't guess". Two sources are needed.
+2. **The 1969 photographs.** Download the Corps photos by hand (DVIDS 5475549, 5475546, 5475540, and any sprinkler photo in the story's gallery) and copy each exact credit line. They carry ARCHIVE credits on screen (the spoken sourcing note was cut).
+3. **The historian's count (§8).** The study is Macfarlane, "Saving Niagara From Itself: The Campaign to Preserve and Enhance the American Falls, 1965–1975", *Environment and History* 24 (2018). Its host (go.gale.com, researchgate.net) is blocked here; the abstract's wording was read in search results and the user's reviewer read the study. Before recording, confirm the two sentences: "About three-quarters of the 40,000 persons who responded favoured some change" and that the IJC "worried internally that the results were skewed because 'no physical change' had not been presented as an alternative throughout the booklet." The historian is living: the script names him by role only (rule 12).
 
 ## Claims
 
@@ -20,7 +20,6 @@ Full quotes and links: [research/video-15-niagara/facts-draft.md](../research/vi
 | 1 | Only the American Falls: the Horseshoe Falls kept flowing | IJC FAQ 7.4 [O] ("flow over Horseshoe Falls continued during this period") | IJC family; also the title's "part of" |
 | 1, 4 | Sprinklers kept the rock face wet | IJC 1975, ch. IV [O], checked on the page image: "The Rochester shale on the face of the American Falls was kept wet by sprinklers." | 1 opened source (the official report); quoted word for word. Second source: owner check 1 |
 | 1, 7, 11 | 220,000 booklets with a questionnaire on a prepaid postcard; the letter begins "Dear Citizen" | IJC 1975 [O] (220,000 brochures, prepaid postcard); IJC booklet, June 1973 [O] ("Dear Citizen") | IJC family. That the 220,000 brochures are this booklet is a strong inference (same content and time); the report does not name it |
-| 2 | The photographs of the dry falls are real | USACE Buffalo District photographs (DVIDS) | Owner check 2 |
 | 2 | Drop of about 170 ft | IJC 1975 [O] (167 ft); UP 1954 [OCR] ("167-foot chasm"); 1954 wire story [OCR] ("170-foot chasm") | 2+ sources |
 | 2 | Rockfall January 1931; front page "terrific detonation" | IJC 1975 [O]; AP, *Evening Star*, 19 Jan 1931, p. 1 [O][OCR] | 2 sources |
 | 2 | July 1954: about 185,000 tons; most of Prospect Point and "a huge pie-shaped chunk of the American Falls itself"; countless visitors watched; nearly ten minutes; no one hurt | Tons: two wire stories (UP and one probably AP) [OCR]. The rest: *Key West Citizen* wire story [OCR] | Tons 2 sources; the rest 1 source, attributed ("one of them said", "the same report said") |
@@ -63,10 +62,13 @@ Full quotes and links: [research/video-15-niagara/facts-draft.md](../research/vi
 | 8 | 1967 hearings: most favoured restoring the falls; "a potential and unique tourist attraction"; 1972: the winter scene raised as a reason to leave the rock; 1975: most said leave it, "almost unanimous" against stabilising | IJC 1975 [O] | IJC only, attributed ("the report says") |
 | 8 | Turnout "a disappointment" | IJC 1975 [O] | Quote |
 | 8 | "This publicity generated seventy thousand replies; the prepaid postcards five thousand." | IJC 1975 [O], page image | Quoted exactly, not interpreted |
-| 8 | The vote's result is not given; online accounts disagree | IJC 1975 [O] (no result); [S] pages disagree | Said plainly; owner check 3 |
+| 8 | The Commission's report does not give the vote's result | IJC 1975 [O] | Said plainly |
+| 8 | About three quarters of some 40,000 respondents favoured some change; the IJC worried privately the result was skewed because "no physical change" was not offered throughout the booklet | Macfarlane, *Environment and History* 24 (2018), abstract [S]; read by the user's reviewer | **1 source, attributed** ("a historian … in his published study"); owner check 3. Other online accounts differ ([S]: "most chose no change"; 83.2% of multiple-choice responses wanted change): not used |
+| 8 | His numbers don't match the report's line | IJC 1975 [O] vs the study | Said plainly ("we couldn't settle why") |
 | 9 | Signed 23 July 1975; recommendations 1, 2 and 3 (quoted) | IJC 1975 [O]; IJC "86R" page [O] | IJC family |
 | 9 | Raising the pool: ice, the ice bridge, gorge effects and cost | IJC 1975 [O] | IJC only |
-| 9 | All six reasons for leaving the talus: principle; removal speeds erosion, the piles slow it; irreversible, up to 500 years to rebuild; up to $15 million; winter ice; "considerable conjecture"; "technically feasible" but not desirable now; could return after a future rockfall | IJC 1975, ch. VI [O] | IJC only; every reason given, not just erosion |
+| 9 | All the reasons for leaving the talus, grouped: the surprise first (removal speeds erosion, the piles slow it), then the principle (the report's "fundamental conclusion"), the practical reasons (irreversible, up to 500 years to rebuild, cost), beauty (winter ice, "considerable conjecture"), and "technically feasible" but not desirable now; could return after a future rockfall | IJC 1975, ch. VI [O] | IJC only; every reason given, not just erosion; the principle is still called the fundamental conclusion |
+| 9 | The cost estimate grew: the booklet's preliminary figure up to $10 million; the final report up to $15 million at December 1973 prices | Booklet 1973 [O] ("preliminary"); IJC 1975 [O] | IJC family; no reason for the rise is claimed beyond the later, priced estimate |
 | 10 | "No formal response from governments" | IJC 86R page [O] | IJC only, attributed |
 | 10 | Safety work as a minimum (railings, warning system, loose rock, lower paths) and a joint environmental study | IJC 1975 [O] | IJC only |
 | 10 | "a statistically minor element of risk … must be accepted by the viewing public" | IJC 1975 [O] | Quote, in its safety context |
@@ -92,6 +94,6 @@ Full quotes and links: [research/video-15-niagara/facts-draft.md](../research/vi
 
 ## Three weaker points
 
-1. **The vote's result is missing.** The film builds to the 1973 ballot, but the payoff has to be the Commission's decision and its reasons, not the public's count. The script says so plainly; if owner check 3 finds the result, §8 gets stronger.
+1. **The vote's count rests on one study.** The historian's count (about three quarters of some 40,000 wanted change) is attributed and does not match the report's own line; the script says so. Confirm it (owner check 3) before recording.
 2. **Most facts rest on one source family (the IJC).** It is the official record, and the script attributes it every time, but few 1969 details have an independent second source we could open.
 3. **Pictures for the middle.** There is no known photo of the sprinklers or of the 1970s model we can use: those scenes need labelled diagrams or ILLUSTRATIONs. The dry-falls photos must be downloaded by hand.
