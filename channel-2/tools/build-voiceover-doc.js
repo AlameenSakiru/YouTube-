@@ -88,7 +88,7 @@ const children = [];
 // ---------- Front page ----------
 children.push(new Paragraph({ heading: HeadingLevel.TITLE, children: [new TextRun({ text: "Voiceover script", font: FONT })] }));
 children.push(p([run(`Video ${meta.video}: `, { bold: true, size: 26, color: ACCENT }), run(meta.title, { size: 26, color: ACCENT })], { after: 80 }));
-children.push(p(`${sections.length} sections · ${totalWords.toLocaleString("en-US")} words · about ${Math.round(totalWords / 150)} minutes of voice at 150 words a minute (about 24 minutes once pauses and archive shots are added in the edit)`, { color: MUTED, after: 240 }));
+children.push(p(`${sections.length} sections · ${totalWords.toLocaleString("en-US")} words · about ${Math.round(totalWords / 150)} minutes of voice at 150 words a minute${data.lengthNote ? ` (${data.lengthNote})` : ""}`, { color: MUTED, after: 240 }));
 
 if (meta.checkFirst) {
   children.push(new Paragraph({

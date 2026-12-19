@@ -39,7 +39,7 @@ if left:
 
 for sec, t, d in zip(sections, meta["titles"], meta["dirs"]):
     sec["title"], sec["dir"] = t, d
-out_data = {k: meta[k] for k in ("video", "title", "folder", "voice", "pronNote", "pron", "done", "checkFirst") if k in meta}
+out_data = {k: meta[k] for k in ("video", "title", "folder", "voice", "pronNote", "pron", "done", "checkFirst", "lengthNote") if k in meta}
 out_data["sections"] = [{"title": s["title"], "dir": s["dir"], "paras": s["paras"]} for s in sections]
 json.dump(out_data, open(out, "w"), indent=1, ensure_ascii=False)
 print("sections", len(sections), "words", sum(len(p.split()) for s in sections for p in s["paras"]))

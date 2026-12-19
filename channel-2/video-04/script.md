@@ -10,7 +10,7 @@
 - **Backup title:** Two WWII Warships Vanished From the Java Sea. Here's How It Was Done (68 characters)
 - **Thumbnail text:** **UP TO 95% GONE**. That matches the official 2019 figure: 5–15% remaining across the three Dutch wrecks means 85–95% gone. The 2019 letter's "at most five per cent" is about one wreck, not both, so plain "95% GONE" would overstate.
 - **Thumbnail picture:** channel-drawn (`thumbnail.jpg`, `tools/thumb_v04.py`): the film's simplified cruiser outline, dashed, on a dark seabed, with two small sections left. No photo, no AI picture.
-- **Length:** 2,388 words of narration. At the narrator's measured pace (145–163 words a minute in films 02 and 03) that's 14½–16½ minutes of voice. With cards, pauses, the closing hold and the end screen, the film runs **about 17 minutes**.
+- **Length:** 2,347 words of narration (after the owner's review of 19 Dec). At the narrator's measured pace (145–163 words a minute in films 02 and 03) that's 14½–16½ minutes of voice. With cards, pauses, the closing hold and the end screen, the film runs **about 17 minutes**.
   - That's inside the brief's 14–17 minutes and 2,100–2,500 words.
   - **Kept at about 17 minutes, owner's decision of 19 Dec 2026:** an exception to the channel rule of 18 minutes or more, for this film only. Don't pad to reach 18.
 
@@ -24,6 +24,13 @@ It asks three questions and answers them in order:
 3. Who did it?
 
 The third gets an honest answer: nobody has proven it.
+
+**Changes after the owner's review (19 Dec, before recording):**
+- The opening reaches the disappearance in about 15 seconds. The three-questions paragraph and its title card are cut.
+- The investigators' view (broken up where they lay, lifted away in pieces) comes in chapter 01, attributed. The full explanation stays in chapter 06.
+- "About a fifth of Kortenaer" became "part of Kortenaer": sources differ on the figure. "You can't lift a cruiser" became "nobody lifted these cruisers". "Because one was caught" became "a ship suspected of doing it", so nothing implies guilt.
+- New comment question: should anyone ever be allowed to salvage a war grave?
+- Not taken from the review: "at least 95% of each cruiser" (the official figure is 5–15% left of the three wrecks together) and "they knew exactly where to look" (chapter 02 explains the names were swapped in the records).
 
 **Rules this script keeps:**
 - **The figure is the official one.** Narration says "five to fifteen per cent was left", the figure the Dutch government gave its parliament in October 2019. It never says "95 per cent of both ships".
@@ -39,7 +46,7 @@ The third gets an honest answer: nobody has proven it.
 
 | Time (about) | Chapter card | What happens | Question it sets up or pays off |
 |---|---|---|---|
-| 0:00 | LOG ENTRY · NOVEMBER 2016 | Filmed in 2008; gone in 2016; an 81-year-old son on board; a groove on the sonar; 5–15% left; the rope | Sets up all three |
+| 0:00 | LOG ENTRY · NOVEMBER 2016 | Gone in 2016, though filmed in 2008 (in the first 15 seconds); an 81-year-old son on board; a groove on the sonar; 5–15% left; broken up and lifted in pieces (the investigators' view); the rope | Sets up all three, without saying them as a list |
 | 1:40 | LOG ENTRY · FEBRUARY 2017 | Wrong place? The positions were reversed in the records, but both sites were stripped | Pays off "really gone?" |
 | 2:55 | LOG ENTRY · 27 FEBRUARY 1942 | Karel Doorman, the battle, more than 900 dead; Theo, six years old | Why it matters; who came looking |
 | 4:35 | LOG ENTRY · 1 DECEMBER 2002 | The find; how deep; small thefts; the 2008 film; the sizes | Proof the ships were there |
@@ -85,45 +92,43 @@ Respell these in the voice text if the voice gets them wrong. Keep the normal sp
 
 > VISUAL: 01a · Sounding line drops through dark water to the seabed, more than 60 metres (motion, ILLUSTRATION)
 
-In 2008, divers went down into the Java Sea and filmed two warships lying on the seabed, more than sixty metres down. ✓ [JV17 (x): a "limited but systematic video survey" in 2008; JMA21 (x): "recorded on film… two well-preserved wrecks". Depth: PW (x) and Wikipedia (x), 69 m]
+In November 2016, a team of divers went looking for two Dutch cruisers on the bottom of the Java Sea. ✓ [KST (x): "duikexpeditie", November 2016; MAX17 (x); MS16 (x)]
 
-> VISUAL: 01b · De Ruyter profile drawing, ABOUT 170 METRES; then 66 YEARS ON THE SEABED
+They knew where the ships should be. Eight years earlier, both had been filmed there, more than sixty metres down. ✓ [JV17 (x): a "limited but systematic video survey" in 2008; JMA21 (x): "recorded on film… two well-preserved wrecks". Depth: PW (x) and Wikipedia (x), 69 m]
 
-One of them was about a hundred and seventy metres long. More than five hundred and fifty feet. Both had been down there for more than sixty years. ✓ [NLGOV (x); Wikipedia (x): 170.9 m; Navypedia (x): 170.8 m]
+> VISUAL: 01b · Dark card: now, they were gone.
 
-> VISUAL: 01c · Card NOVEMBER 2016, an expedition goes back; card THEO DOORMAN, AGED 81
-
-Eight years later, in November 2016, another expedition went back to the same place. On board was an eighty-one-year-old man. He had come to see the grave of his father, who went down with one of those ships in 1942. ✓ [MAX17 (x); VT (x); RD (x)]
-
-> VISUAL: 01d · Seabed drawing with the whole hull (RECONSTRUCTION)
-
-They went looking for his father's ship first: the Dutch cruiser De Ruyter. ✓ [MAX17 (x): De Ruyter found missing on the expedition's first day; one source for "first"]
-
-> VISUAL: 01e · Drawn side-scan sonar: only a groove (RECONSTRUCTION)
-
-When the first sonar pictures came back, they showed only a groove in the seabed where she should have been. ✓ [AP16 (x): Theo Doorman, "only a groove"; NPR16 and others (x): sonar showed "imprints" of the missing ships; KST (x): a dive expedition]
-
-> VISUAL: 01f · Dark card: She wasn't there.
-
-She wasn't there.
+But now, they were gone. ✓ [MS16 (x); RD (x); NPR16 (x): De Ruyter and Java "seemingly gone completely missing"]
 
 [PAUSE]
 
-> VISUAL: 01g · Seabed with a dashed outline where the ship should be; then the three ships, crossed off
+> VISUAL: 01c · De Ruyter profile drawing, ABOUT 170 METRES
 
-The second wreck, the cruiser Java, was gone too. And a third ship from the same battle, the destroyer Kortenaer, was partly gone. ✓ [MS16 (x); RD (x); NPR16 (x): De Ruyter and Java "seemingly gone completely missing"; Kortenaer "partially"]
+One of them was about a hundred and seventy metres long. More than five hundred and fifty feet. ✓ [NLGOV (x); Wikipedia (x): 170.9 m; Navypedia (x): 170.8 m]
 
-> VISUAL: 01h · DOCUMENT slip in Dutch, 5 to 15 procent, English under it
+> VISUAL: 01d · Card NOVEMBER 2016, an expedition goes back; card THEO DOORMAN, AGED 81
+
+And on board the expedition was an eighty-one-year-old man. He had come to see the grave of his father, who went down with that ship in 1942. ✓ [MAX17 (x); VT (x); RD (x). "That ship": De Ruyter, the longer of the two]
+
+> VISUAL: 01e · Drawn side-scan sonar: only a groove (RECONSTRUCTION)
+
+Where his father's ship, the cruiser De Ruyter, should have been, the first sonar pictures showed only a groove in the seabed. ✓ [AP16 (x): Theo Doorman, "only a groove"; NPR16 and others (x): sonar showed "imprints" of the missing ships; MAX17 (x): De Ruyter checked first]
+
+> VISUAL: 01f · Seabed with a dashed outline where the ship should be; then the three ships, crossed off
+
+The cruiser Java was gone too. And a third ship from the same battle, the destroyer Kortenaer, was partly gone. ✓ [MS16 (x); RD (x); NPR16 (x): Kortenaer "partially"]
+
+> VISUAL: 01g · DOCUMENT slip in Dutch, 5 to 15 procent, English under it
 
 Three years later, Dutch investigators reported that of those three wrecks, only five to fifteen per cent was left. ✓ [RCE19 (x); RCE-PR (x). One organisation, two documents]
 
+> VISUAL: 01h · SUSPECTED METHOD step 3: the hull broken into pieces (DIAGRAM)
+
+They came to believe that nobody had raised these ships whole. They had been broken apart where they lay, and lifted away a piece at a time. ✓ [RCE19 (x); RCE-PR (x): the heavy-block method; RCE-INV (x): "salvaged, probably by breaking them up with high-end equipment". Told as the investigators' view]
+
 > VISUAL: 01i · The plain seabed; then a drawing of a coil of thick rope on the seabed (RECONSTRUCTION)
 
-Someone had taken warships apart on the bottom of the sea and carried them away. And they left clues behind, on the seabed, to how they'd done it. One of them was as ordinary as a length of rope. ✓ [RCE19 (x); RCE-PR (x): "large quantities of thick rope"]
-
-> VISUAL: 01j · Sting, then the title card with the three questions appearing one at a time
-
-This film asks three questions. Were the ships really gone, or was everyone looking in the wrong place? How do you steal a warship from the bottom of the sea? And who did it?
+And whoever did it left clues behind on the seabed. One of them was as ordinary as a length of rope. ✓ [RCE19 (x); RCE-PR (x): "large quantities of thick rope"]
 
 ## 02 · LOG ENTRY · FEBRUARY 2017
 
@@ -131,11 +136,11 @@ This film asks three questions. Were the ships really gone, or was everyone look
 
 Start with the obvious question. Were they simply looking in the wrong place?
 
-> VISUAL: 02a+ · DIAGRAM: two wreck sites, as named from the records
+> VISUAL: 02a+ · DIAGRAM: two wreck sites, as named from the records; then the names swap
 
 It's a fair question, because there was a twist. When the wrecks were first found, each was named from where the ships were thought to have sunk. Later, researchers worked out that De Ruyter and Java lay the other way round from the positions recorded after the battle. ✓ [JMA21 (x): "reversed in relation to the positions recorded historically after the battle"; NLGOV (x): identifications later found to be reversed]
 
-> VISUAL: 02b · The two names swap; then both sites marked SHIP GONE
+> VISUAL: 02b · Both sites marked SHIP GONE
 
 So, could the 2016 expedition have mixed them up? It wouldn't have mattered. Whichever name you put on each site, the ship at each had gone.
 
@@ -237,9 +242,9 @@ The first clues came from the 2016 expedition itself. It found a few objects at 
 
 After the disappearance, the Netherlands and Indonesia agreed to look into it together. In June 2019, a joint team went back to the sites with a multibeam echosounder, which maps the seabed in three dimensions, and a remotely operated vehicle: a small underwater camera robot. ✓ [FA19 (x); JMA21 (x); RCE-ID (x)]
 
-> VISUAL: 05c · Figure card: Kortenaer, one fifth still there
+> VISUAL: 05c · Card: part of Kortenaer still there; of the two cruisers, very little
 
-About a fifth of Kortenaer was still there. Of the two cruisers, very little. ✓ [FA19 (x): about 20% of Kortenaer; KST 2016 letter (x): Kortenaer "voor 80 procent verdwenen"; RCE19 (x): 5–15% of the three wrecks]
+Part of Kortenaer was still there. Of the two cruisers, very little. ✓ [KST 2016 letter (x): Kortenaer "voor 80 procent verdwenen"; FA19 (x); RCE19 (x): 5–15% of the three wrecks. No percentage for Kortenaer: sources differ (about 20% in 2016; 10–15% in one later reading)]
 
 > VISUAL: 05d · DIAGRAM based on the 2019 survey: trenches, holes, metal, rope (not a survey image)
 
@@ -263,7 +268,7 @@ Taken together with the holes in the seabed, the investigators thought it told t
 
 [PAUSE]
 
-> VISUAL: 05h+ · The title card, question 2
+> VISUAL: 05h+ · Dark card: so, how do you steal a warship?
 
 So, how do you steal a warship?
 
@@ -271,7 +276,7 @@ So, how do you steal a warship?
 
 > VISUAL: 06a · De Ruyter profile drawing again
 
-Start with what you can't do. You can't lift a cruiser off the seabed in one piece. And nobody needed to.
+Start with what nobody did. Nobody lifted these cruisers off the seabed in one piece. They didn't need to.
 
 > VISUAL: 06b · Card: you don't raise the ship, you break it up where it lies
 
@@ -291,7 +296,7 @@ A joint Dutch and Indonesian expert meeting came to the same view: the wrecks ha
 
 > VISUAL: 06f · Dark card: nobody filmed it here
 
-That's the investigators' reading of the evidence. Nobody filmed it being done here. But we do know what a ship doing this kind of work looks like, because one was caught.
+That's the investigators' reading of the evidence. Nobody filmed it being done here. But we do know what this kind of work can look like, because the authorities have stopped a ship suspected of doing it.
 
 > VISUAL: 06g · Map: off Johor and Malaysia's east coast, May 2023
 
@@ -305,7 +310,7 @@ It carried a large crane fitted with a grab. On board, officers found artillery 
 
 A year later, Malaysia detained the same ship again, this time over its paperwork. ✓ [ME23 (x): "arrested again"; DIVE (x): July 2024, off Perak; USNI24 (x)]
 
-> VISUAL: 06j · Card: no link to De Ruyter or Java is claimed
+> VISUAL: 06j · Card: no link to De Ruyter or Java is claimed; the crane ship drawing again
 
 We're not saying this ship had anything to do with De Ruyter or Java. What it shows is that the method is real. A crane, a grab and a ship to anchor over a wreck can do it, out in the open.
 
@@ -383,7 +388,7 @@ One ship in that bay was still there. In an earlier film, we followed U.S. Navy 
 
 [PAUSE]
 
-> VISUAL: 08h+ · The title card with the three questions
+> VISUAL: 08h+ · Dark card: so, who did it?
 
 So, who did it?
 
@@ -475,9 +480,9 @@ What the investigation could never establish is who did it. And how much more of
 
 [PAUSE]
 
-> VISUAL: 10k · Comment prompt card
+> VISUAL: 10k · Comment prompt card: should anyone be allowed to salvage a war grave?
 
-Had you heard of the Battle of the Java Sea before this film? And if you know of a wreck that's gone missing, tell us about it in the comments. We read every one.
+If a warship is the grave of hundreds of sailors, should anyone ever be allowed to salvage it, even eighty years later? Tell us what you think in the comments. We read every one.
 
 > VISUAL: 10k+ · Card: see what we look into next, subscribe
 
@@ -543,7 +548,7 @@ Final text, with chapter times from the built film, is in `YOUTUBE-UPLOAD.md`.
   - URLs are in `research/java-sea-research-02.md`.
 
 **After the fact-check pass (19 Dec), the rows stand as below, except:**
-- **Cut from the narration:** 21 (upright at 30°), 23 (bells at an Australian auction house), 24 (grab marks), 28 ("more of De Ruyter than expected"; Kortenaer's fifth is kept), 29 (10 m pieces, clay), 34 (Indonesia wanted the ship), 53 (Theo "felt lucky").
+- **Cut from the narration:** 21 (upright at 30°), 23 (bells at an Australian auction house), 24 (grab marks), 28 ("more of De Ruyter than expected", and Kortenaer's fifth: now "part of Kortenaer"), 29 (10 m pieces, clay), 34 (Indonesia wanted the ship), 53 (Theo "felt lucky").
 - **Confirmed with a second source:** 14 (LEI; TIRTO; GNFI), 15 (MAX-TD: "pas 6 jaar"), 29 rope part (JMA21; FA17), 45 (RCE19; NOS19).
 - **Re-checked 19 Dec 2026, before upload:** 52. No report of anyone named, charged or convicted for the Dutch wrecks. Some pages (Wikipedia's De Ruyter article among them) blame *Chuan Hong 68*; no official finding says so, so the film doesn't. The pinned comment says this.
 

@@ -839,8 +839,8 @@ def build(out):
     put(S([("head", "You don't lift it."), ("rule",), ("italic", "You break it, and take it away.")]),
         "cards/c10_dont-lift.png")
     put(seabed("x"), "cards/c10_seabed-x.png")
-    put(S([("kicker", "IN THE COMMENTS"), ("head_s", "Had you heard of the Battle of the Java Sea?"), ("rule",),
-           ("sub", "AND IF YOU KNOW OF A WRECK THAT'S GONE MISSING, TELL US")]), "cards/c10_comments.png")
+    put(S([("kicker", "IN THE COMMENTS"), ("head_s", "Should anyone salvage a war grave?"), ("rule",),
+           ("sub", "EVEN EIGHTY YEARS LATER? TELL US WHAT YOU THINK")]), "cards/c10_comments.png")
 
     # labels for the archive photo used in chapter 08
     put(mc.tab("USS HOUSTON · ABOUT 1930", "U.S. NAVY PHOTO · NHHC NH 53586"), "overlays/o08_houston.png", rgb=False)
@@ -860,6 +860,12 @@ def extra_cards():
     put(dark(["The question nobody could answer."]), "cards/c09_question.png")
     put(S([("kicker", "LAST SOUNDING"), ("head_s", "See what we look into next"), ("rule",),
            ("sub", "SUBSCRIBE")]), "cards/c10_subscribe.png")
+    # after the owner's review of 19 Dec: faster opening, no three-question title
+    put(dark(["But now, they were gone."]), "cards/c01_gone.png")
+    put(S([("kicker", "JUNE 2019 · THE JOINT SURVEY"), ("head", "Part of Kortenaer"), ("rule",),
+           ("sub", "OF THE TWO CRUISERS, VERY LITTLE")]), "cards/c05_part.png")
+    put(dark(["So, how do you steal a warship?"]), "cards/c05_how.png")
+    put(dark(["So, who did it?"]), "cards/c08_who.png")
 
 
 if __name__ == "__main__":

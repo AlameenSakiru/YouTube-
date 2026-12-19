@@ -55,7 +55,7 @@ Narration in this film uses an AI-generated voice.
 ```
 The questions you've been asking, answered from the records:
 
-• How much is left? The Dutch government's figure (October 2019) is about 5–15% of the three Dutch wrecks: De Ruyter, Java and Kortenaer. That's why the thumbnail says "up to 95% gone". About a fifth of Kortenaer was still there.
+• How much is left? The Dutch government's figure (October 2019) is about 5–15% of the three Dutch wrecks: De Ruyter, Java and Kortenaer. That's why the thumbnail says "up to 95% gone".
 • Were they looking in the wrong place? No. De Ruyter and Java turned out to lie the other way round from the positions first recorded, but a joint Dutch and Indonesian check in 2017 confirmed both sites, and both had been stripped.
 • Who did it? As far as we could find (checked 19 December 2026), no official report has named anyone and nobody has been convicted. Some pages online link the dredger Chuan Hong 68 to these wrecks. We found no official finding that it was involved in the Java Sea, which is why the film doesn't say so.
 • Was it for "low-background" steel? Possibly part of the story, but we found no evidence that steel from these ships reached a laboratory. The investigators' own conclusion: iron and steel, taken for their value.
@@ -63,7 +63,7 @@ The questions you've been asking, answered from the records:
 
 Every fact in the film is checked against the sources in the description. If you have a record we missed, or a correction, post it here.
 
-Had you heard of the Battle of the Java Sea before this film? Tell us below. We read every comment.
+If a warship is the grave of hundreds of sailors, should anyone ever be allowed to salvage it, even eighty years later? Tell us below. We read every comment.
 ```
 
 ## Tags

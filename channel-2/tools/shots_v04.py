@@ -39,20 +39,19 @@ OPEN_CARD = False  # open on the sounding line and the voice at once; chapter 01
 
 SHOTS = [
     # 01
-    ("01a ·", [M("motion/v01_sounding-line_10s.mp4")]),
-    ("01b ·", [C("c01_de-ruyter-profile"), C("c01_66-years")]),
-    ("01c ·", [C("c01_nov-2016"), C("c01_theo-81")]),
-    ("01d ·", [C("c04_seabed-hull")]),
+    ("01a ·", [M("motion/v01_sounding-line_18s.mp4")]),
+    ("01b ·", [C("c01_gone")]),
+    ("01c ·", [C("c01_de-ruyter-profile")]),
+    ("01d ·", [C("c01_nov-2016"), C("c01_theo-81")]),
     ("01e ·", [C("c01_sonar-groove")]),
-    ("01f ·", [C("c01_wasnt-there")]),
-    ("01g ·", [C("c01_seabed-dashed"), C("c01_three-ships")]),
-    ("01h ·", [C("c01_5-15-dutch")]),
+    ("01f ·", [C("c01_seabed-dashed"), C("c01_three-ships")]),
+    ("01g ·", [C("c01_5-15-dutch")]),
+    ("01h ·", [C("c06_step-3")]),
     ("01i ·", [C("c10_seabed-empty"), C("c01_rope")]),
-    ("01j ·", [M("motion/v00_sting_3s.mp4"), C("c01_title_1"), C("c01_title_2"), C("c01_title_3")]),
     # 02
     ("02a ·", [Mp("m01_java-sea")]),
-    ("02a+ ·", [C("c02_sites-records")]),
-    ("02b ·", [C("c02_sites-swapped"), C("c02_sites-gone")]),
+    ("02a+ ·", [C("c02_sites-records"), C("c02_sites-swapped")]),
+    ("02b ·", [C("c02_sites-gone")]),
     ("02c ·", [Mp("m01_jakarta"), C("c02_jakarta"), C("c02_certainly"), C("c02_signs")]),
     ("02d ·", [C("c02_not-wrong")]),
     ("02d+ ·", [C("c01_theo-81")]),
@@ -78,13 +77,13 @@ SHOTS = [
     # 05
     ("05a ·", [C("c05_objects"), C("c05_museum")]),
     ("05b ·", [C("c05_joint"), C("c05_survey")]),
-    ("05c ·", [C("c05_fifth")]),
+    ("05c ·", [C("c05_part")]),
     ("05d ·", [C("c05_scene")]),
     ("05e ·", [C("c05_found")]),
     ("05f ·", [C("c05_rope-plate")]),
     ("05g ·", [C("c05_two-readings")]),
     ("05h ·", [C("c01_rope")]),
-    ("05h+ ·", [C("c01_title_2")]),
+    ("05h+ ·", [C("c05_how")]),
     # 06
     ("06a ·", [C("c01_de-ruyter-profile")]),
     ("06b ·", [C("c06_dont-raise")]),
@@ -95,7 +94,7 @@ SHOTS = [
     ("06g ·", [Mp("m03_malaysia_b"), Mp("m03_malaysia_a")]),
     ("06h ·", [C("c06_grab-ship"), C("c06_shells")]),
     ("06i ·", [C("c06_again")]),
-    ("06j ·", [C("c06_not-linked")]),
+    ("06j ·", [C("c06_not-linked"), C("c06_grab-ship")]),
     ("06j+ ·", [C("c06_why")]),
     # 07
     ("07a ·", [C("c07_metals")]),
@@ -114,7 +113,7 @@ SHOTS = [
     ("08f ·", [Mp("m04_region_c"), Mp("m05_banten-bay"), C("c08_perth")]),
     ("08g ·", [Mp("m04_region_d"), C("c08_submarines")]),
     ("08h ·", [HOUSTON, C("c08_houston")]),
-    ("08h+ ·", [C("c01_title_3")]),
+    ("08h+ ·", [C("c08_who")]),
     # 09
     ("09a ·", [C("c09_question")]),
     ("09b ·", [C("c09_announced")]),
@@ -147,4 +146,4 @@ MAX_SCALE = None
 LAST_PAUSE_GAP = 3.0
 END_TITLE = "No. 04 · THE JAVA SEA WARSHIPS"
 END_BOX = "No. 02 · USS HOUSTON"
-END_LINE = "IN THE COMMENTS: HAD YOU HEARD OF THE BATTLE OF THE JAVA SEA BEFORE THIS FILM?"
+END_LINE = "IN THE COMMENTS: SHOULD ANYONE EVER BE ALLOWED TO SALVAGE A WAR GRAVE?"
