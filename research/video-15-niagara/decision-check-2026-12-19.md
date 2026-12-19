@@ -31,3 +31,16 @@ The user's research PDF (`Great-Lakes-Files-15-Niagara.pdf`) proposes replacing 
 ## Next
 
 Full research pack in the usual format (two opened sources per fact), a picture list for the user to download, then the script (about 3,000 to 3,300 words for 18 to 20 minutes).
+
+## Format (the user, 19 Dec 2026: "a different structure entirely")
+
+Not a single ship in time order (video 12), not an hour-by-hour reconstruction (video 13), not an identification puzzle built on clues (video 14).
+
+**Video 15 is a decision film: "the ballot".** In 1973 the public was asked to vote on what to do with the American Falls. The film puts the viewer in that voter's seat. After a short cold open (the dry falls, then the sprinklers), each chapter is one decision the engineers faced, laid out as a choice with the evidence for each option, and the viewer is asked to pick before the answer comes:
+1. Turn off a waterfall? (why, and how: the cofferdam)
+2. Keep the rock wet? (the sprinklers: answered early, before 5:00)
+3. What is hiding in the cliff? (the borings, dye and gauges)
+4. Clear the rocks, bolt the face, or leave it? (the model, the costs, the 1973 ballot)
+5. The verdict (1975), then the falls today.
+
+The on-screen device is a ballot card with tick boxes that fills in chapter by chapter; the final card shows what the public chose. One open question carries the film: what did the vote decide?
