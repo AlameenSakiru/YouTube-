@@ -865,41 +865,50 @@ def subs():
     tl = timeline(); al = json.load(open(os.path.join(V, 'voice', 'word-timings.json')))
     secs = json.load(open(os.path.join(V, 'voiceover-sections.json')))
     secs = secs['sections'] if isinstance(secs, dict) else secs
+    def disp(s):
+        for a, b in sorted(DISPLAY, key=lambda r: -len(r[0])):
+            s = re.sub(r'(?<![\w-])' + re.escape(a) + r'(?![\w-])', b, s, flags=re.I)
+        return s.replace('...', '\u2026')
     cues = []
     for s in tl['sections']:
         sec = s['sec']; starts = al[str(sec)]['start']
         text_ = ' '.join(secs[sec - 1]['paras'])
-        sents = re.findall(r'[^.?!]+(?:\.\.\.|[.?!]+)["”]?\s*', text_ + ' ')
+        sents = re.findall(r'[^.?!]+(?:\.\.\.|[.?!]+)["\u201d]?\s*', text_ + ' ')
+        merged = []   # an initial or a short title is not a sentence end: "the G. L. Newman", "the U.S. side", "St. Ignace"
+        for se in sents:
+            if merged and re.search(r'(?:^|[\s.])(?:[A-Z]|St|Mr|Mrs|Dr|Capt|Lt|No)\.\s*$', merged[-1]): merged[-1] += se
+            else: merged.append(se)
+        sents = merged
         k = 0
         for se in sents:
-            n = len(toks(se))
-            t0 = starts[min(k, len(starts) - 1)]
-            T0 = shift(tl['sections'], sec, t0, k)
-            cues.append([T0, se.strip(), sec]); k += n
+            se = se.strip()
+            # a long sentence is split at its commas into lines of up to 84 characters;
+            # each line starts on its own first word (19 Dec 2026: a 7-second cap on the whole
+            # sentence used to squeeze long sentences, so the lines ran ahead of the voice)
+            parts = re.split(r'(?<=,) ', se) if len(disp(se)) > 84 else [se]
+            groups, cur = [], []
+            for p_ in parts:
+                if cur and len(disp(' '.join(cur + [p_]))) > 84: groups.append(cur); cur = [p_]
+                else: cur.append(p_)
+            groups.append(cur)
+            off = k
+            for g in groups:
+                txt = ' '.join(g)
+                t0 = starts[min(off, len(starts) - 1)]
+                cues.append([shift(tl['sections'], sec, t0, off), disp(txt), sec])
+                off += len(toks(txt))
+            k += len(toks(se))
+    last = tl['sections'][-1]
     for i, c in enumerate(cues):
         # the last line: at least until the voice stops (video 14's last line runs past the end-card start + 4 s)
-        last = tl['sections'][-1]
         nxt = cues[i + 1][0] if i + 1 < len(cues) else max(tl['end'] - END_CARD + 4, last['start'] + last['dur'] + 0.3)
-        c.append(min(nxt - 0.05, c[0] + 7.0))
+        c.append(max(min(nxt - 0.05, c[0] + 7.0), c[0] + 0.6))
+        if i + 1 < len(cues) and cues[i + 1][0] < c[3] + 0.02: cues[i + 1][0] = c[3] + 0.02   # never overlap
     def fmt(x):
         ms = int(round(x * 1000)); return '%02d:%02d:%02d,%03d' % (ms // 3600000, ms // 60000 % 60, ms // 1000 % 60, ms % 1000)
-    lines = []; idx = 1
-    for T0, s, sec, T1 in cues:
-        for a, b in sorted(DISPLAY, key=lambda r: -len(r[0])):
-            s = re.sub(r'(?<![\w-])' + re.escape(a) + r'(?![\w-])', b, s, flags=re.I)
-        s = s.replace('...', '…')
-        chunks = [s]
-        if len(s) > 84:
-            parts = re.split(r'(?<=,) ', s); chunks = []; cur = ''
-            for p_ in parts:
-                if len(cur) + len(p_) > 84 and cur: chunks.append(cur); cur = p_
-                else: cur = (cur + ' ' + p_).strip()
-            chunks.append(cur)
-        span = (T1 - T0) / sum(len(c) for c in chunks); t = T0
-        for c in chunks:
-            d = span * len(c); lines.append('%d\n%s --> %s\n%s\n' % (idx, fmt(t), fmt(t + d - 0.02), c)); idx += 1; t += d
+    lines = ['%d\n%s --> %s\n%s\n' % (i + 1, fmt(T0), fmt(T1), txt) for i, (T0, txt, sec, T1) in enumerate(cues)]
     out = os.path.join(V, 'subtitles-en.srt'); open(out, 'w').write('\n'.join(lines))
-    print('subtitles', idx - 1, 'cues ->', out)
+    print('subtitles', len(cues), 'cues ->', out)
 
 
 # ---------------------------------------------------------------------------- final

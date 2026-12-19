@@ -1,1283 +1,1299 @@
 1
-00:00:00,560 --> 00:00:02,390
+00:00:00,560 --> 00:00:02,410
 Look at these two photographs.
 
 2
-00:00:02,460 --> 00:00:04,920
+00:00:02,460 --> 00:00:04,940
 They show the same waterfall.
 
 3
-00:00:04,990 --> 00:00:09,960
+00:00:04,990 --> 00:00:09,980
 In 1969, engineers shut off the American Falls at Niagara.
 
 4
-00:00:10,030 --> 00:00:13,210
+00:00:10,030 --> 00:00:13,230
 Then they installed sprinklers.
 
 5
-00:00:13,280 --> 00:00:15,830
+00:00:13,280 --> 00:00:15,880
 After all the trouble of taking the water away,
 
 6
-00:00:15,850 --> 00:00:18,290
+00:00:15,930 --> 00:00:18,310
 they were deliberately keeping the cliff wet.
 
 7
-00:00:18,360 --> 00:00:21,945
+00:00:18,360 --> 00:00:21,965
 Why would anyone need to water a waterfall?
 
 8
-00:00:22,015 --> 00:00:26,698
+00:00:22,015 --> 00:00:26,190
 Where the river should be pouring over the edge, there is only bare rock,
 
 9
-00:00:26,718 --> 00:00:28,180
+00:00:26,240 --> 00:00:28,200
 and a few thin streams.
 
 10
-00:00:28,250 --> 00:00:31,512
+00:00:28,250 --> 00:00:31,930
 For about five months, the engineers kept it that way,
 
 11
-00:00:31,532 --> 00:00:34,490
+00:00:31,980 --> 00:00:34,510
 so they could see what the water had been hiding.
 
 12
-00:00:34,560 --> 00:00:37,460
+00:00:34,560 --> 00:00:37,480
 And only this part of Niagara was shut off.
 
 13
-00:00:37,530 --> 00:00:39,256
+00:00:37,530 --> 00:00:39,220
 On the other side of Goat Island,
 
 14
-00:00:39,276 --> 00:00:42,430
+00:00:39,270 --> 00:00:42,450
 the much bigger Horseshoe Falls kept flowing the whole time.
 
 15
-00:00:42,500 --> 00:00:45,590
+00:00:42,500 --> 00:00:45,610
 What did the engineers find inside the rock?
 
 16
-00:00:45,660 --> 00:00:49,590
+00:00:45,660 --> 00:00:49,610
 And what should be done about the huge pile of boulders at the bottom?
 
 17
-00:00:49,660 --> 00:00:53,387
+00:00:49,660 --> 00:00:53,600
 That last question was so hard that, four years later,
 
 18
-00:00:53,407 --> 00:00:56,370
+00:00:53,650 --> 00:00:56,390
 the people in charge did something unusual.
 
 19
-00:00:56,440 --> 00:01:00,551
+00:00:56,440 --> 00:01:00,720
 They sent out 220,000 booklets with a prepaid postcard,
 
 20
-00:01:00,571 --> 00:01:02,880
+00:01:00,770 --> 00:01:02,900
 and asked the public to choose.
 
 21
-00:01:02,950 --> 00:01:07,850
+00:01:02,950 --> 00:01:07,870
 The letter inside began with two words: Dear Citizen.
 
 22
-00:01:07,920 --> 00:01:13,760
-So in this film, you get the same choices they had, one at a time, with the evidence.
+00:01:07,920 --> 00:01:12,540
+So in this film, you get the same choices they had, one at a time,
 
 23
-00:01:13,830 --> 00:01:17,970
-Make your pick before you hear what they decided.
+00:01:12,590 --> 00:01:13,780
+with the evidence.
 
 24
-00:01:18,040 --> 00:01:21,330
-To understand why anyone would switch off a waterfall,
+00:01:13,830 --> 00:01:17,990
+Make your pick before you hear what they decided.
 
 25
-00:01:21,350 --> 00:01:23,230
-look at the bottom of this one.
+00:01:18,040 --> 00:01:21,480
+To understand why anyone would switch off a waterfall,
 
 26
-00:01:23,300 --> 00:01:29,450
-The American Falls drop about 170 feet, from the top of the cliff to the river below.
+00:01:21,530 --> 00:01:23,250
+look at the bottom of this one.
 
 27
-00:01:29,520 --> 00:01:32,120
-But the water doesn't fall all that way.
+00:01:23,300 --> 00:01:26,590
+The American Falls drop about 170 feet,
 
 28
-00:01:32,190 --> 00:01:34,910
-It lands on a slope of broken rock.
+00:01:26,640 --> 00:01:29,470
+from the top of the cliff to the river below.
 
 29
-00:01:34,980 --> 00:01:37,400
-That rock came down in pieces.
+00:01:29,520 --> 00:01:32,140
+But the water doesn't fall all that way.
 
 30
-00:01:37,470 --> 00:01:41,090
-There was a big rockfall in January 1931.
+00:01:32,190 --> 00:01:34,930
+It lands on a slope of broken rock.
 
 31
-00:01:41,160 --> 00:01:47,070
-The next Monday, one newspaper's front page called it a "terrific detonation".
+00:01:34,980 --> 00:01:37,420
+That rock came down in pieces.
 
 32
-00:01:47,140 --> 00:01:51,040
-Then, in July 1954, came another.
+00:01:37,470 --> 00:01:41,110
+There was a big rockfall in January 1931.
 
 33
-00:01:51,110 --> 00:01:55,950
-Wire reports put it at about 185,000 tons of rock.
+00:01:41,160 --> 00:01:47,090
+The next Monday, one newspaper's front page called it a "terrific detonation".
 
 34
-00:01:56,020 --> 00:01:59,920
-One of them said most of a famous lookout called Prospect Point went into the gorge,
+00:01:47,140 --> 00:01:51,060
+Then, in July 1954, came another.
 
 35
-00:01:59,940 --> 00:02:03,000
-along with "a huge pie-shaped chunk of the American Falls itself."
+00:01:51,110 --> 00:01:55,970
+Wire reports put it at about 185,000 tons of rock.
 
 36
-00:02:06,030 --> 00:02:09,025
-The same report said countless visitors watched it fall,
+00:01:56,020 --> 00:02:01,460
+One of them said most of a famous lookout called Prospect Point went into the gorge,
 
 37
-00:02:09,045 --> 00:02:13,010
-that the whole collapse took nearly ten minutes, and that no one was hurt.
+00:02:01,510 --> 00:02:05,980
+along with "a huge pie-shaped chunk of the American Falls itself."
 
 38
-00:02:14,260 --> 00:02:21,240
-A report to both governments in 1975 lists a third big fall, in December 1959.
+00:02:06,030 --> 00:02:09,450
+The same report said countless visitors watched it fall,
 
 39
-00:02:22,230 --> 00:02:27,720
-By then, it says, the water was plunging only about 100 feet before it hit the pile.
+00:02:09,500 --> 00:02:14,210
+that the whole collapse took nearly ten minutes, and that no one was hurt.
 
 40
-00:02:27,790 --> 00:02:29,960
-Why doesn't the river clear it away?
+00:02:14,260 --> 00:02:21,260
+A report to both governments in 1975 lists a third big fall, in December 1959.
 
 41
-00:02:30,030 --> 00:02:32,140
-Because of how Niagara splits.
+00:02:22,230 --> 00:02:27,740
+By then, it says, the water was plunging only about 100 feet before it hit the pile.
 
 42
-00:02:32,210 --> 00:02:37,530
-Of all the water going over the falls, about 90% goes over the Horseshoe.
+00:02:27,790 --> 00:02:29,980
+Why doesn't the river clear it away?
 
 43
-00:02:37,600 --> 00:02:41,080
-Only about 10% goes over the American Falls.
+00:02:30,030 --> 00:02:32,160
+Because of how Niagara splits.
 
 44
-00:02:41,150 --> 00:02:44,450
-The Horseshoe is strong enough to scour its rocks away.
+00:02:32,210 --> 00:02:37,550
+Of all the water going over the falls, about 90% goes over the Horseshoe.
 
 45
-00:02:44,520 --> 00:02:46,730
-The American Falls, the report says,
+00:02:37,600 --> 00:02:41,100
+Only about 10% goes over the American Falls.
 
 46
-00:02:46,750 --> 00:02:51,500
-doesn't carry enough water to grind up and wash away much of its fallen rock.
+00:02:41,150 --> 00:02:44,470
+The Horseshoe is strong enough to scour its rocks away.
 
 47
-00:02:51,880 --> 00:02:53,620
-And this was no quiet corner.
+00:02:44,520 --> 00:02:46,970
+The American Falls, the report says,
 
 48
-00:02:53,690 --> 00:03:00,620
-By the same report's count, more than 10 million people a year came to see the falls.
+00:02:47,020 --> 00:02:51,830
+doesn't carry enough water to grind up and wash away much of its fallen rock.
 
 49
-00:03:00,690 --> 00:03:04,650
-People began to worry that the American Falls were losing their looks.
+00:02:51,880 --> 00:02:53,640
+And this was no quiet corner.
 
 50
-00:03:04,720 --> 00:03:05,209
-In 1965,
+00:02:53,690 --> 00:02:55,350
+By the same report's count,
 
 51
-00:03:05,229 --> 00:03:11,700
-the United States Congress told the Army Corps of Engineers to study how to preserve and enhance them.
+00:02:55,400 --> 00:03:00,640
+more than 10 million people a year came to see the falls.
 
 52
-00:03:12,600 --> 00:03:13,486
-And in March 1967,
+00:03:00,690 --> 00:03:04,670
+People began to worry that the American Falls were losing their looks.
 
 53
-00:03:13,506 --> 00:03:17,364
-the two governments handed the problem to the International Joint Commission,
+00:03:04,720 --> 00:03:06,440
+In 1965,
 
 54
-00:03:17,384 --> 00:03:19,580
-the body they share for their border waters.
+00:03:06,490 --> 00:03:12,550
+the United States Congress told the Army Corps of Engineers to study how to preserve and enhance them.
 
 55
-00:03:21,340 --> 00:03:25,882
-Their letter asked, in plain words, how to remove the rock at the bottom,
+00:03:12,600 --> 00:03:14,770
+And in March 1967,
 
 56
-00:03:25,902 --> 00:03:28,320
-and how to slow the erosion at the top.
+00:03:14,820 --> 00:03:18,770
+the two governments handed the problem to the International Joint Commission,
 
 57
-00:03:28,800 --> 00:03:31,430
-So here is question one on our ballot.
+00:03:18,820 --> 00:03:21,290
+the body they share for their border waters.
 
 58
-00:03:31,500 --> 00:03:34,920
-You're in charge of one of the most famous waterfalls on Earth.
+00:03:21,340 --> 00:03:26,170
+Their letter asked, in plain words, how to remove the rock at the bottom,
 
 59
-00:03:34,990 --> 00:03:36,300
-Do you leave it alone?
+00:03:26,220 --> 00:03:28,750
+and how to slow the erosion at the top.
 
 60
-00:03:36,370 --> 00:03:39,320
-Or do you turn it off and look?
+00:03:28,800 --> 00:03:31,450
+So here is question one on our ballot.
 
 61
-00:03:39,390 --> 00:03:40,690
-They chose to look.
+00:03:31,500 --> 00:03:34,940
+You're in charge of one of the most famous waterfalls on Earth.
 
 62
-00:03:40,760 --> 00:03:44,650
-But switching off a waterfall takes money, and time.
+00:03:34,990 --> 00:03:36,320
+Do you leave it alone?
 
 63
-00:03:44,720 --> 00:03:47,230
-The plan was to do it in 1968.
+00:03:36,370 --> 00:03:39,340
+Or do you turn it off and look?
 
 64
-00:03:47,300 --> 00:03:52,230
-A letter from that February says the Corps could not get the funds in time.
+00:03:39,390 --> 00:03:40,710
+They chose to look.
 
 65
-00:03:52,300 --> 00:03:54,870
-The answer came from the water itself.
+00:03:40,760 --> 00:03:44,670
+But switching off a waterfall takes money, and time.
 
 66
-00:03:54,940 --> 00:03:56,565
-The power companies on both sides of the river,
+00:03:44,720 --> 00:03:47,250
+The plan was to do it in 1968.
 
 67
-00:03:56,585 --> 00:03:58,770
-the Power Authority of the State of New York and Ontario Hydro,
+00:03:47,300 --> 00:03:52,250
+A letter from that February says the Corps could not get the funds in time.
 
 68
-00:03:58,790 --> 00:04:00,380
-asked for the water that would be turned away,
+00:03:52,300 --> 00:03:54,890
+The answer came from the water itself.
 
 69
-00:04:00,400 --> 00:04:01,920
-so they could share it and make electricity.
+00:03:54,940 --> 00:03:57,560
+The power companies on both sides of the river,
 
 70
-00:04:06,910 --> 00:04:10,550
-In March 1969, the two governments agreed.
+00:03:57,610 --> 00:04:01,600
+the Power Authority of the State of New York and Ontario Hydro,
 
 71
-00:04:10,620 --> 00:04:12,912
-The extra power, the Commission wrote,
+00:04:01,650 --> 00:04:04,150
+asked for the water that would be turned away,
 
 72
-00:04:12,932 --> 00:04:16,320
-"generated funds which were used for the investigation."
+00:04:04,200 --> 00:04:06,860
+so they could share it and make electricity.
 
 73
-00:04:16,390 --> 00:04:21,150
-The waterfall, in other words, helped pay for its own check-up.
+00:04:06,910 --> 00:04:10,570
+In March 1969, the two governments agreed.
 
 74
-00:04:21,220 --> 00:04:21,784
-In June,
+00:04:10,620 --> 00:04:13,020
+The extra power, the Commission wrote,
 
 75
-00:04:21,804 --> 00:04:27,920
-a temporary dam called a cofferdam went across the channel above the American Falls.
+00:04:13,070 --> 00:04:16,340
+"generated funds which were used for the investigation."
 
 76
-00:04:27,990 --> 00:04:33,010
-The Commission's report says it was finished on 12 June, 1969.
+00:04:16,390 --> 00:04:21,170
+The waterfall, in other words, helped pay for its own check-up.
 
 77
-00:04:33,080 --> 00:04:34,480
-Where did the water go?
+00:04:21,220 --> 00:04:21,830
+In June,
 
 78
-00:04:34,550 --> 00:04:37,570
-The report says it was used to make electricity.
+00:04:21,880 --> 00:04:27,940
+a temporary dam called a cofferdam went across the channel above the American Falls.
 
 79
-00:04:37,640 --> 00:04:44,070
-It also says special measures were taken so that the shutdown would not do lasting harm to the life in the river.
+00:04:27,990 --> 00:04:33,030
+The Commission's report says it was finished on 12 June, 1969.
 
 80
-00:04:44,140 --> 00:04:49,900
-And for the next five months, the cliff stood in the open air.
+00:04:33,080 --> 00:04:34,500
+Where did the water go?
 
 81
-00:04:49,970 --> 00:04:54,020
-Here is the line from the Commission's report, word for word.
+00:04:34,550 --> 00:04:37,590
+The report says it was used to make electricity.
 
 82
-00:04:54,090 --> 00:05:00,090
-"The Rochester shale on the face of the American Falls was kept wet by sprinklers."
+00:04:37,640 --> 00:04:44,090
+It also says special measures were taken so that the shutdown would not do lasting harm to the life in the river.
 
 83
-00:05:00,160 --> 00:05:03,560
-To see why, you need to know what the cliff is made of.
+00:04:44,140 --> 00:04:49,920
+And for the next five months, the cliff stood in the open air.
 
 84
-00:05:03,630 --> 00:05:09,170
-The top layer is a hard rock called Lockport dolomite, about 80 feet thick.
+00:04:49,970 --> 00:04:54,040
+Here is the line from the Commission's report, word for word.
 
 85
-00:05:09,240 --> 00:05:14,390
-Under it sits about 60 feet of a much softer rock, Rochester shale.
+00:04:54,090 --> 00:05:00,110
+"The Rochester shale on the face of the American Falls was kept wet by sprinklers."
 
 86
-00:05:14,460 --> 00:05:18,140
-The falling water wears away the soft layers underneath.
+00:05:00,160 --> 00:05:03,580
+To see why, you need to know what the cliff is made of.
 
 87
-00:05:18,210 --> 00:05:23,070
-That leaves the hard cap hanging over empty space, until it breaks off.
+00:05:03,630 --> 00:05:09,190
+The top layer is a hard rock called Lockport dolomite, about 80 feet thick.
 
 88
-00:05:23,140 --> 00:05:27,390
-That is how a waterfall like this one moves slowly upstream.
+00:05:09,240 --> 00:05:14,410
+Under it sits about 60 feet of a much softer rock, Rochester shale.
 
 89
-00:05:27,460 --> 00:05:30,550
-It's how all that rock ended up at the bottom.
+00:05:14,460 --> 00:05:18,160
+The falling water wears away the soft layers underneath.
 
 90
-00:05:30,620 --> 00:05:32,522
-By the Commission's account,
+00:05:18,210 --> 00:05:23,090
+That leaves the hard cap hanging over empty space, until it breaks off.
 
 91
-00:05:32,542 --> 00:05:37,600
-Niagara has cut its way about 7 miles upstream over the last 12,000 years.
+00:05:23,140 --> 00:05:27,410
+That is how a waterfall like this one moves slowly upstream.
 
 92
-00:05:38,030 --> 00:05:42,434
-The American Falls only split off from the Horseshoe several hundred years ago,
+00:05:27,460 --> 00:05:30,570
+It's how all that rock ended up at the bottom.
 
 93
-00:05:42,454 --> 00:05:45,010
-when the retreating falls reached Goat Island.
+00:05:30,620 --> 00:05:31,910
+By the Commission's account,
 
 94
-00:05:45,780 --> 00:05:48,050
-So the engineers had a problem.
+00:05:31,960 --> 00:05:37,980
+Niagara has cut its way about 7 miles upstream over the last 12,000 years.
 
 95
-00:05:48,120 --> 00:05:51,490
-They wanted to study the soft layer that causes the trouble.
+00:05:38,030 --> 00:05:42,650
+The American Falls only split off from the Horseshoe several hundred years ago,
 
 96
-00:05:51,560 --> 00:05:53,940
-But now it was out of the water.
+00:05:42,700 --> 00:05:45,730
+when the retreating falls reached Goat Island.
 
 97
-00:05:54,010 --> 00:05:58,885
-The Army Corps of Engineers says the sprinklers were there to keep the shale layers wet,
+00:05:45,780 --> 00:05:48,070
+So the engineers had a problem.
 
 98
-00:05:58,905 --> 00:06:00,610
-so they wouldn't crumble apart.
+00:05:48,120 --> 00:05:51,510
+They wanted to study the soft layer that causes the trouble.
 
 99
-00:06:00,680 --> 00:06:04,386
-In other words, they had taken the water away to look at the rock,
+00:05:51,560 --> 00:05:53,960
+But now it was out of the water.
 
 100
-00:06:04,406 --> 00:06:07,660
-and they didn't want the rock to change while they looked.
+00:05:54,010 --> 00:05:58,810
+The Army Corps of Engineers says the sprinklers were there to keep the shale layers wet,
 
 101
-00:06:08,180 --> 00:06:10,840
-The sprinklers weren't the only watering, either.
+00:05:58,860 --> 00:06:00,630
+so they wouldn't crumble apart.
 
 102
-00:06:10,910 --> 00:06:11,952
-On the same page,
+00:06:00,680 --> 00:06:04,440
+In other words, they had taken the water away to look at the rock,
 
 103
-00:06:11,972 --> 00:06:17,890
-the report says the plants on the little islands in the channel were "protected and irrigated."
+00:06:04,490 --> 00:06:08,130
+and they didn't want the rock to change while they looked.
 
 104
-00:06:18,090 --> 00:06:24,450
-So the strangest picture of 1969, a waterfall being watered, has a sensible answer.
+00:06:08,180 --> 00:06:10,860
+The sprinklers weren't the only watering, either.
 
 105
-00:06:24,520 --> 00:06:28,130
-The engineers were protecting the very thing they had come to study.
+00:06:10,910 --> 00:06:11,900
+On the same page,
 
 106
-00:06:28,200 --> 00:06:31,713
-If you like a strange fact that turns out to make perfect sense,
+00:06:11,950 --> 00:06:18,040
+the report says the plants on the little islands in the channel were "protected and irrigated."
 
 107
-00:06:31,733 --> 00:06:33,480
-that's what this channel is for.
+00:06:18,090 --> 00:06:24,470
+So the strangest picture of 1969, a waterfall being watered, has a sensible answer.
 
 108
-00:06:33,550 --> 00:06:36,580
-Subscribing helps us find the next one.
+00:06:24,520 --> 00:06:28,150
+The engineers were protecting the very thing they had come to study.
 
 109
-00:06:36,650 --> 00:06:41,130
-But the real question was still inside the cliff.
+00:06:28,200 --> 00:06:31,730
+If you like a strange fact that turns out to make perfect sense,
 
 110
-00:06:41,200 --> 00:06:45,260
-Question two on our ballot: is the cliff safe?
+00:06:31,780 --> 00:06:33,500
+that's what this channel is for.
 
 111
-00:06:45,330 --> 00:06:46,675
-For about five months,
+00:06:33,550 --> 00:06:36,600
+Subscribing helps us find the next one.
 
 112
-00:06:46,695 --> 00:06:50,770
-the engineers worked over the dry rock face and the pile below it.
+00:06:36,650 --> 00:06:41,150
+But the real question was still inside the cliff.
 
 113
-00:06:50,840 --> 00:06:56,214
-They drilled holes deep into the rock and pulled out cores, long cylinders of stone,
+00:06:41,200 --> 00:06:45,280
+Question two on our ballot: is the cliff safe?
 
 114
-00:06:56,234 --> 00:06:57,820
-to see the layers inside.
+00:06:45,330 --> 00:06:46,760
+For about five months,
 
 115
-00:06:58,270 --> 00:07:03,590
-The Commission's report counts 46 holes, nearly 5,000 feet of drilling in all.
+00:06:46,810 --> 00:06:50,790
+the engineers worked over the dry rock face and the pile below it.
 
 116
-00:07:03,660 --> 00:07:06,807
-They ran pressure tests and tracer tests in the holes,
+00:06:50,840 --> 00:06:56,260
+They drilled holes deep into the rock and pulled out cores, long cylinders of stone,
 
 117
-00:07:06,827 --> 00:07:09,740
-to learn how water finds its way through the rock.
+00:06:56,310 --> 00:06:58,220
+to see the layers inside.
 
 118
-00:07:09,810 --> 00:07:11,433
-They mapped the cracks and joints in the face,
+00:06:58,270 --> 00:07:03,610
+The Commission's report counts 46 holes, nearly 5,000 feet of drilling in all.
 
 119
-00:07:11,453 --> 00:07:12,933
-measured the whole cliff from photographs,
+00:07:03,660 --> 00:07:07,330
+They ran pressure tests and tracer tests in the holes,
 
 120
-00:07:12,953 --> 00:07:14,933
-and set instruments into the rock to catch any movement,
+00:07:07,380 --> 00:07:09,760
+to learn how water finds its way through the rock.
 
 121
-00:07:14,953 --> 00:07:16,790
-and to measure the water pressure inside the joints.
+00:07:09,810 --> 00:07:12,990
+They mapped the cracks and joints in the face,
 
 122
-00:07:21,780 --> 00:07:23,880
-They measured the rock pile, too.
+00:07:13,040 --> 00:07:15,430
+measured the whole cliff from photographs,
 
 123
-00:07:23,950 --> 00:07:26,720
-It was between 25 and 50 feet deep.
+00:07:15,480 --> 00:07:18,840
+and set instruments into the rock to catch any movement,
 
 124
-00:07:26,790 --> 00:07:33,480
-And under it they found shelves of solid bedrock standing as much as 65 feet above the water in the pool below.
+00:07:18,890 --> 00:07:21,730
+and to measure the water pressure inside the joints.
 
 125
-00:07:33,550 --> 00:07:35,250
-And they found weak spots.
+00:07:21,780 --> 00:07:23,900
+They measured the rock pile, too.
 
 126
-00:07:35,320 --> 00:07:39,069
-The report's words are "areas of questionable stability,
+00:07:23,950 --> 00:07:26,740
+It was between 25 and 50 feet deep.
 
 127
-00:07:39,089 --> 00:07:42,300
-particularly in the vicinity of Prospect Point."
+00:07:26,790 --> 00:07:33,500
+And under it they found shelves of solid bedrock standing as much as 65 feet above the water in the pool below.
 
 128
-00:07:42,630 --> 00:07:46,520
-That's the same lookout that fell in 1954.
+00:07:33,550 --> 00:07:35,270
+And they found weak spots.
 
 129
-00:07:46,590 --> 00:07:53,170
-On 25 November, 1969, the cofferdam came out, and the water came back.
+00:07:35,320 --> 00:07:39,160
+The report's words are "areas of questionable stability,
 
 130
-00:07:53,240 --> 00:07:58,057
-The Commission noted that the area "did not suffer any irreparable ecological damage,
+00:07:39,210 --> 00:07:42,580
+particularly in the vicinity of Prospect Point."
 
 131
-00:07:58,077 --> 00:08:00,220
-and was still aesthetically pleasing."
+00:07:42,630 --> 00:07:46,540
+That's the same lookout that fell in 1954.
 
 132
-00:08:01,700 --> 00:08:03,950
-But the cliff had one more scare.
+00:07:46,590 --> 00:07:53,190
+On 25 November, 1969, the cofferdam came out, and the water came back.
 
 133
-00:08:04,020 --> 00:08:09,160
-In April 1970, cracks opened on Luna Island, right beside the falls.
+00:07:53,240 --> 00:07:58,740
+The Commission noted that the area "did not suffer any irreparable ecological damage,
 
 134
-00:08:09,230 --> 00:08:13,667
-A Corps report blamed a rock overhang that had been removed earlier,
+00:07:58,790 --> 00:08:01,650
+and was still aesthetically pleasing."
 
 135
-00:08:13,687 --> 00:08:15,830
-not the shutdown or the drilling.
+00:08:01,700 --> 00:08:03,970
+But the cliff had one more scare.
 
 136
-00:08:15,900 --> 00:08:17,231
-Even so, that October,
+00:08:04,020 --> 00:08:09,180
+In April 1970, cracks opened on Luna Island, right beside the falls.
 
 137
-00:08:17,251 --> 00:08:21,100
-the two governments widened the study to include public safety.
+00:08:09,230 --> 00:08:13,680
+A Corps report blamed a rock overhang that had been removed earlier,
 
 138
-00:08:21,170 --> 00:08:24,410
-Now the engineers knew what the cliff was made of.
+00:08:13,730 --> 00:08:15,850
+not the shutdown or the drilling.
 
 139
-00:08:24,480 --> 00:08:27,820
-The harder question was what the falls should look like.
+00:08:15,900 --> 00:08:17,840
+Even so, that October,
 
 140
-00:08:27,890 --> 00:08:32,631
-And for that, they built a second Niagara.
+00:08:17,890 --> 00:08:21,120
+the two governments widened the study to include public safety.
 
 141
-00:08:32,701 --> 00:08:36,531
-Question three: which waterfall do you want?
+00:08:21,170 --> 00:08:24,430
+Now the engineers knew what the cliff was made of.
 
 142
-00:08:36,601 --> 00:08:38,879
-At a laboratory in Islington, near Toronto,
+00:08:24,480 --> 00:08:27,840
+The harder question was what the falls should look like.
 
 143
-00:08:38,899 --> 00:08:41,978
-Ontario Hydro built a working model of the American Falls,
+00:08:27,890 --> 00:08:32,651
+And for that, they built a second Niagara.
 
 144
-00:08:41,998 --> 00:08:43,581
-one-fiftieth of the real size.
+00:08:32,701 --> 00:08:36,551
+Question three: which waterfall do you want?
 
 145
-00:08:47,021 --> 00:08:49,401
-It ran with real water.
+00:08:36,601 --> 00:08:40,091
+At a laboratory in Islington, near Toronto,
 
 146
-00:08:49,471 --> 00:08:52,248
-The Commission says the turbulence, the mist,
+00:08:40,141 --> 00:08:44,441
+Ontario Hydro built a working model of the American Falls,
 
 147
-00:08:52,268 --> 00:08:55,791
-the lighting and the volume of water were closely copied.
+00:08:44,491 --> 00:08:46,971
+one-fiftieth of the real size.
 
 148
-00:08:55,861 --> 00:08:59,896
-And the rocks at the bottom were made so they could be taken away,
+00:08:47,021 --> 00:08:49,421
+It ran with real water.
 
 149
-00:08:59,916 --> 00:09:01,801
-a few at a time or all at once.
+00:08:49,471 --> 00:08:52,271
+The Commission says the turbulence, the mist,
 
 150
-00:09:01,871 --> 00:09:07,546
-So the engineers could do on a table what would cost millions in real life: clear the rock pile,
+00:08:52,321 --> 00:08:55,811
+the lighting and the volume of water were closely copied.
 
 151
-00:09:07,566 --> 00:09:08,851
-look, and put it back.
+00:08:55,861 --> 00:08:59,281
+And the rocks at the bottom were made so they could be taken away,
 
 152
-00:09:09,691 --> 00:09:10,861
-Would it look better?
+00:08:59,331 --> 00:09:01,821
+a few at a time or all at once.
 
 153
-00:09:10,931 --> 00:09:12,821
-The Commission's report gives both sides.
+00:09:01,871 --> 00:09:07,741
+So the engineers could do on a table what would cost millions in real life: clear the rock pile,
 
 154
-00:09:12,891 --> 00:09:16,739
-A higher waterfall, with the water cascading in full view,
+00:09:07,791 --> 00:09:09,641
+look, and put it back.
 
 155
-00:09:16,759 --> 00:09:19,741
-"should give a dramatic impact to the scene."
+00:09:09,691 --> 00:09:10,881
+Would it look better?
 
 156
-00:09:19,811 --> 00:09:21,245
-On the other hand, it says,
+00:09:10,931 --> 00:09:12,841
+The Commission's report gives both sides.
 
 157
-00:09:21,265 --> 00:09:26,791
-"many believe that the present appearance of the American Falls is majestic and exceedingly beautiful."
+00:09:12,891 --> 00:09:17,231
+A higher waterfall, with the water cascading in full view,
 
 158
-00:09:28,321 --> 00:09:31,381
-The Commission watched five arrangements on the model.
+00:09:17,281 --> 00:09:19,761
+"should give a dramatic impact to the scene."
 
 159
-00:09:31,451 --> 00:09:34,711
-Picture them as five boxes on a ballot.
+00:09:19,811 --> 00:09:21,891
+On the other hand, it says,
 
 160
-00:09:34,781 --> 00:09:37,681
-One: leave every rock where it is.
+00:09:21,941 --> 00:09:28,271
+"many believe that the present appearance of the American Falls is majestic and exceedingly beautiful."
 
 161
-00:09:37,751 --> 00:09:43,911
-Two: take away just enough to make the falls look the way they did before the 1931 rockfall.
+00:09:28,321 --> 00:09:31,401
+The Commission watched five arrangements on the model.
 
 162
-00:09:43,981 --> 00:09:48,879
-Three: clear the rock so the water lands on the highest shelf of bedrock,
+00:09:31,451 --> 00:09:34,731
+Picture them as five boxes on a ballot.
 
 163
-00:09:48,899 --> 00:09:50,631
-for the longest free fall.
+00:09:34,781 --> 00:09:37,701
+One: leave every rock where it is.
 
 164
-00:09:50,701 --> 00:09:55,349
-Four: clear the middle, down to the stepped rock at the waterline,
+00:09:37,751 --> 00:09:43,931
+Two: take away just enough to make the falls look the way they did before the 1931 rockfall.
 
 165
-00:09:55,369 --> 00:09:57,471
-but leave piles on both sides.
+00:09:43,981 --> 00:09:48,761
+Three: clear the rock so the water lands on the highest shelf of bedrock,
 
 166
-00:09:57,541 --> 00:09:59,309
-The 1973 booklet showed a model view like this,
+00:09:48,811 --> 00:09:50,651
+for the longest free fall.
 
 167
-00:09:59,329 --> 00:10:01,211
-with the rock cleared from the central two thirds,
+00:09:50,701 --> 00:09:55,081
+Four: clear the middle, down to the stepped rock at the waterline,
 
 168
-00:10:01,231 --> 00:10:02,771
-and gave it a name: the Temple of Osiris,
+00:09:55,131 --> 00:09:57,491
+but leave piles on both sides.
 
 169
-00:10:02,791 --> 00:10:04,521
-"because of its formal and solemn appearance."
+00:09:57,541 --> 00:10:01,261
+The 1973 booklet showed a model view like this,
 
 170
-00:10:10,021 --> 00:10:13,011
-Five: take it all away.
+00:10:01,311 --> 00:10:04,101
+with the rock cleared from the central two thirds,
 
 171
-00:10:13,081 --> 00:10:14,811
-They tested the water too.
+00:10:04,151 --> 00:10:07,281
+and gave it a name: the Temple of Osiris,
 
 172
-00:10:14,881 --> 00:10:17,923
-In June 1971, they nearly doubled the flow over the real falls,
+00:10:07,331 --> 00:10:09,971
+"because of its formal and solemn appearance."
 
 173
-00:10:17,943 --> 00:10:21,861
-from about 8,000 to about 15,000 cubic feet a second, just to see the difference.
+00:10:10,021 --> 00:10:13,031
+Five: take it all away.
 
 174
-00:10:26,261 --> 00:10:33,241
-The booklet says it "deepened the green water plunging over the crest and added whitewater on the rocks below."
+00:10:13,081 --> 00:10:14,831
+They tested the water too.
 
 175
-00:10:33,481 --> 00:10:35,121
-Which box would you tick?
+00:10:14,881 --> 00:10:19,801
+In June 1971, they nearly doubled the flow over the real falls,
 
 176
-00:10:35,191 --> 00:10:37,511
-Hold on to it.
+00:10:19,851 --> 00:10:26,211
+from about 8,000 to about 15,000 cubic feet a second, just to see the difference.
 
 177
-00:10:37,581 --> 00:10:42,481
-Because the real choice was about to be handed to the public.
+00:10:26,261 --> 00:10:33,261
+The booklet says it "deepened the green water plunging over the crest and added whitewater on the rocks below."
 
 178
-00:10:42,551 --> 00:10:44,801
-The Commission had held public hearings.
+00:10:33,481 --> 00:10:35,141
+Which box would you tick?
 
 179
-00:10:44,871 --> 00:10:49,051
-But at the one in March 1972, the turnout was thin.
+00:10:35,191 --> 00:10:37,531
+Hold on to it.
 
 180
-00:10:49,121 --> 00:10:53,981
-The report says the Board running the study "was concerned with the limited reaction."
+00:10:37,581 --> 00:10:42,501
+Because the real choice was about to be handed to the public.
 
 181
-00:10:54,051 --> 00:10:57,781
-So in June 1973, they went to the people.
+00:10:42,551 --> 00:10:44,821
+The Commission had held public hearings.
 
 182
-00:10:57,851 --> 00:11:03,463
-The Commission put out a booklet called The American Falls: Yesterday, Today,
+00:10:44,871 --> 00:10:49,071
+But at the one in March 1972, the turnout was thin.
 
 183
-00:11:03,483 --> 00:11:04,121
-Tomorrow.
+00:10:49,121 --> 00:10:54,001
+The report says the Board running the study "was concerned with the limited reaction."
 
 184
-00:11:04,191 --> 00:11:07,671
-Inside was a letter that began, "Dear Citizen."
+00:10:54,051 --> 00:10:57,801
+So in June 1973, they went to the people.
 
 185
-00:11:07,741 --> 00:11:14,121
-It said: "We welcome your comments because the investigations are being performed for you."
+00:10:57,851 --> 00:11:03,071
+The Commission put out a booklet called The American Falls: Yesterday, Today,
 
 186
-00:11:14,191 --> 00:11:18,361
-The booklet laid out three possible changes, each with a price.
+00:11:03,121 --> 00:11:04,141
+Tomorrow.
 
 187
-00:11:18,431 --> 00:11:21,003
-The first: remove some or most of the fallen rock,
+00:11:04,191 --> 00:11:07,691
+Inside was a letter that began, "Dear Citizen."
 
 188
-00:11:21,023 --> 00:11:25,411
-to make the waterfall taller and open up the water that flows hidden under the slope.
+00:11:07,741 --> 00:11:14,141
+It said: "We welcome your comments because the investigations are being performed for you."
 
 189
-00:11:27,121 --> 00:11:32,241
-Cost: between $1 million and $10 million, depending on how much came out.
+00:11:14,191 --> 00:11:18,381
+The booklet laid out three possible changes, each with a price.
 
 190
-00:11:32,311 --> 00:11:34,461
-The Board had even worked out how.
+00:11:18,431 --> 00:11:22,331
+The first: remove some or most of the fallen rock,
 
 191
-00:11:34,531 --> 00:11:38,954
-The most practical way, the report says, was a cableway across the gorge,
+00:11:22,381 --> 00:11:27,071
+to make the waterfall taller and open up the water that flows hidden under the slope.
 
 192
-00:11:38,974 --> 00:11:41,511
-lifting the rock out to be dumped on land.
+00:11:27,121 --> 00:11:32,261
+Cost: between $1 million and $10 million, depending on how much came out.
 
 193
-00:11:42,351 --> 00:11:48,281
-The second: send more water over the American Falls, for a deeper, rougher flow.
+00:11:32,311 --> 00:11:34,481
+The Board had even worked out how.
 
 194
-00:11:48,351 --> 00:11:50,261
-about $6 million.
+00:11:34,531 --> 00:11:39,571
+The most practical way, the report says, was a cableway across the gorge,
 
 195
-00:11:50,331 --> 00:11:53,898
-The third: raise the pool at the bottom back to its old level,
+00:11:39,621 --> 00:11:42,301
+lifting the rock out to be dumped on land.
 
 196
-00:11:53,918 --> 00:11:57,311
-from before the power stations upstream took so much water.
+00:11:42,351 --> 00:11:48,301
+The second: send more water over the American Falls, for a deeper, rougher flow.
 
 197
-00:11:58,031 --> 00:12:02,871
-The booklet says the pool was about 20 feet lower than before those diversions.
+00:11:48,351 --> 00:11:50,281
+about $6 million.
 
 198
-00:12:02,941 --> 00:12:09,331
-Raising it would drown almost a third of the rock slope and move the water's edge 100 feet closer to the falls.
+00:11:50,331 --> 00:11:54,451
+The third: raise the pool at the bottom back to its old level,
 
 199
-00:12:09,401 --> 00:12:11,851
-about $8.7 million.
+00:11:54,501 --> 00:11:57,981
+from before the power stations upstream took so much water.
 
 200
-00:12:11,921 --> 00:12:15,111
-And the question at the heart of it allowed a fourth answer.
+00:11:58,031 --> 00:12:02,891
+The booklet says the pool was about 20 feet lower than before those diversions.
 
 201
-00:12:15,181 --> 00:12:19,391
-In the booklet's words: "Should any of these physical changes be made?"
+00:12:02,941 --> 00:12:09,351
+Raising it would drown almost a third of the rock slope and move the water's edge 100 feet closer to the falls.
 
 202
-00:12:19,461 --> 00:12:22,692
-The Board sent out 220,000 of these booklets,
+00:12:09,401 --> 00:12:11,871
+about $8.7 million.
 
 203
-00:12:22,712 --> 00:12:26,161
-each with a questionnaire on a prepaid postcard.
+00:12:11,921 --> 00:12:15,131
+And the question at the heart of it allowed a fourth answer.
 
 204
-00:12:26,231 --> 00:12:30,771
-The report says the booklet received "extensive coverage in the mass media."
+00:12:15,181 --> 00:12:19,411
+In the booklet's words: "Should any of these physical changes be made?"
 
 205
-00:12:30,841 --> 00:12:33,631
-So here is the choice, as the booklet put it.
+00:12:19,461 --> 00:12:23,111
+The Board sent out 220,000 of these booklets,
 
 206
-00:12:33,701 --> 00:12:34,871
-Clear the rocks.
+00:12:23,161 --> 00:12:26,181
+each with a questionnaire on a prepaid postcard.
 
 207
-00:12:34,941 --> 00:12:35,971
-More water.
+00:12:26,231 --> 00:12:30,791
+The report says the booklet received "extensive coverage in the mass media."
 
 208
-00:12:36,041 --> 00:12:37,261
-Raise the pool.
+00:12:30,841 --> 00:12:33,651
+So here is the choice, as the booklet put it.
 
 209
-00:12:37,331 --> 00:12:43,221
-Or, if your answer to its question is no, leave it as it is.
+00:12:33,701 --> 00:12:34,891
+Clear the rocks.
 
 210
-00:12:43,291 --> 00:12:44,901
-Make your choice now.
+00:12:34,941 --> 00:12:35,991
+More water.
 
 211
-00:12:44,971 --> 00:12:49,382
-In a moment, you'll hear what the experts said, what the public said,
+00:12:36,041 --> 00:12:37,281
+Raise the pool.
 
 212
-00:12:49,402 --> 00:12:51,951
-and what the Commission finally decided.
+00:12:37,331 --> 00:12:43,241
+Or, if your answer to its question is no, leave it as it is.
 
 213
-00:12:53,611 --> 00:12:55,468
-The same month the booklets went out,
+00:12:43,291 --> 00:12:44,921
+Make your choice now.
 
 214
-00:12:55,488 --> 00:13:00,591
-the Commission brought fifteen environmental planners and landscape architects together for two days.
+00:12:44,971 --> 00:12:49,151
+In a moment, you'll hear what the experts said, what the public said,
 
 215
-00:13:01,441 --> 00:13:05,171
-The report says they reached "a remarkable unanimity of opinion."
+00:12:49,201 --> 00:12:53,561
+and what the Commission finally decided.
 
 216
-00:13:05,241 --> 00:13:09,301
-They rejected "changing the natural appearance of the Falls."
+00:12:53,611 --> 00:12:55,651
+The same month the booklets went out,
 
 217
-00:13:09,371 --> 00:13:14,149
-The Board also looked at the most drastic option of all: freezing the falls in place,
+00:12:55,701 --> 00:13:01,391
+the Commission brought fifteen environmental planners and landscape architects together for two days.
 
 218
-00:13:14,169 --> 00:13:16,351
-so they would stay exactly as they are.
+00:13:01,441 --> 00:13:05,191
+The report says they reached "a remarkable unanimity of opinion."
 
 219
-00:13:17,421 --> 00:13:21,013
-That would mean holding the cliff together with tensioned cables,
+00:13:05,241 --> 00:13:09,321
+They rejected "changing the natural appearance of the Falls."
 
 220
-00:13:21,033 --> 00:13:23,181
-and digging drainage tunnels behind it.
+00:13:09,371 --> 00:13:14,621
+The Board also looked at the most drastic option of all: freezing the falls in place,
 
 221
-00:13:23,251 --> 00:13:28,581
-Cost: about $26 million, at 1973 prices.
+00:13:14,671 --> 00:13:17,371
+so they would stay exactly as they are.
 
 222
-00:13:28,651 --> 00:13:31,701
-The Commission's verdict on that idea was blunt.
+00:13:17,421 --> 00:13:20,371
+That would mean holding the cliff together with tensioned cables,
 
 223
-00:13:31,771 --> 00:13:38,131
-It "would create, on a grand scale, an artificial waterfall in a formal park."
+00:13:20,421 --> 00:13:23,201
+and digging drainage tunnels behind it.
 
 224
-00:13:38,201 --> 00:13:39,271
-And the public?
+00:13:23,251 --> 00:13:28,601
+Cost: about $26 million, at 1973 prices.
 
 225
-00:13:39,341 --> 00:13:41,171
-Their opinion had been moving.
+00:13:28,651 --> 00:13:31,721
+The Commission's verdict on that idea was blunt.
 
 226
-00:13:41,241 --> 00:13:43,417
-At the first hearings, in 1967,
+00:13:31,771 --> 00:13:38,151
+It "would create, on a grand scale, an artificial waterfall in a formal park."
 
 227
-00:13:43,437 --> 00:13:48,021
-the report says most speakers favoured work to restore the falls.
+00:13:38,201 --> 00:13:39,291
+And the public?
 
 228
-00:13:48,091 --> 00:13:52,741
-A few even saw the dry falls as "a potential and unique tourist attraction."
+00:13:39,341 --> 00:13:41,191
+Their opinion had been moving.
 
 229
-00:13:52,811 --> 00:13:57,166
-By the hearing of 1972, one of the topics raised was the winter scene,
+00:13:41,241 --> 00:13:43,961
+At the first hearings, in 1967,
 
 230
-00:13:57,186 --> 00:13:59,791
-as a reason for leaving the rock as it is.
+00:13:44,011 --> 00:13:48,041
+the report says most speakers favoured work to restore the falls.
 
 231
-00:14:00,091 --> 00:14:05,431
-By the last hearing, in March 1975, it had turned around.
+00:13:48,091 --> 00:13:52,761
+A few even saw the dry falls as "a potential and unique tourist attraction."
 
 232
-00:14:05,501 --> 00:14:08,431
-A few witnesses still wanted some rock removed.
+00:13:52,811 --> 00:13:57,801
+By the hearing of 1972, one of the topics raised was the winter scene,
 
 233
-00:14:08,501 --> 00:14:10,261
-Most said it should stay.
+00:13:57,851 --> 00:14:00,041
+as a reason for leaving the rock as it is.
 
 234
-00:14:10,331 --> 00:14:15,381
-And they were "almost unanimous" that the falls should not be artificially stabilized.
+00:14:00,091 --> 00:14:05,451
+By the last hearing, in March 1975, it had turned around.
 
 235
-00:14:15,451 --> 00:14:16,631
-Those hearings were small.
+00:14:05,501 --> 00:14:08,451
+A few witnesses still wanted some rock removed.
 
 236
-00:14:16,701 --> 00:14:20,671
-The report itself calls the turnout "a disappointment."
+00:14:08,501 --> 00:14:10,281
+Most said it should stay.
 
 237
-00:14:20,741 --> 00:14:23,151
-The postcards reached far more people.
+00:14:10,331 --> 00:14:15,401
+And they were "almost unanimous" that the falls should not be artificially stabilized.
 
 238
-00:14:23,221 --> 00:14:24,981
-So how did the public vote?
+00:14:15,451 --> 00:14:16,651
+Those hearings were small.
 
 239
-00:14:25,051 --> 00:14:26,821
-The Commission's report doesn't say.
+00:14:16,701 --> 00:14:20,691
+The report itself calls the turnout "a disappointment."
 
 240
-00:14:26,891 --> 00:14:33,871
-It gives the postcards one line: "This publicity generated 70,000 replies; the prepaid postcards 5,000."
+00:14:20,741 --> 00:14:23,171
+The postcards reached far more people.
 
 241
-00:14:35,631 --> 00:14:39,881
-But a historian who later went through the Commission's files found a count.
+00:14:23,221 --> 00:14:25,001
+So how did the public vote?
 
 242
-00:14:39,951 --> 00:14:41,311
-In his published study,
+00:14:25,051 --> 00:14:26,841
+The Commission's report doesn't say.
 
 243
-00:14:41,331 --> 00:14:46,231
-about three quarters of the 40,000 or so people who answered favoured some change.
+00:14:26,891 --> 00:14:33,891
+It gives the postcards one line: "This publicity generated 70,000 replies; the prepaid postcards 5,000."
 
 244
-00:14:46,301 --> 00:14:48,051
-And he found something else.
+00:14:35,631 --> 00:14:39,901
+But a historian who later went through the Commission's files found a count.
 
 245
-00:14:48,121 --> 00:14:51,297
-According to his study, the Commission worried privately that the result was skewed,
+00:14:39,951 --> 00:14:41,281
+In his published study,
 
 246
-00:14:51,317 --> 00:14:55,101
-because "no physical change" had not been offered as an alternative all the way through the booklet.
+00:14:41,331 --> 00:14:46,251
+about three quarters of the 40,000 or so people who answered favoured some change.
 
 247
-00:14:59,581 --> 00:15:03,340
-His numbers don't line up neatly with the report's one line,
+00:14:46,301 --> 00:14:48,071
+And he found something else.
 
 248
-00:15:03,360 --> 00:15:05,041
-and we couldn't settle why.
+00:14:48,121 --> 00:14:53,331
+According to his study, the Commission worried privately that the result was skewed,
 
 249
-00:15:05,111 --> 00:15:10,781
-But in his count, most of the people who answered wanted the falls changed.
+00:14:53,381 --> 00:14:59,531
+because "no physical change" had not been offered as an alternative all the way through the booklet.
 
 250
-00:15:10,851 --> 00:15:12,981
-So the public had leaned one way.
+00:14:59,581 --> 00:15:02,901
+His numbers don't line up neatly with the report's one line,
 
 251
-00:15:13,051 --> 00:15:16,301
-The experts, and the last hearing, leaned the other.
+00:15:02,951 --> 00:15:05,061
+and we couldn't settle why.
 
 252
-00:15:16,371 --> 00:15:18,931
-And the Commission had to decide.
+00:15:05,111 --> 00:15:10,801
+But in his count, most of the people who answered wanted the falls changed.
 
 253
-00:15:19,001 --> 00:15:25,001
-One of its reasons is the opposite of what most people would expect.
+00:15:10,851 --> 00:15:13,001
+So the public had leaned one way.
 
 254
-00:15:25,071 --> 00:15:26,330
-On 23 July, 1975,
+00:15:13,051 --> 00:15:16,321
+The experts, and the last hearing, leaned the other.
 
 255
-00:15:26,350 --> 00:15:32,051
-the International Joint Commission signed its report to the two governments.
+00:15:16,371 --> 00:15:18,951
+And the Commission had to decide.
 
 256
-00:15:32,751 --> 00:15:39,731
-Its first recommendation: "No measures be undertaken at this time to remove the talus which has collected at the base of the American Falls."
+00:15:19,001 --> 00:15:25,021
+One of its reasons is the opposite of what most people would expect.
 
 257
-00:15:41,481 --> 00:15:44,941
-Talus is the engineers' word for the fallen rock.
+00:15:25,071 --> 00:15:28,351
+On 23 July, 1975,
 
 258
-00:15:45,011 --> 00:15:50,031
-The second: "The American Falls not be stabilized by artificial means."
+00:15:28,401 --> 00:15:32,701
+the International Joint Commission signed its report to the two governments.
 
 259
-00:15:50,101 --> 00:15:54,091
-And the third: no other major measures, at this time.
+00:15:32,751 --> 00:15:39,751
+Its first recommendation: "No measures be undertaken at this time to remove the talus which has collected at the base of the American Falls."
 
 260
-00:15:54,161 --> 00:15:57,441
-That ruled out more water and a higher pool too.
+00:15:41,481 --> 00:15:44,961
+Talus is the engineers' word for the fallen rock.
 
 261
-00:15:57,511 --> 00:16:01,668
-The report warned that raising the pool would affect the ice in the gorge,
+00:15:45,011 --> 00:15:50,051
+The second: "The American Falls not be stabilized by artificial means."
 
 262
-00:16:01,688 --> 00:16:04,491
-including the ice bridge, and it would cost money.
+00:15:50,101 --> 00:15:54,111
+And the third: no other major measures, at this time.
 
 263
-00:16:04,591 --> 00:16:07,612
-After six years, a dam, the sprinklers, the drilling,
+00:15:54,161 --> 00:15:57,461
+That ruled out more water and a higher pool too.
 
 264
-00:16:07,632 --> 00:16:11,571
-a working model and 220,000 booklets, the answer was: leave it alone.
+00:15:57,511 --> 00:16:01,321
+The report warned that raising the pool would affect the ice in the gorge,
 
 265
-00:16:16,551 --> 00:16:20,461
-Why, when so many people who answered had asked for change?
+00:16:01,371 --> 00:16:04,541
+including the ice bridge, and it would cost money.
 
 266
-00:16:20,531 --> 00:16:23,011
-Start with the surprise.
+00:16:04,591 --> 00:16:08,231
+After six years, a dam, the sprinklers, the drilling,
 
 267
-00:16:23,081 --> 00:16:25,511
-You might think the rock pile is the damage.
+00:16:08,281 --> 00:16:15,281
+a working model and 220,000 booklets, the answer was: leave it alone.
 
 268
-00:16:25,581 --> 00:16:27,951
-The Commission concluded it's part of the protection.
+00:16:16,551 --> 00:16:20,481
+Why, when so many people who answered had asked for change?
 
 269
-00:16:28,021 --> 00:16:29,451
-Removing the rock, the report says,
+00:16:20,531 --> 00:16:23,031
+Start with the surprise.
 
 270
-00:16:29,471 --> 00:16:35,001
-"will expedite the erosion process," while the piles of rock "will slow down the natural process" and keep the falls much as they are.
+00:16:23,081 --> 00:16:25,531
+You might think the rock pile is the damage.
 
 271
-00:16:39,421 --> 00:16:40,430
-In other words,
+00:16:25,581 --> 00:16:27,971
+The Commission concluded it's part of the protection.
 
 272
-00:16:40,450 --> 00:16:46,261
-the boulders that seemed to be spoiling the view were helping to slow the falls down.
+00:16:28,021 --> 00:16:31,001
+Removing the rock, the report says,
 
 273
-00:16:46,331 --> 00:16:48,661
-Behind that was a principle.
+00:16:31,051 --> 00:16:38,051
+"will expedite the erosion process," while the piles of rock "will slow down the natural process" and keep the falls much as they are.
 
 274
-00:16:48,731 --> 00:16:55,711
-The report says "man should not interfere with the natural process," and calls that "the fundamental conclusion of this report."
+00:16:39,421 --> 00:16:40,461
+In other words,
 
 275
-00:16:57,871 --> 00:16:59,881
-Then the practical reasons.
+00:16:40,511 --> 00:16:46,281
+the boulders that seemed to be spoiling the view were helping to slow the falls down.
 
 276
-00:16:59,951 --> 00:17:02,871
-Removal was "irreversible and costly."
+00:16:46,331 --> 00:16:48,681
+Behind that was a principle.
 
 277
-00:17:02,941 --> 00:17:06,511
-The pile could take up to 500 years to build up again.
+00:16:48,731 --> 00:16:55,731
+The report says "man should not interfere with the natural process," and calls that "the fundamental conclusion of this report."
 
 278
-00:17:06,581 --> 00:17:08,241
-And the price had grown.
+00:16:57,871 --> 00:16:59,901
+Then the practical reasons.
 
 279
-00:17:08,311 --> 00:17:12,041
-The booklet's preliminary figure was up to $10 million.
+00:16:59,951 --> 00:17:02,891
+Removal was "irreversible and costly."
 
 280
-00:17:12,111 --> 00:17:18,501
-The final report, worked out at December 1973 prices, put it at up to $15 million.
+00:17:02,941 --> 00:17:06,531
+The pile could take up to 500 years to build up again.
 
 281
-00:17:18,571 --> 00:17:20,381
-And then beauty itself.
+00:17:06,581 --> 00:17:08,261
+And the price had grown.
 
 282
-00:17:20,451 --> 00:17:27,431
-Taking the rock away would change "the majestic winter appearance of ice that now builds up on the huge blocks of rock."
+00:17:08,311 --> 00:17:12,061
+The booklet's preliminary figure was up to $10 million.
 
 283
-00:17:27,741 --> 00:17:32,346
-And whether the falls would look better at all was, in the report's words,
+00:17:12,111 --> 00:17:18,521
+The final report, worked out at December 1973 prices, put it at up to $15 million.
 
 284
-00:17:32,366 --> 00:17:34,721
-"a matter of considerable conjecture."
+00:17:18,571 --> 00:17:20,401
+And then beauty itself.
 
 285
-00:17:35,671 --> 00:17:37,641
-The Commission didn't say never.
+00:17:20,451 --> 00:17:27,451
+Taking the rock away would change "the majestic winter appearance of ice that now builds up on the huge blocks of rock."
 
 286
-00:17:37,711 --> 00:17:41,539
-It said the work was "technically feasible," but not desirable at the present time,
+00:17:27,741 --> 00:17:32,441
+And whether the falls would look better at all was, in the report's words,
 
 287
-00:17:41,559 --> 00:17:44,691
-and that the question could come back after a future major rockfall.
+00:17:32,491 --> 00:17:35,621
+"a matter of considerable conjecture."
 
 288
-00:17:47,911 --> 00:17:51,761
-If that answer surprised you, a rock pile that protects a waterfall,
+00:17:35,671 --> 00:17:37,661
+The Commission didn't say never.
 
 289
-00:17:51,781 --> 00:17:54,891
-a like helps this film reach people who'd enjoy it too.
+00:17:37,711 --> 00:17:42,921
+It said the work was "technically feasible," but not desirable at the present time,
 
 290
-00:17:56,191 --> 00:17:58,389
-According to the Commission's own records,
+00:17:42,971 --> 00:17:47,861
+and that the question could come back after a future major rockfall.
 
 291
-00:17:58,409 --> 00:18:01,241
-there was no formal response from the two governments.
+00:17:47,911 --> 00:17:51,561
+If that answer surprised you, a rock pile that protects a waterfall,
 
 292
-00:18:01,311 --> 00:18:03,071
-But the rock pile stayed.
+00:17:51,611 --> 00:17:56,141
+a like helps this film reach people who'd enjoy it too.
 
 293
-00:18:03,141 --> 00:18:07,611
-Look at the American Falls now, and the water still lands on broken rock.
+00:17:56,191 --> 00:17:58,311
+According to the Commission's own records,
 
 294
-00:18:07,681 --> 00:18:10,248
-The Commission did ask for safety work, as a minimum: new railings, a warning system,
+00:17:58,361 --> 00:18:01,261
+there was no formal response from the two governments.
 
 295
-00:18:10,268 --> 00:18:12,591
-work to secure loose rock on the surface, and moving some of the lower paths,
+00:18:01,311 --> 00:18:03,091
+But the rock pile stayed.
 
 296
-00:18:12,611 --> 00:18:14,661
-along with a joint study of the environment of the whole falls area.
+00:18:03,141 --> 00:18:07,631
+Look at the American Falls now, and the water still lands on broken rock.
 
 297
-00:18:22,451 --> 00:18:25,031
-And it was honest about what that couldn't do.
+00:18:07,681 --> 00:18:12,201
+The Commission did ask for safety work, as a minimum: new railings,
 
 298
-00:18:25,101 --> 00:18:32,081
-It wrote that "a statistically minor element of risk from unpredictable rock movement will remain and must be accepted by the viewing public."
+00:18:12,251 --> 00:18:16,411
+a warning system, work to secure loose rock on the surface,
 
 299
-00:18:34,321 --> 00:18:38,341
-The idea of turning the falls off again has never quite gone away.
+00:18:16,461 --> 00:18:18,581
+and moving some of the lower paths,
 
 300
-00:18:38,411 --> 00:18:38,865
-In 2016,
+00:18:18,631 --> 00:18:22,401
+along with a joint study of the environment of the whole falls area.
 
 301
-00:18:38,885 --> 00:18:45,391
-New York officials said they might shut off the American side to work on the bridges that lead to Goat Island.
+00:18:22,451 --> 00:18:25,051
+And it was honest about what that couldn't do.
 
 302
-00:18:45,771 --> 00:18:50,923
-A later report from the Commission's Niagara board described one option as a full cofferdam and complete dewatering,
+00:18:25,101 --> 00:18:32,101
+It wrote that "a statistically minor element of risk from unpredictable rock movement will remain and must be accepted by the viewing public."
 
 303
-00:18:50,943 --> 00:18:52,751
-"an activity that also occurred in 1969."
+00:18:34,321 --> 00:18:38,361
+The idea of turning the falls off again has never quite gone away.
 
 304
-00:18:57,881 --> 00:19:02,871
-But in April 2016, the state suspended the project for lack of money.
+00:18:38,411 --> 00:18:39,691
+In 2016,
 
 305
-00:19:02,941 --> 00:19:08,521
-In 2025, the board's minutes said the project's progress had been "very slow."
+00:18:39,741 --> 00:18:45,721
+New York officials said they might shut off the American side to work on the bridges that lead to Goat Island.
 
 306
-00:19:08,591 --> 00:19:14,511
-As of December 2026, we couldn't confirm any date for a new shutdown.
+00:18:45,771 --> 00:18:52,771
+A later report from the Commission's Niagara board described one option as a full cofferdam and complete dewatering,
 
 307
-00:19:14,581 --> 00:19:18,671
-And in the very long run, the river may settle the question itself.
+00:18:54,391 --> 00:18:57,831
+"an activity that also occurred in 1969."
 
 308
-00:19:18,741 --> 00:19:19,004
-In 1975,
+00:18:57,881 --> 00:19:02,891
+But in April 2016, the state suspended the project for lack of money.
 
 309
-00:19:19,024 --> 00:19:21,973
-the Commission estimated that if the Horseshoe Falls keeps cutting its way upstream,
+00:19:02,941 --> 00:19:08,541
+In 2025, the board's minutes said the project's progress had been "very slow."
 
 310
-00:19:21,993 --> 00:19:24,271
-in about 2,000 years it will reach the channel above Goat Island,
+00:19:08,591 --> 00:19:14,531
+As of December 2026, we couldn't confirm any date for a new shutdown.
 
 311
-00:19:24,291 --> 00:19:25,721
-and turn the American Falls off for good.
+00:19:14,581 --> 00:19:18,691
+And in the very long run, the river may settle the question itself.
 
 312
-00:19:32,861 --> 00:19:36,691
-The engineers turned it off for five months.
+00:19:18,741 --> 00:19:20,461
+In 1975,
 
 313
-00:19:36,761 --> 00:19:41,451
-The river may one day do it forever.
+00:19:20,511 --> 00:19:24,961
+the Commission estimated that if the Horseshoe Falls keeps cutting its way upstream,
 
 314
-00:19:41,521 --> 00:19:48,501
-In 1973, 220,000 booklets went out with the same question you've been answering.
+00:19:25,011 --> 00:19:29,161
+in about 2,000 years it will reach the channel above Goat Island,
 
 315
-00:19:48,661 --> 00:19:50,481
-So here's your postcard.
+00:19:29,211 --> 00:19:32,811
+and turn the American Falls off for good.
 
 316
-00:19:50,551 --> 00:19:54,005
-If you could change the American Falls, would you clear the rocks,
+00:19:32,861 --> 00:19:36,711
+The engineers turned it off for five months.
 
 317
-00:19:54,025 --> 00:19:57,531
-send more water over, raise the pool, or leave it exactly as it is?
+00:19:36,761 --> 00:19:41,471
+The river may one day do it forever.
 
 318
-00:19:59,511 --> 00:20:01,161
-Tell me in the comments.
+00:19:41,521 --> 00:19:48,521
+In 1973, 220,000 booklets went out with the same question you've been answering.
 
 319
-00:20:01,231 --> 00:20:04,650
-And if you'd like to see what lies under another famous stretch of Great Lakes water,
+00:19:48,661 --> 00:19:50,501
+So here's your postcard.
 
 320
-00:20:04,670 --> 00:20:07,523
-our film about the bottom of the Straits of Mackinac, under the bridge,
+00:19:50,551 --> 00:19:54,371
+If you could change the American Falls, would you clear the rocks,
 
 321
-00:20:07,543 --> 00:20:08,211
+00:19:54,421 --> 00:19:59,461
+send more water over, raise the pool, or leave it exactly as it is?
+
+322
+00:19:59,511 --> 00:20:01,181
+Tell me in the comments.
+
+323
+00:20:01,231 --> 00:20:05,461
+And if you'd like to see what lies under another famous stretch of Great Lakes water,
+
+324
+00:20:05,511 --> 00:20:09,331
+our film about the bottom of the Straits of Mackinac, under the bridge,
+
+325
+00:20:09,381 --> 00:20:11,075
 is on screen now.
