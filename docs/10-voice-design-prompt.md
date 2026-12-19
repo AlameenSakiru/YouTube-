@@ -31,3 +31,13 @@ Two hundred and eighty feet down in Lake Huron, two filmmakers found a wooden sh
 ```
 
 Check: quagga (KWAH-guh), Ashtabula (ash-tuh-BYOO-luh), Owen Sound (OH-in), Severn (SEV-ern), Silversides.
+
+## Preview text for video 15 (19 December 2026)
+
+Use this only if the saved voice is lost and has to be designed again with the prompt above. It holds the opening and the hardest words of video 15.
+
+```
+Look at these two photographs. They show the same waterfall. In nineteen sixty-nine, engineers shut off the American Falls at Niagara. Then they installed sprinklers. The top of the cliff is a hard rock called Lockport dolomite, over a softer layer of Rochester shale. On a working model in Islington, near Toronto, one arrangement of the fallen rock, the talus, was called the Temple of Osiris. Whether it would look better was, in the report's words, a matter of considerable conjecture.
+```
+
+Check: Niagara (nye-AG-ruh), dolomite (DOE-luh-mite), talus (TAY-lus), Islington (IZ-ling-tun), Osiris (oh-SY-ris), conjecture (kun-JEK-cher).
