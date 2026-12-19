@@ -13,8 +13,8 @@
   - Use it only if reading those documents shows the figure covers both cruisers. If it covers one, the thumbnail would overstate.
 - **Thumbnail picture:** a real photo of De Ruyter or Java afloat (Nationaal Archief or NIMH, licence checked), dark-toned on chart paper. Beside it, the same outline drawn as an empty dashed line on a plain seabed. Small "No. 04" tag. No AI picture of a wreck.
 - **Length:** about 2,370 words of narration, plus about 95 in the two OPTIONAL blocks. At the narrator's measured pace (145–163 words a minute in films 02 and 03) that's 14½–16½ minutes of voice. With cards, pauses, the closing hold and the end screen, the film runs **about 17 minutes**.
-  - That's inside the brief's 14–17 minutes and 2,100–2,500 words, but under the channel rule of 18 minutes or more.
-  - The owner decides which rule wins for this film. Don't pad to reach 18.
+  - That's inside the brief's 14–17 minutes and 2,100–2,500 words.
+  - **Kept at about 17 minutes, owner's decision of 19 Dec 2026:** an exception to the channel rule of 18 minutes or more, for this film only. Don't pad to reach 18.
 
 ## How the film is built
 
@@ -416,7 +416,7 @@ If you'd like to see what we look into next, subscribe.
 | Ending list: "A cartridge case" | "Two shell cases in a museum" | Matches the confirmed find |
 | The rope hook | Kept as a thread through chapters 01, 05, 06 and 10 | |
 | Chapter "Who was responsible" | Adds *Chuan Hong 68* as a documented example elsewhere, clearly not linked | Shows the method is real without accusing anyone |
-| 14–17 min, 2,100–2,500 words | ~2,370 words, about 17 min built | Inside the brief. The channel rule is 18 min or more: the owner's call |
+| 14–17 min, 2,100–2,500 words | ~2,370 words, about 17 min built | Inside the brief. The owner kept it at 17 min as an exception to the 18-minute channel rule |
 | AI "RECONSTRUCTION" scenes | Drawn, non-photoreal frames only, labelled | "Real pictures first"; AI frames trigger the "Altered or synthetic content" label |
 | "Theo Doorman interview" as evidence on screen | Not used | The MAX documentary is TV footage, which the channel can't use |
 

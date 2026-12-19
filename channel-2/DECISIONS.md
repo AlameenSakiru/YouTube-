@@ -36,7 +36,7 @@ If any check fails, fall back to Lost Tonnage, then Sounding Line.
   - The official figure (letter to parliament, 14 Oct 2019) is 5–15% left of the three Dutch wrecks, which is 85–95% gone.
 - **Backup title:** Two WWII Warships Vanished From the Java Sea. Here's How It Was Done.
 - **Shape (owner's brief):** investigation style, with Theo Doorman (81, son of Rear Admiral Karel Doorman) as the human thread. The order is Discovery → Investigation → Explanation → Human consequence.
-- **Length:** about 17 minutes. That's inside the brief's 14–17, but under the channel rule of 18 or more: the owner's call.
+- **Length:** about 17 minutes, kept on purpose (owner, 19 Dec 2026). That's inside the brief's 14–17. It's an exception to the channel rule of 18 minutes or more for this film only; the rule still applies to other films. Don't pad to reach 18.
 - **Files:**
   - script: `video-04/script.md`, draft 1, not ready to record;
   - research: `video-04/research/java-sea-research-01.md` and `-02.md`.
