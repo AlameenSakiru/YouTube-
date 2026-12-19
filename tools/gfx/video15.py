@@ -222,7 +222,7 @@ PHOTOS = {
     'icebridge1903': ('loc-stereo-1s52496-frozen-gorge-ice-bridge-1903.jpg', (0.04, 0.08, 0.49, 0.82), 'bw', 'THE FROZEN GORGE FROM GOAT ISLAND, 1903 (STEREOGRAPH, ONE HALF)  ·  LIBRARY OF CONGRESS'),
 }
 USACE_DIR = os.path.join(V15, 'photos', 'usace')
-# 1969 photographs (U.S. Army Corps of Engineers): until the owner adds them, a Flow image stands in, labelled as such.
+# 1969 photographs (U.S. Army Corps of Engineers): until the owner adds them, a Flow image is used, labelled ILLUSTRATION.
 USACE = {'dry1': (4, 'THE DRY AMERICAN FALLS, 1969'), 'dry2': (1, 'THE DRY AMERICAN FALLS, 1969'), 'dry3': (7, 'THE DRY AMERICAN FALLS, 1969')}
 USACE_LINE = '  ·  U.S. ARMY CORPS OF ENGINEERS, BUFFALO DISTRICT  ·  PUBLIC DOMAIN'
 
@@ -241,7 +241,7 @@ def picture(key):
         if os.path.exists(p): return load(p, None, 'bw'), 'ARCHIVE', USACE[key][1] + USACE_LINE
         fp = os.path.join(V15, 'images', '%03d.jpg' % USACE[key][0])
         if os.path.exists(fp):
-            return load(fp, None, 'colour'), 'ILLUSTRATION', 'STAND-IN UNTIL THE 1969 PHOTOGRAPH IS ADDED  ·  MADE WITH AI (GOOGLE FLOW)'
+            return load(fp, None, 'colour'), 'ILLUSTRATION', 'AN ILLUSTRATION OF THE DRY FALLS, 1969 (NOT A PHOTOGRAPH)  ·  MADE WITH AI (GOOGLE FLOW)'
     return None
 
 
@@ -319,12 +319,26 @@ def tickmark(cr, x, y, s, p, w=6):
     cr.stroke()
 
 
+def bwrap(cr, s, width):
+    """Wrap into as many lines as wrap() needs, but with the lines evened out."""
+    n = len(wrap(cr, s, width))
+    if n < 2: return [s]
+    words = s.split(); best = None
+    for lw in range(int(width * 0.5), int(width) + 1, 8):
+        ls = wrap(cr, s, lw)
+        if len(ls) == n:
+            best = ls; break
+    return best or wrap(cr, s, width)
+
+
 def ov_ballot(cr, t, d, kv):
     """The ballot card: paper, on the right, sliding in."""
     opts = [o for o in kv.get('bo', '').split('|') if o]
     q = kv.get('bq', ''); head = kv.get('bh', 'OUR BALLOT'); mode = kv.get('bm', '')
     w = 740; font(cr, SERIF, 42, True); ql = wrap(cr, q, w - 150)
-    h = 136 + len(ql) * 50 + (len(opts) * 76 if opts else 40) + 50
+    font(cr, SANS, 33); ol = [bwrap(cr, o, w - 200) for o in opts]   # long answers wrap inside the card
+    rh = [76 + (len(l) - 1) * 42 for l in ol]
+    h = 136 + len(ql) * 50 + (sum(rh) if opts else 40) + 50
     s = ease(seg(t, 0.25, 0.85)); a = s
     x = W - 110 - w + (1 - s) * 260; y = max(110, (H - 140 - h) / 2 - 20)
     card(cr, x, y, w, h, a)
@@ -338,13 +352,14 @@ def ov_ballot(cr, t, d, kv):
     if not opts and kv.get('bx'):
         font(cr, SANS, 22, True); cr.set_source_rgba(*INK2, a * ease(seg(t, 0.9, 1.4))); text(cr, kv['bx'], 80, oy - 6, 1.5)
     for i, o in enumerate(opts):
-        b = ease(seg(t, 0.6 + i * 0.2, 1.0 + i * 0.2)) * a; yy = oy + i * 76; bs = 44
+        b = ease(seg(t, 0.6 + i * 0.2, 1.0 + i * 0.2)) * a; yy = oy + sum(rh[:i]); bs = 44
         cr.set_source_rgba(*INK, b); cr.set_line_width(3); cr.rectangle(80, yy - 32, bs, bs); cr.stroke()
         if mode == 'pen' and t > 1.2:
             cr.set_source_rgba(*RED, 0.2 * b * (0.55 + 0.45 * math.sin((t - 1.2) * 4 + i))); cr.rectangle(82, yy - 30, bs - 4, bs - 4); cr.fill()
         if mode == 'list':
             font(cr, MONO, 20, True); cr.set_source_rgba(*INK2, b); ctext(cr, str(i + 1), 80 + bs / 2, yy - 5)
-        font(cr, SANS, 33); cr.set_source_rgba(*INK, b); text(cr, o, 150, yy)
+        font(cr, SANS, 33); cr.set_source_rgba(*INK, b)
+        for j, ln in enumerate(ol[i]): text(cr, ln, 150, yy + j * 42)
         if tick == i + 1: tickmark(cr, 80, yy - 32, bs, ease(seg(t, tt, tt + 0.5)))
     cr.restore()
 
@@ -864,7 +879,7 @@ QR_CORNER = (1.0, 11.0)
 def qr_corner(cr, t):
     a = ease(seg(t, QR_CORNER[0], QR_CORNER[0] + 0.6)) * (1 - ease(seg(t, QR_CORNER[1] - 0.6, QR_CORNER[1])))
     if a <= 0: return
-    size = 330; x0 = W - 60 - size; y0 = 44
+    size = 360; x0 = W - 60 - size; y0 = 44   # 360 px so it still scans when the video plays at 360p
     cr.set_source_rgba(*NIGHT, 0.78 * a); rrect(cr, x0 - 330, y0, 340, size, 6); cr.fill()
     draw_qr(cr, x0, y0, size, a)
     xr = x0 - 30
@@ -872,7 +887,7 @@ def qr_corner(cr, t):
     font(cr, SANS, 36, True); cr.set_source_rgba(*MIST, a); rtext(cr, '50 WRECKS', xr, y0 + 160, 3)
     cr.set_source_rgba(*RED, a); cr.rectangle(xr - 64, y0 + 184, 64, 4); cr.fill()
     font(cr, SANS, 14, True); cr.set_source_rgba(*MIST2, a)
-    rtext(cr, 'SCAN THE CODE,', xr, y0 + 226, 1.8); rtext(cr, 'OR SEE THE DESCRIPTION', xr, y0 + 250, 1.8)
+    rtext(cr, 'SCAN THE CODE,', xr, y0 + 226, 1.8); rtext(cr, 'OR SEE THE DESCRIPTION', xr, y0 + 250, 1.8)   # text block kept at the top of the plate
 
 
 def end_shot(cr, t, d, kv):
@@ -885,7 +900,7 @@ def end_shot(cr, t, d, kv):
     font(cr, MONO, 22, True); cr.set_source_rgba(*RED, a); text(cr, 'WATCH NEXT', 160, 260, 3)
     font(cr, SERIF, 60, True); cr.set_source_rgba(*MIST, a); text(cr, 'What lies under', 160, 340); text(cr, 'the Mackinac Bridge', 160, 410)
     font(cr, SANS, 22, True); cr.set_source_rgba(*MIST2, a); text(cr, 'THE BOTTOM OF THE STRAITS OF MACKINAC', 160, 460, 1.8)
-    size = 300; qx, qy = 160, 600
+    size = 380; qx, qy = 160, 540   # 380 px so it still scans when the video plays at 360p
     draw_qr(cr, qx, qy, size, a)
     font(cr, SANS, 16, True); cr.set_source_rgba(*MIST2, a); text(cr, 'THE GREAT LAKES SHIPWRECK ATLAS', qx + size + 40, qy + 110, 2.2)
     font(cr, SANS, 40, True); cr.set_source_rgba(*MIST, a); text(cr, '50 WRECKS', qx + size + 40, qy + 165, 3)
