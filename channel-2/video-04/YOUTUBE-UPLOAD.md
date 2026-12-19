@@ -25,7 +25,7 @@ Chapters
 8:16 Why go to that much trouble?
 9:45 Not just two ships
 11:22 Who did it?
-12:50 What's left
+12:49 What's left
 
 Sources
 Dutch Cultural Heritage Agency (RCE): results of the investigation into war wrecks in Indonesia and Malaysia, 18 October 2019; Maritime Heritage International programme report 2017–2019; news of the 2022 transfer of objects to the Marinemuseum

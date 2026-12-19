@@ -164,7 +164,7 @@ So who was the man who came looking for his father?
 
 His name was Theo Doorman. His father, Rear Admiral Karel Doorman, commanded the Allied ships at the Battle of the Java Sea. ✓ [MAX17 (x); VT (x); RD (x); V02 (Doorman's command, ✓✓)]
 
-> VISUAL: 03b · Map, schematic: Allied ships out from Surabaya, the invasion force from the north
+> VISUAL: 03b · Map, schematic: Allied ships out from Surabaya, the invasion force from the north; ARCHIVE: USS Houston, one of the American ships (U.S. Navy photo NH 53586)
 
 By late February 1942, a Japanese invasion force was heading for Java. Doorman led what was left of the Dutch, British, Australian and American ships out to stop it. On the twenty-seventh of February, they found it. ✓ [V02, chapter 04: ONI 1943; NHHC]
 
@@ -372,7 +372,7 @@ The American submarine Perch was scuttled by her own crew that same week. Her wr
 
 > VISUAL: 08f · Region map adds Banten Bay; map of Banten Bay; figure card 40% left
 
-In Banten Bay, at the western end of Java, archaeologists surveyed the Australian cruiser HMAS Perth in 2017. Only about forty per cent of her was left. ✓ [V02, ✓✓: DN17; Military.com]
+In Banten Bay, at the western end of Java, archaeologists surveyed the Australian cruiser Perth in 2017. Only about forty per cent of her was left. ✓ [V02, ✓✓: DN17; Military.com]
 
 > VISUAL: 08g · Region map adds the submarines off Malaysia; card: O 16 and K XVII
 
@@ -608,13 +608,13 @@ Final text, with chapter times from the built film, is in `YOUTUBE-UPLOAD.md`.
 
 **Final plan (19 Dec): nothing that needs permission.** All but one picture is drawn for this film. Shot table: `tools/shots_v04.py`; the drawings come from `tools/make_cards_v04.py`, `tools/make_maps_v04.py` and `tools/make_motion_v04.py`.
 
-- **Archive (one photo):** USS Houston, about 1930, U.S. Navy photo NHHC NH 53586 (U.S. government work), from film 02.
+- **Archive (one photo):** USS Houston, about 1930, U.S. Navy photo NHHC NH 53586 (U.S. government work), from film 02. Shown twice: in chapter 03 (one of the American ships in Doorman's force) and in chapter 08.
 - **Charts (Natural Earth data):** the Java Sea; the battle as a schematic; off Malaysia (Johor, and the area off Kuantan); the region built up in four steps; Banten Bay. Wreck areas are soft circles with general labels. No coordinates.
 - **Diagrams:** side-scan sonar; the depth scale; the cruisers end to end beside three football pitches; the 2019 survey; the four SUSPECTED METHOD steps; what a cruiser is made of; man-made radiation 1945–2008; a war-grave chart (not a real chart).
 - **Reconstructions (drawn, not photo-real):** the seabed with the hull, with a dashed outline, empty, and with the channel's mark; the sonar groove; a sonar picture of a hull; rope on the seabed and around a steel plate; the 2019 site in plan; the hole where Exeter lay; a generic crane ship with a grab (not *Chuan Hong 68*).
 - **Document slips:** quotes re-set in the house typewriter style, with the source under each.
 - **Opening:** a sounding line drops to "more than 60 metres" (ILLUSTRATION).
-- **Not used:** the 2008 survey video, Kevin Denlay's photos, the Karel Doorman Fund's pictures, the MAX documentary, news photos of *Chuan Hong 68*, AWM photos, the JMA21 figures.
+- **Not used:** the 2008 survey video, Kevin Denlay's photos, the Karel Doorman Fund's pictures, the MAX documentary, news photos of *Chuan Hong 68*, AWM photos (its conditions for commercial use cover public-domain items too, and it charges a fee), the JMA21 figures. U.S. Navy (NHHC) photos of De Ruyter, Perth and Exeter are allowed but couldn't be downloaded from this session: see FILM.md.
 - **No AI pictures.** "Altered or synthetic content" is Yes only for the AI narration voice.
 
 ## Before upload

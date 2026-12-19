@@ -57,7 +57,7 @@ SHOTS = [
     ("02d+ ·", [C("c01_theo-81")]),
     # 03
     ("03a ·", [Mp("m01_java-sea")]),
-    ("03b ·", [Mp("m02_battle_a")]),
+    ("03b ·", [Mp("m02_battle_a"), HOUSTON]),
     ("03c ·", [Mp("m02_battle_b"), C("c03_lost"), C("c03_doorman-lost")]),
     ("03d ·", [C("c03_915"), C("c03_toll")]),
     ("03e ·", [C("c03_crews")]),

@@ -20,7 +20,7 @@
 | 16 | 2:10.5 | 3.0s | cards/c01_theo-81.png | 02d+ · Card: Theo Doorman, aged 81 |
 | 17 | 2:13.5 | 2.9s | cards/c00_section-03_27-february-1942.png | 03 · LOG ENTRY · 27 FEBRUARY 1942 |
 | 18 | 2:16.4 | 8.9s | maps/m01_java-sea.png | 03a · Map: the Java Sea, between Java and Borneo |
-| 19 | 2:25.4 | 14.7s | maps/m02_battle_a.png | 03b · Map, schematic: Allied ships out from Surabaya, the invasion force from the north |
+| 19 | 2:25.4 | 14.7s | maps/m02_battle_a.png<br>archive/nh53586.jpg + overlays/o08_houston.png | 03b · Map, schematic: Allied ships out from Surabaya, the invasion force from the north; ARCHIVE: USS Houston, |
 | 20 | 2:40.1 | 13.6s | maps/m02_battle_b.png<br>cards/c03_lost.png<br>cards/c03_doorman-lost.png | 03c · Map: the battle area; cards: ships lost, Doorman lost with his flagship |
 | 21 | 2:53.7 | 8.2s | cards/c03_915.png<br>cards/c03_toll.png | 03d · Figure card 915; card about 345 and about 500 |
 | 22 | 3:01.9 | 7.1s | cards/c03_crews.png | 03e · Card: Dutch and Indonesian sailors |
@@ -72,31 +72,31 @@
 | 68 | 10:01.0 | 17.4s | cards/c08_hole.png<br>cards/c08_british.png | 08c · RECONSTRUCTION after the 2016 reports: where Exeter lay; card: by 2016 |
 | 69 | 10:18.3 | 8.9s | cards/c08_uk.png | 08d · DOCUMENT slip: the UK Ministry of Defence statement |
 | 70 | 10:27.2 | 17.1s | maps/m04_region_b.png<br>cards/c08_perch.png | 08e · Region map with Perch; card: USS Perch, scuttled by her crew |
-| 71 | 10:44.4 | 10.9s | maps/m04_region_c.png<br>maps/m05_banten-bay.png<br>cards/c08_perth.png | 08f · Region map adds Banten Bay; map of Banten Bay; figure card 40% left |
-| 72 | 10:55.2 | 7.5s | maps/m04_region_d.png<br>cards/c08_submarines.png | 08g · Region map adds the submarines off Malaysia; card: O 16 and K XVII |
-| 73 | 11:02.8 | 17.9s | archive/nh53586.jpg + overlays/o08_houston.png<br>cards/c08_houston.png | 08h · ARCHIVE: USS Houston, U.S. Navy photo NH 53586; card: Last Sounding No. 02 |
-| 74 | 11:20.6 | 2.0s | cards/c08_who.png | 08h+ · Dark card: so, who did it? |
-| 75 | 11:22.6 | 2.9s | cards/c00_section-09_14-october-2019.png | 09 · LOG ENTRY · 14 OCTOBER 2019 |
-| 76 | 11:25.5 | 3.5s | cards/c09_question.png | 09a · Dark card: the question nobody could answer |
-| 77 | 11:29.0 | 7.7s | cards/c09_announced.png | 09b · Card: 15 November 2016, seemingly illegally salvaged |
-| 78 | 11:36.7 | 10.6s | cards/c09_offence.png | 09c · DOCUMENT slip: a serious offence |
-| 79 | 11:47.3 | 13.6s | cards/c09_indonesia.png | 09d · Card: Indonesia agreed to help investigate, no permit ever issued |
-| 80 | 12:00.9 | 11.8s | cards/c09_letter.png<br>cards/c09_5-15.png | 09e · Card: a letter to the Dutch parliament; figure card 5 to 15 per cent left |
-| 81 | 12:12.7 | 10.7s | cards/c09_chart.png | 09f · DIAGRAM chart: war grave, no diving, no anchoring, no fishing (not a real chart) |
-| 82 | 12:23.4 | 4.7s | cards/c09_method-people.png | 09g · Card: the method described, the people not named |
-| 83 | 12:28.1 | 7.9s | cards/c09_convicted.png | 09h · Card: no one convicted, as far as we could find |
-| 84 | 12:36.0 | 14.0s | cards/c09_honest.png<br>cards/c09_never.png | 09i · Card: what can honestly be said; card: who did it, never proven |
-| 85 | 12:50.0 | 2.9s | cards/c00_section-10_december-2026.png | 10 · LOG ENTRY · DECEMBER 2026 |
-| 86 | 12:53.0 | 8.2s | cards/c10_85.png | 10a · Figure card: 85 years |
-| 87 | 13:01.2 | 7.7s | cards/c10_seabed-empty.png | 10b · The plain seabed drawing (RECONSTRUCTION) |
-| 88 | 13:08.9 | 5.1s | cards/c01_sonar-groove.png | 10c · The sonar groove drawing again |
-| 89 | 13:14.0 | 6.6s | cards/c10_sad.png | 10d · Card: he could hardly believe what he saw, he called it sad |
-| 90 | 13:20.6 | 6.9s | cards/c10_quote.png | 10e · Quote card: Ik berust erin, I accept it, Theo Doorman to MAX |
-| 91 | 13:27.4 | 14.4s | cards/c01_de-ruyter-profile.png<br>cards/c01_seabed-dashed.png | 10f · De Ruyter profile drawing; the seabed with the dashed outline |
-| 92 | 13:41.9 | 8.9s | cards/c10_left-1.png<br>cards/c10_left-2.png<br>cards/c10_left-3.png<br>cards/c10_left-4.png | 10g · List card, what's left, one line at a time |
-| 93 | 13:50.8 | 7.6s | cards/c10_dont-lift.png | 10h · Card: you don't lift it, you break it and take it away |
-| 94 | 13:58.3 | 10.0s | cards/c10_seabed-x.png | 10i · The seabed drawing with the channel's mark |
-| 95 | 14:08.3 | 3.0s | cards/c10_seabed-empty.png | 10j · The plain seabed drawing. Hold, silent except the water sound |
-| 96 | 14:11.3 | 10.2s | cards/c10_comments.png | 10k · Comment prompt card: should anyone be allowed to salvage a war grave? |
-| 97 | 14:21.5 | 4.0s | cards/c10_subscribe.png | 10k+ · Card: see what we look into next, subscribe |
-| 98 | 14:25.5 | 20.0s | end screen | 10l · End screen: film 02 (USS Houston) and subscribe. LAST SOUNDING · No. 04 · THE JAVA SEA WARSHIPS |
+| 71 | 10:44.4 | 10.3s | maps/m04_region_c.png<br>maps/m05_banten-bay.png<br>cards/c08_perth.png | 08f · Region map adds Banten Bay; map of Banten Bay; figure card 40% left |
+| 72 | 10:54.7 | 7.5s | maps/m04_region_d.png<br>cards/c08_submarines.png | 08g · Region map adds the submarines off Malaysia; card: O 16 and K XVII |
+| 73 | 11:02.2 | 17.9s | archive/nh53586.jpg + overlays/o08_houston.png<br>cards/c08_houston.png | 08h · ARCHIVE: USS Houston, U.S. Navy photo NH 53586; card: Last Sounding No. 02 |
+| 74 | 11:20.1 | 2.0s | cards/c08_who.png | 08h+ · Dark card: so, who did it? |
+| 75 | 11:22.1 | 3.0s | cards/c00_section-09_14-october-2019.png | 09 · LOG ENTRY · 14 OCTOBER 2019 |
+| 76 | 11:25.0 | 3.5s | cards/c09_question.png | 09a · Dark card: the question nobody could answer |
+| 77 | 11:28.5 | 7.7s | cards/c09_announced.png | 09b · Card: 15 November 2016, seemingly illegally salvaged |
+| 78 | 11:36.2 | 10.6s | cards/c09_offence.png | 09c · DOCUMENT slip: a serious offence |
+| 79 | 11:46.8 | 13.6s | cards/c09_indonesia.png | 09d · Card: Indonesia agreed to help investigate, no permit ever issued |
+| 80 | 12:00.4 | 11.8s | cards/c09_letter.png<br>cards/c09_5-15.png | 09e · Card: a letter to the Dutch parliament; figure card 5 to 15 per cent left |
+| 81 | 12:12.2 | 10.7s | cards/c09_chart.png | 09f · DIAGRAM chart: war grave, no diving, no anchoring, no fishing (not a real chart) |
+| 82 | 12:22.9 | 4.7s | cards/c09_method-people.png | 09g · Card: the method described, the people not named |
+| 83 | 12:27.6 | 7.9s | cards/c09_convicted.png | 09h · Card: no one convicted, as far as we could find |
+| 84 | 12:35.5 | 14.0s | cards/c09_honest.png<br>cards/c09_never.png | 09i · Card: what can honestly be said; card: who did it, never proven |
+| 85 | 12:49.5 | 2.9s | cards/c00_section-10_december-2026.png | 10 · LOG ENTRY · DECEMBER 2026 |
+| 86 | 12:52.4 | 8.2s | cards/c10_85.png | 10a · Figure card: 85 years |
+| 87 | 13:00.7 | 7.7s | cards/c10_seabed-empty.png | 10b · The plain seabed drawing (RECONSTRUCTION) |
+| 88 | 13:08.4 | 5.1s | cards/c01_sonar-groove.png | 10c · The sonar groove drawing again |
+| 89 | 13:13.5 | 6.6s | cards/c10_sad.png | 10d · Card: he could hardly believe what he saw, he called it sad |
+| 90 | 13:20.0 | 6.9s | cards/c10_quote.png | 10e · Quote card: Ik berust erin, I accept it, Theo Doorman to MAX |
+| 91 | 13:26.9 | 14.4s | cards/c01_de-ruyter-profile.png<br>cards/c01_seabed-dashed.png | 10f · De Ruyter profile drawing; the seabed with the dashed outline |
+| 92 | 13:41.3 | 8.9s | cards/c10_left-1.png<br>cards/c10_left-2.png<br>cards/c10_left-3.png<br>cards/c10_left-4.png | 10g · List card, what's left, one line at a time |
+| 93 | 13:50.2 | 7.6s | cards/c10_dont-lift.png | 10h · Card: you don't lift it, you break it and take it away |
+| 94 | 13:57.8 | 10.0s | cards/c10_seabed-x.png | 10i · The seabed drawing with the channel's mark |
+| 95 | 14:07.8 | 3.0s | cards/c10_seabed-empty.png | 10j · The plain seabed drawing. Hold, silent except the water sound |
+| 96 | 14:10.8 | 10.3s | cards/c10_comments.png | 10k · Comment prompt card: should anyone be allowed to salvage a war grave? |
+| 97 | 14:21.0 | 4.0s | cards/c10_subscribe.png | 10k+ · Card: see what we look into next, subscribe |
+| 98 | 14:25.0 | 20.0s | end screen | 10l · End screen: film 02 (USS Houston) and subscribe. LAST SOUNDING · No. 04 · THE JAVA SEA WARSHIPS |
