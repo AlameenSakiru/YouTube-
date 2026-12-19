@@ -1,0 +1,178 @@
+# kind | style | cue (words in the script where the shot starts) | description
+# Video 15: "the ballot", cinematic and picture-led (the user's choice, 19 Dec 2026). Every shot is drawn by
+# tools/gfx/video15.py: a full-screen picture (photo, flow, pair) or a dark diagram, with overlays on top.
+# Backgrounds: photo (file = LoC key or the 1969 USACE keys dry1..dry3), flow (n), pair (left, right), dark,
+#   section (mode), split, river (mode), model (n), cable, pool, stabilise, lean (mode), end
+# Overlays: quote (qmode letter|note, hl, src) · bq/bo/bt/btt/bh/bm/bx (the ballot card) · big/sub/bigmode/kind/src ·
+#   cover · items/head (timeline) · rows/rhead (a ticked list) · cost (the booklet's three changes, n) · news/paper/date ·
+#   subscribe / like + askline · note · qr=corner
+# Every frame carries a source tag bottom left. Living people are named by role only. Diagrams are not to scale.
+
+== 1
+G|-|look at these two photographs|pair; left=frontal1905; right=dry1; llab=ABOUT 1905; rlab=SUMMER 1969
+G|-|in nineteen sixty nine engineers shut|photo; file=dry1; z=1.0>1.1
+G|-|then they installed sprinklers|flow; n=1; z=1.0>1.06
+G|-|after all the trouble of taking|flow; n=2; z=1.02>1.14
+G|-|why would anyone need to water|flow; n=1; z=1.12>1.2; fx=0.4; bh=THE FIRST MYSTERY; bq=Why would anyone need to water a waterfall?; bx=THE ANSWER IS IN THE RECORD
+G|-|where the river should be pouring|photo; file=dry2; z=1.06>1.0
+G|-|for about five months the engineers|photo; file=dry3; z=1.0>1.08
+G|-|and only this part of niagara|river; mode=dry
+G|-|what did the engineers find inside|photo; file=belowcolour; z=1.0>1.12; fy=0.75
+G|-|that last question was so hard|flow; n=12; z=1.0>1.08
+G|-|the letter inside began with two|flow; n=12; z=1.1>1.2; fx=0.4; quote=Dear Citizen,; qmode=letter; src=THE 1973 BOOKLET (INTERNATIONAL JOINT COMMISSION)
+G|-|so in this film you get|photo; file=frontal1905; z=1.04>1.12; bh=OUR BALLOT; bq=Four questions, in order.; bo=Turn it off and look?|Is the cliff safe?|Which waterfall do you want?|Change it, or leave it?; bm=list
+
+== 2
+G|-|to understand why anyone would switch|photo; file=colour1898; z=1.0>1.14; fx=0.3; fy=0.7
+G|-|the american falls drop about a|section; mode=drop
+G|-|that rock came down in pieces|photo; file=brink; z=1.0>1.1
+G|-|there was a big rockfall in|photo; file=canadian1908; z=1.0>1.06; news=TERRIFIC DETONATION MARKS SLIDE OF NIAGARA FALLS ROCK; paper=EVENING STAR, WASHINGTON; date=MONDAY, JANUARY 19, 1931
+G|-|then in july nineteen fifty four|photo; file=prospect1901; z=1.0>1.1; note=PROSPECT POINT, ABOUT 1901
+G|-|wire reports put it at about|photo; file=prospect1910; z=1.0>1.08; big=185,000 TONS; sub=OF ROCK, 28 JULY 1954; src=UNITED PRESS AND A SECOND WIRE REPORT, 29 JULY 1954; kind=RECORD
+G|-|one of them said most of|flow; n=9; z=1.0>1.1
+G|-|the same report said countless visitors|photo; file=prospect1908; z=1.0>1.1
+G|-|a report to both governments in|photo; file=canadian1910; z=1.0>1.06; items=1931:JANUARY|1954:JULY|1959:DECEMBER; head=THREE BIG ROCKFALLS; src=IJC REPORT TO GOVERNMENTS, 1975; kind=RECORD; qr=corner
+G|-|by then it says the water|section; mode=plunge
+G|-|why doesn't the river clear it|split
+G|-|the horseshoe is strong enough to|photo; file=horseshoe1880; z=1.0>1.1
+G|-|the american falls the report says|photo; file=belowcolour; z=1.1>1.0; fx=0.4; fy=0.75
+G|-|and this was no quiet corner|photo; file=bridge1890; z=1.0>1.1; big=10 MILLION; sub=VISITORS A YEAR (THE 1970s); src=IJC REPORT TO GOVERNMENTS, 1975; kind=DATA
+
+== 3
+G|-|people began to worry that the|photo; file=goat1898; z=1.0>1.1
+G|-|in nineteen sixty five the united|photo; file=frontal1905; z=1.08>1.0; items=1965:CONGRESS ASKS THE ARMY CORPS TO STUDY THE FALLS; head=WHO ASKED; src=IJC REPORT TO GOVERNMENTS, 1975; kind=RECORD
+G|-|and in march nineteen sixty seven|photo; file=canadian1910; z=1.0>1.08; items=1965:CONGRESS ASKS THE ARMY CORPS|1967:THE TWO GOVERNMENTS ASK THE IJC; head=WHO ASKED; src=IJC REPORT TO GOVERNMENTS, 1975; kind=RECORD
+G|-|their letter asked in plain words|photo; file=colour1898; z=1.0>1.08; quote=(a) to effect the removal of the talus which has collected at the base of the American Falls; and (b) to retard or prevent future erosion; hl=removal of the talus; src=LETTER OF REFERENCE FROM CANADA, 31 MARCH 1967 (IJC DOCKET 86)
+G|-|so here is question one on|photo; file=goat1898; z=1.1>1.18; fx=0.6; bh=OUR BALLOT  ·  QUESTION 1; bq=Do you leave it alone, or turn it off and look?; bo=Leave it alone|Turn it off and look; bm=pen
+G|-|they chose to look but switching|photo; file=dry1; z=1.08>1.0; bh=OUR BALLOT  ·  QUESTION 1; bq=Do you leave it alone, or turn it off and look?; bo=Leave it alone|Turn it off and look; bt=2; btt=0.4
+G|-|the plan was to do it|photo; file=brink; z=1.1>1.0; quote=it will not be possible for the United States Army Corps of Engineers to secure the necessary funds for the project in time to permit construction in 1968; hl=necessary funds; src=LETTER FROM CANADA, 1 FEBRUARY 1968 (IJC DOCKET 86)
+G|-|the answer came from the water|river; mode=power
+G|-|in march nineteen sixty nine the|photo; file=horseshoe1880; z=1.08>1.0; quote=This additional water, diverted for the production of power, provided benefits to the Power Entities and at the same time generated funds which were used for the investigation.; hl=generated funds which were used for the investigation
+G|-|in june a temporary dam called|flow; n=3; z=1.0>1.1
+G|-|the commission's report says it was|flow; n=3; z=1.12>1.22; fx=0.6; quote=The cofferdam was completed on June 12, 1969.; hl=June 12, 1969
+G|-|where did the water go the|river; mode=dry
+G|-|it also says special measures were|flow; n=4; z=1.0>1.1
+G|-|and for the next five months|photo; file=dry3; z=1.1>1.0
+
+== 4
+G|-|here is the line from the|flow; n=1; z=1.0>1.12; quote=The Rochester shale on the face of the American Falls was kept wet by sprinklers.; hl=kept wet by sprinklers; src=IJC REPORT TO GOVERNMENTS, 1975, CHAPTER IV
+G|-|to see why you need to|flow; n=2; z=1.12>1.0; fx=0.4
+G|-|the top layer is a hard|section; mode=layers
+G|-|the falling water wears away the|section; mode=undercut
+G|-|by the commission's account niagara has|photo; file=gorge1905; z=1.0>1.1; big=7 MILES; sub=CUT UPSTREAM IN ABOUT 12,000 YEARS; src=IJC REPORT TO GOVERNMENTS, 1975; kind=DATA
+G|-|the american falls only split off|photo; file=goat1898; z=1.0>1.12; fx=0.3
+G|-|so the engineers had a problem|section; mode=shale
+G|-|the army corps of engineers says|flow; n=2; z=1.0>1.12; fx=0.6
+G|-|in other words they had taken|flow; n=1; z=1.06>1.16; fx=0.55; fy=0.6
+G|-|the sprinklers weren't the only watering|photo; file=gorge1905; z=1.1>1.0; quote=The terrestrial vegetation on the small islands in the Channel was protected and irrigated.; hl=protected and irrigated; src=IJC REPORT TO GOVERNMENTS, 1975, CHAPTER IV
+G|-|so the strangest picture of nineteen|flow; n=1; z=1.0>1.08; bh=THE FIRST MYSTERY  ·  ANSWERED; bq=Why would anyone need to water a waterfall?; bo=To protect the rock they came to study; bt=1; btt=1.0
+G|-|if you like a strange fact|flow; n=2; z=1.04>1.12; subscribe=1; askline=IF YOU LIKE A STRANGE FACT THAT MAKES PERFECT SENSE
+G|-|but the real question was still|flow; n=6; z=1.0>1.1
+
+== 5
+G|-|question two on our ballot is|flow; n=7; z=1.0>1.08; bh=OUR BALLOT  ·  QUESTION 2; bq=Is the cliff safe?; bo=Yes|No|Nobody knows yet; bm=pen
+G|-|for about five months the engineers|flow; n=7; z=1.1>1.0; fx=0.4
+G|-|they drilled holes deep into the|flow; n=5; z=1.0>1.1
+G|-|the commission's report counts forty six|flow; n=6; z=1.0>1.08; big=46 HOLES; sub=NEARLY 5,000 FEET OF DRILLING (4,882 FT); src=IJC REPORT TO GOVERNMENTS, 1975; kind=DATA
+G|-|they ran pressure tests and tracer|flow; n=5; z=1.12>1.0; fx=0.4
+G|-|they mapped the cracks and joints|section; mode=instruments
+G|-|they measured the rock pile too|section; mode=talus
+G|-|and they found weak spots the|photo; file=prospect1901; z=1.08>1.0; quote=The study undertaken during that time revealed areas of questionable stability, particularly in the vicinity of Prospect Point.; hl=areas of questionable stability
+G|-|that's the same lookout that fell|photo; file=prospect1910; z=1.0>1.1; note=PROSPECT POINT, 1905 TO 1920
+G|-|on the twenty fifth of november|photo; file=frontal1905; z=1.0>1.1
+G|-|the commission noted that the area|photo; file=colour1898; z=1.06>1.0; quote=The area did not suffer any irreparable ecological damage, and was still aesthetically pleasing.; hl=still aesthetically pleasing
+G|-|but the cliff had one more|photo; file=goat1898; z=1.08>1.0; fx=0.7
+G|-|a corps report blamed a rock|photo; file=gorge1905; z=1.0>1.06; items=APRIL 1970:CRACKS ON LUNA ISLAND|OCTOBER 1970:THE STUDY WIDENED TO PUBLIC SAFETY; head=ONE MORE SCARE; src=IJC REPORT TO GOVERNMENTS, 1975; kind=RECORD
+G|-|now the engineers knew what the|flow; n=10; z=1.08>1.0
+
+== 6
+G|-|question three which waterfall do you|flow; n=10; z=1.0>1.08; bh=OUR BALLOT  ·  QUESTION 3; bq=Which waterfall do you want?; bx=FIVE ARRANGEMENTS, ON A MODEL; bm=pen
+G|-|at a laboratory in islington near|flow; n=10; z=1.1>1.2; fx=0.45
+G|-|it ran with real water the|flow; n=11; z=1.0>1.1; quote=The turbulence, mist, illumination and volume of water were closely duplicated.; hl=closely duplicated
+G|-|and the rocks at the bottom|flow; n=11; z=1.12>1.0; fx=0.4
+G|-|so the engineers could do on|flow; n=10; z=1.0>1.12; fx=0.6
+G|-|would it look better the commission's|photo; file=colour1898; z=1.0>1.08; quote=should give a dramatic impact to the scene; hl=dramatic impact
+G|-|on the other hand it says|photo; file=goat1898; z=1.08>1.0; quote=many believe that the present appearance of the American Falls is majestic and exceedingly beautiful; hl=majestic and exceedingly beautiful
+G|-|the commission watched five arrangements on|model; n=0
+G|-|one leave every rock where it|model; n=1
+G|-|two take away just enough to|model; n=2
+G|-|three clear the rock so the|model; n=3
+G|-|four clear the middle down to|model; n=4
+G|-|the nineteen seventy three booklet showed|flow; n=11; z=1.0>1.1; quote=an arrangement called the Temple of Osiris because of its formal and solemn appearance.; hl=Temple of Osiris; src=THE 1973 BOOKLET (IJC)
+G|-|five take it all away|model; n=5
+G|-|they tested the water too in|photo; file=canadian1908; z=1.0>1.08; big=8,000 → 15,000; sub=CUBIC FEET A SECOND OVER THE AMERICAN FALLS, JUNE 1971; src=IJC BOOKLET (1973) AND REPORT (1975); kind=DATA
+G|-|the booklet says it deepened the|photo; file=colour1898; z=1.1>1.0; fx=0.5; fy=0.4; quote=deepened the green water plunging over the crest and added whitewater on the rocks below.; src=THE 1973 BOOKLET (IJC)  ·  PICTURE ABOUT 1898, NOT THE 1971 TEST
+G|-|which box would you tick hold|model; n=0; mode=pen
+G|-|because the real choice was about|flow; n=12; z=1.08>1.0
+
+== 7
+G|-|the commission had held public hearings|flow; n=14; z=1.0>1.1; quote=concerned with the limited reaction; hl=limited reaction
+G|-|so in june nineteen seventy three|flow; n=12; z=1.0>1.1; fx=0.45
+G|-|the commission put out a booklet|flow; n=12; z=1.14>1.22; cover=THE AMERICAN FALLS|Yesterday · Today · Tomorrow; tag=DOCUMENT:THE 1973 BOOKLET (IJC): ITS TITLE, RETYPED  ·  PICTURE: MADE WITH AI (GOOGLE FLOW)
+G|-|inside was a letter that began|flow; n=12; z=1.0>1.08; fx=0.6; quote=Dear Citizen,|We welcome your comments because the investigations are being performed for you.; qmode=letter; hl=performed for you; src=THE 1973 BOOKLET (IJC), JUNE 1973
+G|-|the booklet laid out three possible|photo; file=belowcolour; z=1.0>1.06; cost=0
+G|-|the first remove some or most|photo; file=belowcolour; z=1.06>1.14; fy=0.75; cost=1
+G|-|the board had even worked out|cable
+G|-|the second send more water over|photo; file=frontal1905; z=1.0>1.08; cost=2
+G|-|the third raise the pool at|photo; file=belowcolour; z=1.0>1.1; fy=0.8; cost=3
+G|-|raising it would drown almost a|pool
+G|-|and the question at the heart|flow; n=12; z=1.1>1.0; quote=Should any of these physical changes be made?; hl=Should any; src=THE 1973 BOOKLET (IJC)
+G|-|the board sent out two hundred|flow; n=13; z=1.0>1.08; big=220,000 BOOKLETS; sub=EACH WITH A QUESTIONNAIRE ON A PREPAID POSTCARD; src=IJC REPORT TO GOVERNMENTS, 1975; kind=RECORD
+G|-|so here is the choice as|photo; file=goat1898; z=1.0>1.08; bh=THE 1973 BOOKLET'S QUESTION; bq=Should any of these physical changes be made?; bo=Clear the rocks|More water|Raise the pool|No: leave it as it is
+G|-|make your choice now in a|photo; file=frontal1905; z=1.08>1.0; bh=THE 1973 BOOKLET'S QUESTION; bq=Should any of these physical changes be made?; bo=Clear the rocks|More water|Raise the pool|No: leave it as it is; bm=pen
+
+== 8
+G|-|the same month the booklets went|flow; n=14; z=1.08>1.0; big=15 EXPERTS; sub=PLANNERS AND LANDSCAPE ARCHITECTS, TWO DAYS, JUNE 1973; src=IJC REPORT TO GOVERNMENTS, 1975; kind=RECORD
+G|-|the report says they reached a|flow; n=14; z=1.0>1.1; fx=0.4; quote=The seminar produced a remarkable unanimity of opinion. The participants were positive in the rejection of changing the natural appearance of the Falls.; hl=remarkable unanimity of opinion
+G|-|the board also looked at the|photo; file=canadian1910; z=1.08>1.0
+G|-|that would mean holding the cliff|stabilise
+G|-|the commission's verdict on that idea|photo; file=belowcolour; z=1.0>1.1; quote=would create, on a grand scale, an artificial waterfall in a formal park.; hl=an artificial waterfall in a formal park
+G|-|and the public their opinion had|flow; n=14; z=1.1>1.0; items=1967:MOST WANTED WORK DONE|1972:THE WINTER SCENE RAISED|1975:MOST SAID LEAVE IT; head=THE PUBLIC HEARINGS; src=IJC REPORT TO GOVERNMENTS, 1975; kind=RECORD
+G|-|a few even saw the dry|flow; n=8; z=1.0>1.1; quote=a potential and unique tourist attraction; hl=unique tourist attraction
+G|-|by the hearing of nineteen seventy|photo; file=winter1900; z=1.0>1.1; note=THE WINTER SCENE: THE AMERICAN FALLS, ABOUT 1900
+G|-|by the last hearing in march|flow; n=14; z=1.0>1.08; fx=0.6
+G|-|those hearings were small the report|photo; file=bridge1890; z=1.1>1.0; quote=the number of participants at the public hearings was a disappointment to the Commission; hl=a disappointment
+G|-|so how did the public vote|flow; n=13; z=1.0>1.1
+G|-|it gives the postcards one line|flow; n=13; z=1.1>1.2; fx=0.4; quote=This publicity generated 70,000 replies; the prepaid postcards 5,000.; hl=70,000 replies; src=IJC REPORT TO GOVERNMENTS, 1975, CHAPTER IV
+G|-|but a historian who later went|flow; n=13; z=1.0>1.08; big=ABOUT 3 IN 4; sub=OF SOME 40,000 WHO ANSWERED FAVOURED SOME CHANGE; src=A HISTORIAN'S PUBLISHED STUDY, ENVIRONMENT AND HISTORY 24 (2018); kind=RECORD
+G|-|and he found something else according|flow; n=12; z=1.0>1.1; quote=The Commission worried privately that the result was skewed: "no physical change" had not been offered as an alternative all the way through the booklet.; qmode=note; hl=skewed; src=PARAPHRASE OF THE SAME STUDY (2018)
+G|-|his numbers don't line up neatly|lean; mode=numbers
+G|-|so the public had leaned one|lean
+
+== 9
+G|-|on the twenty third of july|photo; file=frontal1905; z=1.0>1.08; cover=REPORT TO THE GOVERNMENTS|Signed 23 July 1975; tag=DOCUMENT:INTERNATIONAL JOINT COMMISSION, REPORT TITLE AND DATE, RETYPED
+G|-|its first recommendation no measures be|photo; file=belowcolour; z=1.0>1.08; quote=1. No measures be undertaken at this time to remove the talus which has collected at the base of the American Falls and to retard or prevent future erosion.; hl=No measures be undertaken at this time; src=IJC REPORT TO GOVERNMENTS, 1975, CHAPTER VII
+G|-|talus is the engineers' word for|photo; file=belowcolour; z=1.1>1.2; fy=0.85; note=TALUS: THE FALLEN ROCK
+G|-|the second the american falls not|photo; file=canadian1908; z=1.06>1.0; quote=2. The American Falls not be stabilized by artificial means.; hl=not be stabilized; src=IJC REPORT TO GOVERNMENTS, 1975, CHAPTER VII
+G|-|and the third no other major|photo; file=colour1898; z=1.0>1.08; quote=3. No other major measures be taken at this time to preserve and enhance the beauty of the American Falls.; hl=No other major measures; src=IJC REPORT TO GOVERNMENTS, 1975, CHAPTER VII
+G|-|after six years a dam the|photo; file=frontal1905; z=1.1>1.0; bh=THE VERDICT, 23 JULY 1975; bq=Should any of these physical changes be made?; bo=Clear the rocks|More water|Raise the pool|No: leave it as it is; bt=4; btt=1.6
+G|-|why when so many people who|lean; mode=verdict
+G|-|you might think the rock pile|section; mode=protect
+G|-|removing the rock the report says|photo; file=belowcolour; z=1.0>1.08; fy=0.8; quote=the removal of talus will expedite the erosion process whereas the present piles of talus will slow down the natural process; hl=will slow down the natural process; src=IJC REPORT TO GOVERNMENTS, 1975, CHAPTER VI
+G|-|in other words the boulders that|photo; file=frontal1905; z=1.14>1.0; fy=0.75
+G|-|behind that was a principle the|photo; file=goat1898; z=1.0>1.1; quote=man should not interfere with the natural process. This is the fundamental conclusion of this report.; hl=fundamental conclusion; src=IJC REPORT TO GOVERNMENTS, 1975, CHAPTER VI
+G|-|then the practical reasons removal was|photo; file=prospect1908; z=1.0>1.08; rows=IRREVERSIBLE AND COSTLY|UP TO 500 YEARS TO BUILD UP AGAIN; rhead=THE PRACTICAL REASONS; tag=DOCUMENT:IJC REPORT TO GOVERNMENTS, 1975, CHAPTER VI
+G|-|and the price had grown the|photo; file=canadian1910; z=1.06>1.0; big=UP TO $10M|UP TO $15M; bigmode=two; sub=1973 BOOKLET, PRELIMINARY|1975 REPORT, DEC 1973 PRICES; src=IJC BOOKLET (1973) AND REPORT (1975); kind=DATA
+G|-|and then beauty itself taking the|photo; file=frostwork1890; z=1.0>1.12; note=ICE AT NIAGARA, 1890
+G|-|and whether the falls would look|photo; file=winter1900; z=1.1>1.0; quote=Whether such removal would add to or detract from the beauty of the spectacle is a matter of considerable conjecture.; hl=a matter of considerable conjecture
+G|-|the commission didn't say never it|photo; file=icebridge1903; z=1.0>1.1; quote=technically feasible ... not desirable to do so at the present time; hl=at the present time; src=IJC REPORT TO GOVERNMENTS, 1975, CHAPTER VI
+G|-|if that answer surprised you a|photo; file=belowcolour; z=1.04>1.12; like=1; askline=A ROCK PILE THAT PROTECTS A WATERFALL
+
+== 10
+G|-|according to the commission's own records|photo; file=frontal1905; z=1.0>1.08; quote=There was no formal response from governments.; hl=no formal response; src=IJC, DOCKET 86 PAGE
+G|-|but the rock pile stayed look|flow; n=15; z=1.0>1.1
+G|-|the commission did ask for safety|flow; n=15; z=1.1>1.2; fx=0.4; rows=NEW RAILINGS|A WARNING SYSTEM|SECURING LOOSE SURFACE ROCK|MOVING SOME LOWER PATHS|A STUDY OF THE WHOLE FALLS AREA; rhead=SAFETY WORK, AS A MINIMUM; tag=DOCUMENT:IJC REPORT TO GOVERNMENTS, 1975
+G|-|and it was honest about what|photo; file=prospect1901; z=1.08>1.0; quote=a statistically minor element of risk from unpredictable rock movement will remain and must be accepted by the viewing public.; hl=must be accepted by the viewing public
+G|-|the idea of turning the falls|photo; file=bridge1890; z=1.0>1.1; note=A BRIDGE TO GOAT ISLAND, ABOUT 1890
+G|-|a later report from the commission's|photo; file=bridge1890; z=1.12>1.0; fx=0.6; quote=One alternative includes a full cofferdam and the complete dewatering of the American Channel, an activity that also occurred in 1969.; hl=also occurred in 1969; src=IJC INTERNATIONAL NIAGARA BOARD OF CONTROL, 137TH REPORT (2021)
+G|-|but in april twenty sixteen the|photo; file=goat1898; z=1.0>1.06; items=APRIL 2016:SUSPENDED (FUNDING)|2021:A FULL COFFERDAM IS ONE OPTION|2025:"VERY SLOW"; head=THE GOAT ISLAND BRIDGES PROJECT; src=IJC NIAGARA BOARD REPORTS AND MINUTES; kind=RECORD
+G|-|as of december twenty twenty six|photo; file=frontal1905; z=1.06>1.0; big=NO DATE; sub=FOR A NEW SHUTDOWN THAT WE COULD CONFIRM (DECEMBER 2026); src=GREAT LAKES FILES; kind=RECORD
+G|-|and in the very long run|photo; file=horseshoe1880; z=1.0>1.1
+G|-|in nineteen seventy five the commission estimated|river; mode=future
+G|-|the engineers turned it off for|photo; file=dry1; z=1.0>1.08
+G|-|the river may one day do|photo; file=frontal1905; z=1.08>1.0
+
+== 11
+G|-|in nineteen seventy three two hundred|flow; n=12; z=1.06>1.0
+G|-|so here's your postcard if you|photo; file=colour1898; z=1.0>1.1; bh=YOUR POSTCARD; bq=If you could change the American Falls, what would you choose?; bo=Clear the rocks|More water|Raise the pool|Leave it exactly as it is; bm=pen
+G|-|and if you'd like to see|end

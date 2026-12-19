@@ -1,0 +1,1472 @@
+[
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "look at these two photographs",
+  "desc": "pair; left=frontal1905; right=dry1; llab=ABOUT 1905; rlab=SUMMER 1969",
+  "optional": false,
+  "gid": "G01",
+  "word": 0
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "in nineteen sixty nine engineers shut",
+  "desc": "photo; file=dry1; z=1.0>1.1",
+  "optional": false,
+  "gid": "G02",
+  "word": 10
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "then they installed sprinklers",
+  "desc": "flow; n=1; z=1.0>1.06",
+  "optional": false,
+  "gid": "G03",
+  "word": 22
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "after all the trouble of taking",
+  "desc": "flow; n=2; z=1.02>1.14",
+  "optional": false,
+  "gid": "G04",
+  "word": 26
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "why would anyone need to water",
+  "desc": "flow; n=1; z=1.12>1.2; fx=0.4; bh=THE FIRST MYSTERY; bq=Why would anyone need to water a waterfall?; bx=THE ANSWER IS IN THE RECORD",
+  "optional": false,
+  "gid": "G05",
+  "word": 42
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "where the river should be pouring",
+  "desc": "photo; file=dry2; z=1.06>1.0",
+  "optional": false,
+  "gid": "G06",
+  "word": 50
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "for about five months the engineers",
+  "desc": "photo; file=dry3; z=1.0>1.08",
+  "optional": false,
+  "gid": "G07",
+  "word": 69
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "and only this part of niagara",
+  "desc": "river; mode=dry",
+  "optional": false,
+  "gid": "G08",
+  "word": 89
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "what did the engineers find inside",
+  "desc": "photo; file=belowcolour; z=1.0>1.12; fy=0.75",
+  "optional": false,
+  "gid": "G09",
+  "word": 115
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "that last question was so hard",
+  "desc": "flow; n=12; z=1.0>1.08",
+  "optional": false,
+  "gid": "G10",
+  "word": 137
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "the letter inside began with two",
+  "desc": "flow; n=12; z=1.1>1.2; fx=0.4; quote=Dear Citizen,; qmode=letter; src=THE 1973 BOOKLET (INTERNATIONAL JOINT COMMISSION)",
+  "optional": false,
+  "gid": "G11",
+  "word": 173
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "so in this film you get",
+  "desc": "photo; file=frontal1905; z=1.04>1.12; bh=OUR BALLOT; bq=Four questions, in order.; bo=Turn it off and look?|Is the cliff safe?|Which waterfall do you want?|Change it, or leave it?; bm=list",
+  "optional": false,
+  "gid": "G12",
+  "word": 182
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "to understand why anyone would switch",
+  "desc": "photo; file=colour1898; z=1.0>1.14; fx=0.3; fy=0.7",
+  "optional": false,
+  "gid": "G13",
+  "word": 0
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "the american falls drop about a",
+  "desc": "section; mode=drop",
+  "optional": false,
+  "gid": "G14",
+  "word": 16
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "that rock came down in pieces",
+  "desc": "photo; file=brink; z=1.0>1.1",
+  "optional": false,
+  "gid": "G15",
+  "word": 52
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "there was a big rockfall in",
+  "desc": "photo; file=canadian1908; z=1.0>1.06; news=TERRIFIC DETONATION MARKS SLIDE OF NIAGARA FALLS ROCK; paper=EVENING STAR, WASHINGTON; date=MONDAY, JANUARY 19, 1931",
+  "optional": false,
+  "gid": "G16",
+  "word": 58
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "then in july nineteen fifty four",
+  "desc": "photo; file=prospect1901; z=1.0>1.1; note=PROSPECT POINT, ABOUT 1901",
+  "optional": false,
+  "gid": "G17",
+  "word": 80
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "wire reports put it at about",
+  "desc": "photo; file=prospect1910; z=1.0>1.08; big=185,000 TONS; sub=OF ROCK, 28 JULY 1954; src=UNITED PRESS AND A SECOND WIRE REPORT, 29 JULY 1954; kind=RECORD",
+  "optional": false,
+  "gid": "G18",
+  "word": 88
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "one of them said most of",
+  "desc": "flow; n=9; z=1.0>1.1",
+  "optional": false,
+  "gid": "G19",
+  "word": 103
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "the same report said countless visitors",
+  "desc": "photo; file=prospect1908; z=1.0>1.1",
+  "optional": false,
+  "gid": "G20",
+  "word": 131
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "a report to both governments in",
+  "desc": "photo; file=canadian1910; z=1.0>1.06; items=1931:JANUARY|1954:JULY|1959:DECEMBER; head=THREE BIG ROCKFALLS; src=IJC REPORT TO GOVERNMENTS, 1975; kind=RECORD; qr=corner",
+  "optional": false,
+  "gid": "G21",
+  "word": 154
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "by then it says the water",
+  "desc": "section; mode=plunge",
+  "optional": false,
+  "gid": "G22",
+  "word": 173
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "why doesn't the river clear it",
+  "desc": "split",
+  "optional": false,
+  "gid": "G23",
+  "word": 191
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "the horseshoe is strong enough to",
+  "desc": "photo; file=horseshoe1880; z=1.0>1.1",
+  "optional": false,
+  "gid": "G24",
+  "word": 227
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "the american falls the report says",
+  "desc": "photo; file=belowcolour; z=1.1>1.0; fx=0.4; fy=0.75",
+  "optional": false,
+  "gid": "G25",
+  "word": 237
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "and this was no quiet corner",
+  "desc": "photo; file=bridge1890; z=1.0>1.1; big=10 MILLION; sub=VISITORS A YEAR (THE 1970s); src=IJC REPORT TO GOVERNMENTS, 1975; kind=DATA",
+  "optional": false,
+  "gid": "G26",
+  "word": 258
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "people began to worry that the",
+  "desc": "photo; file=goat1898; z=1.0>1.1",
+  "optional": false,
+  "gid": "G27",
+  "word": 0
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "in nineteen sixty five the united",
+  "desc": "photo; file=frontal1905; z=1.08>1.0; items=1965:CONGRESS ASKS THE ARMY CORPS TO STUDY THE FALLS; head=WHO ASKED; src=IJC REPORT TO GOVERNMENTS, 1975; kind=RECORD",
+  "optional": false,
+  "gid": "G28",
+  "word": 12
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "and in march nineteen sixty seven",
+  "desc": "photo; file=canadian1910; z=1.0>1.08; items=1965:CONGRESS ASKS THE ARMY CORPS|1967:THE TWO GOVERNMENTS ASK THE IJC; head=WHO ASKED; src=IJC REPORT TO GOVERNMENTS, 1975; kind=RECORD",
+  "optional": false,
+  "gid": "G29",
+  "word": 34
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "their letter asked in plain words",
+  "desc": "photo; file=colour1898; z=1.0>1.08; quote=(a) to effect the removal of the talus which has collected at the base of the American Falls; and (b) to retard or prevent future erosion; hl=removal of the talus; src=LETTER OF REFERENCE FROM CANADA, 31 MARCH 1967 (IJC DOCKET 86)",
+  "optional": false,
+  "gid": "G30",
+  "word": 59
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "so here is question one on",
+  "desc": "photo; file=goat1898; z=1.1>1.18; fx=0.6; bh=OUR BALLOT  \u00b7  QUESTION 1; bq=Do you leave it alone, or turn it off and look?; bo=Leave it alone|Turn it off and look; bm=pen",
+  "optional": false,
+  "gid": "G31",
+  "word": 82
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "they chose to look but switching",
+  "desc": "photo; file=dry1; z=1.08>1.0; bh=OUR BALLOT  \u00b7  QUESTION 1; bq=Do you leave it alone, or turn it off and look?; bo=Leave it alone|Turn it off and look; bt=2; btt=0.4",
+  "optional": false,
+  "gid": "G32",
+  "word": 115
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the plan was to do it",
+  "desc": "photo; file=brink; z=1.1>1.0; quote=it will not be possible for the United States Army Corps of Engineers to secure the necessary funds for the project in time to permit construction in 1968; hl=necessary funds; src=LETTER FROM CANADA, 1 FEBRUARY 1968 (IJC DOCKET 86)",
+  "optional": false,
+  "gid": "G33",
+  "word": 128
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the answer came from the water",
+  "desc": "river; mode=power",
+  "optional": false,
+  "gid": "G34",
+  "word": 153
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "in march nineteen sixty nine the",
+  "desc": "photo; file=horseshoe1880; z=1.08>1.0; quote=This additional water, diverted for the production of power, provided benefits to the Power Entities and at the same time generated funds which were used for the investigation.; hl=generated funds which were used for the investigation",
+  "optional": false,
+  "gid": "G35",
+  "word": 198
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "in june a temporary dam called",
+  "desc": "flow; n=3; z=1.0>1.1",
+  "optional": false,
+  "gid": "G36",
+  "word": 233
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the commission's report says it was",
+  "desc": "flow; n=3; z=1.12>1.22; fx=0.6; quote=The cofferdam was completed on June 12, 1969.; hl=June 12, 1969",
+  "optional": false,
+  "gid": "G37",
+  "word": 249
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "where did the water go the",
+  "desc": "river; mode=dry",
+  "optional": false,
+  "gid": "G38",
+  "word": 264
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "it also says special measures were",
+  "desc": "flow; n=4; z=1.0>1.1",
+  "optional": false,
+  "gid": "G39",
+  "word": 278
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "and for the next five months",
+  "desc": "photo; file=dry3; z=1.1>1.0",
+  "optional": false,
+  "gid": "G40",
+  "word": 300
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "here is the line from the",
+  "desc": "flow; n=1; z=1.0>1.12; quote=The Rochester shale on the face of the American Falls was kept wet by sprinklers.; hl=kept wet by sprinklers; src=IJC REPORT TO GOVERNMENTS, 1975, CHAPTER IV",
+  "optional": false,
+  "gid": "G41",
+  "word": 0
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "to see why you need to",
+  "desc": "flow; n=2; z=1.12>1.0; fx=0.4",
+  "optional": false,
+  "gid": "G42",
+  "word": 26
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "the top layer is a hard",
+  "desc": "section; mode=layers",
+  "optional": false,
+  "gid": "G43",
+  "word": 39
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "the falling water wears away the",
+  "desc": "section; mode=undercut",
+  "optional": false,
+  "gid": "G44",
+  "word": 66
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "by the commission's account niagara has",
+  "desc": "photo; file=gorge1905; z=1.0>1.1; big=7 MILES; sub=CUT UPSTREAM IN ABOUT 12,000 YEARS; src=IJC REPORT TO GOVERNMENTS, 1975; kind=DATA",
+  "optional": false,
+  "gid": "G45",
+  "word": 109
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "the american falls only split off",
+  "desc": "photo; file=goat1898; z=1.0>1.12; fx=0.3",
+  "optional": false,
+  "gid": "G46",
+  "word": 128
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "so the engineers had a problem",
+  "desc": "section; mode=shale",
+  "optional": false,
+  "gid": "G47",
+  "word": 148
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "the army corps of engineers says",
+  "desc": "flow; n=2; z=1.0>1.12; fx=0.6",
+  "optional": false,
+  "gid": "G48",
+  "word": 173
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "in other words they had taken",
+  "desc": "flow; n=1; z=1.06>1.16; fx=0.55; fy=0.6",
+  "optional": false,
+  "gid": "G49",
+  "word": 194
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "the sprinklers weren't the only watering",
+  "desc": "photo; file=gorge1905; z=1.1>1.0; quote=The terrestrial vegetation on the small islands in the Channel was protected and irrigated.; hl=protected and irrigated; src=IJC REPORT TO GOVERNMENTS, 1975, CHAPTER IV",
+  "optional": false,
+  "gid": "G50",
+  "word": 219
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "so the strangest picture of nineteen",
+  "desc": "flow; n=1; z=1.0>1.08; bh=THE FIRST MYSTERY  \u00b7  ANSWERED; bq=Why would anyone need to water a waterfall?; bo=To protect the rock they came to study; bt=1; btt=1.0",
+  "optional": false,
+  "gid": "G51",
+  "word": 246
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "if you like a strange fact",
+  "desc": "flow; n=2; z=1.04>1.12; subscribe=1; askline=IF YOU LIKE A STRANGE FACT THAT MAKES PERFECT SENSE",
+  "optional": false,
+  "gid": "G52",
+  "word": 274
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "but the real question was still",
+  "desc": "flow; n=6; z=1.0>1.1",
+  "optional": false,
+  "gid": "G53",
+  "word": 300
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "question two on our ballot is",
+  "desc": "flow; n=7; z=1.0>1.08; bh=OUR BALLOT  \u00b7  QUESTION 2; bq=Is the cliff safe?; bo=Yes|No|Nobody knows yet; bm=pen",
+  "optional": false,
+  "gid": "G54",
+  "word": 0
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "for about five months the engineers",
+  "desc": "flow; n=7; z=1.1>1.0; fx=0.4",
+  "optional": false,
+  "gid": "G55",
+  "word": 9
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "they drilled holes deep into the",
+  "desc": "flow; n=5; z=1.0>1.1",
+  "optional": false,
+  "gid": "G56",
+  "word": 26
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "the commission's report counts forty six",
+  "desc": "flow; n=6; z=1.0>1.08; big=46 HOLES; sub=NEARLY 5,000 FEET OF DRILLING (4,882 FT); src=IJC REPORT TO GOVERNMENTS, 1975; kind=DATA",
+  "optional": false,
+  "gid": "G57",
+  "word": 46
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "they ran pressure tests and tracer",
+  "desc": "flow; n=5; z=1.12>1.0; fx=0.4",
+  "optional": false,
+  "gid": "G58",
+  "word": 61
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "they mapped the cracks and joints",
+  "desc": "section; mode=instruments",
+  "optional": false,
+  "gid": "G59",
+  "word": 81
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "they measured the rock pile too",
+  "desc": "section; mode=talus",
+  "optional": false,
+  "gid": "G60",
+  "word": 115
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "and they found weak spots the",
+  "desc": "photo; file=prospect1901; z=1.08>1.0; quote=The study undertaken during that time revealed areas of questionable stability, particularly in the vicinity of Prospect Point.; hl=areas of questionable stability",
+  "optional": false,
+  "gid": "G61",
+  "word": 153
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "that's the same lookout that fell",
+  "desc": "photo; file=prospect1910; z=1.0>1.1; note=PROSPECT POINT, 1905 TO 1920",
+  "optional": false,
+  "gid": "G62",
+  "word": 173
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "on the twenty fifth of november",
+  "desc": "photo; file=frontal1905; z=1.0>1.1",
+  "optional": false,
+  "gid": "G63",
+  "word": 183
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "the commission noted that the area",
+  "desc": "photo; file=colour1898; z=1.06>1.0; quote=The area did not suffer any irreparable ecological damage, and was still aesthetically pleasing.; hl=still aesthetically pleasing",
+  "optional": false,
+  "gid": "G64",
+  "word": 201
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "but the cliff had one more",
+  "desc": "photo; file=goat1898; z=1.08>1.0; fx=0.7",
+  "optional": false,
+  "gid": "G65",
+  "word": 219
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "a corps report blamed a rock",
+  "desc": "photo; file=gorge1905; z=1.0>1.06; items=APRIL 1970:CRACKS ON LUNA ISLAND|OCTOBER 1970:THE STUDY WIDENED TO PUBLIC SAFETY; head=ONE MORE SCARE; src=IJC REPORT TO GOVERNMENTS, 1975; kind=RECORD",
+  "optional": false,
+  "gid": "G66",
+  "word": 239
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "now the engineers knew what the",
+  "desc": "flow; n=10; z=1.08>1.0",
+  "optional": false,
+  "gid": "G67",
+  "word": 271
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "question three which waterfall do you",
+  "desc": "flow; n=10; z=1.0>1.08; bh=OUR BALLOT  \u00b7  QUESTION 3; bq=Which waterfall do you want?; bx=FIVE ARRANGEMENTS, ON A MODEL; bm=pen",
+  "optional": false,
+  "gid": "G68",
+  "word": 0
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "at a laboratory in islington near",
+  "desc": "flow; n=10; z=1.1>1.2; fx=0.45",
+  "optional": false,
+  "gid": "G69",
+  "word": 7
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "it ran with real water the",
+  "desc": "flow; n=11; z=1.0>1.1; quote=The turbulence, mist, illumination and volume of water were closely duplicated.; hl=closely duplicated",
+  "optional": false,
+  "gid": "G70",
+  "word": 30
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the rocks at the bottom",
+  "desc": "flow; n=11; z=1.12>1.0; fx=0.4",
+  "optional": false,
+  "gid": "G71",
+  "word": 52
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "so the engineers could do on",
+  "desc": "flow; n=10; z=1.0>1.12; fx=0.6",
+  "optional": false,
+  "gid": "G72",
+  "word": 75
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "would it look better the commission's",
+  "desc": "photo; file=colour1898; z=1.0>1.08; quote=should give a dramatic impact to the scene; hl=dramatic impact",
+  "optional": false,
+  "gid": "G73",
+  "word": 99
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "on the other hand it says",
+  "desc": "photo; file=goat1898; z=1.08>1.0; quote=many believe that the present appearance of the American Falls is majestic and exceedingly beautiful; hl=majestic and exceedingly beautiful",
+  "optional": false,
+  "gid": "G74",
+  "word": 127
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the commission watched five arrangements on",
+  "desc": "model; n=0",
+  "optional": false,
+  "gid": "G75",
+  "word": 148
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "one leave every rock where it",
+  "desc": "model; n=1",
+  "optional": false,
+  "gid": "G76",
+  "word": 164
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "two take away just enough to",
+  "desc": "model; n=2",
+  "optional": false,
+  "gid": "G77",
+  "word": 171
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "three clear the rock so the",
+  "desc": "model; n=3",
+  "optional": false,
+  "gid": "G78",
+  "word": 191
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "four clear the middle down to",
+  "desc": "model; n=4",
+  "optional": false,
+  "gid": "G79",
+  "word": 210
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the nineteen seventy three booklet showed",
+  "desc": "flow; n=11; z=1.0>1.1; quote=an arrangement called the Temple of Osiris because of its formal and solemn appearance.; hl=Temple of Osiris; src=THE 1973 BOOKLET (IJC)",
+  "optional": false,
+  "gid": "G80",
+  "word": 228
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "five take it all away",
+  "desc": "model; n=5",
+  "optional": false,
+  "gid": "G81",
+  "word": 264
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "they tested the water too in",
+  "desc": "photo; file=canadian1908; z=1.0>1.08; big=8,000 \u2192 15,000; sub=CUBIC FEET A SECOND OVER THE AMERICAN FALLS, JUNE 1971; src=IJC BOOKLET (1973) AND REPORT (1975); kind=DATA",
+  "optional": false,
+  "gid": "G82",
+  "word": 269
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the booklet says it deepened the",
+  "desc": "photo; file=colour1898; z=1.1>1.0; fx=0.5; fy=0.4; quote=deepened the green water plunging over the crest and added whitewater on the rocks below.; src=THE 1973 BOOKLET (IJC)  \u00b7  PICTURE ABOUT 1898, NOT THE 1971 TEST",
+  "optional": false,
+  "gid": "G83",
+  "word": 305
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "which box would you tick hold",
+  "desc": "model; n=0; mode=pen",
+  "optional": false,
+  "gid": "G84",
+  "word": 324
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "because the real choice was about",
+  "desc": "flow; n=12; z=1.08>1.0",
+  "optional": false,
+  "gid": "G85",
+  "word": 333
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the commission had held public hearings",
+  "desc": "flow; n=14; z=1.0>1.1; quote=concerned with the limited reaction; hl=limited reaction",
+  "optional": false,
+  "gid": "G86",
+  "word": 0
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "so in june nineteen seventy three",
+  "desc": "flow; n=12; z=1.0>1.1; fx=0.45",
+  "optional": false,
+  "gid": "G87",
+  "word": 33
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the commission put out a booklet",
+  "desc": "flow; n=12; z=1.14>1.22; cover=THE AMERICAN FALLS|Yesterday \u00b7 Today \u00b7 Tomorrow; tag=DOCUMENT:THE 1973 BOOKLET (IJC): ITS TITLE, RETYPED  \u00b7  PICTURE: MADE WITH AI (GOOGLE FLOW)",
+  "optional": false,
+  "gid": "G88",
+  "word": 44
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "inside was a letter that began",
+  "desc": "flow; n=12; z=1.0>1.08; fx=0.6; quote=Dear Citizen,|We welcome your comments because the investigations are being performed for you.; qmode=letter; hl=performed for you; src=THE 1973 BOOKLET (IJC), JUNE 1973",
+  "optional": false,
+  "gid": "G89",
+  "word": 57
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the booklet laid out three possible",
+  "desc": "photo; file=belowcolour; z=1.0>1.06; cost=0",
+  "optional": false,
+  "gid": "G90",
+  "word": 79
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the first remove some or most",
+  "desc": "photo; file=belowcolour; z=1.06>1.14; fy=0.75; cost=1",
+  "optional": false,
+  "gid": "G91",
+  "word": 90
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the board had even worked out",
+  "desc": "cable",
+  "optional": false,
+  "gid": "G92",
+  "word": 129
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the second send more water over",
+  "desc": "photo; file=frontal1905; z=1.0>1.08; cost=2",
+  "optional": false,
+  "gid": "G93",
+  "word": 158
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the third raise the pool at",
+  "desc": "photo; file=belowcolour; z=1.0>1.1; fy=0.8; cost=3",
+  "optional": false,
+  "gid": "G94",
+  "word": 176
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "raising it would drown almost a",
+  "desc": "pool",
+  "optional": false,
+  "gid": "G95",
+  "word": 213
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the question at the heart",
+  "desc": "flow; n=12; z=1.1>1.0; quote=Should any of these physical changes be made?; hl=Should any; src=THE 1973 BOOKLET (IJC)",
+  "optional": false,
+  "gid": "G96",
+  "word": 242
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the board sent out two hundred",
+  "desc": "flow; n=13; z=1.0>1.08; big=220,000 BOOKLETS; sub=EACH WITH A QUESTIONNAIRE ON A PREPAID POSTCARD; src=IJC REPORT TO GOVERNMENTS, 1975; kind=RECORD",
+  "optional": false,
+  "gid": "G97",
+  "word": 266
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "so here is the choice as",
+  "desc": "photo; file=goat1898; z=1.0>1.08; bh=THE 1973 BOOKLET'S QUESTION; bq=Should any of these physical changes be made?; bo=Clear the rocks|More water|Raise the pool|No: leave it as it is",
+  "optional": false,
+  "gid": "G98",
+  "word": 298
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "make your choice now in a",
+  "desc": "photo; file=frontal1905; z=1.08>1.0; bh=THE 1973 BOOKLET'S QUESTION; bq=Should any of these physical changes be made?; bo=Clear the rocks|More water|Raise the pool|No: leave it as it is; bm=pen",
+  "optional": false,
+  "gid": "G99",
+  "word": 330
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the same month the booklets went",
+  "desc": "flow; n=14; z=1.08>1.0; big=15 EXPERTS; sub=PLANNERS AND LANDSCAPE ARCHITECTS, TWO DAYS, JUNE 1973; src=IJC REPORT TO GOVERNMENTS, 1975; kind=RECORD",
+  "optional": false,
+  "gid": "G100",
+  "word": 0
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the report says they reached a",
+  "desc": "flow; n=14; z=1.0>1.1; fx=0.4; quote=The seminar produced a remarkable unanimity of opinion. The participants were positive in the rejection of changing the natural appearance of the Falls.; hl=remarkable unanimity of opinion",
+  "optional": false,
+  "gid": "G101",
+  "word": 20
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the board also looked at the",
+  "desc": "photo; file=canadian1910; z=1.08>1.0",
+  "optional": false,
+  "gid": "G102",
+  "word": 39
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "that would mean holding the cliff",
+  "desc": "stabilise",
+  "optional": false,
+  "gid": "G103",
+  "word": 63
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the commission's verdict on that idea",
+  "desc": "photo; file=belowcolour; z=1.0>1.1; quote=would create, on a grand scale, an artificial waterfall in a formal park.; hl=an artificial waterfall in a formal park",
+  "optional": false,
+  "gid": "G104",
+  "word": 90
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the public their opinion had",
+  "desc": "flow; n=14; z=1.1>1.0; items=1967:MOST WANTED WORK DONE|1972:THE WINTER SCENE RAISED|1975:MOST SAID LEAVE IT; head=THE PUBLIC HEARINGS; src=IJC REPORT TO GOVERNMENTS, 1975; kind=RECORD",
+  "optional": false,
+  "gid": "G105",
+  "word": 112
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "a few even saw the dry",
+  "desc": "flow; n=8; z=1.0>1.1; quote=a potential and unique tourist attraction; hl=unique tourist attraction",
+  "optional": false,
+  "gid": "G106",
+  "word": 139
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "by the hearing of nineteen seventy",
+  "desc": "photo; file=winter1900; z=1.0>1.1; note=THE WINTER SCENE: THE AMERICAN FALLS, ABOUT 1900",
+  "optional": false,
+  "gid": "G107",
+  "word": 153
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "by the last hearing in march",
+  "desc": "flow; n=14; z=1.0>1.08; fx=0.6",
+  "optional": false,
+  "gid": "G108",
+  "word": 179
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "those hearings were small the report",
+  "desc": "photo; file=bridge1890; z=1.1>1.0; quote=the number of participants at the public hearings was a disappointment to the Commission; hl=a disappointment",
+  "optional": false,
+  "gid": "G109",
+  "word": 218
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "so how did the public vote",
+  "desc": "flow; n=13; z=1.0>1.1",
+  "optional": false,
+  "gid": "G110",
+  "word": 236
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "it gives the postcards one line",
+  "desc": "flow; n=13; z=1.1>1.2; fx=0.4; quote=This publicity generated 70,000 replies; the prepaid postcards 5,000.; hl=70,000 replies; src=IJC REPORT TO GOVERNMENTS, 1975, CHAPTER IV",
+  "optional": false,
+  "gid": "G111",
+  "word": 247
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "but a historian who later went",
+  "desc": "flow; n=13; z=1.0>1.08; big=ABOUT 3 IN 4; sub=OF SOME 40,000 WHO ANSWERED FAVOURED SOME CHANGE; src=A HISTORIAN'S PUBLISHED STUDY, ENVIRONMENT AND HISTORY 24 (2018); kind=RECORD",
+  "optional": false,
+  "gid": "G112",
+  "word": 264
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "and he found something else according",
+  "desc": "flow; n=12; z=1.0>1.1; quote=The Commission worried privately that the result was skewed: \"no physical change\" had not been offered as an alternative all the way through the booklet.; qmode=note; hl=skewed; src=PARAPHRASE OF THE SAME STUDY (2018)",
+  "optional": false,
+  "gid": "G113",
+  "word": 296
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "his numbers don't line up neatly",
+  "desc": "lean; mode=numbers",
+  "optional": false,
+  "gid": "G114",
+  "word": 331
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "so the public had leaned one",
+  "desc": "lean",
+  "optional": false,
+  "gid": "G115",
+  "word": 361
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "on the twenty third of july",
+  "desc": "photo; file=frontal1905; z=1.0>1.08; cover=REPORT TO THE GOVERNMENTS|Signed 23 July 1975; tag=DOCUMENT:INTERNATIONAL JOINT COMMISSION, REPORT TITLE AND DATE, RETYPED",
+  "optional": false,
+  "gid": "G116",
+  "word": 0
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "its first recommendation no measures be",
+  "desc": "photo; file=belowcolour; z=1.0>1.08; quote=1. No measures be undertaken at this time to remove the talus which has collected at the base of the American Falls and to retard or prevent future erosion.; hl=No measures be undertaken at this time; src=IJC REPORT TO GOVERNMENTS, 1975, CHAPTER VII",
+  "optional": false,
+  "gid": "G117",
+  "word": 20
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "talus is the engineers' word for",
+  "desc": "photo; file=belowcolour; z=1.1>1.2; fy=0.85; note=TALUS: THE FALLEN ROCK",
+  "optional": false,
+  "gid": "G118",
+  "word": 44
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "the second the american falls not",
+  "desc": "photo; file=canadian1908; z=1.06>1.0; quote=2. The American Falls not be stabilized by artificial means.; hl=not be stabilized; src=IJC REPORT TO GOVERNMENTS, 1975, CHAPTER VII",
+  "optional": false,
+  "gid": "G119",
+  "word": 53
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the third no other major",
+  "desc": "photo; file=colour1898; z=1.0>1.08; quote=3. No other major measures be taken at this time to preserve and enhance the beauty of the American Falls.; hl=No other major measures; src=IJC REPORT TO GOVERNMENTS, 1975, CHAPTER VII",
+  "optional": false,
+  "gid": "G120",
+  "word": 64
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "after six years a dam the",
+  "desc": "photo; file=frontal1905; z=1.1>1.0; bh=THE VERDICT, 23 JULY 1975; bq=Should any of these physical changes be made?; bo=Clear the rocks|More water|Raise the pool|No: leave it as it is; bt=4; btt=1.6",
+  "optional": false,
+  "gid": "G121",
+  "word": 107
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "why when so many people who",
+  "desc": "lean; mode=verdict",
+  "optional": false,
+  "gid": "G122",
+  "word": 132
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "you might think the rock pile",
+  "desc": "section; mode=protect",
+  "optional": false,
+  "gid": "G123",
+  "word": 147
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "removing the rock the report says",
+  "desc": "photo; file=belowcolour; z=1.0>1.08; fy=0.8; quote=the removal of talus will expedite the erosion process whereas the present piles of talus will slow down the natural process; hl=will slow down the natural process; src=IJC REPORT TO GOVERNMENTS, 1975, CHAPTER VI",
+  "optional": false,
+  "gid": "G124",
+  "word": 164
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "in other words the boulders that",
+  "desc": "photo; file=frontal1905; z=1.14>1.0; fy=0.75",
+  "optional": false,
+  "gid": "G125",
+  "word": 194
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "behind that was a principle the",
+  "desc": "photo; file=goat1898; z=1.0>1.1; quote=man should not interfere with the natural process. This is the fundamental conclusion of this report.; hl=fundamental conclusion; src=IJC REPORT TO GOVERNMENTS, 1975, CHAPTER VI",
+  "optional": false,
+  "gid": "G126",
+  "word": 213
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "then the practical reasons removal was",
+  "desc": "photo; file=prospect1908; z=1.0>1.08; rows=IRREVERSIBLE AND COSTLY|UP TO 500 YEARS TO BUILD UP AGAIN; rhead=THE PRACTICAL REASONS; tag=DOCUMENT:IJC REPORT TO GOVERNMENTS, 1975, CHAPTER VI",
+  "optional": false,
+  "gid": "G127",
+  "word": 238
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the price had grown the",
+  "desc": "photo; file=canadian1910; z=1.06>1.0; big=UP TO $10M|UP TO $15M; bigmode=two; sub=1973 BOOKLET, PRELIMINARY|1975 REPORT, DEC 1973 PRICES; src=IJC BOOKLET (1973) AND REPORT (1975); kind=DATA",
+  "optional": false,
+  "gid": "G128",
+  "word": 260
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "and then beauty itself taking the",
+  "desc": "photo; file=frostwork1890; z=1.0>1.12; note=ICE AT NIAGARA, 1890",
+  "optional": false,
+  "gid": "G129",
+  "word": 293
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "and whether the falls would look",
+  "desc": "photo; file=winter1900; z=1.1>1.0; quote=Whether such removal would add to or detract from the beauty of the spectacle is a matter of considerable conjecture.; hl=a matter of considerable conjecture",
+  "optional": false,
+  "gid": "G130",
+  "word": 319
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "the commission didn't say never it",
+  "desc": "photo; file=icebridge1903; z=1.0>1.1; quote=technically feasible ... not desirable to do so at the present time; hl=at the present time; src=IJC REPORT TO GOVERNMENTS, 1975, CHAPTER VI",
+  "optional": false,
+  "gid": "G131",
+  "word": 338
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "if that answer surprised you a",
+  "desc": "photo; file=belowcolour; z=1.04>1.12; like=1; askline=A ROCK PILE THAT PROTECTS A WATERFALL",
+  "optional": false,
+  "gid": "G132",
+  "word": 369
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "according to the commission's own records",
+  "desc": "photo; file=frontal1905; z=1.0>1.08; quote=There was no formal response from governments.; hl=no formal response; src=IJC, DOCKET 86 PAGE",
+  "optional": false,
+  "gid": "G133",
+  "word": 0
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "but the rock pile stayed look",
+  "desc": "flow; n=15; z=1.0>1.1",
+  "optional": false,
+  "gid": "G134",
+  "word": 15
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "the commission did ask for safety",
+  "desc": "flow; n=15; z=1.1>1.2; fx=0.4; rows=NEW RAILINGS|A WARNING SYSTEM|SECURING LOOSE SURFACE ROCK|MOVING SOME LOWER PATHS|A STUDY OF THE WHOLE FALLS AREA; rhead=SAFETY WORK, AS A MINIMUM; tag=DOCUMENT:IJC REPORT TO GOVERNMENTS, 1975",
+  "optional": false,
+  "gid": "G135",
+  "word": 34
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "and it was honest about what",
+  "desc": "photo; file=prospect1901; z=1.08>1.0; quote=a statistically minor element of risk from unpredictable rock movement will remain and must be accepted by the viewing public.; hl=must be accepted by the viewing public",
+  "optional": false,
+  "gid": "G136",
+  "word": 77
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "the idea of turning the falls",
+  "desc": "photo; file=bridge1890; z=1.0>1.1; note=A BRIDGE TO GOAT ISLAND, ABOUT 1890",
+  "optional": false,
+  "gid": "G137",
+  "word": 109
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "a later report from the commission's",
+  "desc": "photo; file=bridge1890; z=1.12>1.0; fx=0.6; quote=One alternative includes a full cofferdam and the complete dewatering of the American Channel, an activity that also occurred in 1969.; hl=also occurred in 1969; src=IJC INTERNATIONAL NIAGARA BOARD OF CONTROL, 137TH REPORT (2021)",
+  "optional": false,
+  "gid": "G138",
+  "word": 146
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "but in april twenty sixteen the",
+  "desc": "photo; file=goat1898; z=1.0>1.06; items=APRIL 2016:SUSPENDED (FUNDING)|2021:A FULL COFFERDAM IS ONE OPTION|2025:\"VERY SLOW\"; head=THE GOAT ISLAND BRIDGES PROJECT; src=IJC NIAGARA BOARD REPORTS AND MINUTES; kind=RECORD",
+  "optional": false,
+  "gid": "G139",
+  "word": 173
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "as of december twenty twenty six",
+  "desc": "photo; file=frontal1905; z=1.06>1.0; big=NO DATE; sub=FOR A NEW SHUTDOWN THAT WE COULD CONFIRM (DECEMBER 2026); src=GREAT LAKES FILES; kind=RECORD",
+  "optional": false,
+  "gid": "G140",
+  "word": 202
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "and in the very long run",
+  "desc": "photo; file=horseshoe1880; z=1.0>1.1",
+  "optional": false,
+  "gid": "G141",
+  "word": 217
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "in nineteen seventy five the commission estimated",
+  "desc": "river; mode=future",
+  "optional": false,
+  "gid": "G142",
+  "word": 230
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "the engineers turned it off for",
+  "desc": "photo; file=dry1; z=1.0>1.08",
+  "optional": false,
+  "gid": "G143",
+  "word": 268
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "the river may one day do",
+  "desc": "photo; file=frontal1905; z=1.08>1.0",
+  "optional": false,
+  "gid": "G144",
+  "word": 276
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "in nineteen seventy three two hundred",
+  "desc": "flow; n=12; z=1.06>1.0",
+  "optional": false,
+  "gid": "G145",
+  "word": 0
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "so here's your postcard if you",
+  "desc": "photo; file=colour1898; z=1.0>1.1; bh=YOUR POSTCARD; bq=If you could change the American Falls, what would you choose?; bo=Clear the rocks|More water|Raise the pool|Leave it exactly as it is; bm=pen",
+  "optional": false,
+  "gid": "G146",
+  "word": 19
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "and if you'd like to see",
+  "desc": "end",
+  "optional": false,
+  "gid": "G147",
+  "word": 54
+ }
+]

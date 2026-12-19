@@ -1,6 +1,6 @@
 {
   "downloaded": "2026-12-19",
-  "note": "All files are the Library of Congress 1024 px 'v' JPEG service copies, downloaded from tile.loc.gov. Each item page states 'No known restrictions on publication.' All are Detroit Publishing Co. photographs made before 1929. Credit every one in the description.",
+  "note": "All files are the Library of Congress 1024 px 'v' JPEG service copies, downloaded from tile.loc.gov. Each item page states 'No known restrictions on publication.' All were made before 1929 (Detroit Publishing Co., photochrom prints and stereograph cards; stereographs show two images side by side: use one half). Credit every one in the description.",
   "files": [
     {
       "file": "loc-det-4a12396-american-falls-c1905.jpg",
@@ -97,6 +97,62 @@
       "rights": "No known restrictions on publication.",
       "credit": "Library of Congress, Prints & Photographs Division, Detroit Publishing Company Collection, LC-DIG-det-4a03933",
       "use": "Winter ice on the rocks: fits the IJC's 'majestic winter appearance of ice' reason for leaving the talus."
+    },
+    {
+      "file": "loc-det-4a03936-horseshoe-from-canadian-shore-c1880.jpg",
+      "title": "Horseshoe Fall from Canadian shore, Niagara, c1880",
+      "item_page": "https://www.loc.gov/item/2016797577/",
+      "rights": "No known restrictions on publication.",
+      "credit": "Library of Congress, Prints & Photographs Division, Detroit Publishing Company Collection, LC-DIG-det-4a03936"
+    },
+    {
+      "file": "loc-ppmsca-17831-prospect-point-photochrom-c1901.jpg",
+      "title": "Prospect Point, Niagara (photochrom), c1901",
+      "item_page": "https://www.loc.gov/item/2008676331/",
+      "rights": "No known restrictions on publication.",
+      "credit": "Library of Congress, Prints & Photographs Division, Photochrom Print Collection, LC-DIG-ppmsca-17831"
+    },
+    {
+      "file": "loc-det-4a28379-falls-from-prospect-point-c1908.jpg",
+      "title": "Niagara Falls from Prospect Point, c1908",
+      "item_page": "https://www.loc.gov/item/2016818529/",
+      "rights": "No known restrictions on publication.",
+      "credit": "Library of Congress, Prints & Photographs Division, Detroit Publishing Company Collection, LC-DIG-det-4a28379"
+    },
+    {
+      "file": "loc-det-4a31786-american-fall-from-goat-island-1898.jpg",
+      "title": "Niagara, American Fall from Goat Island, 1898",
+      "item_page": "https://www.loc.gov/item/2016794141/",
+      "rights": "No known restrictions on publication.",
+      "credit": "Library of Congress, Prints & Photographs Division, Detroit Publishing Company Collection, LC-DIG-det-4a31786"
+    },
+    {
+      "file": "loc-stereo-1s52283-american-falls-bridge-gorge-1905.jpg",
+      "title": "American Falls, bridge and gorge from Goat Island, Niagara, 1905 (stereograph)",
+      "item_page": "https://www.loc.gov/item/2025163118/",
+      "rights": "No known restrictions on publication.",
+      "credit": "Library of Congress, Prints & Photographs Division, Stereograph Cards, LC-DIG-stereo-1s52283"
+    },
+    {
+      "file": "loc-det-4a27421-bridge-to-goat-island-c1890.jpg",
+      "title": "Bridge to Goat Island, Niagara Falls, N.Y., c1890",
+      "item_page": "https://www.loc.gov/item/2016817929/",
+      "rights": "No known restrictions on publication.",
+      "credit": "Library of Congress, Prints & Photographs Division, Detroit Publishing Company Collection, LC-DIG-det-4a27421"
+    },
+    {
+      "file": "loc-stereo-1s52496-frozen-gorge-ice-bridge-1903.jpg",
+      "title": "Looking down on Niagara frozen gorge and ice bridge from Goat Island, 1903 (stereograph)",
+      "item_page": "https://www.loc.gov/item/2024634471/",
+      "rights": "No known restrictions on publication.",
+      "credit": "Library of Congress, Prints & Photographs Division, Stereograph Cards, LC-DIG-stereo-1s52496"
+    },
+    {
+      "file": "loc-stereo-1s52158-frostwork-under-horseshoe-1890.jpg",
+      "title": "Niagara--frostwork under Horseshoe Fall, 1890 (stereograph)",
+      "item_page": "https://www.loc.gov/item/2024639237/",
+      "rights": "No known restrictions on publication.",
+      "credit": "Library of Congress, Prints & Photographs Division, Stereograph Cards, LC-DIG-stereo-1s52158"
     }
   ]
 }
