@@ -494,7 +494,7 @@ def pic_shot(cr, t, d, kv, key):
 
 
 def photo_shot(cr, t, d, kv): pic_shot(cr, t, d, kv, kv['file'])
-REROLL = {5, 8, 9}   # wrong landscape (mountains, desert canyon): not shown until replaced
+REROLL = {9}   # wrong landscape (mountains): never shown (005 and 008 were re-rolled on 19 Dec)
 
 
 def flow_shot(cr, t, d, kv):

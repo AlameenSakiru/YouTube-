@@ -1,5 +1,7 @@
 # Video 15: Flow images to re-roll (19 December 2026)
 
+**Done:** the user re-rolled 005 and 008 the same evening (flat land, trees, the falls' mist in the distance). Both checked and in use. 009 stays out (a real photograph is used instead).
+
 Checked at full size. Three images show the wrong landscape for Niagara (the land around the falls is flat, with no mountains or desert canyons), so they are not used until replaced:
 
 - **005** (drilling): a Western mountain canyon behind the rig. Its two shots use 007 and 006 for now.
