@@ -56,6 +56,10 @@ The timings in the template below are for a 12-minute video. For 15 minutes, giv
 - [ ] Pinned comment posted
 - [ ] Atlas QR code shown early (first 3 minutes, small corner tag) and at the end; scanned from the final file
 
+## The owner's standing choices
+
+- **No Shorts** (the owner, 19 December 2026). Long videos only: do not suggest Shorts, cut-downs or vertical clips. A spike or dip in a retention graph is a lesson for the next long video, not material for a Short.
+
 ## Using AI well
 
 AI can help with research summaries, outlines, title ideas and a first draft. The final script should be yours: checked facts, your own structure and wording. Videos that are AI-written, AI-voiced and assembled from the same template every time are the kind YouTube's review rejects.
