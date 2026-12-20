@@ -79,6 +79,7 @@ Each folder has `upload.md` (title, description, tags, pinned comment) and `moni
 
 1. **Video 15 (Niagara): rendered and sent to the owner, not yet published.**
    - **The opening line was fixed on 20 Dec:** the word "photographs" was cut from the recording ("Look at these two."), because the 1969 picture is an AI illustration. The as-recorded file is `video-15/voice/original/01-as-recorded.mp3`. Real 1969 U.S. Army Corps photos would still be better: if the owner downloads them from DVIDS (5475549, 5475546, 5475540), put them in `video-15/photos/usace/` as `dry1.jpg`, `dry2.jpg` and `dry3.jpg` and re-render the 12 shots that use them.
+   - **Real 1973 photos added on 20 Dec:** three U.S. EPA Documerica photos of the American Falls (May 1973, National Archives 412-DA-7052, -7064, -7069, public domain) replace older pictures in four shots. The owner allowed catalog.archives.gov for this; it has no digitised 1969 dewatering photos.
    - **Owner checks** (see `video-15/script-sources.md`):
      - the Army Corps sprinkler sentence (DVIDS story 326866) is supported by the Corps' wording in web-search results;
      - the historian's count (Environment and History 24, 2018) came from the owner's reviewer and is still unchecked here.
