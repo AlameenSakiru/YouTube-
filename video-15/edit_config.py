@@ -51,6 +51,7 @@ BW_CUES = set()
 
 # what viewers read: spoken words -> shown text (the .srt). Matched on whole words, any case.
 DISPLAY = [
+    ('these two photographs', 'these two'),   # 20 Dec 2026: "photographs" was cut from the recording (the 1969 picture is an illustration)
     ('Straits of Mackinaw', 'Straits of Mackinac'),
     ('nineteen sixty-nine', '1969'), ('nineteen sixty-eight', '1968'), ('nineteen sixty-seven', '1967'), ('nineteen sixty-five', '1965'),
     ('nineteen seventy-five', '1975'), ('nineteen seventy-three', '1973'), ('nineteen seventy-two', '1972'), ('nineteen seventy-one', '1971'),

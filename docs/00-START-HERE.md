@@ -78,12 +78,10 @@ Each folder has `upload.md` (title, description, tags, pinned comment) and `moni
 ## Open items on 20 December 2026
 
 1. **Video 15 (Niagara): rendered and sent to the owner, not yet published.**
-   - **The opening problem.** The narration opens "Look at these two photographs", but the 1969 picture is still an AI illustration (labelled). There are two fixes:
-     - the owner downloads the U.S. Army Corps photos from DVIDS (5475549, 5475546, 5475540), they go in `video-15/photos/usace/` as `dry1.jpg`, `dry2.jpg` and `dry3.jpg`, and the 12 affected shots are re-rendered;
-     - or the owner re-makes the first line as "Look at these two pictures." in ElevenLabs and it is spliced in.
-   - **Owner checks still open** (see `video-15/script-sources.md`):
-     - the Army Corps sprinkler sentence (DVIDS story 326866);
-     - the historian's count (Environment and History 24, 2018).
+   - **The opening line was fixed on 20 Dec:** the word "photographs" was cut from the recording ("Look at these two."), because the 1969 picture is an AI illustration. The as-recorded file is `video-15/voice/original/01-as-recorded.mp3`. Real 1969 U.S. Army Corps photos would still be better: if the owner downloads them from DVIDS (5475549, 5475546, 5475540), put them in `video-15/photos/usace/` as `dry1.jpg`, `dry2.jpg` and `dry3.jpg` and re-render the 12 shots that use them.
+   - **Owner checks** (see `video-15/script-sources.md`):
+     - the Army Corps sprinkler sentence (DVIDS story 326866) is supported by the Corps' wording in web-search results;
+     - the historian's count (Environment and History 24, 2018) came from the owner's reviewer and is still unchecked here.
    - **Upload copy:** `video-15/upload.md`. The thumbnail is the owner's "SAME WATERFALL?", not yet seen or saved.
    - **Before re-rendering in a new chat:** the build folder and the finished video are not in git, so the first rebuild must run every step (shots, audio, sound, subs, video) and takes about an hour plus compression. All the inputs are committed: the voice, the Flow images, the Library of Congress photos and the shot plan.
    - **Render steps:**
