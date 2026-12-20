@@ -15,3 +15,4 @@ Same rules as the earlier videos, with the owner's rule of 19 December: no autom
 | When (UTC) | What | Note |
 |---|---|---|
 | 2026-12-20 20:36 | **12 public views at about 1 to 1.5 hours** (video 14 had 44 at 1.3 hours; the first counts often lag). Subscribers 5,490 | First check |
+| 2026-12-20 22:36 | 70 public views at about 3 to 3.5 hours, 29 an hour (video 14 had 226 at 3.3 hours). Slower start; judge the Home and Suggested click rate after 24 hours (owner's rule), not before. Subscribers 5,500 | Watch |
