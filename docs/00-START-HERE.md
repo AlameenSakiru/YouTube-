@@ -26,7 +26,7 @@ Read this first. It hands the Great Lakes Files (GLF) channel over to a new chat
    - **Not allowed:** CC BY-SA/NC/ND, TV footage, other channels' videos, fair use, and anything with an unclear owner.
    - The GSHHG coastline data used in maps so far is LGPL, which is not on the allowed list. The owner has not yet decided between switching to public-domain coastlines (Natural Earth or NOAA GLERL) and amending the rule. Ask before drawing new maps.
 3. `docs/05-script-and-production.md` (script and production), `research/channel-safety-rules.md`, `docs/10-voice-design-prompt.md` (ElevenLabs voice).
-4. **Title shapes:** never more than two of the same shape in a row. Videos 14 and 15 are both "two sentences, event then twist", so **video 16 needs a different shape**. "We Drained…" is retired.
+4. **Title shapes:** never more than two of the same shape in a row. Video 14 was "two sentences, event then twist"; video 15 went out as a "why" question, so video 16 is free to use either shape (just not three of one in a row). "We Drained…" is retired.
 5. **Comments:**
    - don't ask commenters questions in replies;
    - post the Atlas link only when it answers the comment;
@@ -71,7 +71,7 @@ Read this first. It hands the Great Lakes Files (GLF) channel over to a new chat
 | 12 | A Lake Superior Shipwreck Full of New Cars… | U8PIZ1j8q7g | video-12 |
 | 13 | The Lake Michigan Shipwreck That Proved Two Survivors Right | oGEILwCFGCc | video-13 |
 | 14 | They Found a Lost Ship in Lake Huron. They Couldn't Read Her Name. (published 18 Dec) | jcsAx-YTCMo | video-14 |
-| 15 | They Shut Off Part of Niagara Falls. Then Came the Sprinklers. (rendered, **not yet published**) | — | video-15 |
+| 15 | Why Engineers Put Sprinklers on Niagara Falls in 1969 (published 20 Dec) | _I1c2pV-qSM | video-15 |
 
 Each folder has `upload.md` (title, description, tags, pinned comment) and `monitoring.md` (the log). Public view counts are in `tracker/public-stats.csv`.
 
