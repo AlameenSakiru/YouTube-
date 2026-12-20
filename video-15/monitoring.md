@@ -1,0 +1,17 @@
+# Video 15 monitoring
+
+"Why Engineers Put Sprinklers on Niagara Falls in 1969" https://youtu.be/_I1c2pV-qSM
+
+Published on Sunday 20 December 2026, at about 8:00 to 8:30 PM Nigeria time (about 19:00 to 19:30 UTC; first seen at 20:36 UTC, "1h ago"), two days after video 14. The user published it under this title, not the "They Shut Off Part of Niagara Falls. Then Came the Sprinklers." of the upload notes. The title is true: the film answers why the sprinklers were there. Its shape (a "why" question) is new after two two-sentence titles, so the title-shape rule is satisfied for video 16 as well.
+
+Same rules as the earlier videos, with the owner's rule of 19 December: no automatic switch at 4%; judge the Home and Suggested click rate after the first 24 hours with the traffic-source mix in mind, and prefer Test & Compare (watch time) to switching by hand. The "They Shut Off Part of Niagara Falls. Then Came the Sprinklers." title is the backup.
+
+## What to watch on this video
+
+- **The opening:** the split screen (1905 photo and the labelled 1969 illustration) and the sprinklers within 15 seconds. Compare 30-second retention with videos 13 and 14.
+- **The ballot cards:** whether retention holds through the four questions (3:00, 6:40, 8:32, 10:42).
+- **Comments:** the ending asks viewers to cast their own vote; replies can thank them and answer facts, without asking them questions (rule).
+
+| When (UTC) | What | Note |
+|---|---|---|
+| 2026-12-20 20:36 | **12 public views at about 1 to 1.5 hours** (video 14 had 44 at 1.3 hours; the first counts often lag). Subscribers 5,490 | First check |

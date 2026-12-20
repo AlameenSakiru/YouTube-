@@ -12,6 +12,8 @@ Upload the compressed copy sent in chat (**They Shut Off Part of Niagara Falls. 
 
 ## Title
 
+**Published (20 December 2026) under the user's title: "Why Engineers Put Sprinklers on Niagara Falls in 1969"** (53 characters), https://youtu.be/_I1c2pV-qSM. The title below is now the backup.
+
 They Shut Off Part of Niagara Falls. Then Came the Sprinklers.
 
 - 62 characters, the user's wording (locked on 19 Dec).
