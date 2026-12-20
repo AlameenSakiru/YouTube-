@@ -45,6 +45,7 @@ Our Great Lakes Shipwreck Atlas, a wall map and guidebook of 50 wrecks: https://
 
 Pictures:
 Archive photographs: Library of Congress, Prints & Photographs Division, no known restrictions on publication, all made before 1929. Detroit Publishing Co. photographs and photochrom prints of the American Falls, Prospect Point, Goat Island and the Horseshoe Falls (about 1880 to 1920), and stereograph cards of the gorge (1905), the ice bridge (1903) and frostwork under the Horseshoe Falls (1890). None of them was taken in 1969.
+Photographs of May 1973: U.S. Environmental Protection Agency, DOCUMERICA, via the National Archives (412-DA-7052, 412-DA-7064, 412-DA-7069), public domain: visitors on Luna Island, the American Falls from Goat Island, and the falls and the fallen rock from the air.
 Newspapers: Library of Congress, Chronicling America: Evening Star (Washington), 19 Jan 1931, p. 1 (headline retyped); Key West Citizen, 29 Jul 1954, p. 2; The Daily Record (Dunn, N.C.), 29 Jul 1954, p. 5.
 Illustrations: made with Google Flow, labelled ILLUSTRATION.
 

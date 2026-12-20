@@ -51,3 +51,12 @@ The owner's "SAME WATERFALL?" file was not seen here. Check that:
 1. both photos are the **American Falls** (not the Horseshoe Falls);
 2. the dry photo is a USACE photo (DVIDS 5475549 or similar), with its exact credit;
 3. the flowing photo has a clear licence. LOC no. 1 above (LC-DIG-det-4a12396) is a close frontal match from the Canadian side.
+
+
+## Added 20 December 2026: real photos of May 1973 (National Archives)
+
+U.S. Environmental Protection Agency, DOCUMERICA series (National Archives Record Group 412), use unrestricted. Found through catalog.archives.gov (the owner allowed the host on 20 Dec). The catalogue has no digitised 1969 dewatering photos.
+
+- 412-DA-7052 (NAID 549537): visitors on Luna Island, the American Falls and the observation tower. Used under "10 million visitors a year (the 1970s)".
+- 412-DA-7064 (NAID 549549): the American Falls from Goat Island. Used in §8.
+- 412-DA-7069 (NAID 549554): the American Falls and the talus from the air. Used for the verdict's first recommendation and "Talus: the fallen rock".

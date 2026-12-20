@@ -220,6 +220,10 @@ PHOTOS = {
     'frostwork1890': ('loc-stereo-1s52158-frostwork-under-horseshoe-1890.jpg', (0.075, 0.09, 0.49, 0.80), 'bw', 'ICE UNDER THE HORSESHOE FALLS, 1890 (STEREOGRAPH, ONE HALF)  ·  LIBRARY OF CONGRESS'),
     'gorge1905': ('loc-stereo-1s52283-american-falls-bridge-gorge-1905.jpg', (0.085, 0.08, 0.49, 0.80), 'bw', 'THE AMERICAN FALLS AND THE GORGE FROM GOAT ISLAND, 1905 (STEREOGRAPH, ONE HALF)  ·  LIBRARY OF CONGRESS'),
     'icebridge1903': ('loc-stereo-1s52496-frozen-gorge-ice-bridge-1903.jpg', (0.04, 0.08, 0.49, 0.82), 'bw', 'THE FROZEN GORGE FROM GOAT ISLAND, 1903 (STEREOGRAPH, ONE HALF)  ·  LIBRARY OF CONGRESS'),
+    # Real photos of May 1973 (U.S. EPA, DOCUMERICA; National Archives, use unrestricted), added 20 Dec 2026
+    'crowd1973': ('nara-412-DA-7052-luna-island-visitors-1973.jpg', (0.02, 0.025, 0.98, 0.975), 'colour', 'VISITORS ON LUNA ISLAND, MAY 1973  ·  EPA DOCUMERICA  ·  NATIONAL ARCHIVES (412-DA-7052)'),
+    'goat1973': ('nara-412-DA-7064-american-falls-from-goat-island-1973.jpg', (0.02, 0.025, 0.98, 0.975), 'colour', 'THE AMERICAN FALLS FROM GOAT ISLAND, MAY 1973  ·  EPA DOCUMERICA  ·  NATIONAL ARCHIVES (412-DA-7064)'),
+    'aerial1973': ('nara-412-DA-7069-american-falls-from-the-air-1973.jpg', (0.02, 0.025, 0.98, 0.975), 'colour', 'THE AMERICAN FALLS AND THE FALLEN ROCK FROM THE AIR, MAY 1973  ·  EPA DOCUMERICA  ·  NATIONAL ARCHIVES (412-DA-7069)'),
 }
 USACE_DIR = os.path.join(V15, 'photos', 'usace')
 # 1969 photographs (U.S. Army Corps of Engineers): until the owner adds them, a Flow image is used, labelled ILLUSTRATION.

@@ -36,7 +36,7 @@ G|-|by then it says the water|section; mode=plunge
 G|-|why doesn't the river clear it|split
 G|-|the horseshoe is strong enough to|photo; file=horseshoe1880; z=1.0>1.1
 G|-|the american falls the report says|photo; file=belowcolour; z=1.1>1.0; fx=0.4; fy=0.75
-G|-|and this was no quiet corner|photo; file=bridge1890; z=1.0>1.1; big=10 MILLION; sub=VISITORS A YEAR (THE 1970s); src=IJC REPORT TO GOVERNMENTS, 1975; kind=DATA
+G|-|and this was no quiet corner|photo; file=crowd1973; z=1.0>1.1; big=10 MILLION; sub=VISITORS A YEAR (THE 1970s); src=IJC REPORT TO GOVERNMENTS, 1975; kind=DATA
 
 == 3
 G|-|people began to worry that the|photo; file=goat1898; z=1.0>1.1
@@ -124,7 +124,7 @@ G|-|make your choice now in a|photo; file=frontal1905; z=1.08>1.0; bh=THE 1973 B
 == 8
 G|-|the same month the booklets went|flow; n=14; z=1.08>1.0; big=15 EXPERTS; sub=PLANNERS AND LANDSCAPE ARCHITECTS, TWO DAYS, JUNE 1973; src=IJC REPORT TO GOVERNMENTS, 1975; kind=RECORD
 G|-|the report says they reached a|flow; n=14; z=1.0>1.1; fx=0.4; quote=The seminar produced a remarkable unanimity of opinion. The participants were positive in the rejection of changing the natural appearance of the Falls.; hl=remarkable unanimity of opinion
-G|-|the board also looked at the|photo; file=canadian1910; z=1.08>1.0
+G|-|the board also looked at the|photo; file=goat1973; z=1.08>1.0
 G|-|that would mean holding the cliff|stabilise
 G|-|the commission's verdict on that idea|photo; file=belowcolour; z=1.0>1.1; quote=would create, on a grand scale, an artificial waterfall in a formal park.; hl=an artificial waterfall in a formal park
 G|-|and the public their opinion had|flow; n=14; z=1.1>1.0; items=1967:MOST WANTED WORK DONE|1972:THE WINTER SCENE RAISED|1975:MOST SAID LEAVE IT; head=THE PUBLIC HEARINGS; src=IJC REPORT TO GOVERNMENTS, 1975; kind=RECORD
@@ -141,8 +141,8 @@ G|-|so the public had leaned one|lean
 
 == 9
 G|-|on the twenty third of july|photo; file=frontal1905; z=1.0>1.08; cover=REPORT TO THE GOVERNMENTS|Signed 23 July 1975; tag=DOCUMENT:INTERNATIONAL JOINT COMMISSION, REPORT TITLE AND DATE, RETYPED
-G|-|its first recommendation no measures be|photo; file=belowcolour; z=1.0>1.08; quote=1. No measures be undertaken at this time to remove the talus which has collected at the base of the American Falls and to retard or prevent future erosion.; hl=No measures be undertaken at this time; src=IJC REPORT TO GOVERNMENTS, 1975, CHAPTER VII
-G|-|talus is the engineers' word for|photo; file=belowcolour; z=1.1>1.2; fy=0.85; note=TALUS: THE FALLEN ROCK
+G|-|its first recommendation no measures be|photo; file=aerial1973; z=1.0>1.08; quote=1. No measures be undertaken at this time to remove the talus which has collected at the base of the American Falls and to retard or prevent future erosion.; hl=No measures be undertaken at this time; src=IJC REPORT TO GOVERNMENTS, 1975, CHAPTER VII
+G|-|talus is the engineers' word for|photo; file=aerial1973; z=1.25>1.45; fx=0.55; fy=0.7; note=TALUS: THE FALLEN ROCK
 G|-|the second the american falls not|photo; file=canadian1908; z=1.06>1.0; quote=2. The American Falls not be stabilized by artificial means.; hl=not be stabilized; src=IJC REPORT TO GOVERNMENTS, 1975, CHAPTER VII
 G|-|and the third no other major|photo; file=colour1898; z=1.0>1.08; quote=3. No other major measures be taken at this time to preserve and enhance the beauty of the American Falls.; hl=No other major measures; src=IJC REPORT TO GOVERNMENTS, 1975, CHAPTER VII
 G|-|after six years a dam the|photo; file=frontal1905; z=1.1>1.0; bh=THE VERDICT, 23 JULY 1975; bq=Should any of these physical changes be made?; bo=Clear the rocks|More water|Raise the pool|No: leave it as it is; bt=4; btt=1.6
