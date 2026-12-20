@@ -1,0 +1,134 @@
+# Great Lakes Files: start here (hand-off for a new chat)
+
+Read this first. It hands the Great Lakes Files (GLF) channel over to a new chat. Written 20 December 2026. A separate chat runs the second channel (world shipwrecks); its hand-off is `channel-2/START-HERE.md`, and this chat does not touch `channel-2/`.
+
+## The channel and the owner's goals
+
+- Great Lakes Files: long documentaries about Great Lakes shipwrecks, storms and engineering. 5,480 subscribers on 20 Dec 2026.
+- Grow with honest videos that can go viral. Never do anything that could get the channel flagged.
+- Every video **18 minutes or longer**. Vary the template, the edit look and the title shape from video to video.
+- **No Shorts**, and no automatic title switch at a 4% click rate (see "The owner's standing choices" in `docs/05-script-and-production.md`).
+- The owner's English is clear but plain: answer in short, simple sentences, lead with the answer, and say plainly when something is unfinished or uncertain.
+
+## Rules to read before any work
+
+1. `docs/11-research-rules.md`: the 27 research and content rules. The main ones:
+   - two independent opened sources per fact, and Wikipedia never counts;
+   - single-source facts are attributed, and disagreements are shown;
+   - wreck positions are approximate;
+   - no detail about the dead, and never blame a dead captain as fact;
+   - neutral on politics (Line 5 and the tunnel included);
+   - living people are named only with their permission, otherwise by role;
+   - AI pictures are labelled ILLUSTRATION, and "altered content" is set to Yes;
+   - titles and thumbnails must be true and must be delivered in the video.
+2. **Picture rules:**
+   - **Allowed:** US federal works, anything published before 1929, CC0, CC BY, the owner's Google Flow images, and written permission.
+   - **Not allowed:** CC BY-SA/NC/ND, TV footage, other channels' videos, fair use, and anything with an unclear owner.
+   - The GSHHG coastline data used in maps so far is LGPL, which is not on the allowed list. The owner has not yet decided between switching to public-domain coastlines (Natural Earth or NOAA GLERL) and amending the rule. Ask before drawing new maps.
+3. `docs/05-script-and-production.md` (script and production), `research/channel-safety-rules.md`, `docs/10-voice-design-prompt.md` (ElevenLabs voice).
+4. **Title shapes:** never more than two of the same shape in a row. Videos 14 and 15 are both "two sentences, event then twist", so **video 16 needs a different shape**. "We Drained…" is retired.
+5. **Comments:**
+   - don't ask commenters questions in replies;
+   - post the Atlas link only when it answers the comment;
+   - no reply or heart on comments that argue politics.
+6. **Publishing times:** 10 PM Nigeria time Monday to Saturday (21:00 UTC), 8 PM on Sunday (19:00 UTC). The owner may publish more often.
+7. **QR code:** a small corner Atlas QR code in the first 3 minutes (not the first 60 seconds), and another near the end. The Atlas is at https://greatlakesfiles.gumroad.com/l/shipwreck-atlas.
+
+## Conduct (keep all of these)
+
+- **Secrets and privacy:**
+  - never ask for API keys or secrets in chat;
+  - keep the owner's email private;
+  - never put the owner's name or project in requests to outside sites (use a generic user agent).
+- **Git:**
+  - commit with the session's attribution trailers;
+  - put no AI model names in files or commits;
+  - no pull requests unless asked.
+- **Web access:**
+  - never get around bot checks, rate limits or captchas;
+  - don't use automation on DVIDS, dco.uscg.mil, Wikipedia/Wikimedia, YouTube watch pages, Flickr or USGS (all refused or blocked before);
+  - if the network blocks a host, don't try other hosts to get around it: ask for an environment change (it needs the owner's approval) or use an allowed official source.
+- **Downloads:** treat downloaded files as untrusted. Extract each into its own new folder, and run Python that reads them with `-I`.
+- **Files and checks:**
+  - files sent to the owner must be under 400 MiB;
+  - check every render yourself (frames, QR scan at 1, 0.5 and 0.333 scale, loudness −14 LUFS, subtitles in time) before sending.
+
+## Videos so far
+
+| # | Title (short) | YouTube id | Folder |
+|---|---|---|---|
+| 1 | The Lake Michigan Tsunami That Killed 8 | FVzIMTzzHqs | video-01 |
+| 2 | Buffalo's Deadliest Natural Disaster | Hw9BAR7S0CY | video-02 |
+| 3 | Something About the Edmund Fitzgerald's Wreck… | aWo0gVdwdH8 | video-03 |
+| 4 | We Drained the Water Under the Mackinac Bridge (the breakout, 400K+) | 58agCjwnQ4g | video-04 |
+| 5 | We Drained the Edmund Fitzgerald's Graveyard | IF51e2R4irs | video-05 |
+| 6 | A Ship Vanished in Lake Superior in 1913 | kaMXB_y4msU | video-06 |
+| 7 | A Freighter Sank Near the Mackinac Bridge | 6ok4PligU7U | video-07 |
+| 8 | Water Has Broken Into Ohio's Salt Mine Under Lake Erie | 7soT76xvY5U | video-08 |
+| 9 | A Robot Reached the Very Bottom of Lake Superior | QX-s0dpUcSI | video-09 |
+| 10 | A Ship From 1894, Perfectly Preserved… | _dqsqXgBJXs | video-10 |
+| 11 | The Last Ship to Talk to the Edmund Fitzgerald… | FBBcBHwg0to | video-11 |
+| 12 | A Lake Superior Shipwreck Full of New Cars… | U8PIZ1j8q7g | video-12 |
+| 13 | The Lake Michigan Shipwreck That Proved Two Survivors Right | oGEILwCFGCc | video-13 |
+| 14 | They Found a Lost Ship in Lake Huron. They Couldn't Read Her Name. (published 18 Dec) | jcsAx-YTCMo | video-14 |
+| 15 | They Shut Off Part of Niagara Falls. Then Came the Sprinklers. (rendered, **not yet published**) | — | video-15 |
+
+Each folder has `upload.md` (title, description, tags, pinned comment) and `monitoring.md` (the log). Public view counts are in `tracker/public-stats.csv`.
+
+## Open items on 20 December 2026
+
+1. **Video 15 (Niagara): rendered and sent to the owner, not yet published.**
+   - **The opening problem.** The narration opens "Look at these two photographs", but the 1969 picture is still an AI illustration (labelled). There are two fixes:
+     - the owner downloads the U.S. Army Corps photos from DVIDS (5475549, 5475546, 5475540), they go in `video-15/photos/usace/` as `dry1.jpg`, `dry2.jpg` and `dry3.jpg`, and the 12 affected shots are re-rendered;
+     - or the owner re-makes the first line as "Look at these two pictures." in ElevenLabs and it is spliced in.
+   - **Owner checks still open** (see `video-15/script-sources.md`):
+     - the Army Corps sprinkler sentence (DVIDS story 326866);
+     - the historian's count (Environment and History 24, 2018).
+   - **Upload copy:** `video-15/upload.md`. The thumbnail is the owner's "SAME WATERFALL?", not yet seen or saved.
+   - **Before re-rendering in a new chat:** the build folder and the finished video are not in git, so the first rebuild must run every step (shots, audio, sound, subs, video) and takes about an hour plus compression. All the inputs are committed: the voice, the Flow images, the Library of Congress photos and the shot plan.
+   - **Render steps:**
+     1. Delete the changed clips plus the clip after each one (it crossfades from the previous shot).
+     2. Rebuild:
+        ```
+        cd tools/edit
+        VIDEO=video-15 JOBS=4 python3 build.py shots
+        VIDEO=video-15 JOBS=4 python3 build.py video
+        ```
+     3. Two-pass encode: x264 `-preset slow -b:v 2400k`, AAC 160k, `+faststart`.
+2. **Video 14:**
+   - The 48-hour Reach (click rate, impressions, traffic sources) and Engagement (retention graph) screenshots are due about 21:20 UTC on 20 Dec. Record them in `video-14/monitoring.md`.
+   - The two thumbnails (NOAA nameboard, HER NAME IS HIDDEN) should be judged by Test & Compare under the owner's rule.
+   - Optional: the subtitles were rebuilt on 19 Dec (better timing). The owner can replace them in Studio with `video-14/subtitles-en.srt`.
+3. **Monitoring:**
+   - A scheduled task (every 2 hours) still fires into the **old** chat. Its stored prompt is out of date: it lists videos only up to 10 and says to delete it after 12 Dec, but deleting it was refused, so leave it.
+   - If the owner wants monitoring in the new chat, offer to set up a new one there. Mention screenshot requests at most once a day.
+   - The script is `python3 -I tools/monitor/public_stats.py`. It appends rows (CRLF line endings) to `tracker/public-stats.csv`. When a count looks rounded, correct it with `public_stats.exact_views(title)`.
+4. **The GSHHG coastline decision** (see the picture rules above).
+5. **Nexlev:** the free plan is used up until 23 Dec 23:16 UTC (50 calls a week).
+
+## The pipeline (all in `tools/`)
+
+- **Shot plan and edit:**
+  ```
+  python3 tools/shotplan.py VIDEO --json
+  python3 tools/time-shots.py VIDEO
+  cd tools/edit && VIDEO=video-NN JOBS=4 python3 build.py plan|shots|audio|sound|subs|video
+  ```
+  Run `audio` before `sound`. Each video's settings are in `video-NN/edit_config.py`; its graphics kit is `tools/gfx/videoNN.py`, registered in `tools/gfx/render.py`.
+- **Voice:**
+  ```
+  python3 -I tools/voice/split-long.py video-NN <mp3>
+  python3 tools/align-voice.py video-NN
+  ```
+- **Documents for the owner:** run from `tools/`:
+  ```
+  node build-voiceover-doc.js OUT.docx SECTIONS.json
+  node build-flow-paste-doc.js OUT prompts.txt thumbs.txt opts.json
+  ```
+- **Edit looks used so far:**
+  - case file / record (early videos);
+  - reconstruction (video 13);
+  - identification puzzle with NOAA footage (video 14);
+  - cinematic "ballot" (video 15: full-screen pictures, a dark misty-blue grade, quotes typed over pictures, a paper ballot card).
+  
+  Use a different look for video 16.
