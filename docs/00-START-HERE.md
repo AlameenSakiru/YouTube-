@@ -72,7 +72,7 @@ Read this first. It hands the Great Lakes Files (GLF) channel over to a new chat
 | 13 | The Lake Michigan Shipwreck That Proved Two Survivors Right | oGEILwCFGCc | video-13 |
 | 14 | They Found a Lost Ship in Lake Huron. They Couldn't Read Her Name. (published 18 Dec) | jcsAx-YTCMo | video-14 |
 | 15 | Why Part of Niagara Falls Was Turned Off in 1969 (published 20 Dec; retitled 21 Dec) | _I1c2pV-qSM | video-15 |
-| 16 | Why Water Near the Mackinac Bridge Can Flow Both Ways at Once (rendered 21 Dec, **not yet published**) | — | video-16 |
+| 16 | Why Water Near the Mackinac Bridge Can Flow Both Ways at Once (published 21 Dec, about 21:34 UTC) | DYspEW3eJsk | video-16 |
 
 Each folder has `upload.md` (title, description, tags, pinned comment) and `monitoring.md` (the log). Public view counts are in `tracker/public-stats.csv`.
 

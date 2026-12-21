@@ -1,0 +1,18 @@
+# Video 16 monitoring
+
+"Why Water Near the Mackinac Bridge Can Flow Both Ways at Once" https://youtu.be/DYspEW3eJsk
+
+Published on Monday 21 December 2026 at about 21:34 UTC (about 10:34 PM Nigeria time), a day after video 15. Backup title: "Two Currents, One Channel: The Water Under the Mackinac Bridge" (see [upload.md](upload.md)).
+
+Rules: no automatic switch at 4%. Judge the Home and Suggested click rate after the first 24 hours, and prefer Test & Compare to switching by hand.
+
+## How videos start, by topic (public views at about 24 hours, videos 6 to 15)
+
+- **Ship videos:** 3,814 (6), 3,821 (7), 4,907 (10), 2,271 (11), 2,495 (12), 158 (13), 2,024 (14). Middle value: 2,495.
+- **Not about a ship:** 1,475 (8, salt mine), 474 (9, lake-bottom robot), 275 (15, Niagara).
+- Small numbers, so this is a pattern and not proof. Video 13 is a ship video that failed, and video 4 (Mackinac Bridge, not one ship) is the channel's biggest after only 14 public views at 24 hours.
+- **For video 17:** a ship with one strange thing the viewer can picture from the title (videos 10, 12 and 6 are the best recent ones).
+
+| When (UTC) | What | Note |
+|---|---|---|
+| 2026-12-21 22:06 | **9 public views at 32 minutes.** At a similar age: video 11 had 23 (33 min), video 8 had 16 (28 min), video 6 had 8 (23 min; 3,814 at 24 hours). Subscribers 5,520 | Too early to judge |
