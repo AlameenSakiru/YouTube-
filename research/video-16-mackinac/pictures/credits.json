@@ -59,6 +59,35 @@
       "rights": "GLERL: 'considered public information and may be distributed or copied. Use of appropriate byline/photo/image credits is requested.'",
       "credit": "NOAA GLERL model, redrawn by Great Lakes Files",
       "note": "The arrows were read from each of the 500 frames of https://www.glerl.noaa.gov/res/straits/graphics/subsurface.gif (20 levels, one frame per hour); the GIF itself (with agency logos) is not shown. MODEL, not measurement."
+    },
+    {
+      "file": "loc-pcrd-1d02608-chief-wawatam-1912.jpg",
+      "title": "Loading train on railway ferry \"Chief Wawatam,\" Mackinaw City, Mich. (postcard)",
+      "date": "1912",
+      "maker": "Postcard, copyright Clyde Johnson",
+      "item_page": "https://www.loc.gov/item/2024688966/",
+      "rights": "LoC: rights status not evaluated. Published in 1912 (before 1929), so public domain in the U.S. (channel rule 13).",
+      "credit": "Library of Congress, \"Loading train on railway ferry Chief Wawatam, Mackinaw City\", 1912 postcard"
+    },
+    {
+      "file": "nara-rg77-1867-chart-north-end-lake-michigan.jpg",
+      "title": "North End of Lake Michigan including Green Bay and the Straits of Mackinac (chart)",
+      "date": "1867",
+      "maker": "U.S. Army Corps of Engineers, Office of the Chief of Engineers (Record Group 77)",
+      "item_page": "https://catalog.archives.gov/id/404581867",
+      "rights": "Federal record, published before 1929; National Archives use restriction: Unrestricted.",
+      "credit": "U.S. Army Corps of Engineers, 1867, National Archives (Record Group 77)",
+      "note": "Downscaled to 5,000 px."
+    },
+    {
+      "file": "glerl-surface-vectors.json, glerl-surface-land.png, glerl-great-lakes-mask.png",
+      "title": "Modeled surface currents in the Straits of Mackinac (animation) and the land and lake outlines",
+      "date": "undated",
+      "maker": "NOAA Great Lakes Environmental Research Laboratory",
+      "item_page": "https://www.glerl.noaa.gov/res/straits/",
+      "rights": "As for glerl-model-profile.json (GLERL public information; credit requested).",
+      "credit": "NOAA GLERL model, redrawn by Great Lakes Files; Great Lakes outlines: NOAA GLERL locator map",
+      "note": "The arrows were read from https://www.glerl.noaa.gov/res/straits/graphics/surface.gif (241 hourly frames) and redrawn as moving trails; the GIFs themselves (with agency logos) are not shown. MODEL, not measurement."
     }
   ]
 }
