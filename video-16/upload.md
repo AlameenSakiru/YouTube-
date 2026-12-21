@@ -15,7 +15,7 @@ Why Water Near the Mackinac Bridge Can Flow Both Ways at Once
 
 ## Thumbnail
 
-**The user's thumbnail (chosen 21 Dec): `thumb-0-user-at-the-same-time.jpg`.** AT THE SAME TIME? over a colour view of the bridge, with a cut-away below: an orange arrow on top pointing right and a blue arrow underneath pointing left (1920 × 1080, 486 KB, under YouTube's 2 MB limit). No lake names, so the arrows make no compass claim; keep it that way. Checks: where the bridge picture came from (fine if AI-made or the user's own; not fine if from a website, stock library or someone's drone photo, even after AI enhancement), and the near tower's left leg under the deck looks melted when zoomed in (an AI or upscaling artefact; invisible at phone size).
+**The user's thumbnail (chosen 21 Dec): `thumb-0-user-at-the-same-time.jpg`.** AT THE SAME TIME? over a colour view of the bridge, with a cut-away below: an orange arrow on top pointing right and a blue arrow underneath pointing left (1920 × 1080, 486 KB, under YouTube's 2 MB limit). No lake names, so the arrows make no compass claim; keep it that way. **Source (verified by the user, 21 Dec):** a real drone photograph, "Mackinac Bridge 2022" on Wikimedia Commons, released by its photographer under CC0 1.0 (rule 13 allows CC0); the same file is in the user's research pack (source V: "own work", 4000 × 2250, CC0 under Licensing). Cropped and colour-corrected, credited in the description. The odd shape at the foot of the near tower is in the original photograph, not an AI artefact.
 
 Backups made by Claude, 21 Dec 2026 (`tools/edit/thumb_v16.py`), in `video-16/thumbnails/`:
 
@@ -58,8 +58,11 @@ U.S. Coast Guard photograph, 12 May 1944, "The Coast Guard Opens Straits of Mack
 Chart: "North End of Lake Michigan including Green Bay and the Straits of Mackinac", 1867, U.S. Army Corps of Engineers, National Archives (Record Group 77).
 Library of Congress: "Car ferry Sainte Marie, Mackinac Straits", about 1900 (Detroit Publishing Co.); "Loading train on railway ferry Chief Wawatam, Mackinaw City", 1912 postcard.
 Great Lakes outlines: NOAA GLERL locator map.
-Mackinac Bridge photographs (film and thumbnail): Historic American Engineering Record, HAER MI-329, October 2000, Library of Congress.
+Mackinac Bridge photographs in the film: Historic American Engineering Record, HAER MI-329, October 2000, Library of Congress.
 Niagara River photograph: EPA Documerica, May 1973, National Archives (412-DA-7069).
+Bridge photograph: Mackinac Bridge 2022, Wikimedia Commons.
+CC0 1.0 Public Domain Dedication. Cropped and colour-corrected.
+https://commons.wikimedia.org/wiki/File:Mackinac_Bridge_2022.jpg
 
 Sources:
 Saylor and Sloss, "Water volume transport and oscillatory current flow through the Straits of Mackinac", Journal of Physical Oceanography 6 (1976), 229–237 (NOAA GLERL): https://www.glerl.noaa.gov/pubs/fulltext/1976/19760003.pdf
