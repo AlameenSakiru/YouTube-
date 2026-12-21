@@ -16,3 +16,4 @@ Same rules as the earlier videos, with the owner's rule of 19 December: no autom
 |---|---|---|
 | 2026-12-20 20:36 | **12 public views at about 1 to 1.5 hours** (video 14 had 44 at 1.3 hours; the first counts often lag). Subscribers 5,490 | First check |
 | 2026-12-20 22:36 | 70 public views at about 3 to 3.5 hours, 29 an hour (video 14 had 226 at 3.3 hours). Slower start; judge the Home and Suggested click rate after 24 hours (owner's rule), not before. Subscribers 5,500 | Watch |
+| 2026-12-21 04:36 | **The user changed the title** (between 02:36 and 04:36 UTC, about 7 to 9 hours after publishing) from "Why Engineers Put Sprinklers on Niagara Falls in 1969" to **"Why Part of Niagara Falls Was Turned Off in 1969"** (48 characters). True: the American Falls were shut off in 1969 and the film explains why. 216 public views at about 9 hours, 27 an hour. Judge this title's Home and Suggested click rate about 24 hours after the change (owner's rule) | Title change |
