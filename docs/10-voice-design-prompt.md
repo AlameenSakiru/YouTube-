@@ -41,3 +41,13 @@ Look at these two photographs. They show the same waterfall. In nineteen sixty-n
 ```
 
 Check: Niagara (nye-AG-ruh), dolomite (DOE-luh-mite), talus (TAY-lus), Islington (IZ-ling-tun), Osiris (oh-SY-ris), conjecture (kun-JEK-cher).
+
+## Preview text for video 16 (21 December 2026)
+
+Use this only if the saved voice is lost and has to be designed again with the prompt above. It holds the opening and the hardest words of video 16.
+
+```
+Near the Mackinac Bridge, the water can be moving toward Lake Huron and back toward Lake Michigan at the same time. Not taking turns. At the same time. The bridge runs between Mackinaw City and St. Ignace. Scientists call the boundary between the layers the thermocline. By twenty thirteen, researchers called the rhythm a Helmholtz oscillation. In May of nineteen forty-four, two Coast Guard cutters helped the ferry Sainte Marie break the ice.
+```
+
+Check: Mackinac (MACK-in-aw), St. Ignace (saint IG-nus), thermocline (THER-mo-kline), Helmholtz (HELM-holts), Sainte Marie (saint muh-REE), Doppler (DOP-ler).

@@ -1,6 +1,6 @@
 # Video 16 script: sources for every claim
 
-Title: **Why Water Near the Mackinac Bridge Can Flow Both Ways at Once** (62 characters; locked by the user, 21 December 2026). Script: [voiceover-sections.json](voiceover-sections.json), recording document [voiceover-script.docx](voiceover-script.docx). 12 sections, 3,131 words: about 19 minutes of voice at the recorded 165 words a minute, about 20 minutes with pauses and the end screen.
+Title: **Why Water Near the Mackinac Bridge Can Flow Both Ways at Once** (62 characters; locked by the user, 21 December 2026). Script: [voiceover-sections.json](voiceover-sections.json), recording document [voiceover-script.docx](voiceover-script.docx). 12 sections, about 3,150 words: about 19 minutes of voice at the recorded 165 words a minute, about 20 minutes with pauses and the end screen. Revised 21 December after the user's review (8.8/10): a short explanation of the two layers in §1, "about 85,000 cubic meters per second" (the paper says "nearly 85 000": never say "more than"), and the like request in §11 removed.
 
 Built on the user's research pack (`research/mackinac-currents/Video-14-Mackinac-Research.pdf`, sources A to W; its narration is the spine and much of its wording is kept) and the fact check of 21 December ([research/video-16-mackinac/facts-draft.md](../research/video-16-mackinac/facts-draft.md), sections A to I). "S&S 1976" = Saylor and Sloss, *J. Phys. Oceanogr.* 6:229–237 (the 1973 campaign), read on the page images. "2013" and "2017" = the NOAA GLERL papers (Anderson and Schwab). [O] = opened and read. [Pack] = in the user's pack, opened by the user, not reopened here (host refused).
 
@@ -19,6 +19,7 @@ Built on the user's research pack (`research/mackinac-currents/Video-14-Mackinac
 |---|---|---|---|
 | 1 | Near the bridge, water can move toward Huron on top and toward Michigan underneath at the same time | S&S 1976 pp. 229–231 [O]; 2013 p. 1 [O] (1990 campaign); 2017 p. 5 [O]; GLERL Straits page [O] | NOAA family (three campaigns); attributed through the film |
 | 1 | Instruments over more than fifty years (1962 to 2014 and after) | Pack A (1962); S&S 1976; 2017 | Dates from the sources |
+| 1 | In summer the lakes stack warm water on top of cold; wind pushes the top layer one way while the cold water slides back (short version) | Pack L + D, T + W; 2017 [O]; S&S 1976 [O] | Simplified; the full mechanism in §9 |
 | 1 | Many times more water than the Niagara River carries | See §6 | Our arithmetic from IJC figures, said so in §6 |
 | 2 | Bridge between Mackinaw City and St. Ignace; west is Michigan, east is Huron | Pack H + S | 2 sources |
 | 2 | The two lakes stand at virtually the same level and are usually treated as one lake | IJC Levels Board 1973, p. 19 [O]; NOAA GLERL Straits page [O] | **2 families** |
@@ -35,7 +36,7 @@ Built on the user's research pack (`research/mackinac-currents/Video-14-Mackinac
 | 5 | Layered weeks: surface nearly three times the net flow; return flow two-thirds of the surface flow back | S&S 1976 pp. 232, 236 [O]; pack B (FY1975 p. 9) | One paper + pack |
 | 5 | Flushing time 137 years (net flow) against 69 years (with the deep return flow), 1977 | Quinn 1977, GLERL abstract [O] | One source, attributed ("a NOAA hydrologist") |
 | 6 | 1 November 1973: an intense low crossed Lake Superior; pressure difference enough for about 10 cm (4 in) out of level | S&S 1976 p. 235 [O] (page image) | One source, attributed ("the team calculated") |
-| 6 | Nearly 85,000 m³/s toward Huron (about 3 million ft³/s); about 17 times the St. Clair River's average flow | S&S 1976 p. 235 [O]; St. Clair 5,055 m³/s, p. 229 [O] | One source, attributed ("the team wrote"); conversion ours |
+| 6 | About 85,000 m³/s toward Huron (the paper: "nearly 85 000"; about 3 million ft³/s); about 17 times the St. Clair River's average flow | S&S 1976 p. 235 [O]; St. Clair 5,055 m³/s, p. 229 [O] | One source, attributed ("the team wrote"); conversion ours |
 | 6 | Mean across the channel about 69 cm/s; peaks about 110 cm/s (about 2.5 mph) | S&S 1976 p. 235 [O] | One source; conversion ours |
 | 6 | Roughly 14 times the Niagara River's average flow in spring and summer | IJC Niagara Board 141st report, p. 13 [O] (5,987 m³/s, March–August, 1900–2022) | **Our arithmetic, said so on air** (85,000 ÷ 5,987 = 14.2) |
 | 6 | NOAA's summary today: up to about 80,000 | GLERL Straits page [O]; 2013 p. 1 [O]; 2017 p. 1 [O] | NOAA family; the disagreement is said aloud |
