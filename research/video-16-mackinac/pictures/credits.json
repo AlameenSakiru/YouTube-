@@ -1,0 +1,64 @@
+{
+  "downloaded": "2026-12-21",
+  "note": "Public-domain pictures for video 16. Each file was checked against its item page's rights statement. Credit every one in the description.",
+  "files": [
+    {
+      "file": "iss055e018833.jpg",
+      "title": "The Mackinac Bridge and drifting ice",
+      "date": "10 April 2018",
+      "maker": "NASA, International Space Station (Expedition 55 crew)",
+      "item_page": "https://images.nasa.gov/details/iss055e018833",
+      "rights": "NASA images are generally not subject to copyright in the United States (NASA media guidelines); no NASA insignia used.",
+      "credit": "NASA (ISS055-E-018833)"
+    },
+    {
+      "file": "iss010e20813.jpg",
+      "title": "The icebound Straits of Mackinac with icebreaker lanes",
+      "date": "22 March 2005",
+      "maker": "NASA, International Space Station (Expedition 10 crew)",
+      "item_page": "https://images.nasa.gov/details/iss010e20813",
+      "rights": "As above.",
+      "credit": "NASA (ISS010-E-20813)"
+    },
+    {
+      "file": "nara-26-g-47-35-uscg-1944.jpg",
+      "title": "The Coast Guard Opens Straits of Mackinac: two cutters assisting the Sainte Marie in breaking ice at the western end of the Straits",
+      "date": "12 May 1944",
+      "maker": "U.S. Coast Guard (Record Group 26)",
+      "item_page": "https://catalog.archives.gov/id/205580855",
+      "rights": "Federal record; National Archives use restriction: Unrestricted.",
+      "credit": "U.S. Coast Guard, National Archives (26-G-47-35)",
+      "note": "Downscaled to 3,200 px; the photo's card mount is cropped in the edit."
+    },
+    {
+      "file": "loc-det-4a04931-car-ferry-sainte-marie-c1900.jpg",
+      "title": "Car ferry Sainte Marie, Mackinac Straits",
+      "date": "about 1900",
+      "maker": "Detroit Publishing Co.",
+      "item_page": "https://www.loc.gov/item/2016799306/",
+      "rights": "No known restrictions on publication; published before 1929.",
+      "credit": "Library of Congress, Prints & Photographs Division, Detroit Publishing Company Collection, LC-D4-4931 (4a04931)",
+      "note": "From the master TIFF, downscaled to 3,200 px."
+    },
+    {
+      "file": "usgs-landsat-michigan-straits.jpg",
+      "title": "Michigan Landsat State Mosaic, cropped to the Straits of Mackinac",
+      "date": "Landsat 8 data, July 2013 to August 2019",
+      "maker": "USGS EROS",
+      "item_page": "https://www.usgs.gov/media/images/michigan-landsat-state-mosaic",
+      "rights": "Sources/Usage: Public Domain.",
+      "credit": "USGS EROS, Landsat State Mosaic",
+      "note": "Cropped (x 4300-7300, y 3500-4800 of the 9600 px mosaic); the white county lines were removed by inpainting; no logos or labels kept."
+    },
+    {
+      "file": "glerl-model-profile.json",
+      "title": "Modeled subsurface currents in the Straits of Mackinac (animation, days 1 to 21)",
+      "date": "undated",
+      "maker": "NOAA Great Lakes Environmental Research Laboratory",
+      "item_page": "https://www.glerl.noaa.gov/res/straits/",
+      "rights": "GLERL: 'considered public information and may be distributed or copied. Use of appropriate byline/photo/image credits is requested.'",
+      "credit": "NOAA GLERL model, redrawn by Great Lakes Files",
+      "note": "The arrows were read from each of the 500 frames of https://www.glerl.noaa.gov/res/straits/graphics/subsurface.gif (20 levels, one frame per hour); the GIF itself (with agency logos) is not shown. MODEL, not measurement."
+    }
+  ]
+}
