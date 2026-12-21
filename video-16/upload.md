@@ -15,9 +15,11 @@ Why Water Near the Mackinac Bridge Can Flow Both Ways at Once
 
 ## Thumbnail
 
-Made 21 Dec 2026 (`tools/edit/thumb_v16.py`), in `video-16/thumbnails/`:
+**The user's thumbnail (chosen 21 Dec): `thumb-0-user-at-the-same-time.jpg`.** AT THE SAME TIME? over a colour view of the bridge, with a cut-away below: an orange arrow on top pointing right and a blue arrow underneath pointing left (1920 × 1080, 486 KB, under YouTube's 2 MB limit). No lake names, so the arrows make no compass claim; keep it that way. Checks: where the bridge picture came from (fine if AI-made or the user's own; not fine if from a website, stock library or someone's drone photo, even after AI enhancement), and the near tower's left leg under the deck looks melted when zoomed in (an AI or upscaling artefact; invisible at phone size).
 
-1. **`thumb-1-which-way-stacked.jpg` (use this one).** WHICH / WAY? stacked on the left, the bridge's towers clear on the right, and a cut-away of the water below: a warm arrow (TOP) pointing to Lake Huron and a cool arrow (BOTTOM) pointing to Lake Michigan.
+Backups made by Claude, 21 Dec 2026 (`tools/edit/thumb_v16.py`), in `video-16/thumbnails/`:
+
+1. **`thumb-1-which-way-stacked.jpg`** (a Test & Compare candidate). WHICH / WAY? stacked on the left, the bridge's towers clear on the right, and a cut-away of the water below: a warm arrow (TOP) pointing to Lake Huron and a cool arrow (BOTTOM) pointing to Lake Michigan.
 2. `thumb-2-which-way-one-line.jpg`: the title on one line (it covers the top of a tower).
 3. `thumb-3-which-way-stacked-clean.jpg`: no small labels. Use it for Test & Compare against number 1 if you want.
 
