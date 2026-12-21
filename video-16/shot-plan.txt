@@ -2,7 +2,7 @@
 # Video 16: "the instrument log", moving-water look (the user's choice, 21 Dec 2026). Every shot is drawn by
 # tools/gfx/video16.py. The star is NOAA GLERL's own model of the Straits currents, redrawn as moving water:
 #   flow (surface map, hour by hour), layers (side view, surface to bottom), profile (arrows by depth).
-# Real pictures: photo (iss2018, iss2005, uscg1944, ferry1900, wawatam1912, chart1867, landsat).
+# Real pictures: photo (iss2018, iss2005, uscg1944, ferry1900, wawatam1912, chart1867, landsat, haerwide, haer, niagara1973).
 # Diagrams: spine, card, big, quote, items, fieldnote, section, narrowwide, tower, film, sextant, ledger, units, storm,
 #   seesaw, speed, balance, twoest, questions, doppler, season, wave, slosh, nested, wall, radar, triplet, river, tilt,
 #   tempprof, modelcmp, dualrec, end.  Overlays: big/sub, quote/qsrc, note, subscribe/askline, qr=corner.
@@ -52,6 +52,7 @@ G|-|but what about the arrows we|spine; mode=summer; t1=0.3; t2=1.0
 
 == 4
 G|-|in the summer of nineteen seventy|card; part=PART 02; year=1973; title=Towers, cables and film; instr=THE NARROWS, ABOUT A MILE WEST OF THE BRIDGE  ·  FOUR MOORINGS; src=NOAA, 1976 PAPER ON THE 1973 MEASUREMENTS (SAYLOR AND SLOSS)
+G|-|and this time they went for|photo; file=haerwide; z=1.32>1.42; fx=0.5; fy=0.45
 G|-|their paper published in nineteen seventy|section; mode=moorings; head=THE 1973 LINE, ACROSS THE NARROWEST PART OF THE STRAITS
 G|-|the meters stayed in the water|season; mode=1973
 G|-|the way they did it sounds|tower
@@ -61,7 +62,8 @@ G|-|when the season was over the|ledger
 G|-|every one of those numbers was|section; mode=dots
 
 == 5
-G|-|and the whole channel showed something|spine; mode=summer; top=TOP 20 METERS: EAST; bot=BELOW 20 METERS: WEST; t1=3.5; t2=9.3; head=1973  ·  AVERAGED OVER NEARLY 100 DAYS; line=AFTER THE 1976 NOAA PAPER, P. 231  ·  DIRECTION ONLY, NOT TO SCALE
+G|-|and the whole channel showed something|photo; file=haer; z=1.08>1.0; fx=0.62; fy=0.5
+G|-|averaged over those hundred days the|spine; mode=summer; top=TOP 20 METERS: EAST; bot=BELOW 20 METERS: WEST; t1=2.6; t2=5.8; head=1973  ·  AVERAGED OVER NEARLY 100 DAYS; line=AFTER THE 1976 NOAA PAPER, P. 231  ·  DIRECTION ONLY, NOT TO SCALE
 G|-|and the team found no significant|quote; q=No significant variation across the channel was found when comparing mean velocities at similar depths of observation.; who=NOAA, 1976 PAPER ON THE 1973 MEASUREMENTS, P. 231; src=SAYLOR AND SLOSS, JOURNAL OF PHYSICAL OCEANOGRAPHY 6 (1976)
 G|-|top layer east|layers; k=114>134; big=Top layer east.|Deep layer west.; bs=80; at=0.1
 G|-|so here's a way to picture|units; stage=all; t1=4.8; t2=10.9
@@ -82,7 +84,8 @@ G|-|the two lakes rocked back and|seesaw; period=4.0
 G|-|at one point water was running|big; head=1 NOVEMBER 1973  ·  TOWARD LAKE HURON; count=85000; round=1000; unit=cubic meters per second, at one point|about 3 million cubic feet, every second; src=NOAA, 1976 PAPER ON THE 1973 MEASUREMENTS, P. 235  ·  CUBIC FEET: OUR CONVERSION
 G|-|the team wrote that this was|big; head=COMPARED WITH THE LAKES' NATURAL OUTLET; num=about 17 times; ns=130; bars=St. Clair River, average:5055|The Straits, 1 November 1973:85000:warm; bt=1.0; src=NOAA, 1976 PAPER, PP. 229 AND 235  ·  CUBIC METERS PER SECOND
 G|-|averaged across the whole channel the|speed
-G|-|using the international joint commission's own|big; head=COMPARED WITH THE NIAGARA RIVER; num=roughly 14 times; ns=130; bars=Niagara River, March to August average:5987|The Straits, 1 November 1973:85000:warm; bt=1.0; note=OUR ARITHMETIC, FROM THE COMMISSION'S FIGURES; src=NIAGARA: IJC INTERNATIONAL NIAGARA BOARD, 141ST REPORT (2023), P. 13  ·  STRAITS: NOAA (1976)
+G|-|using the international joint commission's own|photo; file=niagara1973; z=1.0>1.08
+G|-|that's roughly fourteen times its average|big; head=COMPARED WITH THE NIAGARA RIVER; num=roughly 14 times; ns=130; bars=Niagara River, March to August average:5987|The Straits, 1 November 1973:85000:warm; bt=1.0; note=OUR ARITHMETIC, FROM THE COMMISSION'S FIGURES; src=NIAGARA: IJC INTERNATIONAL NIAGARA BOARD, 141ST REPORT (2023), P. 13  ·  STRAITS: NOAA (1976)
 G|-|noaa's summary today gives a slightly|big; head=TWO FIGURES FOR THE BIGGEST SWINGS; two=up to 80,000|about 85,000; twosub=NOAA'S SUMMARY TODAY / CUBIC METERS PER SECOND|1 NOVEMBER 1973 / CUBIC METERS PER SECOND; twot=0.4|6.6; src=NOAA GLERL STRAITS PAGE; NOAA (1976), P. 235
 G|-|and here's the strangest part|photo; file=landsat; z=1.7>1.8; fx=0.52; fy=0.47; labels=Mackinaw City
 G|-|the team wrote that the levels|seesaw; period=4.0

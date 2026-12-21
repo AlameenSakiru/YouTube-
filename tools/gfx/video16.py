@@ -208,6 +208,9 @@ PHOTOS = {
     'wawatam1912': ('loc-pcrd-1d02608-chief-wawatam-1912.jpg', (0.02, 0.03, 0.98, 0.97), 'PHOTO', 'LOADING A TRAIN ON THE RAIL FERRY CHIEF WAWATAM, MACKINAW CITY, 1912 (POSTCARD)  ·  LIBRARY OF CONGRESS'),
     'chart1867': ('nara-rg77-1867-chart-north-end-lake-michigan.jpg', (0.02, 0.02, 0.98, 0.98), 'RECORD', 'NORTH END OF LAKE MICHIGAN AND THE STRAITS OF MACKINAC, 1867 CHART  ·  U.S. ARMY CORPS OF ENGINEERS, NATIONAL ARCHIVES'),
     'landsat': ('usgs-landsat-michigan-straits.jpg', None, 'PHOTO', 'LANDSAT 8 STATE MOSAIC (2013 TO 2019), CROPPED  ·  USGS EROS'),
+    'haerwide': ('loc-haer-mi-329-1-bridge-2000.jpg', (0.045, 0.09, 0.935, 0.945), 'PHOTO', 'THE MACKINAC BRIDGE, OCTOBER 2000 (LONG LENS)  ·  HISTORIC AMERICAN ENGINEERING RECORD  ·  LIBRARY OF CONGRESS'),
+    'haer': ('loc-haer-mi-329-2-bridge-looking-south-2000.jpg', (0.045, 0.085, 0.935, 0.94), 'PHOTO', 'THE MACKINAC BRIDGE LOOKING SOUTH FROM THE NORTH SHORE, OCTOBER 2000  ·  HISTORIC AMERICAN ENGINEERING RECORD  ·  LIBRARY OF CONGRESS'),
+    'niagara1973': ('nara-412-DA-7069-american-falls-from-the-air-1973.jpg', (0.02, 0.025, 0.98, 0.975), 'PHOTO', 'THE NIAGARA RIVER AT THE AMERICAN FALLS, FROM THE AIR, MAY 1973  ·  EPA DOCUMERICA  ·  NATIONAL ARCHIVES (412-DA-7069)'),
 }
 PLACES = {'Lake Michigan': (760, 840, 'water'), 'Lake Huron': (2150, 700, 'water'), 'St. Ignace': (1560, 520, 'town'),
           'Mackinaw City': (1572, 625, 'town'), 'Upper Peninsula': (1000, 260, 'land'), 'Lower Peninsula': (1760, 930, 'land'),

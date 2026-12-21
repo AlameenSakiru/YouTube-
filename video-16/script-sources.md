@@ -13,6 +13,13 @@ Built on the user's research pack (`research/mackinac-currents/Video-14-Mackinac
 3. **"About a mile west of the bridge" (§4) is our arithmetic:** the 1973 line along 84°45′W against the bridge's south tower position from one source. If you'd rather not, say "at the narrowest part of the Straits, close to the bridge".
 4. **The 2013 and 2017 papers mention pipelines in their background** (they were not commissioned for it; their stated focus is the physics, and your pack already relies on the 2017 paper). The film never shows their Figure 1 or the particle animation, and says nothing about spills or pipelines.
 
+### Follow-up checks, 21 December (after the render; the user allowed the hosts)
+
+- **Pack A, opened [O]:** Federal Water Pollution Control Administration, Great Lakes Region, *Water Quality Investigations, Lake Michigan Basin: Lake Currents*, November 1967, printed p. 179, "Flow at Straits of Mackinac" (EPA NEPIS, document 2000U3XA, PDF p. 191; scanned, read by OCR and on the page). It says: station 54 "was first instrumented in December 1962, with intended recovery in May 1963, but unfortunately those meters were lost"; records for "the last week in September through the month of October 1963"; meters at three depths; "the cross sectional area of the Straits was divided into three parts and apportioned among the three current meters"; "Current through the Straits reverses approximately every 26 hours"; net outflow "about 1,500 cubic meters per second", with short-term flows "both into and out of Lake Michigan". **§3 and the 26 hours in §10 match.**
+- **Pack P, opened [O]:** Michigan Tech Great Lakes Research Center, "High Frequency Radar in the Straits of Mackinac": "installed two 14-foot CODAR SeaSonde HF radar antenna masts and computer systems, one on each side of the Straits just west of the Mackinac Bridge"; "hourly maps of surface flow (current speed and direction)". **§12 matches.**
+- **Pack C2, still not opened:** repository.library.noaa.gov answers automated downloads with "Access Denied" (a bot wall, not bypassed), and GLERL's own publications page does not carry the annual reports. §7 stays attributed to the FY 1993 report, from the user's pack.
+- **"About a mile west of the bridge", still our arithmetic:** NOAA's PDF of chart 14881 was not found (404 at both chart addresses tried), so no second published position for the bridge. With the preserve's position for the south tower (about 84°43.9′W) the 84°45′W line is about 1.1′ of longitude west, about 1.45 km or 0.9 mile at this latitude: "about a mile" holds. The 1976 paper's own map (Fig. 1, p. 230) puts the mooring line between St. Ignace and Mackinaw City but does not draw the bridge.
+
 ## Claims
 
 | § | Claim in the script | Source(s) | Status |

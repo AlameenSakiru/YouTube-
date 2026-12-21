@@ -56,7 +56,8 @@ U.S. Coast Guard photograph, 12 May 1944, "The Coast Guard Opens Straits of Mack
 Chart: "North End of Lake Michigan including Green Bay and the Straits of Mackinac", 1867, U.S. Army Corps of Engineers, National Archives (Record Group 77).
 Library of Congress: "Car ferry Sainte Marie, Mackinac Straits", about 1900 (Detroit Publishing Co.); "Loading train on railway ferry Chief Wawatam, Mackinaw City", 1912 postcard.
 Great Lakes outlines: NOAA GLERL locator map.
-Thumbnail photograph: Historic American Engineering Record (HAER MI-329-2), October 2000, Library of Congress.
+Mackinac Bridge photographs (film and thumbnail): Historic American Engineering Record, HAER MI-329, October 2000, Library of Congress.
+Niagara River photograph: EPA Documerica, May 1973, National Archives (412-DA-7069).
 
 Sources:
 Saylor and Sloss, "Water volume transport and oscillatory current flow through the Straits of Mackinac", Journal of Physical Oceanography 6 (1976), 229–237 (NOAA GLERL): https://www.glerl.noaa.gov/pubs/fulltext/1976/19760003.pdf

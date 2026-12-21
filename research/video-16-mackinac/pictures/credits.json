@@ -97,7 +97,27 @@
       "item_page": "https://www.loc.gov/item/mi0678/",
       "rights": "No known restrictions on images made by the U.S. Government (LoC rights advisory for HABS/HAER).",
       "credit": "Historic American Engineering Record (HAER MI-329-2), Library of Congress",
-      "note": "From the master TIFF (5152 x 3707), downscaled to 3,200 px. Used for the thumbnail only. Direction of view from HAER's photo caption index (mi0678cap.pdf)."
+      "note": "From the master TIFF (5152 x 3707), downscaled to 3,200 px. Used for the thumbnail and at 5:37 in the film. Direction of view from HAER's photo caption index (mi0678cap.pdf)."
+    },
+    {
+      "file": "loc-haer-mi-329-1-bridge-2000.jpg",
+      "title": "Mackinac Bridge (long-lens view across the Straits)",
+      "date": "October 2000",
+      "maker": "Historic American Engineering Record (National Park Service), staff photographer",
+      "item_page": "https://www.loc.gov/item/mi0678/",
+      "rights": "No known restrictions on images made by the U.S. Government (LoC rights advisory for HABS/HAER).",
+      "credit": "Historic American Engineering Record (HAER MI-329-1), Library of Congress",
+      "note": "From the master TIFF (5112 x 3690), downscaled to 3,200 px; the film's frame crops the negative's border and the HAER number. HAER's caption index says 'from north shore of Lake Superior', an evident slip, so the film's caption says only 'October 2000 (long lens)'."
+    },
+    {
+      "file": "nara-412-DA-7069-american-falls-from-the-air-1973.jpg",
+      "title": "The American Falls and the Niagara River from the air",
+      "date": "May 1973",
+      "maker": "EPA Documerica (Record Group 412)",
+      "item_page": "https://catalog.archives.gov/id/549554",
+      "rights": "Federal record; copied from video 15's pictures, where the National Archives item was checked (use restriction: Unrestricted).",
+      "credit": "U.S. Environmental Protection Agency, DOCUMERICA, May 1973. National Archives, 412-DA-7069 (NAID 549554)",
+      "note": "Shown at 8:09 while the narration compares the 1973 flow with the Niagara River."
     }
   ]
 }
