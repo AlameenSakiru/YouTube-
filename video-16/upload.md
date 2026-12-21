@@ -15,7 +15,16 @@ Why Water Near the Mackinac Bridge Can Flow Both Ways at Once
 
 ## Thumbnail
 
-Not yet made. Idea from the user's pack: WHICH WAY? over the bridge, with a warm arrow on top pointing to Lake Huron and a cool arrow below pointing to Lake Michigan. A frame from the film's moving-water map (NOAA model) also works: label it as a model if used.
+Made 21 Dec 2026 (`tools/edit/thumb_v16.py`), in `video-16/thumbnails/`:
+
+1. **`thumb-1-which-way-stacked.jpg` (use this one).** WHICH / WAY? stacked on the left, the bridge's towers clear on the right, and a cut-away of the water below: a warm arrow (TOP) pointing to Lake Huron and a cool arrow (BOTTOM) pointing to Lake Michigan.
+2. `thumb-2-which-way-one-line.jpg`: the title on one line (it covers the top of a tower).
+3. `thumb-3-which-way-stacked-clean.jpg`: no small labels. Use it for Test & Compare against number 1 if you want.
+
+- **Photo:** Historic American Engineering Record, HAER MI-329-2, October 2000, "Mackinac Bridge in sharp perspective looking south from north shore" (Library of Congress; "No known restrictions on images made by the U.S. Government"), toned blue-grey.
+- **Why the arrows point that way:** the camera looks south, so east (Lake Huron) is on the left and west (Lake Michigan) on the right. The 1973 NOAA record averaged the top 20 m toward Lake Huron and the water below toward Lake Michigan, as the film says.
+- **Different from video 15** (a big "1969" with a photo inside a photo) and video 14 (two lines over an illustration).
+- An earlier draft over NASA's 2018 space-station photo was dropped: from orbit the bridge is only a thin line.
 
 ## Description
 
@@ -47,6 +56,7 @@ U.S. Coast Guard photograph, 12 May 1944, "The Coast Guard Opens Straits of Mack
 Chart: "North End of Lake Michigan including Green Bay and the Straits of Mackinac", 1867, U.S. Army Corps of Engineers, National Archives (Record Group 77).
 Library of Congress: "Car ferry Sainte Marie, Mackinac Straits", about 1900 (Detroit Publishing Co.); "Loading train on railway ferry Chief Wawatam, Mackinaw City", 1912 postcard.
 Great Lakes outlines: NOAA GLERL locator map.
+Thumbnail photograph: Historic American Engineering Record (HAER MI-329-2), October 2000, Library of Congress.
 
 Sources:
 Saylor and Sloss, "Water volume transport and oscillatory current flow through the Straits of Mackinac", Journal of Physical Oceanography 6 (1976), 229–237 (NOAA GLERL): https://www.glerl.noaa.gov/pubs/fulltext/1976/19760003.pdf

@@ -88,6 +88,16 @@
       "rights": "As for glerl-model-profile.json (GLERL public information; credit requested).",
       "credit": "NOAA GLERL model, redrawn by Great Lakes Files; Great Lakes outlines: NOAA GLERL locator map",
       "note": "The arrows were read from https://www.glerl.noaa.gov/res/straits/graphics/surface.gif (241 hourly frames) and redrawn as moving trails; the GIFs themselves (with agency logos) are not shown. MODEL, not measurement."
+    },
+    {
+      "file": "loc-haer-mi-329-2-bridge-looking-south-2000.jpg",
+      "title": "Mackinac Bridge in sharp perspective looking south from north shore",
+      "date": "October 2000",
+      "maker": "Historic American Engineering Record (National Park Service), staff photographer",
+      "item_page": "https://www.loc.gov/item/mi0678/",
+      "rights": "No known restrictions on images made by the U.S. Government (LoC rights advisory for HABS/HAER).",
+      "credit": "Historic American Engineering Record (HAER MI-329-2), Library of Congress",
+      "note": "From the master TIFF (5152 x 3707), downscaled to 3,200 px. Used for the thumbnail only. Direction of view from HAER's photo caption index (mi0678cap.pdf)."
     }
   ]
 }
