@@ -71,7 +71,8 @@ Read this first. It hands the Great Lakes Files (GLF) channel over to a new chat
 | 12 | A Lake Superior Shipwreck Full of New Cars… | U8PIZ1j8q7g | video-12 |
 | 13 | The Lake Michigan Shipwreck That Proved Two Survivors Right | oGEILwCFGCc | video-13 |
 | 14 | They Found a Lost Ship in Lake Huron. They Couldn't Read Her Name. (published 18 Dec) | jcsAx-YTCMo | video-14 |
-| 15 | Why Engineers Put Sprinklers on Niagara Falls in 1969 (published 20 Dec) | _I1c2pV-qSM | video-15 |
+| 15 | Why Part of Niagara Falls Was Turned Off in 1969 (published 20 Dec; retitled 21 Dec) | _I1c2pV-qSM | video-15 |
+| 16 | Why Water Near the Mackinac Bridge Can Flow Both Ways at Once (rendered 21 Dec, **not yet published**) | — | video-16 |
 
 Each folder has `upload.md` (title, description, tags, pinned comment) and `monitoring.md` (the log). Public view counts are in `tracker/public-stats.csv`.
 
@@ -130,4 +131,6 @@ Each folder has `upload.md` (title, description, tags, pinned comment) and `moni
   - identification puzzle with NOAA footage (video 14);
   - cinematic "ballot" (video 15: full-screen pictures, a dark misty-blue grade, quotes typed over pictures, a paper ballot card).
   
-  Use a different look for video 16.
+    - moving water (video 16: NOAA GLERL's modelled currents redrawn as moving trails, dark and clean, kit tools/gfx/video16.py).
+
+  Use a different look for video 17.
