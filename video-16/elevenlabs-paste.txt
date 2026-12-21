@@ -1,0 +1,164 @@
+Near the Mackinac Bridge, the water can be moving toward Lake Huron and back toward Lake Michigan at the same time.
+
+Not taking turns. At the same time. One current on top of the other.
+
+Imagine stopping a film of the Straits and putting an arrow on the water to show which way it's moving. You point it toward Huron. Someone else draws an arrow underneath yours, pointing the other way. You could both be right.
+
+The second arrow sits down in the colder water, below the layer you can see from above. The short version is this. In summer, the lakes stack warm water on top of cold, and the two layers don't mix easily. So the wind can push the warm top layer one way, while the cold water underneath slides back the other way. Two lanes, one channel. We'll come back to exactly how that works.
+
+And we know it's there because, for more than fifty years, people kept lowering instruments into this channel, and the instruments kept surprising them.
+
+Some of those instruments were lost. Some recorded on film. One listened to echoes. And on one November night in nineteen seventy-three, they caught the two lakes rocking back and forth, with many times more water racing through the narrows than the whole Niagara River carries.
+
+So this is a film about one simple question. Which way does the water go? And why the honest answer depends on when you ask, and how deep you look.
+
+
+Start with the crossing itself. The bridge runs between Mackinaw City, on Michigan's Lower Peninsula, and St. Ignace, on the Upper Peninsula. Follow the road and you're going north or south. Follow the water through the Straits and you're going roughly east or west.
+
+West takes you toward Lake Michigan. East takes you toward Lake Huron.
+
+The names on the map suggest a boundary. But for water levels, the two basins behave like parts of a single lake. In nineteen seventy-three, a board set up by the International Joint Commission wrote that the two lakes stand at virtually the same level, because the Straits are broad and deep, and that they are usually treated as one lake. NOAA's Great Lakes laboratory goes further: counted together, Lake Michigan-Huron is the largest lake in the world by surface area.
+
+Resting is the important word here. They share a resting level. A wind blowing across a lake can push water toward one shore and raise the level there for a while. Air pressure can shift it too. So the two basins can share a level on average and still be out of balance for hours or days at a time.
+
+The channel itself has a history. NOAA researchers describe how, after the ice sheets retreated, a river more than a hundred kilometers long ran through here, joining the two basins. Then the water rose on the Huron side and drowned it, about eight thousand years ago. That old river valley is still down there. It's the deepest part of the Straits.
+
+Over the long run, the water through the Straits moves on balance from Lake Michigan toward Lake Huron. Now we need to work out what that little word, on balance, leaves out.
+
+
+On page one hundred and seventy-nine of a federal survey published in nineteen sixty-seven, there's a small detail about the first set of instruments. A team had put current meters into the Straits in December of nineteen sixty-two. They planned to recover them the following May. The report says the meters were lost.
+
+The same page describes readings the team did get, in the fall of nineteen sixty-three. At one station they had readings from three depths. For each part of the channel they wanted to represent, they had to decide how much water that reading should stand for.
+
+That's the hard part of counting water. A current meter tells you how fast water moves past one point, and which way. To estimate the amount passing through the whole Straits, you need to know how much of the opening is moving that way. A fast current in a narrow strip and a slow current across a wide stretch can carry the same amount of water.
+
+The team's calculations showed water moving into Lake Michigan at times and out of it at others. On balance, more left Michigan over the period they analyzed.
+
+That's one way two opposite arrows can make sense. They belong to different moments. But what about the arrows we drew at the same moment, one above the other?
+
+
+In the summer of nineteen seventy-three, a NOAA team tried again, and this time they went for the narrowest part of the Straits, about a mile west of the bridge.
+
+Their paper, published in nineteen seventy-six, describes a line of four moorings stretched from one shore to the other, across a channel a little over six kilometers wide and about seventy meters deep at its deepest. The meters stayed in the water from the ninth of August to the fifteenth of November. Nearly a hundred days.
+
+The way they did it sounds almost handmade today. Some current meters hung from towers built for the study, with underwater cables running to chart recorders on shore. Others recorded their readings on sixteen-millimeter film. Out on the water, a small boat followed drifting floats, and the crew fixed their positions with a sextant, the same kind of instrument a navigator uses to measure angles to the shore.
+
+When the season was over, the films were put on a microfilm reader, and the readings were written down by hand.
+
+Every one of those numbers was a speed and a direction, at one depth, at one moment. Put enough of them together, and you can finally see the whole channel at once.
+
+
+And the whole channel showed something nobody could see from a boat.
+
+Averaged over those hundred days, the water in the top twenty meters flowed east, toward Lake Huron. Below twenty meters, it flowed west, toward Lake Michigan. And the team found no significant difference from one side of the channel to the other. Wherever they measured across the narrows, the pattern was the same. Top layer east. Deep layer west.
+
+So here's a way to picture it. Call the net flow between the lakes one unit. In the summer weeks, when the water was layered, the surface was carrying nearly three of those units east. Underneath, about two units were coming back west.
+
+Take away the two moving back, and you're left with one going east.
+
+That single unit is the number that goes into the water budget. But if we only showed you that last arrow, we'd have left most of the movement out of the picture. The paper's own summary says the return flow below carried two-thirds of the surface water back toward Lake Michigan.
+
+And that hidden return flow matters. In nineteen seventy-seven, a NOAA hydrologist used these results to work out how long Lake Michigan takes to flush itself out. Using the net flow alone, the answer was a hundred and thirty-seven years. Counting the deep water coming back, it was sixty-nine. About half.
+
+If you like finding out how we know what we know, subscribing helps us make the next one.
+
+
+Then came November.
+
+On the first of November, nineteen seventy-three, an intense low-pressure system passed over Lake Superior. The difference in air pressure between Lake Michigan and Lake Huron was enough, the team calculated, to leave the two lakes about ten centimeters out of level. About four inches.
+
+Four inches doesn't sound like much. But it's four inches across two of the largest lakes on Earth, and the only way for them to even out is through one channel a few miles wide.
+
+So the water went. And then it overshot, and came back, and overshot again. The two lakes rocked back and forth against each other, and the meters in the narrows recorded it.
+
+At one point, water was running toward Lake Huron at about eighty-five thousand cubic meters per second. About three million cubic feet, every second. The team wrote that this was about seventeen times the average flow of the St. Clair River, the lakes' natural outlet to the south. Averaged across the whole channel, the water was moving at about seventy centimeters a second, and the fastest readings reached about a hundred and ten. That's around two and a half miles an hour.
+
+Using the International Joint Commission's own figures for the Niagara River, that's roughly fourteen times its average flow in spring and summer. That comparison is our arithmetic, not theirs. NOAA's summary today gives a slightly smaller figure for these swings, up to about eighty thousand. That night's record went a little past it.
+
+And here's the strangest part. While all of that was happening, the water level at Mackinaw City, right beside the narrows, barely moved. The team wrote that the levels of the two lakes rose and fell against each other, but the Mackinaw City gauge did not show the oscillations at all.
+
+It's like the middle of a seesaw. The ends go up and down. The pivot stays still. And all of the motion passes right through it.
+
+
+All that sloshing makes counting the water even harder. And twenty years later, the same laboratory ran into exactly that problem.
+
+In its report for fiscal year nineteen ninety-three, NOAA's Great Lakes laboratory described a comparison covering a hundred and thirty-six days, from June into October.
+
+The team estimated the net flow two ways. One was a water balance. It adds up water coming in, water going out, and how much stays in storage. The other used the measured currents in the Straits.
+
+The water balance gave about sixteen hundred cubic meters a second toward Lake Huron. The current measurements put the net flow close to zero.
+
+How do you get a result like that? The report points to a large flow back into Lake Michigan in October. In the current record, that return flow cancelled much of what had gone the other way.
+
+That still left the difference between the methods. The researchers considered several possibilities. Were the two methods responding to changes on different time scales? Did the current vary more from one side of the Straits to the other than they had allowed for?
+
+They left that question open. And it's a good reason to look closely at exactly where a measurement comes from.
+
+
+In twenty fourteen, NOAA researchers put a new kind of station in the water, at the western end of the Straits, where the channel opens out into Lake Michigan. It sat outside the narrowest stretch, so it was sampling one part of a much larger opening.
+
+The station had two acoustic current profilers. One covered the upper part of the water column. The other covered the lower part. Nearby, a string of twenty-one temperature sensors reached down through the top forty meters of water.
+
+The profilers send out pulses of sound. Tiny particles carried by the water reflect some of that sound back. As the particles move toward or away from the instrument, the pitch of the echo shifts, the same effect that changes the sound of a passing siren. That shift tells the instrument how fast the water is moving, and which way, at many depths at once.
+
+The instruments stayed down from June twenty fourteen to May the following year. Right through the winter.
+
+Now the team could put two records side by side. One told them where the water was warmer and where it was colder. The other told them which way it was moving.
+
+Look at the summer average from that station. In the warmer water near the top, the current pointed east, toward Huron. Deeper down, in colder water, it pointed west, toward Michigan. That's where the two arrows at the start of this film come from. They show the average pattern over a stretch of summer. A particular hour could look different.
+
+
+Why should a change in temperature matter to a current?
+
+In summer, warmer water sits on top of colder, denser water. Somewhere between them, the temperature drops most sharply with depth. Scientists call that boundary the thermocline. Wind can push the warm water and tilt that boundary. The tilt changes the pressure on the water at depth. In the twenty seventeen study's explanation, that pressure difference, with help from the Earth's rotation, sets up a return flow below the surface.
+
+To test that, the researchers built a comparison into their computer model. They ran the same weather over two versions of the lakes. In one, the water had the same density everywhere. In the other, it was allowed to form layers.
+
+Both versions showed the big back-and-forth movement between the lakes. Only the run that allowed layers also brought out the summer return flow at depth.
+
+In the team's analysis, steady winds from the west favored an eastward flow in the warm layer and a westward return underneath. Then, in late June and again in late August of that year, winds from the east came with a reversal, or nearly a reversal, of the layered pattern in the model.
+
+The layers don't last. They start to form around June, and they break down in the fall when the water cools and mixes. The nineteen seventy-six paper adds something surprising: the strong currents in the Straits stir the water so much that the layered season here is shorter than out in the open lakes.
+
+And the real instruments had one more surprise. After the fall mixing, the average at that western station pointed toward Lake Michigan all the way down. Remember the long-term direction through the whole passage? Toward Huron. A single station can tell you a great deal about depth, while missing what's happening across the rest of the channel.
+
+
+There's still a puzzle. If the flow keeps switching direction, can you set a clock by it?
+
+The federal survey's account of the nineteen sixty-three record put the time between reversals at about twenty-six hours. NOAA's overview today says the flow changes direction about once every day and a half, on average. And the twenty seventeen paper found a strong rhythm at the western station lasting about three point three days.
+
+That last number measures something different. Imagine a current building toward Huron, weakening, then turning back toward Michigan. That's one change of direction. To complete the cycle, it still has to turn back again. So a full cycle of about three days can hold two reversals, about a day and a half apart. Even so, none of these figures gives you the time of the next turn.
+
+The scientists have also changed their minds about what to call it. In nineteen seventy-six, the team described a seiche, the whole two-lake system sloshing like water in a long bathtub. By twenty thirteen, NOAA researchers had calculated that a simple slosh of the joined lakes would take only about twenty hours. That couldn't explain a rhythm of about three days. Their answer was a different kind of motion, called a Helmholtz oscillation.
+
+Picture two huge basins joined through a narrow opening. Push water toward one side and the level there rises. The water runs back through the opening, keeps going past the balance point, and has to come back again. The narrower the opening and the bigger the basins, the slower the rhythm. As the weather changes across the lakes, it keeps that motion going.
+
+And there's one more, much smaller signal in the record. The Great Lakes do have true tides, NOAA says, less than five centimeters high, so small that the lakes are considered non-tidal. Yet the nineteen seventy-six paper found lunar tidal currents running between the two lakes in the Straits records. A tiny tide, inside a giant slosh, inside a layered summer. All in the same passage.
+
+
+In winter, the picture changes again.
+
+When the water cools, the layers mix away, and the water is the same from top to bottom. The two-arrow summer pattern is gone. But the back-and-forth swing between the lakes doesn't stop. The twenty seventeen paper describes the three-day rhythm running throughout the year, and NOAA's records show the strongest swings in October and November, when storms cross the lakes most often.
+
+Then the ice comes. The Straits freeze, and ships need help to get through. In May of nineteen forty-four, a Coast Guard photographer recorded two cutters helping the car ferry Sainte Marie break ice at the western end of the Straits. A history of the icebreaker Mackinaw, written for the National Park Service, says that ships trapped in the ice here used to call for help from the ferries that carried rail cars and automobiles across the Straits.
+
+From space, astronauts on the International Space Station have photographed the Straits in early spring, with the bridge drawn across the ice and lanes cut through it by icebreakers.
+
+But what the water does under that ice is still not fully answered. The twenty seventeen study ran its computer model for the ice-free months only, and its authors wrote that questions remain about the flow in winter, when ice may hold back the exchange between the lakes. They called it a subject for further study.
+
+
+For a long time, even the forecasts couldn't see it. A twenty thirteen NOAA paper explains that the forecast models of the time treated the Straits as a wall: no water could pass between the two lakes, so there was no way to predict the flow there. Today, NOAA's forecast system for the two lakes treats them as one, with hourly currents at different depths, down to about a hundred meters apart near the shore.
+
+Michigan Tech describes a pair of shore-based radars it installed just west of the bridge. Working together, they can map the speed and direction of the current near the surface.
+
+And people who go down into the water know the current too. The Straits of Mackinac Shipwreck Preserve tells divers that at one wreck near the bridge's south tower, at the narrowest part of the Straits, there is frequently a strong, and sometimes confusing current. That site is for advanced divers.
+
+Imagine having that radar map in front of you. It can tell you which way the top of the water is moving. To draw the second arrow, you still need to know what's happening underneath.
+
+So the next time you see the Mackinac Bridge, try the question again. Which way does the water go?
+
+Over the long run, more goes toward Lake Huron. Over a day or two, it can turn back. And in summer, the answer can change without you moving an inch along the bridge.
+
+All you've changed is the depth.
+
+And if you'd like to see what's lying on the bottom of these Straits, right under the bridge, our film about it is on screen now.
