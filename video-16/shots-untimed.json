@@ -1,0 +1,1382 @@
+[
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "near the mackinac bridge the water",
+  "desc": "photo; file=iss2018; z=1.0>1.08",
+  "optional": false,
+  "gid": "G01",
+  "word": 0
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "not taking turns",
+  "desc": "layers; k=112>136; head=AT THE SAME TIME",
+  "optional": false,
+  "gid": "G02",
+  "word": 21
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "imagine stopping a film of the",
+  "desc": "flow; k=20>36; freeze=3.6",
+  "optional": false,
+  "gid": "G03",
+  "word": 35
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "you point it toward huron",
+  "desc": "spine; mode=summer; t1=0.3; t2=1.9; line=THE TWO ARROWS  \u00b7  DIRECTION ONLY, NOT TO SCALE",
+  "optional": false,
+  "gid": "G04",
+  "word": 55
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "the second arrow sits down in",
+  "desc": "layers; mode=avg; line=A SUMMER PATTERN  \u00b7  DIRECTION ONLY, NOT TO SCALE",
+  "optional": false,
+  "gid": "G05",
+  "word": 76
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "in summer the lakes stack warm",
+  "desc": "spine; mode=stack",
+  "optional": false,
+  "gid": "G06",
+  "word": 98
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "so the wind can push the",
+  "desc": "layers; mode=wind_w; wind=w",
+  "optional": false,
+  "gid": "G07",
+  "word": 116
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "two lanes one channel",
+  "desc": "layers; k=318>340; big=Two lanes.|One channel.; at=0.2",
+  "optional": false,
+  "gid": "G08",
+  "word": 137
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "and we know it's there because",
+  "desc": "section; mode=dots; head=MORE THAN 50 YEARS OF INSTRUMENTS IN THE STRAITS",
+  "optional": false,
+  "gid": "G09",
+  "word": 149
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "some of those instruments were lost",
+  "desc": "items; head=MORE THAN 50 YEARS OF INSTRUMENTS IN THE STRAITS; rows=1962:Current meters set in December, then lost|1973:Meters that recorded on film|2014:An instrument that listens to echoes; rt=0.1; rstep=1.6; src=FEDERAL SURVEY (1967); NOAA (1976); NOAA (2017)",
+  "optional": false,
+  "gid": "G10",
+  "word": 173
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "and on one november night in",
+  "desc": "storm; mode=low",
+  "optional": false,
+  "gid": "G11",
+  "word": 187
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "so this is a film about",
+  "desc": "photo; file=iss2018; z=1.25>1.32; fx=0.55; big=Which way does the water go?; at=2.6; bs=84",
+  "optional": false,
+  "gid": "G12",
+  "word": 220
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "start with the crossing itself",
+  "desc": "photo; file=landsat; z=1.5>1.6; fx=0.52; fy=0.45; labels=Mackinaw City|St. Ignace|Upper Peninsula|Lower Peninsula",
+  "optional": false,
+  "gid": "G13",
+  "word": 0
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "follow the road and you're going",
+  "desc": "photo; file=iss2018; z=1.1>1.18",
+  "optional": false,
+  "gid": "G14",
+  "word": 22
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "follow the water through the straits",
+  "desc": "photo; file=landsat; z=1.0>1.05; fx=0.45; fy=0.55; labels=Lake Michigan|Lake Huron; ew=1",
+  "optional": false,
+  "gid": "G15",
+  "word": 31
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "the names on the map suggest",
+  "desc": "photo; file=chart1867; z=1.0>1.12; fx=0.6; fy=0.3",
+  "optional": false,
+  "gid": "G16",
+  "word": 56
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "in nineteen seventy three a board",
+  "desc": "quote; q=Lakes Michigan and Huron stand at virtually the same level since they are connected by the broad and deep Straits of Mackinac and they are usually treated as one lake in hydrologic and hydraulic considerations.; who=INTERNATIONAL GREAT LAKES LEVELS BOARD, REPORT TO THE IJC, 1973, P. 19; src=IJC, INTERIM REPORT ON LAKES SUPERIOR AND ONTARIO REGULATION (1973); qs=50",
+  "optional": false,
+  "gid": "G17",
+  "word": 78
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "noaa's great lakes laboratory goes further",
+  "desc": "flow; k=60>84; big=Lake Michigan-Huron; sub=COUNTED TOGETHER: THE LARGEST LAKE IN THE WORLD BY SURFACE AREA  \u00b7  NOAA GLERL; meter=0; day=0; labels=0; qr=corner",
+  "optional": false,
+  "gid": "G18",
+  "word": 118
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "resting is the important word here",
+  "desc": "tilt; mode=level; labels=1",
+  "optional": false,
+  "gid": "G19",
+  "word": 139
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "a wind blowing across a lake",
+  "desc": "tilt; mode=wind",
+  "optional": false,
+  "gid": "G20",
+  "word": 150
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "so the two basins can share",
+  "desc": "tilt; mode=osc; labels=1",
+  "optional": false,
+  "gid": "G21",
+  "word": 176
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "the channel itself has a history",
+  "desc": "river; stage=river",
+  "optional": false,
+  "gid": "G22",
+  "word": 199
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "then the water rose on the",
+  "desc": "river; stage=drown; rt=0.3",
+  "optional": false,
+  "gid": "G23",
+  "word": 229
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "that old river valley is still",
+  "desc": "spine; mode=river",
+  "optional": false,
+  "gid": "G24",
+  "word": 245
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "over the long run the water",
+  "desc": "spine; mode=net",
+  "optional": false,
+  "gid": "G25",
+  "word": 260
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "now we need to work out",
+  "desc": "spine; mode=net; netlab=ON BALANCE: TOWARD LAKE HURON. WHAT DOES THAT LEAVE OUT?",
+  "optional": false,
+  "gid": "G26",
+  "word": 278
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "on page one hundred and seventy",
+  "desc": "card; part=PART 01; year=1962; title=The missing meters; instr=A FEDERAL SURVEY, PUBLISHED 1967  \u00b7  PAGE 179; src=FEDERAL WATER POLLUTION CONTROL ADMINISTRATION, LAKE CURRENTS (1967)",
+  "optional": false,
+  "gid": "G27",
+  "word": 0
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "a team had put current meters",
+  "desc": "fieldnote; head=A FEDERAL SURVEY, 1967; ref=PAGE 179; rows=DECEMBER 1962: Current meters placed in the Straits|RECOVERY PLANNED FOR: May 1963|RESULT: Lost; rt=0.4; rstep=2.6",
+  "optional": false,
+  "gid": "G28",
+  "word": 26
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the same page describes readings the",
+  "desc": "section; mode=three; head=FALL 1963  \u00b7  ONE STATION, THREE DEPTHS",
+  "optional": false,
+  "gid": "G29",
+  "word": 56
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "for each part of the channel",
+  "desc": "section; mode=areas",
+  "optional": false,
+  "gid": "G30",
+  "word": 81
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "that's the hard part of counting",
+  "desc": "section; mode=three; head=A CURRENT METER: HOW FAST, AND WHICH WAY, AT ONE POINT",
+  "optional": false,
+  "gid": "G31",
+  "word": 103
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "to estimate the amount passing through",
+  "desc": "section; mode=whole",
+  "optional": false,
+  "gid": "G32",
+  "word": 125
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "a fast current in a narrow",
+  "desc": "narrowwide",
+  "optional": false,
+  "gid": "G33",
+  "word": 147
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the team's calculations showed water moving",
+  "desc": "spine; mode=time; head=SOMETIMES INTO LAKE MICHIGAN, SOMETIMES OUT OF IT; line=AFTER THE 1967 FEDERAL SURVEY  \u00b7  DIRECTION ONLY",
+  "optional": false,
+  "gid": "G34",
+  "word": 169
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "that's one way two opposite arrows",
+  "desc": "spine; mode=time",
+  "optional": false,
+  "gid": "G35",
+  "word": 196
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "but what about the arrows we",
+  "desc": "spine; mode=summer; t1=0.3; t2=1.0",
+  "optional": false,
+  "gid": "G36",
+  "word": 210
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "in the summer of nineteen seventy",
+  "desc": "card; part=PART 02; year=1973; title=Towers, cables and film; instr=THE NARROWS, ABOUT A MILE WEST OF THE BRIDGE  \u00b7  FOUR MOORINGS; src=NOAA, 1976 PAPER ON THE 1973 MEASUREMENTS (SAYLOR AND SLOSS)",
+  "optional": false,
+  "gid": "G37",
+  "word": 0
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "their paper published in nineteen seventy",
+  "desc": "section; mode=moorings; head=THE 1973 LINE, ACROSS THE NARROWEST PART OF THE STRAITS",
+  "optional": false,
+  "gid": "G38",
+  "word": 31
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "the meters stayed in the water",
+  "desc": "season; mode=1973",
+  "optional": false,
+  "gid": "G39",
+  "word": 68
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "the way they did it sounds",
+  "desc": "tower",
+  "optional": false,
+  "gid": "G40",
+  "word": 88
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "others recorded their readings on sixteen",
+  "desc": "film",
+  "optional": false,
+  "gid": "G41",
+  "word": 116
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "out on the water a small",
+  "desc": "sextant",
+  "optional": false,
+  "gid": "G42",
+  "word": 124
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "when the season was over the",
+  "desc": "ledger",
+  "optional": false,
+  "gid": "G43",
+  "word": 157
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "every one of those numbers was",
+  "desc": "section; mode=dots",
+  "optional": false,
+  "gid": "G44",
+  "word": 178
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the whole channel showed something",
+  "desc": "spine; mode=summer; top=TOP 20 METERS: EAST; bot=BELOW 20 METERS: WEST; t1=3.5; t2=9.3; head=1973  \u00b7  AVERAGED OVER NEARLY 100 DAYS; line=AFTER THE 1976 NOAA PAPER, P. 231  \u00b7  DIRECTION ONLY, NOT TO SCALE",
+  "optional": false,
+  "gid": "G45",
+  "word": 0
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the team found no significant",
+  "desc": "quote; q=No significant variation across the channel was found when comparing mean velocities at similar depths of observation.; who=NOAA, 1976 PAPER ON THE 1973 MEASUREMENTS, P. 231; src=SAYLOR AND SLOSS, JOURNAL OF PHYSICAL OCEANOGRAPHY 6 (1976)",
+  "optional": false,
+  "gid": "G46",
+  "word": 38
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "top layer east",
+  "desc": "layers; k=114>134; big=Top layer east.|Deep layer west.; bs=80; at=0.1",
+  "optional": false,
+  "gid": "G47",
+  "word": 65
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "so here's a way to picture",
+  "desc": "units; stage=all; t1=4.8; t2=10.9",
+  "optional": false,
+  "gid": "G48",
+  "word": 71
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "take away the two moving back",
+  "desc": "units; stage=net; t1=0; t2=0; t3=0.6",
+  "optional": false,
+  "gid": "G49",
+  "word": 114
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "but if we only showed you",
+  "desc": "spine; mode=net; netlab=ONLY THE NET: MOST OF THE MOVEMENT LEFT OUT",
+  "optional": false,
+  "gid": "G50",
+  "word": 139
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "the paper's own summary says the",
+  "desc": "quote; q=Return flow below the eastward directed surface currents transports two-thirds of the volume of the surface discharge back toward Lake Michigan.; who=NOAA, 1976 PAPER, SUMMARY, P. 236; src=SAYLOR AND SLOSS (1976)",
+  "optional": false,
+  "gid": "G51",
+  "word": 159
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "and that hidden return flow matters",
+  "desc": "layers; k=114>134; head=THE HIDDEN RETURN FLOW",
+  "optional": false,
+  "gid": "G52",
+  "word": 179
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "using the net flow alone the",
+  "desc": "big; head=HOW LONG LAKE MICHIGAN TAKES TO FLUSH ITSELF OUT (1977); two=137 years|69 years; twosub=USING THE NET FLOW ALONE|COUNTING THE DEEP RETURN FLOW; twot=0.3|4.6; src=NOAA GLERL, 1977 ABSTRACT (QUINN)",
+  "optional": false,
+  "gid": "G53",
+  "word": 207
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "if you like finding out how",
+  "desc": "flow; k=60>72; day=0; meter=0; subscribe=1; askline=IF YOU LIKE FINDING OUT HOW WE KNOW WHAT WE KNOW",
+  "optional": false,
+  "gid": "G54",
+  "word": 233
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "then came november",
+  "desc": "card; part=PART 03; year=1973; title=The night the lakes rocked; instr=1 NOVEMBER 1973; src=NOAA, 1976 PAPER ON THE 1973 MEASUREMENTS, P. 235",
+  "optional": false,
+  "gid": "G55",
+  "word": 0
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "an intense low pressure system passed",
+  "desc": "storm; mode=low",
+  "optional": false,
+  "gid": "G56",
+  "word": 11
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the difference in air pressure between",
+  "desc": "storm; mode=tilt",
+  "optional": false,
+  "gid": "G57",
+  "word": 20
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "four inches doesn't sound like much",
+  "desc": "storm; mode=channel",
+  "optional": false,
+  "gid": "G58",
+  "word": 50
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "so the water went",
+  "desc": "flow; k=20>34; day=0; line=NOAA GLERL MODEL (ANOTHER DAY, NOT 1973), TO SHOW A SURGE THROUGH THE STRAITS  \u00b7  NOT A MEASUREMENT",
+  "optional": false,
+  "gid": "G59",
+  "word": 85
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the two lakes rocked back and",
+  "desc": "seesaw; period=4.0",
+  "optional": false,
+  "gid": "G60",
+  "word": 99
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "at one point water was running",
+  "desc": "big; head=1 NOVEMBER 1973  \u00b7  TOWARD LAKE HURON; count=85000; round=1000; unit=cubic meters per second, at one point|about 3 million cubic feet, every second; src=NOAA, 1976 PAPER ON THE 1973 MEASUREMENTS, P. 235  \u00b7  CUBIC FEET: OUR CONVERSION",
+  "optional": false,
+  "gid": "G61",
+  "word": 117
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the team wrote that this was",
+  "desc": "big; head=COMPARED WITH THE LAKES' NATURAL OUTLET; num=about 17 times; ns=130; bars=St. Clair River, average:5055|The Straits, 1 November 1973:85000:warm; bt=1.0; src=NOAA, 1976 PAPER, PP. 229 AND 235  \u00b7  CUBIC METERS PER SECOND",
+  "optional": false,
+  "gid": "G62",
+  "word": 142
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "averaged across the whole channel the",
+  "desc": "speed",
+  "optional": false,
+  "gid": "G63",
+  "word": 166
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "using the international joint commission's own",
+  "desc": "big; head=COMPARED WITH THE NIAGARA RIVER; num=roughly 14 times; ns=130; bars=Niagara River, March to August average:5987|The Straits, 1 November 1973:85000:warm; bt=1.0; note=OUR ARITHMETIC, FROM THE COMMISSION'S FIGURES; src=NIAGARA: IJC INTERNATIONAL NIAGARA BOARD, 141ST REPORT (2023), P. 13  \u00b7  STRAITS: NOAA (1976)",
+  "optional": false,
+  "gid": "G64",
+  "word": 200
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "noaa's summary today gives a slightly",
+  "desc": "big; head=TWO FIGURES FOR THE BIGGEST SWINGS; two=up to 80,000|about 85,000; twosub=NOAA'S SUMMARY TODAY / CUBIC METERS PER SECOND|1 NOVEMBER 1973 / CUBIC METERS PER SECOND; twot=0.4|6.6; src=NOAA GLERL STRAITS PAGE; NOAA (1976), P. 235",
+  "optional": false,
+  "gid": "G65",
+  "word": 229
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "and here's the strangest part",
+  "desc": "photo; file=landsat; z=1.7>1.8; fx=0.52; fy=0.47; labels=Mackinaw City",
+  "optional": false,
+  "gid": "G66",
+  "word": 253
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the team wrote that the levels",
+  "desc": "seesaw; period=4.0",
+  "optional": false,
+  "gid": "G67",
+  "word": 276
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "it's like the middle of a",
+  "desc": "seesaw; period=3.2; labels=1",
+  "optional": false,
+  "gid": "G68",
+  "word": 304
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "all that sloshing makes counting the",
+  "desc": "flow; k=150>200; day=0",
+  "optional": false,
+  "gid": "G69",
+  "word": 0
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "in its report for fiscal year",
+  "desc": "card; part=PART 04; year=1993; title=A result close to zero; instr=136 DAYS, JUNE INTO OCTOBER  \u00b7  TWO METHODS; src=NOAA GLERL, FY 1993 REPORT, P. 7",
+  "optional": false,
+  "gid": "G70",
+  "word": 21
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the team estimated the net flow",
+  "desc": "balance",
+  "optional": false,
+  "gid": "G71",
+  "word": 48
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the other used the measured currents",
+  "desc": "twoest; b0=3.0; step=5.4",
+  "optional": false,
+  "gid": "G72",
+  "word": 76
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "how do you get a result",
+  "desc": "spine; mode=fall; head=OCTOBER: A LARGE FLOW BACK INTO LAKE MICHIGAN; line=AFTER THE FY 1993 REPORT  \u00b7  DIRECTION ONLY",
+  "optional": false,
+  "gid": "G73",
+  "word": 109
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "that still left the difference between",
+  "desc": "questions; qs=Were the two methods responding to changes on different time scales?; qt=5.6",
+  "optional": false,
+  "gid": "G74",
+  "word": 146
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "did the current vary more from",
+  "desc": "section; mode=whole; head=DID THE CURRENT VARY MORE ACROSS THE CHANNEL THAN THEY ALLOWED FOR?",
+  "optional": false,
+  "gid": "G75",
+  "word": 170
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "and it's a good reason to",
+  "desc": "photo; file=landsat; z=1.3>1.4; fx=0.5; fy=0.47; labels=the narrows",
+  "optional": false,
+  "gid": "G76",
+  "word": 194
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "in twenty fourteen noaa researchers put",
+  "desc": "card; part=PART 05; year=2014; title=A listening post in the water; instr=TWO ACOUSTIC PROFILERS  \u00b7  21 TEMPERATURE SENSORS; src=NOAA, 2017 STUDY, PP. 4 TO 5",
+  "optional": false,
+  "gid": "G77",
+  "word": 0
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "it sat outside the narrowest stretch",
+  "desc": "photo; file=landsat; z=1.5>1.6; fx=0.5; fy=0.47; labels=western end; line=WHERE THE CHANNEL WIDENS INTO LAKE MICHIGAN (APPROXIMATE)  \u00b7  LANDSAT 8 STATE MOSAIC  \u00b7  USGS EROS",
+  "optional": false,
+  "gid": "G78",
+  "word": 29
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the station had two acoustic current",
+  "desc": "section; mode=station",
+  "optional": false,
+  "gid": "G79",
+  "word": 46
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "nearby a string of twenty one",
+  "desc": "section; mode=station; chain=1",
+  "optional": false,
+  "gid": "G80",
+  "word": 68
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the profilers send out pulses of",
+  "desc": "doppler",
+  "optional": false,
+  "gid": "G81",
+  "word": 85
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "as the particles move toward or",
+  "desc": "doppler; mode=shift",
+  "optional": false,
+  "gid": "G82",
+  "word": 104
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "that shift tells the instrument how",
+  "desc": "profile; k=112>136",
+  "optional": false,
+  "gid": "G83",
+  "word": 131
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the instruments stayed down from june",
+  "desc": "season; mode=deploy",
+  "optional": false,
+  "gid": "G84",
+  "word": 150
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "now the team could put two",
+  "desc": "dualrec",
+  "optional": false,
+  "gid": "G85",
+  "word": 167
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "look at the summer average from",
+  "desc": "layers; mode=avg; head=2014  \u00b7  A SUMMER AVERAGE AT THE WESTERN STATION; line=AFTER THE 2017 NOAA STUDY, FIG. 4  \u00b7  DIRECTION ONLY, NOT TO SCALE",
+  "optional": false,
+  "gid": "G86",
+  "word": 199
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "that's where the two arrows at",
+  "desc": "layers; k=418>447; head=A PARTICULAR HOUR CAN LOOK DIFFERENT",
+  "optional": false,
+  "gid": "G87",
+  "word": 230
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "why should a change in temperature",
+  "desc": "card; part=PART 06; year=Summer; title=What summer changes; instr=LAYERS  \u00b7  WIND  \u00b7  A COMPUTER MODEL; src=NOAA, 2017 STUDY",
+  "optional": false,
+  "gid": "G88",
+  "word": 0
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "somewhere between them the temperature drops",
+  "desc": "tempprof",
+  "optional": false,
+  "gid": "G89",
+  "word": 21
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "wind can push the warm water",
+  "desc": "spine; mode=tilt",
+  "optional": false,
+  "gid": "G90",
+  "word": 37
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "in the twenty seventeen study's explanation",
+  "desc": "spine; mode=return; t2=4.0; line=AFTER THE 2017 NOAA STUDY  \u00b7  DIRECTION ONLY, NOT TO SCALE",
+  "optional": false,
+  "gid": "G91",
+  "word": 57
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "to test that the researchers built",
+  "desc": "modelcmp; k=112>124",
+  "optional": false,
+  "gid": "G92",
+  "word": 80
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "both versions showed the big back",
+  "desc": "modelcmp; k=124>140",
+  "optional": false,
+  "gid": "G93",
+  "word": 121
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "in the team's analysis steady winds",
+  "desc": "spine; mode=wind_w; line=AFTER THE 2017 NOAA STUDY (MODEL ANALYSIS)  \u00b7  DIRECTION ONLY",
+  "optional": false,
+  "gid": "G94",
+  "word": 148
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "then in late june and again",
+  "desc": "spine; mode=wind_e; head=LATE JUNE AND LATE AUGUST 2014, IN THE MODEL: A REVERSAL, OR NEARLY; line=AFTER THE 2017 NOAA STUDY (MODEL ANALYSIS)  \u00b7  DIRECTION ONLY",
+  "optional": false,
+  "gid": "G95",
+  "word": 170
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "the layers don't last",
+  "desc": "season; mode=layers",
+  "optional": false,
+  "gid": "G96",
+  "word": 201
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "the nineteen seventy six paper adds",
+  "desc": "quote; q=Because of the strong oscillatory current flows, the season of density stratification is shorter in the Straits region than in the regions of northern Lake Michigan or Lake Huron which are distant from the Straits mixing influence.; who=NOAA, 1976 PAPER, P. 236; src=SAYLOR AND SLOSS (1976); qs=44",
+  "optional": false,
+  "gid": "G97",
+  "word": 224
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the real instruments had one",
+  "desc": "spine; mode=fall; head=2014  \u00b7  AFTER THE FALL MIXING, AT THE WESTERN STATION; line=AFTER THE 2017 NOAA STUDY, FIG. 4  \u00b7  DIRECTION ONLY",
+  "optional": false,
+  "gid": "G98",
+  "word": 256
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "remember the long term direction through",
+  "desc": "spine; mode=net",
+  "optional": false,
+  "gid": "G99",
+  "word": 282
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "a single station can tell you",
+  "desc": "photo; file=landsat; z=1.2>1.3; fx=0.47; fy=0.5; labels=western end; line=THE 2014 STATION: WHERE THE CHANNEL WIDENS (APPROXIMATE)  \u00b7  LANDSAT 8 STATE MOSAIC  \u00b7  USGS EROS",
+  "optional": false,
+  "gid": "G100",
+  "word": 293
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "there's still a puzzle",
+  "desc": "card; part=PART 07; year=Rhythm; title=A clock with no timetable; instr=26 HOURS  \u00b7  A DAY AND A HALF  \u00b7  3.3 DAYS",
+  "optional": false,
+  "gid": "G101",
+  "word": 0
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "the federal survey's account of the",
+  "desc": "items; head=HOW OFTEN DOES IT TURN?; rows=26 hours:Between reversals, in the 1963 record (federal survey, 1967)|1.5 days:Between changes of direction, on average (NOAA today); rt=0.4; rstep=6.6; y0=420; step=170; src=FEDERAL SURVEY (1967), P. 179; NOAA GLERL STRAITS PAGE",
+  "optional": false,
+  "gid": "G102",
+  "word": 17
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the twenty seventeen paper found",
+  "desc": "items; head=HOW OFTEN DOES IT TURN?; rows=26 hours:Between reversals, in the 1963 record (federal survey, 1967)|1.5 days:Between changes of direction, on average (NOAA today)|3.3 days:A full cycle at the 2014 western station (NOAA, 2017); rt=-9; rstep=0; hl=3; y0=420; step=170; src=FEDERAL SURVEY (1967), P. 179; NOAA GLERL STRAITS PAGE; NOAA (2017), P. 5",
+  "optional": false,
+  "gid": "G103",
+  "word": 54
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "that last number measures something different",
+  "desc": "wave; mode=reversal",
+  "optional": false,
+  "gid": "G104",
+  "word": 73
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "so a full cycle of about",
+  "desc": "wave; mode=cycle",
+  "optional": false,
+  "gid": "G105",
+  "word": 107
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "even so none of these figures",
+  "desc": "flow; k=150>230",
+  "optional": false,
+  "gid": "G106",
+  "word": 126
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "the scientists have also changed their",
+  "desc": "items; head=WHAT TO CALL IT; rows=1976:A seiche of the two-lake system|2013:A Helmholtz oscillation; rt=0.3; rstep=1.4; src=NOAA (1976), P. 236; NOAA (2013), PP. 2 TO 3",
+  "optional": false,
+  "gid": "G107",
+  "word": 140
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "in nineteen seventy six the team",
+  "desc": "slosh; mode=bathtub",
+  "optional": false,
+  "gid": "G108",
+  "word": 152
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "by twenty thirteen noaa researchers had",
+  "desc": "big; head=WHY THE NAME CHANGED; two=about 20 hours|about 3 days; twosub=A SIMPLE SLOSH OF THE JOINED LAKES (CALCULATED)|THE RHYTHM SEEN IN THE STRAITS; twot=0.4|7.2; src=NOAA, 2013 PAPER, PP. 2 TO 3",
+  "optional": false,
+  "gid": "G109",
+  "word": 173
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "their answer was a different kind",
+  "desc": "big; num=Helmholtz oscillation; ns=110; head=THE 2013 ANSWER; src=NOAA, 2013 PAPER",
+  "optional": false,
+  "gid": "G110",
+  "word": 203
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "picture two huge basins joined through",
+  "desc": "slosh; mode=helmholtz",
+  "optional": false,
+  "gid": "G111",
+  "word": 215
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "the narrower the opening and the",
+  "desc": "slosh; mode=helmholtz; note=NARROWER OPENING, BIGGER BASINS: A SLOWER RHYTHM",
+  "optional": false,
+  "gid": "G112",
+  "word": 253
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "as the weather changes across the",
+  "desc": "flow; k=180>230; day=0",
+  "optional": false,
+  "gid": "G113",
+  "word": 266
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "and there's one more much smaller",
+  "desc": "big; head=TRUE TIDES ON THE GREAT LAKES; num=less than 5 cm; ns=150; unit=so small that the lakes are considered non-tidal (NOAA); src=NOAA OCEAN SERVICE, DO THE GREAT LAKES HAVE TIDES?",
+  "optional": false,
+  "gid": "G114",
+  "word": 278
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "yet the nineteen seventy six paper",
+  "desc": "quote; q=Also prominent are lunar semidiurnal tidal currents flowing between the two lakes.; who=NOAA, 1976 PAPER, P. 236; src=SAYLOR AND SLOSS (1976)",
+  "optional": false,
+  "gid": "G115",
+  "word": 311
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "a tiny tide inside a giant",
+  "desc": "nested",
+  "optional": false,
+  "gid": "G116",
+  "word": 330
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "in winter the picture changes again",
+  "desc": "card; part=PART 08; year=Winter; title=Under the ice; instr=MIXED WATER  \u00b7  ICE  \u00b7  AN OPEN QUESTION",
+  "optional": false,
+  "gid": "G117",
+  "word": 0
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "the two arrow summer pattern is",
+  "desc": "layers; mode=mixed; period=6; line=WINTER: THE WATER IS MIXED, AND THE SWING GOES ON  \u00b7  SCHEMATIC, DIRECTION ONLY",
+  "optional": false,
+  "gid": "G118",
+  "word": 24
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "the twenty seventeen paper describes the",
+  "desc": "season; mode=swing",
+  "optional": false,
+  "gid": "G119",
+  "word": 42
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "then the ice comes",
+  "desc": "photo; file=iss2005; z=1.0>1.08",
+  "optional": false,
+  "gid": "G120",
+  "word": 73
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "in may of nineteen forty four",
+  "desc": "photo; file=uscg1944; z=1.0>1.06",
+  "optional": false,
+  "gid": "G121",
+  "word": 87
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "a history of the icebreaker mackinaw",
+  "desc": "photo; file=ferry1900; z=1.0>1.06; fy=0.55",
+  "optional": false,
+  "gid": "G122",
+  "word": 115
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "from the ferries that carried rail",
+  "desc": "photo; file=wawatam1912; z=1.0>1.06",
+  "optional": false,
+  "gid": "G123",
+  "word": 140
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "from space astronauts on the international",
+  "desc": "photo; file=iss2005; z=1.25>1.4; fx=0.45; fy=0.5",
+  "optional": false,
+  "gid": "G124",
+  "word": 152
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "but what the water does under",
+  "desc": "photo; file=iss2005; z=1.5>1.6; fx=0.5; fy=0.45",
+  "optional": false,
+  "gid": "G125",
+  "word": 181
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "the twenty seventeen study ran its",
+  "desc": "layers; mode=ice; qmark=1; period=7; line=WHAT HAPPENS UNDER THE ICE: STILL AN OPEN QUESTION (NOAA, 2017)  \u00b7  SCHEMATIC",
+  "optional": false,
+  "gid": "G126",
+  "word": 194
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "for a long time even the",
+  "desc": "card; part=PART 09; year=Today; title=Back to the bridge; instr=FORECASTS  \u00b7  RADAR  \u00b7  DIVERS",
+  "optional": false,
+  "gid": "G127",
+  "word": 0
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "a twenty thirteen noaa paper explains",
+  "desc": "wall; mode=wall",
+  "optional": false,
+  "gid": "G128",
+  "word": 10
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "today noaa's forecast system for the",
+  "desc": "wall; mode=joined",
+  "optional": false,
+  "gid": "G129",
+  "word": 47
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "michigan tech describes a pair of",
+  "desc": "radar",
+  "optional": false,
+  "gid": "G130",
+  "word": 75
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "and people who go down into",
+  "desc": "photo; file=iss2018; z=1.3>1.36; fx=0.6; fy=0.6",
+  "optional": false,
+  "gid": "G131",
+  "word": 106
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "the straits of mackinac shipwreck preserve",
+  "desc": "photo; file=iss2018; z=1.36>1.46; fx=0.6; fy=0.6; quote=Being at narrowest part of the Straits, there [is] frequently a strong, and sometimes confusing current. This site is for advanced divers.; qsrc=STRAITS OF MACKINAC SHIPWRECK PRESERVE, ON A WRECK NEAR THE BRIDGE'S SOUTH TOWER; qs=46",
+  "optional": false,
+  "gid": "G132",
+  "word": 118
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "imagine having that radar map in",
+  "desc": "flow; view=narrows; k=60>80; day=0; labels=0",
+  "optional": false,
+  "gid": "G133",
+  "word": 157
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "to draw the second arrow you",
+  "desc": "layers; k=114>134",
+  "optional": false,
+  "gid": "G134",
+  "word": 179
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "so the next time you see",
+  "desc": "photo; file=iss2018; z=1.0>1.06",
+  "optional": false,
+  "gid": "G135",
+  "word": 192
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "over the long run more goes",
+  "desc": "triplet; rt=0.2; rstep=3.0",
+  "optional": false,
+  "gid": "G136",
+  "word": 211
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "all you've changed is the depth",
+  "desc": "layers; k=124>134; big=All you've changed is the depth.; bs=72; at=0.3",
+  "optional": false,
+  "gid": "G137",
+  "word": 244
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "and if you'd like to see",
+  "desc": "end",
+  "optional": false,
+  "gid": "G138",
+  "word": 250
+ }
+]
