@@ -16,3 +16,4 @@ Rules: no automatic switch at 4%. Judge the Home and Suggested click rate after 
 | When (UTC) | What | Note |
 |---|---|---|
 | 2026-12-21 22:06 | **9 public views at 32 minutes.** At a similar age: video 11 had 23 (33 min), video 8 had 16 (28 min), video 6 had 8 (23 min; 3,814 at 24 hours). Subscribers 5,520 | Too early to judge |
+| 2026-12-22 00:36 | **32 public views at about 3 hours**, 9 an hour. At the same age: video 15 had 70, video 14 had 226, video 13 had 25. Slow start; no change before the 24-hour click rate (about 21:30 UTC on 22 Dec). Subscribers 5,520 | Slow start |
