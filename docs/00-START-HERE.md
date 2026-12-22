@@ -134,3 +134,5 @@ Each folder has `upload.md` (title, description, tags, pinned comment) and `moni
     - moving water (video 16: NOAA GLERL's modelled currents redrawn as moving trails, dark and clean, kit tools/gfx/video16.py).
 
   Use a different look for video 17.
+
+**Video 17 (22 December 2026, waiting for the owner's yes):** the Coast Guard's sealed inspection file for the *Edmund Fitzgerald* (National Archives, NAID 580061499, public domain). Everything is in `research/video-17/decision.md`: the numbers, the page-by-page facts, the film's shape, the title and the thumbnail idea. The *Tom Boy* was set aside the same day.

@@ -52,7 +52,8 @@ def number(s):
 
 
 def read():
-    d = initial(fetch('https://www.youtube.com/%s/videos' % HANDLE))
+    page = fetch('https://www.youtube.com/%s/videos' % HANDLE)
+    d = initial(page)
     if not d: sys.exit('Could not read the channel page.')
     head = []
     for h in ('pageHeaderViewModel', 'c4TabbedHeaderRenderer'): walk(d, h, head)
@@ -75,6 +76,9 @@ def read():
             try: n = exact_views(title) or n
             except Exception: pass
         videos.append(dict(video_id=l.get('contentId'), title=title, views=n, age=age))
+    if not subs:                                  # since Dec 2026 the page keeps it in a spoken label: "5.53 thousand subscribers, 16 videos"
+        m = re.search(r'"accessibilityLabel":"([\d.,]+)( thousand| million)? subscribers?\b', page)
+        if m: subs = m.group(1) + {None: '', ' thousand': 'K', ' million': 'M'}[m.group(2)] + ' subscribers'
     if not subs or 'subscriber' not in subs:
         try: subs = subs_from_search() or subs
         except Exception: pass
