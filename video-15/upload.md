@@ -22,6 +22,12 @@ They Shut Off Part of Niagara Falls. Then Came the Sprinklers.
 - **Why it is true:** in June 1969 a cofferdam turned the water away from the American Falls for about five months, while the Horseshoe Falls kept flowing ("part of"). The Commission's 1975 report says: "The Rochester shale on the face of the American Falls was kept wet by sprinklers."
 - **Title-shape log:** two sentences, event then twist. Video 14 had the same shape ("They Found a Lost Ship in Lake Huron. They Couldn't Read Her Name."), so **video 16 must use a different shape** (rule: never more than two in a row).
 
+**Title idea, 22 December (the owner decides):** They Turned Off Part of Niagara Falls in 1969. Here's What They Found. (70 characters)
+
+- **Why now:** the same story under "They Turned Off Niagara Falls. Here's What They Found" (GT_FACT_1M, 6:43) had 29,584 views in 1 day on 22 December and was gaining roughly 2,500 an hour; our film had 320. Many copies of that title have failed too (500 to 1,300 views), so this is a cheap try, not a cure.
+- **Why it is true:** only the American Falls were shut off ("part of"), and the film shows what they found: 46 holes drilled, cracks and joints mapped, solid bedrock up to 65 feet above the pool under the fallen rock, and weak spots (chapters 5 and 6).
+- The last title change was about 02:36 to 04:36 UTC on 21 December; views have been about 1 an hour since 06:36 on the 22nd.
+
 ## Thumbnail
 
 The user's **SAME WATERFALL?** (not yet seen by me: please add it to `video-15/thumbnails/`). It matches the opening shot, the American Falls flowing and then dry. If its dry half is an AI image, add the small ILLUSTRATION tag, or use the real 1969 photo once you have it.
