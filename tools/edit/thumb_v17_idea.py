@@ -8,6 +8,8 @@ W, H = 1920, 1080
 F = '/usr/share/fonts/opentype/inter/InterDisplay-Black.otf'
 V = '/home/user/YouTube-/video-03/images/'; OUT = '/home/user/YouTube-/research/video-17/look/'
 src = Image.open(sys.argv[1]).convert('RGB'); nw, nh = src.size
+box = (int(nw * .325), int(nh * .168), int(nw * .885), int(nh * .213))     # the two officers' names: blurred (channel rule 12)
+src.paste(src.crop(box).filter(ImageFilter.GaussianBlur(nw / 150)), box[:2])
 note = src.crop((int(nw * .02), int(nh * .005), int(nw * .93), int(nh * .335)))
 
 
@@ -36,8 +38,9 @@ def base(f, dy, bright):
     c.paste(Image.new('RGBA', (W, H), (4, 10, 18, 255)), (0, 0), g.filter(ImageFilter.GaussianBlur(85))); return c
 
 
-for name, f, dy, br, a, b in (('1-sealed-the-next-day', '046.jpg', -70, 1.14, ('SEALED', 214, 10), ('THE NEXT DAY', 104, 7)),
-                              ('2-locked-away', '001.jpg', -120, 1.22, ('LOCKED', 204, 10), ('AWAY', 204, 10))):
+# Title and thumbnail tell the two halves: the title says what was found 10 days BEFORE, the picture what happened AFTER.
+for name, f, dy, br, a, b in (('1-sealed-after-she-sank', '046.jpg', -70, 1.14, ('SEALED', 214, 10), ('AFTER SHE SANK', 88, 6)),
+                              ('2-sealed-the-next-day', '046.jpg', -70, 1.14, ('SEALED', 214, 10), ('THE NEXT DAY', 104, 7))):
     im = base(f, dy, br); put(im, paper(1010, 3.2), (896, 505))
     words(im, a[0], (44, 580), a[1], (255, 255, 255), a[2]); words(im, b[0], (48, 580 + int(a[1] * 1.08)), b[1], (255, 212, 0), b[2])
     im.convert('RGB').save(OUT + 'thumb-idea-%s.jpg' % name, quality=91, optimize=True)

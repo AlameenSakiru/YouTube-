@@ -6,9 +6,10 @@
 
 **The Coast Guard's own inspection file for the *Edmund Fitzgerald*, ordered sealed the morning after she sank.**
 
-- **Title:** The Coast Guard Sealed the Edmund Fitzgerald's File. Here's What's Inside.
-- **Second title for Test & Compare:** What Inspectors Found on the Edmund Fitzgerald 10 Days Before She Sank
-- **Thumbnail idea:** the real note of 11 November 1975 over the ship, SEALED / THE NEXT DAY (`look/thumb-idea-1-sealed-the-next-day.jpg`, made by `tools/edit/thumb_v17_idea.py`)
+- **Title (rechecked 22 December, 22:00 UTC):** What the Coast Guard Found on the Edmund Fitzgerald 10 Days Before She Sank (75 characters)
+- **Second title for Test & Compare:** What Was Inside the Edmund Fitzgerald's Sealed File? (52 characters)
+- **Thumbnail idea:** the real note of 11 November 1975 over the ship, SEALED / AFTER SHE SANK (`look/thumb-idea-1-sealed-after-she-sank.jpg`, made by `tools/edit/thumb_v17_idea.py`; the two officers' names are blurred). The title tells what was found **before**, the picture what happened **after**. Don't use "THE NEXT DAY" with this title: it could be read as the day after the inspection
+- **Dropped:** "The Coast Guard Sealed the Edmund Fitzgerald's File. Here's What's Inside." It leaned on two weak wordings (see "The title recheck")
 - **The source:** National Archives at Chicago, Records of the U.S. Coast Guard (Record Group 26), series "Original or Initial Vessel Inspection Files" (Marine Safety office, Toledo), file unit "SS Edmund Fitzgerald", NAID 580061499, use: Unrestricted. One PDF of 407 pages, scanned in September 2025. https://catalog.archives.gov/id/580061499
 
 ## Why this and not something else: the numbers
@@ -43,6 +44,25 @@ YouTube search results and public channel pages, read on 22 December 2026 betwee
 **Our own videos say the same:** about the famous thing itself with a mystery: 412,000 (video 4) and 123,000 (video 3). About something near the famous thing: 11,000, 10,000 and 4,500 (videos 5, 7, 11).
 
 **I found nobody who has used the file:** no YouTube title about it in ten searches, no web page that mentions the sealing note (three web searches), and no hit for the order in the archive.org book search. Several channels do cover the 1977 report's findings.
+
+## The title recheck (22 December, about 21:45 to 21:55 UTC)
+
+The owner asked for the title to be checked again. Wording tested on real videos about wrecks, disasters and lakes (8 minutes or more, 3 to 400 days old, hits and misses together). "Against normal" compares each video with its own channel's middle video, so big channels don't distort it. Small samples: a guide, not proof.
+
+| Wording in the title | Videos | 10,000+ | 50,000+ | Against the channel's normal |
+|---|---|---|---|---|
+| "What was / What's left inside" | 26 | 35% | 19% | **3.3 times** |
+| "What [the Navy, NOAA, divers...] found" | 46 | 17% | 15% | **2.0 times** |
+| "sealed" (anything) | 26 | 35% | 15% | 1.4 times |
+| "inspection / inspectors" | 22 | 9% | 5% | 1.3 times |
+| "file / documents / records" | 23 | 9% | 4% | 1.0 times |
+| "the Navy / NASA / the government hid, sealed or locked it" | 27 | 7% | 7% | 1.0 times |
+
+- The old title was "authority sealed it" plus "file": the two weakest rows. A near twin failed: "What NASA Sealed Inside Two Missile Silos After Challenger" had 711 views on a channel whose normal is 17,000.
+- The new title is the "What [someone] found on [the famous ship]" shape. Closest match: "What NOAA Found on the Sub Sunk an Hour Before Pearl Harbor", 622,000 views on a channel whose normal is 24,500. It says "the Coast Guard" and not "inspectors", because "inspectors" is a weak word.
+- **Exactly true:** a Coast Guard inspector examined her on 31 October 1975 and found damage at four hatches, two of them cracks; she sank on 10 November. Film duty: show the four findings within the first two minutes, and say early that the Coast Guard found "no apparent relationship" between them and the sinking.
+- **Shape:** starts with "What", new after a "why" (15) and a statement (16).
+- When cut at about 60 characters on a phone it still reads "What the Coast Guard Found on the Edmund Fitzgerald 10 Days...".
 
 ## Topics checked and set aside
 
@@ -117,4 +137,4 @@ All pages from 1 to 65 and 192 to 407 were read from the images; pages 66 to 191
 2. Open the ship owners' association's 1977 objection.
 3. Decide on the sister ship only if two sources agree on the dates.
 4. Optional: the owner downloads two federal photos of the ship by hand from Wikimedia Commons ("SS Edmund Fitzgerald Upbound & In Ballast - Coast Guard.jpg" and "Edmund Fitzgerald-USACE.jpg") and checks their licence lines.
-5. Blur the two officers' names on the note in the final thumbnail (rule 12).
+5. Done: the two officers' names on the note are blurred in the thumbnail idea (rule 12). Do the same whenever the note is shown in the film.
