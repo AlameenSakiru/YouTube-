@@ -8,7 +8,7 @@ Upload the compressed copy sent in chat (**Why Water Near the Mackinac Bridge Ca
 
 Why Water Near the Mackinac Bridge Can Flow Both Ways at Once
 
-**Proposed replacement, 22 Dec (13 views an hour at best in the first 15 hours): A Hidden Current Near the Mackinac Bridge Runs Backward in Summer**, with `thumbnails/thumb-4-wrong-way.jpg` (`tools/edit/thumb_v16_wrongway.py`, made from the user's own CC0 thumbnail). True and delivered: the film calls the deep summer layer "that hidden return flow", moving west toward Lake Michigan while the surface moves east (5:37). Not a "why" title. Change both together.
+**Live title since 22 Dec, about 20:19 to 20:36 UTC (changed by the user; 13 views an hour at best in the first 15 hours under the old one): A Hidden Current Near the Mackinac Bridge Runs Backward in Summer**, with `thumbnails/thumb-4-wrong-way.jpg` (`tools/edit/thumb_v16_wrongway.py`, made from the user's own CC0 thumbnail). True and delivered: the film calls the deep summer layer "that hidden return flow", moving west toward Lake Michigan while the surface moves east (5:37). Not a "why" title. Change both together.
 
 - 62 characters, the user's wording (locked on 21 Dec).
 - **Why it is true:** NOAA's 1973 measurements at the narrows (about a mile west of the bridge) found the top 20 m flowing east and the water below flowing west, averaged over nearly 100 days, and three separate NOAA field campaigns (1973, 1990, 2014) found the same summer pattern. "Near" matches where the instruments were; "can" because it is a summer pattern, not constant.
