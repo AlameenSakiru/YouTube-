@@ -12,7 +12,7 @@ How to read these notes
 
 ## 1. Summary
 
-These pages hold the ship's last inspection and what the office did with the file once she was lost. On 31 October 1975, with the ship at the C&O dock in Toledo, a Coast Guard inspector examined the deck with the hatches open and wrote up **four defects, at hatches 13, 15, 16 and 21, two of them fractures** (pp. 362 to 364). The sheet still says "GENERAL CONDITION SATISFACTORY", and the repairs were put off until before the 1976 season. The letter that confirms this to the company is dated 4 November 1975 (p. 365), six days before the sinking. The two earlier spar deck examinations in these pages, 3 May 1970 and 3 November 1971, found nothing: "NO DEFECTS NOTED" (p. 374) and "No Requirments [sic] issued" (p. 368). None of the examination forms has a line for hatch covers or hatch clamps. The district rule for these examinations was cancelled and reissued in a letter **dated 31 October 1975, the same day as the ship's last examination** (pp. 376 and 377). At 0800 on 11 November 1975 a handwritten memo orders the file sealed "under lock and key" (p. 407). On 14 November a member of the investigating board signs for the files (p. 350). Nothing in these pages shows who allowed the unsealing, or the files coming back. A 16-page slide talk with pencil sketches (pp. 334 to 349), unsigned and undated, tells the story of the loss and the wreck survey and never mentions the 31 October inspection.
+These pages hold the ship's last inspection and what the office did with the file once she was lost. On 31 October 1975, with the ship at the C&O dock in Toledo, a Coast Guard inspector examined the deck with the hatches open and wrote up **four defects, at hatches 13, 15, 16 and 21, two of them fractures** (pp. 362 to 364). The sheet still says "GENERAL CONDITION SATISFACTORY", and the repairs were put off until before the 1976 season. The letter that confirms this to the company is dated 4 November 1975 (p. 365), six days before the sinking. The two earlier spar deck examinations in these pages, 3 May 1970 and 3 November 1971, found nothing: "NO DEFECTS NOTED" (p. 374) and "No Requirments [sic] issued" (p. 368). None of the examination forms names hatch covers or hatch clamps. The district rule for these examinations was cancelled and reissued in a letter **dated 31 October 1975, the same day as the ship's last examination** (pp. 376 and 377). At 0800 on 11 November 1975 a handwritten memo orders the file sealed "under lock and key" (p. 407). On 14 November a member of the investigating board signs for the files (p. 350). Nothing in these pages shows who allowed the unsealing, or the files coming back. A 16-page slide talk with pencil sketches (pp. 334 to 349), unsigned and undated, tells the story of the loss and the wreck survey and never mentions the 31 October inspection.
 
 ## 2. Page by page
 
@@ -22,15 +22,15 @@ These pages hold the ship's last inspection and what the office did with the fil
 | **315** | none | USCG | Back of the envelope | Pencil: "News paper [sic] Clippings". | 2 |
 | **316** | "11-11-75" by hand | **Newspaper** (Toledo Blade, AP) | Clipping, folded | Coast Guard spokesman: "It has sunk. The ship disappeared off the radar scopes in the area and we've searched 18 hours for the vessel. We classify it as sunk." | not usable |
 | **317** | same | **Newspaper** | Same clipping, unfolded | "The Edmund Fitzgerald was last heard from about 7:10 p.m. Monday, when it said it was taking on water but had turned on its pumps, which were working." Family details left out. | not usable |
-| **318** | same | **Newspaper** | Same clipping, lower half, with a map | "It told the Anderson it was not in danger as its pumps were working, officials said." | not usable |
+| **318** | same | **Newspaper** | Same clipping, lower half, with a map | "It told the Anderson it was not in danger as its pumps were working, officials said." Two Coast Guard ships in the area "were disabled for repairs", and one crew was "working through the night" to fix theirs. | not usable |
 | **319** | "TUESDAY, NOVEMBER 11, 1975" | **Newspaper** (Blade) | Inside page | **"The Fitzgerald last called in Toledo Oct. 31, delivering a load of ore to the C&O Docks."** Also: "It has arrived in the Port of Toledo approximately every two weeks during the season, according to Port Authority records." Fits the place written on p. 362. | not usable |
 | **320** | "11-11-75" by hand | **Newspaper** (Blade) | "Michigan Waters A Grave For Ships" | The ship "has joined more than 1,300 ships" on the bottom of Michigan's waters. | not usable |
 | **321** | "11-13-75" by hand | **Newspaper** (Blade, AP) | "Hopes Fading For Survival Of Lake Freighter's Crew" | Early depth figure: "in about 350 feet of water". Pages 343 and 136 say 530. Crew list left out. | not usable |
 | **322** | "11-13-75" by hand | **Newspaper** (Blade) | Two clippings, one over the other | Crew story left out. Part of the article on p. 324 shows underneath. | not usable |
-| **323** | 13 Nov 1975 | **Newspaper** (Blade, AP) | Same page, uncovered | A pilot on another freighter quotes the ship's captain: "Big sea - I've never seen anything like it in my life . . ." | not usable |
+| **323** | 13 Nov 1975 | **Newspaper** (Blade, AP) | Same page, uncovered | A pilot on another freighter quotes the ship's captain: "Big sea - I've never seen anything like it in my life . . ." The pilot also says of Whitefish Point: "there was no light, but between snow squalls I could see the tower. And the radio beacon was not operating - at least we couldn't get it". | not usable |
 | **324** | 13 Nov 1975 | **Newspaper** (Blade, AP) | Same page, unfolded | "Freighter Reported In Good Condition": "The Edmund Fitzgerald was in good repair at the time she sank, according to investigators." The company's marine superintendent: **"She was last inspected about April in Toledo and everything was tip-top,"**. Compare pp. 362 to 365. | not usable |
 | **325** | "11-18-75" by hand | **Newspaper** (Blade) | Memorial service; the inquiry opens | A ship's bell "rang out 29 times Monday afternoon". A union complained that the board "would be passing on its own qualifications. The coast guard last spring certified the Fitzgerald as being seaworthy." | not usable |
-| **326** | "TUESDAY, NOVEMBER 11, 1975" | **Newspaper** (Toledo; title cut off) | Another edition or paper of the same day | "Ship Unloaded Ore In Toledo On Oct. 31". | not usable |
+| **326** | "TUESDAY, NOVEMBER 11, 1975" | **Newspaper** (Toledo; title cut off) | Another edition or paper of the same day | "Ship Unloaded Ore In Toledo On Oct. 31": "it discharged a load of iron ore at the Chessie System's C&O docks, dock officials said." | not usable |
 | **327** | "SUNDAY, DECEMBER 14, 1975"; "Dec. 14" by hand | **Newspaper** (title not shown, AP) | Two clippings | The board's chairman: "the ultimate witness - "the vessel itself" - is yet to be heard from." Second clipping, a former crewman: tunnel doors "seldom were closed as they should have been, and required weekly fire and boat drills almost never were held". | not usable |
 | **328** | 24 May 1978; stamped MAY 30 1978, Toledo | USCG (Headquarters) | **Later request for the file.** Letter to a private citizen, page 1 | "This is in response to your letter and telephone request for the inspection records for the ENDERS M. VOORHEES and EDMUND FITZGERALD." The records "are maintained at the offices that performed the inspections and not in a central location." Price: "a search fee of two dollars ($2.00) for each vessel and a copying charge of $ .25 for the first page and $ .05 for each additional page." By hand: "[H]elen [?] file [?] copy in each vessels record" and "MSO, Toledo". **Blur the name and home address.** | 4 |
 | **329** | none | USCG | Back of p. 328 | Blank. | 1 |
@@ -109,7 +109,7 @@ These pages hold the ship's last inspection and what the office did with the fil
 | **334** | Building, cargo, start of the trip. Cargo "26,000 tons of taconite pellets". | Ship marked "FITZG.", lake chart, "Anderson" | 4 |
 | **335** | The radio talk. "Well, I'm rolling some, but I think I'll mosey on down." "I've lost a couple of [Vents], I've taken a list, will you stay with me." "he was riding like an old shoe." | "Trackline" with an X | 4 |
 | **336** | The ship disappears. "seas built to 30, 35 feet and the winds were 85 knots". The other captain reports his fears and is told "to be on the lookout for a lost small boat". | Search area | 3 |
-| **337** | The search. The lifeboats were broken when they "rode up into the boat davits, which had not been cranked out." "Both rafts were found in an inflated condition". A police officer "had to puncture a hole in the raft in order to get it ashore". | Lifeboats, a raft, two stick men | 4 |
+| **337** | The search. The ends of the lifeboats "were fractured. This fracture it is believed was caused when the boats rode up into the boat davits, which had not been cranked out." "Both rafts were found in an inflated condition". A police officer "had to puncture a hole in the raft in order to get it ashore". | Lifeboats, a raft, two stick men | 4 |
 | **338** | The other raft "was in perfect condition". Then the four members of the Marine Board. | "DEBRIS", "MARINE BOARD", "WOODRUSH" | 3 |
 | **339** | How sonar works. **"This is not the sonar operator but it is the mascot of the WOODRUSH who was quite fascinated by the sounds of the sonar pings."** | Ten, the first of the mascot | 4 |
 | **340** | Sonar shows "seven possible hatch coamings". The Board sat "for twelve days", "45 witnesses", "3,000 pages of transcript and 109 exhibits". | The wreck in three pieces | 3 |
@@ -225,7 +225,7 @@ Notes
 What it changed, and why
 - On the page: the 1970 instruction is cancelled, and the procedures "remain in effect". The reason given for these examinations is that winter inspections had missed defects because the hatches were closed.
 - *My reading of what is new: the timing.* The report says the 1970 instruction called "for an inspection during the operating season" (p. 165). The new text lets owners choose the season or the winter lay-up. The 1970 text is not in these pages, so this rests on the report's summary.
-- **The date is the point.** The report says the 31 October examination was done "under guidelines set out in" the 1970 instruction (p. 165), and the letter saying that instruction "has been cancelled" carries the date of the same day. The Toledo stamp shows it arrived after the sinking, on 11 or 21 November. So nobody at the dock could have had it. Present this as a coincidence of dates, not as a broken rule.
+- **The date is the point.** The report says the 31 October examination was done "under guidelines set out in" the 1970 instruction (p. 165), and the letter saying that instruction "has been cancelled" carries the date of the same day. The Toledo stamp shows the letter arrived after the sinking, on 11 or 21 November, so it was not in the Toledo office on the day of the examination. Present this as a coincidence of dates, not as a broken rule.
 
 ### Page 407, handwritten memo of 11 November 1975 (yellow lined paper, unsigned)
 
@@ -260,7 +260,7 @@ Page 364, item 6:
 
 Under the hatch plans on p. 364: 13 "NOTCH IN PLATE", 15 "GOUGED PLATE", 16 "FRACTURED SIDE GIRDER", 21 "HATCH END GIRDER CONNECTION". In the margins, in joined-up writing: hatch 13 "Hewlett [?] Damage no splits or cracks", hatch 15 "Hewlett [?] Damage", hatch 21 "½" long" and "Bracket connecting hatch end girder to tra[hole]sverse hatch combing". *My reading: "Hewlett" is probably a spelling of Hulett, a type of dock unloading machine. The report says these defects were "typical of damage noted on other ore carriers where dockside offloading equipment was used" (p. 166).*
 
-**What the forms do not ask about.** The 1971 and 1975 forms have lines for stringers, girders, rivets, drain holes, scupper holes, winch mounts, mooring bitts and rails. The 1970 record has a printed list of parts (p. 371). The district instruction names the areas to look at (pp. 376 and 377). **None of them has a line for hatch covers, gaskets or clamps.** This does not prove that nobody looked at them. All four defects of 31 October are in the deck plate and girders around the hatch openings, not in the covers or clamps.
+**What the forms do not ask about.** The 1971 and 1975 forms have lines for stringers, girders, rivets, drain holes, scupper holes, winch mounts, mooring bitts and rails. The 1970 record has a printed list of parts (p. 371) and asks in general for the "CONDITION OF ALL DECK FITTINGS AND PENETRATIONS" (p. 374). The district instruction names the areas to look at (pp. 376 and 377). **None of them names hatch covers, gaskets or clamps as something to check.** This does not prove that nobody looked at them. All four defects of 31 October are in the deck plate and girders around the hatch openings, not in the covers or clamps.
 
 ## 4. Spar deck examinations, year by year
 
@@ -294,7 +294,7 @@ Good spares: p. 362 (the blotted-out start of a signature), p. 361 (tab "SPAR DE
 
 Care before showing
 - pp. 328 and 332 show a private citizen's name and home address. Blur them.
-- pp. 362, 363, 364 and 368 show the names of a company representative and an ABS surveyor. Blur or crop if only roles are to be used.
+- pp. 362 to 364, 368, 369 and 374 show the names of inspectors, company representatives and ABS surveyors. Pages 362 and 369 also show the name of the ship's master at the time. Blur or crop if only roles are to be used.
 - pp. 334 to 349 are unsigned. They sit in a federal file and read as Coast Guard work, but the author is not proven.
 - pp. 316 to 327 (newspapers) and 405 to 406 (company) are not federal pages. Quote them in narration only, with the source.
 
@@ -308,7 +308,7 @@ Care before showing
 - p. 362: the arrival time. "10" is clear, the last two digits are inked over.
 - p. 364: "Hewlett", written twice, could be another spelling. The thickness written on the bracket, perhaps "3/16", is not safe to quote.
 - p. 367: the first plate number, "L-8" or "L-3".
-- p. 376: the day on the received stamp. The digit nearest the year is a 1. On nine other date stamps from the same office a one-digit day prints next to the month, so this is a two-digit day, 11 or 21 November. Both are after the sinking. I could not settle which.
+- p. 376: the day on the received stamp. The digit nearest the year is a 1. On the other Toledo stamps with a one-digit day (pp. 357, 358, 394, 395 and 403) that digit prints next to the month, so this must be a two-digit day, 11 or 21 November. Both are after the sinking. I could not settle which.
 - p. 376: "SC" at the start of the pen note.
 - p. 394: the name "Polgar".
 
@@ -318,6 +318,7 @@ Care before showing
 - **Hatch 21, history.** The report says that after the repairs of winter 1973-74 "no repetition of this cracking was observed" in the 1974 and 1975 seasons (p. 148). Yet the 31 October fracture at hatch 21 is at a hatch end girder connection. *My reading: this looks like the same kind of joint. Have someone who knows ships check it before it goes in the script.*
 - **"Tip-top" in April.** On 13 November 1975 the company's marine superintendent is quoted as saying the last inspection was "about April" (p. 324). The company's own representative had acknowledged the 31 October form (p. 363). The superintendent may not have known. State both facts and do not suggest a motive.
 - **Who was there on 31 October.** The report adds an ABS surveyor trainee (p. 165). The trainee is not on the forms.
+- **The 1970 examination.** The report lists a collision with another steamer on 30 April 1970, with damage to the side plating by hatches 18 and 19 (p. 149). The spar deck record made three days later does not mention it (pp. 369 to 374).
 
 **Mistakes in the talk. Do not use it as a source for these facts**
 - It says she loaded in Duluth on 10 November (p. 334). The report says Superior, Wisconsin, on 9 November (p. 163).
