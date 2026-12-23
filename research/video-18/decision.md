@@ -1,6 +1,6 @@
 # Video 18: what to make next (deep research, 23 December 2026)
 
-**Status:** recommended to the owner on 23 December 2026. Waiting for their yes before the script is written.
+**Status:** recommended to the owner on 23 December 2026; the title was rechecked and confirmed the same evening. Waiting for their yes before the script is written.
 
 ## The pick
 
@@ -12,6 +12,17 @@
 - **Not this one:** "Why Is There a German U-Boat at the Bottom of Lake Michigan?" A small channel used those words two weeks ago (101 views).
 - **Thumbnail ideas (real 1921 photo):** `look/thumb-idea-1-off-chicago.jpg` (OFF CHICAGO) and `look/thumb-idea-2-sunk-on-purpose.jpg` (SUNK ON PURPOSE). For the final one, also try a Flow picture: Chicago's skyline small on top, the U-boat big on the lake floor below.
 - **Say "First World War" early.** She is a 1918 boat of the Imperial German Navy, not a Nazi one. Never write "Nazi".
+
+## The title recheck (23 December, 23:25 UTC, at the owner's request)
+
+**Confirmed: There's a German U-Boat at the Bottom of Lake Michigan. The Navy Put It There.**
+
+- **True word by word:** German-built and surrendered in 1918; sunk in Lake Michigan and never raised; brought there and sunk by the U.S. Navy (sources 1, 2, 3, 4). The film shows all of it.
+- **Nobody uses it.** The nearest titles are "Why Is There a German U-Boat At The Bottom of Lake Michigan ?" (101 views) and "SM UC 97 : German WW1 U-Boat Wreck in Lake Michigan" (2,021).
+- **It has the shape of our own hits:** one strange thing in a named lake, then a twist, like videos 10 ("...at the Bottom of Lake Huron", 36,000) and 12 ("...Full of New Cars. Then the Lake Froze.", 37,000). Video 17 is a "What..." title, so two sentences are free to use.
+- **Wording tested on about 600 ship and lake videos from small channels (share that passed 10,000 views):** "U-Boat" 26%, "submarine" 21%; a year in the title 12%, no year 23%, so leave "1921" to the thumbnail; 61 to 100 characters 24 to 28%, up to 60 characters 16%. One statement, two statements or a question: no real difference (21 to 25%).
+- **The one weak sign:** titles about ships, lakes and drowned towns that begin "There's a..." or "There are..." rarely did well (2 of 15). Titles where a country, a state or the Navy *does* something did a little better (9 of 30, or 30%). Both groups are too small to decide, so test it: run the second title, "America Sailed a German U-Boat Into Lake Michigan. It's Still Down There.", against it in Test & Compare.
+- **Pair them:** first title with OFF CHICAGO (it adds the place); second title with SUNK ON PURPOSE (it adds what happened). SUNK ON PURPOSE with the first title says the same thing twice.
 
 ## Why this: the numbers
 
