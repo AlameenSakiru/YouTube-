@@ -53,7 +53,7 @@ Great Lakes Shipwreck Historical Society, "The Fateful Journey": https://shipwre
 Minnesota Public Radio News, 9 November 2025: https://www.mprnews.org/story/2025/11/09/edmund-fitzgerald-shipwreck-legacy-continues-50-years-later
 Historic American Engineering Record MI-322, Soo Locks (the MacArthur Lock, 80 feet wide): https://www.loc.gov/item/mi0608/
 
-Our own sums and readings, said so in the film: 1,428 clamps (21 covers with 68 each); eleven knocks in fifteen years; two and a half feet of water on each side of a 75-foot ship in an 80-foot lock; hatch 21 "reads like the same kind of joint" as the welds repaired years earlier.
+Our own sums and readings: 1,428 clamps (21 covers with 68 each); eleven knocks in fifteen years; two and a half feet of water on each side of a 75-foot ship in an 80-foot lock; hatch 21 "reads like the same kind of joint" as the welds repaired years earlier.
 
 Photographs:
 Unloading an ore boat in Cleveland, May 1943 (not the Fitzgerald): Jack Delano, Farm Security Administration/Office of War Information, Library of Congress, 2017878198, 2017878199 and 2017878208.
