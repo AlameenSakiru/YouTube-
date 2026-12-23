@@ -2,6 +2,8 @@
 
 Copy these into Selar (the selling site chosen on 7 December 2026). Upload `out/Great-Lakes-Shipwreck-Atlas.zip` as the product file and `out/cover.jpg` as the cover.
 
+> **Changed on 24 December 2026.** The price on Gumroad is $4.99 (the owner, 23 December). The current shop name, text, pictures (`store-images-v2/`), files and the places for the link are in **`sell-plan.md`**. The text below is the first version.
+
 ## Product name
 
 The Great Lakes Shipwreck Atlas (printable wall map, 5 lake maps, 62-page guidebook and 50 wreck cards)

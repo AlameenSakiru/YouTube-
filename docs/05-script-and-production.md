@@ -41,6 +41,7 @@ The timings in the template below are for a 12-minute video. For 15 minutes, giv
 3. **Voiceover (1 hour).** Record in a quiet room, close to the microphone. Remove long pauses.
 4. **Edit (3–5 hours).** Change the picture every 3–6 seconds: maps, fly-over shots, archive photographs, diagrams, key numbers as large text. Add quiet background music.
    - **Atlas QR code (from video 14, the user's rule of 16 December):** show it early, where most viewers are still watching, not only at the end. Put a small QR tag in a corner (about 300 px tall on the 1080p frame, plain black on white with its white border) for about 10 seconds, somewhere in the first 3 minutes: after the opening hook (never in the first 60 seconds, when viewers decide whether to stay), at a calm moment such as the "how this film was made" aside or a chapter change, never over a big story moment. Keep it silent or give it one short line ("the Atlas link is on screen and in the description"); don't stop the story for it. Keep the full-screen Atlas card near the end as well. Same single link both times. Studio's cards (16 Dec) show viewers stay about 5 minutes on average, so the early spot reaches far more people than the end.
+   - **Atlas moment (from video 18, after the owner's question of 24 December: 149,000 views brought only 40 shop visits):** the small corner tag is not enough. Once per film, after a big scene and before minute 5, give the Atlas 10 to 12 seconds, spoken and full screen: the real wall map zooms to a wreck, its guidebook page slides in, the QR code is large (at least 400 px). The narrator says what it is and "the link is the first line under this video". Never say or show a price: films can't be changed later. After publishing, the owner adds the Link card at that moment and the Link element on the end screen (`product/atlas/sell-plan.md`).
 5. **Package (1 hour).** Three thumbnail versions. Final title. A description with a two-sentence summary and your sources.
 6. **Publish.** Add chapters, an end screen pointing to another video, and a pinned comment that asks viewers a question. Schedule it about 2 hours before the nightly peak on Studio's "When your viewers are on YouTube" card: 10 PM Nigeria time Monday to Saturday, 8 PM on Sunday (see [research/publish-timing-2026-11-19.md](../research/publish-timing-2026-11-19.md)).
 
@@ -54,7 +55,7 @@ The timings in the template below are for a 12-minute video. For 15 minutes, giv
 - [ ] Audience set to "not made for kids"
 - [ ] If the video uses realistic AI-generated voices or images of real people or events, the altered-content disclosure is ticked
 - [ ] Pinned comment posted
-- [ ] Atlas QR code shown early (first 3 minutes, small corner tag) and at the end; scanned from the final file
+- [ ] Atlas moment before minute 5 (spoken, full screen, large QR code) and the QR code on the end screen; both scanned from the final file
 
 ## The owner's standing choices
 

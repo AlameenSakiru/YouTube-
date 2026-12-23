@@ -17,6 +17,8 @@ VIDEO_LINKS = {   # wreck id -> (video title, link)
     'GL01': ("Something About the Edmund Fitzgerald's Wreck No Longer Makes Sense", 'https://youtu.be/aWo0gVdwdH8'),
     'GL02': ('A Ship Vanished in Lake Superior in 1913. It Was Found 100 Years Later', 'https://youtu.be/kaMXB_y4msU'),
     'GL13': ('A Freighter Sank Near the Mackinac Bridge. Her Captain Took the Blame', 'https://youtu.be/6ok4PligU7U'),
+    'GL15': ('A Ship From 1894, Perfectly Preserved at the Bottom of Lake Huron', 'https://youtu.be/_dqsqXgBJXs'),
+    'GL25': ('The Lake Michigan Shipwreck That Proved Two Survivors Right', 'https://youtu.be/oGEILwCFGCc'),
 }
 CHANNEL = 'https://www.youtube.com/@GreatLakesFiles'
 
@@ -120,7 +122,9 @@ def wreck_page(S, r, g, rows, pageno, lake):
     # sources block height is known first, so the text can be fitted above it
     src = g.get('sources') or [{'name': u.split('/')[2], 'url': u} for u in (r['source1_url'], r['source2_url']) if u.startswith('http')]
     vid = VIDEO_LINKS.get(r['id']); qs = 84
-    fy = H - 84 - len(src) * 15
+    sw = W - 2 * M - (qs + 300 if vid else 0)              # width left for the sources beside a video link
+    S.font(SANS, 10.8, bold=True); names = [wrap(S, s_['name'], sw) for s_ in src]
+    fy = H - 84 - sum(len(x) for x in names) * 15
     if vid: fy = min(fy, H - 84 - qs)
     blocks = [('The story', g.get('story') or r['hook'], False), ('How to see it', g.get('see') or ways(r), False)]
     if g.get('unsure'): blocks.append(('What the sources do not agree on', g['unsure'], True))
@@ -144,10 +148,12 @@ def wreck_page(S, r, g, rows, pageno, lake):
         for line in wrap(S, vid[0], 250): S.text(line, W - M - qs - 16, yy, INK, 0.9, 'right'); yy += 15
         S.text(vid[1].replace('https://', ''), W - M - qs - 16, yy + 2, MUTED, 1, 'right')
     S.font(SANS, 10.5); S.text('SOURCES', M, fy, COAST, 1, tracking=1.8); fy += 17
-    for s_ in src:
-        S.font(SANS, 10.8, bold=True); S.text(s_['name'], M, fy, INK, 0.9); nw = S.width(s_['name'])
+    for s_, ln in zip(src, names):
+        S.font(SANS, 10.8, bold=True)
+        for part in ln[:-1]: S.text(part, M, fy, INK, 0.9); fy += 15
+        S.text(ln[-1], M, fy, INK, 0.9); nw = S.width(ln[-1])
         S.font(SANS, 9.6); u = s_['url'].replace('https://', '').replace('http://', '')
-        maxw = (W - 2 * M - (qs + 300 if vid else 0)) - nw - 10
+        maxw = sw - nw - 10
         while S.width(u) > maxw and len(u) > 12: u = u[:-2]
         if u != s_['url'].replace('https://', '').replace('http://', ''): u += '…'
         if maxw > 90: S.text(u, M + nw + 10, fy, MUTED)
@@ -331,16 +337,17 @@ def lake_page(S, rows, n, num, lake):
 
 def videos(S, rows, n, num):
     header(S, 'The stories on video', n); y = h1(S, 'The stories on video', 132) + 22
-    y = para(S, 'Great Lakes Files tells these stories as short documentaries on YouTube. Three of the wrecks in this atlas have a film of their own. '
+    y = para(S, 'Great Lakes Files tells these stories as short documentaries on YouTube. Five of the wrecks in this atlas have a film of their own. '
              'Point your phone camera at a square to watch.', M, y, W - 2 * M, 15.4) + 26
     names = {r['id']: r['name'] for r in rows}
+    step = min(158, (H - 70 - 34 - y) / (len(VIDEO_LINKS) + 1)); q = min(112, step - 24)
     for wid, (title, link) in VIDEO_LINKS.items():
-        qr(S, link, M + 6, y, 112)
+        qr(S, link, M + 6, y, q)
         S.font(SANS, 10.5); S.text(('WRECK %d  ·  ' % int(wid[2:])) + names[wid].upper() + '  ·  PAGE %d' % num[wid], M + 150, y + 24, COAST, 1, tracking=1.8)
         yy = para(S, title, M + 150, y + 54, W - 2 * M - 150, 20, bold=True, lead=1.3)
-        S.font(SANS, 12.5); S.text(link.replace('https://', ''), M + 150, yy + 6, MUTED); y += 158
+        S.font(SANS, 12.5); S.text(link.replace('https://', ''), M + 150, yy + 6, MUTED); y += step
     S.cr.new_path(); S.cr.move_to(M, y); S.cr.line_to(W - M, y); S.cr.set_source_rgba(*COAST, 0.7); S.cr.set_line_width(1); S.cr.stroke(); y += 34
-    qr(S, CHANNEL, M + 6, y, 112)
+    qr(S, CHANNEL, M + 6, y, q)
     S.font(SANS, 10.5); S.text('THE CHANNEL', M + 150, y + 24, COAST, 1, tracking=1.8)
     yy = para(S, 'New Great Lakes stories, told from the records', M + 150, y + 54, W - 2 * M - 150, 20, bold=True, lead=1.3)
     S.font(SANS, 12.5); S.text(CHANNEL.replace('https://www.', ''), M + 150, yy + 6, MUTED)

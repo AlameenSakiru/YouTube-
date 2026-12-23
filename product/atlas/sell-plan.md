@@ -1,0 +1,127 @@
+# Selling the Atlas: what is wrong and what to do (24 December 2026)
+
+The owner's Gumroad page on 23 December: **40 visits, 0 sales** since 10 December. The price went from $24 to **$4.99** on 23 December.
+
+## What the numbers say
+
+- From 10 to 23 December the channel got about **149,000 views** (`tracker/public-stats.csv`). 40 visits is **1 for every 3,700 views**. The problem comes before the price: almost nobody sees the link.
+- **Why (read from the channel's public feed, 23 December):**
+  - Videos 10 to 17: the link sits 830 to 1,780 characters down the description, behind "more".
+  - Videos 3 to 7: the Atlas line comes first, but the link itself starts after 150 to 190 characters, so it is cut off too. The line on videos 3 and 4 also begins with a stray quotation mark.
+  - Videos 8 and 9: no link at all.
+  - Pinned comments: the link is the last line.
+  - Films 15, 16 and 17 never say the word "Atlas". They only show a small code in a corner.
+- **40 visits cannot judge the product.** One estimate for Gumroad pages is about 3 buyers in 100 visitors ([InsightRaider](https://insightraider.com/en/state-of-gumroad-2026), modelled, not measured). At that rate, 40 visits still end with no sale about 3 times in 10; at 1 in 100, about 7 times in 10.
+- **Six videos bring 96% of the views**: 4 (45%), 12 (25%), 10 (15%), 14, 3 and 11. Work on those first.
+
+## New since 16 December: buttons inside the films
+
+The channel is in the YouTube Partner Program. YouTube's own help pages say that partners can link to an outside website from **info cards** ([help](https://support.google.com/youtube/answer/6140493)) and from the **end screen** ([help](https://support.google.com/youtube/answer/6388789)). They can be added to films that are already published. Some other guides say the website must also be approved or verified. If Studio refuses the address, keep a screenshot: the other places below still work.
+
+The first link on the channel page is already the Atlas (checked).
+
+## The one line to use everywhere
+
+```
+🗺️ 50 Great Lakes shipwrecks on one map, with a guidebook: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas
+```
+
+No price in it, so it never has to be changed.
+
+## Step 1: these videos, in this order
+
+For each one, in YouTube Studio:
+
+1. **Description:** make the line above the **first line**. Delete the old Atlas line.
+2. **Pinned comment:** edit it and put the same line at the **top**. Keep the rest. Check that it is still pinned.
+3. **Editor, Info cards, Link:** paste the link. Message: `Map of 50 Great Lakes wrecks`. Teaser: `See the wreck map`. Set the times below.
+4. **Editor, End screen, Element, Link:** the same link, in an empty corner, not over the QR code.
+
+| Order | Video | First card | Second card | Why there |
+|---|---|---|---|---|
+| 1 | 4: We Drained the Water Under the Mackinac Bridge | 2:45 | 9:46 | The *Cedarville* (No. 13) is on screen |
+| 2 | 12: A Lake Superior Shipwreck Full of New Cars | 2:58 | 16:26 | The narrator talks about the Atlas at 16:26 |
+| 3 | 10: A Ship From 1894 | 1:30 | 11:03 | "Shipwreck Alley"; the narrator talks about the Atlas at 11:03 |
+| 4 | 14: They Found a Lost Ship in Lake Huron | 1:47 | 19:10 | The map with the code; the Atlas card |
+| 5 | 3: Something About the Edmund Fitzgerald's Wreck | 2:43 | 13:41 | The *Fitzgerald* is No. 1 |
+| 6 | 11: The Last Ship to Talk to the Edmund Fitzgerald | 2:26 | 14:48 | "Two ships, one storm"; the Atlas card |
+| 7 | 17: What the Coast Guard Found on the Edmund Fitzgerald | 2:31 | 19:08 | The code is on screen at 2:31 |
+
+The first card comes early because viewers stay about 5 minutes on average (Studio, 16 December).
+
+The first three bring 85% of the views.
+
+## Step 2: the shop page
+
+- **Pictures:** replace the five pictures with `store-images-v2/`, in this order: `1-cover.jpg`, `4-map-close-up.jpg`, `2-no-printer-needed.jpg`, `5-what-you-get.jpg`, `3-on-your-wall.jpg`. Thumbnail: `post-square.jpg`.
+- **Files:** the old guidebook had a printing mistake on page 8 (two lines on top of each other). It is fixed, and two film links were added (*Ironton*, *Carl D. Bradley*). Upload the single PDFs as well as the zip: a zip is hard to open on a tablet.
+- **Name:** `The Great Lakes Shipwreck Atlas: map of 50 wrecks + 62-page guidebook (PDF)`
+- **"You'll get" box (empty today):** `A wall map, 5 lake maps, a 62-page guidebook and 50 wreck cards. Instant PDF download.`
+- **Refund policy (empty today):** a 30-day money-back promise is a good idea for a new shop with no ratings. The owner decides.
+- **Description:**
+
+```
+50 Great Lakes shipwrecks on one map, and a page that tells the story of each.
+
+From the Edmund Fitzgerald to ships nobody has ever found.
+
+No printer needed: read it on your tablet, computer or phone. Or print the map and hang it on your wall.
+
+WHAT YOU GET (PDF files, instant download)
+• The wall map: all five lakes, 50 wrecks, numbered and named. Prints up to 36 x 24 inches, or on ordinary paper to tape together.
+• The 62-page guidebook: one page for every wreck, with a map, the facts, the story, and how you can see it today: from shore, by kayak, from a glass-bottom boat, on a dive or in a museum.
+• Five lake maps, one for each lake, with every wreck's year, depth and how to see it.
+• 50 wreck cards to print and cut out. Good for kids, classrooms and trips.
+
+WHY YOU CAN TRUST IT
+• Every wreck page lists its sources and says where they disagree.
+• Graves and withheld positions are shown only as a general area.
+• Made with the help of AI tools, then checked against the sources listed on each page.
+
+GOOD TO KNOW
+• Nothing is shipped.
+• Not for navigation or dive planning.
+• For your own home or one teacher's classroom. Please don't share the files or sell prints.
+
+From Great Lakes Files, the YouTube channel.
+```
+
+- **Selar** still sells the same Atlas at the old price. Set it to the same price or hide it, so nobody finds two prices.
+
+## Step 3: a post on the channel (with `store-images-v2/post-square.jpg`)
+
+```
+50 Great Lakes shipwrecks on one map, from the Edmund Fitzgerald to ships nobody has ever found.
+
+Each one has its own page: the story, the facts, and how you can see it today.
+
+https://greatlakesfiles.gumroad.com/l/shipwreck-atlas
+```
+
+## Step 4: in every new film, from video 18
+
+- **One real Atlas moment, 10 to 12 seconds, spoken and full screen**, after a big scene and before minute 5: the real map zooms to a wreck, its page slides in, and the QR code is large. Not only a small corner tag. The narrator says what it is and that the link is the first line under the video.
+- Never say or show a price in a film: a film cannot be changed later.
+- **Idea to decide:** each new film adds a page to the Atlas, free for everyone who already bought it. Then the line is true and new every time: "This ship's page was added today." Video 18 would add UC-97.
+
+## Price and payout
+
+Fees, as other sites report them: 10% + $0.50 a sale, and perhaps card fees of 2.9% + $0.30 on top. Gumroad pays Nigerian bank accounts in naira once the balance reaches $100 ([Serlzo](https://www.serlzo.com/blog/best-platform-to-sell-digital-products-in-nigeria), [AssetAlley](https://assetalley.io/learn/platform-payouts-by-country)). Check Payouts in Gumroad before pushing sales.
+
+| Price | You keep about | Sales for the first $100 payout |
+|---|---|---|
+| $4.99 | $3.55 to $3.99 | 26 to 29 |
+| $9.99 | $7.90 to $8.49 | 12 to 13 |
+| $24 | $20.10 to $21.10 | 5 |
+
+Advice: keep $4.99 for the first 10 sales and the first ratings, then try $9.99. Don't change the web address of the product: every QR code in films 13 to 17 points to it.
+
+## How we will know
+
+- Today: about 3 visits a day. Check again after 7 days.
+- Judge the page and the price only after 150 to 200 visits.
+- The "Checkout funnel" and the list of referrers, lower on the Gumroad Analytics page, show where people stop and where they come from.
+
+## Later
+
+A printed poster in a YouTube shop (the shelf under each video). Gumroad is not one of YouTube's shop partners, and Fourthwall says it cannot support sellers in Nigeria ([help](https://help.fourthwall.com/frequently-asked-questions/payments-and-pricing/payout-methods-by-country)). Shopify, Spring and Spreadshop are still to be checked.
