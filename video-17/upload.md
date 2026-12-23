@@ -1,6 +1,6 @@
 # Video 17 upload details
 
-Upload the file sent in chat: **What the Coast Guard Found on the Edmund Fitzgerald 10 Days Before She Sank v2.mp4** (21:49 with the 20-second end screen; the first version, 22:26, had a slow middle and is replaced). 386.0 MiB, 1920 × 1080, 30 frames a second, −14 LUFS. The chapter times below match the final timeline of 23 December 2026.
+Upload the file sent in chat: **What the Coast Guard Found on the Edmund Fitzgerald 10 Days Before She Sank v3.mp4** (21:49 with the 20-second end screen). Version 1 (22:26) had a slow middle; version 2 is the same as 3 without the report line "authorized to operate until the repairs were made" at 2:47, and is also fine to publish. 387.0 MiB, 1920 × 1080, 30 frames a second, −14 LUFS. The chapter times below match the final timeline of 23 December 2026.
 
 **Schedule (the chart):** Thursday 24 December, 10:00 PM Nigeria time (21:00 UTC).
 
@@ -80,6 +80,10 @@ The crack at hatch 14, and the X-ray report: U.S. Coast Guard file, as above.
 edmund fitzgerald, ss edmund fitzgerald, edmund fitzgerald documentary, edmund fitzgerald sinking, edmund fitzgerald wreck, what sank the edmund fitzgerald, what happened to the edmund fitzgerald, edmund fitzgerald investigation, edmund fitzgerald explained, edmund fitzgerald theories, arthur m anderson, great lakes shipwrecks, great lakes shipwrecks documentary, lake superior shipwrecks, great lakes freighters, shipwreck documentary, great lakes files
 
 (17 tags, 474 of 500 characters. Researched on 23 December with YouTube's own search suggestions for viewers in the United States, 108 phrases checked: every tag except the channel name is a phrase YouTube suggests, and every one is true for the film. Dropped because YouTube doesn't suggest them: "edmund fitzgerald inspection", "hatch covers", "report" and "coast guard" on their own. Left out on purpose although many people search them: the song, "gordon lightfoot", "wreck footage", "simulation", "body found", "horn", "new evidence" and "rogue wave". YouTube corrects the misspelling "edmond" by itself, so no tag is needed for it.)
+
+## Rights check (23 December)
+
+Everything on screen: the Coast Guard file (National Archives, use unrestricted; it includes one X-ray company form from 1970, page 64), the 1977 and 1978 federal reports, four Library of Congress photographs (Jack Delano 1943, HAER 2000), two CC0 photographs (Gary Todd), the owner's own Flow pictures and our drawings. No music, no TV footage, no other channel's clips; all sounds are made by our tools. The voice needs a paid ElevenLabs plan (the free plan has no commercial licence). Open: the ship's photo in the owner's REPAIRS ORDERED thumbnail.
 
 ## Settings
 
