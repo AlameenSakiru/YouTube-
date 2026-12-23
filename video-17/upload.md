@@ -26,7 +26,7 @@ Names on the pages are blurred. Nothing is written or stamped on the real pages 
 ```
 Ten days before the Edmund Fitzgerald sank, a Coast Guard inspector walked her deck in Toledo with a form. He marked four things: a notch, a gouge and two cracks. The morning after she was lost, the Coast Guard sealed her file "under lock and key". All 407 pages are now in the National Archives. This film opens them one by one: what the inspector found, whether any of it mattered, and why the form had no line for the one part of the ship that two federal investigations would blame, rightly or wrongly.
 
-What sank the Edmund Fitzgerald is still disputed. The film gives both official reports, the member who disagreed in writing, and the other theories. It blames no one on board.
+This Edmund Fitzgerald documentary follows the official investigations into her sinking: both government reports, the member who disagreed in writing, and the other theories. What sank the Edmund Fitzgerald is still disputed, and the film blames no one on board.
 
 How this film was made: pages labelled FILE and REPORT are the real documents, with names blurred. Our own marks on them are always orange. DRAWING means drawn by us from the reports, not to scale. PHOTO means a real photograph. ILLUSTRATION means a picture made with AI tools: it shows the kind of ship and work, not the real people or moments.
 
@@ -66,9 +66,9 @@ Photographs of the crack at hatch 14, and the X-ray report: U.S. Coast Guard fil
 
 ## Tags
 
-edmund fitzgerald, ss edmund fitzgerald, edmund fitzgerald documentary, edmund fitzgerald coast guard, edmund fitzgerald inspection, edmund fitzgerald hatch covers, edmund fitzgerald report, edmund fitzgerald 1975, what sank the edmund fitzgerald, arthur m anderson, lake superior, lake superior shipwreck, great lakes shipwrecks, great lakes freighter, november 10 1975, whitefish point, caribou island, toledo ohio, shipwreck documentary, great lakes files
+edmund fitzgerald, ss edmund fitzgerald, edmund fitzgerald documentary, edmund fitzgerald sinking, edmund fitzgerald wreck, what sank the edmund fitzgerald, what happened to the edmund fitzgerald, edmund fitzgerald investigation, edmund fitzgerald explained, edmund fitzgerald theories, arthur m anderson, great lakes shipwrecks, great lakes shipwrecks documentary, lake superior shipwrecks, great lakes freighters, shipwreck documentary, great lakes files
 
-(Only things in the video. "Song" and "Lightfoot" are left out on purpose: the film doesn't use them.)
+(17 tags, 474 of 500 characters. Researched on 23 December with YouTube's own search suggestions for viewers in the United States, 108 phrases checked: every tag except the channel name is a phrase YouTube suggests, and every one is true for the film. Dropped because YouTube doesn't suggest them: "edmund fitzgerald inspection", "hatch covers", "report" and "coast guard" on their own. Left out on purpose although many people search them: the song, "gordon lightfoot", "wreck footage", "simulation", "body found", "horn", "new evidence" and "rogue wave". YouTube corrects the misspelling "edmond" by itself, so no tag is needed for it.)
 
 ## Settings
 
