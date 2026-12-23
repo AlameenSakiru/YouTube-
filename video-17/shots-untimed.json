@@ -694,7 +694,7 @@
   "kind": "G",
   "style": "-",
   "cue": "that crack had an explanation the",
-  "desc": "ship; marks=13@-1|15@-1|16@-1|21@-1|14@0.3",
+  "desc": "ship; marks=13@-1|15@-1|16@-1|21@-1|14@0.3; note=Five marks so far; ny=856",
   "optional": false,
   "gid": "G70",
   "word": 0
@@ -713,8 +713,8 @@
   "sec": 5,
   "kind": "G",
   "style": "-",
-  "cue": "the official report mentions cracks where",
-  "desc": "page; p=p147; a=0.5,0.70,1.05; b=0.47,0.745,0.86; hl=key:rkeel@~cracks; kind=REPORT; line=Coast Guard Marine Board, 1977, page 62",
+  "cue": "in july of nineteen sixty three",
+  "desc": "touch; yr=1963; hit=~rubbed; what=Touched bottom; where=She is five years old; wat=~when",
   "optional": false,
   "gid": "G72",
   "word": 36
@@ -723,21 +723,11 @@
   "sec": 5,
   "kind": "G",
   "style": "-",
-  "cue": "in july of nineteen sixty three",
-  "desc": "page; p=p257; a=0.5,0.36,1.35; b=0.46,0.50,0.98; m1=4.4; hl=box:0.40,0.488,0.875,0.520@~rubbed|box:0.03,0.518,0.63,0.550@~near; line=Page 257 of 407. 16 July 1963. Names blurred",
+  "cue": "an inspector went through the tanks",
+  "desc": "pic; file=video-17/images/007.jpg; z=1.04>1.16; fx=0.55",
   "optional": false,
   "gid": "G73",
-  "word": 61
- },
- {
-  "sec": 5,
-  "kind": "G",
-  "style": "-",
-  "cue": "an inspector went through the tanks",
-  "desc": "pic; file=video-17/images/007.jpg; z=1.04>1.14; fx=0.55",
-  "optional": false,
-  "gid": "G74",
-  "word": 83
+  "word": 58
  },
  {
   "sec": 5,
@@ -746,8 +736,8 @@
   "cue": "in one of them he found",
   "desc": "page; p=p258; a=0.5,0.28,1.02; b=0.5,0.285,0.90; hl=box:0.13,0.262,0.90,0.300@~keelson; line=Page 258 of 407. Names blurred",
   "optional": false,
-  "gid": "G75",
-  "word": 96
+  "gid": "G74",
+  "word": 71
  },
  {
   "sec": 5,
@@ -756,18 +746,18 @@
   "cue": "and then he added a line",
   "desc": "page; p=p258; a=0.5,0.36,0.98; b=0.48,0.415,0.88; hl=box:0.08,0.386,0.885,0.428@~this; read=This condition was not as a result of this grounding; rat=~this; ry=812; line=Page 258 of 407. 16 July 1963. Names blurred",
   "optional": false,
-  "gid": "G76",
-  "word": 108
+  "gid": "G75",
+  "word": 83
  },
  {
   "sec": 5,
   "kind": "G",
   "style": "-",
   "cue": "he had gone in looking for",
-  "desc": "page; p=p256; a=0.5,0.62,1.20; b=0.38,0.72,0.82; m1=5.0; hl=circle:0.06,0.695,0.51,0.815@~repaired; read=Completed at Duluth. Dry dock, 31 July 1963; rat=~repaired+0.5; who=THE NOTE SAYS; line=Page 256 of 407. Name blurred",
+  "desc": "page; p=p256; a=0.5,0.62,1.20; b=0.38,0.72,0.82; m1=5.0; hl=circle:0.06,0.695,0.51,0.815@~repaired; read=Completed at Duluth. Dry dock, 31 July 1963; who=THE NOTE SAYS; rat=~repaired+0.4; line=Page 256 of 407. Name blurred",
   "optional": false,
-  "gid": "G77",
-  "word": 124
+  "gid": "G76",
+  "word": 99
  },
  {
   "sec": 5,
@@ -776,8 +766,8 @@
   "cue": "five years on in december of",
   "desc": "pic; file=video-17/images/008.jpg; z=1.09>1.19; fy=0.52",
   "optional": false,
-  "gid": "G78",
-  "word": 145
+  "gid": "G77",
+  "word": 120
  },
  {
   "sec": 5,
@@ -786,8 +776,8 @@
   "cue": "this is an inspector's own drawing",
   "desc": "page; p=p020; a=0.26,0.80,0.72; b=0.24,0.875,0.48; m1=1.8; hl=circle:0.05,0.825,0.43,0.945@~drawing-0.5; line=Page 20 of 407. The inspector's notebook, January 1970",
   "optional": false,
-  "gid": "G79",
-  "word": 162
+  "gid": "G78",
+  "word": 137
  },
  {
   "sec": 5,
@@ -796,177 +786,217 @@
   "cue": "in five pairs of tanks the",
   "desc": "tanks",
   "optional": false,
-  "gid": "G80",
-  "word": 168
+  "gid": "G79",
+  "word": 143
  },
  {
   "sec": 5,
   "kind": "G",
   "style": "-",
   "cue": "were fracturing immediately above the keelson",
-  "desc": "page; p=p020; a=0.30,0.58,0.80; b=0.27,0.60,0.62; hl=under:0.06,0.536,0.45@~fracturing|under:0.06,0.585,0.45@~immediately+0.3|under:0.06,0.633,0.46@~keelson|under:0.06,0.682,0.20@~weld-0.2; read=were fracturing immediately above the keelson to shell plating weld; rat=0.2; line=Page 20 of 407",
+  "desc": "page; p=p020; a=0.30,0.58,0.80; b=0.27,0.60,0.62; hl=under:0.06,0.536,0.45@~fracturing|under:0.06,0.585,0.45@~immediately+0.3|under:0.06,0.633,0.46@~keelson; read=were fracturing immediately above the keelson to shell plating weld; rat=~fracturing; line=Page 20 of 407",
+  "optional": false,
+  "gid": "G80",
+  "word": 150
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "naval architects designed extra stiffeners we",
+  "desc": "pic; file=video-05/images/068.jpg; z=1.06>1.16; fx=0.45; fy=0.55; line=The 1977 report found less cracking by 1973 to 1974",
   "optional": false,
   "gid": "G81",
-  "word": 175
+  "word": 160
  },
  {
   "sec": 5,
   "kind": "G",
   "style": "-",
-  "cue": "naval architects designed extra stiffeners some",
-  "desc": "page; p=p020; a=0.78,0.30,0.80; b=0.78,0.42,0.62; hl=under:0.575,0.100,0.93@~architects|under:0.575,0.340,0.95@~stiffeners; line=Page 20 of 407. The plan to stiffen the keelsons",
+  "cue": "the investigators knew about the keelsons",
+  "desc": "page; p=p178; a=0.5,0.18,1.06; b=0.5,0.46,0.98; m0=0.2; m1=5.0; note=Their list of causes. No keelsons.; nat=~didn't; ny=880; kind=REPORT; line=Coast Guard Marine Board, 1977, page 93",
   "optional": false,
   "gid": "G82",
-  "word": 185
+  "word": 171
  },
  {
   "sec": 5,
   "kind": "G",
   "style": "-",
-  "cue": "by the winter of nineteen seventy",
-  "desc": "page; p=p148; a=0.5,0.26,1.05; b=0.5,0.275,0.90; hl=key:rless@~less; kind=REPORT; line=Coast Guard Marine Board, 1977, page 63",
+  "cue": "so this isn't an answer to",
+  "desc": "page; p=p146; a=0.52,0.46,1.30; b=0.52,0.45,1.12; kind=REPORT; line=The stern of the wreck, upside down, drawn for the 1977 report",
   "optional": false,
   "gid": "G83",
-  "word": 205
- },
- {
-  "sec": 5,
-  "kind": "G",
-  "style": "-",
-  "cue": "we have to be careful here",
-  "desc": "page; p=p146; a=0.52,0.46,1.35; b=0.52,0.45,1.12; kind=REPORT; line=The stern of the wreck, upside down, drawn for the 1977 report",
-  "optional": false,
-  "gid": "G84",
-  "word": 232
- },
- {
-  "sec": 5,
-  "kind": "G",
-  "style": "-",
-  "cue": "on the parts of the wreck",
-  "desc": "page; p=p181; a=0.5,0.80,1.05; b=0.48,0.825,0.88; hl=key:rbrittle@~no_sign; kind=REPORT; line=Coast Guard Marine Board, 1977, page 96",
-  "optional": false,
-  "gid": "G85",
-  "word": 253
+  "word": 186
  },
  {
   "sec": 5,
   "kind": "G",
   "style": "-",
   "cue": "but it tells you something that",
-  "desc": "keel; mode=crack",
+  "desc": "zones; t1=~form; t2=~in_places",
   "optional": false,
-  "gid": "G86",
-  "word": 279
+  "gid": "G84",
+  "word": 195
  },
  {
   "sec": 6,
   "kind": "G",
   "style": "-",
   "cue": "and then there are the knocks",
-  "desc": "pic; file=video-17/images/009.jpg; z=1.04>1.10",
+  "desc": "pic; file=video-17/images/009.jpg; z=1.06>1.16; hit=~knocks",
   "optional": false,
-  "gid": "G87",
+  "gid": "G85",
   "word": 0
  },
  {
   "sec": 6,
   "kind": "G",
   "style": "-",
-  "cue": "nineteen sixty aground near the mouth",
-  "desc": "knocks; at=~aground,~the_bottom,~collision",
+  "cue": "by our count that's eleven knocks",
+  "desc": "knocks; quick=1; at=~eleven,~eleven+0.14,~eleven+0.28,~eleven+0.42,~eleven+0.56,~eleven+0.70,~eleven+0.84,~eleven+0.98,~eleven+1.12,~eleven+1.26,~eleven+1.40; tot=~fifteen",
   "optional": false,
-  "gid": "G88",
+  "gid": "G86",
   "word": 6
  },
  {
   "sec": 6,
   "kind": "G",
   "style": "-",
-  "cue": "nineteen sixty nine twice into a",
-  "desc": "page; p=p224; a=0.5,0.46,1.10; b=0.5,0.505,0.95; hl=box:0.72,0.470,0.95,0.503@~into|box:0.05,0.518,0.60,0.550@~shipyard; line=Page 224 of 407. 19 April 1969. Names blurred",
+  "cue": "nineteen sixty aground near the mouth",
+  "desc": "pic; file=video-10/images/081.jpg; z=1.10>1.22; fx=0.62; fy=0.50; yr=1960; hit=~aground; what=Aground; where=Near the mouth of the Detroit River; n=1",
+  "optional": false,
+  "gid": "G87",
+  "word": 17
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "nineteen sixty three the bottom again",
+  "desc": "pic; file=video-07/images/014.jpg; z=1.12>1.24; fx=0.58; fy=0.50; yr=1963; hit=~the_bottom; what=The bottom again; where=Toledo; n=2",
+  "optional": false,
+  "gid": "G88",
+  "word": 27
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "nineteen sixty eight a collision with",
+  "desc": "pic; file=video-04/images/020.jpg; z=1.06>1.26; fx=0.52; fy=0.34; yr=1968; hit=~collision; what=Collision; where=Her stern is dented; n=3",
   "optional": false,
   "gid": "G89",
-  "word": 36
+  "word": 35
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "nineteen sixty nine twice into a",
+  "desc": "pic; file=video-17/images/tug-mist.jpg; z=1.02>1.12; fx=0.50; fy=0.50; yr=1969; hit=~shipyard-0.15; what=Hits a dock; where=While tugs are moving her; n=4",
+  "optional": false,
+  "gid": "G90",
+  "word": 47
  },
  {
   "sec": 6,
   "kind": "G",
   "style": "-",
   "cue": "then aground near the locks at",
-  "desc": "knocks; at=-9,-9,-9,-9,~aground",
+  "desc": "pic; file=video-03/images/007.jpg; z=1.06>1.18; fx=0.52; fy=0.42; yr=1969; hit=~aground; what=Aground; where=Near the Soo Locks; n=5",
   "optional": false,
-  "gid": "G90",
-  "word": 49
+  "gid": "G91",
+  "word": 60
  },
  {
   "sec": 6,
   "kind": "G",
   "style": "-",
   "cue": "nineteen seventy twice again a collision",
-  "desc": "page; p=p222; a=0.5,0.50,1.15; b=0.5,0.66,1.02; m0=2.6; hl=box:0.085,0.488,0.70,0.522@~collision|box:0.08,0.793,0.67,0.830@~nine_inches-0.6; line=Page 222 of 407. 1 May 1970. Names blurred",
+  "desc": "pic; file=video-07/images/025.jpg; z=1.06>1.30; fx=0.66; fy=0.36; yr=1970; hit=~collision; what=Collision; where=Eleven side plates damaged; n=6",
   "optional": false,
-  "gid": "G91",
-  "word": 57
+  "gid": "G92",
+  "word": 68
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "pushed in by as much as",
+  "desc": "page; p=p222; a=0.44,0.80,0.80; b=0.385,0.815,0.62; m1=1.2; hl=box:0.08,0.793,0.67,0.830@~by; read=approx. 9\"; who=THE INSPECTOR'S NOTE; rat=~nine-0.2; rs=64; line=Page 222 of 407. Names blurred",
+  "optional": false,
+  "gid": "G93",
+  "word": 84
  },
  {
   "sec": 6,
   "kind": "G",
   "style": "-",
   "cue": "four months later she hits a",
-  "desc": "page; p=p218; a=0.5,0.52,1.10; b=0.47,0.545,0.90; hl=box:0.08,0.526,0.82,0.566@~wall-0.4; line=Page 218 of 407. 21 September 1970. Names blurred",
+  "desc": "pic; file=video-17/images/009.jpg; z=1.30>1.44; fx=0.60; fy=0.42; yr=1970; hit=~hits-0.1; what=Lock wall; where=The Poe Lock; n=7",
   "optional": false,
-  "gid": "G92",
-  "word": 81
- },
- {
-  "sec": 6,
-  "kind": "G",
-  "style": "-",
-  "cue": "nineteen seventy one aground no damage",
-  "desc": "page; p=p217; a=0.55,0.56,1.05; b=0.62,0.60,0.78; hl=box:0.60,0.615,0.89,0.647@~no_damage; line=Page 217 of 407. 1 December 1971. Names blurred",
-  "optional": false,
-  "gid": "G93",
+  "gid": "G94",
   "word": 92
  },
  {
   "sec": 6,
   "kind": "G",
   "style": "-",
-  "cue": "nineteen seventy two she backs over",
-  "desc": "page; p=p216; a=0.5,0.55,1.10; b=0.47,0.60,0.95; hl=box:0.09,0.552,0.64,0.592@~anchor-0.5|box:0.08,0.62,0.97,0.80@~all_four; line=Page 216 of 407. 9 June 1972. Names blurred",
+  "cue": "nineteen seventy one aground no damage",
+  "desc": "page; p=p217; a=0.56,0.62,0.98; b=0.64,0.655,0.74; m1=2.0; hl=box:0.60,0.615,0.89,0.647@~no_damage-0.2; yr=1971; hit=~aground; what=Aground; where=No damage found; n=8; line=Page 217 of 407. 1 December 1971. Names blurred",
   "optional": false,
-  "gid": "G94",
-  "word": 99
+  "gid": "G95",
+  "word": 103
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "nineteen seventy two she backs over",
+  "desc": "pic; file=video-07/images/026.jpg; z=1.34>1.50; fx=0.46; fy=0.62; yr=1972; hit=~backs; what=Her own anchor chain; where=She backs over it; n=9",
+  "optional": false,
+  "gid": "G96",
+  "word": 110
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "and damages all four blades of",
+  "desc": "prop; hit=~damages; yr=1972; what=All four blades",
+  "optional": false,
+  "gid": "G97",
+  "word": 120
  },
  {
   "sec": 6,
   "kind": "G",
   "style": "-",
   "cue": "nineteen seventy three another lock wall",
-  "desc": "knocks; at=-9,-9,-9,-9,-9,-9,-9,-9,-9,~another,~one_more",
+  "desc": "pic; file=video-17/photos/macarthur-lock-2000.jpg; z=1.02>1.12; fx=0.40; fy=0.52; yr=1973; hit=~another-0.1; what=Lock wall; where=The MacArthur Lock, Sault Ste. Marie; n=10; kind=PHOTO; line=The same lock in 2000. HAER, Library of Congress",
   "optional": false,
-  "gid": "G95",
-  "word": 117
- },
- {
-  "sec": 6,
-  "kind": "G",
-  "style": "-",
-  "cue": "by our count that's eleven knocks",
-  "desc": "knocks; at=-9,-9,-9,-9,-9,-9,-9,-9,-9,-9,-9; tot=~eleven",
-  "optional": false,
-  "gid": "G96",
+  "gid": "G98",
   "word": 128
  },
  {
   "sec": 6,
   "kind": "G",
   "style": "-",
-  "cue": "we can't tell you whether that",
-  "desc": "pic; file=video-17/images/009.jpg; z=1.12>1.26; fx=0.45; fy=0.55",
+  "cue": "nineteen seventy four one more we",
+  "desc": "pic; file=video-17/photos/macarthur-lock-2000.jpg; z=1.46>1.60; fx=0.30; fy=0.60; yr=1974; hit=~one_more-0.3; what=One more; where=A lock wall at Sault Ste. Marie; n=11; kind=PHOTO; line=The MacArthur Lock in 2000. HAER, Library of Congress",
   "optional": false,
-  "gid": "G97",
+  "gid": "G99",
+  "word": 134
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "we can't tell you whether that",
+  "desc": "lock; t1=0.9; t2=~seven; t3=~squeezing; e=4.6",
+  "optional": false,
+  "gid": "G100",
   "word": 139
  },
  {
@@ -976,7 +1006,7 @@
   "cue": "the report says all the structural",
   "desc": "page; p=p148; a=0.52,0.70,1.02; b=0.55,0.705,0.86; hl=key:rrep@~all; kind=REPORT; line=Coast Guard Marine Board, 1977, page 63",
   "optional": false,
-  "gid": "G98",
+  "gid": "G101",
   "word": 165
  },
  {
@@ -984,50 +1014,40 @@
   "kind": "G",
   "style": "-",
   "cue": "but look at when after the",
-  "desc": "page; p=p219; a=0.5,0.36,1.25; b=0.48,0.44,0.95; m1=5.5; hl=key:f1971@~permanent; line=Page 219 of 407. 6 May 1970. Name blurred",
+  "desc": "rhythm; r=~after,~season-0.35,~nineteen#2-0.2",
   "optional": false,
-  "gid": "G99",
+  "gid": "G102",
   "word": 174
  },
  {
   "sec": 6,
   "kind": "G",
   "style": "-",
-  "cue": "after the lock wall in nineteen",
-  "desc": "page; p=p203; a=0.5,0.42,1.15; b=0.47,0.478,0.92; hl=key:f1974@~permanent; line=Page 203 of 407. 8 May 1973. Name blurred",
+  "cue": "that was the rhythm sail now",
+  "desc": "pic; file=video-03/images/052.jpg; z=1.04>1.14; big=Sail now.; at=~sail-0.1; bs=150; by=900",
   "optional": false,
-  "gid": "G100",
-  "word": 199
- },
- {
-  "sec": 6,
-  "kind": "G",
-  "style": "-",
-  "cue": "and in october of nineteen seventy",
-  "desc": "page; p=p365; a=0.5,0.52,1.10; b=0.47,0.59,0.92; hl=key:f1apr@~due-0.3; line=Page 365 of 407. 4 November 1975. Name blurred",
-  "optional": false,
-  "gid": "G101",
+  "gid": "G103",
   "word": 214
  },
  {
   "sec": 6,
   "kind": "G",
   "style": "-",
-  "cue": "that was the rhythm sail now",
-  "desc": "saying; q=Sail now.|Fix it in the winter.; at=~sail; qs=112",
+  "cue": "fix it in the winter and",
+  "desc": "pic; file=video-05/images/066.jpg; z=1.04>1.12; fx=0.6; fy=0.55; big=Fix it in the winter.; at=0.05; bs=130; by=900",
   "optional": false,
-  "gid": "G102",
-  "word": 229
+  "gid": "G104",
+  "word": 220
  },
  {
   "sec": 6,
   "kind": "G",
   "style": "-",
   "cue": "and for seventeen years it had",
-  "desc": "pic; file=video-03/images/045.jpg; z=1.04>1.10",
+  "desc": "rhythm; r=-9,-9,-9; stop=~worked+0.45",
   "optional": false,
-  "gid": "G103",
-  "word": 240
+  "gid": "G105",
+  "word": 225
  },
  {
   "sec": 7,
@@ -1036,7 +1056,7 @@
   "cue": "there's one more change and you'd",
   "desc": "pic; file=video-03/images/040.jpg; z=1.04>1.12",
   "optional": false,
-  "gid": "G104",
+  "gid": "G106",
   "word": 0
  },
  {
@@ -1046,7 +1066,7 @@
   "cue": "when the fitzgerald was new the",
   "desc": "page; p=p092; a=0.50,0.485,1.22; b=0.50,0.485,1.02; kind=REPORT; line=The ship's own profile, from the 1977 report, figure 1",
   "optional": false,
-  "gid": "G105",
+  "gid": "G107",
   "word": 11
  },
  {
@@ -1056,7 +1076,7 @@
   "cue": "in nineteen sixty nine in nineteen",
   "desc": "loadline; t1=~sixty_nine; t2=~seventy_one; t3=~seventy_three; t4=~three_feet",
   "optional": false,
-  "gid": "G106",
+  "gid": "G108",
   "word": 29
  },
  {
@@ -1066,7 +1086,7 @@
   "cue": "that isn't our sum it's in",
   "desc": "page; p=p178; a=0.5,0.27,1.10; b=0.52,0.235,0.88; hl=key:r3ft@~first; kind=REPORT; line=Coast Guard Marine Board, 1977, page 93",
   "optional": false,
-  "gid": "G107",
+  "gid": "G109",
   "word": 75
  },
  {
@@ -1076,7 +1096,7 @@
   "cue": "a lower deck means more waves",
   "desc": "pic; file=video-03/images/048.jpg; z=1.02>1.12",
   "optional": false,
-  "gid": "G108",
+  "gid": "G110",
   "word": 102
  },
  {
@@ -1086,7 +1106,7 @@
   "cue": "so that was the ship that",
   "desc": "days; on=0; to=9; m0=0.4; m1=3.0; at=~work-0.4; say=9 November; line=Dates from the reports",
   "optional": false,
-  "gid": "G109",
+  "gid": "G111",
   "word": 0
  },
  {
@@ -1096,7 +1116,7 @@
   "cue": "on sunday the ninth of november",
   "desc": "pic; file=video-03/images/042.jpg; z=1.02>1.12",
   "optional": false,
-  "gid": "G110",
+  "gid": "G112",
   "word": 13
  },
  {
@@ -1106,7 +1126,7 @@
   "cue": "twenty six thousand tons of iron",
   "desc": "pic; file=video-03/images/043.jpg; z=1.04>1.12",
   "optional": false,
-  "gid": "G111",
+  "gid": "G113",
   "word": 38
  },
  {
@@ -1116,7 +1136,7 @@
   "cue": "her crew were seen putting the",
   "desc": "pic; file=video-17/images/010.jpg; z=1.02>1.10",
   "optional": false,
-  "gid": "G112",
+  "gid": "G114",
   "word": 46
  },
  {
@@ -1126,7 +1146,7 @@
   "cue": "each of those covers was a",
   "desc": "hatchx; mode=parts; c0=0.6; k=~clamps-0.4",
   "optional": false,
-  "gid": "G113",
+  "gid": "G115",
   "word": 65
  },
  {
@@ -1136,7 +1156,7 @@
   "cue": "every clamp was set by hand",
   "desc": "count; t2=~hatches-0.4; t3=~one_thousand",
   "optional": false,
-  "gid": "G114",
+  "gid": "G116",
   "word": 86
  },
  {
@@ -1146,7 +1166,7 @@
   "cue": "by the next afternoon she was",
   "desc": "page; p=n034; a=0.5,0.42,1.55; b=0.42,0.36,0.86; m1=4.6; kind=REPORT; line=The investigators' map of 10 November 1975 (1978 report)",
   "optional": false,
-  "gid": "G115",
+  "gid": "G117",
   "word": 107
  },
  {
@@ -1156,7 +1176,7 @@
   "cue": "at about half past three the",
   "desc": "pic; file=video-11/footage/photos/arthur-m-anderson-1.jpg; z=1.04>1.14; kind=PHOTO; line=The Arthur M. Anderson, back at Duluth in November 1975. Gary Todd",
   "optional": false,
-  "gid": "G116",
+  "gid": "G118",
   "word": 121
  },
  {
@@ -1166,7 +1186,7 @@
   "cue": "she had a fence rail down",
   "desc": "pic; file=video-03/images/067.jpg; z=1.04>1.14",
   "optional": false,
-  "gid": "G117",
+  "gid": "G119",
   "word": 137
  },
  {
@@ -1176,7 +1196,7 @@
   "cue": "the anderson's captain asked if the",
   "desc": "pic; file=video-03/images/059.jpg; z=1.04>1.12; read=Yes, both of them.; rat=~yes; who=THE FITZGERALD; rs=60",
   "optional": false,
-  "gid": "G118",
+  "gid": "G120",
   "word": 155
  },
  {
@@ -1186,7 +1206,7 @@
   "cue": "a little after seven that evening",
   "desc": "pic; file=video-03/images/062.jpg; z=1.04>1.12",
   "optional": false,
-  "gid": "G119",
+  "gid": "G121",
   "word": 168
  },
  {
@@ -1196,7 +1216,7 @@
   "cue": "we are holding our own",
   "desc": "saying; q=We are holding our own.; at=0.05; qs=128",
   "optional": false,
-  "gid": "G120",
+  "gid": "G122",
   "word": 186
  },
  {
@@ -1206,7 +1226,7 @@
   "cue": "nobody ever heard from her again",
   "desc": "pic; file=video-03/images/077.jpg; z=1.02>1.08",
   "optional": false,
-  "gid": "G121",
+  "gid": "G123",
   "word": 191
  },
  {
@@ -1216,7 +1236,7 @@
   "cue": "as far as the records show",
   "desc": "page; p=p365; a=0.5,0.46,1.15; b=0.45,0.50,1.0; hl=under:0.115,0.436,0.40@~four|under:0.115,0.476,0.86@~four+0.3|under:0.115,0.521,0.36@~four+0.6|under:0.115,0.568,0.56@~four+0.9|key:f1apr@~spring-0.4; line=Page 365 of 407. Name blurred",
   "optional": false,
-  "gid": "G122",
+  "gid": "G124",
   "word": 203
  },
  {
@@ -1226,7 +1246,7 @@
   "cue": "the next morning ships and aircraft",
   "desc": "pic; file=video-17/images/012.jpg; z=1.18>1.28; fy=0.48",
   "optional": false,
-  "gid": "G123",
+  "gid": "G125",
   "word": 0
  },
  {
@@ -1236,7 +1256,7 @@
   "cue": "and in the toledo file this",
   "desc": "page; p=p407; a=0.5,0.20,1.10; b=0.5,0.21,0.98; hl=under:0.31,0.052,0.68,0.052@~eleven|box:0.105,0.176,0.215,0.207@~oh_eight; line=Page 407 of 407. Names blurred",
   "optional": false,
-  "gid": "G124",
+  "gid": "G126",
   "word": 9
  },
  {
@@ -1246,7 +1266,7 @@
   "cue": "it would be easy to make",
   "desc": "pic; file=video-17/images/011.jpg; z=1.40>1.54; fx=0.55; fy=0.68",
   "optional": false,
-  "gid": "G125",
+  "gid": "G127",
   "word": 40
  },
  {
@@ -1256,7 +1276,7 @@
   "cue": "when a ship is lost her",
   "desc": "page; p=p001; a=0.5,0.40,1.20; b=0.45,0.28,1.0; line=The front of the folder, page 1 of 407",
   "optional": false,
-  "gid": "G126",
+  "gid": "G128",
   "word": 56
  },
  {
@@ -1266,7 +1286,7 @@
   "cue": "three days later a coast guard",
   "desc": "page; p=p350; a=0.5,0.34,1.55; b=0.5,0.37,1.02; m1=5.0; hl=key:fret@~files_will; read=the files will be returned; rat=~files_will; rs=56; line=Page 350 of 407. 14 November 1975. Name blurred",
   "optional": false,
-  "gid": "G127",
+  "gid": "G129",
   "word": 75
  },
  {
@@ -1276,7 +1296,7 @@
   "cue": "underneath is a list of what",
   "desc": "page; p=p350; a=0.5,0.50,1.02; b=0.47,0.525,0.90; hl=box:0.09,0.487,0.71,0.505@~seventy|box:0.09,0.504,0.72,0.522@~seventy_five|box:0.09,0.520,0.87,0.538@~special|box:0.09,0.537,0.88,0.572@~folder; line=Page 350 of 407. Name blurred",
   "optional": false,
-  "gid": "G128",
+  "gid": "G130",
   "word": 114
  },
  {
@@ -1286,7 +1306,7 @@
   "cue": "with the office copy there's a",
   "desc": "page; p=p352; a=0.5,0.40,3.0; b=0.5,0.36,2.05; r=-2; read=Keep until return of files; rat=~keep; rs=56; line=Page 352 of 407",
   "optional": false,
-  "gid": "G129",
+  "gid": "G131",
   "word": 153
  },
  {
@@ -1296,7 +1316,7 @@
   "cue": "remember that list we'll need it",
   "desc": "page; p=p350; a=0.47,0.525,0.90; b=0.45,0.525,0.80; hl=circle:0.05,0.478,0.92,0.585@0.3; line=Page 350 of 407. Name blurred",
   "optional": false,
-  "gid": "G130",
+  "gid": "G132",
   "word": 167
  },
  {
@@ -1306,7 +1326,7 @@
   "cue": "there were no survivors and nobody",
   "desc": "pic; file=video-03/images/076.jpg; z=1.02>1.08",
   "optional": false,
-  "gid": "G131",
+  "gid": "G133",
   "word": 0
  },
  {
@@ -1316,7 +1336,7 @@
   "cue": "the board had testimony records and",
   "desc": "page; p=p143; a=0.50,0.42,1.40; b=0.50,0.40,1.12; kind=REPORT; line=The bow of the wreck, drawn from the film for the 1977 report",
   "optional": false,
-  "gid": "G132",
+  "gid": "G134",
   "word": 11
  },
  {
@@ -1326,7 +1346,7 @@
   "cue": "the conclusions start with a warning",
   "desc": "page; p=p177; a=0.5,0.50,1.10; b=0.47,0.515,0.90; hl=key:rcannot@~cannot; read=cannot be determined; rat=~cannot; rs=60; ry=800; kind=REPORT; line=Coast Guard Marine Board, 1977, page 92",
   "optional": false,
-  "gid": "G133",
+  "gid": "G135",
   "word": 33
  },
  {
@@ -1336,7 +1356,7 @@
   "cue": "then they give the most probable",
   "desc": "page; p=p177; a=0.45,0.58,0.95; b=0.42,0.592,0.82; hl=key:rflood@~water; kind=REPORT; line=Coast Guard Marine Board, 1977, page 92",
   "optional": false,
-  "gid": "G134",
+  "gid": "G136",
   "word": 47
  },
  {
@@ -1346,7 +1366,7 @@
   "cue": "the board believed it had been",
   "desc": "hatchx; mode=wet; head=THE FIRST REPORT: WATER THROUGH THE HATCHES",
   "optional": false,
-  "gid": "G135",
+  "gid": "G137",
   "word": 55
  },
  {
@@ -1356,7 +1376,7 @@
   "cue": "and nothing had been fitted in",
   "desc": "page; p=p179; a=0.46,0.42,1.02; b=0.45,0.41,0.90; hl=key:rsound@~nothing; kind=REPORT; line=Coast Guard Marine Board, 1977, page 94",
   "optional": false,
-  "gid": "G136",
+  "gid": "G138",
   "word": 75
  },
  {
@@ -1366,7 +1386,7 @@
   "cue": "why the hatches because of the",
   "desc": "page; p=p142; a=0.50,0.32,1.25; b=0.30,0.215,0.52; m0=1.0; line=The clamps on the wreck, drawn for the 1977 report; kind=REPORT",
   "optional": false,
-  "gid": "G137",
+  "gid": "G139",
   "word": 89
  },
  {
@@ -1376,7 +1396,7 @@
   "cue": "at hatch five the camera passed",
   "desc": "hatch5; c0=~sixteen-0.3; cs=0.07; r0=~two; r1=~fourteen",
   "optional": false,
-  "gid": "G138",
+  "gid": "G140",
   "word": 96
  },
  {
@@ -1386,7 +1406,7 @@
   "cue": "the board reasoned that if the",
   "desc": "page; p=p179; a=0.45,0.24,1.02; b=0.44,0.27,0.90; hl=key:rfew@~fastened; kind=REPORT; line=Coast Guard Marine Board, 1977, page 94",
   "optional": false,
-  "gid": "G139",
+  "gid": "G141",
   "word": 120
  },
  {
@@ -1396,7 +1416,7 @@
   "cue": "and it went further the whole",
   "desc": "page; p=p178; a=0.5,0.66,1.10; b=0.52,0.71,0.92; m1=5.0; hl=key:rany@~effective; read=in any sea condition; rat=~in_any_sea_condition#2; rs=70; ry=770; kind=REPORT; line=Coast Guard Marine Board, 1977, page 93",
   "optional": false,
-  "gid": "G140",
+  "gid": "G142",
   "word": 144
  },
  {
@@ -1406,7 +1426,7 @@
   "cue": "a second federal investigation by the",
   "desc": "page; p=n001; a=0.5,0.28,1.30; b=0.5,0.26,1.10; kind=REPORT; line=The second report, 4 May 1978. Library copy of the Coast Guard's web page",
   "optional": false,
-  "gid": "G141",
+  "gid": "G143",
   "word": 185
  },
  {
@@ -1416,7 +1436,7 @@
   "cue": "it pictured the end differently one",
   "desc": "hatchx; mode=give; g=~collapsed; head=THE SECOND REPORT: A COVER GIVES WAY",
   "optional": false,
-  "gid": "G142",
+  "gid": "G144",
   "word": 200
  },
  {
@@ -1426,7 +1446,7 @@
   "cue": "but it started from the same",
   "desc": "page; p=n023; a=0.5,0.14,1.0; b=0.52,0.105,0.80; hl=key:nwt@~were_not; read=were not weathertight; rat=~were_not; rs=60; kind=REPORT; line=National Transportation Safety Board, 1978, page 23",
   "optional": false,
-  "gid": "G143",
+  "gid": "G145",
   "word": 221
  },
  {
@@ -1436,7 +1456,7 @@
   "cue": "and its chairman added a detail",
   "desc": "weigh; t1=~seven; t2=~sums-0.3",
   "optional": false,
-  "gid": "G144",
+  "gid": "G146",
   "word": 234
  },
  {
@@ -1446,7 +1466,7 @@
   "cue": "go back to the thirty first of",
   "desc": "page; p=p364; a=0.5,0.52,2.0; b=0.5,0.40,1.30; line=Page 364 of 407. Toledo, 31 October 1975. Names blurred",
   "optional": false,
-  "gid": "G145",
+  "gid": "G147",
   "word": 274
  },
  {
@@ -1456,7 +1476,7 @@
   "cue": "there's a line for the stringers",
   "desc": "missing; at=~stringers,~girders,~rivets,~drain,~winch,~mooring,~rails,~anything; n1=~hatch_covers; n2=~clamps",
   "optional": false,
-  "gid": "G146",
+  "gid": "G148",
   "word": 288
  },
  {
@@ -1466,7 +1486,7 @@
   "cue": "the covers were off that morning",
   "desc": "hatchx; mode=off; s1=~see; s2=~what_you_can't",
   "optional": false,
-  "gid": "G147",
+  "gid": "G149",
   "word": 329
  },
  {
@@ -1476,7 +1496,7 @@
   "cue": "the inspector did the job on",
   "desc": "pic; file=video-17/images/002.jpg; z=1.02>1.10",
   "optional": false,
-  "gid": "G148",
+  "gid": "G150",
   "word": 362
  },
  {
@@ -1486,7 +1506,7 @@
   "cue": "he stood at the very openings",
   "desc": "pic; file=video-17/images/002.jpg; z=1.50>1.66; fx=0.82; fy=0.62",
   "optional": false,
-  "gid": "G149",
+  "gid": "G151",
   "word": 374
  },
  {
@@ -1496,7 +1516,7 @@
   "cue": "it wasn't the only silence both",
   "desc": "page; p=p086; a=0.5,0.54,1.05; b=0.52,0.58,0.88; hl=key:rnoreq@~no_written; kind=REPORT; line=Coast Guard Marine Board, 1977, page 5. The 1978 report says the same on page 7",
   "optional": false,
-  "gid": "G150",
+  "gid": "G152",
   "word": 390
  },
  {
@@ -1506,7 +1526,7 @@
   "cue": "but somebody had written the covers",
   "desc": "page; p=p150; a=0.5,0.42,1.20; b=0.5,0.475,0.92; m1=7.0; hl=key:rlist@~check; read=check all hatch covers and coamings and straighten as found necessary; rat=~check; ry=690; kind=REPORT; line=Coast Guard Marine Board, 1977, page 65",
   "optional": false,
-  "gid": "G151",
+  "gid": "G153",
   "word": 409
  },
  {
@@ -1516,7 +1536,7 @@
   "cue": "estimated cost two thousand one hundred",
   "desc": "page; p=p150; a=0.55,0.49,0.80; b=0.58,0.495,0.62; hl=key:r2100@~two; read=$2,100; rat=~two; rs=84; ry=720; kind=REPORT; line=Coast Guard Marine Board, 1977, page 65",
   "optional": false,
-  "gid": "G152",
+  "gid": "G154",
   "word": 446
  },
  {
@@ -1526,7 +1546,7 @@
   "cue": "the same job had been on",
   "desc": "page; p=p150; a=0.5,0.51,0.92; b=0.5,0.50,0.86; hl=key:rident@~same|key:rrout@~routine-0.4; kind=REPORT; line=Coast Guard Marine Board, 1977, page 65",
   "optional": false,
-  "gid": "G153",
+  "gid": "G155",
   "word": 453
  },
  {
@@ -1536,7 +1556,7 @@
   "cue": "maybe it was but there they",
   "desc": "pic; file=video-17/images/005.jpg; z=1.22>1.36; fx=0.55; fy=0.58",
   "optional": false,
-  "gid": "G154",
+  "gid": "G156",
   "word": 474
  },
  {
@@ -1546,7 +1566,7 @@
   "cue": "if that stopped you for a",
   "desc": "ship; marks=13@-1|14@-1|15@-1|16@-1|21@-1; ask=Like; asky=850",
   "optional": false,
-  "gid": "G155",
+  "gid": "G157",
   "word": 496
  },
  {
@@ -1556,7 +1576,7 @@
   "cue": "not everyone accepted that answer one",
   "desc": "page; p=n030; a=0.5,0.22,1.0; b=0.5,0.185,0.86; hl=key:nshoal@~shoal; kind=REPORT; line=National Transportation Safety Board, 1978, page 30. Name blurred",
   "optional": false,
-  "gid": "G156",
+  "gid": "G158",
   "word": 0
  },
  {
@@ -1566,7 +1586,7 @@
   "cue": "the shipwreck museum at whitefish point",
   "desc": "page; p=n034; a=0.55,0.60,0.95; b=0.72,0.665,0.55; hl=circle:0.70,0.635,0.80,0.675@~whitefish; kind=REPORT; line=The investigators' map (1978 report)",
   "optional": false,
-  "gid": "G157",
+  "gid": "G159",
   "word": 32
  },
  {
@@ -1576,7 +1596,7 @@
   "cue": "and so did the captain of",
   "desc": "pic; file=video-11/footage/photos/arthur-m-anderson-3.jpg; z=1.04>1.12; kind=PHOTO; line=The Arthur M. Anderson, back at Duluth in November 1975. Gary Todd",
   "optional": false,
-  "gid": "G158",
+  "gid": "G160",
   "word": 47
  },
  {
@@ -1586,7 +1606,7 @@
   "cue": "within a day of the sinking",
   "desc": "page; p=n034; a=0.42,0.40,0.80; b=0.33,0.385,0.42; m1=6.0; hl=circle:0.352,0.366,0.402,0.400@~spot; read=Charted \"6 fathom spot\"; rat=~six_fathoms; who=THE MAP SAYS; kind=REPORT; line=The investigators' map (1978 report)",
   "optional": false,
-  "gid": "G159",
+  "gid": "G161",
   "word": 62
  },
  {
@@ -1596,7 +1616,7 @@
   "cue": "the position he gave later in",
   "desc": "page; p=n034; a=0.36,0.385,0.46; b=0.40,0.375,0.40; hl=circle:0.385,0.347,0.425,0.378@~position; note=Where the report puts the Fitzgerald at 3:20 PM; nat=~clear-0.8; kind=REPORT; line=The investigators' map (1978 report)",
   "optional": false,
-  "gid": "G160",
+  "gid": "G162",
   "word": 96
  },
  {
@@ -1606,7 +1626,7 @@
   "cue": "then the canadians surveyed those waters",
   "desc": "depth; t1=~marked; t2=~a_hundred",
   "optional": false,
-  "gid": "G161",
+  "gid": "G163",
   "word": 109
  },
  {
@@ -1616,7 +1636,7 @@
   "cue": "but the same survey gave the",
   "desc": "page; p=p188; a=0.5,0.47,1.05; b=0.52,0.51,0.88; hl=key:rmile@~mile-0.8; kind=REPORT; line=Coast Guard Marine Board, 1977, page 103",
   "optional": false,
-  "gid": "G162",
+  "gid": "G164",
   "word": 137
  },
  {
@@ -1626,7 +1646,7 @@
   "cue": "and the fitzgerald had no quick",
   "desc": "page; p=p009; a=0.30,0.36,0.85; b=0.22,0.325,0.46; m0=1.5; m1=6.0; hl=circle:0.120,0.308,0.262,0.342@~crossed; read=Fathometer: crossed out; who=DEPTH SOUNDER; rat=~crossed; line=Page 9 of 407. The 1970 hull inspection book",
   "optional": false,
-  "gid": "G163",
+  "gid": "G165",
   "word": 165
  },
  {
@@ -1636,7 +1656,7 @@
   "cue": "she wasn't required to if you",
   "desc": "pic; file=video-17/images/013.jpg; z=1.09>1.19; fx=0.45; fy=0.46",
   "optional": false,
-  "gid": "G164",
+  "gid": "G166",
   "word": 196
  },
  {
@@ -1646,7 +1666,7 @@
   "cue": "both boards looked at the shoal",
   "desc": "page; p=p181; a=0.5,0.55,1.15; b=0.5,0.60,0.95; hl=key:rhour@~hour-0.6; kind=REPORT; line=Coast Guard Marine Board, 1977, page 96",
   "optional": false,
-  "gid": "G165",
+  "gid": "G167",
   "word": 217
  },
  {
@@ -1656,7 +1676,7 @@
   "cue": "the second found no scrapes on",
   "desc": "page; p=p146; a=0.52,0.40,1.10; b=0.52,0.36,0.88; kind=REPORT; line=The stern of the wreck, upside down, drawn for the 1977 report",
   "optional": false,
-  "gid": "G166",
+  "gid": "G168",
   "word": 251
  },
  {
@@ -1666,7 +1686,7 @@
   "cue": "so the two sides never met",
   "desc": "page; p=n034; a=0.40,0.40,0.85; b=0.42,0.42,1.25; kind=REPORT; line=The investigators' map (1978 report)",
   "optional": false,
-  "gid": "G167",
+  "gid": "G169",
   "word": 266
  },
  {
@@ -1676,7 +1696,7 @@
   "cue": "fifty years after the sinking minnesota",
   "desc": "hatchx; mode=wet; head=THE HATCH COVER THEORY, FIFTY YEARS LATER; read=\u201clargely discredited\u201d; who=MINNESOTA PUBLIC RADIO, 9 NOVEMBER 2025; rat=~largely-0.15; rs=76; ry=690",
   "optional": false,
-  "gid": "G168",
+  "gid": "G170",
   "word": 278
  },
  {
@@ -1686,7 +1706,7 @@
   "cue": "other people point to the shoal",
   "desc": "pic; file=video-03/images/049.jpg; z=1.26>1.34; big=The shoal?|A giant wave?|The hull?; at=0.5; bs=78",
   "optional": false,
-  "gid": "G169",
+  "gid": "G171",
   "word": 296
  },
  {
@@ -1696,7 +1716,7 @@
   "cue": "but the first board also said",
   "desc": "page; p=p188; a=0.5,0.58,1.05; b=0.52,0.62,0.90; hl=key:rcomp@~complacency|key:rdef@~deferral; kind=REPORT; line=Coast Guard Marine Board, 1977, page 103",
   "optional": false,
-  "gid": "G170",
+  "gid": "G172",
   "word": 318
  },
  {
@@ -1706,7 +1726,7 @@
   "cue": "then on the next page it",
   "desc": "page; p=p189; a=0.5,0.28,1.05; b=0.46,0.28,0.90; hl=key:rneg@~negligence|key:rother@~or_any; kind=REPORT; line=Coast Guard Marine Board, 1977, page 104",
   "optional": false,
-  "gid": "G171",
+  "gid": "G173",
   "word": 340
  },
  {
@@ -1716,7 +1736,7 @@
   "cue": "and it wasn't only this ship",
   "desc": "pic; file=video-17/images/014.jpg; z=1.02>1.10",
   "optional": false,
-  "gid": "G172",
+  "gid": "G174",
   "word": 372
  },
  {
@@ -1726,7 +1746,7 @@
   "cue": "many times the chairman of the",
   "desc": "page; p=n028; a=0.5,0.82,0.95; b=0.5,0.835,0.82; hl=key:nmany@~tightened; kind=REPORT; line=National Transportation Safety Board, 1978, page 28",
   "optional": false,
-  "gid": "G173",
+  "gid": "G175",
   "word": 393
  },
  {
@@ -1736,7 +1756,7 @@
   "cue": "which brings us back to that",
   "desc": "page; p=p350; a=0.5,0.45,1.15; b=0.46,0.52,0.92; line=Page 350 of 407. Name blurred",
   "optional": false,
-  "gid": "G174",
+  "gid": "G176",
   "word": 0
  },
  {
@@ -1746,7 +1766,7 @@
   "cue": "the file for nineteen seventy came",
   "desc": "page; p=p002; a=0.5,0.52,3.3; b=0.5,0.30,2.0; r=-1.5; m0=2.0; line=Page 2 of 407. The hull inspection book for 1970",
   "optional": false,
-  "gid": "G175",
+  "gid": "G177",
   "word": 7
  },
  {
@@ -1756,7 +1776,7 @@
   "cue": "and on one page under watertight",
   "desc": "page; p=p010; a=0.30,0.40,1.05; b=0.24,0.755,0.50; m0=2.2; m1=5.0; hl=under:0.09,0.082,0.46@0.6|under:0.13,0.752,0.335@~deck|circle:0.120,0.750,0.290,0.780@~closing|circle:0.130,0.777,0.240,0.806@~gaskets; line=Page 10 of 407. The hull inspection book for 1970",
   "optional": false,
-  "gid": "G176",
+  "gid": "G178",
   "word": 35
  },
  {
@@ -1766,7 +1786,7 @@
   "cue": "so there was a place to",
   "desc": "desk; items=p364,0.24,0.31,0.36,-3,0|p010,0.68,0.30,0.52,2,0.6; hl=p010/circle:0.10,0.725,0.36,0.815@~yearly; line=Page 364, October 1975, beside page 10, the yearly book for 1970. Names blurred",
   "optional": false,
-  "gid": "G177",
+  "gid": "G179",
   "word": 60
  },
  {
@@ -1776,7 +1796,7 @@
   "cue": "there was a book like that",
   "desc": "page; p=p350; a=0.46,0.52,0.95; b=0.42,0.515,0.72; hl=box:0.09,0.504,0.72,0.522@~seventy_five; line=Page 350 of 407. CG-840A is the hull inspection book. Name blurred",
   "optional": false,
-  "gid": "G178",
+  "gid": "G180",
   "word": 97
  },
  {
@@ -1786,7 +1806,7 @@
   "cue": "the american bureau of shipping finished",
   "desc": "page; p=p168; a=0.5,0.52,1.05; b=0.48,0.535,0.90; hl=key:rabs@~nothing-0.4; kind=REPORT; line=Coast Guard Marine Board, 1977, page 83",
   "optional": false,
-  "gid": "G179",
+  "gid": "G181",
   "word": 120
  },
  {
@@ -1796,7 +1816,7 @@
   "cue": "the book is on the list",
   "desc": "gap; at=~it_isn't",
   "optional": false,
-  "gid": "G180",
+  "gid": "G182",
   "word": 135
  },
  {
@@ -1806,7 +1826,7 @@
   "cue": "what the file does have is",
   "desc": "desk; items=p298,0.27,0.31,0.38,-2,0|p193,0.72,0.31,0.38,2,0.4; line=Pages 298 and 193 of 407. Name blurred",
   "optional": false,
-  "gid": "G181",
+  "gid": "G183",
   "word": 179
  },
  {
@@ -1816,7 +1836,7 @@
   "cue": "in nineteen seventy about the crack",
   "desc": "page; p=p298; a=0.48,0.73,0.98; b=0.48,0.745,0.86; hl=key:fclosed@~that_the; read=the case be closed with no further action; rat=~that_the; line=Page 298 of 407. 19 March 1970. Name blurred",
   "optional": false,
-  "gid": "G182",
+  "gid": "G184",
   "word": 187
  },
  {
@@ -1826,7 +1846,7 @@
   "cue": "and in nineteen seventy seven on",
   "desc": "page; p=p193; a=0.46,0.55,0.98; b=0.45,0.565,0.86; hl=key:rclosed@~that_no; read=That no further action be taken and that this case be closed; rat=~that_no; ry=740; kind=REPORT; line=Coast Guard Marine Board, 1977, page 108, the last line",
   "optional": false,
-  "gid": "G183",
+  "gid": "G185",
   "word": 205
  },
  {
@@ -1836,7 +1856,7 @@
   "cue": "only this time something had changed",
   "desc": "page; p=p077; a=0.5,0.56,1.05; b=0.5,0.59,0.90; hl=key:r1976@~october; kind=REPORT; line=The Commandant's action on the 1977 report",
   "optional": false,
-  "gid": "G184",
+  "gid": "G186",
   "word": 232
  },
  {
@@ -1846,7 +1866,7 @@
   "cue": "just before the storm season out",
   "desc": "pic; file=video-17/images/014.jpg; z=1.10>1.22; fy=0.6",
   "optional": false,
-  "gid": "G185",
+  "gid": "G187",
   "word": 262
  },
  {
@@ -1856,7 +1876,7 @@
   "cue": "and on the list of what",
   "desc": "page; p=p192; a=0.5,0.26,1.05; b=0.55,0.245,0.82; hl=key:rhc@~hatch_coamings; read=hatch coamings, hatch covers; rat=~hatch_coamings; rs=60; kind=REPORT; line=Coast Guard Marine Board, 1977, page 107",
   "optional": false,
-  "gid": "G186",
+  "gid": "G188",
   "word": 276
  },
  {
@@ -1866,7 +1886,7 @@
   "cue": "and at the top of the",
   "desc": "page; p=n024; a=0.5,0.78,1.0; b=0.48,0.825,0.82; hl=key:nhatch@~check|key:nannual@~before; kind=REPORT; line=National Transportation Safety Board, 1978, page 24. First request to the Coast Guard",
   "optional": false,
-  "gid": "G187",
+  "gid": "G189",
   "word": 299
  },
  {
@@ -1876,7 +1896,7 @@
   "cue": "it took the edmund fitzgerald to",
   "desc": "pic; file=video-03/images/052.jpg; z=1.02>1.08",
   "optional": false,
-  "gid": "G188",
+  "gid": "G190",
   "word": 326
  },
  {
@@ -1886,7 +1906,7 @@
   "cue": "on the front of her folder",
   "desc": "page; p=p001; a=0.50,0.34,1.10; b=0.60,0.125,0.44; m0=0.8; m1=4.2; hl=under:0.495,0.146,0.735,0.137@~sank; read=Sank - Lake Superior 1975; rat=~sank; rs=60; line=Page 1 of 407. Written on the folder after the loss",
   "optional": false,
-  "gid": "G189",
+  "gid": "G191",
   "word": 335
  },
  {
@@ -1896,7 +1916,7 @@
   "cue": "so here's my question for you",
   "desc": "saying; q=Have you ever filled in a form|that never asked the one thing|that mattered?; at=~have-0.6; qs=84",
   "optional": false,
-  "gid": "G190",
+  "gid": "G192",
   "word": 356
  },
  {
@@ -1906,7 +1926,7 @@
   "cue": "and if you'd like to go",
   "desc": "end",
   "optional": false,
-  "gid": "G191",
+  "gid": "G193",
   "word": 382
  }
 ]

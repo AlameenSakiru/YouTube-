@@ -8,7 +8,7 @@ Rules: no automatic switch at 4%. Judge the Home and Suggested click rate after 
 
 - **Public views at about 24 hours:** ship videos: 3,814 (6), 3,821 (7), 4,907 (10), 2,271 (11), 2,495 (12), 158 (13), 2,024 (14). Not about a ship: 1,475 (8), 474 (9), 275 (15), 160 (16).
 - **The two earlier Fitzgerald films:** video 3 has 123,128 views and video 5 has 11,155 (23 December).
-- **Watch first:** the drop between 7:28 and 10:50 (chapters 5 and 6, the lists of old damage), and how many viewers are still there at 17:20, where the other theories are answered.
+- **Watch first:** the drop between 7:28 and 10:14 (chapters 5 and 6, the old damage; cut from 3:22 to 2:46 before publishing), and how many viewers are still there at 16:43, where the other theories are answered.
 
 | When (UTC) | What | Note |
 |---|---|---|

@@ -268,6 +268,7 @@ def page(cr, t, d, kv):
     if kv.get('hl'): draw_hl(cr, M, pw, ph, kv['hl'].split('|'), t)
     if kv.get('read'): reading(cr, kv['read'], ease(seg(t, fl(kv, 'rat', 0.8), fl(kv, 'rat', 0.8) + 0.5)), kv.get('who', 'IT READS'), int(kv.get('rs', 44)), fl(kv, 'ry', 0) or None)
     over(cr, t, d, kv)
+    stamp(cr, t, kv)
     tag(cr, kv.get('kind', 'FILE'), kv.get('line', ''), ease(seg(t, 0.2, 0.7)))
 
 
@@ -310,9 +311,34 @@ def pic(cr, t, d, kv):
     if not os.path.exists(os.path.join(ROOT, kv['file'])):   # a Flow picture that has not arrived yet
         cr.set_source_rgb(0.30, 0.33, 0.36); cr.paint(); font(cr, DISP, 90, True); cr.set_source_rgba(1, 1, 1, 0.8); ctext(cr, 'FLOW IMAGE ' + kv['file'].split('/')[-1][:3], W / 2, H / 2); over(cr, t, d, kv); return
     im = load(os.path.join(ROOT, kv['file'])); z0, z1 = [float(v) for v in kv.get('z', '1.02>1.10').split('>')]
+    if kv.get('yr') or kv.get('hit'): u = t - fl(kv, 'hit', 0.4); sh = 15 * math.exp(-6.5 * u) * math.sin(48 * u) if u > 0 else 0; cr.save(); cr.translate(W / 2 + sh, H / 2 + 0.4 * sh); cr.scale(1.025, 1.025); cr.translate(-W / 2, -H / 2)
     kenburns(cr, im, t, d, z0, z1, fl(kv, 'fx', 0.5), fl(kv, 'fy', 0.5), fl(kv, 'k', 1.0))
+    if kv.get('yr') or kv.get('hit'): cr.restore()
+    stamp(cr, t, kv)
     if kv.get('read'): reading(cr, kv['read'], ease(seg(t, fl(kv, 'rat', 0.8), fl(kv, 'rat', 0.8) + 0.5)), kv.get('who', ''), int(kv.get('rs', 44)))
     over(cr, t, d, kv); tag(cr, kv.get('kind', 'ILLUSTRATION'), kv.get('line', ''), ease(seg(t, 0.2, 0.7)))
+
+
+def counter(cr, n, hit, t, light=False):
+    """Eleven small bars, top right: how many knocks so far."""
+    x0, y0 = W - 92 - 11 * 34 + 12, 78; a = ease(seg(t, 0.0, 0.25)); font(cr, SANS, 30, True); s_ = '%d of 11' % n
+    if not light: cr.set_source_rgba(*DARK, 0.80 * a); rrect(cr, x0 - 34, 44, W - 92 - x0 + 56, 118, 8); cr.fill()
+    for i in range(11):
+        on = i < n - 1 or (i == n - 1 and t >= hit); cr.set_source_rgba(*(MARK if on else (PEN2 if light else INK2)), (1 if on else 0.35) * a); g = 7 * math.exp(-6 * (t - hit)) if (i == n - 1 and t >= hit) else 0; cr.rectangle(x0 + i * 34 - g / 2, y0 - g, 22 + g, 16 + 2 * g); cr.fill()
+    cr.set_source_rgba(*(PEN if light else INK), a); text(cr, s_, x0, y0 + 60)
+
+
+def stamp(cr, t, kv):
+    """Year, what happened, where, and the running count, over a picture or a page: yr, hit, what, where, n."""
+    if not kv.get('yr'): return
+    h = fl(kv, 'hit', 0.4); a = 1.0 if kv.get('keep') else ease(seg(t, 0.0, 0.22)); g = cairo.LinearGradient(0, H - 470, 0, H)
+    for o, v in ((0, 0), (0.42, 0.55), (0.72, 0.86), (1, 0.93)): g.add_color_stop_rgba(o, *DARK, v * a)
+    cr.set_source(g); cr.rectangle(0, H - 470, W, 470); cr.fill(); big_(cr, kv['yr'], 86, H - 118, 170, a, INK); font(cr, DISP, 170, True); x = 86 + tw(cr, kv['yr']) + 46
+    u = 1.0 if kv.get('keep') else ease(seg(t, h, h + 0.16))
+    if u > 0:
+        cr.save(); cr.translate(x, H - 172); k = 1.22 - 0.22 * u; cr.scale(k, k); big_(cr, kv['what'], 0, 0, 74, u, MARK); cr.restore()
+        if kv.get('where'): lab(cr, kv['where'], x + 2, H - 122, 34, u, True, INK2)
+    counter(cr, int(kv.get('n', 1)), -9 if kv.get('keep') else h, t)
 
 
 # ---------------------------------------------------------------- overlays
@@ -658,8 +684,122 @@ def knocks(cr, t, d, kv):
         if i >= len(T): break
         a = ease(seg(t, T[i], T[i] + 0.3)); c, r = i % 6, i // 6; x = 120 + c * 290; y = 742 + r * 100
         big_(cr, yr, x, y, 40, a, MARK if i == last else PEN); lab(cr, w, x, y + 36, 25, a, False, PEN2)
-    if kv.get('tot'): a = ease(seg(t, float(kv['tot']), float(kv['tot']) + 0.4)); big_(cr, '11 in 15 years', 1800, 890, 60, a, MARK, 'r')
+    if kv.get('tot'): a = ease(seg(t, float(kv['tot']), float(kv['tot']) + 0.3)); big_(cr, '11 in 15 years', 1800, 890, 60, a, MARK, 'r')
     tag(cr, 'DRAWING', 'From the file and the 1977 report. Places on the hull are approximate', ease(seg(t, 0.2, 0.7)))
+
+
+def touch(cr, t, d, kv):
+    """Side view: she slides in and her bottom touches at hit=."""
+    paper(cr, None); h = fl(kv, 'hit', 3.0); s = 2.28; K0 = 600; u = t - h; f = seg(t, 0, h); dx = 620 * (1 - (1 - (1 - f) ** 1.6)) if u < 0 else -46 * (1 - math.exp(-1.2 * u)); sh = 8 * math.exp(-5 * u) * math.sin(44 * u) if u > 0 else 0; K = K0 - (3 * (1 - math.exp(-4 * u)) if u > 0 else 0)
+    X = lambda ft: 170 + ft * s + dx + sh; xm = 170 + 46 * s; ys = K0 - 27.3 * s; yb = K0 + 74
+    cr.save(); cr.rectangle(50, 70, W - 100, H - 170); cr.clip()
+    B_ = lambda x: yb - 73 * math.exp(-((x - xm) / 120.0) ** 2) - 7 * math.sin(x / 90.0) - 4 * math.sin(x / 37.0)
+    cr.set_source_rgba(*WATER, 0.17); cr.move_to(50, ys)
+    for x in range(50, W - 49, 10): cr.line_to(x, ys + 4 * math.sin(x / 46.0 + 2.4 * t))
+    for x in range(W - 50, 49, -10): cr.line_to(x, B_(x))
+    cr.close_path(); cr.fill(); sideview(cr, X, K, s, 2.6, water=False)
+    cr.set_source_rgba(*hexc('#C9B892'), 1); cr.move_to(50, H - 100)
+    for x in range(50, W - 49, 10): cr.line_to(x, B_(x))
+    cr.line_to(W - 50, H - 100); cr.close_path(); cr.fill(); cr.set_source_rgba(*hexc('#8A7748'), 1); cr.set_line_width(4); cr.move_to(50, B_(50))
+    for x in range(60, W - 49, 10): cr.line_to(x, B_(x))
+    cr.stroke(); cr.set_source_rgba(*WATER, 0.9); cr.set_line_width(4)
+    for x in range(50, W - 49, 10): (cr.move_to if x == 50 else cr.line_to)(x, ys + 4 * math.sin(x / 46.0 + 2.4 * t))
+    cr.stroke()
+    if u > 0:
+        rng = np.random.default_rng(8)
+        for i in range(46): an, v, r = rng.uniform(math.pi * 1.04, math.pi * 1.96), rng.uniform(30, 190), rng.uniform(5, 20); q = 1 - math.exp(-1.6 * u); cr.set_source_rgba(*hexc('#8A7748'), 0.42 * math.exp(-0.7 * u)); cr.arc(xm + math.cos(an) * v * q * 1.5, K0 + 4 + math.sin(an) * v * q * 0.30 + 26 * q, r * (0.6 + q), 0, 2 * math.pi); cr.fill()
+        w = seg(u, 0, 0.45); cr.set_source_rgba(*MARK, 1 - 0.55 * w); cr.set_line_width(7); cr.arc(xm, K0, 24 + 66 * ease(w), 0, 2 * math.pi); cr.stroke()
+    cr.restore(); big_(cr, kv.get('yr', '1963'), 112, 236, 128, ease(seg(t, 0.1, 0.5)), PEN); lab(cr, kv.get('where', ''), 116, 288, 34, ease(seg(t, fl(kv, 'wat', 0.4), fl(kv, 'wat', 0.4) + 0.4)), True, PEN2)
+    if kv.get('what'): big_(cr, kv['what'], 1800, 236, 62, ease(seg(t, h, h + 0.2)), MARK, 'r')
+    tag(cr, 'DRAWING', kv.get('line', 'Not to scale. After page 257 of 407'), ease(seg(t, 0.2, 0.7)))
+
+
+def prop(cr, t, d, kv):
+    """Her four blades, seen from behind: they turn, catch the chain and stop; each blade gets its damage."""
+    paper(cr, None); h = fl(kv, 'hit', 0.5); cx, cy, R = 960, 500, 335; w = 7.0; an = w * t if t < h else w * h + (w / 9) * (1 - math.exp(-9 * (t - h))); sh = 9 * math.exp(-6 * (t - h)) * math.sin(50 * (t - h)) if t > h else 0
+    cr.save(); cr.rectangle(50, 70, W - 100, H - 170); cr.clip(); cr.translate(cx + sh, cy)
+    for i in range(4):
+        cr.save(); cr.rotate(an + i * math.pi / 2)
+        cr.move_to(-26, -52); cr.curve_to(-120, -120, -150, -R + 60, -52, -R); cr.curve_to(20, -R - 16, 96, -R + 40, 104, -R + 120); cr.curve_to(108, -190, 60, -110, 26, -52); cr.close_path(); cr.set_source_rgba(*hexc('#C9A45A'), 1); cr.fill_preserve(); cr.set_source_rgba(*PEN, 1); cr.set_line_width(4); cr.stroke()
+        b = ease(seg(t, h + 0.12 + 0.24 * i, h + 0.3 + 0.24 * i))
+        if b > 0:
+            cr.set_source_rgba(*hexc('#F3EEE2'), b)
+            for q, (ox, oy, r) in enumerate((((-128, -R + 118, 26), (-112, -R + 84, 20)), ((96, -R + 96, 30),), ((-60, -R + 4, 46), (-20, -R - 6, 34), (12, -R + 2, 26)), ((104, -R + 150, 26), (100, -R + 118, 18)))[i]): cr.arc(ox, oy, r * b, 0, 2 * math.pi); cr.fill()
+            mx, my = ((-122, -R + 100), (92, -R + 98), (-30, -R + 2), (100, -R + 134))[i]; cr.set_source_rgba(*MARK, b); cr.set_line_width(7); cr.arc(mx, my, 60, 0, 2 * math.pi); cr.stroke()
+        cr.restore()
+    cr.set_source_rgba(*hexc('#A88645'), 1); cr.arc(0, 0, 62, 0, 2 * math.pi); cr.fill_preserve(); cr.set_source_rgba(*PEN, 1); cr.set_line_width(4); cr.stroke(); cr.restore()
+    if kv.get('yr'): big_(cr, kv['yr'], 112, 236, 128, 1, PEN)
+    if kv.get('what'): big_(cr, kv['what'], 112, H - 158, 62, ease(seg(t, h, h + 0.2)), MARK)
+    if kv.get('n'): counter(cr, int(kv['n']), -9, t, True) if False else None
+    tag(cr, 'DRAWING', kv.get('line', 'After page 216 of 407, which lists the damage to each blade'), ease(seg(t, 0.1, 0.4)))
+
+
+def lock(cr, t, d, kv):
+    """From above, widths to scale: a 75-foot ship in an 80-foot lock. Bow at the left, coming in."""
+    fr = table(); put(cr, fr, True); sheet(cr, 50, 70, W - 100, H - 170); s = 7.5; Yc = 545; hw = 40 * s; Y = lambda ft: Yc + ft * s; e = fl(kv, 'e', 3.2); f = ease(seg(t, -0.4, e)); x0 = 1500 - 1130 * f; X = lambda ft: x0 + ft * s
+    cr.save(); cr.rectangle(50, 70, W - 100, H - 170); cr.clip(); cr.set_source_rgba(*WATER, 0.24); cr.rectangle(50, Yc - hw, W - 100, 2 * hw); cr.fill()
+    for y, hh in ((70, Yc - hw - 70), (Yc + hw, H - 100 - Yc - hw)):
+        cr.set_source_rgba(*hexc('#CDC5B4'), 1); cr.rectangle(50, y, W - 100, hh); cr.fill(); cr.set_source_rgba(*PEN2, 0.25); cr.set_line_width(2)
+        for x in range(170, W, 230): cr.move_to(x, y); cr.line_to(x, y + hh); cr.stroke()
+    cr.set_source_rgba(*PEN, 1); cr.set_line_width(8); cr.move_to(50, Yc - hw); cr.line_to(W - 50, Yc - hw); cr.move_to(50, Yc + hw); cr.line_to(W - 50, Yc + hw); cr.stroke()
+    hull_path(cr, X, Y); cr.set_source_rgba(*hexc('#FBF8F0'), 1); cr.fill(); deckplan(cr, X, Y, 4, num=False)
+    def dim(x, y1, y2, s_, a, c, mid=False, dx=26):
+        if a <= 0: return
+        cr.set_source_rgba(*c, a); cr.set_line_width(6); cr.move_to(x, y1); cr.line_to(x, y2); cr.stroke()
+        for y, k in ((y1, 1), (y2, -1)): cr.move_to(x - 13, y + 22 * k); cr.line_to(x, y + 3 * k); cr.line_to(x + 13, y + 22 * k); cr.stroke()
+        font(cr, DISP, 58, True); w = tw(cr, s_); dx = -w / 2 if mid else dx; cr.set_source_rgba(*PAPER, a); rrect(cr, x + dx - 14, (y1 + y2) / 2 - 46, w + 28, 74, 6); cr.fill(); big_(cr, s_, x + dx, (y1 + y2) / 2 + 12, 58, a, c)
+    dim(150, Yc - hw + 4, Yc + hw - 4, '80 ft', ease(seg(t, fl(kv, 't1', 1.0), fl(kv, 't1', 1.0) + 0.4)), PEN); dim(X(79), Y(-37.5) + 2, Y(37.5) - 2, '75 ft', ease(seg(t, fl(kv, 't2', 2.0), fl(kv, 't2', 2.0) + 0.4)), MARK, True)
+    a = ease(seg(t, fl(kv, 't3', 3.4), fl(kv, 't3', 3.4) + 0.4))
+    if a > 0:
+        for y in (Yc - hw + 9, Yc + hw - 9): cr.set_source_rgba(*MARK, (0.75 + 0.25 * math.sin(5 * t)) * a); cr.rectangle(X(64), y - 9 + (4 if y < Yc else -4), W, 18); cr.fill()
+        big_(cr, '2\u00bd feet of water on each side', 1800, 158, 54, a, PEN, 'r')
+    cr.restore(); lab(cr, kv.get('head', 'THE MACARTHUR LOCK, FROM ABOVE'), 92, 124, 26, 1, True, PEN)
+    tag(cr, 'DRAWING', 'Widths to scale. Lock: engineering record HAER MI-322. Ship: 1977 report', ease(seg(t, 0.2, 0.7)))
+
+
+RH = [('1970', 'Collision', '30 Apr', 29 / 275, 'before the 1971 season'), ('1973', 'Lock wall', '4 May', 33 / 275, 'before the 1974 season'), ('1975', 'Four marks', '31 Oct', 213 / 275, 'before 1 April 1976')]
+
+
+def rhythm(cr, t, d, kv):
+    """Three hits, three deadlines. r = start time of each row; stop= the third line ends on 10 November and its box stays empty."""
+    paper(cr, None); R_ = [float(x) for x in kv.get('r', '-9,-9,-9').split(',')]; xs, xe, xw = 420, 1170, 1440; bx = 1305; st = fl(kv, 'stop', 999)
+    cr.set_source_rgba(*hexc('#C7D3D8'), 0.75); cr.rectangle(xe, 100, xw - xe, 760); cr.fill(); cr.set_source_rgba(*PEN2, 0.5); cr.set_line_width(2); cr.move_to(xs, 178); cr.line_to(xw, 178); cr.stroke()
+    lab(cr, 'SAILING SEASON', (xs + xe) / 2, 154, 30, 1, True, PEN, 'c'); lab(cr, 'WINTER', bx, 154, 30, 1, True, PEN, 'c')
+    for i, (yr, what, day, p, due) in enumerate(RH):
+        r = R_[i]; y = 300 + i * 218; a = ease(seg(t, r, r + 0.3)); x = xs + p * (xe - xs); last = i == 2
+        if a <= 0: continue
+        big_(cr, yr, 96, y + 22, 92, a, PEN); lab(cr, what, 100, y + 66, 30, a, True, PEN2); cross(cr, x, y, 19, a, ease(seg(t, r + 0.15, r + 0.5))); lab(cr, day, x, y - 42, 27, a, True, PEN2, 'c')
+        q = ease(seg(t, r + 0.5, r + 1.35)); x2 = x + 30 + (bx - 44 - x - 30) * q; dead = last and t >= st; v = ease(seg(t, st, st + 0.5)) if last else 0
+        if q > 0:
+            cr.set_line_cap(cairo.LINE_CAP_BUTT); cr.set_source_rgba(*PEN, a * (1 - 0.80 * v)); cr.set_line_width(7); cr.set_dash([16, 12] if last else []); cr.move_to(x + 30, y); cr.line_to(x2, y); cr.stroke(); cr.set_dash([])
+        b = ease(seg(t, r + 1.3, r + 1.55)); cr.set_source_rgba(*(MARK if dead else PEN), b); cr.set_line_width(6); cr.set_dash([12, 9] if last else []); rrect(cr, bx - 36, y - 36, 72, 72, 6); cr.stroke(); cr.set_dash([])
+        lab(cr, 'repairs due', 1482, y - 6, 32, b, True, PEN); lab(cr, due, 1482, y + 32, 27, b, False, PEN2)
+        if not last:
+            c = ease(seg(t, r + 1.6, r + 1.95))
+            if c > 0: cr.set_source_rgba(*PEN, 1); cr.set_line_width(10); cr.set_line_cap(cairo.LINE_CAP_ROUND); cr.move_to(bx - 18, y + 2); cr.line_to(bx - 18 + 13 * min(1, 2 * c), y + 2 + 14 * min(1, 2 * c)); (cr.line_to(bx - 5 + 25 * (2 * c - 1), y + 16 - 32 * (2 * c - 1)) if c > 0.5 else None); cr.stroke()
+        elif v > 0:
+            xn = xs + 223 / 275 * (xe - xs); cr.set_source_rgba(*MARK, v); cr.set_line_width(9); cr.move_to(x + 24, y); cr.line_to(xn, y); cr.stroke(); cr.set_line_width(12); cr.move_to(xn, y - 46 * v); cr.line_to(xn, y + 46 * v); cr.stroke(); big_(cr, '10 November', xn, y + 104, 46, v, MARK, 'c')
+    over(cr, t, d, kv); tag(cr, 'DRAWING', kv.get('line', 'From pages 219, 203 and 365 of 407. The season is drawn from April to December'), ease(seg(t, 0.2, 0.7)))
+
+
+def zones(cr, t, d, kv):
+    """Cut across the ship: the form looked at the deck; the cracks were under the cargo."""
+    paper(cr, 'CUT ACROSS THE SHIP'); s = 12.6; x1, x2 = 610 - 37.5 * s, 610 + 37.5 * s; yt, yb = 296, 296 + 39 * s; yi = yb - 86; t1, t2 = fl(kv, 't1', 1.0), fl(kv, 't2', 4.0); ho = 24 * s
+    cr.save(); cr.rectangle(50, 70, W - 100, H - 170); cr.clip(); cr.set_source_rgba(*hexc('#DAD2C0'), 1); cr.rectangle(x1, yt, x2 - x1, yb - yt); cr.fill(); rng = np.random.default_rng(5); cr.set_source_rgba(*hexc('#6A4A3C'), 1)
+    for x, q in zip(rng.uniform(x1 + 14, x2 - 14, 1100), rng.uniform(0, 1, 1100)): cr.arc(x, yi - 12 - q * (215 - 95 * abs((x - 610) / (x2 - 610)) ** 1.6), 8, 0, 2 * math.pi); cr.fill()
+    cr.set_source_rgba(*hexc('#F3EEE2'), 1); cr.rectangle(x1, yi, x2 - x1, yb - yi); cr.fill(); cr.set_source_rgba(*PEN2, 1); cr.set_line_width(13)
+    for i in range(7): x = x1 + (i + 0.5) * (x2 - x1) / 7; cr.move_to(x, yi); cr.line_to(x, yb); cr.stroke()
+    cr.set_source_rgba(*PEN, 1); cr.set_line_width(9); cr.move_to(x1, yi); cr.line_to(x2, yi); cr.stroke(); cr.set_line_width(12); cr.move_to(610 - ho, yt); cr.line_to(x1, yt); cr.line_to(x1, yb - 30); cr.curve_to(x1, yb - 6, x1 + 8, yb, x1 + 32, yb); cr.line_to(x2 - 32, yb); cr.curve_to(x2 - 8, yb, x2, yb - 6, x2, yb - 30); cr.line_to(x2, yt); cr.line_to(610 + ho, yt); cr.stroke()
+    for x in (610 - ho, 610 + ho): cr.move_to(x, yt + 6); cr.line_to(x, yt - 26); cr.stroke()
+    cr.set_source_rgba(*STEEL, 1); cr.rectangle(610 - ho - 16, yt - 40, 2 * ho + 32, 14); cr.fill(); lab(cr, 'cargo', 610, yi - 262, 30, 1, True, PEN, 'c'); waves(cr, 50, x1 - 8, yt + 11.7 * s, t, 5, 4, 1); waves(cr, x2 + 8, x2 + 96, yt + 11.7 * s, t, 5, 4, 1)
+    for tt, y0, y1, l1, l2, yl in ((t1, yt - 30, yt + 26, 'The form looked here', 'at the deck', yt + 6), (t2, yi - 14, yb + 16, 'These cracks were here', 'under the cargo', yi + 44)):
+        a = ease(seg(t, tt, tt + 0.35))
+        if a > 0:
+            cr.set_source_rgba(*MARK, 0.24 * a); cr.rectangle(x1 - 16, y0, x2 - x1 + 32, y1 - y0); cr.fill(); cr.set_source_rgba(*MARK, a); cr.set_line_width(6); cr.rectangle(x1 - 16, y0, x2 - x1 + 32, y1 - y0); cr.stroke(); cr.move_to(x2 + 16, (y0 + y1) / 2); cr.line_to(x2 + 16 + 78 * a, (y0 + y1) / 2); cr.stroke()
+            big_(cr, l1, x2 + 114, yl, 50, a, PEN); lab(cr, l2, x2 + 116, yl + 46, 34, a, True, MARK)
+    if t > t2:
+        for i in (1, 2, 4, 5): x = x1 + (i + 0.5) * (x2 - x1) / 7; b = ease(seg(t, t2 + 0.3 + 0.12 * i, t2 + 0.6 + 0.12 * i)); cr.set_source_rgba(*MARK, b); cr.set_line_width(6); cr.move_to(x - 22, yb - 20); cr.line_to(x - 7, yb - 30); cr.line_to(x + 5, yb - 16); cr.line_to(x + 22 * b, yb - 27); cr.stroke()
+    cr.restore(); tag(cr, 'DRAWING', 'Simplified, after the 1977 report. Not to scale', ease(seg(t, 0.2, 0.7)))
 
 
 def days(cr, t, d, kv):
@@ -807,7 +947,7 @@ def end(cr, t, d, kv):
 
 SHOTS = {'page': page, 'desk': desk, 'pic': pic, 'ship': ship, 'hatch5': hatch5, 'loadline': loadline, 'hatchx': hatchx, 'count': count,
          'weigh': weigh, 'joints': joints, 'keel': keel, 'tanks': tanks, 'knocks': knocks, 'days': days, 'depth': depth, 'missing': missing,
-         'saying': saying, 'rivet': rivet, 'gap': gap, 'end': end}
+         'saying': saying, 'rivet': rivet, 'gap': gap, 'end': end, 'touch': touch, 'prop': prop, 'lock': lock, 'rhythm': rhythm, 'zones': zones}
 
 
 def render_spec(desc, key):
@@ -852,7 +992,11 @@ def fx(g):
     if kind == 'desk': ev += [(float(i.split(',')[-1]), 'paper') for i in kv['items'].split('|')]
     if kind in ('page', 'desk') and kv.get('hl'): ev += [(max(0, T(h)), 'pencil') for h in kv['hl'].split('|')]
     if kind == 'ship': ev += [(T(m), 'pencil') for m in kv.get('marks', '').split('|') if m and T(m) >= 0] + ([(T(kv['ring']), 'pencil')] if kv.get('ring') else [])
-    if kind == 'knocks': ev += [(float(x), 'knock') for x in kv['at'].split(',') if float(x) >= 0]
+    if kind == 'knocks': ev += [(float(x), 'tick' if kv.get('quick') else 'knock') for x in kv['at'].split(',') if float(x) >= 0]
+    if kv.get('hit') and not kv.get('keep') and kind in ('pic', 'page', 'touch', 'prop'): ev.append((float(kv['hit']), 'knock'))
+    if kind == 'prop': ev += [(float(kv.get('hit', 0.5)) + 0.14 + 0.24 * i, 'tick') for i in range(4)]
+    if kind == 'zones': ev += [(float(kv['t1']), 'pencil'), (float(kv['t2']), 'pencil')]
+    if kind == 'rhythm': ev += [(float(x) + 0.3, 'pencil') for x in kv.get('r', '').split(',') if x and float(x) >= 0] + ([(float(kv['stop']), 'knock')] if kv.get('stop') else [])
     if kind == 'days': ev += [(0.15, 'paper')]
     if kind == 'missing': ev += [(float(x), 'pencil') for x in kv['at'].split(',')] + [(float(kv['n1']), 'knock'), (float(kv['n2']), 'knock')]
     if kind == 'gap': ev += [(0.0, 'paper'), (float(kv.get('at', 0.5)), 'knock')]

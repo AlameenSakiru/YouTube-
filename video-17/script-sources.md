@@ -100,6 +100,15 @@ Title: **What the Coast Guard Found on the Edmund Fitzgerald 10 Days Before She 
 2. **The hatch theory is disputed.** Viewers who know the ship will say so in the comments. The opening says "rightly or wrongly", and §11 answers them in full, but only at about 17 minutes.
 3. **It is long:** about 22 minutes, against 13 to 18 for our three best films. Other channels' *Fitzgerald* films of 21 to 22 minutes did pass 300,000 views, so length alone is not the risk; a slow middle is.
 
+## The faster middle (23 December, evening)
+
+The owner asked for the slow part (7:28 to 10:50) to be fixed. The recording was cut, not re-recorded (`voice/recut.json`, `tools/edit/recut_voice.py`; the full recording is kept in `voice/original/`).
+
+- **Cut from the voice:** the 1977 report's mention of keelson cracks in the winter of 1969; the stiffeners fitted and the 1973 to 1974 cracking (now a line on screen: "The 1977 report found less cracking by 1973 to 1974"); the remark that no brittle fracture was seen; the 1973 example of repairs due before the next season (now on the chart).
+- **Moved:** "By our count, that's eleven knocks" now comes before the list. The list runs 8 percent faster.
+- **New on screen:** the MacArthur Lock was 80 feet wide (HAER MI-322, data page 44) and the ship 75 feet (REPORT 83, NTSB 7), so 2½ feet of water on each side: **our sum**. The page for 1973 names that lock (FILE 203).
+- **The chart "Sailing season / Winter":** 30 April 1970, due before the 1971 season (FILE 219, REPORT 149); 4 May 1973, before the 1974 season (FILE 203); 31 October 1975, before 1 April 1976 (FILE 365). The ticks for 1970 and 1973 rest on "All structural damage was repaired" (REPORT 148). The third box stays empty: she was lost on 10 November.
+
 ## Pictures used in the film (23 December)
 
 | What | Where in the film | Rights | Label on screen |
@@ -107,8 +116,10 @@ Title: **What the Coast Guard Found on the Edmund Fitzgerald 10 Days Before She 
 | Real pages, photographs and the X-ray envelope from the Coast Guard file (NAID 580061499), names blurred | Most of the film | U.S. federal record, unrestricted | FILE + page number |
 | Pages and drawings from the 1977 report; pages and the investigators' map from the 1978 report | Chapters 2, 5, 7 to 12 | U.S. federal work | REPORT + page number |
 | Unloading an ore boat, Cleveland, May 1943 (three colour photographs, Jack Delano) | 0:08, 1:24, 1:39, 2:32 | Library of Congress, public domain | PHOTO, "Not the Fitzgerald" or "Another ore boat" |
-| Arthur M. Anderson at Duluth, November 1975 (two photographs, Gary Todd) | 12:19, 17:37 | CC0, Wikimedia Commons | PHOTO |
+| Arthur M. Anderson at Duluth, November 1975 (two photographs, Gary Todd) | 11:43, 17:01 | CC0, Wikimedia Commons | PHOTO |
 | Thirteen of the fourteen Flow pictures made by the owner (`images/`; 003 is left out, because it shows the hatches open at sea while the story is at the dock), and fourteen of our own from video 3 | Throughout | Ours | ILLUSTRATION |
+| The MacArthur Lock, June 2000 (HAER MI-322-5, John N. Vogel) | 9:33 | Historic American Engineering Record, Library of Congress, no known restrictions | PHOTO |
+| Eight more of our own illustrations from videos 4, 5, 7 and 10 (the tug from video 4 has mist added over the bridge behind it) | 8:25 to 10:10 | Ours | ILLUSTRATION |
 | All drawings (`tools/gfx/video17.py`) | Throughout | Ours, from the figures in the two reports | DRAWING |
 
 The sounds (paper, pencil, knocks, wind, water) are made by our own tools (`tools/edit/sound.py`); no recordings or music are used.

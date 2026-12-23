@@ -82,42 +82,44 @@ G|-|and the letter that closed the|page; p=p298; a=0.5,0.66,1.15; b=0.48,0.745,0
 G|-|if you like history you can|desk; items=p280,0.20,0.20,0.30,-5,0|p282,0.50,0.17,0.30,3,0.15|p284,0.79,0.21,0.30,-3,0.3|p062,0.33,0.43,0.40,4,0.5|p286,0.70,0.43,0.30,-4,0.7; ask=Subscribe; asky=850; line=Pages 62 and 280 to 286 of 407
 
 == 5
-G|-|that crack had an explanation the|ship; marks=13@-1|15@-1|16@-1|21@-1|14@0.3
+G|-|that crack had an explanation the|ship; marks=13@-1|15@-1|16@-1|21@-1|14@0.3; note=Five marks so far; ny=856
 G|-|along the bottom of the ship|keel; mode=what
-G|-|the official report mentions cracks where|page; p=p147; a=0.5,0.70,1.05; b=0.47,0.745,0.86; hl=key:rkeel@~cracks; kind=REPORT; line=Coast Guard Marine Board, 1977, page 62
-G|-|in july of nineteen sixty three|page; p=p257; a=0.5,0.36,1.35; b=0.46,0.50,0.98; m1=4.4; hl=box:0.40,0.488,0.875,0.520@~rubbed|box:0.03,0.518,0.63,0.550@~near; line=Page 257 of 407. 16 July 1963. Names blurred
-G|-|an inspector went through the tanks|pic; file=video-17/images/007.jpg; z=1.04>1.14; fx=0.55
+G|-|in july of nineteen sixty three|touch; yr=1963; hit=~rubbed; what=Touched bottom; where=She is five years old; wat=~when
+G|-|an inspector went through the tanks|pic; file=video-17/images/007.jpg; z=1.04>1.16; fx=0.55
 G|-|in one of them he found|page; p=p258; a=0.5,0.28,1.02; b=0.5,0.285,0.90; hl=box:0.13,0.262,0.90,0.300@~keelson; line=Page 258 of 407. Names blurred
 G|-|and then he added a line|page; p=p258; a=0.5,0.36,0.98; b=0.48,0.415,0.88; hl=box:0.08,0.386,0.885,0.428@~this; read=This condition was not as a result of this grounding; rat=~this; ry=812; line=Page 258 of 407. 16 July 1963. Names blurred
-G|-|he had gone in looking for|page; p=p256; a=0.5,0.62,1.20; b=0.38,0.72,0.82; m1=5.0; hl=circle:0.06,0.695,0.51,0.815@~repaired; read=Completed at Duluth. Dry dock, 31 July 1963; rat=~repaired+0.5; who=THE NOTE SAYS; line=Page 256 of 407. Name blurred
+G|-|he had gone in looking for|page; p=p256; a=0.5,0.62,1.20; b=0.38,0.72,0.82; m1=5.0; hl=circle:0.06,0.695,0.51,0.815@~repaired; read=Completed at Duluth. Dry dock, 31 July 1963; who=THE NOTE SAYS; rat=~repaired+0.4; line=Page 256 of 407. Name blurred
 G|-|five years on in december of|pic; file=video-17/images/008.jpg; z=1.09>1.19; fy=0.52
 G|-|this is an inspector's own drawing|page; p=p020; a=0.26,0.80,0.72; b=0.24,0.875,0.48; m1=1.8; hl=circle:0.05,0.825,0.43,0.945@~drawing-0.5; line=Page 20 of 407. The inspector's notebook, January 1970
 G|-|in five pairs of tanks the|tanks
-G|-|were fracturing immediately above the keelson|page; p=p020; a=0.30,0.58,0.80; b=0.27,0.60,0.62; hl=under:0.06,0.536,0.45@~fracturing|under:0.06,0.585,0.45@~immediately+0.3|under:0.06,0.633,0.46@~keelson|under:0.06,0.682,0.20@~weld-0.2; read=were fracturing immediately above the keelson to shell plating weld; rat=0.2; line=Page 20 of 407
-G|-|naval architects designed extra stiffeners some|page; p=p020; a=0.78,0.30,0.80; b=0.78,0.42,0.62; hl=under:0.575,0.100,0.93@~architects|under:0.575,0.340,0.95@~stiffeners; line=Page 20 of 407. The plan to stiffen the keelsons
-G|-|by the winter of nineteen seventy|page; p=p148; a=0.5,0.26,1.05; b=0.5,0.275,0.90; hl=key:rless@~less; kind=REPORT; line=Coast Guard Marine Board, 1977, page 63
-G|-|we have to be careful here|page; p=p146; a=0.52,0.46,1.35; b=0.52,0.45,1.12; kind=REPORT; line=The stern of the wreck, upside down, drawn for the 1977 report
-G|-|on the parts of the wreck|page; p=p181; a=0.5,0.80,1.05; b=0.48,0.825,0.88; hl=key:rbrittle@~no_sign; kind=REPORT; line=Coast Guard Marine Board, 1977, page 96
-G|-|but it tells you something that|keel; mode=crack
+G|-|were fracturing immediately above the keelson|page; p=p020; a=0.30,0.58,0.80; b=0.27,0.60,0.62; hl=under:0.06,0.536,0.45@~fracturing|under:0.06,0.585,0.45@~immediately+0.3|under:0.06,0.633,0.46@~keelson; read=were fracturing immediately above the keelson to shell plating weld; rat=~fracturing; line=Page 20 of 407
+G|-|naval architects designed extra stiffeners we|pic; file=video-05/images/068.jpg; z=1.06>1.16; fx=0.45; fy=0.55; line=The 1977 report found less cracking by 1973 to 1974
+G|-|the investigators knew about the keelsons|page; p=p178; a=0.5,0.18,1.06; b=0.5,0.46,0.98; m0=0.2; m1=5.0; note=Their list of causes. No keelsons.; nat=~didn't; ny=880; kind=REPORT; line=Coast Guard Marine Board, 1977, page 93
+G|-|so this isn't an answer to|page; p=p146; a=0.52,0.46,1.30; b=0.52,0.45,1.12; kind=REPORT; line=The stern of the wreck, upside down, drawn for the 1977 report
+G|-|but it tells you something that|zones; t1=~form; t2=~in_places
 
 == 6
-G|-|and then there are the knocks|pic; file=video-17/images/009.jpg; z=1.04>1.10
-G|-|nineteen sixty aground near the mouth|knocks; at=~aground,~the_bottom,~collision
-G|-|nineteen sixty nine twice into a|page; p=p224; a=0.5,0.46,1.10; b=0.5,0.505,0.95; hl=box:0.72,0.470,0.95,0.503@~into|box:0.05,0.518,0.60,0.550@~shipyard; line=Page 224 of 407. 19 April 1969. Names blurred
-G|-|then aground near the locks at|knocks; at=-9,-9,-9,-9,~aground
-G|-|nineteen seventy twice again a collision|page; p=p222; a=0.5,0.50,1.15; b=0.5,0.66,1.02; m0=2.6; hl=box:0.085,0.488,0.70,0.522@~collision|box:0.08,0.793,0.67,0.830@~nine_inches-0.6; line=Page 222 of 407. 1 May 1970. Names blurred
-G|-|four months later she hits a|page; p=p218; a=0.5,0.52,1.10; b=0.47,0.545,0.90; hl=box:0.08,0.526,0.82,0.566@~wall-0.4; line=Page 218 of 407. 21 September 1970. Names blurred
-G|-|nineteen seventy one aground no damage|page; p=p217; a=0.55,0.56,1.05; b=0.62,0.60,0.78; hl=box:0.60,0.615,0.89,0.647@~no_damage; line=Page 217 of 407. 1 December 1971. Names blurred
-G|-|nineteen seventy two she backs over|page; p=p216; a=0.5,0.55,1.10; b=0.47,0.60,0.95; hl=box:0.09,0.552,0.64,0.592@~anchor-0.5|box:0.08,0.62,0.97,0.80@~all_four; line=Page 216 of 407. 9 June 1972. Names blurred
-G|-|nineteen seventy three another lock wall|knocks; at=-9,-9,-9,-9,-9,-9,-9,-9,-9,~another,~one_more
-G|-|by our count that's eleven knocks|knocks; at=-9,-9,-9,-9,-9,-9,-9,-9,-9,-9,-9; tot=~eleven
-G|-|we can't tell you whether that|pic; file=video-17/images/009.jpg; z=1.12>1.26; fx=0.45; fy=0.55
+G|-|and then there are the knocks|pic; file=video-17/images/009.jpg; z=1.06>1.16; hit=~knocks
+G|-|by our count that's eleven knocks|knocks; quick=1; at=~eleven,~eleven+0.14,~eleven+0.28,~eleven+0.42,~eleven+0.56,~eleven+0.70,~eleven+0.84,~eleven+0.98,~eleven+1.12,~eleven+1.26,~eleven+1.40; tot=~fifteen
+G|-|nineteen sixty aground near the mouth|pic; file=video-10/images/081.jpg; z=1.10>1.22; fx=0.62; fy=0.50; yr=1960; hit=~aground; what=Aground; where=Near the mouth of the Detroit River; n=1
+G|-|nineteen sixty three the bottom again|pic; file=video-07/images/014.jpg; z=1.12>1.24; fx=0.58; fy=0.50; yr=1963; hit=~the_bottom; what=The bottom again; where=Toledo; n=2
+G|-|nineteen sixty eight a collision with|pic; file=video-04/images/020.jpg; z=1.06>1.26; fx=0.52; fy=0.34; yr=1968; hit=~collision; what=Collision; where=Her stern is dented; n=3
+G|-|nineteen sixty nine twice into a|pic; file=video-17/images/tug-mist.jpg; z=1.02>1.12; fx=0.50; fy=0.50; yr=1969; hit=~shipyard-0.15; what=Hits a dock; where=While tugs are moving her; n=4
+G|-|then aground near the locks at|pic; file=video-03/images/007.jpg; z=1.06>1.18; fx=0.52; fy=0.42; yr=1969; hit=~aground; what=Aground; where=Near the Soo Locks; n=5
+G|-|nineteen seventy twice again a collision|pic; file=video-07/images/025.jpg; z=1.06>1.30; fx=0.66; fy=0.36; yr=1970; hit=~collision; what=Collision; where=Eleven side plates damaged; n=6
+G|-|pushed in by as much as|page; p=p222; a=0.44,0.80,0.80; b=0.385,0.815,0.62; m1=1.2; hl=box:0.08,0.793,0.67,0.830@~by; read=approx. 9"; who=THE INSPECTOR'S NOTE; rat=~nine-0.2; rs=64; line=Page 222 of 407. Names blurred
+G|-|four months later she hits a|pic; file=video-17/images/009.jpg; z=1.30>1.44; fx=0.60; fy=0.42; yr=1970; hit=~hits-0.1; what=Lock wall; where=The Poe Lock; n=7
+G|-|nineteen seventy one aground no damage|page; p=p217; a=0.56,0.62,0.98; b=0.64,0.655,0.74; m1=2.0; hl=box:0.60,0.615,0.89,0.647@~no_damage-0.2; yr=1971; hit=~aground; what=Aground; where=No damage found; n=8; line=Page 217 of 407. 1 December 1971. Names blurred
+G|-|nineteen seventy two she backs over|pic; file=video-07/images/026.jpg; z=1.34>1.50; fx=0.46; fy=0.62; yr=1972; hit=~backs; what=Her own anchor chain; where=She backs over it; n=9
+G|-|and damages all four blades of|prop; hit=~damages; yr=1972; what=All four blades
+G|-|nineteen seventy three another lock wall|pic; file=video-17/photos/macarthur-lock-2000.jpg; z=1.02>1.12; fx=0.40; fy=0.52; yr=1973; hit=~another-0.1; what=Lock wall; where=The MacArthur Lock, Sault Ste. Marie; n=10; kind=PHOTO; line=The same lock in 2000. HAER, Library of Congress
+G|-|nineteen seventy four one more we|pic; file=video-17/photos/macarthur-lock-2000.jpg; z=1.46>1.60; fx=0.30; fy=0.60; yr=1974; hit=~one_more-0.3; what=One more; where=A lock wall at Sault Ste. Marie; n=11; kind=PHOTO; line=The MacArthur Lock in 2000. HAER, Library of Congress
+G|-|we can't tell you whether that|lock; t1=0.9; t2=~seven; t3=~squeezing; e=4.6
 G|-|the report says all the structural|page; p=p148; a=0.52,0.70,1.02; b=0.55,0.705,0.86; hl=key:rrep@~all; kind=REPORT; line=Coast Guard Marine Board, 1977, page 63
-G|-|but look at when after the|page; p=p219; a=0.5,0.36,1.25; b=0.48,0.44,0.95; m1=5.5; hl=key:f1971@~permanent; line=Page 219 of 407. 6 May 1970. Name blurred
-G|-|after the lock wall in nineteen|page; p=p203; a=0.5,0.42,1.15; b=0.47,0.478,0.92; hl=key:f1974@~permanent; line=Page 203 of 407. 8 May 1973. Name blurred
-G|-|and in october of nineteen seventy|page; p=p365; a=0.5,0.52,1.10; b=0.47,0.59,0.92; hl=key:f1apr@~due-0.3; line=Page 365 of 407. 4 November 1975. Name blurred
-G|-|that was the rhythm sail now|saying; q=Sail now.|Fix it in the winter.; at=~sail; qs=112
-G|-|and for seventeen years it had|pic; file=video-03/images/045.jpg; z=1.04>1.10
+G|-|but look at when after the|rhythm; r=~after,~season-0.35,~nineteen#2-0.2
+G|-|that was the rhythm sail now|pic; file=video-03/images/052.jpg; z=1.04>1.14; big=Sail now.; at=~sail-0.1; bs=150; by=900
+G|-|fix it in the winter and|pic; file=video-05/images/066.jpg; z=1.04>1.12; fx=0.6; fy=0.55; big=Fix it in the winter.; at=0.05; bs=130; by=900
+G|-|and for seventeen years it had|rhythm; r=-9,-9,-9; stop=~worked+0.45
 
 == 7
 G|-|there's one more change and you'd|pic; file=video-03/images/040.jpg; z=1.04>1.12

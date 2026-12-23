@@ -51,10 +51,11 @@ DISPLAY = [
 
 # ambience by picture (wind, waves, rumble): the spec decides
 _STORM = ('images/048', 'images/049', 'images/067', 'images/062', 'images/059', 'images/012')
-_WATER = ('images/052', 'images/075', 'images/045', 'images/040', 'images/077', 'images/042', 'images/009', 'images/013', 'images/014', 'images/001', 'anderson', 'images/041')
+_WATER = ('images/052', 'images/075', 'images/045', 'images/040', 'images/077', 'images/042', 'images/009', 'images/013', 'images/014', 'images/001', 'anderson', 'images/041',
+          'video-04/', 'video-07/', 'video-10/', 'tug-mist', 'video-03/images/007', 'touch;', 'prop;')
 SOUND = 'auto'          # tools/gfx/video17.py says when paper slides and the pencil marks (all synthesised)
 AMB_RULES = {           # (wind, waves, rumble); levels matched to videos 15 and 16
     'G': [(('q=We are holding our own',), (0.60, 0.50, 0.25)), (_STORM, (0.80, 0.70, 0.25)), (('images/076', 'images/005'), (0.55, 0.12, 0.12)), (_WATER, (0.24, 0.50, 0.12)),
-          (('hulett', 'images/002', 'images/003', 'images/010', 'images/008'), (0.20, 0.18, 0.32)), (('mode=wet', 'mode=give'), (0.26, 0.50, 0.20)), (('end',), (0.12, 0.22, 0.10)),
+          (('hulett', 'images/002', 'images/003', 'images/010', 'images/008', 'macarthur', 'lock;', 'video-05/images/066'), (0.20, 0.18, 0.32)), (('mode=wet', 'mode=give'), (0.26, 0.50, 0.20)), (('end',), (0.12, 0.22, 0.10)),
           (None, (0.10, 0.02, 0.30))],
 }
