@@ -62,7 +62,7 @@ The *Fitzgerald* is still the safest subject, but video 17 is about her. After h
 
 **5. The big channels proved the interest in Chicago's other U-boat (U-505, in the museum):** 4.5 million, 1.25 million and 462,000 views. The only big video about *our* U-boat, "Why Lake Michigan Has a Submarine" (IT'S HISTORY), has 261,000 and is two years old.
 
-**6. Little competition now.** In the last year I found three videos about UC-97: 2,021 views (7 months old), 101 (two weeks old), and one posted today that mentions her while "draining" Chicago's lakefront (557 in 9 hours).
+**6. Little competition now.** In the last year I found three videos about UC-97: 2,021 views (7 months old), 101 (two weeks old), and one posted today that mentions her while "draining" Chicago's lakefront (557 in 9 hours). Each came from a small or new channel and got about that channel's normal, so they say little for or against the topic.
 
 **7. Our own record.** Six of our nine ship videos passed 10,000 views. Of our seven others only one did (the Mackinac Bridge, our biggest). This one is a wreck, with one strange thing you can picture, like videos 10 and 12.
 
