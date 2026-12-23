@@ -15,7 +15,8 @@ What the Coast Guard Found on the Edmund Fitzgerald 10 Days Before She Sank
 
 ## Thumbnail (three for Test & Compare, in `thumbnails/`)
 
-1. **`thumb-1-sealed.jpg`** (first choice). SEALED / AFTER SHE SANK, with the real note of 11 November 1975. It doesn't repeat the title: the title says what was found before, the picture says what happened after.
+0. **The owner's own thumbnail, 23 December: REPAIRS ORDERED / "authorized to operate"**, over a black and white photo of the ship's bow with her name. Best of all, first choice **once the photo's licence is known** (rule 13: public domain, CC0, CC BY or written permission; not CC BY-SA). The words are true: "FITZGERALD was authorized to operate until the repairs were made" (1977 report, page 82; FILE page 167), and the second report says the defects were ordered repaired (NTSB 9). Version 3 of the film shows that line on the real page at 2:47.
+1. **`thumb-1-sealed.jpg`** (first choice until then). SEALED / AFTER SHE SANK, with the real note of 11 November 1975. It doesn't repeat the title: the title says what was found before, the picture says what happened after.
 2. `thumb-2-two-cracks.jpg`: 2 CRACKS, one orange circle round a crack in a steel beam (our illustration). True: the inspector marked cracks at hatches 16 and 21.
 3. `thumb-3-last-inspection.jpg`: HER LAST INSPECTION, with the real form and its own words "General condition satisfactory" highlighted. True for the Coast Guard's deck inspection of 31 October 1975, the last one in the file.
 

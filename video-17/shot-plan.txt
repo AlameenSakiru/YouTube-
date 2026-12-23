@@ -33,7 +33,8 @@ G|-|the inspector testified that it was|page; p=p166; a=0.5,0.48,1.10; b=0.5,0.5
 G|-|beside two of the marks there's|page; p=p364; a=0.40,0.70,0.85; b=0.42,0.715,0.56; hl=circle:0.235,0.65,0.335,0.785@~hewlett|circle:0.535,0.675,0.615,0.765@~hewlett+0.5; read=Hewlett damage; rat=~hewlett; ry=820; line=Page 364 of 407
 G|-|it almost certainly means the huletts|pic; file=video-17/photos/hulett-bucket-1943.jpg; z=1.02>1.12; kind=PHOTO; line=A Hulett unloader, Cleveland, 1943. Library of Congress; qr=corner
 G|-|both men told the board later|page; p=p166; a=0.5,0.62,1.05; b=0.45,0.625,0.85; hl=key:rtyp@~typical; kind=REPORT; line=Coast Guard Marine Board, 1977, page 81
-G|-|so the inspector telephoned his office|pic; file=video-17/images/011.jpg; z=1.34>1.50; fx=0.33; fy=0.62
+G|-|so the inspector telephoned his office|pic; file=video-17/images/011.jpg; z=1.34>1.44; fx=0.33; fy=0.62
+G|-|and they agreed the repairs could|page; p=p167; a=0.5,0.345,1.10; b=0.47,0.385,0.84; m1=2.6; hl=key:roper@~repairs; read=authorized to operate until the repairs were made; who=THE REPORT SAYS; rat=~wait; kind=REPORT; line=Coast Guard Marine Board, 1977, page 82
 G|-|four days later a letter went|page; p=p365; a=0.5,0.42,1.55; b=0.45,0.51,1.02; m1=6.0; hl=under:0.115,0.436,0.40@~all|under:0.115,0.476,0.86@~all+0.4|under:0.115,0.521,0.36@~all+0.8|under:0.115,0.568,0.56@~all+1.2|key:f1apr@~completed; line=Page 365 of 407. Letter to the company, 4 November 1975. Name blurred
 G|-|that letter is dated the fourth|days; on=4; to=10; m0=~six; m1=~gone; at=~six; say=6 days later, she was gone; line=Dates from the file
 G|-|before we go any further you|page; p=p142; a=0.52,0.36,1.35; b=0.55,0.32,1.10; kind=REPORT; line=The bow of the wreck, drawn for the Coast Guard's 1977 report
