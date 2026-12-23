@@ -66,7 +66,7 @@ Photographs of the crack at hatch 14, and the X-ray report: U.S. Coast Guard fil
 
 ## Tags
 
-edmund fitzgerald, ss edmund fitzgerald, edmund fitzgerald documentary, edmund fitzgerald coast guard, edmund fitzgerald inspection, edmund fitzgerald hatch covers, edmund fitzgerald report, edmund fitzgerald 1975, what sank the edmund fitzgerald, arthur m anderson, lake superior, lake superior shipwreck, great lakes shipwrecks, great lakes freighter, november 10 1975, whitefish point, caribou island, toledo ohio, shipwreck documentary
+edmund fitzgerald, ss edmund fitzgerald, edmund fitzgerald documentary, edmund fitzgerald coast guard, edmund fitzgerald inspection, edmund fitzgerald hatch covers, edmund fitzgerald report, edmund fitzgerald 1975, what sank the edmund fitzgerald, arthur m anderson, lake superior, lake superior shipwreck, great lakes shipwrecks, great lakes freighter, november 10 1975, whitefish point, caribou island, toledo ohio, shipwreck documentary, great lakes files
 
 (Only things in the video. "Song" and "Lightfoot" are left out on purpose: the film doesn't use them.)
 
