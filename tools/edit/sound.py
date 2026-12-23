@@ -69,6 +69,27 @@ def tick(dur=0.05):
     return (np.sin(2 * np.pi * 1800 * t) * env_exp(n, 0.008)).astype(np.float32)
 
 
+def paper(dur=0.42, seed=31):
+    """A sheet sliding on a table: soft filtered noise with an uneven swell."""
+    n = int(dur * SR); t = np.arange(n) / SR; r = np.random.default_rng(seed); w = r.normal(0, 1, n)
+    w = w - np.convolve(w, np.ones(9) / 9, 'same'); w = np.convolve(w, np.ones(3) / 3, 'same')
+    e = np.sin(np.pi * np.minimum(1, t / dur)) ** 1.3 * (0.65 + 0.35 * np.sin(2 * np.pi * 9 * t + seed))
+    return (w * e).astype(np.float32)
+
+
+def pencil(dur=0.55, seed=41):
+    """A grease pencil on paper: thin noise that comes and goes with the strokes."""
+    n = int(dur * SR); t = np.arange(n) / SR; r = np.random.default_rng(seed); w = r.normal(0, 1, n)
+    w = w - np.convolve(w, np.ones(5) / 5, 'same'); e = (0.35 + 0.65 * np.abs(np.sin(2 * np.pi * 5.5 * t))) * np.minimum(1, t / 0.03) * np.minimum(1, (dur - t) / 0.12)
+    return (w * e).astype(np.float32)
+
+
+def knock(dur=0.7):
+    """A dull knock on steel, far away."""
+    n = int(dur * SR); t = np.arange(n) / SR
+    return ((np.sin(2 * np.pi * 82 * t) * env_exp(n, 0.11) + 0.5 * np.sin(2 * np.pi * 131 * t) * env_exp(n, 0.06) + 0.12 * np.random.default_rng(6).normal(0, 1, n) * env_exp(n, 0.012)) * np.minimum(1, t / 0.003)).astype(np.float32)
+
+
 def place(buf, s, t0, gain):
     i = int(t0 * SR)
     if i >= len(buf): return
@@ -119,6 +140,9 @@ def horn(dur, gain=1.0):
 
 def events(g, cfg=None):
     """Effects for a graphic: list of (seconds after its start, kind)."""
+    if cfg == 'auto':                          # the graphics kit says when paper slides and pencils mark
+        import importlib
+        return importlib.import_module(os.environ['GFX_SET']).fx(g)
     gid, d, desc = g['gid'], g['dur_final'], g['desc'].lower()
     ev = []
     if 'salute drawn as sound' in desc:        # video 11: the horn plays the bars as they light (see video11.salute)
@@ -171,7 +195,7 @@ def make(tl, V, BUILD, cfg=None, depth_T=()):
             desc = g['desc'] if own else next((s['desc'] for s in shots if s['kind'] == 'F' and s.get('img') == g.get('img')), '')
             a = amb(st, desc); last = a
         else:
-            a = (last[0] * 0.45, last[1] * 0.45, max(last[2] * 0.6, 0.25))
+            a = amb('G', g['desc']) if 'G' in AMB_RULES else (last[0] * 0.45, last[1] * 0.45, max(last[2] * 0.6, 0.25))   # 'G' rules: videos made only of graphics
         if g['kind'] == 'R' and 'single light fading' in g['desc'].lower():
             a = (0.0, 0.0, 0.15)          # "Then nothing": the storm drops out
         times.append(g['T']); wv.append(a[0]); wa.append(a[1]); ru.append(a[2])
@@ -192,7 +216,7 @@ def make(tl, V, BUILD, cfg=None, depth_T=()):
     bed += drone(n) * 0.022
 
     fx = np.zeros(n, np.float32)
-    P, B, BL, C, TK = ping(), boom(), bell_tone(), click(), tick()
+    P, B, BL, C, TK = ping(), boom(), bell_tone(), click(), tick(); PA = [paper(0.42, 31), paper(0.5, 32), paper(0.36, 33)]; PE = [pencil(0.55, 41), pencil(0.45, 42), pencil(0.65, 43)]; KN = knock(); kk = 0
     DR = drain()
     for T in depth_T:
         place(fx, DR, T - 0.2, 0.05); place(fx, TK, T, 0.025)
@@ -201,6 +225,8 @@ def make(tl, V, BUILD, cfg=None, depth_T=()):
             for dt, kind in events(g, cfg):
                 if kind.startswith('horn:'):
                     _, ln, q = kind.split(':'); place(fx, horn(float(ln)), g['T'] + dt, 0.05 if q == 'q' else 0.09); continue
+                kk += 1
+                if kind in ('paper', 'pencil', 'knock'): place(fx, PA[kk % 3] if kind == 'paper' else PE[kk % 3] if kind == 'pencil' else KN, g['T'] + dt, {'paper': 0.030, 'pencil': 0.018, 'knock': 0.10}[kind]); continue
                 place(fx, {'ping': P, 'boom': B, 'bell': BL, 'click': C, 'tick': TK}[kind], g['T'] + dt,
                       {'ping': 0.05, 'boom': 0.16, 'bell': 0.08, 'click': 0.12, 'tick': 0.03}[kind])
         elif g['kind'] == 'F' and 'church' in g['desc'].lower():
