@@ -1,28 +1,53 @@
 # Video 18: what to make next (deep research, 23 December 2026)
 
-**Status:** recommended to the owner on 23 December 2026; the title was rechecked and confirmed the same evening. Waiting for their yes before the script is written.
+**Status:** recommended to the owner on 23 December 2026. The owner asked for the title's weak point to be fixed; the new title below is the result. Waiting for their yes before the script is written.
 
 ## The pick
 
 **The German U-boat UC-97, at the bottom of Lake Michigan.** The U.S. Navy sailed her into the Great Lakes in 1919 as a war trophy, told the public she had sunk seven ships (she had sunk none), and sank her with its own guns off Chicago on 7 June 1921. The ship that fired was the former *Eastland*, the steamer that rolled over in the Chicago River in 1915 with the loss of more than 800 people.
 
-- **Title:** There's a German U-Boat at the Bottom of Lake Michigan. The Navy Put It There. (78 characters)
-- **Second title for Test & Compare:** America Sailed a German U-Boat Into Lake Michigan. It's Still Down There. (73 characters)
-- **Third:** How Did a German U-Boat End Up at the Bottom of Lake Michigan?
+- **Title:** The Navy Put a German U-Boat in Lake Michigan. Then Nobody Could Find It. (73 characters)
+- **Second title for Test & Compare:** There's a German U-Boat at the Bottom of Lake Michigan. The Navy Put It There. (78 characters)
+- **Third:** America Sailed a German U-Boat Into Lake Michigan. It's Still Down There. (73 characters)
 - **Not this one:** "Why Is There a German U-Boat at the Bottom of Lake Michigan?" A small channel used those words two weeks ago (101 views).
 - **Thumbnail ideas (real 1921 photo):** `look/thumb-idea-1-off-chicago.jpg` (OFF CHICAGO) and `look/thumb-idea-2-sunk-on-purpose.jpg` (SUNK ON PURPOSE). For the final one, also try a Flow picture: Chicago's skyline small on top, the U-boat big on the lake floor below.
 - **Say "First World War" early.** She is a 1918 boat of the Imperial German Navy, not a Nazi one. Never write "Nazi".
 
-## The title recheck (23 December, 23:25 UTC, at the owner's request)
+## The title, checked twice (23 December, 23:25 to 23:50 UTC, at the owner's request)
 
-**Confirmed: There's a German U-Boat at the Bottom of Lake Michigan. The Navy Put It There.**
+**Final: The Navy Put a German U-Boat in Lake Michigan. Then Nobody Could Find It.**
 
-- **True word by word:** German-built and surrendered in 1918; sunk in Lake Michigan and never raised; brought there and sunk by the U.S. Navy (sources 1, 2, 3, 4). The film shows all of it.
-- **Nobody uses it.** The nearest titles are "Why Is There a German U-Boat At The Bottom of Lake Michigan ?" (101 views) and "SM UC 97 : German WW1 U-Boat Wreck in Lake Michigan" (2,021).
-- **It has the shape of our own hits:** one strange thing in a named lake, then a twist, like videos 10 ("...at the Bottom of Lake Huron", 36,000) and 12 ("...Full of New Cars. Then the Lake Froze.", 37,000). Video 17 is a "What..." title, so two sentences are free to use.
-- **Wording tested on about 600 ship and lake videos from small channels (share that passed 10,000 views):** "U-Boat" 26%, "submarine" 21%; a year in the title 12%, no year 23%, so leave "1921" to the thumbnail; 61 to 100 characters 24 to 28%, up to 60 characters 16%. One statement, two statements or a question: no real difference (21 to 25%).
-- **The one weak sign:** titles about ships, lakes and drowned towns that begin "There's a..." or "There are..." rarely did well (2 of 15). Titles where a country, a state or the Navy *does* something did a little better (9 of 30, or 30%). Both groups are too small to decide, so test it: run the second title, "America Sailed a German U-Boat Into Lake Michigan. It's Still Down There.", against it in Test & Compare.
-- **Pair them:** first title with OFF CHICAGO (it adds the place); second title with SUNK ON PURPOSE (it adds what happened). SUNK ON PURPOSE with the first title says the same thing twice.
+The first choice was "There's a German U-Boat at the Bottom of Lake Michigan. The Navy Put It There." It is true and unused, but it had one weak sign: ship, lake and drowned-town titles that begin "There's a..." or "There are..." rarely did well (2 of 15 passed 10,000 views). The owner asked for a fix.
+
+**What the new title changes**
+
+- It opens with someone doing something strange, not with "There's a...".
+- It keeps "German U-Boat" and "Lake Michigan" in the first 45 characters, and it is 5 characters shorter.
+- It asks two questions, not one: why did the Navy do that, and where is she now?
+
+**True word by word**
+
+- *The Navy put her in the lake:* the U.S. Navy brought her there in 1919 and sank her on 7 June 1921 (sources 1, 2, 4).
+- *Nobody could find it:* "lost for decades" (3); "The sub's exact location was a mystery for more than 70 years" (9); a search with Navy reserve ships in 1967 failed (8); "for years no one could locate it" (15). The past tense matters: the film must say that a salvage company found her in 1992 and that one radio station still says she was never found.
+- "Put", not "sank", because "The Navy sank a German U-boat in Lake Michigan" sounds like a wartime battle.
+
+**Nobody uses it.** Nearest: "Why Is There a German U-Boat At The Bottom of Lake Michigan ?" (101 views) and "SM UC 97 : German WW1 U-Boat Wreck in Lake Michigan" (2,021).
+
+**Wording tested on 1,066 ship and lake videos from small channels**
+
+| Wording | Videos | Passed 10,000 views | Three times the channel's normal |
+|---|---|---|---|
+| All | 1,066 | 18% | 33% |
+| "nobody" or "no one" in the title | 41 | 36% | 41% |
+| A country, a state or the Navy does something | 27 | 33% | 33% |
+| A year in the title | 114 | 10% | 33% |
+| "sank" or "sunk" in the title | 76 | 5% | 30% |
+
+Read the last column first: it takes the size of the channel out. Only "nobody" is ahead on both. The year and "sank" look bad only because smaller channels use them. Many of the "nobody" hits are map videos ("Why Does Almost Nobody Live..."), so this is a good sign, not proof.
+
+**What the film must now deliver:** the search. Say in the first minute that nobody could find her for 71 years, and give the last act (1921, 1967, 1992, 2017, today) about 4 minutes.
+
+**Thumbnails:** OFF CHICAGO first (it adds the place), SUNK ON PURPOSE second (it explains "put").
 
 ## Why this: the numbers
 
@@ -167,8 +192,8 @@ In `pictures/`, shown together in `look/real-pictures.jpg`.
 | 8:00 | The show: New York to Detroit to Chicago | Crowds, a painted-up war record, a quarrel over a flag in Canada |
 | 12:00 | Worn out and taken apart in Chicago | One piece goes home with a plant manager |
 | 14:00 | The deadline, and the two ships meet | The boy with cotton in his ears |
-| 17:00 | Lost, then found? | 1967, 1992, and a radio station that says "not found" |
-| 19:30 | What is left | The steamer was scrapped. The U-boat that sank nobody is still there |
+| 16:30 | Nobody can find her | 1967 with Navy ships, 15 years of sonar, 1992, and a radio station that says "not found" |
+| 20:30 | What is left | The steamer was scrapped. The U-boat that sank nobody is still there |
 
 Length: about 20 to 22 minutes.
 
