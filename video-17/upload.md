@@ -24,42 +24,52 @@ Names on the pages are blurred. Nothing is written or stamped on the real pages 
 ## Description
 
 ```
-Ten days before the Edmund Fitzgerald sank, a Coast Guard inspector walked her deck in Toledo with a form. He marked four things: a notch, a gouge and two cracks. The morning after she was lost, the Coast Guard sealed her file "under lock and key". All 407 pages are now in the National Archives. This film opens them one by one: what the inspector found, whether any of it mattered, and why the form had no line for the one part of the ship that two federal investigations would blame, rightly or wrongly.
+Ten days before the Edmund Fitzgerald sank, a Coast Guard inspector found two cracks, a notch and a gouge around her cargo hatches. The morning after she was lost, the Coast Guard sealed her file "under lock and key".
 
-This Edmund Fitzgerald documentary follows the official investigations into her sinking: both government reports, the member who disagreed in writing, and the other theories. What sank the Edmund Fitzgerald is still disputed, and the film blames no one on board.
+This Edmund Fitzgerald documentary opens that file: 407 pages, now in the National Archives. What did they find on that deck? Did any of it matter? And why did the form have no line for the one part of the ship that two federal investigations would blame, rightly or wrongly?
 
-How this film was made: pages labelled FILE and REPORT are the real documents, with names blurred. Our own marks on them are always orange. DRAWING means drawn by us from the reports, not to scale. PHOTO means a real photograph. ILLUSTRATION means a picture made with AI tools: it shows the kind of ship and work, not the real people or moments.
+What sank the Edmund Fitzgerald is still disputed. The film follows both official investigations into her sinking, the member who disagreed in writing, and the other theories: the shoal, a giant wave, the hull. It blames no one on board.
 
 Our Great Lakes Shipwreck Atlas, a wall map and guidebook of 50 wrecks: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas
 
-0:00 Ten days left
-1:24 Four marks on a form
-3:38 The same form, four years earlier
-5:20 A crack at hatch 14
-7:28 Not as a result of this grounding
-8:47 Eleven knocks
-10:14 Three feet, three inches
-11:01 The last ten days
-12:24 Under lock and key
-13:30 The line that wasn't there
-16:43 The ones who disagreed
-19:08 The book that isn't there
+WATCH NEXT
+Something About the Edmund Fitzgerald's Wreck No Longer Makes Sense: https://youtu.be/aWo0gVdwdH8
+The Last Ship to Talk to the Edmund Fitzgerald Is in Dry Dock: https://youtu.be/FBBcBHwg0to
 
-Sources:
-U.S. Coast Guard file "SS Edmund Fitzgerald", 407 pages, National Archives at Chicago, NAID 580061499: https://catalog.archives.gov/id/580061499
+CHAPTERS
+0:00 Ten days before she sank
+1:24 Two cracks, a notch and a gouge
+3:38 The same form, four years earlier
+5:20 The crack at hatch 14: a mirror and an X-ray
+7:28 Cracks under the cargo
+8:47 Eleven knocks in fifteen years
+10:14 Allowed to sit three feet lower
+11:01 The last ten days
+12:24 The file is sealed
+13:30 The line that wasn't on the form
+16:43 The shoal, the wave, the hull: who disagreed
+19:08 The 1975 book that isn't in the file
+
+WHAT IS REAL IN THIS FILM
+FILE and REPORT: the real documents, with names blurred. The orange marks are ours.
+PHOTO: real photographs.
+DRAWING: drawn by us from the reports, and simplified.
+ILLUSTRATION: made with AI tools. These show the kind of ship and work, not the real people or moments.
+
+SOURCES
+U.S. Coast Guard file "SS Edmund Fitzgerald", National Archives at Chicago, NAID 580061499: https://catalog.archives.gov/id/580061499
 U.S. Coast Guard, Marine Board of Investigation report, 1977: https://archive.org/details/DTIC_ADA049806
-National Transportation Safety Board, Marine Accident Report NTSB-MAR-78-3, 4 May 1978 (library copy): https://webarchive.library.unt.edu/eot2008/20090814105857/http:/uscg.mil/history/WEBSHIPWRECKS/EdmundFitzgeraldNTSBReport.pdf
+National Transportation Safety Board, report NTSB-MAR-78-3, 1978 (library copy): https://webarchive.library.unt.edu/eot2008/20090814105857/http:/uscg.mil/history/WEBSHIPWRECKS/EdmundFitzgeraldNTSBReport.pdf
 Great Lakes Shipwreck Historical Society, "The Fateful Journey": https://shipwreckmuseum.com/the-fateful-journey/
 Minnesota Public Radio News, 9 November 2025: https://www.mprnews.org/story/2025/11/09/edmund-fitzgerald-shipwreck-legacy-continues-50-years-later
-Historic American Engineering Record MI-322, Soo Locks (the MacArthur Lock, 80 feet wide): https://www.loc.gov/item/mi0608/
+Historic American Engineering Record MI-322, Soo Locks: https://www.loc.gov/item/mi0608/
+Our own sums and readings: 1,428 clamps (21 covers with 68 each); eleven knocks in fifteen years; two and a half feet of water on each side of a 75-foot ship in the 80-foot MacArthur Lock; hatch 21 "reads like the same kind of joint" as the welds repaired years earlier.
 
-Our own sums and readings: 1,428 clamps (21 covers with 68 each); eleven knocks in fifteen years; two and a half feet of water on each side of a 75-foot ship in an 80-foot lock; hatch 21 "reads like the same kind of joint" as the welds repaired years earlier.
-
-Photographs:
-Unloading an ore boat in Cleveland, May 1943 (not the Fitzgerald): Jack Delano, Farm Security Administration/Office of War Information, Library of Congress, 2017878198, 2017878199 and 2017878208.
+PHOTOGRAPHS
+Unloading an ore boat in Cleveland, May 1943 (not the Fitzgerald): Jack Delano, Library of Congress, 2017878198, 2017878199 and 2017878208.
 Arthur M. Anderson at Duluth, November 1975: Gary Todd, CC0 (Wikimedia Commons).
-The MacArthur Lock at Sault Ste. Marie, June 2000: John N. Vogel, Historic American Engineering Record, Library of Congress, HAER MI-322-5.
-Photographs of the crack at hatch 14, and the X-ray report: U.S. Coast Guard file, as above.
+MacArthur Lock, June 2000: John N. Vogel, Historic American Engineering Record, Library of Congress, HAER MI-322-5.
+The crack at hatch 14, and the X-ray report: U.S. Coast Guard file, as above.
 
 #EdmundFitzgerald #GreatLakes #LakeSuperior
 ```
