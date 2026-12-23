@@ -135,4 +135,4 @@ Each folder has `upload.md` (title, description, tags, pinned comment) and `moni
 
   Use a different look for video 17.
 
-**Video 17 (22 December 2026, waiting for the owner's yes):** the Coast Guard's sealed inspection file for the *Edmund Fitzgerald* (National Archives, NAID 580061499, public domain). Everything is in `research/video-17/decision.md`: the numbers, the page-by-page facts, the film's shape, the title and the thumbnail idea. The *Tom Boy* was set aside the same day.
+**Video 17 (title agreed 23 December 2026: "What the Coast Guard Found on the Edmund Fitzgerald 10 Days Before She Sank"):** the script is final and in `video-17/` (recording document, paste text, 14 Flow prompts, sources table); it waits for the owner's voice recording and pictures, aimed at 24 December, 10 PM Nigeria time. It is built on the Coast Guard's sealed inspection file for the *Edmund Fitzgerald* (National Archives, NAID 580061499, public domain). Everything is in `research/video-17/decision.md`: the numbers, the page-by-page facts, the film's shape, the title and the thumbnail idea. The *Tom Boy* was set aside the same day.

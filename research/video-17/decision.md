@@ -1,6 +1,6 @@
 # Video 17: what to make next (deep research, 22 December 2026)
 
-**Status:** recommended, waiting for the owner's yes and title lock. A draft script exists (23 December), see below.
+**Status:** the owner agreed the title on 23 December 2026. The script is final: see `video-17/script-sources.md`.
 
 ## The pick
 
@@ -12,9 +12,9 @@
 - **Dropped:** "The Coast Guard Sealed the Edmund Fitzgerald's File. Here's What's Inside." It leaned on two weak wordings (see "The title recheck")
 - **The source:** National Archives at Chicago, Records of the U.S. Coast Guard (Record Group 26), series "Original or Initial Vessel Inspection Files" (Marine Safety office, Toledo), file unit "SS Edmund Fitzgerald", NAID 580061499, use: Unrestricted. One PDF of 407 pages, scanned in September 2025. https://catalog.archives.gov/id/580061499
 
-## The draft script (23 December, written before the owner's yes to save time)
+## Facts found while writing the script (23 December)
 
-The draft and its sources table are in `video-17/` (`script-DRAFT.docx`, `voiceover-sections.json`, `script-sources.md`). It works with either title and is **not final**. New facts found while checking it, all in the 1977 report inside the file:
+The script and its sources table are in `video-17/`. New facts found while checking it, all in the 1977 report inside the file:
 
 - **P. 150:** the lists of jobs for the 1975 to 1976 lay-up included "check all hatch covers and coamings and straighten as found necessary (No. 21 fwd. starboard side)", estimated at $2,100. Identical items were on the 1974 to 1975 lists ($1,200 estimated, about $3,800 spent). The company's representative considered nothing on them more than routine maintenance.
 - **P. 149:** in September 1974 the crew began to lift the cover of hatch 8 before all of its clamps were off; four clamps, the coaming and the cover were damaged and repaired that winter. Not used: it reads like blame.
@@ -24,7 +24,7 @@ The draft and its sources table are in `video-17/` (`script-DRAFT.docx`, `voiceo
 
 **Fairness:** Minnesota Public Radio (9 November 2025) says the hatch idea "has been largely discredited". The script says so.
 
-**Still to open:** the NTSB report of 1978. It is on a library copy of the Coast Guard's web page, `webarchive.library.unt.edu`, which needs one approval from the owner (`update_environment`).
+**The NTSB report of 1978 is now open and read in full** (the owner allowed `webarchive.library.unt.edu` on 23 December). What it added is listed in `video-17/script-sources.md`.
 
 ## Why this and not something else: the numbers
 
