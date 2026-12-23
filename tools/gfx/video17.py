@@ -770,6 +770,7 @@ def asks(cr, t, d, kv):
         cr.set_source_rgba(*DARK, 0.9 * a); rrect(cr, x, y, w + 120, 86, 10); cr.fill(); cr.set_source_rgba(*INK, a); cr.set_line_width(3.5); cr.rectangle(x + 30, y + 26, 34, 34); cr.stroke(); p = ease(seg(t, 1.5, 2.0))
         if p > 0: cr.set_source_rgba(*MARK, a); cr.set_line_width(7); cr.move_to(x + 34, y + 44); cr.line_to(x + 34 + 11 * min(1, p * 2), y + 44 + 11 * min(1, p * 2)); (cr.line_to(x + 45 + 26 * (p - 0.5) * 2, y + 55 - 36 * (p - 0.5) * 2) if p > 0.5 else None); cr.stroke()
         cr.set_source_rgba(*INK, a); font(cr, SANS, 34, True); text(cr, s_, x + 88, y + 55, 3)
+    if kv.get('_kind') == 'hatchx' and kv.get('read'): r0 = fl(kv, 'rat', 1.0); reading(cr, kv['read'], ease(seg(t, r0, r0 + 0.35)), kv.get('who', 'IT READS'), fl(kv, 'rs', 44), float(kv['ry']) if kv.get('ry') else None)
     if kv.get('qr') == 'corner': qr_corner(cr, t, d)
 
 
@@ -810,7 +811,7 @@ SHOTS = {'page': page, 'desk': desk, 'pic': pic, 'ship': ship, 'hatch5': hatch5,
 
 
 def render_spec(desc, key):
-    kind, kv = spec(desc); kv['_key'] = key; fn = SHOTS[kind]
+    kind, kv = spec(desc); kv['_key'] = key; kv['_kind'] = kind; fn = SHOTS[kind]
 
     def go(cr, t, d):
         fn(cr, t, d, kv); asks(cr, t, d, kv)

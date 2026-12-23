@@ -1434,7 +1434,7 @@
   "kind": "G",
   "style": "-",
   "cue": "and its chairman added a detail",
-  "desc": "weigh; t1=~seven; t2=~sums",
+  "desc": "weigh; t1=~seven; t2=~sums-0.3",
   "optional": false,
   "gid": "G144",
   "word": 234
@@ -1443,11 +1443,11 @@
   "sec": 10,
   "kind": "G",
   "style": "-",
-  "cue": "so go back to toledo go",
+  "cue": "go back to the thirty first of",
   "desc": "page; p=p364; a=0.5,0.52,2.0; b=0.5,0.40,1.30; line=Page 364 of 407. Toledo, 31 October 1975. Names blurred",
   "optional": false,
   "gid": "G145",
-  "word": 269
+  "word": 274
  },
  {
   "sec": 10,
@@ -1674,7 +1674,7 @@
   "kind": "G",
   "style": "-",
   "cue": "fifty years after the sinking minnesota",
-  "desc": "saying; q=\u201clargely discredited\u201d; at=~largely; qs=120; who=Minnesota Public Radio on the hatch cover theory, 9 November 2025",
+  "desc": "hatchx; mode=wet; head=THE HATCH COVER THEORY, FIFTY YEARS LATER; read=\u201clargely discredited\u201d; who=MINNESOTA PUBLIC RADIO, 9 NOVEMBER 2025; rat=~largely-0.15; rs=76; ry=690",
   "optional": false,
   "gid": "G168",
   "word": 278
@@ -1894,7 +1894,7 @@
   "kind": "G",
   "style": "-",
   "cue": "so here's my question for you",
-  "desc": "saying; q=Have you ever filled in a form|that never asked the one thing|that mattered?; at=~have; qs=84",
+  "desc": "saying; q=Have you ever filled in a form|that never asked the one thing|that mattered?; at=~have-0.6; qs=84",
   "optional": false,
   "gid": "G190",
   "word": 356
