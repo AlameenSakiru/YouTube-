@@ -73,6 +73,7 @@ Read this first. It hands the Great Lakes Files (GLF) channel over to a new chat
 | 14 | They Found a Lost Ship in Lake Huron. They Couldn't Read Her Name. (published 18 Dec) | jcsAx-YTCMo | video-14 |
 | 15 | Why Part of Niagara Falls Was Turned Off in 1969 (published 20 Dec; retitled 21 Dec) | _I1c2pV-qSM | video-15 |
 | 16 | A Hidden Current Near the Mackinac Bridge Runs Backward in Summer (published 21 Dec, about 21:34 UTC, as "Why Water Near the Mackinac Bridge Can Flow Both Ways at Once"; retitled 22 Dec) | DYspEW3eJsk | video-16 |
+| 17 | What the Coast Guard Found on the Edmund Fitzgerald 10 Days Before She Sank (published 23 Dec, about 22:35 UTC) | 7KDIVwO4eqg | video-17 |
 
 Each folder has `upload.md` (title, description, tags, pinned comment) and `monitoring.md` (the log). Public view counts are in `tracker/public-stats.csv`.
 
@@ -134,5 +135,7 @@ Each folder has `upload.md` (title, description, tags, pinned comment) and `moni
     - moving water (video 16: NOAA GLERL's modelled currents redrawn as moving trails, dark and clean, kit tools/gfx/video16.py).
 
   Use a different look for video 17.
+
+**Video 18 (proposed 23 December 2026, waiting for the owner's yes):** the German U-boat UC-97 in Lake Michigan. Title idea: "There's a German U-Boat at the Bottom of Lake Michigan. The Navy Put It There." Numbers, facts, sources, free pictures, film shape and backups are in `research/video-18/decision.md`.
 
 **Video 17 (title agreed 23 December 2026: "What the Coast Guard Found on the Edmund Fitzgerald 10 Days Before She Sank"):** the owner's recording (21:40, word for word) and all 14 Flow pictures arrived on 23 December; the film is built from `video-17/shot-plan.txt` (193 shots, 21:49 after the slow middle was cut) with `tools/gfx/video17.py` and assembled with `tools/edit/finish.py`; upload text and three thumbnails are in `video-17/upload.md` and `video-17/thumbnails/`. The first finished film (22:26) was sent to the owner on 23 December at about 21:10 UTC, and the faster second version (21:49) later the same evening, after every shot, the sound timing, the chapter joins and both QR codes were checked. It is due on 24 December, 10 PM Nigeria time. It is built on the Coast Guard's sealed inspection file for the *Edmund Fitzgerald* (National Archives, NAID 580061499, public domain). Everything is in `research/video-17/decision.md`: the numbers, the page-by-page facts, the film's shape, the title and the thumbnail idea. The *Tom Boy* was set aside the same day.
