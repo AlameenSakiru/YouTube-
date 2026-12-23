@@ -1,6 +1,6 @@
 # Video 17: what to make next (deep research, 22 December 2026)
 
-**Status:** recommended, waiting for the owner's yes and title lock.
+**Status:** recommended, waiting for the owner's yes and title lock. A draft script exists (23 December), see below.
 
 ## The pick
 
@@ -11,6 +11,20 @@
 - **Thumbnail idea:** the real note of 11 November 1975 over the ship, SEALED / AFTER SHE SANK (`look/thumb-idea-1-sealed-after-she-sank.jpg`, made by `tools/edit/thumb_v17_idea.py`; the two officers' names are blurred). The title tells what was found **before**, the picture what happened **after**. Don't use "THE NEXT DAY" with this title: it could be read as the day after the inspection
 - **Dropped:** "The Coast Guard Sealed the Edmund Fitzgerald's File. Here's What's Inside." It leaned on two weak wordings (see "The title recheck")
 - **The source:** National Archives at Chicago, Records of the U.S. Coast Guard (Record Group 26), series "Original or Initial Vessel Inspection Files" (Marine Safety office, Toledo), file unit "SS Edmund Fitzgerald", NAID 580061499, use: Unrestricted. One PDF of 407 pages, scanned in September 2025. https://catalog.archives.gov/id/580061499
+
+## The draft script (23 December, written before the owner's yes to save time)
+
+The draft and its sources table are in `video-17/` (`script-DRAFT.docx`, `voiceover-sections.json`, `script-sources.md`). It works with either title and is **not final**. New facts found while checking it, all in the 1977 report inside the file:
+
+- **P. 150:** the lists of jobs for the 1975 to 1976 lay-up included "check all hatch covers and coamings and straighten as found necessary (No. 21 fwd. starboard side)", estimated at $2,100. Identical items were on the 1974 to 1975 lists ($1,200 estimated, about $3,800 spent). The company's representative considered nothing on them more than routine maintenance.
+- **P. 149:** in September 1974 the crew began to lift the cover of hatch 8 before all of its clamps were off; four clamps, the coaming and the cover were damaged and repaired that winter. Not used: it reads like blame.
+- **P. 74:** from the fall of 1976 the Coast Guard rode on Great Lakes ships and found several that could not make their hatch covers weathertight.
+- **Pp. 77, 191 to 192:** in October 1976 it began inspections before each storm season; the list includes "hatch coamings, hatch covers". This is the new ending.
+- **P. 181:** the board thought a floating object was the most likely cause of the broken rail and vents, and called a light grounding possible.
+
+**Fairness:** Minnesota Public Radio (9 November 2025) says the hatch idea "has been largely discredited". The script says so.
+
+**Still to open:** the NTSB report of 1978. It is on a library copy of the Coast Guard's web page, `webarchive.library.unt.edu`, which needs one approval from the owner (`update_environment`).
 
 ## Why this and not something else: the numbers
 
