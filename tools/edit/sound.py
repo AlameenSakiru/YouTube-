@@ -226,7 +226,7 @@ def make(tl, V, BUILD, cfg=None, depth_T=()):
                 if kind.startswith('horn:'):
                     _, ln, q = kind.split(':'); place(fx, horn(float(ln)), g['T'] + dt, 0.05 if q == 'q' else 0.09); continue
                 kk += 1
-                if kind in ('paper', 'pencil', 'knock'): place(fx, PA[kk % 3] if kind == 'paper' else PE[kk % 3] if kind == 'pencil' else KN, g['T'] + dt, {'paper': 0.058, 'pencil': 0.027, 'knock': 0.11}[kind]); continue
+                if kind in ('paper', 'pencil', 'knock'): place(fx, PA[kk % 3] if kind == 'paper' else PE[kk % 3] if kind == 'pencil' else KN, g['T'] + dt, {'paper': 0.058, 'pencil': 0.027, 'knock': 0.19}[kind]); continue
                 place(fx, {'ping': P, 'boom': B, 'bell': BL, 'click': C, 'tick': TK}[kind], g['T'] + dt,
                       {'ping': 0.05, 'boom': 0.16, 'bell': 0.08, 'click': 0.12, 'tick': 0.03}[kind])
         elif g['kind'] == 'F' and 'church' in g['desc'].lower():

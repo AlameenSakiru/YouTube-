@@ -567,1117 +567,1077 @@ Along the bottom of the ship, under the cargo,
 ran long upright beams called keelsons.
 
 143
-00:07:39,310 --> 00:07:43,430
+00:07:39,310 --> 00:07:43,450
 They keep the bottom stiff, the way joists stiffen a floor.
 
 144
-00:07:43,480 --> 00:07:47,890
-The official report mentions cracks where those beams met the bottom of the ship,
-
-145
-00:07:47,940 --> 00:07:50,320
-in the winter of 1969.
-
-146
-00:07:50,370 --> 00:07:51,910
-The file starts earlier.
-
-147
-00:07:51,960 --> 00:07:56,000
+00:07:43,500 --> 00:07:47,540
 In July of 1963, when she was five years old,
 
-148
-00:07:56,050 --> 00:07:59,430
+145
+00:07:47,590 --> 00:07:50,970
 she rubbed the bottom near the entrance to Toledo harbor.
 
-149
-00:07:59,480 --> 00:08:04,000
+146
+00:07:51,020 --> 00:07:55,540
 An inspector went through the tanks underneath her holds, looking for the damage.
 
-150
-00:08:04,050 --> 00:08:07,300
+147
+00:07:55,590 --> 00:07:58,840
 In one of them, he found a keelson fractured at its foot.
 
-151
-00:08:07,350 --> 00:08:09,150
+148
+00:07:58,890 --> 00:08:00,690
 And then he added a line.
 
-152
-00:08:09,200 --> 00:08:12,830
+149
+00:08:00,740 --> 00:08:04,370
 "This condition was not as a result of this grounding."
 
-153
-00:08:12,880 --> 00:08:15,790
+150
+00:08:04,420 --> 00:08:07,330
 He had gone in looking for one problem, and found another.
 
-154
-00:08:15,840 --> 00:08:18,760
+151
+00:08:07,380 --> 00:08:10,300
 It was repaired in dry dock about two weeks later.
 
-155
-00:08:18,810 --> 00:08:24,380
+152
+00:08:10,350 --> 00:08:15,920
 Five years on, in December of 1968, she was in dry dock again, in Duluth.
 
-156
-00:08:24,430 --> 00:08:27,030
+153
+00:08:15,970 --> 00:08:18,570
 This is an inspector's own drawing.
 
-157
-00:08:27,080 --> 00:08:28,500
+154
+00:08:18,620 --> 00:08:20,040
 In five pairs of tanks,
 
-158
-00:08:28,550 --> 00:08:33,790
+155
+00:08:20,090 --> 00:08:25,330
 the keelsons "were fracturing immediately above the keelson to shell plating weld."
 
-159
-00:08:33,840 --> 00:08:36,190
+156
+00:08:25,380 --> 00:08:28,340
 Naval architects designed extra stiffeners.
 
-160
-00:08:36,240 --> 00:08:38,500
-Some went in that winter.
-
-161
-00:08:38,550 --> 00:08:40,940
-The notebook says the owner planned to do the rest.
-
-162
-00:08:40,990 --> 00:08:45,810
-By the winter of 1973, some of the cracking was back.
-
-163
-00:08:45,860 --> 00:08:50,450
-The report says there was less of it, and that simple rewelding was enough.
-
-164
-00:08:50,500 --> 00:08:52,360
+157
+00:08:28,390 --> 00:08:30,245
 We have to be careful here.
 
-165
-00:08:52,410 --> 00:08:54,680
+158
+00:08:30,295 --> 00:08:32,565
 The investigators knew about the keelsons,
 
-166
-00:08:54,730 --> 00:08:57,350
+159
+00:08:32,615 --> 00:08:35,270
 and didn't put them on their list of causes.
 
-167
-00:08:57,400 --> 00:08:59,430
-On the parts of the wreck they could see,
-
-168
-00:08:59,480 --> 00:09:02,570
-they found no sign of brittle steel snapping.
-
-169
-00:09:02,620 --> 00:09:05,460
+160
+00:08:35,320 --> 00:08:38,160
 So this isn't an answer to what sank her.
 
-170
-00:09:05,510 --> 00:09:08,620
+161
+00:08:38,210 --> 00:08:41,320
 But it tells you something that the form in Toledo couldn't.
 
-171
-00:09:08,670 --> 00:09:10,570
+162
+00:08:41,370 --> 00:08:43,270
 She had a history of cracks,
 
-172
-00:09:10,620 --> 00:09:15,030
+163
+00:08:43,320 --> 00:08:47,730
 in places you only saw if you went in underneath the cargo.
 
-173
-00:09:15,080 --> 00:09:16,760
+164
+00:08:47,780 --> 00:08:49,405
 And then there are the knocks.
 
-174
-00:09:16,810 --> 00:09:20,690
-1960, aground near the mouth of the Detroit River.
-
-175
-00:09:20,740 --> 00:09:24,430
-1963, the bottom again, at Toledo.
-
-176
-00:09:24,480 --> 00:09:29,000
-1968, a collision with another ship that dents her stern.
-
-177
-00:09:29,050 --> 00:09:31,240
-1969, twice.
-
-178
-00:09:31,290 --> 00:09:34,230
-Into a shipyard dock, while tugs are moving her.
-
-179
-00:09:34,280 --> 00:09:37,000
-Then aground, near the locks at the Soo.
-
-180
-00:09:37,050 --> 00:09:39,010
-1970, twice again.
-
-181
-00:09:39,060 --> 00:09:43,450
-A collision with a Canadian steamer damages eleven of her side plates,
-
-182
-00:09:43,500 --> 00:09:45,950
-pushed in by as much as nine inches.
-
-183
-00:09:46,000 --> 00:09:49,230
-Four months later, she hits a wall at the Poe Lock.
-
-184
-00:09:49,280 --> 00:09:52,980
-1971, aground, no damage found.
-
-185
-00:09:53,030 --> 00:09:56,770
-1972, she backs over her own anchor chain,
-
-186
-00:09:56,820 --> 00:09:59,620
-and damages all four blades of her propeller.
-
-187
-00:09:59,670 --> 00:10:02,480
-1973, another lock wall.
-
-188
-00:10:02,530 --> 00:10:04,980
-1974, one more.
-
-189
-00:10:05,030 --> 00:10:09,370
+165
+00:08:49,455 --> 00:08:53,989
 By our count, that's eleven knocks and groundings in fifteen years.
 
-190
-00:10:09,420 --> 00:10:14,010
+166
+00:08:54,039 --> 00:08:57,628
+1960, aground near the mouth of the Detroit River.
+
+167
+00:08:57,678 --> 00:09:01,091
+1963, the bottom again, at Toledo.
+
+168
+00:09:01,141 --> 00:09:05,322
+1968, a collision with another ship that dents her stern.
+
+169
+00:09:05,372 --> 00:09:07,396
+1969, twice.
+
+170
+00:09:07,446 --> 00:09:10,165
+Into a shipyard dock, while tugs are moving her.
+
+171
+00:09:10,215 --> 00:09:12,730
+Then aground, near the locks at the Soo.
+
+172
+00:09:12,780 --> 00:09:14,591
+1970, twice again.
+
+173
+00:09:14,641 --> 00:09:18,702
+A collision with a Canadian steamer damages eleven of her side plates,
+
+174
+00:09:18,752 --> 00:09:21,017
+pushed in by as much as nine inches.
+
+175
+00:09:21,067 --> 00:09:24,054
+Four months later, she hits a wall at the Poe Lock.
+
+176
+00:09:24,104 --> 00:09:27,526
+1971, aground, no damage found.
+
+177
+00:09:27,576 --> 00:09:31,035
+1972, she backs over her own anchor chain,
+
+178
+00:09:31,085 --> 00:09:33,674
+and damages all four blades of her propeller.
+
+179
+00:09:33,724 --> 00:09:36,322
+1973, another lock wall.
+
+180
+00:09:36,372 --> 00:09:38,888
+1974, one more.
+
+181
+00:09:38,938 --> 00:09:43,528
 We can't tell you whether that was a lot for a ship 729 feet long,
 
-191
-00:10:14,060 --> 00:10:17,080
+182
+00:09:43,578 --> 00:09:46,598
 squeezing through narrow locks trip after trip.
 
-192
-00:10:17,130 --> 00:10:20,480
+183
+00:09:46,648 --> 00:09:49,998
 The report says all the structural damage was repaired.
 
-193
-00:10:20,530 --> 00:10:22,310
+184
+00:09:50,048 --> 00:09:51,828
 But look at when.
 
-194
-00:10:22,360 --> 00:10:27,420
+185
+00:09:51,878 --> 00:09:56,938
 After the collision in 1970, temporary repairs in a few days,
 
-195
-00:10:27,470 --> 00:10:30,380
+186
+00:09:56,988 --> 00:09:59,883
 and the permanent ones due before the next season.
 
-196
-00:10:30,430 --> 00:10:36,110
-After the lock wall in 1973, permanent repairs due before the next season.
-
-197
-00:10:36,160 --> 00:10:39,530
+187
+00:09:59,933 --> 00:10:03,303
 And in October of 1975, the same again.
 
-198
-00:10:39,580 --> 00:10:41,750
+188
+00:10:03,353 --> 00:10:05,523
 Due before the next season.
 
-199
-00:10:41,800 --> 00:10:42,770
+189
+00:10:05,573 --> 00:10:06,543
 That was the rhythm.
 
-200
-00:10:42,820 --> 00:10:44,310
+190
+00:10:06,593 --> 00:10:08,083
 Sail now.
 
-201
-00:10:44,360 --> 00:10:46,410
+191
+00:10:08,133 --> 00:10:10,183
 Fix it in the winter.
 
-202
-00:10:46,460 --> 00:10:50,930
+192
+00:10:10,233 --> 00:10:14,730
 And for seventeen years, it had worked.
 
-203
-00:10:50,980 --> 00:10:54,840
+193
+00:10:14,780 --> 00:10:18,640
 There's one more change, and you'd never spot it as damage.
 
-204
-00:10:54,890 --> 00:10:56,810
+194
+00:10:18,690 --> 00:10:20,610
 When the Fitzgerald was new,
 
-205
-00:10:56,860 --> 00:11:00,550
+195
+00:10:20,660 --> 00:10:24,350
 the rules set how deep she could sit in the water in winter.
 
-206
-00:11:00,600 --> 00:11:07,600
+196
+00:10:24,400 --> 00:10:31,400
 In 1969, in 1971, and in 1973, those rules were changed.
 
-207
-00:11:07,910 --> 00:11:12,270
+197
+00:10:31,710 --> 00:10:36,070
 By her last season, she was allowed to load until her deck was three feet,
 
-208
-00:11:12,320 --> 00:11:16,460
+198
+00:10:36,120 --> 00:10:40,260
 three and a quarter inches closer to the water than when she was built.
 
-209
-00:11:16,510 --> 00:11:18,280
+199
+00:10:40,310 --> 00:10:42,080
 That isn't our sum.
 
-210
-00:11:18,330 --> 00:11:20,600
+200
+00:10:42,130 --> 00:10:44,400
 It's in the Coast Guard's own report,
 
-211
-00:11:20,650 --> 00:11:23,970
+201
+00:10:44,450 --> 00:10:47,770
 first on its list of what contributed to the loss.
 
-212
-00:11:24,020 --> 00:11:26,130
+202
+00:10:47,820 --> 00:10:49,930
 The second report names it too.
 
-213
-00:11:26,180 --> 00:11:30,360
+203
+00:10:49,980 --> 00:10:54,160
 A lower deck means more waves coming aboard.
 
-214
-00:11:30,410 --> 00:11:32,270
+204
+00:10:54,210 --> 00:10:56,070
 And the more water you have on deck,
 
-215
-00:11:32,320 --> 00:11:34,950
+205
+00:10:56,120 --> 00:10:58,750
 the more it matters what's keeping it out of the hold.
 
-216
-00:11:35,000 --> 00:11:38,120
+206
+00:10:58,800 --> 00:11:01,920
 Hold on to that.
 
-217
-00:11:38,170 --> 00:11:40,240
+207
+00:11:01,970 --> 00:11:04,040
 So that was the ship that left Toledo.
 
-218
-00:11:40,290 --> 00:11:42,090
+208
+00:11:04,090 --> 00:11:05,890
 She went back to work.
 
-219
-00:11:42,140 --> 00:11:46,980
+209
+00:11:05,940 --> 00:11:10,780
 On Sunday, the 9th of November, she was at a dock in Superior, Wisconsin.
 
-220
-00:11:47,030 --> 00:11:50,730
+210
+00:11:10,830 --> 00:11:14,530
 Loading finished at about a quarter past two in the afternoon.
 
-221
-00:11:50,780 --> 00:11:53,760
+211
+00:11:14,580 --> 00:11:17,560
 26,000 tons of iron ore pellets.
 
-222
-00:11:53,810 --> 00:11:57,440
+212
+00:11:17,610 --> 00:11:21,240
 Her crew were seen putting the hatch covers back on.
 
-223
-00:11:57,490 --> 00:12:00,610
+213
+00:11:21,290 --> 00:11:24,410
 The report says it looked like a routine departure.
 
-224
-00:12:00,660 --> 00:12:05,310
+214
+00:11:24,460 --> 00:11:29,110
 Each of those covers was a single piece of steel, lowered onto a gasket,
 
-225
-00:12:05,360 --> 00:12:08,110
+215
+00:11:29,160 --> 00:11:31,910
 and held down by 68 clamps.
 
-226
-00:12:08,160 --> 00:12:10,150
+216
+00:11:31,960 --> 00:11:33,950
 Every clamp was set by hand.
 
-227
-00:12:10,200 --> 00:12:11,000
+217
+00:11:34,000 --> 00:11:34,800
 Twenty-one hatches.
 
-228
-00:12:11,050 --> 00:12:15,490
+218
+00:11:34,850 --> 00:11:39,290
 By our sum, that's 1,428 clamps.
 
-229
-00:12:15,540 --> 00:12:19,380
+219
+00:11:39,340 --> 00:11:43,180
 By the next afternoon, she was in a severe November storm on Lake Superior.
 
-230
-00:12:19,430 --> 00:12:23,950
+220
+00:11:43,230 --> 00:11:47,750
 At about half past three, the Fitzgerald called the ship behind her,
 
-231
-00:12:24,000 --> 00:12:25,930
+221
+00:11:47,800 --> 00:11:49,730
 the Arthur M. Anderson.
 
-232
-00:12:25,980 --> 00:12:29,920
+222
+00:11:49,780 --> 00:11:53,720
 She had a fence rail down, two vents lost or damaged,
 
-233
-00:12:29,970 --> 00:12:32,260
+223
+00:11:53,770 --> 00:11:56,060
 and she was leaning to one side.
 
-234
-00:12:32,310 --> 00:12:35,310
+224
+00:11:56,110 --> 00:11:59,110
 The Anderson's captain asked if the pumps were going.
 
-235
-00:12:35,360 --> 00:12:37,910
+225
+00:11:59,160 --> 00:12:01,710
 "Yes, both of them."
 
-236
-00:12:37,960 --> 00:12:39,850
+226
+00:12:01,760 --> 00:12:03,650
 A little after seven that evening,
 
-237
-00:12:39,900 --> 00:12:42,990
+227
+00:12:03,700 --> 00:12:06,790
 the Anderson's mate asked how they were making out with their problems.
 
-238
-00:12:43,040 --> 00:12:47,260
+228
+00:12:06,840 --> 00:12:11,060
 "We are holding our own."
 
-239
-00:12:47,310 --> 00:12:49,070
+229
+00:12:11,110 --> 00:12:12,870
 Nobody ever heard from her again.
 
-240
-00:12:49,120 --> 00:12:51,610
+230
+00:12:12,920 --> 00:12:15,410
 29 men were on board.
 
-241
-00:12:51,660 --> 00:12:56,330
+231
+00:12:15,460 --> 00:12:20,130
 As far as the records show, the four repairs from Toledo were still waiting.
 
-242
-00:12:56,380 --> 00:12:57,400
+232
+00:12:20,180 --> 00:12:21,200
 They weren't late.
 
-243
-00:12:57,450 --> 00:13:00,860
+233
+00:12:21,250 --> 00:12:24,660
 They weren't due until spring.
 
-244
-00:13:00,910 --> 00:13:04,470
+234
+00:12:24,710 --> 00:12:28,270
 The next morning, ships and aircraft were still searching.
 
-245
-00:13:04,520 --> 00:13:07,380
+235
+00:12:28,320 --> 00:12:31,180
 And in the Toledo file, this was added.
 
-246
-00:13:07,430 --> 00:13:09,820
+236
+00:12:31,230 --> 00:12:33,620
 11 November 1975.
 
-247
-00:13:09,870 --> 00:13:11,080
+237
+00:12:33,670 --> 00:12:34,880
 0800.
 
-248
-00:13:11,130 --> 00:13:15,350
+238
+00:12:34,930 --> 00:12:39,150
 A telephone call between two commanders, and the order you've already heard.
 
-249
-00:13:15,400 --> 00:13:17,230
+239
+00:12:39,200 --> 00:12:41,030
 Lock and key.
 
-250
-00:13:17,280 --> 00:13:19,670
+240
+00:12:41,080 --> 00:12:43,470
 It would be easy to make that sound like a cover-up.
 
-251
-00:13:19,720 --> 00:13:21,170
+241
+00:12:43,520 --> 00:12:44,970
 It almost certainly wasn't.
 
-252
-00:13:21,220 --> 00:13:24,810
+242
+00:12:45,020 --> 00:12:48,610
 When a ship is lost, her records become evidence.
 
-253
-00:13:24,860 --> 00:13:28,330
+243
+00:12:48,660 --> 00:12:52,130
 You lock evidence up, so that nobody can change it.
 
-254
-00:13:28,380 --> 00:13:32,090
+244
+00:12:52,180 --> 00:12:55,890
 Three days later, a Coast Guard officer signed for the files,
 
-255
-00:13:32,140 --> 00:13:35,350
+245
+00:12:55,940 --> 00:12:59,150
 on their way to the board that would investigate the loss.
 
-256
-00:13:35,400 --> 00:13:36,750
+246
+00:12:59,200 --> 00:13:00,550
 This is the receipt.
 
-257
-00:13:36,800 --> 00:13:41,390
+247
+00:13:00,600 --> 00:13:05,190
 When they had served the board, it says, "the files will be returned."
 
-258
-00:13:41,440 --> 00:13:44,000
+248
+00:13:05,240 --> 00:13:07,800
 Underneath is a list of what was taken.
 
-259
-00:13:44,050 --> 00:13:46,130
+249
+00:13:07,850 --> 00:13:09,930
 The file for 1970.
 
-260
-00:13:46,180 --> 00:13:48,570
+250
+00:13:09,980 --> 00:13:12,370
 The file for 1975.
 
-261
-00:13:48,620 --> 00:13:52,610
+251
+00:13:12,420 --> 00:13:16,410
 The special examinations, going back to 1959.
 
-262
-00:13:52,660 --> 00:13:56,900
+252
+00:13:16,460 --> 00:13:20,700
 And the folder about the crack, the one marked Structural Failure.
 
-263
-00:13:56,950 --> 00:14:00,430
+253
+00:13:20,750 --> 00:13:24,230
 With the office copy, there's a small handwritten slip.
 
-264
-00:14:00,480 --> 00:14:02,920
+254
+00:13:24,280 --> 00:13:26,720
 "Keep until return of files."
 
-265
-00:14:02,970 --> 00:14:03,950
+255
+00:13:26,770 --> 00:13:27,750
 Remember that list.
 
-266
-00:14:04,000 --> 00:14:07,020
+256
+00:13:27,800 --> 00:13:30,820
 We'll need it at the end.
 
-267
-00:14:07,070 --> 00:14:10,850
+257
+00:13:30,870 --> 00:13:34,650
 There were no survivors, and nobody who had seen her go.
 
-268
-00:14:10,900 --> 00:14:16,990
+258
+00:13:34,700 --> 00:13:40,790
 The board had testimony, records, and film of the wreck, 530 feet down.
 
-269
-00:14:17,040 --> 00:14:19,690
+259
+00:13:40,840 --> 00:13:43,490
 In 1977, it reported.
 
-270
-00:14:19,740 --> 00:14:21,620
+260
+00:13:43,540 --> 00:13:45,420
 The conclusions start with a warning.
 
-271
-00:14:21,670 --> 00:14:25,430
+261
+00:13:45,470 --> 00:13:49,230
 The cause of the loss "cannot be determined."
 
-272
-00:14:25,480 --> 00:14:27,960
+262
+00:13:49,280 --> 00:13:51,760
 Then they give the most probable one.
 
-273
-00:14:28,010 --> 00:14:29,160
+263
+00:13:51,810 --> 00:13:52,960
 Water.
 
-274
-00:14:29,210 --> 00:14:34,010
+264
+00:13:53,010 --> 00:13:57,810
 The board believed it had been getting into the cargo hold since early on her last day,
 
-275
-00:14:34,060 --> 00:14:35,360
+265
+00:13:57,860 --> 00:13:59,160
 through the hatches.
 
-276
-00:14:35,410 --> 00:14:39,170
+266
+00:13:59,210 --> 00:14:02,970
 And nothing had been fitted in the hold to tell anyone it was there.
 
-277
-00:14:39,220 --> 00:14:40,460
+267
+00:14:03,020 --> 00:14:04,260
 Why the hatches?
 
-278
-00:14:40,510 --> 00:14:41,560
+268
+00:14:04,310 --> 00:14:05,360
 Because of the clamps.
 
-279
-00:14:41,610 --> 00:14:46,580
+269
+00:14:05,410 --> 00:14:10,380
 At hatch five, the camera passed sixteen of them in a row.
 
-280
-00:14:46,630 --> 00:14:48,500
+270
+00:14:10,430 --> 00:14:12,300
 Two were bent or broken.
 
-281
-00:14:48,550 --> 00:14:52,080
+271
+00:14:12,350 --> 00:14:15,880
 The other fourteen were undamaged, and open.
 
-282
-00:14:52,130 --> 00:14:55,330
+272
+00:14:15,930 --> 00:14:19,130
 The board reasoned that if the clamps had been fastened properly,
 
-283
-00:14:55,380 --> 00:15:00,030
+273
+00:14:19,180 --> 00:14:23,830
 then whatever tore the covers loose should have bent the clamps as well.
 
-284
-00:15:00,080 --> 00:15:01,480
+274
+00:14:23,880 --> 00:14:25,280
 And it went further.
 
-285
-00:15:01,530 --> 00:15:06,650
+275
+00:14:25,330 --> 00:14:30,450
 The whole system of covers, gaskets and clamps, and the way it was maintained,
 
-286
-00:15:06,700 --> 00:15:13,620
+276
+00:14:30,500 --> 00:14:37,420
 "did not provide an effective means of preventing the penetration of water into the ship in any sea condition."
 
-287
-00:15:13,670 --> 00:15:15,995
+277
+00:14:37,470 --> 00:14:39,795
 In any sea condition.
 
-288
-00:15:16,045 --> 00:15:21,070
+278
+00:14:39,845 --> 00:14:44,870
 A second federal investigation, by the National Transportation Safety Board,
 
-289
-00:15:21,120 --> 00:15:23,070
+279
+00:14:44,920 --> 00:14:46,870
 reported in 1978.
 
-290
-00:15:23,120 --> 00:15:25,570
+280
+00:14:46,920 --> 00:14:49,370
 It pictured the end differently.
 
-291
-00:15:25,620 --> 00:15:30,080
+281
+00:14:49,420 --> 00:14:53,880
 One or more of the covers had collapsed, it said, under the weight of the seas.
 
-292
-00:15:30,130 --> 00:15:32,520
+282
+00:14:53,930 --> 00:14:56,320
 But it started from the same place.
 
-293
-00:15:32,570 --> 00:15:35,130
+283
+00:14:56,370 --> 00:14:58,930
 The hatch covers "were not weathertight."
 
-294
-00:15:35,180 --> 00:15:37,140
+284
+00:14:58,980 --> 00:15:00,940
 And its chairman added a detail.
 
-295
-00:15:37,190 --> 00:15:40,320
+285
+00:15:00,990 --> 00:15:04,120
 A cover weighed about seven tons.
 
-296
-00:15:40,370 --> 00:15:42,020
+286
+00:15:04,170 --> 00:15:05,820
 Captains on the lakes, he wrote,
 
-297
-00:15:42,070 --> 00:15:44,990
+287
+00:15:05,870 --> 00:15:08,790
 believed that weight alone would keep the water out.
 
-298
-00:15:45,040 --> 00:15:47,360
+288
+00:15:08,840 --> 00:15:11,160
 The sums said it would take nearly ninety.
 
-299
-00:15:47,410 --> 00:15:48,910
+289
+00:15:11,210 --> 00:15:12,710
 So go back to Toledo.
 
-300
-00:15:48,960 --> 00:15:52,760
+290
+00:15:12,760 --> 00:15:16,560
 Go back to the 31st of October, and look at that form again.
 
-301
-00:15:52,810 --> 00:15:54,250
+291
+00:15:16,610 --> 00:15:18,050
 There's a line for the stringers.
 
-302
-00:15:54,300 --> 00:15:56,230
+292
+00:15:18,100 --> 00:15:20,030
 A line for the girders.
 
-303
-00:15:56,280 --> 00:15:56,880
+293
+00:15:20,080 --> 00:15:20,680
 Rivets.
 
-304
-00:15:56,900 --> 00:15:58,140
+294
+00:15:20,700 --> 00:15:21,940
 Drain holes.
 
-305
-00:15:58,190 --> 00:15:59,650
+295
+00:15:21,990 --> 00:15:23,450
 Winch mounts.
 
-306
-00:15:59,700 --> 00:16:01,160
+296
+00:15:23,500 --> 00:15:24,960
 Mooring bitts.
 
-307
-00:16:01,210 --> 00:16:02,230
+297
+00:15:25,010 --> 00:15:26,030
 Rails.
 
-308
-00:16:02,280 --> 00:16:05,600
+298
+00:15:26,080 --> 00:15:29,400
 And near the bottom, a line for anything unusual.
 
-309
-00:16:05,650 --> 00:16:07,700
+299
+00:15:29,450 --> 00:15:31,500
 There's no line for the hatch covers.
 
-310
-00:16:07,750 --> 00:16:10,680
+300
+00:15:31,550 --> 00:15:34,480
 There's no line for the clamps.
 
-311
-00:16:10,730 --> 00:16:12,510
+301
+00:15:34,530 --> 00:15:36,310
 The covers were off that morning.
 
-312
-00:16:12,560 --> 00:16:13,880
+302
+00:15:36,360 --> 00:15:37,680
 That was the whole point.
 
-313
-00:16:13,930 --> 00:16:16,540
+303
+00:15:37,730 --> 00:15:40,340
 With the covers off, you can see the steel underneath.
 
-314
-00:16:16,590 --> 00:16:20,700
+304
+00:15:40,390 --> 00:15:44,500
 What you can't see is whether the covers keep the water out.
 
-315
-00:16:20,750 --> 00:16:23,790
+305
+00:15:44,550 --> 00:15:47,590
 The inspector did the job on the page in front of him.
 
-316
-00:16:23,840 --> 00:16:27,900
+306
+00:15:47,640 --> 00:15:51,700
 He stood at the very openings that two investigations would blame.
 
-317
-00:16:27,950 --> 00:16:30,790
+307
+00:15:51,750 --> 00:15:54,590
 And the form never asked.
 
-318
-00:16:30,840 --> 00:16:32,580
+308
+00:15:54,640 --> 00:15:56,380
 It wasn't the only silence.
 
-319
-00:16:32,630 --> 00:16:37,210
+309
+00:15:56,430 --> 00:16:01,010
 Both reports say there were no written rules for looking after the clamps, either.
 
-320
-00:16:37,260 --> 00:16:40,020
+310
+00:16:01,060 --> 00:16:03,820
 But somebody had written the covers down.
 
-321
-00:16:40,070 --> 00:16:41,590
+311
+00:16:03,870 --> 00:16:05,390
 Just not there.
 
-322
-00:16:41,640 --> 00:16:46,140
+312
+00:16:05,440 --> 00:16:09,940
 The first report describes another list: jobs for the coming winter.
 
-323
-00:16:46,190 --> 00:16:47,630
+313
+00:16:09,990 --> 00:16:11,430
 And it quotes this one.
 
-324
-00:16:47,680 --> 00:16:52,600
+314
+00:16:11,480 --> 00:16:16,400
 "Check all hatch covers and coamings, and straighten as found necessary."
 
-325
-00:16:52,650 --> 00:16:56,070
+315
+00:16:16,450 --> 00:16:19,870
 Estimated cost, $2,100.
 
-326
-00:16:56,120 --> 00:16:59,180
+316
+00:16:19,920 --> 00:16:22,980
 The same job had been on the list the winter before.
 
-327
-00:16:59,230 --> 00:17:02,960
+317
+00:16:23,030 --> 00:16:26,760
 The company's representative told the board it was routine maintenance.
 
-328
-00:17:03,010 --> 00:17:04,250
+318
+00:16:26,810 --> 00:16:28,050
 Maybe it was.
 
-329
-00:17:04,300 --> 00:17:08,060
+319
+00:16:28,100 --> 00:16:31,860
 But there they are, on paper, with a price beside them.
 
-330
-00:17:08,110 --> 00:17:09,200
+320
+00:16:31,910 --> 00:16:33,000
 The covers.
 
-331
-00:17:09,250 --> 00:17:11,990
+321
+00:16:33,050 --> 00:16:35,790
 Waiting for winter, like everything else.
 
-332
-00:17:12,040 --> 00:17:15,030
+322
+00:16:35,840 --> 00:16:38,830
 If that stopped you for a second, tap like.
 
-333
-00:17:15,080 --> 00:17:20,350
+323
+00:16:38,880 --> 00:16:44,150
 It helps this file reach the people who have wondered about her for fifty years.
 
-334
-00:17:20,400 --> 00:17:22,430
+324
+00:16:44,200 --> 00:16:46,230
 Not everyone accepted that answer.
 
-335
-00:17:22,480 --> 00:17:25,850
+325
+00:16:46,280 --> 00:16:49,650
 One member of the second board disagreed in writing.
 
-336
-00:17:25,900 --> 00:17:29,570
+326
+00:16:49,700 --> 00:16:53,370
 He believed she had touched a shoal near Caribou Island first,
 
-337
-00:17:29,620 --> 00:17:32,120
+327
+00:16:53,420 --> 00:16:55,920
 and that everything else followed from that.
 
-338
-00:17:32,170 --> 00:17:37,730
+328
+00:16:55,970 --> 00:17:01,530
 The shipwreck museum at Whitefish Point says the lake shipping companies leaned the same way.
 
-339
-00:17:37,780 --> 00:17:41,790
+329
+00:17:01,580 --> 00:17:05,590
 And so did the captain of the Anderson, who had been watching her on radar.
 
-340
-00:17:41,840 --> 00:17:45,460
+330
+00:17:05,640 --> 00:17:09,260
 Within a day of the sinking, on a taped call to his office,
 
-341
-00:17:45,510 --> 00:17:50,310
+331
+00:17:09,310 --> 00:17:14,110
 he said he was positive she had gone over a spot marked on the chart as six fathoms.
 
-342
-00:17:50,360 --> 00:17:52,030
+332
+00:17:14,160 --> 00:17:15,830
 36 feet.
 
-343
-00:17:52,080 --> 00:17:56,710
+333
+00:17:15,880 --> 00:17:20,510
 The position he gave later, in his testimony, was well clear of it.
 
-344
-00:17:56,760 --> 00:17:59,820
+334
+00:17:20,560 --> 00:17:23,620
 Then the Canadians surveyed those waters again.
 
-345
-00:17:59,870 --> 00:18:04,780
+335
+00:17:23,670 --> 00:17:28,580
 At the spot marked six fathoms, it was 170 feet deep.
 
-346
-00:18:04,830 --> 00:18:07,485
+336
+00:17:28,630 --> 00:17:31,285
 There was no shoal there at all.
 
-347
-00:18:07,535 --> 00:18:11,010
+337
+00:17:31,335 --> 00:17:34,810
 But the same survey gave the other side something too.
 
-348
-00:18:11,060 --> 00:18:13,590
+338
+00:17:34,860 --> 00:17:37,390
 The real shoals, north of the island,
 
-349
-00:18:13,640 --> 00:18:17,530
+339
+00:17:37,440 --> 00:17:41,330
 ran about a mile further east than the Canadian chart showed.
 
-350
-00:18:17,580 --> 00:18:20,370
+340
+00:17:41,380 --> 00:17:44,170
 And the Fitzgerald had no quick way to check.
 
-351
-00:18:20,420 --> 00:18:25,230
+341
+00:17:44,220 --> 00:17:49,030
 In the inspector's book from 1970, under equipment for measuring depth,
 
-352
-00:18:25,280 --> 00:18:27,710
+342
+00:17:49,080 --> 00:17:51,510
 the electronic sounder is crossed out.
 
-353
-00:18:27,760 --> 00:18:29,020
+343
+00:17:51,560 --> 00:17:52,820
 She didn't have one.
 
-354
-00:18:29,070 --> 00:18:30,940
+344
+00:17:52,870 --> 00:17:54,740
 She wasn't required to.
 
-355
-00:18:30,990 --> 00:18:35,850
+345
+00:17:54,790 --> 00:17:59,650
 If you wanted to know how deep the water was, you lowered a weight on a line.
 
-356
-00:18:35,900 --> 00:18:39,410
+346
+00:17:59,700 --> 00:18:03,210
 Both boards looked at the shoal, and neither chose it.
 
-357
-00:18:39,460 --> 00:18:41,950
+347
+00:18:03,260 --> 00:18:05,750
 The first said a light touch was possible,
 
-358
-00:18:42,000 --> 00:18:45,700
+348
+00:18:05,800 --> 00:18:09,500
 but that she would have had to turn more than an hour late to get there.
 
-359
-00:18:45,750 --> 00:18:49,720
+349
+00:18:09,550 --> 00:18:13,520
 The second found no scrapes on the part of her bottom that could be seen.
 
-360
-00:18:49,770 --> 00:18:53,880
+350
+00:18:13,570 --> 00:18:17,680
 So the two sides never met, and the argument has never ended.
 
-361
-00:18:53,930 --> 00:18:55,610
+351
+00:18:17,730 --> 00:18:19,410
 Fifty years after the sinking,
 
-362
-00:18:55,660 --> 00:19:01,440
+352
+00:18:19,460 --> 00:18:25,240
 Minnesota Public Radio reported that the hatch cover theory had been "largely discredited."
 
-363
-00:19:01,490 --> 00:19:06,740
+353
+00:18:25,290 --> 00:18:30,540
 Other people point to the shoal, or to a giant wave, or to the hull itself.
 
-364
-00:19:06,790 --> 00:19:09,250
+354
+00:18:30,590 --> 00:18:33,050
 Nobody has proved any of it.
 
-365
-00:19:09,300 --> 00:19:12,570
+355
+00:18:33,100 --> 00:18:36,370
 But the first board also said something about the whole industry.
 
-366
-00:19:12,620 --> 00:19:18,480
+356
+00:18:36,420 --> 00:18:42,280
 It wrote of "complacency," and of "deferral of maintenance and repairs."
 
-367
-00:19:18,530 --> 00:19:24,040
+357
+00:18:42,330 --> 00:18:47,840
 Then, on the next page, it said there was no evidence of negligence by her officers,
 
-368
-00:19:24,090 --> 00:19:25,960
+358
+00:18:47,890 --> 00:18:49,760
 or that anyone in the Coast Guard,
 
-369
-00:19:26,010 --> 00:19:28,940
+359
+00:18:49,810 --> 00:18:52,740
 "or any other person," had contributed to the cause.
 
-370
-00:19:28,990 --> 00:19:31,190
+360
+00:18:52,790 --> 00:18:54,990
 And it wasn't only this ship.
 
-371
-00:19:31,240 --> 00:19:36,950
+361
+00:18:55,040 --> 00:19:00,750
 In the winter of 1976, inspectors went from boat to boat, checking hatches.
 
-372
-00:19:37,000 --> 00:19:39,850
+362
+00:19:00,800 --> 00:19:03,650
 Many times, the chairman of the second board wrote,
 
-373
-00:19:39,900 --> 00:19:45,120
+363
+00:19:03,700 --> 00:19:08,920
 the clamps were tightened until they failed, and the covers still weren't tight.
 
-374
-00:19:45,170 --> 00:19:47,270
+364
+00:19:08,970 --> 00:19:11,070
 Which brings us back to that receipt.
 
-375
-00:19:47,320 --> 00:19:50,110
+365
+00:19:11,120 --> 00:19:13,910
 The file for 1970 came home.
 
-376
-00:19:50,160 --> 00:19:51,040
+366
+00:19:13,960 --> 00:19:14,840
 It's here.
 
-377
-00:19:51,090 --> 00:19:53,540
+367
+00:19:14,890 --> 00:19:17,340
 In it, there's a small blue book,
 
-378
-00:19:53,590 --> 00:19:57,790
+368
+00:19:17,390 --> 00:19:21,590
 the kind an inspector carried through the ship for her yearly certificate.
 
-379
-00:19:57,840 --> 00:20:03,010
+369
+00:19:21,640 --> 00:19:26,810
 And on one page, under watertight integrity, there's a printed line.
 
-380
-00:20:03,060 --> 00:20:05,270
+370
+00:19:26,860 --> 00:19:29,070
 Deck openings and closures.
 
-381
-00:20:05,320 --> 00:20:06,930
+371
+00:19:29,120 --> 00:19:30,730
 Closing devices.
 
-382
-00:20:06,980 --> 00:20:08,220
+372
+00:19:30,780 --> 00:19:32,020
 Gaskets.
 
-383
-00:20:08,270 --> 00:20:10,420
+373
+00:19:32,070 --> 00:19:34,220
 Each one has a tick beside it.
 
-384
-00:20:10,470 --> 00:20:13,540
+374
+00:19:34,270 --> 00:19:37,340
 So there was a place to write it down, after all.
 
-385
-00:20:13,590 --> 00:20:15,680
+375
+00:19:37,390 --> 00:19:39,480
 Not on the form from October.
 
-386
-00:20:15,730 --> 00:20:18,270
+376
+00:19:39,530 --> 00:19:42,070
 But in the winter, in the yearly book,
 
-387
-00:20:18,320 --> 00:20:21,900
+377
+00:19:42,120 --> 00:19:45,700
 somebody was meant to check the things that keep the water out.
 
-388
-00:20:21,950 --> 00:20:25,050
+378
+00:19:45,750 --> 00:19:48,850
 There was a book like that for 1975.
 
-389
-00:20:25,100 --> 00:20:29,890
+379
+00:19:48,900 --> 00:19:53,690
 She had passed that inspection in April, seven months before she was lost.
 
-390
-00:20:29,940 --> 00:20:34,090
+380
+00:19:53,740 --> 00:19:57,890
 The American Bureau of Shipping finished its own survey the same day,
 
-391
-00:20:34,140 --> 00:20:35,910
+381
+00:19:57,940 --> 00:19:59,710
 with nothing outstanding.
 
-392
-00:20:35,960 --> 00:20:38,840
+382
+00:19:59,760 --> 00:20:02,640
 The book is on the list the officer signed for.
 
-393
-00:20:38,890 --> 00:20:41,700
+383
+00:20:02,690 --> 00:20:05,500
 It isn't in the scan.
 
-394
-00:20:41,750 --> 00:20:43,780
+384
+00:20:05,550 --> 00:20:07,580
 That doesn't mean anybody hid it.
 
-395
-00:20:43,830 --> 00:20:46,260
+385
+00:20:07,630 --> 00:20:10,060
 The board had it when they wrote their report.
 
-396
-00:20:46,310 --> 00:20:49,170
+386
+00:20:10,110 --> 00:20:12,970
 It may still be sitting with the board's own papers.
 
-397
-00:20:49,220 --> 00:20:50,750
+387
+00:20:13,020 --> 00:20:14,550
 The file doesn't say.
 
-398
-00:20:50,800 --> 00:20:53,560
+388
+00:20:14,600 --> 00:20:17,360
 What the file does have is two endings.
 
-399
-00:20:53,610 --> 00:20:57,500
+389
+00:20:17,410 --> 00:20:21,300
 In 1970, about the crack at hatch 14,
 
-400
-00:20:57,550 --> 00:21:00,570
+390
+00:20:21,350 --> 00:20:24,370
 "that the case be closed with no further action."
 
-401
-00:21:00,620 --> 00:21:05,180
+391
+00:20:24,420 --> 00:20:28,980
 And in 1977, on the last page of the report on the sinking,
 
-402
-00:21:05,230 --> 00:21:10,180
+392
+00:20:29,030 --> 00:20:33,980
 "that no further action be taken, and that this case be closed."
 
-403
-00:21:10,230 --> 00:21:13,060
+393
+00:20:34,030 --> 00:20:36,860
 Only this time, something had changed.
 
-404
-00:21:13,110 --> 00:21:17,700
+394
+00:20:36,910 --> 00:20:41,500
 In October of 1976, eleven months after she was lost,
 
-405
-00:21:17,750 --> 00:21:21,070
+395
+00:20:41,550 --> 00:20:44,870
 the Coast Guard had started a new check on Great Lakes ships.
 
-406
-00:21:21,120 --> 00:21:22,890
+396
+00:20:44,920 --> 00:20:46,690
 Just before the storm season.
 
-407
-00:21:22,940 --> 00:21:24,830
+397
+00:20:46,740 --> 00:20:48,630
 Out on the water, with the ship at work.
 
-408
-00:21:24,880 --> 00:21:30,140
+398
+00:20:48,680 --> 00:20:53,940
 And on the list of what to look at were the words that weren't on that form in Toledo.
 
-409
-00:21:30,190 --> 00:21:31,570
+399
+00:20:53,990 --> 00:20:55,370
 "Hatch coamings.
 
-410
-00:21:31,620 --> 00:21:33,770
+400
+00:20:55,420 --> 00:20:57,570
 Hatch covers."
 
-411
-00:21:33,820 --> 00:21:38,000
+401
+00:20:57,620 --> 00:21:01,800
 And at the top of the second board's list of requests was the same thing.
 
-412
-00:21:38,050 --> 00:21:40,290
+402
+00:21:01,850 --> 00:21:04,090
 Check every hatch cover.
 
-413
-00:21:40,340 --> 00:21:43,630
+403
+00:21:04,140 --> 00:21:07,430
 Before the spring, and again before the winter.
 
-414
-00:21:43,680 --> 00:21:47,530
+404
+00:21:07,480 --> 00:21:11,330
 It took the Edmund Fitzgerald to put them there.
 
-415
-00:21:47,580 --> 00:21:53,350
+405
+00:21:11,380 --> 00:21:17,150
 On the front of her folder, somebody has added one line, in thin blue pen.
 
-416
-00:21:53,400 --> 00:21:58,230
+406
+00:21:17,200 --> 00:21:22,030
 Sank, Lake Superior, 1975.
 
-417
-00:21:58,280 --> 00:21:59,980
+407
+00:21:22,080 --> 00:21:23,780
 So here's my question for you.
 
-418
-00:22:00,030 --> 00:22:04,225
+408
+00:21:23,830 --> 00:21:28,025
 Have you ever filled in a form that never asked the one thing that mattered?
 
-419
-00:22:04,275 --> 00:22:05,940
+409
+00:21:28,075 --> 00:21:29,740
 Tell me in the comments.
 
-420
-00:22:05,990 --> 00:22:08,330
+410
+00:21:29,790 --> 00:21:32,130
 And if you'd like to go down to the wreck itself,
 
-421
-00:22:08,380 --> 00:22:13,085
+411
+00:21:32,180 --> 00:21:36,885
 and the mountain hidden under Lake Superior, that film is on screen now.
