@@ -51,3 +51,13 @@ Near the Mackinac Bridge, the water can be moving toward Lake Huron and back tow
 ```
 
 Check: Mackinac (MACK-in-aw), St. Ignace (saint IG-nus), thermocline (THER-mo-kline), Helmholtz (HELM-holts), Sainte Marie (saint muh-REE), Doppler (DOP-ler).
+
+## Preview text for video 17 (23 December 2026)
+
+Use this only if the saved voice is lost and has to be designed again with the prompt above. It holds the opening and the hardest words of video 17.
+
+```
+On the last day of October, nineteen seventy-five, an ore boat is tied up at a dock in Toledo, Ohio. At hatch sixteen, a Coast Guard inspector finds a crack. Her name is the Edmund Fitzgerald. She has ten days left. In the margin, a note says "Hewlett damage." In Duluth, the keelsons were cracking near the weld. The hole was apparently mis-punched. And at the Soo, she hit a wall at the Poe Lock.
+```
+
+Check: Toledo (tuh-LEE-doe), Hewlett and Hulett (HYOO-lit), Duluth (duh-LOOTH), keelsons (KEL-sunz or KEEL-sunz), mis-punched, the Soo (SOO), Poe (POH), Caribou (CARE-uh-boo), coamings (KOH-mingz).
