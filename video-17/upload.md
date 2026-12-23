@@ -57,7 +57,7 @@ Our own sums and readings, said so in the film: 1,428 clamps (21 covers with 68 
 Photographs:
 Unloading an ore boat in Cleveland, May 1943 (not the Fitzgerald): Jack Delano, Farm Security Administration/Office of War Information, Library of Congress, 2017878198, 2017878199 and 2017878208.
 Arthur M. Anderson at Duluth, November 1975: Gary Todd, CC0 (Wikimedia Commons).
-Photographs and X-ray of the crack at hatch 14: U.S. Coast Guard file, as above.
+Photographs of the crack at hatch 14, and the X-ray report: U.S. Coast Guard file, as above.
 
 #EdmundFitzgerald #GreatLakes #LakeSuperior
 ```
