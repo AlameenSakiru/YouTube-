@@ -612,7 +612,9 @@ def image_producer(g):
 def graphic_producer(g):
     import render as R
     d = g['dur_final']
-    return lambda i: R.frame(g['gid'], i / FPS, d, i).astype(np.float32)
+    fn = lambda i: R.frame(g['gid'], i / FPS, d, i).astype(np.float32)
+    fn.raw = lambda i: R.frame(g['gid'], i / FPS, d, i)          # untouched bytes: for frames with nothing on top
+    return fn
 
 
 def producer(g):
@@ -689,11 +691,13 @@ def render_shot(job):
         else:
             ch = chapter_overlay(g['sec'], g['chapter']); ch = (ch[0][:340], ch[1][:340])
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),
-                          '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', out],
+                          '-i', '-', '-c:v', 'libx264', '-preset', os.environ.get('CLIP_PRESET', 'medium'), '-crf', os.environ.get('CLIP_CRF', '18'), '-pix_fmt', 'yuv420p', out],
                          stdin=subprocess.PIPE)
+    raw = getattr(cur, 'raw', None) if lt is None and cap is None and dep is None and g['F0'] != 0 and not g.get('last') else None
     for i in range(n):
-        a = cur(i)
         t = i / FPS
+        if raw is not None and i >= k and (ch is None or t > 4): p.stdin.write(np.ascontiguousarray(raw(i)).data); continue
+        a = cur(i)
         if lt is not None:
             al = min(1, max(0, (t - lt0) / 0.4)) * min(1, max(0, (min(g['dur_final'], lt0 + 4.9) - t) / 0.4))
             if al > 0:

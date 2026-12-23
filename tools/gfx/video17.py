@@ -119,6 +119,11 @@ def light():
     return np.clip(1.16 - 0.52 * r ** 1.6, 0.42, 1.16)[:, :, None]
 
 
+@functools.lru_cache(None)
+def lit3(k):
+    return cv2.merge([(0.90 + 0.10 * light() if k == 'page' else light())[:, :, 0].astype(np.float32)] * 3)
+
+
 @functools.lru_cache(maxsize=24)
 def page_levels(name):
     """The page at 2x (sharpened), 1x, 1/2 and 1/4 size, each with a soft transparent rim, for a shimmer-free zoom."""
@@ -145,20 +150,21 @@ def draw_page(fr, name, cx, cy, wpx, rot, a=1.0, sh=1.0):
     x0, y0 = max(0, int(q[:, 0].min()) - pad), max(0, int(q[:, 1].min()) - pad); x1, y1 = min(W, int(q[:, 0].max()) + pad), min(H, int(q[:, 1].max()) + pad)
     if x1 <= x0 or y1 <= y0: return M
     x0 -= x0 % 4; y0 -= y0 % 4; w, h = x1 - x0, y1 - y0; R = fr[y0:y1, x0:x1]; O = np.array([x0, y0], np.float64)      # work only where the page is
-    if sh > 0:
-        m = np.zeros((h // 4 + 1, w // 4 + 1), np.float32); cv2.fillPoly(m, [np.round((q - O + [off * 0.7, off]) / 4 * 16).astype(np.int32)], 1.0, cv2.LINE_AA, 4)
-        m = cv2.GaussianBlur(m, (0, 0), max(1.5, 0.010 * wpx / 4 + 1.5)); m = cv2.resize(m, (w, h), interpolation=cv2.INTER_LINEAR)
-        cv2.multiply(R, cv2.merge([1 - 0.62 * a * m] * 3), dst=R)
     x = math.log2(max(1e-6, 2 / s)) if s < 2 else 0; x = min(3, max(0, x)); k = int(x); f = x - k
     k2 = min(3, k + 1); parts = [(k, 1 - f)] + ([(k2, f)] if f > 0.06 and k2 != k else [])
     if len(parts) == 1: parts = [(k if f <= 0.5 else k2, 1.0)] if f <= 0.06 or k2 == k else parts
     if f > 0.94 and k2 != k: parts = [(k2, 1.0)]
-    acc = al = None
+    P, A8 = [], []
     for kk, wt in parts:
         L, A = lv[kk]; sc = 2 / 2 ** kk; T = np.array([[1 / sc, 0, -3 / sc], [0, 1 / sc, -3 / sc], [0, 0, 1]]); MM = (np.vstack([M, [0, 0, 1]]) @ T)[:2]; MM[:, 2] -= O
-        pp = cv2.warpAffine(L, MM, (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE).astype(np.float32); aa = cv2.warpAffine(A, MM, (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=0).astype(np.float32)
-        acc = pp * wt if acc is None else cv2.scaleAdd(pp, wt, acc); al = aa * wt if al is None else cv2.scaleAdd(aa, wt, al)
-    al3 = cv2.merge([al * (a / 255)] * 3); cv2.multiply(R, 1 - al3, dst=R); cv2.add(R, cv2.multiply(acc, al3), dst=R)
+        P.append(cv2.warpAffine(L, MM, (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)); A8.append(cv2.warpAffine(A, MM, (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=0))
+    acc = P[0] if len(P) == 1 else cv2.addWeighted(P[0], parts[0][1], P[1], parts[1][1], 0); al = A8[0] if len(P) == 1 else cv2.addWeighted(A8[0], parts[0][1], A8[1], parts[1][1], 0)
+    if a >= 1 and cv2.minMaxLoc(al)[0] >= 254: R[...] = acc; return M                                 # the page fills this part of the frame
+    if sh > 0:
+        m = np.zeros((h // 4 + 1, w // 4 + 1), np.float32); cv2.fillPoly(m, [np.round((q - O + [off * 0.7, off]) / 4 * 16).astype(np.int32)], 1.0, cv2.LINE_AA, 4)
+        m = cv2.GaussianBlur(m, (0, 0), max(1.5, 0.010 * wpx / 4 + 1.5)); m = cv2.resize(m, (w, h), interpolation=cv2.INTER_LINEAR)
+        cv2.multiply(R, cv2.merge([1 - 0.62 * a * m] * 3), dst=R)
+    al3 = cv2.merge([cv2.multiply(al, a / 255, dtype=cv2.CV_32F)] * 3); cv2.multiply(R, 1 - al3, dst=R); cv2.add(R, cv2.multiply(acc, al3, dtype=cv2.CV_32F), dst=R)
     return M
 
 
@@ -169,8 +175,8 @@ def table(dx=0.0, dy=0.0, z=1.0):
 
 
 def put(cr, fr, lit=True):
-    if lit: fr = fr * (0.90 + 0.10 * light()) if lit == 'page' else fr * light()
-    cr.set_source_surface(surf_from_rgb(np.clip(fr, 0, 255).astype(np.uint8)), 0, 0); cr.paint()
+    u = cv2.multiply(fr, lit3('page' if lit == 'page' else 'table'), dtype=cv2.CV_8U) if lit else cv2.convertScaleAbs(np.maximum(fr, 0))
+    b = cv2.cvtColor(u, cv2.COLOR_RGB2BGRA); cr.set_source_surface(cairo.ImageSurface.create_for_data(memoryview(b), cairo.FORMAT_ARGB32, W, H, W * 4), 0, 0); cr.paint()
 
 
 def tag(cr, kind, line, a=1.0):

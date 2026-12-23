@@ -6,7 +6,7 @@
 
 == 1
 G|-|on the last day of october|pic; file=video-17/images/001.jpg; z=1.02>1.12
-G|-|her hatch covers are off|pic; file=video-17/images/003.jpg; z=1.04>1.14
+G|-|her hatch covers are off|pic; file=video-17/photos/hulett-deck-1943.jpg; z=1.02>1.12; fy=0.42; kind=PHOTO; line=Unloading an ore boat, Cleveland, 1943. Not the Fitzgerald. Library of Congress
 G|-|and a coast guard inspector is|pic; file=video-17/images/002.jpg; z=1.02>1.10
 G|-|at hatch thirteen he marks|page; p=p364; a=0.46,0.68,1.20; b=0.46,0.70,1.02; hl=circle:0.165,0.668,0.245,0.716@~notch|circle:0.50,0.668,0.565,0.712@~gouge|circle:0.79,0.674,0.875,0.718@~crack|circle:0.06,0.752,0.135,0.794@~second; line=Page 364 of 407. Toledo, 31 October 1975
 G|-|then on the line for remarks|page; p=p364; a=0.46,0.64,1.02; b=0.58,0.59,0.92; m1=1.8; hl=box:0.408,0.523,0.905,0.546@~general; read=General condition satisfactory; rat=~condition; rs=62; line=Page 364 of 407. Toledo, 31 October 1975
@@ -33,7 +33,7 @@ G|-|the inspector testified that it was|page; p=p166; a=0.5,0.48,1.10; b=0.5,0.5
 G|-|beside two of the marks there's|page; p=p364; a=0.40,0.70,0.85; b=0.42,0.715,0.56; hl=circle:0.235,0.65,0.335,0.785@~hewlett|circle:0.535,0.675,0.615,0.765@~hewlett+0.5; read=Hewlett damage; rat=~hewlett; ry=820; line=Page 364 of 407
 G|-|it almost certainly means the huletts|pic; file=video-17/photos/hulett-bucket-1943.jpg; z=1.02>1.12; kind=PHOTO; line=A Hulett unloader, Cleveland, 1943. Library of Congress; qr=corner
 G|-|both men told the board later|page; p=p166; a=0.5,0.62,1.05; b=0.45,0.625,0.85; hl=key:rtyp@~typical; kind=REPORT; line=Coast Guard Marine Board, 1977, page 81
-G|-|so the inspector telephoned his office|pic; file=video-17/images/011.jpg; z=1.30>1.44; fx=0.42; fy=0.60
+G|-|so the inspector telephoned his office|pic; file=video-17/images/011.jpg; z=1.34>1.50; fx=0.33; fy=0.62
 G|-|four days later a letter went|page; p=p365; a=0.5,0.42,1.55; b=0.45,0.51,1.02; m1=6.0; hl=under:0.115,0.436,0.40@~all|under:0.115,0.476,0.86@~all+0.4|under:0.115,0.521,0.36@~all+0.8|under:0.115,0.568,0.56@~all+1.2|key:f1apr@~completed; line=Page 365 of 407. Letter to the company, 4 November 1975. Name blurred
 G|-|that letter is dated the fourth|days; on=4; to=10; m0=~six; m1=~gone; at=~six; say=6 days later, she was gone; line=Dates from the file
 G|-|before we go any further you|page; p=p142; a=0.52,0.36,1.35; b=0.55,0.32,1.10; kind=REPORT; line=The bow of the wreck, drawn for the Coast Guard's 1977 report
@@ -66,7 +66,7 @@ G|-|it's on the port side beside|ship; za=410,220; zb=410,186; marks=14@~hatch; 
 G|-|in february inspectors come aboard one|page; p=p022; a=0.5,0.5,1.65; b=0.85,0.885,0.44; m0=1.4; m1=4.6; hl=circle:0.725,0.850,0.875,0.892@~red; read=4" Fracture; rat=~red+0.3; rs=60; ry=800; line=Page 22 of 407. The inspector's notebook, 17 February 1970. Names blurred
 G|-|to find out where it started|page; p=p282; a=0.5,0.5,1.75; b=0.46,0.50,1.05; r=0.7; line=Page 282 of 407. Rivets taken out, 27 February 1970
 G|-|but that hole is so close|page; p=p292; a=0.5,0.5,1.35; b=0.33,0.80,0.78; m0=1.0; hl=circle:0.17,0.585,0.27,0.68@~camera|circle:0.18,0.72,0.31,0.86@~see; line=Page 292 of 407. A note about the photographs
-G|-|so they hold a mirror underneath|pic; file=video-17/images/006.jpg; z=1.04>1.14
+G|-|so they hold a mirror underneath|pic; file=video-17/images/006.jpg; z=1.12>1.24; fx=0.50; fy=0.44
 G|-|this is that photograph you're looking|page; p=p286; a=0.5,0.5,1.80; b=0.53,0.60,0.95; r=0.8; m1=5.5; hl=arrow:0.70,0.68,0.535,0.72@~rivet; note=The crack, seen in a mirror; nat=~mirror; line=Page 286 of 407. Photograph of 27 February 1970
 G|-|and what they saw went back|pic; file=video-03/images/041.jpg; z=1.04>1.12; line=Her launch in 1958
 G|-|the inspector wrote that the hole|page; p=p023; a=0.66,0.56,0.95; b=0.77,0.655,0.60; m1=2.2; hl=box:0.575,0.602,0.975,0.638@~was_apparently|box:0.57,0.654,0.975,0.690@~upon-0.4|box:0.575,0.703,0.69,0.737@~installation-0.2; read=was apparently mis-punched upon initial installation; rat=~was_apparently; line=Page 23 of 407. 2 March 1970
@@ -86,11 +86,11 @@ G|-|that crack had an explanation the|ship; marks=13@-1|15@-1|16@-1|21@-1|14@0.3
 G|-|along the bottom of the ship|keel; mode=what
 G|-|the official report mentions cracks where|page; p=p147; a=0.5,0.70,1.05; b=0.47,0.745,0.86; hl=key:rkeel@~cracks; kind=REPORT; line=Coast Guard Marine Board, 1977, page 62
 G|-|in july of nineteen sixty three|page; p=p257; a=0.5,0.36,1.35; b=0.46,0.50,0.98; m1=4.4; hl=box:0.40,0.488,0.875,0.520@~rubbed|box:0.03,0.518,0.63,0.550@~near; line=Page 257 of 407. 16 July 1963. Names blurred
-G|-|an inspector went through the tanks|pic; file=video-17/images/007.jpg; z=1.02>1.12
+G|-|an inspector went through the tanks|pic; file=video-17/images/007.jpg; z=1.04>1.14; fx=0.55
 G|-|in one of them he found|page; p=p258; a=0.5,0.28,1.02; b=0.5,0.285,0.90; hl=box:0.13,0.262,0.90,0.300@~keelson; line=Page 258 of 407. Names blurred
 G|-|and then he added a line|page; p=p258; a=0.5,0.36,0.98; b=0.48,0.415,0.88; hl=box:0.08,0.386,0.885,0.428@~this; read=This condition was not as a result of this grounding; rat=~this; ry=812; line=Page 258 of 407. 16 July 1963. Names blurred
 G|-|he had gone in looking for|page; p=p256; a=0.5,0.62,1.20; b=0.38,0.72,0.82; m1=5.0; hl=circle:0.06,0.695,0.51,0.815@~repaired; read=Completed at Duluth. Dry dock, 31 July 1963; rat=~repaired+0.5; who=THE NOTE SAYS; line=Page 256 of 407. Name blurred
-G|-|five years on in december of|pic; file=video-17/images/008.jpg; z=1.02>1.12
+G|-|five years on in december of|pic; file=video-17/images/008.jpg; z=1.09>1.19; fy=0.52
 G|-|this is an inspector's own drawing|page; p=p020; a=0.26,0.80,0.72; b=0.24,0.875,0.48; m1=1.8; hl=circle:0.05,0.825,0.43,0.945@~drawing-0.5; line=Page 20 of 407. The inspector's notebook, January 1970
 G|-|in five pairs of tanks the|tanks
 G|-|were fracturing immediately above the keelson|page; p=p020; a=0.30,0.58,0.80; b=0.27,0.60,0.62; hl=under:0.06,0.536,0.45@~fracturing|under:0.06,0.585,0.45@~immediately+0.3|under:0.06,0.633,0.46@~keelson|under:0.06,0.682,0.20@~weld-0.2; read=were fracturing immediately above the keelson to shell plating weld; rat=0.2; line=Page 20 of 407
@@ -143,9 +143,9 @@ G|-|nobody ever heard from her again|pic; file=video-03/images/077.jpg; z=1.02>1
 G|-|as far as the records show|page; p=p365; a=0.5,0.46,1.15; b=0.45,0.50,1.0; hl=under:0.115,0.436,0.40@~four|under:0.115,0.476,0.86@~four+0.3|under:0.115,0.521,0.36@~four+0.6|under:0.115,0.568,0.56@~four+0.9|key:f1apr@~spring-0.4; line=Page 365 of 407. Name blurred
 
 == 9
-G|-|the next morning ships and aircraft|pic; file=video-17/images/012.jpg; z=1.02>1.12
+G|-|the next morning ships and aircraft|pic; file=video-17/images/012.jpg; z=1.18>1.28; fy=0.48
 G|-|and in the toledo file this|page; p=p407; a=0.5,0.20,1.10; b=0.5,0.21,0.98; hl=under:0.31,0.052,0.68,0.052@~eleven|box:0.105,0.176,0.215,0.207@~oh_eight; line=Page 407 of 407. Names blurred
-G|-|it would be easy to make|pic; file=video-17/images/011.jpg; z=1.40>1.52; fx=0.62; fy=0.66
+G|-|it would be easy to make|pic; file=video-17/images/011.jpg; z=1.40>1.54; fx=0.55; fy=0.68
 G|-|when a ship is lost her|page; p=p001; a=0.5,0.40,1.20; b=0.45,0.28,1.0; line=The front of the folder, page 1 of 407
 G|-|three days later a coast guard|page; p=p350; a=0.5,0.34,1.55; b=0.5,0.37,1.02; m1=5.0; hl=key:fret@~files_will; read=the files will be returned; rat=~files_will; rs=56; line=Page 350 of 407. 14 November 1975. Name blurred
 G|-|underneath is a list of what|page; p=p350; a=0.5,0.50,1.02; b=0.47,0.525,0.90; hl=box:0.09,0.487,0.71,0.505@~seventy|box:0.09,0.504,0.72,0.522@~seventy_five|box:0.09,0.520,0.87,0.538@~special|box:0.09,0.537,0.88,0.572@~folder; line=Page 350 of 407. Name blurred
@@ -171,7 +171,7 @@ G|-|so go back to toledo go|page; p=p364; a=0.5,0.52,2.0; b=0.5,0.40,1.30; line=
 G|-|there's a line for the stringers|missing; at=~stringers,~girders,~rivets,~drain,~winch,~mooring,~rails,~anything; n1=~hatch_covers; n2=~clamps
 G|-|the covers were off that morning|hatchx; mode=off; s1=~see; s2=~what_you_can't
 G|-|the inspector did the job on|pic; file=video-17/images/002.jpg; z=1.02>1.10
-G|-|he stood at the very openings|pic; file=video-17/images/003.jpg; z=1.16>1.30; fy=0.62
+G|-|he stood at the very openings|pic; file=video-17/images/002.jpg; z=1.50>1.66; fx=0.82; fy=0.62
 G|-|it wasn't the only silence both|page; p=p086; a=0.5,0.54,1.05; b=0.52,0.58,0.88; hl=key:rnoreq@~no_written; kind=REPORT; line=Coast Guard Marine Board, 1977, page 5. The 1978 report says the same on page 7
 G|-|but somebody had written the covers|page; p=p150; a=0.5,0.42,1.20; b=0.5,0.475,0.92; m1=7.0; hl=key:rlist@~check; read=check all hatch covers and coamings and straighten as found necessary; rat=~check; ry=690; kind=REPORT; line=Coast Guard Marine Board, 1977, page 65
 G|-|estimated cost two thousand one hundred|page; p=p150; a=0.55,0.49,0.80; b=0.58,0.495,0.62; hl=key:r2100@~two; read=$2,100; rat=~two; rs=84; ry=720; kind=REPORT; line=Coast Guard Marine Board, 1977, page 65
@@ -188,7 +188,7 @@ G|-|the position he gave later in|page; p=n034; a=0.36,0.385,0.46; b=0.40,0.375,
 G|-|then the canadians surveyed those waters|depth; t1=~marked; t2=~a_hundred
 G|-|but the same survey gave the|page; p=p188; a=0.5,0.47,1.05; b=0.52,0.51,0.88; hl=key:rmile@~mile-0.8; kind=REPORT; line=Coast Guard Marine Board, 1977, page 103
 G|-|and the fitzgerald had no quick|page; p=p009; a=0.30,0.36,0.85; b=0.22,0.325,0.46; m0=1.5; m1=6.0; hl=circle:0.120,0.308,0.262,0.342@~crossed; read=Fathometer: crossed out; who=DEPTH SOUNDER; rat=~crossed; line=Page 9 of 407. The 1970 hull inspection book
-G|-|she wasn't required to if you|pic; file=video-17/images/013.jpg; z=1.02>1.12
+G|-|she wasn't required to if you|pic; file=video-17/images/013.jpg; z=1.09>1.19; fx=0.45; fy=0.46
 G|-|both boards looked at the shoal|page; p=p181; a=0.5,0.55,1.15; b=0.5,0.60,0.95; hl=key:rhour@~hour-0.6; kind=REPORT; line=Coast Guard Marine Board, 1977, page 96
 G|-|the second found no scrapes on|page; p=p146; a=0.52,0.40,1.10; b=0.52,0.36,0.88; kind=REPORT; line=The stern of the wreck, upside down, drawn for the 1977 report
 G|-|so the two sides never met|page; p=n034; a=0.40,0.40,0.85; b=0.42,0.42,1.25; kind=REPORT; line=The investigators' map (1978 report)
