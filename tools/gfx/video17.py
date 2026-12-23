@@ -799,8 +799,9 @@ def end(cr, t, d, kv):
     fr = table(0, 0, 1.0); draw_page(fr, 'p001', 560, 560, 1020, -3, 1.0); put(cr, fr * 0.62, True); a = ease(seg(t, 0.3, 1.0)); bw, bh = 768, 432; bx, by = W - 140 - bw, 150
     cr.set_source_rgba(*DARK, 0.88 * a); rrect(cr, bx - 14, by - 14, bw + 28, bh + 28, 8); cr.fill(); cr.set_source_rgba(*INK2, 0.8 * a); cr.set_line_width(3); cr.set_dash([14, 10]); rrect(cr, bx, by, bw, bh, 6); cr.stroke(); cr.set_dash([])
     cr.set_source_rgba(*DARK, 0.86 * a); rrect(cr, 110, 150, 760, 330, 8); cr.fill(); font(cr, SANS, 26, True); cr.set_source_rgba(*MARK, a); text(cr, 'WATCH NEXT', 158, 222, 3); font(cr, DISP, 62, True); cr.set_source_rgba(*INK, a); text(cr, 'Down to the wreck,', 156, 308); text(cr, 'and a hidden mountain', 156, 382); font(cr, SANS, 26); cr.set_source_rgba(*INK2, a); text(cr, 'Our film on the Edmund Fitzgerald', 158, 436)
-    size = 390; qx, qy = 158, 560; cr.set_source_rgba(*DARK, 0.86 * a); rrect(cr, 110, 530, 1160, 450, 8); cr.fill(); draw_qr(cr, qx, qy, size, a); x = qx + size + 50
-    font(cr, SANS, 22, True); cr.set_source_rgba(*INK2, a); text(cr, 'THE GREAT LAKES SHIPWRECK ATLAS', x, qy + 104, 1.4); font(cr, DISP, 64, True); cr.set_source_rgba(*INK, a); text(cr, '50 wrecks, one map each', x - 2, qy + 184) if False else text(cr, '50 wrecks', x - 2, qy + 184); cr.set_source_rgba(*MARK, a); cr.rectangle(x, qy + 212, 70, 6); cr.fill(); font(cr, SANS, 25); cr.set_source_rgba(*INK2, a); text(cr, 'Scan the code, or find the link', x, qy + 270); text(cr, 'in the description', x, qy + 304)
+    size = 390; qx, qy = 158, 560; cr.set_source_rgba(*DARK, 0.86 * a); rrect(cr, 110, 530, 850, 450, 8); cr.fill(); draw_qr(cr, qx, qy, size, a); x = qx + size + 46
+    font(cr, SANS, 21, True); cr.set_source_rgba(*INK2, a); text(cr, 'THE GREAT LAKES', x, qy + 76, 1.4); text(cr, 'SHIPWRECK ATLAS', x, qy + 106, 1.4); font(cr, DISP, 64, True); cr.set_source_rgba(*INK, a); text(cr, '50 wrecks', x - 2, qy + 190); cr.set_source_rgba(*MARK, a); cr.rectangle(x, qy + 218, 70, 6); cr.fill()
+    font(cr, SANS, 25); cr.set_source_rgba(*INK2, a); text(cr, 'Scan the code, or use', x, qy + 276); text(cr, 'the link in the', x, qy + 310); text(cr, 'description', x, qy + 344)
 
 
 SHOTS = {'page': page, 'desk': desk, 'pic': pic, 'ship': ship, 'hatch5': hatch5, 'loadline': loadline, 'hatchx': hatchx, 'count': count,
