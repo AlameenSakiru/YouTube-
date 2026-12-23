@@ -99,3 +99,16 @@ Title: **What the Coast Guard Found on the Edmund Fitzgerald 10 Days Before She 
 1. **Chapters 5 and 6 are lists of old damage.** They need the strongest pictures (the drawing that collects marks) or viewers will leave there.
 2. **The hatch theory is disputed.** Viewers who know the ship will say so in the comments. The opening says "rightly or wrongly", and §11 answers them in full, but only at about 17 minutes.
 3. **It is long:** about 22 minutes, against 13 to 18 for our three best films. Other channels' *Fitzgerald* films of 21 to 22 minutes did pass 300,000 views, so length alone is not the risk; a slow middle is.
+
+## Pictures used in the film (23 December)
+
+| What | Where in the film | Rights | Label on screen |
+|---|---|---|---|
+| Real pages, photographs and the X-ray envelope from the Coast Guard file (NAID 580061499), names blurred | Most of the film | U.S. federal record, unrestricted | FILE + page number |
+| Pages and drawings from the 1977 report; pages and the investigators' map from the 1978 report | Chapters 2, 5, 7 to 12 | U.S. federal work | REPORT + page number |
+| Unloading an ore boat, Cleveland, May 1943 (three colour photographs, Jack Delano) | 0:08, 1:24, 1:39, 2:32 | Library of Congress, public domain | PHOTO, "Not the Fitzgerald" or "Another ore boat" |
+| Arthur M. Anderson at Duluth, November 1975 (two photographs, Gary Todd) | 12:19, 17:37 | CC0, Wikimedia Commons | PHOTO |
+| Thirteen of the fourteen Flow pictures made by the owner (`images/`; 003 is left out, because it shows the hatches open at sea while the story is at the dock), and fourteen of our own from video 3 | Throughout | Ours | ILLUSTRATION |
+| All drawings (`tools/gfx/video17.py`) | Throughout | Ours, from the figures in the two reports | DRAWING |
+
+The sounds (paper, pencil, knocks, wind, water) are made by our own tools (`tools/edit/sound.py`); no recordings or music are used.
