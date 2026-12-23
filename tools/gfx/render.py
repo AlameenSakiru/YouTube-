@@ -65,6 +65,9 @@ elif GFX_SET == 'video15':
 elif GFX_SET == 'video16':
     import video16
     REG = video16.G
+elif GFX_SET == 'video17':
+    import video17
+    REG = video17.G
 else:
     REG = graphics.G
 
@@ -73,7 +76,7 @@ def frame(gid, t, d, i=0):
     s, cr = new_surface()
     REG[gid](cr, t, d)
     s.flush()
-    if GFX_SET == 'video16': return to_array(s)   # the clean moving-water look: no grain
+    if GFX_SET in ('video16', 'video17'): return to_array(s)   # the clean looks: no grain
     return grain(to_array(s), 0, 4)  # one still grain pattern: keeps the files small
 
 
