@@ -1,6 +1,8 @@
 # Video 17 monitoring
 
-"What the Coast Guard Found on the Edmund Fitzgerald 10 Days Before She Sank". Not published yet (due Thursday 24 December 2026, 10:00 PM Nigeria time, 21:00 UTC). See [upload.md](upload.md).
+"What the Coast Guard Found on the Edmund Fitzgerald 10 Days Before She Sank" https://youtu.be/7KDIVwO4eqg
+
+Published by the owner on Wednesday 23 December 2026 at about 22:35 UTC (11:35 PM Nigeria time), a day earlier than planned and two days after video 16. Second title for Test & Compare: "What Was Inside the Edmund Fitzgerald's Sealed File?" (see [upload.md](upload.md)).
 
 Rules: no automatic switch at 4%. Judge the Home and Suggested click rate after the first 24 hours, and prefer Test & Compare to switching by hand.
 
@@ -12,3 +14,4 @@ Rules: no automatic switch at 4%. Judge the Home and Suggested click rate after 
 
 | When (UTC) | What | Note |
 |---|---|---|
+| 2026-12-23 22:36 | **Published.** 1 public view at 1 minute. Subscribers 5,550. The thumbnail in use is not known from here | Start |
