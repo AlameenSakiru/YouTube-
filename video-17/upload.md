@@ -1,6 +1,6 @@
 # Video 17 upload details
 
-Upload the file sent in chat: **What the Coast Guard Found on the Edmund Fitzgerald 10 Days Before She Sank.mp4** (about 22:26 with the 20-second end screen). The chapter times below match the final timeline of 23 December 2026.
+Upload the file sent in chat: **What the Coast Guard Found on the Edmund Fitzgerald 10 Days Before She Sank.mp4** (about 22:26 with the 20-second end screen). 389.8 MiB, 1920 × 1080, 30 frames a second, −14 LUFS. The chapter times below match the final timeline of 23 December 2026.
 
 **Schedule (the chart):** Thursday 24 December, 10:00 PM Nigeria time (21:00 UTC).
 
