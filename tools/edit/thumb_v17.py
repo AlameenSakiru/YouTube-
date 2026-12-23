@@ -39,9 +39,9 @@ def save(im, n): im.convert('RGB').save(O + n, quality=90, optimize=True); print
 
 
 # 1
-im = cover(R + 'video-03/images/046.jpg', bright=1.16); shade(im, (0, int(H * .56), W, H), 225)
-n = Image.open(R + 'video-17/pages/p407.jpg').convert('RGB'); n = n.crop((int(n.width * .01), int(n.height * .004), int(n.width * .985), int(n.height * .325))); n = n.resize((1030, int(1030 * n.height / n.width)), Image.LANCZOS)
-n = ImageEnhance.Contrast(n).enhance(1.14).convert('RGBA').rotate(3.2, expand=True, resample=Image.BICUBIC); paste(im, n, (880, 500))
+im = cover(R + 'video-03/images/046.jpg', (0.015, 0.03, 0.985, 1.0), bright=1.18); shade(im, (0, int(H * .56), W, H), 225)
+n = Image.open(R + 'video-17/pages/p407.jpg').convert('RGB'); n = n.crop((int(n.width * .01), int(n.height * .004), int(n.width * .985), int(n.height * .325))); n = n.resize((985, int(985 * n.height / n.width)), Image.LANCZOS)
+n = ImageEnhance.Contrast(n).enhance(1.14).convert('RGBA').rotate(3.2, expand=True, resample=Image.BICUBIC); paste(im, n, (900, 512))
 words(im, 'SEALED', (44, 590), 212, WHI, 10); words(im, 'AFTER SHE SANK', (48, 820), 88, YEL, 7); save(im, 'thumb-1-sealed.jpg')
 # 2
 im = cover(R + 'video-17/images/004.jpg', (0.31, 0.09, 0.93, 0.71), bright=1.24, contrast=1.16, sat=1.2); shade(im, (int(W * .50), 0, W, H), 135, 150)
