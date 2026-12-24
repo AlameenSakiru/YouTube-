@@ -604,7 +604,7 @@
   "kind": "G",
   "style": "-",
   "cue": "in the middle of may",
-  "desc": "map; v=coast; r=coast@.3-4.6; p=newyork,New York,0,b|halifax,Halifax,3.8,r",
+  "desc": "map; v=coast; r=coast@.3-4.6; p=newyork,New York,0,l,40|halifax,Halifax,3.8,r",
   "optional": false,
   "gid": "G61",
   "word": 65
@@ -634,7 +634,7 @@
   "kind": "G",
   "style": "-",
   "cue": "lockwood took her up the",
-  "desc": "map; v=east; r=stlaw@0-2.1; p=montreal,Montreal,.9,b,40",
+  "desc": "map; v=east; r=stlaw@0-2.1; p=montreal,Montreal,.9,r,44",
   "optional": false,
   "gid": "G64",
   "word": 106
@@ -784,7 +784,7 @@
   "kind": "G",
   "style": "-",
   "cue": "a navy lieutenant told the",
-  "desc": "quote; q=\u201cShe looks her name,|the pirate of the sea.\u201d; who=A Navy lieutenant, in the Detroit papers, 1919; at=~looks-.3; qs=112",
+  "desc": "pic; file=video-18/photos/detroit-side-1919.jpg; z=1.34>1.44; fx=.66; fy=.42; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor",
   "optional": false,
   "gid": "G79",
   "word": 286
@@ -793,10 +793,20 @@
   "sec": 4,
   "kind": "G",
   "style": "-",
+  "cue": "looks her name the pirate",
+  "desc": "quote; q=\u201cShe looks her name,|the pirate of the sea.\u201d; who=A Navy lieutenant, in the Detroit papers, 1919; at=.1; qs=112",
+  "optional": false,
+  "gid": "G80",
+  "word": 294
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
   "cue": "even though she had been",
   "desc": "pic; file=video-18/photos/detroit-deck-1919.jpg; z=1.20>1.10; fy=.50; tone=cold; kind=PHOTO; line=Her deck, Detroit, 1919. University of Windsor",
   "optional": false,
-  "gid": "G80",
+  "gid": "G81",
   "word": 302
  },
  {
@@ -806,7 +816,7 @@
   "cue": "everybody had read what she'd",
   "desc": "film; clip=tower; in=12; fy=.42",
   "optional": false,
-  "gid": "G81",
+  "gid": "G82",
   "word": 320
  },
  {
@@ -816,7 +826,7 @@
   "cue": "she had sunk seven allied",
   "desc": "seven; t1=.1; sp=.20; big=Seven ships sunk; at=.2",
   "optional": false,
-  "gid": "G82",
+  "gid": "G83",
   "word": 328
  },
  {
@@ -826,7 +836,7 @@
   "cue": "one advertisement said that fifty",
   "desc": "film; clip=sink4; in=33.4; fy=.72; line=1917. A ship sunk by another U-boat, U-35. National Archives",
   "optional": false,
-  "gid": "G83",
+  "gid": "G84",
   "word": 334
  },
  {
@@ -836,7 +846,7 @@
   "cue": "people stood in line to",
   "desc": "pic; file=video-18/images/018.jpg; z=1.03>1.12",
   "optional": false,
-  "gid": "G84",
+  "gid": "G85",
   "word": 342
  },
  {
@@ -846,7 +856,7 @@
   "cue": "none of it was true",
   "desc": "seven; t1=-9; x=.35; big=Seven ships sunk; big2=None of it was true; at=-9",
   "optional": false,
-  "gid": "G85",
+  "gid": "G86",
   "word": 0
  },
  {
@@ -856,7 +866,7 @@
   "cue": "go back to the day",
   "desc": "pic; file=video-18/images/004.jpg; z=1.16>1.24; fx=.55",
   "optional": false,
-  "gid": "G86",
+  "gid": "G87",
   "word": 5
  },
  {
@@ -866,7 +876,7 @@
   "cue": "a submarine isn't ready to",
   "desc": "film; clip=gun; in=17; fy=.52",
   "optional": false,
-  "gid": "G87",
+  "gid": "G88",
   "word": 18
  },
  {
@@ -876,7 +886,7 @@
   "cue": "by the time this one",
   "desc": "war; s1=.2; s2=.9; s3=~finished; s4=~never_even; s5=~others_say",
   "optional": false,
-  "gid": "G88",
+  "gid": "G89",
   "word": 38
  },
  {
@@ -886,7 +896,7 @@
   "cue": "on the part that matters",
   "desc": "boat; mode=plain; plate=no",
   "optional": false,
-  "gid": "G89",
+  "gid": "G90",
   "word": 71
  },
  {
@@ -896,7 +906,7 @@
   "cue": "she never went on a",
   "desc": "boat; mode=plain; cap=No patrol. No ship sunk.; cs=104; cat=.1; ca=c; cy=930; kind=DRAWING",
   "optional": false,
-  "gid": "G90",
+  "gid": "G91",
   "word": 79
  },
  {
@@ -906,7 +916,7 @@
   "cue": "we haven't been able to",
   "desc": "pic; file=video-18/photos/detroit-side-1919.jpg; z=1.50>1.60; fx=.72; fy=.66; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor",
   "optional": false,
-  "gid": "G91",
+  "gid": "G92",
   "word": 91
  },
  {
@@ -916,7 +926,7 @@
   "cue": "some of the other five",
   "desc": "film; clip=sink2; in=4.2; fy=.52; line=1917. A ship sunk by another U-boat, U-35. National Archives",
   "optional": false,
-  "gid": "G92",
+  "gid": "G93",
   "word": 104
  },
  {
@@ -926,7 +936,7 @@
   "cue": "or maybe somebody looked at",
   "desc": "pic; file=video-18/images/003.jpg; z=1.02>1.12; fx=.55",
   "optional": false,
-  "gid": "G93",
+  "gid": "G94",
   "word": 124
  },
  {
@@ -936,7 +946,7 @@
   "cue": "a pirate draws a bigger",
   "desc": "pic; file=video-18/photos/detroit-flags-1919.jpg; z=1.30>1.40; fx=.52; fy=.55; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor",
   "optional": false,
-  "gid": "G94",
+  "gid": "G95",
   "word": 145
  },
  {
@@ -946,7 +956,7 @@
   "cue": "whoever it was the story",
   "desc": "pic; file=video-18/images/018.jpg; z=1.24>1.34; fx=.45",
   "optional": false,
-  "gid": "G95",
+  "gid": "G96",
   "word": 151
  },
  {
@@ -956,7 +966,7 @@
   "cue": "if you'd rather have the",
   "desc": "film; clip=lookout; in=1; fy=.30; ask=Subscribe; aat=~subscribe-.3",
   "optional": false,
-  "gid": "G96",
+  "gid": "G97",
   "word": 168
  },
  {
@@ -966,7 +976,7 @@
   "cue": "there is a ship in",
   "desc": "pic; file=video-18/images/002.jpg; z=1.28>1.40; fx=.37; fy=.50",
   "optional": false,
-  "gid": "G97",
+  "gid": "G98",
   "word": 192
  },
  {
@@ -976,7 +986,7 @@
   "cue": "the u boat was on",
   "desc": "map; v=lakes; r=lakes|huron@0-2.4; p=chicago,The gunboat,.2,l,46",
   "optional": false,
-  "gid": "G98",
+  "gid": "G99",
   "word": 214
  },
  {
@@ -986,7 +996,7 @@
   "cue": "after detroit the u boat",
   "desc": "map; v=lakes; r=lakes|huron@.3-5.4; p=detroit,Detroit,0,l|harborbeach,Harbor Beach,4.6,l",
   "optional": false,
-  "gid": "G99",
+  "gid": "G100",
   "word": 0
  },
  {
@@ -996,7 +1006,7 @@
   "cue": "on the ninth of july",
   "desc": "harbor; n=60; z=1.12; big=Harbor Beach; sub=9 July 1919",
   "optional": false,
-  "gid": "G100",
+  "gid": "G101",
   "word": 18
  },
  {
@@ -1006,18 +1016,18 @@
   "cue": "the local paper told everybody",
   "desc": "pic; file=video-18/photos/harbor-beach-1890s.jpg; z=1.03>1.10; fy=.55; tone=grey; kind=PHOTO; line=Harbor Beach, Michigan, 1890s. Library of Congress",
   "optional": false,
-  "gid": "G101",
+  "gid": "G102",
   "word": 38
  },
  {
   "sec": 6,
   "kind": "G",
   "style": "-",
-  "cue": "hardly anyone there it said",
-  "desc": "quote; q=\u201cone of these wasps of the sea \u2026|worth going miles to see\u201d; who=The Harbor Beach paper, July 1919; at=~one_of-.3; qs=96",
+  "cue": "one of these wasps of",
+  "desc": "quote; q=\u201cone of these wasps of the sea \u2026|worth going miles to see\u201d; who=The Harbor Beach paper, July 1919; at=.1; qs=96",
   "optional": false,
-  "gid": "G102",
-  "word": 45
+  "gid": "G103",
+  "word": 53
  },
  {
   "sec": 6,
@@ -1026,7 +1036,7 @@
   "cue": "they came by the hundreds",
   "desc": "harbor; n=170; z=1.3",
   "optional": false,
-  "gid": "G103",
+  "gid": "G104",
   "word": 68
  },
  {
@@ -1036,7 +1046,7 @@
   "cue": "a paper in port huron",
   "desc": "map; v=lakes; stops=24@.6-3.8; p=detroit,Detroit,0,l|chicago,Chicago,3.6,l; names=lakes; line=The stops are not exact",
   "optional": false,
-  "gid": "G104",
+  "gid": "G105",
   "word": 73
  },
  {
@@ -1046,7 +1056,7 @@
   "cue": "at the height of the",
   "desc": "crowd; plate=no; t1=.6; t2=5.4; s2=~that's_five+2.0",
   "optional": false,
-  "gid": "G105",
+  "gid": "G106",
   "word": 84
  },
  {
@@ -1056,7 +1066,7 @@
   "cue": "it was wearing her out",
   "desc": "pic; file=video-18/images/006.jpg; z=1.12>1.18; fx=.45",
   "optional": false,
-  "gid": "G106",
+  "gid": "G107",
   "word": 115
  },
  {
@@ -1066,7 +1076,7 @@
   "cue": "she was supposed to go",
   "desc": "map; v=lakes; r=lakes|huron|superior@.4-2.4; x=superior@~never-.1; p=superior,Lake Superior,99,t; names=lakes",
   "optional": false,
-  "gid": "G107",
+  "gid": "G108",
   "word": 120
  },
  {
@@ -1076,7 +1086,7 @@
   "cue": "there were too many crowds",
   "desc": "pic; file=video-18/images/018.jpg; z=1.14>1.24; fx=.55",
   "optional": false,
-  "gid": "G108",
+  "gid": "G109",
   "word": 134
  },
  {
@@ -1086,7 +1096,7 @@
   "cue": "in august she turned south",
   "desc": "map; v=michigan; r=huron|michigan@.2-6; p=milwaukee,Milwaukee,~milwaukee,l|racine,Racine,~racine,l",
   "optional": false,
-  "gid": "G109",
+  "gid": "G110",
   "word": 149
  },
  {
@@ -1096,7 +1106,7 @@
   "cue": "when she reached the lakeside",
   "desc": "pic; file=video-18/photos/milwaukee-harbor-1890s.jpg; z=1.03>1.12; fy=.45; tone=grey; kind=PHOTO; line=Milwaukee harbor, 1890s. Library of Congress",
   "optional": false,
-  "gid": "G110",
+  "gid": "G111",
   "word": 161
  },
  {
@@ -1106,7 +1116,7 @@
   "cue": "a new jersey sea serpent",
   "desc": "quote; q=\u201cA New Jersey sea serpent couldn\u2019t have caused much more excitement.\u201d; who=Chicago Daily News, 1919; qs=96",
   "optional": false,
-  "gid": "G111",
+  "gid": "G112",
   "word": 176
  },
  {
@@ -1116,7 +1126,7 @@
   "cue": "chicago had been through a",
   "desc": "pic; file=video-18/photos/michigan-boulevard-1910s.jpg; z=1.03>1.12; fy=.62; tone=grey; kind=PHOTO; line=Michigan Avenue, Chicago, about 1910. Library of Congress",
   "optional": false,
-  "gid": "G112",
+  "gid": "G113",
   "word": 187
  },
  {
@@ -1124,10 +1134,20 @@
   "kind": "G",
   "style": "-",
   "cue": "the navy's history calls her",
-  "desc": "quote; q=\u201cone of the few bright spots of an otherwise dismal 1919\u201d; who=A Navy history; at=~one_of-.3; qs=100",
+  "desc": "pic; file=video-18/photos/detroit-flags-1919.jpg; z=1.40>1.46; fx=.30; fy=.45; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor",
   "optional": false,
-  "gid": "G113",
+  "gid": "G114",
   "word": 211
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "one of the few bright",
+  "desc": "quote; q=\u201cone of the few bright spots of an otherwise dismal 1919\u201d; who=A Navy history; at=.1; qs=100",
+  "optional": false,
+  "gid": "G115",
+  "word": 217
  },
  {
   "sec": 6,
@@ -1136,7 +1156,7 @@
   "cue": "she got there in the",
   "desc": "days; from=268; n=211; m0=.3; m1=2.4; head=Days left; date=Late August 1919; sub=Chicago; dt=1.2; sat=1.6",
   "optional": false,
-  "gid": "G114",
+  "gid": "G116",
   "word": 229
  },
  {
@@ -1146,7 +1166,7 @@
   "cue": "her crew handed her over",
   "desc": "pic; file=video-18/images/003.jpg; z=1.26>1.34; fx=.42; fy=.58",
   "optional": false,
-  "gid": "G115",
+  "gid": "G117",
   "word": 245
  },
  {
@@ -1154,10 +1174,20 @@
   "kind": "G",
   "style": "-",
   "cue": "lockwood had come away impressed",
-  "desc": "quote; q=\u201cWe had much to learn from these enemy boats. Their design was better than ours.\u201d; who=Charles Lockwood; at=~we_had-.3; qs=92",
+  "desc": "pic; file=video-18/images/018.jpg; z=1.06>1.12; fx=.30; fy=.50",
   "optional": false,
-  "gid": "G116",
+  "gid": "G118",
   "word": 261
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "we had much to learn",
+  "desc": "quote; q=\u201cWe had much to learn from these enemy boats. Their design was better than ours.\u201d; who=Charles Lockwood; at=.1; qs=92",
+  "optional": false,
+  "gid": "G119",
+  "word": 266
  },
  {
   "sec": 6,
@@ -1166,7 +1196,7 @@
   "cue": "in the next war he",
   "desc": "date; big=Commander of submarines,|Pacific Fleet; bs=108; sub=Charles Lockwood, in the next war; c=ink",
   "optional": false,
-  "gid": "G117",
+  "gid": "G120",
   "word": 283
  },
  {
@@ -1176,7 +1206,7 @@
   "cue": "he moved on she stayed",
   "desc": "pic; file=video-18/images/003.jpg; z=1.08>1.02",
   "optional": false,
-  "gid": "G118",
+  "gid": "G121",
   "word": 297
  },
  {
@@ -1186,7 +1216,7 @@
   "cue": "the navy stripped her it",
   "desc": "boat; mode=strip; s1=~engines; s2=~pumps; s3=~periscopes; s4=~radio",
   "optional": false,
-  "gid": "G119",
+  "gid": "G122",
   "word": 0
  },
  {
@@ -1196,7 +1226,7 @@
   "cue": "one piece got away the",
   "desc": "dial; s1=1.4",
   "optional": false,
-  "gid": "G120",
+  "gid": "G123",
   "word": 21
  },
  {
@@ -1206,7 +1236,7 @@
   "cue": "was taken off by workers",
   "desc": "pic; file=video-18/images/019.jpg; z=1.03>1.12",
   "optional": false,
-  "gid": "G121",
+  "gid": "G124",
   "word": 38
  },
  {
@@ -1216,7 +1246,7 @@
   "cue": "it's in a navy museum",
   "desc": "pic; file=video-18/images/019.jpg; z=1.30>1.38; fx=.48; fy=.42",
   "optional": false,
-  "gid": "G122",
+  "gid": "G125",
   "word": 56
  },
  {
@@ -1226,7 +1256,7 @@
   "cue": "what was left of her",
   "desc": "pic; file=video-18/images/003.jpg; z=1.20>1.28; fx=.55; fy=.52",
   "optional": false,
-  "gid": "G123",
+  "gid": "G126",
   "word": 62
  },
  {
@@ -1236,7 +1266,7 @@
   "cue": "the navy's history says it",
   "desc": "pano; file=video-18/photos/great-lakes-station-1917.jpg; tone=grey; a=.30; b=.52; line=Great Lakes Naval Training Station, 1917. Library of Congress",
   "optional": false,
-  "gid": "G124",
+  "gid": "G127",
   "word": 78
  },
  {
@@ -1246,7 +1276,7 @@
   "cue": "others put her at grant",
   "desc": "pic; file=video-18/photos/grant-park-1910s.jpg; z=1.04>1.12; fy=.52; tone=grey; kind=PHOTO; line=Grant Park, Chicago, about 1910. Library of Congress",
   "optional": false,
-  "gid": "G125",
+  "gid": "G128",
   "word": 92
  },
  {
@@ -1256,7 +1286,7 @@
   "cue": "one chicago history has her",
   "desc": "pic; file=video-18/images/020.jpg; z=1.02>1.12",
   "optional": false,
-  "gid": "G126",
+  "gid": "G129",
   "word": 104
  },
  {
@@ -1266,7 +1296,7 @@
   "cue": "cherry avenue and weed street",
   "desc": "sign",
   "optional": false,
-  "gid": "G127",
+  "gid": "G130",
   "word": 126
  },
  {
@@ -1276,7 +1306,7 @@
   "cue": "if you'd wanted to write",
   "desc": "letter; s1=.7",
   "optional": false,
-  "gid": "G128",
+  "gid": "G131",
   "word": 131
  },
  {
@@ -1286,7 +1316,7 @@
   "cue": "the same history says the",
   "desc": "print; file=video-18/photos/field-museum-etching-1919.jpg; w=1080; rot=.8; kind=ETCHING; line=The Field Museum, by Joseph Pennell, 1919. Library of Congress",
   "optional": false,
-  "gid": "G129",
+  "gid": "G132",
   "word": 150
  },
  {
@@ -1296,7 +1326,7 @@
   "cue": "if you've been to chicago",
   "desc": "boat; mode=other; s1=~that's_a-1.6",
   "optional": false,
-  "gid": "G130",
+  "gid": "G133",
   "word": 171
  },
  {
@@ -1306,7 +1336,7 @@
   "cue": "in march of nineteen twenty",
   "desc": "days; from=68; n=0; m0=.2; m1=2.2; c=red; head=Days left; date=23 March 1920; dt=1.6",
   "optional": false,
-  "gid": "G131",
+  "gid": "G134",
   "word": 196
  },
  {
@@ -1316,7 +1346,7 @@
   "cue": "nobody came and we haven't",
   "desc": "pic; file=video-18/images/020.jpg; z=1.30>1.22; fx=.36; fy=.56",
   "optional": false,
-  "gid": "G132",
+  "gid": "G135",
   "word": 205
  },
  {
@@ -1326,7 +1356,7 @@
   "cue": "she got one more summer",
   "desc": "pic; file=video-18/images/020.jpg; z=1.10>1.04; fx=.55",
   "optional": false,
-  "gid": "G133",
+  "gid": "G136",
   "word": 0
  },
  {
@@ -1336,7 +1366,7 @@
   "cue": "the peace treaty had set",
   "desc": "print; file=video-18/photos/versailles-1919.jpg; w=1240; rot=.6; kind=PHOTO; line=Leslie\u2019s, July 1919. Library of Congress",
   "optional": false,
-  "gid": "G134",
+  "gid": "G137",
   "word": 15
  },
  {
@@ -1346,7 +1376,7 @@
   "cue": "the first of july nineteen",
   "desc": "date; big=1 July 1921; sub=The last day allowed",
   "optional": false,
-  "gid": "G135",
+  "gid": "G138",
   "word": 31
  },
  {
@@ -1356,7 +1386,7 @@
   "cue": "the other five u boats",
   "desc": "six; t1=.1; go=~sunk_in-.4; hi=99",
   "optional": false,
-  "gid": "G136",
+  "gid": "G139",
   "word": 38
  },
  {
@@ -1366,7 +1396,7 @@
   "cue": "this one couldn't follow them",
   "desc": "map; v=lakes; v2=out; z0=.4; z1=6.5; r=home@1-7.4; p=chicago,Chicago,0,b,46; big=No way back; bx=1500; by=930; bs=80; at=~no_condition; names=none",
   "optional": false,
-  "gid": "G137",
+  "gid": "G140",
   "word": 68
  },
  {
@@ -1374,10 +1404,20 @@
   "kind": "G",
   "style": "-",
   "cue": "so that's the answer there's",
-  "desc": "answer; s1=~promised; s2=~no_engines; s3=~no_way",
+  "desc": "pic; file=video-18/images/023.jpg; z=1.06>1.18; fx=.50; fy=.62",
   "optional": false,
-  "gid": "G138",
+  "gid": "G141",
   "word": 95
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "because the navy had promised",
+  "desc": "answer; s1=.25; s2=~no_engines; s3=~no_way",
+  "optional": false,
+  "gid": "G142",
+  "word": 107
  },
  {
   "sec": 8,
@@ -1386,7 +1426,7 @@
   "cue": "we haven't found the order",
   "desc": "desk",
   "optional": false,
-  "gid": "G139",
+  "gid": "G143",
   "word": 134
  },
  {
@@ -1396,7 +1436,7 @@
   "cue": "all they needed was a",
   "desc": "pic; file=video-18/images/002.jpg; z=1.04>1.14",
   "optional": false,
-  "gid": "G140",
+  "gid": "G144",
   "word": 148
  },
  {
@@ -1406,7 +1446,7 @@
   "cue": "with four inch guns and",
   "desc": "pic; file=video-18/photos/herald-gunners-1921.jpg; z=1.24>1.34; fx=.30; fy=.45; tone=cold; kind=PHOTO; line=A four-inch gun on the Wilmette, 1921. New York Herald",
   "optional": false,
-  "gid": "G141",
+  "gid": "G145",
   "word": 162
  },
  {
@@ -1416,7 +1456,7 @@
   "cue": "she was called the wilmette",
   "desc": "two; mode=name; s1=.1; s2=99",
   "optional": false,
-  "gid": "G142",
+  "gid": "G146",
   "word": 173
  },
  {
@@ -1426,7 +1466,7 @@
   "cue": "the navy had given her",
   "desc": "two; mode=birth; s1=.3; s2=~in_hamburg; s3=~in_hamburg+1.8",
   "optional": false,
-  "gid": "G143",
+  "gid": "G147",
   "word": 0
  },
  {
@@ -1436,7 +1476,7 @@
   "cue": "the two of them were",
   "desc": "pic; file=video-18/images/014.jpg; z=1.02>1.12",
   "optional": false,
-  "gid": "G144",
+  "gid": "G148",
   "word": 23
  },
  {
@@ -1444,10 +1484,20 @@
   "kind": "G",
   "style": "-",
   "cue": "the navy's record says that",
-  "desc": "quote; q=\u201csaw no combat service\u201d; who=The Navy\u2019s record of the Wilmette; at=~saw-.3; qs=112",
+  "desc": "pic; file=video-18/images/002.jpg; z=1.56>1.64; fx=.32; fy=.58",
   "optional": false,
-  "gid": "G145",
+  "gid": "G149",
   "word": 47
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "saw no combat service",
+  "desc": "quote; q=\u201csaw no combat service\u201d; who=The Navy\u2019s record of the Wilmette; at=.05; qs=112",
+  "optional": false,
+  "gid": "G150",
+  "word": 54
  },
  {
   "sec": 9,
@@ -1456,7 +1506,7 @@
   "cue": "before that she was a",
   "desc": "pic; file=video-18/images/012.jpg; z=1.02>1.08",
   "optional": false,
-  "gid": "G146",
+  "gid": "G151",
   "word": 58
  },
  {
@@ -1466,7 +1516,7 @@
   "cue": "she was built at port",
   "desc": "steam; big=Port Huron, 1903; sub=For fruit, and people on their summer days out",
   "optional": false,
-  "gid": "G147",
+  "gid": "G152",
   "word": 65
  },
  {
@@ -1476,7 +1526,7 @@
   "cue": "on the twenty fourth of",
   "desc": "pic; file=video-18/images/013.jpg; z=1.02>1.12",
   "optional": false,
-  "gid": "G148",
+  "gid": "G153",
   "word": 86
  },
  {
@@ -1486,7 +1536,7 @@
   "cue": "that morning more than two",
   "desc": "pic; file=video-18/images/013.jpg; z=1.26>1.36; fx=.42; fy=.44",
   "optional": false,
-  "gid": "G149",
+  "gid": "G154",
   "word": 108
  },
  {
@@ -1496,7 +1546,7 @@
   "cue": "she never got out of",
   "desc": "pic; file=video-18/photos/eastland-1915.jpg; z=1.18>1.06; fx=.58; fy=.55; tone=warm; kind=PHOTO; line=Chicago River, 24 July 1915. Library of Congress",
   "optional": false,
-  "gid": "G150",
+  "gid": "G155",
   "word": 123
  },
  {
@@ -1506,7 +1556,7 @@
   "cue": "her name was the eastland",
   "desc": "two; mode=name; s1=-9; s2=.1; n1=",
   "optional": false,
-  "gid": "G151",
+  "gid": "G156",
   "word": 143
  },
  {
@@ -1516,7 +1566,7 @@
   "cue": "it's still the deadliest shipwreck",
   "desc": "pic; file=video-18/photos/eastland-1915.jpg; z=1.02>1.12; fx=.60; fy=.60; tone=warm; kind=PHOTO; line=The Eastland, Chicago, July 1915. Library of Congress",
   "optional": false,
-  "gid": "G152",
+  "gid": "G157",
   "word": 148
  },
  {
@@ -1526,7 +1576,7 @@
   "cue": "they raised her the navy",
   "desc": "pic; file=video-18/images/014.jpg; z=1.22>1.32; fx=.60; fy=.55",
   "optional": false,
-  "gid": "G153",
+  "gid": "G158",
   "word": 167
  },
  {
@@ -1536,7 +1586,7 @@
   "cue": "she never quite stopped being",
   "desc": "pic; file=video-18/images/002.jpg; z=1.20>1.26; fx=.40; fy=.52",
   "optional": false,
-  "gid": "G154",
+  "gid": "G159",
   "word": 183
  },
  {
@@ -1546,7 +1596,7 @@
   "cue": "ernie pyle who would become",
   "desc": "pic; file=video-18/photos/herald-gunners-1921.jpg; z=1.04>1.12; fx=.60; tone=warm; kind=PHOTO; line=On board the Wilmette, 1921. New York Herald",
   "optional": false,
-  "gid": "G155",
+  "gid": "G160",
   "word": 190
  },
  {
@@ -1554,9 +1604,9 @@
   "kind": "G",
   "style": "-",
   "cue": "the ship he wrote once",
-  "desc": "quote; q=\u201conce in a while felt as though it wanted to lie down in the water\u201d; who=Ernie Pyle; at=~once-.3; qs=92",
+  "desc": "quote; q=\u201conce in a while felt as though it wanted to lie down in the water\u201d; who=Ernie Pyle; at=.15; qs=92",
   "optional": false,
-  "gid": "G156",
+  "gid": "G161",
   "word": 208
  },
  {
@@ -1566,7 +1616,7 @@
   "cue": "the u boat had been",
   "desc": "pic; file=video-18/photos/herald-tow-1921.jpg; z=1.12>1.03; fy=.42; tone=cold; kind=PHOTO; line=UC-97 under tow. New York Herald, 19 June 1921",
   "optional": false,
-  "gid": "G157",
+  "gid": "G162",
   "word": 0
  },
  {
@@ -1576,7 +1626,7 @@
   "cue": "the wilmette's log says she",
   "desc": "map; v=chicago; r=last@.5-5; p=chicago,Chicago,0,l,54; names=chicago; line=The place is approximate; big=8:17 in the morning; bx=1010; by=640; bs=72; al=l; at=~seventeen",
   "optional": false,
-  "gid": "G158",
+  "gid": "G163",
   "word": 10
  },
  {
@@ -1586,7 +1636,7 @@
   "cue": "before noon she had the",
   "desc": "pic; file=video-18/images/002.jpg; z=1.10>1.18; fx=.58; fy=.55",
   "optional": false,
-  "gid": "G159",
+  "gid": "G164",
   "word": 23
  },
  {
@@ -1596,7 +1646,7 @@
   "cue": "on board were naval reservists",
   "desc": "pic; file=video-18/images/021.jpg; z=1.02>1.10",
   "optional": false,
-  "gid": "G160",
+  "gid": "G165",
   "word": 35
  },
  {
@@ -1606,7 +1656,7 @@
   "cue": "this picture shows two of",
   "desc": "pic; file=video-18/photos/herald-gunners-1921.jpg; z=1.02>1.08; tone=cold; kind=PHOTO; line=On board the Wilmette, June 1921. New York Herald",
   "optional": false,
-  "gid": "G161",
+  "gid": "G166",
   "word": 49
  },
  {
@@ -1616,7 +1666,7 @@
   "cue": "and they had been in",
   "desc": "pic; file=video-18/photos/herald-gunners-1921.jpg; z=1.34>1.46; fx=.52; fy=.36; tone=cold; kind=PHOTO; line=On board the Wilmette, June 1921. New York Herald",
   "optional": false,
-  "gid": "G162",
+  "gid": "G167",
   "word": 62
  },
  {
@@ -1626,7 +1676,7 @@
   "cue": "that missile missed said the",
   "desc": "news; p=herald-1921-06-19-p55; a=.753,.930,.42; b=.753,.934,.40; hl=box:.7232,.9562,.7925,.9612@.2; read=\u201cThat missile missed\u201d; rat=.2; rs=72; ry=210; who=New York Herald, 19 June 1921; line=New York Herald, 19 June 1921. Library of Congress",
   "optional": false,
-  "gid": "G163",
+  "gid": "G168",
   "word": 82
  },
  {
@@ -1636,7 +1686,7 @@
   "cue": "willard and his father were",
   "desc": "pic; file=video-18/images/001.jpg; z=1.10>1.20; fx=.52; fy=.58",
   "optional": false,
-  "gid": "G164",
+  "gid": "G169",
   "word": 90
  },
  {
@@ -1646,7 +1696,7 @@
   "cue": "they stood on a big",
   "desc": "pic; file=video-18/images/001.jpg; z=1.42>1.52; fx=.46; fy=.88",
   "optional": false,
-  "gid": "G165",
+  "gid": "G170",
   "word": 113
  },
  {
@@ -1656,7 +1706,7 @@
   "cue": "and at every shot his",
   "desc": "pic; file=video-18/images/021.jpg; z=1.20>1.28; fx=.50; fy=.62; gun=.5",
   "optional": false,
-  "gid": "G166",
+  "gid": "G171",
   "word": 125
  },
  {
@@ -1666,7 +1716,7 @@
   "cue": "the heat was intense because",
   "desc": "pic; file=video-18/images/001.jpg; z=1.42>1.50; fx=.47; fy=.46",
   "optional": false,
-  "gid": "G167",
+  "gid": "G172",
   "word": 136
  },
  {
@@ -1676,7 +1726,7 @@
   "cue": "shell after shell went into",
   "desc": "pic; file=video-18/images/021.jpg; z=1.24>1.36; fx=.64; fy=.36; gun=.1,1.3,2.4",
   "optional": false,
-  "gid": "G168",
+  "gid": "G173",
   "word": 148
  },
  {
@@ -1686,7 +1736,7 @@
   "cue": "she went down nose first",
   "desc": "pic; file=video-18/images/022.jpg; z=1.02>1.14",
   "optional": false,
-  "gid": "G169",
+  "gid": "G174",
   "word": 156
  },
  {
@@ -1696,7 +1746,7 @@
   "cue": "one newspaper said less than",
   "desc": "news; p=tribune-1921-06-08-p1; a=.56,.936,.20; b=.56,.938,.155; hl=box:.5010,.9303,.5662,.9348@.3; line=New York Tribune, 8 June 1921. Library of Congress",
   "optional": false,
-  "gid": "G170",
+  "gid": "G175",
   "word": 176
  },
  {
@@ -1706,7 +1756,7 @@
   "cue": "the wisconsin marine historical society",
   "desc": "pic; file=video-18/images/002.jpg; z=1.34>1.24; fx=.38; fy=.52",
   "optional": false,
-  "gid": "G171",
+  "gid": "G176",
   "word": 186
  },
  {
@@ -1716,7 +1766,7 @@
   "cue": "her enemy was an empty",
   "desc": "pic; file=video-18/images/003.jpg; z=1.06>1.14; fx=.48",
   "optional": false,
-  "gid": "G172",
+  "gid": "G177",
   "word": 202
  },
  {
@@ -1726,7 +1776,7 @@
   "cue": "by the first promise the",
   "desc": "days; from=0; n=441; m0=.2; m1=2.0; c=red; head=Days late; date=The first promise; dt=1.4; sub=23 March 1920; sat=1.8",
   "optional": false,
-  "gid": "G173",
+  "gid": "G178",
   "word": 223
  },
  {
@@ -1736,7 +1786,7 @@
   "cue": "by the final date it",
   "desc": "days; from=441; n=24; m0=.2; m1=1.6; head=Days to spare; date=The last day allowed; dt=1.2; sub=1 July 1921; sat=1.6",
   "optional": false,
-  "gid": "G174",
+  "gid": "G179",
   "word": 235
  },
  {
@@ -1746,7 +1796,7 @@
   "cue": "the next morning it was",
   "desc": "news; p=tribune-1921-06-08-p1; a=.5,.40,1.02; b=.56,.812,.19; m0=.8; m1=3.6; line=New York Tribune, 8 June 1921. Library of Congress",
   "optional": false,
-  "gid": "G175",
+  "gid": "G180",
   "word": 246
  },
  {
@@ -1756,7 +1806,7 @@
   "cue": "the u boat with a",
   "desc": "news; p=tribune-1921-06-08-p1; a=.56,.866,.17; b=.56,.868,.145; hl=box:.5075,.8643,.6205,.8690@.2|box:.5005,.8690,.6190,.8735@~seven|under:.5005,.8737,.5715,.8737@~the_lie; read=\u201cThe U-boat, with a known record of seven Allied ships sunk, was destroyed\u201d; rat=.5; rs=42; line=New York Tribune, 8 June 1921. Library of Congress",
   "optional": false,
-  "gid": "G176",
+  "gid": "G181",
   "word": 260
  },
  {
@@ -1766,7 +1816,7 @@
   "cue": "almost at once everybody forgot",
   "desc": "pic; file=video-18/images/023.jpg; z=1.02>1.08",
   "optional": false,
-  "gid": "G177",
+  "gid": "G182",
   "word": 0
  },
  {
@@ -1776,7 +1826,7 @@
   "cue": "in nineteen sixty seven an",
   "desc": "map; v=michigan; v2=chicago; z0=.4; z1=3.6; ringat=sunk,190@1.8; big=1967; bx=1690; by=300; bs=130; at=.5; names=none; p=chicago,Chicago,2.4,l,46; line=Not the exact place",
   "optional": false,
-  "gid": "G178",
+  "gid": "G183",
   "word": 8
  },
  {
@@ -1786,7 +1836,7 @@
   "cue": "a navy captain offered to",
   "desc": "sonar; s1=~layers; s2=~sonar+.4",
   "optional": false,
-  "gid": "G179",
+  "gid": "G184",
   "word": 19
  },
  {
@@ -1794,9 +1844,9 @@
   "kind": "G",
   "style": "-",
   "cue": "winter came and they had",
-  "desc": "map; v=chicago; ringat=sunk,190@-3; big=Nothing; bx=1680; by=300; bs=100; at=~nothing-.5; names=none; p=chicago,Chicago,0,l,46; line=Not the exact place",
+  "desc": "map; v=chicago; ringat=sunk,190@-3; big=Nothing; bx=1725; by=300; bs=96; at=~nothing-.5; names=none; p=chicago,Chicago,0,l,46; line=Not the exact place",
   "optional": false,
-  "gid": "G180",
+  "gid": "G185",
   "word": 57
  },
  {
@@ -1806,7 +1856,7 @@
   "cue": "it took until the summer",
   "desc": "days; from=46; n=71; m0=.3; m1=1.9; head=Years lost; date=Summer 1992; dt=1.3",
   "optional": false,
-  "gid": "G181",
+  "gid": "G186",
   "word": 64
  },
  {
@@ -1816,7 +1866,7 @@
   "cue": "a salvage company from the",
   "desc": "area; t1=.8; f1=~found-.8",
   "optional": false,
-  "gid": "G182",
+  "gid": "G187",
   "word": 73
  },
  {
@@ -1826,7 +1876,7 @@
   "cue": "one account says she had",
   "desc": "pic; file=video-18/images/023.jpg; z=1.24>1.14; fx=.44; fy=.62",
   "optional": false,
-  "gid": "G183",
+  "gid": "G188",
   "word": 103
  },
  {
@@ -1836,7 +1886,7 @@
   "cue": "they've been back since with",
   "desc": "pic; file=video-18/images/023.jpg; z=1.14>1.28; fx=.47; fy=.42",
   "optional": false,
-  "gid": "G184",
+  "gid": "G189",
   "word": 119
  },
  {
@@ -1846,7 +1896,7 @@
   "cue": "there's a hatch near her",
   "desc": "pic; file=video-18/images/024.jpg; z=1.03>1.14",
   "optional": false,
-  "gid": "G185",
+  "gid": "G190",
   "word": 135
  },
  {
@@ -1856,7 +1906,7 @@
   "cue": "she lies somewhere between a",
   "desc": "depth; s1=~a_hundred_and_fifty; s2=~three_hundred",
   "optional": false,
-  "gid": "G186",
+  "gid": "G191",
   "word": 150
  },
  {
@@ -1866,7 +1916,7 @@
   "cue": "the pictures of her on",
   "desc": "pic; file=video-18/images/023.jpg; z=1.05>1.12; cap=Our illustration; cat=~our_own; cs=72",
   "optional": false,
-  "gid": "G187",
+  "gid": "G192",
   "word": 168
  },
  {
@@ -1876,7 +1926,7 @@
   "cue": "if you're glad they kept",
   "desc": "pic; file=video-18/images/024.jpg; z=1.20>1.28; fx=.35; ask=Tap like; aat=.9",
   "optional": false,
-  "gid": "G188",
+  "gid": "G193",
   "word": 192
  },
  {
@@ -1886,7 +1936,7 @@
   "cue": "they keep the exact spot",
   "desc": "map; v=chicago; ringat=sunk,250@.3; big=Somewhere out here; bx=1560; by=980; bs=70; at=.6; names=none; p=chicago,Chicago,0,l,46; line=Not the exact place",
   "optional": false,
-  "gid": "G189",
+  "gid": "G194",
   "word": 200
  },
  {
@@ -1896,7 +1946,7 @@
   "cue": "a public radio station in",
   "desc": "radio; s1=~said",
   "optional": false,
-  "gid": "G190",
+  "gid": "G195",
   "word": 219
  },
  {
@@ -1906,7 +1956,7 @@
   "cue": "there's even a fake one",
   "desc": "fake; st=.7; s1=~a_russian; s2=~had_never",
   "optional": false,
-  "gid": "G191",
+  "gid": "G196",
   "word": 235
  },
  {
@@ -1916,7 +1966,7 @@
   "cue": "the fact checkers who took",
   "desc": "pic; file=video-18/photos/detroit-side-1919.jpg; z=1.03>1.12; tone=cold; kind=PHOTO; line=A submarine in the Great Lakes, Detroit, 1919. University of Windsor",
   "optional": false,
-  "gid": "G192",
+  "gid": "G197",
   "word": 275
  },
  {
@@ -1926,7 +1976,7 @@
   "cue": "all that time the real",
   "desc": "pic; file=video-18/images/023.jpg; z=1.12>1.02",
   "optional": false,
-  "gid": "G193",
+  "gid": "G198",
   "word": 296
  },
  {
@@ -1936,7 +1986,7 @@
   "cue": "her finders would love to",
   "desc": "pic; file=video-18/images/023.jpg; z=1.20>1.28; fx=.50; fy=.55; cap=$50 million or more; cat=~fifty; cs=96",
   "optional": false,
-  "gid": "G194",
+  "gid": "G199",
   "word": 0
  },
  {
@@ -1946,7 +1996,7 @@
   "cue": "so for now she's staying",
   "desc": "pic; file=video-18/images/024.jpg; z=1.12>1.04; fx=.55",
   "optional": false,
-  "gid": "G195",
+  "gid": "G200",
   "word": 17
  },
  {
@@ -1956,7 +2006,7 @@
   "cue": "the old eastland lasted until",
   "desc": "two; mode=name; s1=.2; s2=99; n1=Wilmette, once Eastland",
   "optional": false,
-  "gid": "G196",
+  "gid": "G201",
   "word": 27
  },
  {
@@ -1966,7 +2016,7 @@
   "cue": "she trained gun crews to",
   "desc": "pic; file=video-18/photos/herald-gunners-1921.jpg; z=1.18>1.10; fx=.45; fy=.45; tone=warm; kind=PHOTO; line=On board the Wilmette, 1921. New York Herald",
   "optional": false,
-  "gid": "G197",
+  "gid": "G202",
   "word": 37
  },
  {
@@ -1976,7 +2026,7 @@
   "cue": "in august of nineteen forty",
   "desc": "fish; s1=~president",
   "optional": false,
-  "gid": "G198",
+  "gid": "G203",
   "word": 48
  },
  {
@@ -1986,7 +2036,7 @@
   "cue": "she was chosen because she",
   "desc": "pic; file=video-18/images/012.jpg; z=1.24>1.34; fx=.50; fy=.62",
   "optional": false,
-  "gid": "G199",
+  "gid": "G204",
   "word": 68
  },
  {
@@ -1996,7 +2046,7 @@
   "cue": "three years later she was",
   "desc": "date; big=Sold for scrap; sub=1946; c=warm; bs=150",
   "optional": false,
-  "gid": "G200",
+  "gid": "G205",
   "word": 85
  },
  {
@@ -2006,7 +2056,7 @@
   "cue": "put those two ships side",
   "desc": "two; mode=side; s1=.2; s2=.7; s3=~never_hurt; s4=~more_than; n1=Never hurt a soul; n2=More than 800 died",
   "optional": false,
-  "gid": "G201",
+  "gid": "G206",
   "word": 93
  },
  {
@@ -2016,7 +2066,7 @@
   "cue": "that one is gone it's",
   "desc": "two; mode=side; s1=-9; s2=-9; gone=.1; lit=~still_here-.6",
   "optional": false,
-  "gid": "G202",
+  "gid": "G207",
   "word": 132
  },
  {
@@ -2026,7 +2076,7 @@
   "cue": "tell me something in the",
   "desc": "pic; file=video-18/images/018.jpg; z=1.04>1.12; cap=Have you ever been|inside a submarine?; cat=~have_you-.2; cs=92",
   "optional": false,
-  "gid": "G203",
+  "gid": "G208",
   "word": 143
  },
  {
@@ -2036,7 +2086,7 @@
   "cue": "if you'd like another wreck",
   "desc": "end",
   "optional": false,
-  "gid": "G204",
+  "gid": "G209",
   "word": 161
  }
 ]

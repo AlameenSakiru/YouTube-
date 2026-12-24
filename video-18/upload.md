@@ -4,14 +4,14 @@ Upload the file sent in chat: **Why Is There a German U-Boat in Lake Michigan.mp
 
 **Schedule (the chart):** Friday 25 December, 10:00 PM Nigeria time (21:00 UTC).
 
-**Order of work, important:** the film says "from today, she has a page of her own" in the Atlas. So: (1) upload the film as **Private**, (2) send its link in the chat, (3) put the finished page 53 on Gumroad, (4) only then schedule or publish the film.
+**Order of work:** the film says "from today, she has a page of her own" in the Atlas, so the page goes on sale first. (1) On Gumroad, delete the old file "6 Extra pages, the ships full of new cars.pdf" and upload "6 Extra pages, ships from our newest films.pdf" (three pages now; UC-97 is the third). (2) Upload the film and schedule it. (3) Send the film's link in the chat: it is then added to her page, and the file can be swapped later.
 
 ## Title
 
 Why Is There a German U-Boat in Lake Michigan?
 
 - 46 characters: nothing is cut off on a phone.
-- **Why it is true:** UC-97 lies in Lake Michigan off Chicago. The film answers the question at 11:41.
+- **Why it is true:** UC-97 lies in Lake Michigan off Chicago. The film answers the question at 11:41, in three points on screen.
 - **Second title for Test & Compare:** There's a German U-Boat at the Bottom of Lake Michigan. The Navy Put It There. (77 characters, true.)
 - **Title-shape log:** a "why" question. Video 17 was "what they found", 16 and 15 were "why".
 

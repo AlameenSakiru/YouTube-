@@ -40,7 +40,7 @@ for k,q in enumerate(c):
     e=cv2.approxPolyDP(s.astype(np.float32).reshape(-1,1,2),.45,True)[:,0,:]; rings.append((np.c_[X0+e[:,0]/S,Y1-e[:,1]/S].astype(np.float32),hi[0][k][3]>=0))
 print(len(rings),'lake rings',sum(len(r) for r,_ in rings),'points; biggest',sorted([len(r) for r,_ in rings])[-6:])
 # ---- the Atlantic
-B=(-100,12,30,64); atl=[]
+B=(-132,12,30,64); atl=[]
 for p in land[0][2]:
     r=p[0]
     if r[:,0].max()<B[0] or r[:,0].min()>B[1] or r[:,1].max()<B[2] or r[:,1].min()>B[3] or np.ptp(r[:,0])*np.ptp(r[:,1])<.004: continue

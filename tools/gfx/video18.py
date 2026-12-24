@@ -394,7 +394,7 @@ def geo():
     o['isle'] = list(z['lake_isle']); return o
 
 
-VIEWS = {'usa': (-94, 41.5, 66, 0), 'england': (.6, 52.3, 15, 0), 'shore': (-87.35, 42.05, 2.7, 0), 'out': (-73.5, 45.2, 32, 0), 'atlantic': (-35, 47.0, 86, 0), 'coast': (-68.5, 44.9, 24, 0), 'lakes': (-83.6, 45.0, 20.4, 0), 'east': (-75.2, 44.6, 13, 0), 'michigan': (-85.9, 43.95, 12.6, 0), 'chicago': (-87.25, 42.05, 3.4, 0)}     # lon, lat, degrees of longitude across the frame
+VIEWS = {'usa': (-94, 41.5, 66, 0), 'england': (.6, 52.3, 15, 0), 'shore': (-87.35, 42.05, 2.7, 0), 'out': (-73.5, 45.2, 32, 0), 'atlantic': (-35, 47.0, 86, 0), 'coast': (-68.5, 44.0, 24, 0), 'lakes': (-83.6, 45.0, 20.4, 0), 'east': (-75.2, 44.6, 13, 0), 'michigan': (-85.9, 43.95, 12.6, 0), 'chicago': (-87.25, 42.05, 3.4, 0)}     # lon, lat, degrees of longitude across the frame
 
 
 class View:
@@ -463,13 +463,13 @@ def place_(cr, V, spec_, t):
     hand(cr, l, xx, yy, size, a)
 
 
-NAMES = {'atlantic': [('Atlantic Ocean', -40, 45.6, 62)], 'coast': [('Atlantic Ocean', -61.8, 41.6, 50)], 'east': [('Lake Ontario', -77.75, 43.52, 30), ('St. Lawrence', -72.6, 47.0, 30)],
+NAMES = {'atlantic': [('Atlantic Ocean', -40, 45.6, 62)], 'coast': [('Atlantic Ocean', -61.8, 41.6, 50)], 'east': [('Lake Ontario', -77.75, 43.52, 30), ('St. Lawrence', -74.55, 46.45, 32)],
          'lakes': [('Superior', -87.7, 47.75, 42), ('Michigan', -87.05, 43.7, 42), ('Huron', -82.35, 44.75, 42), ('Erie', -81.1, 42.12, 34), ('Ontario', -77.75, 43.55, 34)], 'michigan': [('Lake', -86.98, 44.02, 40), ('Michigan', -86.98, 43.72, 40)], 'chicago': [('Lake Michigan', -86.95, 42.45, 50)]}
 
 
 def map_(cr, t, d, kv):
     ground(cr, t); V = view_at(kv, t, d); coast(cr, V, t); nv = kv.get('names', kv.get('v2', kv.get('v', 'lakes')))
-    for n, lo, la, sz in NAMES.get(nv, []): x, y = V(lo, la); hand(cr, n, x, y, sz * fl(kv, 'ns', 1), .42, INK2, 'c')
+    for n, lo, la, sz in NAMES.get(nv, []): x, y = V(lo, la); hand(cr, n, x, y, sz * fl(kv, 'ns', 1), .42 * (min(1, max(0, (38 - math.degrees(W / V.k)) / 10)) if nv == 'lakes' else 1), INK2, 'c')     # the lakes get their names once the map is close enough
     e = None
     for r in [x for x in kv.get('r', '').split('|') if x]:                   # r = name@from-to | name (already sailed)
         n, _, w = r.partition('@'); a, b = re.fullmatch(r'(-?[\d.]+)(?:-(-?[\d.]+))?', w).groups() if w else (0, 0); f = ease(seg(t, float(a), float(b or float(a) + 3))) if w else 1.0
@@ -617,8 +617,8 @@ def seven(cr, t, d, kv):
         a = ease(seg(t, t1 + k * sp, t1 + k * sp + .3)); xx = 130 + (k % 4) * 430 + (215 if k > 3 else 0); yy = 470 + (k // 4) * 270; freighter(cr, xx, yy, 340, t, a * (1 - .72 * out_), seed=10 * k); sea(cr, xx - 30, xx + 380, yy + 6, t, 1, a * (1 - .6 * out_), seed=80 + k)
         if a > 0: hand(cr, str(k + 1), xx + 170, yy + 78, 44, a * (1 - .7 * out_), COLD, 'c')
         if out_ > 0: ink(cr, [(xx + 10, yy + 30), (xx + 330, yy - 100)], 8, RED, .95, t, 500 + k, 1.6, f=ease(seg(t, x + k * .07, x + k * .07 + .3)))
-    if kv.get('big'): a = ease(seg(t, fl(kv, 'at', .3), fl(kv, 'at', .3) + .4)); hand(cr, kv['big'], W / 2, 230, fl(kv, 'bs', 100), a * (1 - out_ if kv.get('big2') else 1), INK, 'c')
-    if kv.get('big2'): hand(cr, kv['big2'], W / 2, 230, fl(kv, 'bs', 100), out_, INK, 'c')
+    if kv.get('big'): a = ease(seg(t, fl(kv, 'at', .3), fl(kv, 'at', .3) + .4)); hand(cr, kv['big'], W / 2, 230, fl(kv, 'bs', 100), a * (1 - ease(seg(t, x, x + .2)) if kv.get('big2') else 1), INK, 'c')
+    if kv.get('big2'): hand(cr, kv['big2'], W / 2, 230, fl(kv, 'bs', 100), ease(seg(t, x + .2, x + .55)), INK, 'c')     # one title goes, then the other comes
     tag(cr, 'DRAWING', kv.get('line', ''), ease(seg(t, .2, .7)))
 
 

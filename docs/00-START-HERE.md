@@ -134,7 +134,14 @@ Each folder has `upload.md` (title, description, tags, pinned comment) and `moni
   
     - moving water (video 16: NOAA GLERL's modelled currents redrawn as moving trails, dark and clean, kit tools/gfx/video16.py).
 
-  Use a different look for video 17.
+    - the open file (video 17: the real inspection forms, pages and highlights, kit tools/gfx/video17.py);
+    - countdown newsreel (video 18: a DAYS LEFT plate in the corner, chapter cards, white-ink drawings on slate, real photographs and the 1917 film, kit tools/gfx/video18.py).
+
+  Use a different look for video 19.
+- **Check the shots before joining them** (both read the finished clips):
+  - `VIDEO=video-NN python3 -I tools/edit/check_empty.py` lists shots that show only the background for too long. In video 18 it found six quotes and the answer card starting on an empty screen for 2 to 6 seconds. Start a quote on its first words and keep a picture up until then.
+  - `VIDEO=video-NN python3 -I tools/edit/check_motion.py /path/prefix` puts the start, middle and end of every drawn shot on contact sheets: labels cut off, titles crossing, map edges.
+  - Each clip carries the fade from the shot before it. After changing a shot, render **the next one too**.
 
 **Video 18 (24 December 2026: script version 3, the owner's recording and pictures are in, the look "countdown newsreel" is approved, the film is built):** the German U-boat UC-97 in Lake Michigan. Upload text, thumbnails and comment rules: `video-18/upload.md`. Sources: `video-18/script-sources.md` and `video-18/photos/SOURCES.md`. Look: `tools/gfx/video18.py`, `video-18/shot-plan.txt`. **Before it goes public:** Atlas page GL53 needs the film's link (upload as Private first), then goes on Gumroad, because the narrator says she has a page "from today". Title: "Why Is There a German U-Boat in Lake Michigan?" (the rerun of 24 December replaced the older title). Numbers, facts, sources, free pictures, film shape and backups are in `research/video-18/decision.md`. **Next in line after it:** the Coast Guard's slide show of the *Fitzgerald*'s wreck (pages 334 to 349 of the file used in video 17), then the ships full of trains (*Milwaukee*, *Pere Marquette 18*, *Marquette & Bessemer No. 2*), linked from video 12.
 
