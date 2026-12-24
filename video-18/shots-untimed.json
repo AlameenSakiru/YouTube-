@@ -1884,7 +1884,7 @@
   "kind": "G",
   "style": "-",
   "cue": "one account says she had",
-  "desc": "pic; file=video-18/images/023.jpg; z=1.24>1.14; fx=.44; fy=.62",
+  "desc": "pic; file=video-18/images/023.jpg; z=1.92>1.78; fx=.02; fy=.98",
   "optional": false,
   "gid": "G189",
   "word": 103
@@ -1894,7 +1894,7 @@
   "kind": "G",
   "style": "-",
   "cue": "they've been back since with",
-  "desc": "pic; file=video-18/images/023.jpg; z=1.14>1.28; fx=.47; fy=.42",
+  "desc": "pic; file=video-18/images/023.jpg; z=1.70>1.86; fx=.30; fy=.30",
   "optional": false,
   "gid": "G190",
   "word": 119
@@ -1994,7 +1994,7 @@
   "kind": "G",
   "style": "-",
   "cue": "her finders would love to",
-  "desc": "pic; file=video-18/images/023.jpg; z=1.20>1.28; fx=.50; fy=.55; cap=$50 million or more; cat=~fifty; cs=96",
+  "desc": "pic; file=video-18/images/023.jpg; z=1.70>1.58; fx=.92; fy=.42; cap=$50 million or more; cat=~fifty; cs=96",
   "optional": false,
   "gid": "G200",
   "word": 0

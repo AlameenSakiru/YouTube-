@@ -213,8 +213,8 @@ G|-|a navy captain offered to|sonar; s1=~layers; s2=~sonar+.4
 G|-|winter came and they had|map; v=chicago; ringat=sunk,190@-3; big=Nothing; bx=1725; by=300; bs=96; at=~nothing-.5; names=none; p=chicago,Chicago,0,l,46; line=Not the exact place
 G|-|it took until the summer|days; from=46; n=71; m0=.3; m1=1.9; head=Years lost; date=Summer 1992; dt=1.3
 G|-|a salvage company from the|area; t1=.8; f1=~found-.8
-G|-|one account says she had|pic; file=video-18/images/023.jpg; z=1.24>1.14; fx=.44; fy=.62
-G|-|they've been back since with|pic; file=video-18/images/023.jpg; z=1.14>1.28; fx=.47; fy=.42
+G|-|one account says she had|pic; file=video-18/images/023.jpg; z=1.92>1.78; fx=.02; fy=.98
+G|-|they've been back since with|pic; file=video-18/images/023.jpg; z=1.70>1.86; fx=.30; fy=.30
 G|-|there's a hatch near her|pic; file=video-18/images/024.jpg; z=1.03>1.14
 G|-|she lies somewhere between a|depth; s1=~a_hundred_and_fifty; s2=~three_hundred
 G|-|the pictures of her on|pic; file=video-18/images/023.jpg; z=1.05>1.12; cap=Our illustration; cat=~our_own; cs=72
@@ -226,7 +226,7 @@ G|-|the fact checkers who took|pic; file=video-18/photos/detroit-side-1919.jpg; 
 G|-|all that time the real|pic; file=video-18/images/023.jpg; z=1.12>1.02
 
 == 12
-G|-|her finders would love to|pic; file=video-18/images/023.jpg; z=1.20>1.28; fx=.50; fy=.55; cap=$50 million or more; cat=~fifty; cs=96
+G|-|her finders would love to|pic; file=video-18/images/023.jpg; z=1.70>1.58; fx=.92; fy=.42; cap=$50 million or more; cat=~fifty; cs=96
 G|-|so for now she's staying|pic; file=video-18/images/024.jpg; z=1.12>1.04; fx=.55
 G|-|the old eastland lasted until|two; mode=name; s1=.2; s2=99; n1=Wilmette, once Eastland
 G|-|she trained gun crews to|pic; file=video-18/photos/herald-gunners-1921.jpg; z=1.18>1.10; fx=.45; fy=.45; tone=warm; kind=PHOTO; line=On board the Wilmette, 1921. New York Herald
