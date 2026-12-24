@@ -35,12 +35,15 @@ All of them carry a small ILLUSTRATION label and leave the lower right corner fr
 ```
 🗺️ The Atlas in this film: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas (this U-boat's own page, and a map of 50 Great Lakes wrecks)
 
-There is a real German U-boat at the bottom of Lake Michigan. On 7 June 1921, the United States Navy took her out off Chicago and sank her with its guns. It was the same Navy that had sailed her across the Atlantic two years before.
+There is a real German U-boat at the bottom of Lake Michigan, and the United States Navy put her there. On 7 June 1921, an American gunboat sank UC-97 about 30 miles off Chicago. It was the same Navy that had sailed her across the Atlantic two years before.
 
-She was UC-97, a small minelayer from the First World War. The Navy showed her in port after port around the Great Lakes as the pirate that had sunk seven ships. But from the day she was handed over, she had been given one year to live. Why is she in the lake? What had she really done? And who sank her? The gunboat had a past of her own, under a different name.
+UC-97 was a small German submarine from the First World War, built to lay mines. In 1919 the Navy showed her in port after port around the Great Lakes as the pirate that had sunk seven ships. But from the day she was handed over, she had been given one year to live.
+
+So why is she in the lake? What had she really done? And who was it that sank her? That gunboat had a past of her own, under a different name.
 
 WATCH NEXT
-The ship full of brand-new cars: https://youtu.be/U8PIZ1j8q7g
+A Lake Superior Shipwreck Full of New Cars. Then the Lake Froze: https://youtu.be/U8PIZ1j8q7g
+What the Coast Guard Found on the Edmund Fitzgerald 10 Days Before She Sank: https://youtu.be/7KDIVwO4eqg
 
 CHAPTERS
 0:00 One year to live
@@ -48,7 +51,7 @@ CHAPTERS
 2:34 Through a German periscope: New York, 1919
 4:27 The pirate of the sea: up the river to Detroit
 6:38 Seven ships: what had she really done?
-7:56 Worth going miles to see: 5,000 visitors a day
+7:56 Worth going miles to see: about 5,000 visitors a day
 9:49 Cherry Avenue and Weed Street: a U-boat in Chicago
 11:06 The answer: why she is in Lake Michigan
 12:12 The other name: the gunboat's past
@@ -83,7 +86,7 @@ UC-97 under tow, and the gunners: New York Herald, 19 June 1921.
 U-35, 1917: Ford Motor Company Collection, National Archives: https://archive.org/details/fc-fc-4219
 Other photographs and newspapers: Library of Congress.
 
-#UBoat #LakeMichigan #Chicago
+#LakeMichigan #UBoat #GreatLakes
 ```
 
 ## Tags
