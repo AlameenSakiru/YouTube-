@@ -21,11 +21,13 @@ Why Is There a German U-Boat in Lake Michigan?
 
 ## Thumbnail (three for Test & Compare, in `thumbnails/`)
 
-1. **`thumb-1-sunk-on-purpose.jpg`** (first choice): SUNK ON PURPOSE. Bright, the U-boat going down, the gunboat behind her. True, and it makes the title's question stronger.
+1. **`thumb-0-sunk-on-purpose-owner.jpg`** (the owner's own, 24 December, first choice): SUNK ON PURPOSE. The U-boat large and close with UC97 on her tower, bright blue water, the gunboat small behind her. The best of all.
 2. `thumb-2-one-year-to-live.jpg`: 1 YEAR TO LIVE. The whole empty boat in the mist. True: "destroyed within a year of the transfer" (the Navy's own record).
 3. `thumb-3-off-chicago.jpg`: OFF CHICAGO. The boat on the lake bed with the diving robot. True: about thirty miles off Chicago; the place is not public.
 
-All three are the owner's own Flow pictures, carry a small ILLUSTRATION label, and leave the lower right corner free for YouTube's time. Made by `tools/edit/thumb_v18.py`.
+**Why the owner's is better than ours:** in the twelve submarine films we measured, the winners are bright and show the boat large. Here she fills half the picture, the words can still be read at 168 pixels wide, and YouTube's time label covers only water. It is also true to the real boat: the photograph taken at Detroit in 1919 shows a large, dark 97 on her pale tower. `thumb-1-sunk-on-purpose.jpg` (ours) has the same words and is weaker: leave it out of the test, because two pictures with the same words teach us little.
+
+All of them carry a small ILLUSTRATION label and leave the lower right corner free. Numbers 2 and 3 are made by `tools/edit/thumb_v18.py` from the owner's Flow pictures.
 
 ## Description
 
