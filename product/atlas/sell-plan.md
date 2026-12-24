@@ -62,6 +62,20 @@ The first card comes early because viewers stay about 5 minutes on average (Stud
 
 The first three bring 85% of the views.
 
+## The link in replies to comments (the owner asked on 24 December)
+
+**Yes, but only when the Atlas answers the comment.** YouTube's rules name "using high-volume, repetitive, or deceptive comments ... to drive traffic" as [comment spam](https://support.google.com/youtube/answer/2801973). A link under every reply would be exactly that, and it can cost the channel. The pinned comment is seen by everyone, a reply by almost nobody, so the pinned comment comes first.
+
+- Good moments: where is she, how deep, can you visit a wreck, is there a map or a list.
+- Never under a comment about the crew or from a relative, and never under an argument.
+- About one reply in five at most, and never the same words twice.
+
+Lines to adapt (each is true):
+
+- "She lies about 17 miles off Whitefish Point, more than 500 feet down. We only mark the general area, because it is a grave. She is No. 1 on our shipwreck map: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas"
+- "Yes, you can. Seven of the wrecks on our map can be seen without diving, and part of one lies on a beach: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas"
+- "We made one: 50 wrecks, with a page for each. https://greatlakesfiles.gumroad.com/l/shipwreck-atlas"
+
 ## Step 2: the shop page
 
 - **Pictures:** replace the five pictures with `store-images-v2/`, in this order: `1-cover.jpg`, `4-map-close-up.jpg`, `2-no-printer-needed.jpg`, `5-what-you-get.jpg`, `3-on-your-wall.jpg`. Thumbnail (Gumroad wants a square): `atlas-thumbnail-square.jpg`, 1200 x 1200. `post-square.jpg` is for the channel post.
