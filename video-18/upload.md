@@ -17,6 +17,7 @@ Why Is There a German U-Boat in Lake Michigan?
 - 46 characters: nothing is cut off on a phone.
 - **Why it is true:** UC-97 lies in Lake Michigan off Chicago. The film answers the question at 11:41, in three points on screen.
 - **Second title for Test & Compare:** There's a German U-Boat at the Bottom of Lake Michigan. The Navy Put It There. (77 characters, true.)
+- **Checked again on 24 December (evening, the owner asked):** nobody uses this exact title. The nearest is "Why Is There a German U-Boat At The Bottom of Lake Michigan ?" (103 views, a dark picture that repeats the title). The rival film about Chicago's lakefront, with the U-boat in its title, is at 9,197 views after about a day (5,452 at 18 hours): people want this subject now. Keep the title.
 - **Title-shape log:** a "why" question. Video 17 was "what they found", 16 and 15 were "why".
 
 ## Thumbnail (three for Test & Compare, in `thumbnails/`)
