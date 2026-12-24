@@ -90,6 +90,29 @@ def knock(dur=0.7):
     return ((np.sin(2 * np.pi * 82 * t) * env_exp(n, 0.11) + 0.5 * np.sin(2 * np.pi * 131 * t) * env_exp(n, 0.06) + 0.12 * np.random.default_rng(6).normal(0, 1, n) * env_exp(n, 0.012)) * np.minimum(1, t / 0.003)).astype(np.float32)
 
 
+def projector(dur, seed=51):
+    """An old film projector in the next room: a soft clatter of eighteen frames a second and a little motor hum."""
+    n = int(dur * SR); t = np.arange(n) / SR; r = np.random.default_rng(seed); s = np.zeros(n + SR // 4, np.float32); k = np.arange(int(.030 * SR)) / SR
+    for i in range(int(dur * 18)):
+        j = int((i / 18 + r.normal(0, .0012)) * SR); w = r.normal(0, 1, len(k)) * np.exp(-k / .0045); w = np.convolve(w, np.ones(4) / 4, 'same') * r.uniform(.7, 1.0) * (1.25 if i % 2 == 0 else .8)
+        if 0 <= j < n: s[j:j + len(k)] += w[:len(s[j:j + len(k)])]
+    s = s[:n] + .10 * np.sin(2 * np.pi * 96 * t) + .05 * np.sin(2 * np.pi * 192 * t + .4)
+    return (s * np.minimum(1, t / .18) * np.minimum(1, np.maximum(0, dur - t) / .25)).astype(np.float32)
+
+
+def flap(dur=.42, seed=61):
+    """The number plate turning over: a few light card clicks."""
+    n = int(dur * SR); r = np.random.default_rng(seed); s = np.zeros(n, np.float32); k = np.arange(int(.02 * SR)) / SR
+    for i, u in enumerate((0, .055, .11, .175, .26)): j = int(u * SR); s[j:j + len(k)] += (r.normal(0, 1, len(k)) * np.exp(-k / .003) + .6 * np.sin(2 * np.pi * 900 * k) * np.exp(-k / .005)) * (1 - .13 * i)
+    return s.astype(np.float32)
+
+
+def gun(dur=2.8):
+    """A deck gun heard across the water: a low thump and a long soft tail."""
+    n = int(dur * SR); t = np.arange(n) / SR; r = np.random.default_rng(71); w = np.cumsum(r.normal(0, 1, n)); w -= np.convolve(w, np.ones(700) / 700, 'same'); w /= np.abs(w).max() + 1e-9
+    return ((np.sin(2 * np.pi * np.cumsum(62 * np.exp(-t * 2.2) + 28) / SR) * env_exp(n, .34) + .55 * w * env_exp(n, .75)) * np.minimum(1, t / .004)).astype(np.float32)
+
+
 def place(buf, s, t0, gain):
     i = int(t0 * SR)
     if i >= len(buf): return
@@ -225,6 +248,8 @@ def make(tl, V, BUILD, cfg=None, depth_T=()):
             for dt, kind in events(g, cfg):
                 if kind.startswith('horn:'):
                     _, ln, q = kind.split(':'); place(fx, horn(float(ln)), g['T'] + dt, 0.05 if q == 'q' else 0.09); continue
+                if kind.startswith('projector:'): place(fx, projector(float(kind.split(':')[1]), 51 + kk % 7), g['T'] + dt, 0.020); kk += 1; continue
+                if kind in ('flap', 'gun'): place(fx, flap() if kind == 'flap' else gun(), g['T'] + dt, 0.050 if kind == 'flap' else 0.24); continue
                 kk += 1
                 if kind in ('paper', 'pencil', 'knock'): place(fx, PA[kk % 3] if kind == 'paper' else PE[kk % 3] if kind == 'pencil' else KN, g['T'] + dt, {'paper': 0.058, 'pencil': 0.027, 'knock': 0.19}[kind]); continue
                 place(fx, {'ping': P, 'boom': B, 'bell': BL, 'click': C, 'tick': TK}[kind], g['T'] + dt,

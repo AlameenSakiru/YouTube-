@@ -40,3 +40,8 @@ video-16/build/
 video-16/*.mp4
 video-17/build/
 video-17/*.mp4
+video-18/build/
+video-18/*.mp4
+
+# video 18: the 1917 film is cut again with tools/gfx/video18_film.sh
+video-18/film/*.mp4

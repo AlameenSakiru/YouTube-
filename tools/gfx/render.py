@@ -20,63 +20,15 @@ if os.path.exists(_bg):
 
 
 GFX_SET = os.environ.get('GFX_SET', 'video1')
-if GFX_SET == 'video2':
-    import video2
-    REG = video2.G
-elif GFX_SET == 'video3':
-    import video3
-    REG = video3.G
-elif GFX_SET == 'video4':
-    import video4
-    REG = video4.G
-elif GFX_SET == 'video5':
-    import video5
-    REG = video5.G
-elif GFX_SET == 'video6':
-    import video6
-    REG = video6.G
-elif GFX_SET == 'video7':
-    import video7
-    REG = video7.G
-elif GFX_SET == 'video8':
-    import video8
-    REG = video8.G
-elif GFX_SET == 'video9':
-    import video9
-    REG = video9.G
-elif GFX_SET == 'video10':
-    import video10
-    REG = video10.G
-elif GFX_SET == 'video11':
-    import video11
-    REG = video11.G
-elif GFX_SET == 'video12':
-    import video12
-    REG = video12.G
-elif GFX_SET == 'video13':
-    import video13
-    REG = video13.G
-elif GFX_SET == 'video14':
-    import video14
-    REG = video14.G
-elif GFX_SET == 'video15':
-    import video15
-    REG = video15.G
-elif GFX_SET == 'video16':
-    import video16
-    REG = video16.G
-elif GFX_SET == 'video17':
-    import video17
-    REG = video17.G
-else:
-    REG = graphics.G
+import importlib
+REG = graphics.G if GFX_SET == 'video1' else importlib.import_module(GFX_SET).G      # tools/gfx/videoNN.py
 
 
 def frame(gid, t, d, i=0):
     s, cr = new_surface()
     REG[gid](cr, t, d)
     s.flush()
-    if GFX_SET in ('video16', 'video17'): return to_array(s)   # the clean looks: no grain
+    if GFX_SET in ('video16', 'video17', 'video18'): return to_array(s)   # the clean looks: no grain
     return grain(to_array(s), 0, 4)  # one still grain pattern: keeps the files small
 
 

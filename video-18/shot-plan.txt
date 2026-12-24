@@ -1,0 +1,233 @@
+# kind | style | cue (words in the script where the shot starts) | description
+# Video 18: "the countdown newsreel". White ink on slate, real film of 1917, real photographs and newspaper pages, the owner's
+# pictures in cold blue (U-boat) and warm amber (steamer). Drawn by tools/gfx/video18.py. ~word = the moment it is spoken.
+# Chapter cards (sections 2 to 12) are put in by build.py. The plate with her days left comes and goes by itself (EVENTS).
+# Tags: PHOTO, REAL FILM, NEWSPAPER, ILLUSTRATION (AI), DRAWING (ours).
+
+== 1
+G|-|it's the seventh of june|pic; file=video-18/images/002.jpg; z=1.06>1.12; cap=7 June 1921; cat=.3
+G|-|about thirty miles off chicago|map; v=shore; r=last@.2-2.2; p=chicago,Chicago,0,l; line=The place is approximate
+G|-|closing in on a german|pic; file=research/video-18/pictures/herald-1921-06-19-uc97-under-tow.jpg; crop=.02,.05,.985,.97; z=1.02>1.12; fy=.42; fx=.45; tone=cold; kind=PHOTO; line=The real U-boat, 1921. New York Herald
+G|-|the u boat is empty|pic; file=video-18/images/003.jpg; z=1.04>1.12
+G|-|is the same navy that brought|pic; file=research/video-18/pictures/detroit-1919-flags-3380.jpg; crop=.045,.07,.955,.92; z=1.25>1.12; fx=.30; fy=.40; tone=cold; kind=PHOTO; line=The same boat at Detroit, 1919. University of Windsor
+G|-|on the gunboat's deck a nine|pic; file=video-18/images/001.jpg; z=1.02>1.14; fx=.42; fy=.55
+G|-|seventy seven years later he'll|pic; file=video-18/images/021.jpg; z=1.18>1.28; fx=.45; fy=.45; gun=.25
+G|-|within minutes the u boat|pic; file=video-18/images/022.jpg; z=1.04>1.12
+G|-|for the next seventy one|days; from=0; n=71; m0=.1; m1=1.9; head=Years lost; date=1921 to 1992; dt=1.5
+G|-|this is a true story|pic; file=research/video-18/pictures/detroit-1919-bow-3379.jpg; crop=.12,.05,.965,.86; z=1.03>1.10; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor
+G|-|the united states navy sailed|map; v=atlantic; r=atlantic@0-3.6; p=harwich,England,0,t|newyork,New York,3,l
+G|-|it showed her off in port|pic; file=research/video-18/pictures/detroit-1919-side-3064.jpg; crop=.04,.05,.975,.86; z=1.03>1.12; fx=.62; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor
+G|-|as the pirate that had|film; clip=sink3; in=8; fy=.42; line=1917. A ship sunk by another U-boat, U-35. National Archives
+G|-|but from the day she was|days; n=366; from=366; head=Days left; date=23 March 1919; dt=1.2; sub=One year to live; sat=~one_year
+G|-|so why is there a german|pic; file=video-18/images/023.jpg; z=1.04>1.12; cap=Why is there a German U-boat|in Lake Michigan?; cs=92; cat=.1
+G|-|what had she really done|film; clip=tower; in=5; fy=.30
+G|-|and who was it that|pic; file=research/video-18/pictures/herald-1921-06-19-gunners.jpg; crop=.03,.05,.965,.80; z=1.04>1.10; tone=cold; kind=PHOTO; line=On board the gunboat, 1921. New York Herald
+G|-|because that gunboat had a|pic; file=video-18/images/012.jpg; z=1.02>1.14
+
+== 2
+G|-|she was built in hamburg|pic; file=video-18/images/004.jpg; z=1.03>1.12
+G|-|u c ninety seven the|pic; file=research/video-18/pictures/detroit-1919-deck-3062.jpg; crop=.06,.10,.97,.985; z=1.03>1.10; fy=.80; fy1=.62; tone=cold; kind=PHOTO; line=Her deck. The mines went down under these gratings. University of Windsor
+G|-|she was small a hundred|boat; mode=size; s1=~a_hundred; s2=~thirty_two; s3=~fourteen
+G|-|her job was to slip|film; clip=harbour; in=6.2; fy=.55
+G|-|then on the eleventh of|pic; file=video-18/images/005.jpg; z=1.03>1.10
+G|-|and germany had to hand|pic; file=video-18/photos/u118-hastings-1919.jpg; z=1.03>1.10; fy=.42; tone=cold; kind=PHOTO; line=U-118, washed ashore in England after the surrender, 1919. Library of Congress
+G|-|six of them were set|six; t1=.1; big=Six for the United States; at=~united
+G|-|the navy wanted to see|pic; file=research/video-18/pictures/detroit-1919-deck-3062.jpg; crop=.06,.10,.97,.985; z=1.30>1.40; fy=.36; tone=cold; kind=PHOTO; line=On her deck, Detroit, 1919. University of Windsor
+G|-|it also had something to|print; file=video-18/photos/victory-loan-poster-1919.jpg; w=1300; kind=POSTER; line=Victory Liberty Loan, 1919. Library of Congress
+G|-|the government was about to|print; file=video-18/photos/victory-loan-parade-ny-1919.jpg; w=1120; rot=.7; tone=grey; line=Victory Loan parade, New York, 1919. The pyramid is made of German helmets. Library of Congress
+G|-|and nothing says victory like|pic; file=video-18/photos/uc5-banner-ny-1917.jpg; z=1.03>1.12; fy=.70; tone=cold; kind=PHOTO; line=An earlier prize, UC-5, selling war bonds. New York, 1917. Library of Congress
+G|-|tied up at the end|pic; file=video-18/photos/uc5-park-ny-1917.jpg; z=1.12>1.04; fy=.52; tone=cold; kind=PHOTO; line=UC-5 in Central Park, 1917. Library of Congress
+G|-|there was one condition the|pic; file=video-18/photos/uc5-afloat-1916.jpg; z=1.03>1.12; fy=.40; fy1=.50; tone=cold; kind=PHOTO; line=UC-5 in British hands, 1916. Library of Congress
+G|-|when you've finished with them|pic; file=video-18/images/003.jpg; z=1.20>1.28; fx=.45; cap=Destroy them.; cs=128; cat=~destroy; ca=c
+G|-|one of the navy's own|quote; q=“… on condition that they be destroyed within a year of the transfer.”; who=The Navy’s dictionary of its ships, entry for U-111; qs=88
+G|-|the americans took her over|map; v=england; p=harwich,Harwich,.3,r,54; line=
+G|-|that was day one|days; n=366; from=366; head=Days left; date=23 March 1919; dt=.2
+G|-|five of those six u|six; t1=-3; go=.7; hi=~this_is
+
+== 3
+G|-|her machinery was in a|pic; file=video-18/images/006.jpg; z=1.02>1.08
+G|-|one account says the german|film; clip=crew; in=9; fy=.45; line=1917. A German crew, on U-35. National Archives
+G|-|the american crew worked on|pic; file=video-18/images/006.jpg; z=1.18>1.28; fx=.58; fy=.55
+G|-|on the third of april|map; v=atlantic; r=atlantic@.4-9; p=harwich,England,0,t|newyork,New York,99,l
+G|-|and this one went out|pic; file=video-18/images/007.jpg; z=1.03>1.13
+G|-|two days short of new|pic; file=video-18/images/008.jpg; z=1.04>1.14
+G|-|she had been designed for|news; p=sun-1919-04-28-p18; a=.225,.055,.27; b=.225,.304,.165; m0=1.2; m1=3.6; hl=box:.1675,.3012,.2795,.3058@~designed+1.2|box:.1675,.3058,.2795,.3102@~designed+1.7|box:.1675,.3102,.2795,.3146@~ocean-.6|box:.1675,.3146,.192,.3188@~voyages; line=The Sun, New York, 28 April 1919. Library of Congress
+G|-|for a time it looked|news; p=sun-1919-04-28-p18; a=.225,.300,.165; b=.225,.297,.140; hl=box:.2095,.2922,.2795,.2968@~might|box:.1675,.2968,.2795,.3012@~tow; read=“might have to be taken in tow by the Bushnell, or abandoned”; rat=~might+.4; who=The Sun, 28 April 1919; line=The Sun, New York, 28 April 1919. Library of Congress
+G|-|her crew fixed her out|pic; file=video-18/images/006.jpg; z=1.42>1.48; fx=.40; fy=.62
+G|-|on sunday the twenty seventh|pic; file=video-18/images/009.jpg; z=1.02>1.10
+G|-|with the stars and stripes|pic; file=video-18/images/009.jpg; z=1.30>1.40; fx=.62; fy=.55
+G|-|two days later the german|news; p=tribune-1919-04-30-p7; a=.44,.10,.55; b=.443,.062,.20; m1=2.6; hl=box:.383,.0290,.502,.0405@1.6|box:.383,.0405,.502,.0520@1.9|box:.383,.0520,.502,.0635@2.2; line=New York Tribune, 30 April 1919. Library of Congress
+G|-|a navy band played the|pic; file=video-18/photos/uc5-christening-ny-1917.jpg; z=1.03>1.12; fx=.42; fy=.50; tone=cold; kind=PHOTO; line=The same show with UC-5, two years earlier. New York, 1917. Library of Congress
+G|-|the old german motto was|news; p=tribune-1919-04-30-p7; a=.443,.419,.24; b=.443,.4185,.165; m1=3.0; hl=ring:.4385,.4128,.4885,.4216@~gott-.5; read=“Gott mit Uns”; rat=~gott; rs=76; who=God with us; line=New York Tribune, 30 April 1919. Library of Congress
+G|-|then the guests and the|pic; file=video-18/photos/uc5-sailors-ny-1917.jpg; z=1.03>1.12; fy=.66; fy1=.58; tone=cold; kind=PHOTO; line=Sailors queue to go inside UC-5. New York, 1917. Library of Congress
+G|-|said the new york tribune|news; p=tribune-1919-04-30-p7; a=.443,.446,.20; b=.443,.4475,.150; hl=box:.3850,.4412,.5055,.4455@.3|box:.3850,.4455,.5055,.4498@~much; read=“would have given much to see before the armistice”; rat=~would; who=New York Tribune; line=New York Tribune, 30 April 1919. Library of Congress
+G|-|it was new york city|pic; file=video-18/images/010.jpg; z=1.10>1.02
+G|-|in early may she had|pic; file=video-18/images/009.jpg; z=1.16>1.10; fx=.35; fy=.40
+G|-|it was four years since|pic; file=video-18/photos/lusitania-ny-1907.jpg; z=1.03>1.12; tone=grey; kind=PHOTO; line=The Lusitania at New York, 1907. Library of Congress
+G|-|out beyond the harbor in|pic; file=video-18/images/011.jpg; z=1.02>1.10
+G|-|a german u boat at|pic; file=video-18/images/011.jpg; z=1.22>1.34; fx=.42; fy=.60
+
+== 4
+G|-|then came her orders to|pic; file=video-18/photos/uc5-crowd-ny-1917.jpg; z=1.04>1.10; fy=.55; tone=cold; kind=PHOTO; line=UC-5 at a bond rally. New York, 1917. Library of Congress
+G|-|the navy had divided up|map; v=usa; v2=lakes; z0=~each_one; z1=~great_lakes+.9; names=lakes; line=
+G|-|this is the map from|atlas; pg=~she_has; qr=~the_link
+G|-|in the middle of may|map; v=coast; r=coast@.3-4.6; p=newyork,New York,0,b|halifax,Halifax,3.8,r
+G|-|his name was charles lockwood|pic; file=research/video-18/pictures/detroit-1919-flags-3380.jpg; crop=.045,.07,.955,.92; z=1.55>1.62; fx=.22; fy=.45; tone=cold; kind=PHOTO; line=Her tower, Detroit, 1919. University of Windsor
+G|-|her engines were giving trouble|pic; file=video-18/images/007.jpg; z=1.22>1.12; fx=.58; fy=.55
+G|-|lockwood took her up the|map; v=east; r=river@0-3.4; p=montreal,Montreal,1.8,b
+G|-|through the canals lock after|pic; file=video-18/images/015.jpg; z=1.02>1.12
+G|-|a navy history calls her|map; v=lakes; r=lakes@.2-6; p=kingston,Lake Ontario,99,r; big=The first submarine; bx=560; by=900; bs=70; at=~first; sub=on the Great Lakes, says a Navy history; sat=~of_any
+G|-|it wasn't a quiet trip|pic; file=video-18/images/016.jpg; z=1.02>1.10
+G|-|by tradition a warship doesn't|pic; file=research/video-18/pictures/detroit-1919-side-3064.jpg; crop=.04,.05,.975,.86; z=1.50>1.60; fx=.30; fy=.26; tone=cold; kind=PHOTO; line=The flag she did fly. Detroit, 1919. University of Windsor
+G|-|so at one stop after|pic; file=video-18/images/016.jpg; z=1.26>1.36; fx=.45; fy=.42
+G|-|in a canadian harbor arguing|pic; file=video-18/images/016.jpg; z=1.30>1.20; fx=.55; fy=.70
+G|-|canadian naval officers later told|pic; file=research/video-18/pictures/detroit-1919-bow-3379.jpg; crop=.12,.05,.965,.86; z=1.45>1.52; fx=.16; fy=.42; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor
+G|-|by the time she came|map; v=lakes; r=lakes@-9--4|huron@99; p=detroit,Detroit,.4,l,46
+G|-|more than a quarter of|days; from=312; n=268; m0=.1; m1=1.3; head=Days left; date=29 June 1919; dt=.4
+G|-|she tied up at the|pic; file=research/video-18/pictures/detroit-1919-side-3064.jpg; crop=.04,.05,.975,.86; z=1.03>1.08; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor
+G|-|these are real photographs of|pic; file=research/video-18/pictures/detroit-1919-bow-3379.jpg; crop=.12,.05,.965,.86; z=1.03>1.10; fx=.45; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor
+G|-|only the day before at|print; file=video-18/photos/versailles-1919.jpg; w=1180; kind=PHOTO; line=Leslie’s, July 1919. Library of Congress
+G|-|thousands of people came down|pic; file=research/video-18/pictures/detroit-1919-flags-3380.jpg; crop=.045,.07,.955,.92; z=1.03>1.12; fx=.60; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor
+G|-|soldiers who were just getting|pic; file=research/video-18/pictures/detroit-1919-bow-3379.jpg; crop=.12,.05,.965,.86; z=1.60>1.70; fx=.86; fy=.62; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor
+G|-|a navy lieutenant told the|quote; q=“She looks her name,|the pirate of the sea.”; who=A Navy lieutenant, in the Detroit papers, 1919; at=~looks-.3; qs=112
+G|-|even though she had been|pic; file=research/video-18/pictures/detroit-1919-deck-3062.jpg; crop=.06,.10,.97,.985; z=1.20>1.10; fy=.50; tone=cold; kind=PHOTO; line=Her deck, Detroit, 1919. University of Windsor
+G|-|everybody had read what she'd|film; clip=tower; in=8; fy=.32
+G|-|she had sunk seven allied|seven; t1=.1; sp=.20; big=Seven ships sunk; at=.2
+G|-|one advertisement said that fifty|film; clip=sink4; in=14; fy=.45; line=1917. A ship sunk by another U-boat, U-35. National Archives
+G|-|people stood in line to|pic; file=video-18/images/018.jpg; z=1.03>1.12
+
+== 5
+G|-|none of it was true|seven; t1=-9; x=.35; big=Seven ships sunk; big2=None of it was true; at=-9
+G|-|go back to the day|pic; file=video-18/images/004.jpg; z=1.16>1.24; fx=.55
+G|-|a submarine isn't ready to|film; clip=gun; in=6; fy=.40
+G|-|by the time this one|war; s1=.2; s2=.9; s3=~finished; s4=~never_even; s5=~others_say
+G|-|on the part that matters|boat; mode=plain; plate=no
+G|-|she never went on a|boat; mode=plain; cap=No patrol. No ship sunk.; cs=104; cat=.1; ca=c; cy=930; kind=DRAWING
+G|-|we haven't been able to|pic; file=research/video-18/pictures/detroit-1919-side-3064.jpg; crop=.04,.05,.975,.86; z=1.50>1.60; fx=.72; fy=.66; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor
+G|-|some of the other five|film; clip=sink2; in=16; fy=.42; line=1917. A ship sunk by another U-boat, U-35. National Archives
+G|-|or maybe somebody looked at|pic; file=video-18/images/003.jpg; z=1.02>1.12; fx=.55
+G|-|a pirate draws a bigger|pic; file=research/video-18/pictures/detroit-1919-flags-3380.jpg; crop=.045,.07,.955,.92; z=1.30>1.40; fx=.52; fy=.55; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor
+G|-|whoever it was the story|pic; file=video-18/images/018.jpg; z=1.24>1.34; fx=.45
+G|-|if you'd rather have the|film; clip=lookout; in=1; fy=.30; ask=Subscribe; aat=~subscribe-.3
+G|-|there is a ship in|pic; file=video-18/images/002.jpg; z=1.30>1.42; fx=.34; fy=.45
+G|-|the u boat was on|map; v=lakes; r=lakes|huron@0-2.4; p=chicago,The gunboat,.2,l,46
+
+== 6
+G|-|after detroit the u boat|map; v=lakes; r=lakes|huron@.3-5.4; p=detroit,Detroit,0,l|harborbeach,Harbor Beach,4.6,l
+G|-|on the ninth of july|pic; file=video-18/images/017.jpg; z=1.02>1.10
+G|-|the local paper told everybody|pic; file=video-18/photos/harbor-beach-1890s.jpg; z=1.03>1.10; fy=.55; tone=grey; kind=PHOTO; line=Harbor Beach, Michigan, 1890s. Library of Congress
+G|-|hardly anyone there it said|quote; q=“one of these wasps of the sea …|worth going miles to see”; who=The Harbor Beach paper, July 1919; at=~one_of-.3; qs=96
+G|-|they came by the hundreds|pic; file=video-18/images/017.jpg; z=1.28>1.34; fx=.52; fy=.62
+G|-|a paper in port huron|map; v=lakes; stops=24@.6-3.8; p=detroit,Detroit,0,l|chicago,Chicago,3.6,l; names=lakes; line=The stops are not exact
+G|-|at the height of the|crowd; t1=.6; t2=5.4; s2=~that's_five+2.0
+G|-|it was wearing her out|pic; file=video-18/images/006.jpg; z=1.12>1.18; fx=.45
+G|-|she was supposed to go|map; v=lakes; r=lakes|huron|superior@.4-2.4; x=superior@~never-.1; p=superior,Lake Superior,99,t; names=lakes
+G|-|there were too many crowds|pic; file=video-18/images/018.jpg; z=1.14>1.24; fx=.55
+G|-|in august she turned south|map; v=michigan; r=huron|michigan@.2-6; p=milwaukee,Milwaukee,~milwaukee,l|racine,Racine,~racine,l
+G|-|when she reached the lakeside|pic; file=video-18/photos/milwaukee-harbor-1890s.jpg; crop=0,0,.93,1; z=1.03>1.12; fy=.45; tone=grey; kind=PHOTO; line=Milwaukee harbor, 1890s. Library of Congress
+G|-|a new jersey sea serpent|quote; q=“A New Jersey sea serpent couldn’t have caused much more excitement.”; who=Chicago Daily News, 1919; qs=96
+G|-|chicago had been through a|pic; file=video-18/photos/michigan-boulevard-1910s.jpg; z=1.03>1.12; fy=.62; tone=grey; kind=PHOTO; line=Michigan Avenue, Chicago, about 1910. Library of Congress
+G|-|the navy's history calls her|quote; q=“one of the few bright spots of an otherwise dismal 1919”; who=A Navy history; at=~one_of-.3; qs=100
+G|-|she got there in the|days; from=268; n=211; m0=.3; m1=2.4; head=Days left; date=Late August 1919; sub=Chicago; dt=1.2; sat=1.6
+G|-|her crew handed her over|pic; file=video-18/images/003.jpg; z=1.28>1.36; fx=.42; fy=.55
+G|-|lockwood had come away impressed|quote; q=“We had much to learn from these enemy boats. Their design was better than ours.”; who=Charles Lockwood; at=~we_had-.3; qs=92
+G|-|in the next war he|date; big=Commander of submarines,|Pacific Fleet; bs=108; sub=Charles Lockwood, in the next war; c=ink
+G|-|he moved on she stayed|pic; file=video-18/images/003.jpg; z=1.08>1.02
+
+== 7
+G|-|the navy stripped her it|boat; mode=strip; s1=~engines; s2=~pumps; s3=~periscopes; s4=~radio
+G|-|one piece got away the|dial; s1=1.4
+G|-|was taken off by workers|pic; file=video-18/images/019.jpg; z=1.03>1.12
+G|-|it's in a navy museum|pic; file=video-18/images/019.jpg; z=1.30>1.38; fx=.48; fy=.42
+G|-|what was left of her|pic; file=video-18/images/003.jpg; z=1.22>1.30; fx=.62; fy=.55
+G|-|the navy's history says it|pano; file=video-18/photos/great-lakes-station-1917.jpg; tone=grey; a=.30; b=.52; line=Great Lakes Naval Training Station, 1917. Library of Congress
+G|-|others put her at grant|pic; file=video-18/photos/grant-park-1910s.jpg; z=1.04>1.12; fy=.52; tone=grey; kind=PHOTO; line=Grant Park, Chicago, about 1910. Library of Congress
+G|-|one chicago history has her|pic; file=video-18/images/020.jpg; z=1.02>1.12
+G|-|cherry avenue and weed street|sign
+G|-|if you'd wanted to write|letter; s1=.7
+G|-|the same history says the|print; file=video-18/photos/field-museum-etching-1919.jpg; w=1080; rot=.8; kind=ETCHING; line=The Field Museum, by Joseph Pennell, 1919. Library of Congress
+G|-|if you've been to chicago|boat; mode=other; s1=~that's_a-1.6
+G|-|in march of nineteen twenty|days; from=68; n=0; m0=.2; m1=2.2; c=red; head=Days left; date=23 March 1920; dt=1.6
+G|-|nobody came and we haven't|pic; file=video-18/images/020.jpg; z=1.30>1.22; fx=.35; fy=.50
+
+== 8
+G|-|she got one more summer|pic; file=video-18/images/020.jpg; z=1.10>1.04; fx=.55
+G|-|the peace treaty had set|print; file=video-18/photos/versailles-1919.jpg; w=1240; rot=.6; kind=PHOTO; line=Leslie’s, July 1919. Library of Congress
+G|-|the first of july nineteen|date; big=1 July 1921; sub=The last day allowed
+G|-|the other five u boats|six; t1=.1; go=~sunk_in-.4; hi=99
+G|-|this one couldn't follow them|map; v=lakes; v2=out; z0=.4; z1=6.5; r=home@1-7.4; p=chicago,Chicago,0,l; big=No way back; bx=1500; by=930; bs=80; at=~no_condition; names=none
+G|-|so that's the answer there's|answer; s1=~promised; s2=~no_engines; s3=~no_way
+G|-|we haven't found the order|desk
+G|-|all they needed was a|pic; file=video-18/images/002.jpg; z=1.04>1.14
+G|-|with four inch guns and|pic; file=research/video-18/pictures/herald-1921-06-19-gunners.jpg; crop=.03,.05,.965,.80; z=1.24>1.34; fx=.30; fy=.45; tone=cold; kind=PHOTO; line=A four-inch gun on the Wilmette, 1921. New York Herald
+G|-|she was called the wilmette|two; mode=name; s1=.1; s2=99
+
+== 9
+G|-|the navy had given her|two; mode=birth; s1=.3; s2=~in_hamburg; s3=~in_hamburg+1.8
+G|-|the two of them were|pic; file=video-18/images/014.jpg; z=1.02>1.12
+G|-|the navy's record says that|quote; q=“saw no combat service”; who=The Navy’s record of the Wilmette; at=~saw-.3; qs=112
+G|-|before that she was a|pic; file=video-18/images/012.jpg; z=1.02>1.08
+G|-|she was built at port|steam; big=Port Huron, 1903; sub=For fruit, and people on their summer days out
+G|-|on the twenty fourth of|pic; file=video-18/images/013.jpg; z=1.02>1.12
+G|-|that morning more than two|pic; file=video-18/images/013.jpg; z=1.26>1.36; fx=.62; fy=.45
+G|-|she never got out of|pic; file=video-18/photos/eastland-1915.jpg; z=1.18>1.06; fx=.58; fy=.55; tone=warm; kind=PHOTO; line=Chicago River, 24 July 1915. Library of Congress
+G|-|her name was the eastland|two; mode=name; s1=-9; s2=.1; n1=
+G|-|it's still the deadliest shipwreck|pic; file=video-18/photos/eastland-1915.jpg; z=1.02>1.12; fx=.60; fy=.60; tone=warm; kind=PHOTO; line=The Eastland, Chicago, July 1915. Library of Congress
+G|-|they raised her the navy|pic; file=video-18/images/014.jpg; z=1.22>1.32; fx=.60; fy=.50
+G|-|she never quite stopped being|pic; file=video-18/images/002.jpg; z=1.20>1.26; fx=.36
+G|-|ernie pyle who would become|pic; file=research/video-18/pictures/herald-1921-06-19-gunners.jpg; crop=.03,.05,.965,.80; z=1.04>1.12; fx=.60; tone=warm; kind=PHOTO; line=On board the Wilmette, 1921. New York Herald
+G|-|the ship he wrote once|quote; q=“once in a while felt as though it wanted to lie down in the water”; who=Ernie Pyle; at=~once-.3; qs=92
+
+== 10
+G|-|the u boat had been|pic; file=research/video-18/pictures/herald-1921-06-19-uc97-under-tow.jpg; crop=.02,.05,.985,.97; z=1.12>1.03; fy=.42; tone=cold; kind=PHOTO; line=UC-97 under tow. New York Herald, 19 June 1921
+G|-|the wilmette's log says she|map; v=shore; r=last@.5-5; p=chicago,Chicago,0,l; line=The place is approximate; big=8:17 in the morning; bx=130; by=300; bs=78; al=l; at=~seventeen
+G|-|before noon she had the|pic; file=video-18/images/002.jpg; z=1.12>1.22; fx=.60; fy=.45
+G|-|on board were naval reservists|pic; file=video-18/images/021.jpg; z=1.02>1.10
+G|-|this picture shows two of|pic; file=research/video-18/pictures/herald-1921-06-19-gunners.jpg; crop=.03,.05,.965,.80; z=1.02>1.08; tone=cold; kind=PHOTO; line=On board the Wilmette, June 1921. New York Herald
+G|-|and they had been in|pic; file=research/video-18/pictures/herald-1921-06-19-gunners.jpg; crop=.03,.05,.965,.80; z=1.34>1.46; fx=.52; fy=.36; tone=cold; kind=PHOTO; line=On board the Wilmette, June 1921. New York Herald
+G|-|that missile missed said the|news; p=herald-1921-06-19-p55; a=.753,.955,.42; b=.753,.957,.40; hl=box:.762,.9575,.905,.9640@.2; read=“That missile missed”; rat=.2; rs=72; ry=300; who=New York Herald, 19 June 1921; line=New York Herald, 19 June 1921. Library of Congress
+G|-|willard and his father were|pic; file=video-18/images/001.jpg; z=1.10>1.20; fx=.40; fy=.55
+G|-|they stood on a big|pic; file=video-18/images/001.jpg; z=1.50>1.60; fx=.40; fy=.80
+G|-|and at every shot his|pic; file=video-18/images/021.jpg; z=1.20>1.28; fx=.42; fy=.45; gun=.5
+G|-|the heat was intense because|pic; file=video-18/images/001.jpg; z=1.50>1.58; fx=.40; fy=.42
+G|-|shell after shell went into|pic; file=video-18/images/021.jpg; z=1.05>1.12; fx=.62; gun=.1,1.3,2.4
+G|-|she went down nose first|pic; file=video-18/images/022.jpg; z=1.02>1.14
+G|-|one newspaper said less than|news; p=tribune-1921-06-08-p1; a=.56,.936,.20; b=.56,.938,.155; hl=box:.5005,.9345,.6190,.9390@.3; line=New York Tribune, 8 June 1921. Library of Congress
+G|-|the wisconsin marine historical society|pic; file=video-18/images/002.jpg; z=1.34>1.24; fx=.38; fy=.46
+G|-|her enemy was an empty|pic; file=video-18/images/003.jpg; z=1.06>1.14; fx=.48
+G|-|by the first promise the|days; from=0; n=441; m0=.2; m1=2.0; c=red; head=Days late; date=The first promise; dt=1.4; sub=23 March 1920; sat=1.8
+G|-|by the final date it|days; from=441; n=24; m0=.2; m1=1.6; head=Days to spare; date=The last day allowed; dt=1.2; sub=1 July 1921; sat=1.6
+G|-|the next morning it was|news; p=tribune-1921-06-08-p1; a=.5,.40,1.02; b=.56,.812,.19; m0=.8; m1=3.6; line=New York Tribune, 8 June 1921. Library of Congress
+G|-|the u boat with a|news; p=tribune-1921-06-08-p1; a=.56,.866,.17; b=.56,.868,.145; hl=box:.5075,.8643,.6205,.8690@.2|box:.5005,.8690,.6190,.8735@~seven|under:.5005,.8737,.5715,.8737@~the_lie; read=“The U-boat, with a known record of seven Allied ships sunk, was destroyed”; rat=.5; line=New York Tribune, 8 June 1921. Library of Congress
+
+== 11
+G|-|almost at once everybody forgot|pic; file=video-18/images/023.jpg; z=1.02>1.08
+G|-|in nineteen sixty seven an|map; v=michigan; v2=chicago; z0=.4; z1=3.6; ringat=sunk,190@1.8; big=1967; bx=1540; by=300; bs=150; at=.5; names=none; line=Not the exact place
+G|-|a navy captain offered to|sonar; s1=~layers; s2=~sonar+.8
+G|-|winter came and they had|map; v=chicago; ringat=sunk,190@-3; big=Nothing; bx=1540; by=300; bs=130; at=~nothing-.5; names=none; line=Not the exact place
+G|-|it took until the summer|days; from=46; n=71; m0=.3; m1=1.9; head=Years lost; date=Summer 1992; dt=1.3
+G|-|a salvage company from the|area; t1=.8; f1=~found
+G|-|one account says she had|pic; file=video-18/images/023.jpg; z=1.26>1.16; fx=.40; fy=.60
+G|-|they've been back since with|pic; file=video-18/images/023.jpg; z=1.14>1.26; fx=.62; fy=.42
+G|-|there's a hatch near her|pic; file=video-18/images/024.jpg; z=1.03>1.14
+G|-|she lies somewhere between a|depth; s1=~a_hundred_and_fifty; s2=~three_hundred
+G|-|the pictures of her on|pic; file=video-18/images/023.jpg; z=1.05>1.12; cap=Our illustration; cat=~our_own; cs=72
+G|-|if you're glad they kept|pic; file=video-18/images/024.jpg; z=1.20>1.28; fx=.35; ask=Tap like; aat=.9
+G|-|they keep the exact spot|map; v=chicago; ringat=sunk,250@.3; big=Somewhere out here; bx=1400; by=930; bs=78; at=.6; names=none; line=Not the exact place
+G|-|a public radio station in|radio; s1=~said
+G|-|there's even a fake one|fake; st=.7; s1=~a_russian; s2=~had_never
+G|-|the fact checkers who took|pic; file=research/video-18/pictures/detroit-1919-side-3064.jpg; crop=.04,.05,.975,.86; z=1.03>1.12; tone=cold; kind=PHOTO; line=A submarine in the Great Lakes, Detroit, 1919. University of Windsor
+G|-|all that time the real|pic; file=video-18/images/023.jpg; z=1.12>1.02
+
+== 12
+G|-|her finders would love to|pic; file=video-18/images/023.jpg; z=1.20>1.28; fx=.50; fy=.55; cap=$50 million or more; cat=~fifty; cs=96
+G|-|so for now she's staying|pic; file=video-18/images/024.jpg; z=1.12>1.04; fx=.55
+G|-|the old eastland lasted until|two; mode=name; s1=.2; s2=99; n1=Wilmette, once Eastland
+G|-|she trained gun crews to|pic; file=research/video-18/pictures/herald-1921-06-19-gunners.jpg; crop=.03,.05,.965,.80; z=1.18>1.10; fx=.45; fy=.45; tone=warm; kind=PHOTO; line=On board the Wilmette, 1921. New York Herald
+G|-|in august of nineteen forty|fish; s1=~president
+G|-|she was chosen because she|pic; file=video-18/images/012.jpg; z=1.24>1.34; fx=.55; fy=.45
+G|-|three years later she was|date; big=Sold for scrap; sub=1946; c=warm; bs=150
+G|-|put those two ships side|two; mode=side; s1=.2; s2=.7; s3=~never_hurt; s4=~more_than; n1=Never hurt a soul; n2=More than 800 died
+G|-|that one is gone it's|two; mode=side; s1=-9; s2=-9; gone=.1; lit=~still_here-.6
+G|-|tell me something in the|pic; file=video-18/images/018.jpg; z=1.04>1.12; cap=Have you ever been|inside a submarine?; cat=~have_you-.2; cs=92
+G|-|if you'd like another wreck|end

@@ -24,6 +24,7 @@ GFX = os.path.join(ROOT, 'tools', 'gfx')
 sys.path.insert(0, GFX)
 W, H, FPS, SR = 1920, 1080, 30, 48000
 GAP = 0.6          # silence between sections
+CARD_LEAD = 0.0    # seconds a chapter card is shown before the voice of its section starts (needs a larger GAP)
 END_CARD = 16.0    # seconds the end card stays up (YouTube end screens need 5 to 20)
 CHANNEL = os.environ.get('CHANNEL_NAME', 'Great Lakes Files')  # shown in the corner of the whole video
 
@@ -126,6 +127,8 @@ def plan():
         g = dict(s)
         g['T'] = 0.0 if (s['sec'] == 1 and s['t'] == 0) else shift(sections, s['sec'], s['t'], s['word'])
         seq.append(g)
+    if CARD_LEAD:                                          # a card between the sections, drawn by the graphics kit ('card; n=2')
+        for s in sections[1:]: seq.append(dict(sec=s['sec'], kind='G', style='-', cue='', desc='card; n=%d' % s['sec'], gid='G9%02d' % s['sec'], word=0, t=0.0, T=s['start'] - CARD_LEAD))
     seq.sort(key=lambda g: g['T'])
     end_T = max(total_voice_end + 1.0, seq[-1]['T'] + END_CARD)
     for a_, b_ in zip(seq, seq[1:]):
