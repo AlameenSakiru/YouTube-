@@ -95,3 +95,7 @@ Standing choice (user, 6 December 2026): videos should not be shorter than 15 mi
 | A different format every time; fresh asks | The channel-review rules: a channel is judged as a whole, and repeated structure counts against it |
 | Numbers in words; pronunciation table | Viewers caught "Sault Ste. Marie" said wrong in video 3 |
 | Two sources; say what is unknown | Viewers who know the lakes spot every wrong detail |
+| A counter the viewer can follow (depth, days, miles) whenever the facts give one | Video 4's going-deeper counter held people; video 18's script got a days-left counter on its second pass |
+| A second story goes after the title is answered, as the reveal, not in the middle | The cold read of video 18's first script |
+| Ask for the like away from any mention of deaths | The same cold read |
+| Before the owner records, give the script to one reader who has not seen the notes | It marked version 1 seven out of ten and found real faults |
