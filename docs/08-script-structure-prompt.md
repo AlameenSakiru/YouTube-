@@ -12,8 +12,9 @@ Great Lakes Files (true stories from the Great Lakes, told from records and sour
 
 TOPIC: [one sentence]
 TITLE: [the exact title]
-LENGTH: [at least 18 minutes (from video 12): about 2,900 to 3,000 words. The narrator reads about 165 words a
-  minute before the edit's pauses (video 11: 2,461 words gave 14 min 44 s of voice). Keep the first three minutes tight
+LENGTH: [at least 18 minutes (from video 12): about 3,050 to 3,200 words. The narrator reads about 173 words a
+  minute (measured: video 16, 3,163 words in 18 min 11 s; video 17, 3,622 words in 21 min 5 s), and the edit adds only 40 to 60
+  seconds of pauses and end card. Keep the first three minutes tight
   and add length in the middle, never by padding.]
 FORMAT THIS TIME: [how this video is told, and how that differs from the last two videos.
   For example: "three visits and a missing object, told on two timelines" or "a single
@@ -82,7 +83,7 @@ E. Three things about this script that are weaker than you would like, so I can 
 
 Standing choice (user, 6 December 2026): videos should not be shorter than 15 minutes.
 
-**Updated 11 December 2026 (user): from video 12, videos run 18 minutes or longer.** That means about 2,900 to 3,000 words of narration, with the extra length coming from new, sourced material in the middle (more evidence, more reveals), not from slower reading or filler.
+**Updated 11 December 2026 (user): from video 12, videos run 18 minutes or longer.** That means about 3,050 to 3,200 words of narration (corrected on 24 December: the narrator is faster than we thought, 173 words a minute), with the extra length coming from new, sourced material in the middle (more evidence, more reveals), not from slower reading or filler.
 
 
 | Rule | Where it was learned |

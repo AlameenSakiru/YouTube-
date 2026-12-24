@@ -1,6 +1,6 @@
 # Video 18 script: sources for every claim
 
-Title: **Why Is There a German U-Boat in Lake Michigan?** (46 characters). Script: [voiceover-sections.json](voiceover-sections.json), recording document [voiceover-script.docx](voiceover-script.docx), text to paste [elevenlabs-paste.txt](elevenlabs-paste.txt). 12 chapters, 2,991 words: about 18 minutes of voice at our narrator's 165 words a minute, about 19 minutes of film.
+Title: **Why Is There a German U-Boat in Lake Michigan?** (46 characters). Script: [voiceover-sections.json](voiceover-sections.json), recording document [voiceover-script.docx](voiceover-script.docx), text to paste [elevenlabs-paste.txt](elevenlabs-paste.txt). 12 chapters, 2,991 words: about 17.3 minutes of voice at the 173 words a minute measured on videos 16 and 17, about 18 and a half minutes of film.
 
 **Version 3, final (24 December).** The owner asked twice whether this was the best script. Two fresh readers, who had seen no notes, read version 1 and version 2. Each gave seven out of ten, and the second said "record it after the small fixes". All of them are in. What changed since version 1:
 
@@ -10,6 +10,8 @@ Title: **Why Is There a German U-Boat in Lake Michigan?** (46 characters). Scrip
 - **The answer to the title is exact.** She did not "break down": the Navy had taken her engines out. It is told first and hedged after.
 - **The two ships are set side by side at the very end,** not before three more minutes of film. The internet fake is told in chapter 11, next to the radio station that says she was never found.
 - **Taken out because a sharp viewer would object:** "two hours to find a submarine that couldn't move" (that was the time it took to sail there); "floating in fresh water" (the St. Lawrence is fresh long before the first lock); "to sell the bonds" for the lakes tour (the Victory Loan closed on 10 May 1919, before she reached Halifax); "an enemy vessel" (she belonged to the U.S. Navy by then); "nine days later" for the *Lusitania* wreath (now "in early May": the anniversary is the 7th, the Navy's caption says the 8th).
+
+**Length: the film must pass 18 minutes.** The voice gives about 17 min 15 s, and our usual pauses and end card add 40 to 60 seconds, which is too close. So the edit gives each chapter card about 2.5 seconds of its own (projector sound, no voice) and lets the 1917 film run without words for a few seconds in two places. Expected: 18 min 15 s to 18 min 50 s. Check it with `build.py plan` before anything is rendered.
 
 **Format this time: a countdown, then a second ship steps out of the dark.** Cold blue for the U-boat, warm brown for the steamer, chapter titles like cards from a silent newsreel. (Video 14 was an identification, 15 a ballot, 16 an instrument log, 17 a file opened page by page.)
 

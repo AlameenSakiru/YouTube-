@@ -71,3 +71,7 @@ It's the seventh of June, nineteen twenty-one, and an American gunboat is closin
 ```
 
 Check: U C (the two letters), Blohm and Voss (BLOHM and FOSS), Gott mit uns (GOT mit OONS), Lusitania (loo-suh-TAY-nee-uh), Wilmette (wil-MET), Versailles (vair-SIGH), Racine (ruh-SEEN), A and T Recovery (AY and TEE).
+
+## The two Word files for a recording (from video 18)
+
+The owner wants the voice text and the prompt as Word files. `node tools/build-elevenlabs-doc.js video-NN/voiceover-sections.json video-NN/elevenlabs.json video-NN/elevenlabs-paste.docx video-NN/elevenlabs-prompt.docx` makes both: one holds only the spoken words, so that select all, copy and paste is safe; the other holds the settings, the words to listen for (with the minute they come), and the voice prompt from the top of this page.

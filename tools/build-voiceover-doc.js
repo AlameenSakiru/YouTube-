@@ -38,7 +38,7 @@ const CONTENT_W = 9360; // US Letter, 1" margins
 const words = (t) => t.split(/\s+/).filter(Boolean).length;
 const totalWords = sections.reduce((n, s) => n + s.paras.reduce((m, p) => m + words(p), 0), 0);
 const dur = (n) => {
-  const sec = Math.round((n / 150) * 60);
+  const sec = Math.round((n / 173) * 60);
   const m = Math.floor(sec / 60), s = sec % 60;
   if (m === 0) return `about ${s} seconds`;
   return `about ${m} min ${String(s).padStart(2, "0")} s`;
@@ -86,7 +86,7 @@ const children = [];
 // ---------- Front page ----------
 children.push(new Paragraph({ heading: HeadingLevel.TITLE, children: [new TextRun({ text: "Voiceover script", font: FONT })] }));
 children.push(p([run(`Video ${meta.video}: `, { bold: true, size: 26, color: ACCENT }), run(meta.title, { size: 26, color: ACCENT })], { after: 80 }));
-children.push(p(`${sections.length} sections · ${totalWords.toLocaleString("en-US")} words · about ${Math.round(totalWords / 165)} minutes of voice (our narrator reads about 165 words a minute)`, { color: MUTED, after: 240 }));
+children.push(p(`${sections.length} sections · ${totalWords.toLocaleString("en-US")} words · about ${Math.round(totalWords / 173)} minutes of voice (our narrator reads about 173 words a minute)`, { color: MUTED, after: 240 }));
 
 children.push(new Paragraph({ heading: HeadingLevel.HEADING_2, children: [new TextRun({ text: "How to use this script", font: FONT })] }));
 [
