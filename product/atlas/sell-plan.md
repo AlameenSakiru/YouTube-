@@ -56,35 +56,44 @@ The first three bring 85% of the views.
 - **Pictures:** replace the five pictures with `store-images-v2/`, in this order: `1-cover.jpg`, `4-map-close-up.jpg`, `2-no-printer-needed.jpg`, `5-what-you-get.jpg`, `3-on-your-wall.jpg`. Thumbnail: `post-square.jpg`.
 - **Files:** the old guidebook had a printing mistake on page 8 (two lines on top of each other). It is fixed, and two film links were added (*Ironton*, *Carl D. Bradley*). Upload the single PDFs as well as the zip: a zip is hard to open on a tablet.
 - **Name:** `The Great Lakes Shipwreck Atlas: map of 50 wrecks + 62-page guidebook (PDF)`
-- **"You'll get" box (empty today):** `A wall map, 5 lake maps, a 62-page guidebook and 50 wreck cards. Instant PDF download.`
+- **"You'll get" box (empty today):** `A wall map, 5 lake maps, a 62-page guidebook and 50 wreck cards. PDF files, ready in seconds.`
 - **Refund policy (empty today):** a 30-day money-back promise is a good idea for a new shop with no ratings. The owner decides.
-- **Description:**
+- **Button text:** `Buy this` (clearer than "I want this!").
+- **Description (second version, 24 December, written to sell):**
 
 ```
-50 Great Lakes shipwrecks on one map, and a page that tells the story of each.
+There is a shipwreck you can walk to on a Lake Huron beach. This atlas shows you where.
 
-From the Edmund Fitzgerald to ships nobody has ever found.
+It puts 50 Great Lakes shipwrecks on one big map and gives each one its own page: what happened to her, where she lies, and whether you can still see her today.
 
-No printer needed: read it on your tablet, computer or phone. Or print the map and hang it on your wall.
+If you like our films, this is the map that goes with them.
 
-WHAT YOU GET (PDF files, instant download)
-• The wall map: all five lakes, 50 wrecks, numbered and named. Prints up to 36 x 24 inches, or on ordinary paper to tape together.
-• The 62-page guidebook: one page for every wreck, with a map, the facts, the story, and how you can see it today: from shore, by kayak, from a glass-bottom boat, on a dive or in a museum.
-• Five lake maps, one for each lake, with every wreck's year, depth and how to see it.
-• 50 wreck cards to print and cut out. Good for kids, classrooms and trips.
+YOU'LL FIND
+⚓ The Edmund Fitzgerald, the most famous wreck on the lakes
+⚓ A freighter that left port in 1913 and stayed lost for a century
+⚓ A wooden ship that sank in 1894 and still stands upright on the bottom
+⚓ 4 ships nobody has ever found, one of them missing since 1679
+⚓ 7 wrecks you can see without diving: from a beach, a kayak or a glass-bottom boat
 
-WHY YOU CAN TRUST IT
-• Every wreck page lists its sources and says where they disagree.
-• Graves and withheld positions are shown only as a general area.
-• Made with the help of AI tools, then checked against the sources listed on each page.
+Read it tonight on your tablet or computer. Hang the map on your wall. Take the guidebook on your next trip around the lakes.
+
+WHAT YOU GET
+🗺️ The wall map: all five lakes, 50 wrecks, up to 36 x 24 inches
+📖 The 62-page guidebook: one page for every wreck
+🧭 5 lake maps, one for each lake
+🃏 50 wreck cards to print and cut out, good for kids and classrooms
+
+COSTS LESS THAN LUNCH
+You get it seconds after you pay. No shipping, no waiting. It also makes a good last-minute gift for anyone who loves the lakes.
+
+YOU CAN TRUST IT
+Every wreck page lists its sources and says where they disagree. And if a file won't open or print, write to us: we'll help you or give your money back.
 
 GOOD TO KNOW
-• Nothing is shipped.
-• Not for navigation or dive planning.
-• For your own home or one teacher's classroom. Please don't share the files or sell prints.
-
-From Great Lakes Files, the YouTube channel.
+These are PDF files, so nothing is mailed to you. Not for navigation or dive planning. Made with the help of AI tools, then checked against the sources on each page. For your own home or one classroom; please don't share the files or sell prints.
 ```
+
+  **Every claim is in the Atlas:** the beach is Forty Mile Point (*Joseph S. Fay*, No. 20); 1913 is the *Henry B. Smith* (No. 2, found in 2013); 1894 is the *Ironton* (No. 15); never found: *Bannockburn*, *Asia*, *Le Griffon* (1679), *Marquette & Bessemer No. 2*; without diving: *America*, *Sweepstakes*, *Joseph S. Fay*, *Monohansett*, *Francisco Morazan*, *David W. Mills*, *Hartford*. "Less than lunch" stays true up to about $10. The money-back line is the owner's promise: delete it if they don't want it.
 
 - **Selar** still sells the same Atlas at the old price. Set it to the same price or hide it, so nobody finds two prices.
 
