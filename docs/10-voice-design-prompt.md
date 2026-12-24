@@ -70,4 +70,4 @@ Use this only if the saved voice is lost and has to be designed again with the p
 It's the seventh of June, nineteen twenty-one, and an American gunboat is closing in on a German U-boat. In Lake Michigan. At the Blohm and Voss shipyard, she was given a number. U C ninety-seven. On the front of the tower was her motto. "Gott mit uns." Out in the Ambrose Channel, they laid a wreath for the Lusitania. And the gunboat's name was the Wilmette.
 ```
 
-Check: U C (the two letters), Blohm and Voss (BLOHM and FOSS), Gott mit uns (GOT mit OONTS), Lusitania (loo-suh-TAY-nee-uh), Wilmette (wil-MET), Versailles (vair-SIGH), Racine (ruh-SEEN).
+Check: U C (the two letters), Blohm and Voss (BLOHM and FOSS), Gott mit uns (GOT mit OONS), Lusitania (loo-suh-TAY-nee-uh), Wilmette (wil-MET), Versailles (vair-SIGH), Racine (ruh-SEEN), A and T Recovery (AY and TEE).
