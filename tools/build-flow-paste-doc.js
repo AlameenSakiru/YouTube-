@@ -28,7 +28,7 @@ const children = [
   ...prompts.map(promptPara),
   new Paragraph({ children: [new PageBreak()] }),
   h("Thumbnail prompts (run separately)", HeadingLevel.HEADING_2),
-  para("Save them as thumb-1, thumb-2 and thumb-3.", { color: MUTED, after: 200 }),
+  para("Save them as " + thumbs.map((_, i) => "thumb-" + (i + 1)).join(", ").replace(/, ([^,]*)$/, " and $1") + ".", { color: MUTED, after: 200 }),
   ...thumbs.map(promptPara),
 ];
 

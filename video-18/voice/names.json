@@ -1,0 +1,228 @@
+[
+ [
+  "2",
+  "at the {blohm} and voss shipyard",
+  {
+   "blohm": {
+    "BLOHM": "B L OW M",
+    "blom": "B L AA M",
+    "bloom": "B L UW M",
+    "blum": "B L AH M"
+   }
+  }
+ ],
+ [
+  "2",
+  "blohm and {voss} shipyard",
+  {
+   "voss": {
+    "VOSS (English)": "V AO S",
+    "FOSS (German)": "F AO S",
+    "vahs": "V AA S"
+   }
+  }
+ ],
+ [
+  "2",
+  "{uc=u c} ninety seven the letters",
+  {
+   "uc": {
+    "YOU SEE": "Y UW S IY",
+    "YOU (pause) SEE": "Y UW SIL S IY",
+    "uck": "AH K",
+    "yook": "Y UW K",
+    "yoo-ess": "Y UW EH S"
+   }
+  }
+ ],
+ [
+  "3",
+  "of her tower {gott} mit uns god",
+  {
+   "gott": {
+    "GOT": "G AA T",
+    "gawt": "G AO T",
+    "goat": "G OW T"
+   }
+  }
+ ],
+ [
+  "3",
+  "tower gott mit {uns} god with us",
+  {
+   "uns": {
+    "OONS": "UH N S",
+    "oonz": "UW N Z",
+    "uns (as in uncle)": "AH N S",
+    "unz": "AH N Z",
+    "yoo-en-ess": "Y UW EH N EH S"
+   }
+  }
+ ],
+ [
+  "4",
+  "everybody had {read} what she'd done",
+  {
+   "read": {
+    "RED": "R EH D",
+    "reed": "R IY D"
+   }
+  }
+ ],
+ [
+  "6",
+  "to milwaukee and {racine} when",
+  {
+   "racine": {
+    "ruh-SEEN": "R AH S IY N",
+    "ray-SEEN": "R EY S IY N",
+    "ruh-SINE": "R AH S AY N",
+    "rass-in": "R AE S IH N"
+   }
+  }
+ ],
+ [
+  "8",
+  "she was called the {wilmette} it wasn't",
+  {
+   "wilmette": {
+    "wil-MET": "W IH L M EH T",
+    "wil-MEE-tee": "W IH L M IY T IY",
+    "wil-MET-ee": "W IH L M EH T IY"
+   }
+  }
+ ],
+ [
+  "11",
+  "called {a} and t recovery",
+  {
+   "a": {
+    "AY": "EY",
+    "uh": "AH"
+   }
+  }
+ ],
+ [
+  "3",
+  "sunk the liner {lusitania} out",
+  {
+   "lusitania": {
+    "loo-si-TAY-nia": "L UW S IH T EY N IY AH",
+    "loo-si-TAH-nia": "L UW S IH T AA N IY AH"
+   }
+  }
+ ],
+ [
+  "4",
+  "before at {versailles} germany",
+  {
+   "versailles": {
+    "ver-SIGH": "V ER S AY",
+    "vair-SIGH": "V EH R S AY",
+    "ver-SALES": "V ER S EY L Z"
+   }
+  }
+ ],
+ [
+  "3",
+  "ship called the {bushnell} to look",
+  {
+   "bushnell": {
+    "BUSH-nul": "B UH SH N AH L",
+    "bush-NELL": "B UH SH N EH L",
+    "BUSH-nul (uh)": "B AH SH N AH L"
+   }
+  }
+ ],
+ [
+  "4",
+  "a navy {lieutenant} told the",
+  {
+   "lieutenant": {
+    "loo-TEN-ant": "L UW T EH N AH N T",
+    "lef-TEN-ant": "L EH F T EH N AH N T"
+   }
+  }
+ ],
+ [
+  "1",
+  "had been given one year to {live}",
+  {
+   "live": {
+    "liv": "L IH V",
+    "lyve": "L AY V"
+   }
+  }
+ ],
+ [
+  "2",
+  "slip in {close} to an enemy",
+  {
+   "close": {
+    "close (near)": "K L OW S",
+    "close (shut)": "K L OW Z"
+   }
+  }
+ ],
+ [
+  "7",
+  "as a retirement {present}",
+  {
+   "present": {
+    "PRESent": "P R EH Z AH N T",
+    "preSENT": "P R IY Z EH N T"
+   }
+  }
+ ],
+ [
+  "9",
+  "ernie {pyle} who would",
+  {
+   "pyle": {
+    "PILE": "P AY L",
+    "pill": "P IH L"
+   }
+  }
+ ],
+ [
+  "10",
+  "their names were {sabin} and anderson",
+  {
+   "sabin": {
+    "SAY-bin": "S EY B IH N",
+    "SAB-in": "S AE B IH N",
+    "sah-BEEN": "S AA B IY N"
+   }
+  }
+ ],
+ [
+  "4",
+  "far as the {st} lawrence lockwood",
+  {
+   "st": {
+    "SAINT": "S EY N T",
+    "street": "S T R IY T"
+   }
+  }
+ ],
+ [
+  "1",
+  "so why is there a german u boat in lake {michigan}",
+  {
+   "michigan": {
+    "MISH-igan": "M IH SH IH G AH N",
+    "MITCH-igan": "M IH CH IH G AH N"
+   }
+  }
+ ],
+ {
+  "voss": "V AO S",
+  "uns": "UH N S",
+  "racine": "R AH S IY N",
+  "blohm": "B L OW M",
+  "gott": "G AA T",
+  "mit": "M IH T",
+  "sabin": "S AE B IH N",
+  "wilmette": "W IH L M EH T"
+ }
+]
