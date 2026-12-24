@@ -53,7 +53,7 @@ The first three bring 85% of the views.
 
 ## Step 2: the shop page
 
-- **Pictures:** replace the five pictures with `store-images-v2/`, in this order: `1-cover.jpg`, `4-map-close-up.jpg`, `2-no-printer-needed.jpg`, `5-what-you-get.jpg`, `3-on-your-wall.jpg`. Thumbnail: `post-square.jpg`.
+- **Pictures:** replace the five pictures with `store-images-v2/`, in this order: `1-cover.jpg`, `4-map-close-up.jpg`, `2-no-printer-needed.jpg`, `5-what-you-get.jpg`, `3-on-your-wall.jpg`. Thumbnail (Gumroad wants a square): `atlas-thumbnail-square.jpg`, 1200 x 1200. `post-square.jpg` is for the channel post.
 - **Files:** the old guidebook had a printing mistake on page 8 (two lines on top of each other). It is fixed, and two film links were added (*Ironton*, *Carl D. Bradley*). Upload the single PDFs as well as the zip: a zip is hard to open on a tablet.
 - **Name:** `The Great Lakes Shipwreck Atlas: map of 50 wrecks + 62-page guidebook (PDF)`
 - **"You'll get" box (empty today):** `A wall map, 5 lake maps, a 62-page guidebook and 50 wreck cards. PDF files, ready in seconds.`

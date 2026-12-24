@@ -100,6 +100,19 @@ def tiles():
     text(c, (800, 916), 'Instant download. PDF files: read them on screen, or print them.', font('SemiBold', 38), PALE, 'ma'); save(c, '5-what-you-get.jpg')
 
 
+def thumb():
+    """The square Gumroad thumbnail: it is shown very small, so only the five lakes, the numbered wrecks and four words."""
+    n = 1200; pg = page('3 Guidebook/guidebook.pdf', 3, 1500); g = pg.convert('L'); w, h = g.size; px = g.load()
+    dark = lambda y: sum(px[x, y] < 110 for x in range(int(w * .1), int(w * .9), 5)) > .8 * len(range(int(w * .1), int(w * .9), 5))
+    rows = [y for y in range(int(h * .13), int(h * .75)) if dark(y)]; top, low = rows[0], rows[-1]          # the frame of the map
+    cols = [x for x in range(w) if sum(px[x, y] < 110 for y in range(top, low, 7)) > .8 * len(range(top, low, 7))]
+    m = pg.crop((cols[0] + 5, top + 5, cols[-1] - 4, low - 4)); m = m.resize((n, round(n * m.height / m.width)), Image.LANCZOS)
+    c = back(n, n, (22, 46, 68), (14, 30, 46)); y = 330; c.paste(m.crop((0, max(0, m.height - (n - y)) // 2, n, max(0, m.height - (n - y)) // 2 + n - y)), (0, y))
+    d = ImageDraw.Draw(c); d.rectangle((0, y - 10, n, y), fill=GOLD + (255,))
+    text(c, (n // 2, 34), '50 SHIPWRECKS', font('Black', 131), WHITE, 'ma'); text(c, (n // 2, 168), 'ONE MAP', font('Black', 131), GOLD, 'ma')
+    save(c, 'atlas-thumbnail-square.jpg')
+
+
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
-    cover(1600, 1000, '1-cover.jpg'); tablet(); wallpic(); closeup(); tiles(); cover(1200, 1200, 'post-square.jpg')
+    cover(1600, 1000, '1-cover.jpg'); tablet(); wallpic(); closeup(); tiles(); cover(1200, 1200, 'post-square.jpg'); thumb()
