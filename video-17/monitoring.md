@@ -15,3 +15,4 @@ Rules: no automatic switch at 4%. Judge the Home and Suggested click rate after 
 | When (UTC) | What | Note |
 |---|---|---|
 | 2026-12-23 22:36 | **Published.** 1 public view at 1 minute. Subscribers 5,550. The thumbnail in use is not known from here | Start |
+| 2026-12-24 02:36 | 136 views at 4 hours (26 at 2 hours): 12 an hour, then 55 an hour. At about the same age: video 14 had 226, video 12 245, video 11 166, video 15 70, video 13 25 | Slow first hours, now rising. Judge at 24 hours |
