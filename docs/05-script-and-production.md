@@ -32,6 +32,7 @@ The timings in the template below are for a 12-minute video. For 15 minutes, giv
 - Title: name the place first, then one hook (something hidden, dangerous, still there, or that nobody knows). One sentence, 50 to 90 characters, no hype words. The data behind this is in the niche guide.
 - Thumbnail: one image, three to five words of text at most, readable at phone size.
 - The thumbnail text should add to the title, not repeat it.
+- **Title shapes tested on 1,914 history, ship and lake films by small channels (24 December 2026).** Good: "Why Is There a [strange thing] in [a place people know]?" (4 of 9 passed 10,000 views, against 15% of all). Weak: "Why the Navy / America built or put..." (0 of 28), "...Nobody Could Find It" (usually half the channel's normal). Titles that promise something strange you can picture **at the bottom of the lake**, or what is **still inside**, fit our own best films (4, 10, 12). Small groups: a guide, not a law.
 - The video must deliver what the title promises in the first minute.
 
 ## Production workflow for each video

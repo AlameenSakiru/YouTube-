@@ -1,19 +1,83 @@
 # Video 18: what to make next (deep research, 23 December 2026)
 
-**Status:** recommended to the owner on 23 December 2026. The owner asked for the title's weak point to be fixed; the new title below is the result. Waiting for their yes before the script is written.
+**Status:** recommended on 23 December 2026. **The owner asked for the whole research to be run again on 24 December: same film, better title.** Read the rerun first. Waiting for their yes before the script is written.
+
+## The rerun (24 December 2026, 07:20 to 07:50 UTC)
+
+**The film stays: the German U-boat in Lake Michigan. The title changes:**
+
+- **Final title: Why Is There a German U-Boat in Lake Michigan?** (46 characters; nobody uses it)
+- **Second, for Test & Compare:** There's a German U-Boat at the Bottom of Lake Michigan. The Navy Put It There. (78 characters)
+- **Dropped:** "The Navy Put a German U-Boat in Lake Michigan. Then Nobody Could Find It." Both halves are weak shapes (table below).
+- Avoid "Why Is There a German U-Boat At The Bottom of Lake Michigan ?": a small channel used exactly that two weeks ago (103 views).
+
+I tried to prove the U-boat wrong. The collection is now 8,619 videos and 2,693 measured channels; the searches were new, and hits and misses were counted together.
+
+**1. Every subject by the same rules** (channels up to 20,000 subscribers, 7 minutes or longer, last 200 days; `data/rerun-topics.csv`, `data/rerun-films.csv`)
+
+| Subject | Films | 10,000+ (likely range) | 50,000+ | 3 times the channel's normal | What we do with it |
+|---|---|---|---|---|---|
+| Why almost nobody lives there (maps) | 9 | 67% (35 to 88%) | 44% | 33% | **No.** Lakes Erie, Huron and Michigan were all done in the last 12 days; both Lake Superior ones did average. We would be a late copy |
+| **"Why" + a submarine in a place Americans know** | 14 | **36%** (16 to 61%) | 14% | 36% | **Video 18** |
+| "Hiding something nobody talks about" | 29 | 34% (20 to 53%) | 28% | 38% | No. A vague promise a film can't keep (rule 17) |
+| "We drained..." | 68 | 26% (17 to 38%) | 12% | 38% | No. Another channel's format (rule 19) |
+| *Edmund Fitzgerald*, the wreck itself | 61 | 21% (13 to 33%) | 11% | 31% | **Next**, see below |
+| Great Lakes fish and invaders | 39 | 18% | 8% | 36% | Later, perhaps. Our films without a ship did badly |
+| All submarine films in a place Americans know | 73 | 16% (10 to 27%) | 8% | 30% | |
+| Lost trains and locomotives | 65 | 14% | 8% | 17% | |
+| Working ships, locks and canals | 132 | 11% | 8% | 20% | |
+| *Fitzgerald*: her story, crew, theories | 119 | 8% | 3% | 23% | |
+| Wrecks that carried trains | 15 | 7% | 0% | 40% | Third in line, see below |
+| Planes and jets lost in lakes | 34 | 6% | 3% | 12% | |
+| All other Great Lakes wrecks | 84 | 5% | 0% | 15% | |
+
+Small groups: use them to compare, not to predict. Search shows popular videos first, so every rate is probably too high.
+
+**2. The closest films to ours, on channels our size** (1,000 to 20,000 subscribers): Why 28 WWII Submarines Were Built in Wisconsin, 78,478; Why Is There a WWII Submarine in Lake Erie?, 65,143; Why Is There a Japanese Submarine in Alaska?, 37,539; Why Chicago Saved a Nazi Submarine From Destruction, 873. **Three of four.** Tiny channels: Potomac River U-boat, 26,949 (366 subscribers, 109 times its normal); Chicago U-boat, 29,493 (324 subscribers, 128 times).
+
+**3. The rival video proves the interest.** "What Chicago's Lakefront Looks Like Without Water. There's a German U-Boat Down There" went from 591 to 5,452 views between 9 and 18 hours: 5.5 times that channel's normal. It tours the lake floor; it does not tell her story.
+
+**4. Title shapes** (1,914 history, ship and lake films by small channels; 546 of them by channels of 1,000 to 20,000 subscribers)
+
+| Shape | Films | 10,000+ | On channels our size |
+|---|---|---|---|
+| All | 1,914 | 15% | 40% of 546 |
+| **"Why is there a..."** | 9 | **44%** | **3 of 3** |
+| "... at the bottom of [a lake or river]" | 43 | 16% | 40% of 15 |
+| "... nobody could find / never found" | 16 | 19%, usually half the channel's normal | 2 of 2 |
+| "The Navy / America put, hid, built, sank..." | 11 | 9% | 0 of 1 |
+| "Why the Navy / America put, built..." | 28 | **0%** | 0 of 6 |
+
+**5. Corrections to 23 December**
+
+- **Wrong:** "Why Lake Michigan Has a Submarine" (261,000 views) is **not** about our U-boat. It is about the American submarine USS *Silversides*. No big channel has told UC-97's story: less proof, and less competition.
+- **Too kind:** "nobody" in a title looked good because of map videos. "Nobody could find it" does badly.
+- First World War U-boats draw less than Second World War ones (9 films, none beat 3 times normal). Don't put "WW1" in the title or the thumbnail; say "First World War" in the first minute.
+
+**6. The two real rivals**
+
+- **The *Fitzgerald*'s wreck** has the highest ceiling (1,152,157; 571,186 in 5 days; ours 123,000). Not now, because (a) video 17 is hers and has only just started; on other small channels a second *Fitzgerald* film within three uploads beat 3 times normal in 57% of cases after a hit, but 33% when the first was not one (7 and 9 pairs); and (b) "a robot explored the *Fitzgerald*" has been copied so often that only 3 of the last 14 passed 10,000. **Make it video 19 or 20, with something nobody has:** pages 334 to 349 of the Coast Guard file (NAID 580061499) are the script of a slide show about the wreck, with a hand-drawn sketch of every slide. The slides are not in the file. It says experts warned the board to "be prepared to lose at least one diver", so the Navy's CURV III went instead: 10 days, 57 hours on the bottom, 895 photographs, 43,000 feet of tape. The same robot had helped save two men from a sunken mini-submarine in 1973 (check with two sources).
+- **Ships full of trains** (*Milwaukee* 1929, *Pere Marquette 18* 1910, *Marquette & Bessemer No. 2* 1909, never found). Wreck films on this subject rarely pass 10,000, but the last such ferry, the *Badger*, has 257,850 on a channel smaller than ours, and it is the brother of video 12, our strongest film now. Two of the three have a page in the Atlas. Good for video 20: link it from video 12.
+
+**7. Also checked and dropped:** the *Tom Boy* (found again; about 35 copies, one hit, the news peaked on 17 December); HMS *Ontario*, *Hamilton* and *Scourge*, *Gunilda*, the *Charles S. Price*, whalebacks, *Le Griffon*, *Bannockburn*, the *Westmoreland* (no small channel above 3,000 views this year); Flight 2501 and the 1953 jet; Navy planes in Lake Michigan (one hit, about Lake Washington).
+
+**8. What changes in the film**
+
+- **Open with the fake one.** In 2016, and again in 2018, a story said a Nazi submarine had been found in the Great Lakes. It came from a hoax site, and the photo showed a Russian submarine ([PolitiFact](https://politifact.com/factchecks/2018/may/24/blog-posting/no-german-submarine-wasnt-just-discovered-great-la/), [Lead Stories](https://leadstories.com/hoax-alert/2016/02/nazi-submarine-discovered-great-lakes.html); read in search excerpts, open both before the script). Then: this one is real, and the Navy brought it.
+- **The question is now "why is she there?"** Answer it in steps: a war prize to sell war bonds, then a peace treaty that said she must go, then a gunnery target for the Naval Reserve.
+- **The search stays, but shorter** (about 3 minutes): 1967, 1992, and June 2017, when the Navy's own history director went out and saw her stern on a monitor about 200 feet down (search excerpt of his article; still to be opened). With that, "never found" (Interlochen) is the odd one out: say so gently.
 
 ## The pick
 
 **The German U-boat UC-97, at the bottom of Lake Michigan.** The U.S. Navy sailed her into the Great Lakes in 1919 as a war trophy, told the public she had sunk seven ships (she had sunk none), and sank her with its own guns off Chicago on 7 June 1921. The ship that fired was the former *Eastland*, the steamer that rolled over in the Chicago River in 1915 with the loss of more than 800 people.
 
-- **Title:** The Navy Put a German U-Boat in Lake Michigan. Then Nobody Could Find It. (73 characters)
-- **Second title for Test & Compare:** There's a German U-Boat at the Bottom of Lake Michigan. The Navy Put It There. (78 characters)
+- **Title:** see the rerun above. (The title of 23 December was "The Navy Put a German U-Boat in Lake Michigan. Then Nobody Could Find It.")
 - **Third:** America Sailed a German U-Boat Into Lake Michigan. It's Still Down There. (73 characters)
 - **Not this one:** "Why Is There a German U-Boat at the Bottom of Lake Michigan?" A small channel used those words two weeks ago (101 views).
 - **Thumbnail ideas (real 1921 photo):** `look/thumb-idea-1-off-chicago.jpg` (OFF CHICAGO) and `look/thumb-idea-2-sunk-on-purpose.jpg` (SUNK ON PURPOSE). For the final one, also try a Flow picture: Chicago's skyline small on top, the U-boat big on the lake floor below.
 - **Say "First World War" early.** She is a 1918 boat of the Imperial German Navy, not a Nazi one. Never write "Nazi".
 
-## The title, checked twice (23 December, 23:25 to 23:50 UTC, at the owner's request)
+## The title as it was on 23 December (replaced on 24 December, kept for the record)
 
 **Final: The Navy Put a German U-Boat in Lake Michigan. Then Nobody Could Find It.**
 
@@ -96,7 +160,7 @@ The *Fitzgerald* is still the safest subject, but video 17 is about her. After h
 | Why Is There a WWII Submarine in Lake Erie? | 5,090 | 65,000 |
 | Why Is There a Japanese Submarine in Alaska? | 4,700 | 38,000 |
 
-**5. The big channels proved the interest in Chicago's other U-boat (U-505, in the museum):** 4.5 million, 1.25 million and 462,000 views. The only big video about *our* U-boat, "Why Lake Michigan Has a Submarine" (IT'S HISTORY), has 261,000 and is two years old.
+**5. The big channels proved the interest in Chicago's other U-boat (U-505, in the museum):** 4.5 million, 1.25 million and 462,000 views. (Corrected on 24 December: "Why Lake Michigan Has a Submarine", 261,000 views, is about USS *Silversides*, not our U-boat.)
 
 **6. Little competition now.** In the last year I found three videos about UC-97: 2,021 views (7 months old), 101 (two weeks old), and one posted today that mentions her while "draining" Chicago's lakefront (557 in 9 hours). Each came from a small or new channel and got about that channel's normal, so they say little for or against the topic.
 
