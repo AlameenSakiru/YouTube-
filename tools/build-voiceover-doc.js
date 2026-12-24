@@ -67,6 +67,10 @@ const cell = (text, w, o = {}) =>
   });
 
 const pron = meta.pron;
+// a word that is no longer in the script must not stay in the table
+const spoken = sections.flatMap((s) => s.paras).join("\n").toLowerCase();
+const gone = pron.map((r) => r[0].replace(/\s*\(.*\)/, "")).filter((w) => !spoken.includes(w.toLowerCase()));
+if (gone.length) console.error("WARNING, not in the script: " + gone.join(", "));
 const W = [2400, 4160, 2800];
 const pronTable = new Table({
   width: { size: CONTENT_W, type: WidthType.DXA },
@@ -90,21 +94,20 @@ children.push(p(`${sections.length} sections · ${totalWords.toLocaleString("en-
 
 children.push(new Paragraph({ heading: HeadingLevel.HEADING_2, children: [new TextRun({ text: "How to use this script", font: FONT })] }));
 [
-  `Make one audio file per section. Each section starts on a new page and gives its file name, 01.mp3 to ${String(sections.length).padStart(2, "0")}.mp3.`,
-  "Paste only the text inside the shaded box. Never paste the heading, the file name or the \"How to read it\" line: the AI will read them aloud.",
+  `Make one recording of the whole text, or one file per section (01.mp3 to ${String(sections.length).padStart(2, "0")}.mp3). For one recording, paste the separate voice text file: it has only the spoken words.`,
+  "If you paste from this file, take only the text inside the shaded boxes. Never paste the heading, the file name or the \"How to read it\" line: the AI will read them aloud.",
   "Use the \"How to read it\" line to set the tone. If your tool has a style or emotion setting, use it there; otherwise just pick the take that sounds closest.",
   `Use the same voice and the same settings for all ${sections.length} sections, so the video sounds like one narrator.`,
-  "Listen to every section before you upload. If one word comes out wrong, fix it with the table below and regenerate only that paragraph.",
-  `Upload the ${sections.length} files to ${meta.folder}/ in the GitHub repository.`,
+  "Listen to it once before you send it. If one word comes out wrong, fix it with the table below and record only that paragraph again.",
+  "Send me the MP3 in our chat.",
 ].forEach((t) => children.push(numbered(t)));
 
 children.push(new Paragraph({ heading: HeadingLevel.HEADING_2, children: [new TextRun({ text: "Voice settings", font: FONT })] }));
 [
   ...(meta.voice ? [meta.voice] : []),
   "Voice: a calm, low, clear documentary narrator with an American accent.",
-  "Speed: the channel uses 0.95 (Sawyer on ai33). Keep it the same for every section.",
-  "Consistency: if your tool has a \"stability\" setting, set it fairly high so the voice does not change between sections.",
-  "Emotion: keep it restrained. Turn down any \"style\" or \"exaggeration\" setting. The facts carry the drama.",
+  "Speed 0.95, stability about 55%, similarity about 75%, style 0 to 10%, speaker boost on. Keep them the same for the whole recording.",
+  "Emotion: keep it restrained. The facts carry the drama.",
   "Format: MP3 at the highest quality your tool offers.",
 ].forEach((t) => children.push(bullet(t)));
 
@@ -125,8 +128,7 @@ children.push(pronTable);
 sections.forEach((s, i) => {
   const n = String(i + 1).padStart(2, "0");
   const wc = s.paras.reduce((m, t) => m + words(t), 0);
-  children.push(new Paragraph({ children: [new PageBreak()] }));
-  children.push(new Paragraph({ heading: HeadingLevel.HEADING_1, children: [new TextRun({ text: `${n}  ${s.title}`, font: FONT })] }));
+  children.push(new Paragraph({ heading: HeadingLevel.HEADING_1, pageBreakBefore: true, children: [new TextRun({ text: `${n}  ${s.title}`, font: FONT })] }));
   children.push(p([run("Save as: ", { bold: true, color: MUTED, size: 20 }), run(`${n}.mp3`, { color: MUTED, size: 20 }), run(`     Length: ${dur(wc)}`, { color: MUTED, size: 20 })], { after: 160 }));
   children.push(p([run("How to read it (do not paste): ", { bold: true, italics: true, color: MUTED, size: 20 }), run(s.dir, { italics: true, color: MUTED, size: 20 })], { after: 240 }));
   s.paras.forEach((t, k) => {

@@ -2,28 +2,43 @@
  "video": 18,
  "title": "Why Is There a German U-Boat in Lake Michigan?",
  "folder": "video-18/voice",
- "voice": "A male narrator: the voice made from the prompt in docs/10-voice-design-prompt.md (calm, deep, Upper Midwest), the same voice as videos 9 to 17. Use exactly the same voice and settings for the whole video. This film is a countdown: a U-boat with one year to live. Cool and dry for the U-boat, a little humour on the tour, warm and slow for the steamer. No humour at all on the Eastland.",
- "pronNote": "These are the words an AI voice is most likely to say wrong. If a word comes out wrong, type it the way the last column shows and generate that section again.",
+ "voice": "Your saved narrator, the same voice as videos 10 to 17. This film is a countdown: a U-boat with one year to live. Cool and dry for the U-boat, a little humour on the tour, warm and slow for the steamer. No humour at all on the Eastland.",
+ "pronNote": "These are the words an AI voice is most likely to say wrong. If a word comes out wrong, type it the way the last column shows and record that part again.",
  "pron": [
-  [
-   "U C ninety-seven",
-   "YOO SEE ninety-seven, the two letters said separately",
-   "You See ninety-seven"
-  ],
   [
    "Blohm and Voss",
    "BLOHM and FOSS",
    "Blome and Foss"
   ],
   [
-   "Gott mit uns",
-   "GOT mit OONTS",
-   "Got mit oonts"
+   "U C ninety-seven",
+   "YOO SEE ninety-seven, the two letters said separately",
+   "U.C. ninety-seven"
   ],
   [
-   "Azores",
-   "AY-zorz",
-   "Ay-zores"
+   "Gott mit uns",
+   "GOT mit OONS",
+   "Got mit oonss"
+  ],
+  [
+   "Everybody had read",
+   "\"red\", not \"reed\"",
+   "Everybody had red"
+  ],
+  [
+   "Racine",
+   "ruh-SEEN",
+   "Ruh-seen"
+  ],
+  [
+   "Wilmette",
+   "wil-MET",
+   "Will-met"
+  ],
+  [
+   "A and T Recovery",
+   "AY and TEE",
+   "Ay and Tee Recovery"
   ],
   [
    "Lusitania",
@@ -31,19 +46,9 @@
    "Loosi-tay-nia"
   ],
   [
-   "Wilmette",
-   "wil-MET",
-   "Wilmet"
-  ],
-  [
    "Versailles",
    "vair-SIGH",
    "Vair-sigh"
-  ],
-  [
-   "Racine",
-   "ruh-SEEN",
-   "Ruh-seen"
   ],
   [
    "Bushnell",
@@ -54,11 +59,6 @@
    "Ernie Pyle",
    "PILE, like a pile of books",
    "Ernie Pile"
-  ],
-  [
-   "Milwaukee",
-   "mil-WAW-kee",
-   "As written"
   ],
   [
    "Lieutenant (American)",
