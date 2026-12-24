@@ -1,6 +1,8 @@
 # Video 18 upload details
 
-Upload the file sent in chat: **Why Is There a German U-Boat in Lake Michigan.mp4** (18:35 with the 20-second end screen, 1920 × 1080, 30 frames a second). The chapter times below match the final timeline of 24 December 2026.
+Upload the file sent in chat: **Why Is There a German U-Boat in Lake Michigan.mp4** (18:35 with the 20-second end screen, 1920 × 1080, 30 frames a second). 380 MiB, −14 LUFS. The chapter times below match the final timeline of 24 December 2026.
+
+**Checks passed on the finished file (24 December):** 33,449 frames as planned; all 221 shots compared with their own clips; no black picture except the fade at the start and the end; both QR codes read; voice in sync at four places. Nobody has watched it from start to end with sound yet: the owner should do that once before publishing.
 
 **Schedule (the chart):** Friday 25 December, 10:00 PM Nigeria time (21:00 UTC).
 
