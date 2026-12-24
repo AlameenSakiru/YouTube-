@@ -20,21 +20,32 @@ The channel is in the YouTube Partner Program. YouTube's own help pages say that
 
 The first link on the channel page is already the Atlas (checked).
 
-## The one line to use everywhere
+## The line for each film (changed 24 December, morning)
 
-```
-🗺️ 50 Great Lakes shipwrecks on one map, with a guidebook: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas
-```
+"The map for this film" says why *this* viewer should click, and the link starts after 26 characters, so it is never cut off. No price in it, so it never has to be changed. Use it as the first line of the description and at the top of the pinned comment.
 
-No price in it, so it never has to be changed.
+| Film | Line |
+|---|---|
+| 12 | `🗺️ The map for this film: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas (both car ships, plus 50 more Great Lakes wrecks)` |
+| 4 | `🗺️ The map for this film: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas (the Cedarville and 49 more Great Lakes wrecks)` |
+| 10 | `🗺️ The map for this film: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas (the Ironton and 49 more Great Lakes wrecks)` |
+| 3, 5, 11, 17 | `🗺️ The map for this film: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas (the Edmund Fitzgerald and 49 more Great Lakes wrecks)` |
+| 6 | `🗺️ The map for this film: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas (the Henry B. Smith and 49 more Great Lakes wrecks)` |
+| 7 | `🗺️ The map for this film: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas (the Cedarville and 49 more Great Lakes wrecks)` |
+| 13 | `🗺️ The map for this film: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas (the Carl D. Bradley and 49 more Great Lakes wrecks)` |
+| 8, 9, 14, 15, 16 (their ship or story is not in the Atlas) | `🗺️ 50 Great Lakes shipwrecks on one map: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas` |
+
+**Cards:** message `The map for this film`, teaser `See where she lies` (film 12: `See where both ships lie`).
+
+**Extra pages:** `extra.json` and `build_extra.py` make guidebook pages for ships from newer films. The first two are *City of Bangor* (No. 51) and *Senator* (No. 52), from film 12. File for Gumroad: "6 Extra pages, the ships full of new cars.pdf". Film 18 adds UC-97.
 
 ## Step 1: these videos, in this order
 
 For each one, in YouTube Studio:
 
-1. **Description:** make the line above the **first line**. Delete the old Atlas line.
+1. **Description:** make the film's line the **first line**. Delete the old Atlas line.
 2. **Pinned comment:** edit it and put the same line at the **top**. Keep the rest. Check that it is still pinned.
-3. **Editor, Info cards, Link:** paste the link. Message: `Map of 50 Great Lakes wrecks`. Teaser: `See the wreck map`. Set the times below.
+3. **Editor, Info cards, Link:** paste the link. Message and teaser as above. Set the times below.
 4. **Editor, End screen, Element, Link:** the same link, in an empty corner, not over the QR code.
 
 | Order | Video | First card | Second card | Why there |
@@ -74,6 +85,7 @@ YOU'LL FIND
 ⚓ A wooden ship that sank in 1894 and still stands upright on the bottom
 ⚓ 4 ships nobody has ever found, one of them missing since 1679
 ⚓ 7 wrecks you can see without diving: from a beach, a kayak or a glass-bottom boat
+⚓ Two ships lost with hundreds of brand-new cars aboard, from our film
 
 Read it tonight on your tablet or computer. Hang the map on your wall. Take the guidebook on your next trip around the lakes.
 
@@ -82,6 +94,7 @@ WHAT YOU GET
 📖 The 62-page guidebook: one page for every wreck
 🧭 5 lake maps, one for each lake
 🃏 50 wreck cards to print and cut out, good for kids and classrooms
+➕ Extra pages for the two car ships
 
 COSTS LESS THAN LUNCH
 You get it seconds after you pay. No shipping, no waiting. It also makes a good last-minute gift for anyone who loves the lakes.
@@ -126,6 +139,9 @@ Fees, as other sites report them: 10% + $0.50 a sale, and perhaps card fees of 2
 Advice: keep $4.99 for the first 10 sales and the first ratings, then try $9.99. Don't change the web address of the product: every QR code in films 13 to 17 points to it.
 
 ## How we will know
+
+- **The shop page was checked on 24 December, morning:** new name, text, "You'll get" box, "Buy this" button, six pictures and the six final files are live (31,254,289 bytes, the same as the tested set). Only the refund policy is still empty. No video shows the new link line yet (`python3 -I tools/monitor/atlas_links.py`).
+- **A realistic first goal: about 25 visits and one sale a day.** The channel gets about 5,000 views a day. One tracking firm reports that the middle video gets 1.2 clicks on its description link per 100 views ([TrackRev](https://www.trackrev.io/blog/link-tracking-benchmarks-2026)); half of one click per 100 would be 25 visits a day, against 3 now. About 3 in 100 visitors buy on an average Gumroad page ([InsightRaider](https://insightraider.com/en/state-of-gumroad-2026), an estimate).
 
 - Today: about 3 visits a day. Check again after 7 days.
 - Judge the page and the price only after 150 to 200 visits.
