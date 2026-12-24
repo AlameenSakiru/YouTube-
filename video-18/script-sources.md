@@ -1,14 +1,15 @@
 # Video 18 script: sources for every claim
 
-Title: **Why Is There a German U-Boat in Lake Michigan?** (46 characters). Script: [voiceover-sections.json](voiceover-sections.json), recording document [voiceover-script.docx](voiceover-script.docx), text to paste [elevenlabs-paste.txt](elevenlabs-paste.txt). 12 chapters, 2,985 words: about 18 minutes of voice at our narrator's 165 words a minute, about 19 minutes of film.
+Title: **Why Is There a German U-Boat in Lake Michigan?** (46 characters). Script: [voiceover-sections.json](voiceover-sections.json), recording document [voiceover-script.docx](voiceover-script.docx), text to paste [elevenlabs-paste.txt](elevenlabs-paste.txt). 12 chapters, 2,991 words: about 18 minutes of voice at our narrator's 165 words a minute, about 19 minutes of film.
 
-**Version 2 (24 December, midday).** The owner asked "is that the best script". A fresh reader who had seen none of these notes gave version 1 seven out of ten. What changed:
+**Version 3, final (24 December).** The owner asked twice whether this was the best script. Two fresh readers, who had seen no notes, read version 1 and version 2. Each gave seven out of ten, and the second said "record it after the small fixes". All of them are in. What changed since version 1:
 
-- **A countdown.** She was handed over on 23 March 1919 "on condition that [the boats] be destroyed within a year of the transfer". A DAYS LEFT counter runs in the corner from chapter 2 (Detroit is day 98, Chicago day 155), reaches zero in chapter 7, then counts how late the Navy is: 441 days on 7 June 1921. Counters held viewers in video 4.
-- **The *Eastland* moved** from 5 minutes to 12, after the title is answered. Her name is now the reveal, at about 13 minutes.
-- **The opening no longer gives away** that the seven ships were a lie. The internet fake is told once, at the end.
-- **The answer to the title is exact.** She did not "break down": the Navy had taken her engines out.
-- The like line no longer follows the deaths. Fewer lists, fewer clever fragments, fewer sources named in a row.
+- **A countdown.** She was handed over on 23 March 1919 "on condition that [the boats] be destroyed within a year of the transfer". A DAYS LEFT counter runs in the corner from chapter 2 (Detroit is day 98, Chicago day 155), reaches zero in chapter 7, then shows the final date coming: 24 days to spare on 7 June 1921. Counters held viewers in video 4.
+- **The *Eastland* moved** from 5 minutes to 12, after the title is answered. Her name is the reveal, at about 13 minutes. The end of chapter 5 promises it.
+- **The secret is kept.** Nothing before chapter 5 says that the seven ships were a lie (version 2 still let it slip in chapter 2).
+- **The answer to the title is exact.** She did not "break down": the Navy had taken her engines out. It is told first and hedged after.
+- **The two ships are set side by side at the very end,** not before three more minutes of film. The internet fake is told in chapter 11, next to the radio station that says she was never found.
+- **Taken out because a sharp viewer would object:** "two hours to find a submarine that couldn't move" (that was the time it took to sail there); "floating in fresh water" (the St. Lawrence is fresh long before the first lock); "to sell the bonds" for the lakes tour (the Victory Loan closed on 10 May 1919, before she reached Halifax); "an enemy vessel" (she belonged to the U.S. Navy by then); "nine days later" for the *Lusitania* wreath (now "in early May": the anniversary is the 7th, the Navy's caption says the 8th).
 
 **Format this time: a countdown, then a second ship steps out of the dark.** Cold blue for the U-boat, warm brown for the steamer, chapter titles like cards from a silent newsreel. (Video 14 was an identification, 15 a ballot, 16 an instrument log, 17 a file opened page by page.)
 
@@ -70,11 +71,11 @@ Title: **Why Is There a German U-Boat in Lake Michigan?** (46 characters). Scrip
 | 3 | 3 April 1919; four boats and the *Bushnell* | DANFS, entries for UC-97, U-117 and UB-148 | One publisher, three entries |
 | 3 | Storm two days before New York, engine trouble, "might have to be taken in tow by the Bushnell or abandoned", built for the North Sea | SUN | Quoted. It was "last Friday": 25 April |
 | 3 | 27 April, just after daybreak, through the Narrows, Stars and Stripes at the stern | SUN; DANFS (date) | 2 |
-| 3 | 29 April: "a close-up squint", the band, hats off, guests and reporters on board, life preservers, "Gott mit uns", New York through a German periscope | TRIB 1919 | Read by eye |
-| 3 | 8 May 1919: the wreath in the Ambrose Channel for the *Lusitania* | IPR (caption of a Navy photograph); DRLOI (ceremony for victims of submarines) | 2 |
-| 4 | Regions for the bond tour; she drew the Great Lakes | DANFS; MTU | 2 |
+| 3 | 29 April at the Battery: the band, hats off, "Gott mit uns", guests and reporters on board, New York through a German periscope | TRIB 1919 | Read by eye |
+| 3 | Early May 1919: the wreath in the Ambrose Channel for the *Lusitania*, sunk four years before | IPR (caption of a Navy photograph, dated 8 May); DRLOI (ceremony for victims of submarines) | 2 |
+| 4 | Coasts and waterways divided into regions; she drew the Great Lakes | DANFS; MTU | 2. The film does not say that bonds were still on sale on the lakes |
 | 4 | The Atlas: fifty wrecks on the map, a page of her own | Ours | **Only true once her page is on sale** |
-| 4 | Halifax, mid-May 1919 | THUMB (*Halifax Herald*, 16 May); MTU (*Brooklyn Daily Eagle*, 16 May) | 2 |
+| 4 | Halifax, mid-May 1919; engine trouble; helped by a Navy tug as far as the St. Lawrence | THUMB (*Halifax Herald*, 16 May); MTU (*Brooklyn Daily Eagle*, 16 May; the tug *Iroquois*); DRLOI | 2+ |
 | 4 | Lockwood in command | TRIB 1919; DANFS; NWC | 2+ |
 | 4 | First submarine of any nation on the Great Lakes | The Navy history quoted by THUMB; also [S] in H-Gram 35 | Attributed. Small home-made submarines were tried on Lake Michigan in the 1800s, so never say it as our own fact |
 | 4 | The flag trouble at every Canadian port; "stuck to his guns"; Canadian officers agreed with him later | DANFS | The Navy's history |
@@ -86,6 +87,7 @@ Title: **Why Is There a German U-Boat in Lake Michigan?** (46 characters). Scrip
 | 5 | No patrol, no ship sunk | NWC; IPR; WMHS ("without seeing action") | 2+ |
 | 5 | Other boats of the six had real records | DANFS, UB-88, U-117, U-111, U-140 | 4 entries |
 | 5 | Who invented the seven | Not found. "Maybe" twice | **Our guess, said so on air** |
+| 5 | The gunboat was lying in Chicago that summer | DANFS (*Wilmette*: laid up at Chicago on 9 July 1919) | The Navy's own record |
 | 6 | Harbor Beach, 9 July; "wasps of the sea"; "worth going miles to see"; hundreds came; twenty-four stops | THUMB, quoting the *Harbor Beach Times* and the *Port Huron Times Herald* | Quoted at second hand |
 | 6 | About 5,000 a day; "one of the few bright spots" | THUMB, quoting a Navy history; [S] H-Gram 35 | "The Navy's history says" |
 | 6 | Lake Superior cancelled; worn engines; south in August | DANFS; THUMB | 2 |
@@ -98,30 +100,31 @@ Title: **Why Is There a German U-Boat in Lake Michigan?** (46 characters). Scrip
 | 7 | The engine telegraph | NWC | The museum that owns it |
 | 7 | Where she lay: Navy station (DANFS), Grant Park (WMHS, MTU, IPR), North Branch with an address (DRLOI); a park or the Field Museum (DRLOI) | As named | Difference said aloud |
 | 7 | The U-boat in the Chicago museum is another one | DRLOI (U-505, captured 1944) | Known fact |
-| 8 | To be gone by 1 July 1921 | WMHS; IPR ("by 1921"); TRIB 1921 (treaty) | 2+ |
-| 8 | In no condition to go far | DRLOI; THUMB | 2 |
-| 8 | The answer to the title | The lines above | **Our conclusion: "as far as we can tell"** |
+| 7 | Nobody came when the year ran out; no reason found | Our search | Said so on air |
+| 8 | The treaty's final date, 1 July 1921 | WMHS; IPR ("by 1921"); TRIB 1921 ("the provisions of the Treaty of Versailles") | 2+ |
+| 8 | In no condition to go far; the other five lay in ports on the coasts | DRLOI; THUMB; DANFS (Philadelphia and San Pedro) | 2+ |
+| 8 | The answer to the title | The lines above | **Our conclusion. The film says so: "We haven't found the order itself, but the records all point the same way"** |
 | 9 | Bought by the Navy, November 1917; cut down; guns; renamed 20 February 1918; "saw no combat service" | DANFS (*Wilmette*); UBOAT; WMHS | 2+. 20 February to 17 March is 25 days |
 | 9 | *Eastland*: Port Huron, 1903, passengers and fruit | DANFS (*Wilmette*); UBOAT | 2 |
 | 9 | 24 July 1915, the Western Electric picnic in Michigan City, Indiana, more than 2,000 on board, over 800 dead | NARA; UBOAT ("over 2,500 excursionists"); ABC7; WMHS | 2+ |
 | 9 | The deadliest shipwreck on the Great Lakes | UBOAT; WMHS | 2 |
 | 9 | Ernie Pyle served on her; his words | WMHS | Quoted from the society |
-| 10 | Sailed 08:17, two hours looking for her | MTU, citing the log | Attributed to the log |
+| 10 | Sailed 08:17; the U-boat in front of her guns before noon | MTU, citing the log (firing at 11:45); ARGUS ("sunk at 11 o'clock") | 2 |
 | 10 | Reservists from Illinois and Indiana | TRIB 1921 | Quoted paper |
 | 10 | Sabin and Anderson; "That missile missed" | HERALD (it prints "Sobin"); DRLOI | 2 |
-| 10 | Hit at the waterline, down by the nose | ABC7, the man who found her | Attributed |
+| 10 | Shell after shell hit her; down nose first | DRLOI (13 hits), MTU (14 hits); ABC7, the man who found her | 2+; the nose is attributed |
 | 10 | Under a minute, or fifteen minutes | TRIB 1921 against IPR and DESERET | Difference said aloud |
-| 10 | Her only action against an enemy vessel | WMHS | "As far as we know" |
-| 10 | Four hundred and forty-one days late | 23 March 1920 to 7 June 1921 | Arithmetic |
+| 10 | The only time the old *Eastland* ever saw action | WMHS | Attributed to the society |
+| 10 | More than a year late by the first promise; twenty-four days to spare by the final date | 23 March 1920 to 7 June 1921 is 441 days; 7 June to 1 July is 24 | Arithmetic |
 | 10 | The front page the next morning | TRIB 1921 | Quoted. The sentence goes on: "in accordance with the provisions of the Treaty of Versailles" |
 | 11 | 1967: one weekend a month, cold layers, winter | MTU | One source |
-| 11 | 1992: A and T Recovery, sonar, a hundred and forty square miles | MTU; NWC; DESERET; DRLOI | 2+ |
-| 11 | The hatch, the shell hole, fifty million dollars or more | ABC7; DRLOI (fifty million) | Attributed |
+| 11 | 1992: A and T Recovery, sonar, a hundred and forty square miles; she had drifted | MTU; NWC; DESERET; DRLOI (the drift) | 2+; the drift is "one account" |
+| 11, 12 | The hatch, the shell hole; 150 to 300 feet; fifty million dollars or more | ABC7; TRIB 1921 (150 feet); DRLOI (fifty million) | Attributed |
 | 11 | The place is not public; a radio station says she was never found | THUMB; IPR | 2 |
 | 12 | Gun crews for merchant ships, against U-boats | DANFS (*Wilmette*); WMHS | 2 |
 | 12 | Roosevelt's fishing trip, August 1943; the cabins | WMHS; the Navy Memorial's Navy Log and MaritimeQuest [S] | Attributed |
 | 12 | Sold for scrap, 1946 | DANFS (31 October 1946); WMHS | 2 |
-| 12 | The fake: Lake Ontario, 2016, a Russian submarine in the photograph, a boat that never existed; the Navy "has never affirmed submarine activity in the Great Lakes" | LEAD | [O]; PolitiFact and Truth or Fiction agree [S] |
+| 11 | The fake: Lake Ontario, 2016, a Russian submarine in the photograph, a boat that never existed; the Navy "has never affirmed submarine activity in the Great Lakes" | LEAD | [O]; PolitiFact and Truth or Fiction agree [S] |
 
 ## Checked and left out
 
