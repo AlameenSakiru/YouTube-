@@ -6,6 +6,8 @@ Upload the file sent in chat: **Why Is There a German U-Boat in Lake Michigan.mp
 
 **Order of work:** the film says "from today, she has a page of her own" in the Atlas, so the page goes on sale first. (1) On Gumroad, delete the old file "6 Extra pages, the ships full of new cars.pdf" and upload "6 Extra pages, ships from our newest films.pdf" (three pages now; UC-97 is the third). (2) Upload the film and schedule it. (3) Send the film's link in the chat: it is then added to her page, and the file can be swapped later.
 
+Everything to paste is also in one Word file, `upload-text.docx` (made by `tools/build-upload-doc.js`).
+
 ## Title
 
 Why Is There a German U-Boat in Lake Michigan?
@@ -92,9 +94,9 @@ Everything on screen: Library of Congress photographs and newspapers ("No known 
 ## Settings
 
 - Audience: not made for kids. **Altered or synthetic content: Yes** (realistic AI illustrations).
-- Category: Education. Subtitles: upload `video-18/subtitles-en.srt` (English).
+- Category: Education. Subtitles: upload the file `subtitles-en.srt` (English).
 - **End screen (18:15 to 18:35):** put video 12, "A Lake Superior Shipwreck Full of New Cars. Then the Lake Froze.", in the empty frame on the right, plus Subscribe. The narrator says "the ship full of brand-new cars is on screen now", so it must be this video. Keep the left side clear: the Atlas QR code is there.
-- **Card:** at 4:41 → Link, the Atlas. Message `The Atlas in this film`, teaser `She has her own page`. The code is on screen at the same moment. No other card before 11:41, where the title is answered.
+- **Card:** at 4:41 → Link, the Atlas. Message: "The Atlas in this film". Teaser: "She has her own page". The code is on screen at the same moment. No other card before 11:41, where the title is answered.
 - **QR code:** at 4:41 (about 11 seconds) and on the end screen.
 
 ## Pinned comment
