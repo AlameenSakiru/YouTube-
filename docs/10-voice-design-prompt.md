@@ -61,3 +61,13 @@ On the last day of October, nineteen seventy-five, an ore boat is tied up at a d
 ```
 
 Check: Toledo (tuh-LEE-doe), Hewlett and Hulett (HYOO-lit), Duluth (duh-LOOTH), keelsons (KEL-sunz or KEEL-sunz), mis-punched, the Soo (SOO), Poe (POH), Caribou (CARE-uh-boo), coamings (KOH-mingz).
+
+## Preview text for video 18 (24 December 2026)
+
+Use this only if the saved voice is lost and has to be designed again with the prompt above. It holds the opening and the hardest words of video 18.
+
+```
+It's the seventh of June, nineteen twenty-one, and an American gunboat is closing in on a German U-boat. In Lake Michigan. At the Blohm and Voss shipyard, she was given a number. U C ninety-seven. On the front of the tower was her motto. "Gott mit uns." Out in the Ambrose Channel, they laid a wreath for the Lusitania. And the gunboat's name was the Wilmette.
+```
+
+Check: U C (the two letters), Blohm and Voss (BLOHM and FOSS), Gott mit uns (GOT mit OONTS), Lusitania (loo-suh-TAY-nee-uh), Wilmette (wil-MET), Versailles (vair-SIGH), Racine (ruh-SEEN).

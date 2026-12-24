@@ -1,6 +1,6 @@
 # Video 18: what to make next (deep research, 23 December 2026)
 
-**Status:** recommended on 23 December 2026. **The owner asked for the whole research to be run again on 24 December: same film, better title.** Read the rerun first. Waiting for their yes before the script is written.
+**Status:** recommended on 23 December 2026. **The owner asked for the whole research to be run again on 24 December: same film, better title.** Read the rerun first. **The owner said yes on 24 December; the script and its sources table are in `video-18/`.** What the script research added: her engines nearly had her abandoned in a storm (*The Sun*, 28 April 1919); visitors saw New York through her periscope; all five of the other U-boats ended in the ocean, so the answer to the title is that this one broke down on Lake Michigan.
 
 ## The rerun (24 December 2026, 07:20 to 07:50 UTC)
 

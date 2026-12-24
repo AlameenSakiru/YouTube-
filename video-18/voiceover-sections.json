@@ -1,0 +1,248 @@
+{
+ "video": 18,
+ "title": "Why Is There a German U-Boat in Lake Michigan?",
+ "folder": "video-18/voice",
+ "voice": "A male narrator: the voice made from the prompt in docs/10-voice-design-prompt.md (calm, deep, Upper Midwest), the same voice as videos 9 to 17. Use exactly the same voice and settings for the whole video. This film tells two stories by turns, a U-boat and a steamer, until they meet: cool and dry for the U-boat, warm and slow for the steamer. A little humour is welcome on the tour. None at all on the Eastland.",
+ "pronNote": "These are the words an AI voice is most likely to say wrong. If a word comes out wrong, type it the way the last column shows and generate that section again.",
+ "pron": [
+  [
+   "U C ninety-seven",
+   "YOO SEE ninety-seven, the two letters said separately",
+   "You See ninety-seven"
+  ],
+  [
+   "Blohm and Voss",
+   "BLOHM and FOSS",
+   "Blome and Foss"
+  ],
+  [
+   "Gott mit uns",
+   "GOT mit OONTS",
+   "Got mit oonts"
+  ],
+  [
+   "Azores",
+   "AY-zorz",
+   "Ay-zores"
+  ],
+  [
+   "Lusitania",
+   "loo-suh-TAY-nee-uh",
+   "Loosi-tay-nia"
+  ],
+  [
+   "Wilmette",
+   "wil-MET",
+   "Wilmet"
+  ],
+  [
+   "Versailles",
+   "vair-SIGH",
+   "Vair-sigh"
+  ],
+  [
+   "Racine",
+   "ruh-SEEN",
+   "Ruh-seen"
+  ],
+  [
+   "Bushnell",
+   "BUSH-nul",
+   "Bushnel"
+  ],
+  [
+   "Ernie Pyle",
+   "PILE, like a pile of books",
+   "Ernie Pile"
+  ],
+  [
+   "Milwaukee",
+   "mil-WAW-kee",
+   "As written"
+  ],
+  [
+   "Lieutenant (American)",
+   "loo-TEN-unt",
+   "Loo-tenant"
+  ]
+ ],
+ "done": [
+  "Years, dates, sizes and prices are written out as words, so the voice reads them right.",
+  "U C ninety-seven is written with the letters apart, so the voice doesn't say \"uck\".",
+  "Quotes from the old newspapers are word for word. Please don't change them."
+ ],
+ "sections": [
+  {
+   "title": "Thirty miles off Chicago",
+   "dir": "Start quietly and close, as if you were standing on that deck. A small stop after \"In Lake Michigan.\" Say \"It was a fake\" plainly, with no joke in it. A full beat after \"She hadn't sunk one.\"",
+   "paras": [
+    "It's the seventh of June, nineteen twenty-one, and an American gunboat is closing in on a German U-boat.",
+    "Not in the Atlantic. In Lake Michigan. About thirty miles off Chicago.",
+    "On the gunboat's deck, a nine-year-old boy is standing thirty feet from the guns, with cotton stuffed in his ears. He's the captain's guest. Seventy-seven years later, he'll still be talking about the heat.",
+    "The U-boat never fires back. There's nobody on board. Within minutes, she's gone. And for the next seventy-one years, nobody can find her.",
+    "If that sounds like something the internet made up, that's fair. In twenty sixteen, it did. A Nazi submarine, at the bottom of Lake Ontario. It was a fake. The photograph was of a Russian submarine, and the boat in the story never existed.",
+    "This one is real. She's older, from the First World War. And it wasn't Germany that brought her here. It was the United States Navy.",
+    "They sailed her across an ocean, and took her from town to town, so that people could climb inside. The advertising said she had sunk seven ships.",
+    "She hadn't sunk one.",
+    "So why is there a German U-boat in Lake Michigan? Why would the Navy go to all that trouble, and then destroy her? And what about the ship that did it? Because that gunboat had a past too, under a different name. And hers was much darker."
+   ]
+  },
+  {
+   "title": "A promise",
+   "dir": "Go back in time: lighter, a storyteller's pace. Slow down on \"When you've finished, destroy them.\" That line is the engine of the whole film.",
+   "paras": [
+    "Go back three years. Hamburg, Germany, the seventeenth of March, nineteen eighteen. At the Blohm and Voss shipyard, a new submarine slides into the water. She doesn't get a name. She gets a number. U C ninety-seven.",
+    "The letters mean she's a minelayer. She's small, a hundred and eighty-five feet long, with room for thirty-two men and fourteen mines. Her job is to slip in close to an enemy harbor, leave the mines in the water, and slip away again.",
+    "She never got the chance. On the eleventh of November, before she had made a single patrol, the war ended.",
+    "Germany had to hand over its submarines. This one was given up eleven days later. The British wanted submarine warfare banned altogether. But they let other navies take some of the boats home to study, in return for a promise. When you've finished, destroy them.",
+    "Six came to the United States. And one of the Navy's own records puts a limit on that promise. They had to be destroyed within a year.",
+    "So from the day America took her, this U-boat was living on borrowed time. Hold on to that. Because for the next few months, she was going to be famous."
+   ]
+  },
+  {
+   "title": "Through a German periscope",
+   "dir": "Build it like a voyage: steady, then tense in the storm, then wide open when New York appears. Read the newspaper quotes word for word. Leave real silence after the last line.",
+   "paras": [
+    "An American crew took her over in England, in March of nineteen nineteen. Her machinery was in a bad way. One account says that German sailors had sabotaged the boats before they gave them up. The Americans worked on her right up to sailing day, and it wasn't enough.",
+    "On the third of April, four of the German U-boats left for New York, with an American ship, the Bushnell, to look after them. The little fleet even had a title. The Ex-German Submarine Expeditionary Force.",
+    "And this one, the Navy's history says, began the trip at the end of a towline. It was late afternoon before her crew got the engines running.",
+    "Then, two days short of New York, they met a storm. And in the storm, the engines gave trouble again. She'd been designed for the North Sea, said a newspaper called The Sun, not for long ocean voyages. And for a time, it looked as if she \"might have to be taken in tow by the Bushnell, or abandoned.\"",
+    "They fixed her out there. And on Sunday the twenty-seventh of April, just after daybreak, she came through the Narrows into New York, with the Stars and Stripes flying from her stern.",
+    "Two days later, at the foot of Manhattan, a Navy band played The Star-Spangled Banner, and thousands of people took off their hats. And then the guests and the reporters were allowed to climb inside.",
+    "The life preservers had been marked again. \"Ex-German Submarine.\" But on the front of the tower, the old coat of arms was still there, with its motto. \"Gott mit uns.\" God with us.",
+    "And down below, the New York Tribune said, the visitors saw something that any German \"would have given much to see before the armistice.\" New York City, through a German periscope.",
+    "Nine days after that came a very different job. Out beyond the harbor, in the Ambrose Channel, her American sailors laid a wreath on the water. It was for the Lusitania, the liner a German submarine had sunk four years before.",
+    "A German U-boat, at a service for the victims of German U-boats."
+   ]
+  },
+  {
+   "title": "The other ship",
+   "dir": "The map part is friendly and practical. Then the voice turns warm and slow for the Eastland. No drama at all on the disaster: plain, quiet, respectful. A long beat after \"in the middle of Chicago.\"",
+   "paras": [
+    "Then she got her orders. The Navy had divided up the country's coasts and waterways, and each U-boat drew a region. Hers was the Great Lakes.",
+    "This is the map from our Great Lakes Shipwreck Atlas. More than fifty wrecks. And from today, she has a page of her own. The link is the first line under this video.",
+    "Now look at the far end of that map. In Chicago, there was another ship. And to understand that morning in June, you have to know about her.",
+    "She was built in nineteen oh three, at Port Huron, Michigan. A passenger steamer, for fruit and for day trips on the lake. Her name was the Eastland.",
+    "On the morning of the twenty-fourth of July, nineteen fifteen, she was in the Chicago River, with more than two thousand people on board. It was the Western Electric Company's summer picnic. They were going across the lake for the day.",
+    "She never got out of the river. She rolled over onto her side, and more than eight hundred people died, in the middle of Chicago.",
+    "It's still the deadliest shipwreck the Great Lakes have ever known. That story deserves a film of its own, and we won't rush through it here. What matters today is what happened to the ship.",
+    "They raised her. And in November of nineteen seventeen, with the country at war, the Navy bought her. They cut her down, and gave her four-inch guns. But she never quite stopped being the Eastland. Ernie Pyle, who would become a famous reporter in the next war, served on her for three months. The ship, he wrote, \"once in a while felt as though it wanted to lie down in the water.\"",
+    "On the twentieth of February, nineteen eighteen, she was given a new name. The Wilmette. And twenty-five days later, in Hamburg, the U-boat was launched.",
+    "Two ships, on two sides of an ocean, being made ready for the same war. And both of them missed it. The Wilmette was commissioned seven weeks before the end. The Navy's record says she \"saw no combat service.\"",
+    "Not yet."
+   ]
+  },
+  {
+   "title": "The pirate of the sea",
+   "dir": "Pick up the pace: this is a tour. Enjoy the flag quarrel, dry and deadpan. Then let the last three sentences sit; they are true to what people believed, and the next chapter turns them over.",
+   "paras": [
+    "In the middle of May, the U-boat reached Halifax, in Canada. She had a new captain by then, Lieutenant Commander Charles Lockwood. We'll hear from him again.",
+    "From Halifax he took her inland. Up the St. Lawrence River, through the canals, lock after lock, until she was floating in fresh water. A Navy history calls her the first submarine of any nation to sail the Great Lakes.",
+    "It wasn't a quiet trip. In the Canadian ports, people wanted to see the Union Jack flying from her mast. That isn't done on a man-of-war, and Lockwood, as the Navy's history puts it, \"stuck to his guns.\" It caused trouble at every Canadian port of call. So picture it. An American officer, on a German submarine, in a Canadian harbor, arguing about a British flag.",
+    "On Sunday the twenty-ninth of June, she came up the Detroit River, and tied up at the foot of Randolph Street.",
+    "This is her. These are real photographs, taken in Detroit that week.",
+    "And think about the date. Only the day before, at Versailles, Germany had signed the peace.",
+    "The crowds came straight down to the dock. Soldiers who were just coming home from northern Russia were invited aboard. A Navy lieutenant told the papers that she \"looks her name, the pirate of the sea,\" even though she had been \"shorn of her teeth.\" No torpedoes. No mines. No shells.",
+    "But everybody had read what she'd done with them. Seven Allied ships, sunk. One advertisement added fifty lives. And people stood in line to see the place where it was done."
+   ]
+  },
+  {
+   "title": "Seven ships",
+   "dir": "Quiet. The first line is flat, almost a whisper. Then reason it out, step by step, like laying cards on a table. The subscribe line is light and warm, never pushy.",
+   "paras": [
+    "None of it was true.",
+    "You already have the pieces. She was launched in March of nineteen eighteen. But a submarine isn't finished on the day she's launched. By the time this one was ready, the war had only weeks left to run. The Navy's own history says she was never even commissioned into the German fleet. Others say she was, in September.",
+    "But on the thing that matters, they agree. She never made a patrol. She never sank a ship.",
+    "We haven't been able to find out who came up with the seven. Some of the other five U-boats did have records like that, and worse. So maybe somebody mixed them up. Or maybe somebody just needed a better story. The whole point of the tour was to sell government bonds, to pay off what the war had cost. And a pirate draws a bigger crowd than a boat that missed the war.",
+    "So the story stayed with her, all the way around the lakes. And it'll still be there on the day she dies.",
+    "If you'd rather have the true version, even when the false one is better, subscribe. That's what we try to do here, every time."
+   ]
+  },
+  {
+   "title": "Worth going miles to see",
+   "dir": "Warm and a little amused. These are small towns having the best day of their summer. Slow down at the end: \"He moved on. She didn't.\"",
+   "paras": [
+    "After Detroit, she went up Lake Huron, and into places that had never seen anything like her.",
+    "On the ninth of July, she came to Harbor Beach, a small town in the Thumb of Michigan. The local paper told everybody to come. Hardly anyone there, it said, had ever seen \"one of these wasps of the sea.\" It would be \"worth going miles to see.\"",
+    "They came. Another paper counted twenty-four stops before Chicago. The Navy's history says that at the height of the tour, about five thousand people a day went through her. Five thousand a day, through a boat built for thirty-two.",
+    "Hundreds of thousands in all, it says, in almost every port on the lakes.",
+    "Except on one lake. She was supposed to go to Lake Superior as well. She never made it. There were too many crowds and too many stops, and the engines were wearing out. So in August, she turned south, down Lake Michigan.",
+    "Milwaukee. Racine. Then the towns along the North Shore, where the Chicago Daily News said that \"a New Jersey sea serpent couldn't have caused much more excitement.\"",
+    "It had been a terrible summer in Chicago. There had been deadly riots, and a burning airship had crashed through the roof of a bank. The Navy's history calls her tour \"one of the few bright spots of an otherwise dismal nineteen nineteen.\"",
+    "She arrived in the last week of August. Her crew handed her over to the Navy's local command, and went on to other jobs.",
+    "Her captain had come away impressed. \"We had much to learn from these enemy boats,\" Lockwood said. \"Their design was better than ours.\" In the next war, he'd command the submarines of the whole Pacific Fleet.",
+    "He moved on. She didn't."
+   ]
+  },
+  {
+   "title": "Cherry Avenue and Weed Street",
+   "dir": "Dry humour on the address, then let it cool. The answer to the title is in this chapter: say \"because Lake Michigan is where she broke down\" slowly and simply.",
+   "paras": [
+    "First, they emptied her. Her engines, her pumps and her periscopes went to the Navy's workshops. The radio went up the shore to the training station. The instruments went to the Naval Observatory.",
+    "One piece took a different road. The engine telegraph, the dial that carried orders down to the engine room. Workers from a Chicago shipyard took it off, and gave it to their manager as a retirement present. It's in a Navy museum today.",
+    "What was left of her just waited. Where, exactly, depends on who you ask. The Navy's history says at its own station, north of the city. Others say she was tied up beside Grant Park, downtown, with visitors still coming aboard. And one Chicago history says she spent the winter of nineteen twenty on the north branch of the river, and was given a postal address. Cherry Avenue and Weed Street.",
+    "A German U-boat, with a street address in Chicago.",
+    "They even thought about keeping her, it says. In one of the city's parks, or at the Field Museum. And if you've been to Chicago, you may have walked past a U-boat in a museum there. That's a different one, captured in the next war.",
+    "This one had that promise hanging over her. The year had come and gone. Now there was a final date. The first of July, nineteen twenty-one.",
+    "One of the six had already been sunk, off California. The other four would go down off the East Coast. All five of them, in salt water.",
+    "But this one was worn out, stripped, and a very long way from any ocean. She was in no condition to go very far. So the Navy decided to do it right there.",
+    "And as far as we can tell, that's the answer. There's a German U-boat in Lake Michigan, because Lake Michigan is where she broke down.",
+    "All they needed now was a ship to sink her. And there was one in Chicago, with four-inch guns, and a crew that needed the practice."
+   ]
+  },
+  {
+   "title": "Two ships",
+   "dir": "The heart of the film. Steady and exact; let the facts do the work. The boy's words are gentle. After \"And the lie was in it,\" stop. Then the two-ships lines, slowly, with equal weight.",
+   "paras": [
+    "By the morning of the seventh of June, the U-boat had been towed out onto the lake. And the gunboat that came after her was the Wilmette.",
+    "The Eastland. Nearly six years after that morning in the river, she was going into action.",
+    "Her log says she sailed at seventeen minutes past eight. And then she spent two hours looking for a submarine that couldn't move.",
+    "On board were naval reservists from Illinois and Indiana, out for their summer training. And at one of the guns were two men with some unfinished business. Here they are. In the war, the New York Herald said, they had been in the first American crew to fire a torpedo. \"That missile missed.\"",
+    "Now they had a U-boat in front of them again. One that couldn't dive, couldn't turn, and couldn't shoot back.",
+    "\"We'd stuffed our ears with all the cotton they'd given us,\" the boy said, when he was an old man. He stood on a coil of rope, to soften the shock. His father was behind him, and with each shot, he lifted the boy by the elbows. \"The heat was intense, because we were so close to the firing.\"",
+    "Eighteen shells, by one count. Thirteen hits. One newspaper says she was gone in less than a minute. Later accounts say fifteen minutes. The man who found her believes she was hit at the waterline, and went down by the nose.",
+    "One history says it was the only time the Wilmette ever saw action against an enemy vessel. And by then, she wasn't really an enemy.",
+    "The next morning, it was on the front page of the New York Tribune. \"The U-boat, with a known record of seven Allied ships sunk, was destroyed.\"",
+    "That was her obituary. And the lie was in it.",
+    "So put those two ships side by side. One was built for war, and as far as anyone knows, she never hurt a soul. The other was built for summer days, and more than eight hundred people died on her.",
+    "If that isn't where you thought this story was going, tap like. It helps somebody else to find it."
+   ]
+  },
+  {
+   "title": "Seventy-one years",
+   "dir": "Lower and slower, like the water. The finding is quiet, not a triumph. Say the line about our illustrations plainly.",
+   "paras": [
+    "And then, almost at once, everybody forgot her.",
+    "In nineteen sixty-seven, an amateur historian decided to find her. A Navy captain offered to help, with ships that carried sonar. But they only went out one weekend a month, and deep down, layers of cold water could bounce the sound back before it ever reached the bottom. Winter came, and they had found nothing.",
+    "It took until the summer of nineteen ninety-two. A salvage company near Chicago had been sweeping the lake bed with sonar, a hundred and forty square miles of it. And there she was.",
+    "They've been back since, with cameras. A Chicago television station has shown what they saw. A hatch, near her stern. And a hole, from one of the Wilmette's shells.",
+    "The pictures of her on the bottom in this film are our own illustrations. The real ones belong to the people who found her.",
+    "They keep the exact spot to themselves. So even now, you'll hear that she's never been found. A public radio station in Michigan said so in November of twenty twenty-four. And even her depth depends on who you ask. A hundred and fifty feet, said the paper in nineteen twenty-one. Three hundred, says the television report.",
+    "Her finders would love to raise her. They think it would cost fifty million dollars or more. So for now, she's staying where the Navy put her."
+   ]
+  },
+  {
+   "title": "What became of the other one",
+   "dir": "Short and even. No comment needed on the cabins; just say it, and wait.",
+   "paras": [
+    "The ship that sank her lasted a little longer. When the next war came, the Wilmette trained the gun crews who sailed on merchant ships. Their job was to protect those ships from U-boats.",
+    "In August of nineteen forty-three, says the Wisconsin Marine Historical Society, she took President Roosevelt on a fishing trip. She was chosen because she still had the comfortable cabins from her days as the Eastland.",
+    "Three years later, she was sold for scrap.",
+    "So of the two, it's the U-boat that's still here."
+   ]
+  },
+  {
+   "title": "The real one",
+   "dir": "Come back to the quiet of the opening. The question at the end is friendly and curious. The last line is light.",
+   "paras": [
+    "Which brings us back to that fake. When a fact-checking site took the Nazi submarine story apart, it added that the Navy had never confirmed any submarine activity in the Great Lakes.",
+    "And all that time, the real one was lying on the bottom of Lake Michigan. Right where the Navy had put her.",
+    "She crossed an ocean that nearly finished her. She was famous for seven ships she never touched. She had a street address in Chicago. The fake one was all over the internet. And hardly anybody remembers the real one.",
+    "Now you do.",
+    "So tell me something in the comments. Have you ever been inside a submarine? Which one?",
+    "And if you'd like another wreck with something strange inside her, the ship full of brand-new cars is on screen now."
+   ]
+  }
+ ],
+ "edits": []
+}
