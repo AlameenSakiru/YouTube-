@@ -94,8 +94,8 @@ def wreck_page(S, r, g, rows, pageno, lake):
     S.font(SERIF, 19, italic=True)
     dl = date(r['date_lost'])
     lost_txt = ('last seen ' + dl.replace(' (last seen)', '')) if '(last seen)' in dl else ('lost ' + dl)
-    kind = r['vessel_type'].split('(')[0].strip(); kind = kind[:1].upper() + kind[1:]   # keep capitals inside, as in "German U-boat"
-    S.text(kind + '  ·  ' + lost_txt, M + 62, 168, INK, 0.85)
+    vt = r['vessel_type'].split('(')[0].strip(); vt = vt[:1].upper() + vt[1:]   # keep capitals inside, as in "German U-boat"
+    S.text(vt + '  ·  ' + lost_txt, M + 62, 168, INK, 0.85)
     # map and facts
     top = 194; mw, mh = 340, 262
     mine = [x for x in rows if x['lake'].startswith(lake[0])]
