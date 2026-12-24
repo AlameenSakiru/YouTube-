@@ -20,6 +20,8 @@ What the Coast Guard Found on the Edmund Fitzgerald 10 Days Before She Sank
 2. `thumb-2-two-cracks.jpg`: 2 CRACKS, one orange circle round a crack in a steel beam (our illustration). True: the inspector marked cracks at hatches 16 and 21.
 3. `thumb-3-last-inspection.jpg`: HER LAST INSPECTION, with the real form and its own words "General condition satisfactory" highlighted. True for the Coast Guard's deck inspection of 31 October 1975, the last one in the file.
 
+4. **`thumb-4-two-cracks-and-ship-user.jpg`** (the owner's, 24 December, second version): the crack in an orange circle, the ship with her name, 2 CRACKS, labelled ILLUSTRATION. The best of the "2 CRACKS" pictures: use it in Test & Compare instead of number 2. In the first version YouTube's time label covered the end of CRACKS. Whether the ship was made with AI is still to be confirmed.
+
 Names on the pages are blurred. Nothing is written or stamped on the real pages except our orange highlight. Made by `tools/edit/thumb_v17.py`.
 
 ## Description
