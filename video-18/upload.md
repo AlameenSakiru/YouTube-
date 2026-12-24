@@ -91,9 +91,16 @@ Other photographs and newspapers: Library of Congress.
 
 ## Tags
 
-u boat in lake michigan, lake michigan u boat, submarine lake michigan, uc-97, german u boat documentary, sunken german u boat, ww1 u boat, ww1 german u boat, ww1 u boat documentary, world war 1 german submarines, u boat wreck, submarine documentary, lake michigan shipwrecks, bottom of lake michigan, lake michigan history, great lakes shipwrecks documentary, great lakes history, chicago history, uss wilmette, naval history documentary, great lakes files
+u boat in lake michigan, lake michigan u boat, uboat lake michigan, submarine lake michigan, uc-97, german submarine in chicago, german u boat chicago, german u boat found, german u boat wreck, ww1 german u boat, submarine great lakes, what is at the bottom of lake michigan, bottom of lake michigan, lake michigan shipwrecks, lake michigan documentary, lake michigan history, great lakes shipwrecks documentary, great lakes history, uss wilmette, great lakes files
 
-(21 tags, 477 of 500 characters. Checked on 24 December with YouTube's own search suggestions for viewers in the United States: every tag except "uc-97" (her name) and the channel name is a phrase YouTube suggests, and every one is true for the film. Left out on purpose: "u-505", which many people search but is another boat; "nazi submarine" and "ww2 u boat", which would be false; and "eastland disaster", because the film only tells it in two sentences and keeps the name for 13:05.)
+(20 tags, 484 of 500 characters. **Second round of research, 24 December, evening:** 164 searches in YouTube's own suggestions for viewers in the United States gave 819 phrases; for 26 of them I read the ten first videos: views, and how many are newer than 12 months. Data: `research/video-18/data/tags.csv`.)
+
+- **Kept:** phrases that people type, that are true for this film, and where new films do reach the first ten: "lake michigan shipwrecks" (9 of 10 are from the last 12 months), "lake michigan u boat" (6), "submarine great lakes", "bottom of lake michigan", "german u boat found" and "german submarine in chicago" (5 each).
+- **New in this round:** "german submarine in chicago", "german u boat chicago", "german u boat found", "german u boat wreck", "submarine great lakes", "what is at the bottom of lake michigan", "lake michigan documentary", and one common spelling, "uboat lake michigan".
+- **Dropped, because old and very large films hold the first ten:** "ww1 u boat documentary" (0 new), "chicago history documentary" (0), "submarine documentary" (1), "naval history documentary" (1).
+- **Not used, because they would be untrue:** "u-505", "ww2 u boat", "nazi submarine", "lake michigan underwater footage" (our wreck pictures are illustrations), "captured german u boat" (she was surrendered).
+- **We already show up:** video 17 was number 8 for "great lakes shipwrecks documentary" one day after publishing, and video 4 number 14 for "lake michigan shipwrecks".
+- YouTube says tags play a minimal role; title, thumbnail and description matter more, and tags help mostly when a subject is often misspelled: https://support.google.com/youtube/answer/146402
 
 ## Rights check (24 December)
 
