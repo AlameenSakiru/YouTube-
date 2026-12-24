@@ -61,7 +61,19 @@ Small groups: use them to compare, not to predict. Search shows popular videos f
 
 **7. Also checked and dropped:** the *Tom Boy* (found again; about 35 copies, one hit, the news peaked on 17 December); HMS *Ontario*, *Hamilton* and *Scourge*, *Gunilda*, the *Charles S. Price*, whalebacks, *Le Griffon*, *Bannockburn*, the *Westmoreland* (no small channel above 3,000 views this year); Flight 2501 and the 1953 jet; Navy planes in Lake Michigan (one hit, about Lake Washington).
 
-**8. What changes in the film**
+**8. The thumbnail: bright, the whole boat, a place people know**
+
+I looked at the thumbnails of twelve submarine films (24 December; the owner allowed `i.ytimg.com`). The winners are bright, show the whole submarine large, often with a place people know behind it, and add 2 to 4 new words: LOST FOR 36 YEARS (Potomac), NEVER CUT OPEN (Lake Erie), ABANDONED SINCE 1943 (Alaska), IT CAN NEVER LEAVE (Chicago). The film with 103 views is dark, with a small shadow of a boat, and its words repeat the title. **Our two ideas of 23 December (`look/thumb-idea-1`, `-2`) look too much like that one: don't use them.**
+
+- **Words:** SUNK ON PURPOSE. True, new, and it makes the title's question stronger. For the test: OFF CHICAGO.
+- **Different from the others:** the rival shows Chicago's lake bed dry and brown; the Potomac film shows a lighthouse. Ours is under water, with the skyline above.
+- **Picture prompt** (for the owner's image tool, 16:9):
+
+> Photorealistic split-level view, half above and half under water, bright summer daylight. Top third: calm blue lake surface with the Chicago skyline small on the horizon. Bottom two thirds: clear green-blue fresh water with sunbeams. A small First World War German minelaying submarine lies upright on a sandy lake floor, the whole boat visible from bow to stern, filling most of the width. Weathered grey steel with some rust, a small conning tower with the number 97 in worn white paint, round-cornered openings with metal gratings on the front deck. No gun, no periscopes, no flags, no symbols, no people, no other text. Leave empty water at the lower left for large letters, and keep the lower right corner empty.
+
+- Then add the words, bottom left, white and yellow, and a small ILLUSTRATION label. Keep the lower right corner free for YouTube's time.
+
+**9. What changes in the film**
 
 - **Open with the fake one.** In 2016, and again in 2018, a story said a Nazi submarine had been found in the Great Lakes. It came from a hoax site, and the photo showed a Russian submarine ([PolitiFact](https://politifact.com/factchecks/2018/may/24/blog-posting/no-german-submarine-wasnt-just-discovered-great-la/), [Lead Stories](https://leadstories.com/hoax-alert/2016/02/nazi-submarine-discovered-great-lakes.html); read in search excerpts, open both before the script). Then: this one is real, and the Navy brought it.
 - **The question is now "why is she there?"** Answer it in steps: a war prize to sell war bonds, then a peace treaty that said she must go, then a gunnery target for the Naval Reserve.
@@ -74,7 +86,7 @@ Small groups: use them to compare, not to predict. Search shows popular videos f
 - **Title:** see the rerun above. (The title of 23 December was "The Navy Put a German U-Boat in Lake Michigan. Then Nobody Could Find It.")
 - **Third:** America Sailed a German U-Boat Into Lake Michigan. It's Still Down There. (73 characters)
 - **Not this one:** "Why Is There a German U-Boat at the Bottom of Lake Michigan?" A small channel used those words two weeks ago (101 views).
-- **Thumbnail ideas (real 1921 photo):** `look/thumb-idea-1-off-chicago.jpg` (OFF CHICAGO) and `look/thumb-idea-2-sunk-on-purpose.jpg` (SUNK ON PURPOSE). For the final one, also try a Flow picture: Chicago's skyline small on top, the U-boat big on the lake floor below.
+- **Thumbnail:** see the rerun above, point 8. (The two dark ideas of 23 December, made from the real 1921 photo, are dropped.)
 - **Say "First World War" early.** She is a 1918 boat of the Imperial German Navy, not a Nazi one. Never write "Nazi".
 
 ## The title as it was on 23 December (replaced on 24 December, kept for the record)
