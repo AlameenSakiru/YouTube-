@@ -1,12 +1,12 @@
 """Checks for the maps: every wreck labelled on every map, every published position in the water."""
-import csv, os, sys
+import csv, os, sys, tempfile
 import numpy as np
 import cairo
 import build_map, build_lake_maps
 from build_map import HERE, data, Sheet
 
 rows = list(csv.DictReader(open(os.path.join(HERE, 'wrecks.csv'), encoding='utf-8')))
-tmp = '/tmp/claude-0/-home-user-YouTube-/5328e787-b9b0-5489-8a3b-8350a66326a6/scratchpad/review'
+tmp = tempfile.mkdtemp()
 for wi, hi in ((36, 24), (24, 18), (33.11, 23.39), (23.39, 16.54)):
     build_map.UNLABELED.clear(); S, surf, r = build_map.build(os.path.join(tmp, 'x.png'), wi, hi, 400); build_map.overlay(S, r)
     print('wall map %sx%s: unlabelled %s' % (wi, hi, build_map.UNLABELED or 'none'))

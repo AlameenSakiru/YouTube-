@@ -330,8 +330,10 @@ def lake_page(S, rows, n, num, lake):
         kind = 'exact' if r['lat'] else ('lost' if r['status'].startswith('not found') else 'area')
         marker(S, x + 11, yy - 5, 10.5, category(r), kind, int(r['id'][2:]))
         S.font(SANS, 14, bold=True); S.text(r['name'], x + 30, yy, INK); nw = S.width(r['name'])
-        S.font(SANS, 11.5); S.text('  ·  '.join(t for t in (year(r), short(r)) if t), x + 30 + nw + 8, yy, MUTED)
-        S.font(SANS, 11.5); S.text(r['vessel_type'].split('(')[0].strip().capitalize(), x + 30, yy + 15, MUTED)
+        S.font(SANS, 11.5); kindname = r['vessel_type'].split('(')[0].strip().capitalize(); sub = [t for t in (year(r), short(r)) if t]
+        room = cw - 24 - S.width('page %d' % num[r['id']]) - 12 - (30 + nw + 8)
+        if len(sub) > 1 and S.width('  ·  '.join(sub)) > room: kindname += '  ·  ' + sub.pop()      # a long name: the depth moves to the second line
+        S.text('  ·  '.join(sub), x + 30 + nw + 8, yy, MUTED); S.text(kindname, x + 30, yy + 15, MUTED)
         S.text('page %d' % num[r['id']], x + cw - 24, yy, INK, 0.85, 'right')
 
 

@@ -27,7 +27,7 @@ Data:
 
 To change a fact: edit `wrecks.csv` or `guide.json`, then run the two build commands again. The wreck number comes from the id (GL07 is number 7) and is the same on every map, card and page.
 
-**Update, 24 December 2026:** on sale at Gumroad for $4.99; 40 visits and no sale so far, because almost nobody sees the link: see `sell-plan.md`. Fixed a printing mistake on guidebook page 8 (a long source name ran into the video title), and added film links for the *Ironton* and the *Carl D. Bradley* (five films now). New shop pictures: `python3 build_shop_images.py`. The build needs `pip install qrcode pypdfium2`.
+**Update, 24 December 2026:** on sale at Gumroad for $4.99; 40 visits and no sale so far, because almost nobody sees the link: see `sell-plan.md`. Fixed a printing mistake on guidebook page 8 (a long source name ran into the video title), and added film links for the *Ironton* and the *Carl D. Bradley* (five films now). The same day every page of every file was tested with the new `check_pages.py`: fixed the 11 x 17 lake maps (the wreck list was printed over itself), guidebook page 44, city names hidden behind numbers (Kingston, Oswego, Milwaukee), and gold rings that covered the first letter of a name. Run `check_pages.py` and `check_maps.py` after every build. New shop pictures: `python3 build_shop_images.py`. The build needs `pip install qrcode pypdfium2`.
 
 **To do**
 

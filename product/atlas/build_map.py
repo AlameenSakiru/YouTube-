@@ -33,7 +33,7 @@ AREA = {
     'GL46': (43.3, -77.1),
 }
 # Wrecks told in a Great Lakes Files video
-VIDEOS = {'GL01', 'GL02', 'GL13'}
+VIDEOS = {'GL01', 'GL02', 'GL13', 'GL15', 'GL25'}      # wrecks with a film of their own: gold ring (keep in step with VIDEO_LINKS in build_guide.py)
 
 CITIES = [('Duluth', 46.79, -92.10, 'l'), ('Thunder Bay', 48.38, -89.25, 'l'), ('Marquette', 46.54, -87.40, 'b'),
           ('Sault Ste. Marie', 46.50, -84.35, 'b'), ('Alpena', 45.06, -83.43, 'l'),
@@ -252,8 +252,10 @@ def place(S, items, boxes, R=17.0, name_size=16.5, sub_size=13.5, nfixed=3):
     for it in order:
         cands = [(0, 0)] + [(d * math.cos(a), d * math.sin(a)) for d in (2.7 * R, 3.8 * R, 5.2 * R, 7 * R, 9 * R)
                             for a in [math.radians(t) for t in (-30, 30, 150, 210, -90, 90, 0, 180, -60, 60, 120, 240)]]
-        for dx, dy in cands:
+        # first look for a spot that hides no city name; only if there is none, allow one that does
+        for dx, dy, strict in [c + (True,) for c in cands] + [c + (False,) for c in cands]:
             bx, by = it['x'] + dx, it['y'] + dy; b = (bx - R - 3, by - R - 3, bx + R + 3, by + R + 3)
+            if strict and hit((bx - R, by - R, bx + R, by + R), boxes[nfixed:]): continue
             if hit(b, boxes[:nfixed]) or by > y1 - R - 6 or by < y0 + R + 6 or bx < x0 + R + 6 or bx > x1 - R - 6: continue
             if any(math.hypot(bx - p['bx'], by - p['by']) < 2 * R + 5 * q for p in placed): continue
             if (dx or dy) and any(math.hypot(bx - p[0], by - p[1]) < R + 7 * q for p in pts): continue
@@ -262,7 +264,9 @@ def place(S, items, boxes, R=17.0, name_size=16.5, sub_size=13.5, nfixed=3):
         else:
             it['bx'], it['by'] = it['x'], it['y']; placed.append(it); print('   could not place', it['n'], it['r']['name'])
     boxes = list(boxes)
-    for it in items: boxes.append((it['bx'] - R - 2 * q, it['by'] - R - 2 * q, it['bx'] + R + 2 * q, it['by'] + R + 2 * q))
+    for it in items:
+        it['rr'] = R + (8 * q if it['r']['id'] in VIDEOS else 0); rr = it['rr'] + 2 * q       # a gold ring needs more room
+        boxes.append((it['bx'] - rr, it['by'] - rr, it['bx'] + rr, it['by'] + rr))
     for it in items:
         if (it['bx'], it['by']) != (it['x'], it['y']):
             cr.new_path(); cr.move_to(it['x'], it['y']); cr.line_to(it['bx'], it['by']); cr.set_source_rgba(*INK, 0.75); cr.set_line_width(1.5 * q); cr.stroke()
@@ -274,7 +278,7 @@ def place(S, items, boxes, R=17.0, name_size=16.5, sub_size=13.5, nfixed=3):
         bx, by = it['bx'], it['by']; lh = name_size
         cands = []
         for f in (1.0, 1.6, 2.4, 3.4):            # farther out only when nothing nearer fits
-            g = (R + 6 * q) * f
+            g = (it['rr'] + 6 * q) * f
             cands += [(bx + g, by - 2 * q, 'left', f), (bx - g, by - 2 * q, 'right', f), (bx, by - g - lh * 1.2, 'center', f), (bx, by + g + lh, 'center', f),
                       (bx + g * 0.8, by - g * 0.9, 'left', f), (bx + g * 0.8, by + g * 0.9 + lh * 0.7, 'left', f),
                       (bx - g * 0.8, by - g * 0.9, 'right', f), (bx - g * 0.8, by + g * 0.9 + lh * 0.7, 'right', f)]
@@ -387,7 +391,7 @@ def overlay(S, rows, title=True):
     cr.new_path(); cr.arc(x + 13, y - 6, 15, 0, 2 * math.pi); cr.set_source_rgb(*GOLD); cr.set_line_width(3); cr.stroke()
     S.font(SANS, 15.5); S.text('Gold ring: the story is told in a Great Lakes Files video', x + 36, y, INK, 0.92); y += 34
     S.font(SANS, 13); S.text('The color of a dot or ring shows how the wreck can be seen.', x, y - 4, MUTED)
-    mi = 100 / 69.0 * S.s; bx0 = lx + lw - 36 - mi; by0 = ly + 54
+    mi = 100 / 69.0 * S.s; bx0 = lx + lw - 74 - mi; by0 = ly + 54
     cr.set_source_rgb(*INK); cr.set_line_width(2)
     cr.move_to(bx0, by0); cr.line_to(bx0 + mi, by0); cr.stroke()
     for f in (0, 0.5, 1): cr.move_to(bx0 + mi * f, by0 - 6); cr.line_to(bx0 + mi * f, by0 + 6); cr.stroke()

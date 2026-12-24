@@ -29,6 +29,23 @@ def ways(r):
     return ('See it: ' + ', '.join(out) + '.') if out else 'Not open to visitors.'
 
 
+def wrap(S, t, width):
+    out, cur = [], ''
+    for w in t.split():
+        if S.width((cur + ' ' + w).strip()) > width and cur: out.append(cur); cur = w
+        else: cur = (cur + ' ' + w).strip()
+    return out + [cur]
+
+
+def fit(S, rows, width, cols, room):
+    """The largest story type size at which every column of the list fits, and the height of each entry."""
+    per = math.ceil(len(rows) / cols)
+    for fs in (10.2, 9.8, 9.4, 9.0, 8.6):
+        S.font(SANS, fs); hs = [29 + len(wrap(S, r['hook'], width - 34)) * fs * 1.24 + 9 for r in rows]
+        if max(sum(hs[c * per:(c + 1) * per]) for c in range(cols)) <= room: return fs, hs
+    return None, []
+
+
 def page(cr, W, H, rows, lake, title, bounds, where, lab):
     mine = [r for r in rows if r['lake'].startswith(lake)]
     cr.set_source_rgb(1, 1, 1); cr.paint()
@@ -37,8 +54,13 @@ def page(cr, W, H, rows, lake, title, bounds, where, lab):
         nrow = math.ceil(len(mine) / 3); lh = 26 + nrow * 33 + 12
         rect = (M, top, W - 2 * M, H - top - lh - M - 26); lrect = (M, rect[1] + rect[3] + 10, W - 2 * M, lh); cols = 3
     else:
-        lw = W * (0.50 if lake == 'Michigan' else 0.43)
-        rect = (M, top, W - 2 * M - lw - 12, H - top - M - 26); lrect = (M + rect[2] + 12, top, lw, rect[3]); cols = 1
+        # one column beside the map; on the wide 11 x 17 page, where that is too short for the stories, two columns
+        T = Sheet(cr, W, H, (M, top, 100, 100), bounds)
+        for cols, frac in ((1, 0.50 if lake == 'Michigan' else 0.43), (2, 0.54)):
+            lw = W * frac; fs, heights = fit(T, sorted(mine, key=lambda r: r['id']), lw / cols, cols, (H - top - M - 26 - 16) * (1.05 if cols == 1 else 1))      # the 5% comes out of the space between entries
+            if fs: break
+        else: raise SystemExit('lake map %s: the list does not fit' % lake)
+        rect = (M, top, W - 2 * M - lw - 12, H - top - M - 26); lrect = (M + rect[2] + 12, top, lw, rect[3])
     S = Sheet(cr, W, H, rect, bounds)
     q = 0.62
     base(S, z=0.6, regions=False, lake_labels=[(title.upper(), lab[0], lab[1], lab[2], lab[3])], city_size=10.5, lake_size=34)
@@ -54,21 +76,13 @@ def page(cr, W, H, rows, lake, title, bounds, where, lab):
     # list
     x0, y0, lw_, lh_ = lrect; cw = lw_ / cols
 
-    def wrap(t, width):
-        out, cur = [], ''
-        for w in t.split():
-            if S.width((cur + ' ' + w).strip()) > width and cur: out.append(cur); cur = w
-            else: cur = (cur + ' ' + w).strip()
-        return out + [cur]
-
     order = sorted(items, key=lambda t: t['n']); hooks = {}
     if where == 'side':                                   # room for each wreck's story in a sentence
-        for fs in (10.2, 9.8, 9.4, 9.0, 8.6):
-            S.font(SANS, fs); hooks = {it['n']: wrap(it['r']['hook'], lw_ - 34) for it in order}
-            hs = [29 + len(hooks[it['n']]) * fs * 1.24 + 9 for it in order]
-            if sum(hs) <= lh_ - 16: break
-        gap = (lh_ - 16 - sum(hs)) / max(1, len(order) - 1); gap = min(gap, 14)
-        ys = [y0 + 22 + sum(hs[:i]) + gap * i for i in range(len(order))]; pos = [(x0 + 4, y) for y in ys]
+        S.font(SANS, fs); hooks = {it['n']: wrap(S, it['r']['hook'], cw - 34) for it in order}
+        per = math.ceil(len(order) / cols); pos = []
+        for c in range(cols):
+            hs = heights[c * per:(c + 1) * per]; gap = min(14, (lh_ - 16 - sum(hs)) / max(1, len(hs) - 1))
+            pos += [(x0 + c * cw + 4, y0 + 22 + sum(hs[:i]) + gap * i) for i in range(len(hs))]
     else:
         per = math.ceil(len(order) / cols); fs = 0
         pos = [(x0 + (i // per) * cw + 4, y0 + 26 + (i % per) * 33) for i in range(len(order))]
@@ -77,9 +91,10 @@ def page(cr, W, H, rows, lake, title, bounds, where, lab):
         S.font(SANS, 12.2, bold=True); S.text(r['name'], x + 26, y, INK)
         nw = S.width(r['name']); S.font(SANS, 10.2)
         S.text('  ·  '.join(t for t in (year(r), short(r)) if t), x + 26 + nw + 7, y, MUTED)
-        S.font(SANS, 10.2); S.text(r['vessel_type'].split('(')[0].strip().capitalize() + '.  ' + ways(r), x + 26, y + 13.5, MUTED)
-        lim = (cw if where == 'below' else lw_) - 30
-        if S.width(r['vessel_type'].split('(')[0].strip().capitalize() + '.  ' + ways(r)) > lim: print('   lake list %s: line too long' % r['id'])
+        lim = cw - 30; line = r['vessel_type'].split('(')[0].strip().capitalize() + '.  ' + ways(r); ls = 10.2; S.font(SANS, ls)
+        while S.width(line) > lim and ls > 8.7: ls -= 0.15; S.font(SANS, ls)                   # a long line gets slightly smaller letters
+        if S.width(line) > lim: print('   lake list %s: line too long' % r['id'])
+        S.text(line, x + 26, y + 13.5, MUTED)
         S.font(SANS, 12.2, bold=True); w1 = S.width(r['name']); S.font(SANS, 10.2)
         if w1 + 7 + S.width('  ·  '.join(t for t in (year(r), short(r)) if t)) > lim: print('   lake list %s: name line too long' % r['id'])
         for j, line in enumerate(hooks.get(it['n'], [])):
@@ -95,7 +110,7 @@ def page(cr, W, H, rows, lake, title, bounds, where, lab):
 
 def build(out, Wi, Hi, px=None, only=None):
     rows = list(csv.DictReader(open(os.path.join(HERE, 'wrecks.csv'), encoding='utf-8')))
-    W = 1100.0; H = W * Hi / Wi
+    W = max(1100.0, 850.0 * Wi / Hi); H = W * Hi / Wi      # wide pages (11 x 17, A4, A3) get the same height as letter, so the same list fits
     surf, cr = surface(out, Wi, Hi, W, px)
     for lake in LAKES:
         if only and lake[0] != only: continue
