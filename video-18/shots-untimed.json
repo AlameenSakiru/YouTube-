@@ -14,7 +14,7 @@
   "kind": "G",
   "style": "-",
   "cue": "about thirty miles off chicago",
-  "desc": "map; v=shore; r=last@.2-2.2; p=chicago,Chicago,0,l; line=The place is approximate",
+  "desc": "map; v=chicago; r=last@.2-2.4; p=chicago,Chicago,0,l,54; names=chicago; big=About 30 miles; bx=1010; by=640; bs=64; al=l; at=1.0; line=The place is approximate",
   "optional": false,
   "gid": "G02",
   "word": 8
@@ -24,7 +24,7 @@
   "kind": "G",
   "style": "-",
   "cue": "closing in on a german",
-  "desc": "pic; file=research/video-18/pictures/herald-1921-06-19-uc97-under-tow.jpg; crop=.02,.05,.985,.97; z=1.02>1.12; fy=.42; fx=.45; tone=cold; kind=PHOTO; line=The real U-boat, 1921. New York Herald",
+  "desc": "pic; file=video-18/photos/herald-tow-1921.jpg; z=1.02>1.12; fy=.42; fx=.45; tone=cold; kind=PHOTO; line=The real U-boat, 1921. New York Herald",
   "optional": false,
   "gid": "G03",
   "word": 17
@@ -44,7 +44,7 @@
   "kind": "G",
   "style": "-",
   "cue": "is the same navy that brought",
-  "desc": "pic; file=research/video-18/pictures/detroit-1919-flags-3380.jpg; crop=.045,.07,.955,.92; z=1.25>1.12; fx=.30; fy=.40; tone=cold; kind=PHOTO; line=The same boat at Detroit, 1919. University of Windsor",
+  "desc": "pic; file=video-18/photos/detroit-flags-1919.jpg; z=1.25>1.12; fx=.30; fy=.40; tone=cold; kind=PHOTO; line=The same boat at Detroit, 1919. University of Windsor",
   "optional": false,
   "gid": "G05",
   "word": 45
@@ -54,7 +54,7 @@
   "kind": "G",
   "style": "-",
   "cue": "on the gunboat's deck a nine",
-  "desc": "pic; file=video-18/images/001.jpg; z=1.02>1.14; fx=.42; fy=.55",
+  "desc": "pic; file=video-18/images/001.jpg; z=1.02>1.14; fx=.48; fy=.58",
   "optional": false,
   "gid": "G06",
   "word": 53
@@ -64,7 +64,7 @@
   "kind": "G",
   "style": "-",
   "cue": "seventy seven years later he'll",
-  "desc": "pic; file=video-18/images/021.jpg; z=1.18>1.28; fx=.45; fy=.45; gun=.25",
+  "desc": "pic; file=video-18/images/021.jpg; z=1.14>1.24; fx=.50; fy=.60; gun=.25",
   "optional": false,
   "gid": "G07",
   "word": 77
@@ -94,7 +94,7 @@
   "kind": "G",
   "style": "-",
   "cue": "this is a true story",
-  "desc": "pic; file=research/video-18/pictures/detroit-1919-bow-3379.jpg; crop=.12,.05,.965,.86; z=1.03>1.10; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor",
+  "desc": "pic; file=video-18/photos/detroit-bow-1919.jpg; z=1.03>1.10; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor",
   "optional": false,
   "gid": "G10",
   "word": 105
@@ -114,7 +114,7 @@
   "kind": "G",
   "style": "-",
   "cue": "it showed her off in port",
-  "desc": "pic; file=research/video-18/pictures/detroit-1919-side-3064.jpg; crop=.04,.05,.975,.86; z=1.03>1.12; fx=.62; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor",
+  "desc": "pic; file=video-18/photos/detroit-side-1919.jpg; z=1.03>1.12; fx=.62; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor",
   "optional": false,
   "gid": "G12",
   "word": 124
@@ -124,7 +124,7 @@
   "kind": "G",
   "style": "-",
   "cue": "as the pirate that had",
-  "desc": "film; clip=sink3; in=8; fy=.42; line=1917. A ship sunk by another U-boat, U-35. National Archives",
+  "desc": "film; clip=sink1; in=44.2; fy=.74; line=1917. A ship sunk by another U-boat, U-35. National Archives",
   "optional": false,
   "gid": "G13",
   "word": 137
@@ -154,7 +154,7 @@
   "kind": "G",
   "style": "-",
   "cue": "what had she really done",
-  "desc": "film; clip=tower; in=5; fy=.30",
+  "desc": "film; clip=tower; in=9; fy=.42",
   "optional": false,
   "gid": "G16",
   "word": 172
@@ -164,7 +164,7 @@
   "kind": "G",
   "style": "-",
   "cue": "and who was it that",
-  "desc": "pic; file=research/video-18/pictures/herald-1921-06-19-gunners.jpg; crop=.03,.05,.965,.80; z=1.04>1.10; tone=cold; kind=PHOTO; line=On board the gunboat, 1921. New York Herald",
+  "desc": "pic; file=video-18/photos/herald-gunners-1921.jpg; z=1.04>1.10; tone=cold; kind=PHOTO; line=On board the gunboat, 1921. New York Herald",
   "optional": false,
   "gid": "G17",
   "word": 177
@@ -194,7 +194,7 @@
   "kind": "G",
   "style": "-",
   "cue": "u c ninety seven the",
-  "desc": "pic; file=research/video-18/pictures/detroit-1919-deck-3062.jpg; crop=.06,.10,.97,.985; z=1.03>1.10; fy=.80; fy1=.62; tone=cold; kind=PHOTO; line=Her deck. The mines went down under these gratings. University of Windsor",
+  "desc": "pic; file=video-18/photos/detroit-deck-1919.jpg; z=1.03>1.10; fy=.80; fy1=.62; tone=cold; kind=PHOTO; line=Her deck. The mines went down under these gratings. University of Windsor",
   "optional": false,
   "gid": "G20",
   "word": 24
@@ -244,7 +244,7 @@
   "kind": "G",
   "style": "-",
   "cue": "six of them were set",
-  "desc": "six; t1=.1; big=Six for the United States; at=~united",
+  "desc": "six; t1=.1; big=Six for the United States; at=.25",
   "optional": false,
   "gid": "G25",
   "word": 92
@@ -254,7 +254,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the navy wanted to see",
-  "desc": "pic; file=research/video-18/pictures/detroit-1919-deck-3062.jpg; crop=.06,.10,.97,.985; z=1.30>1.40; fy=.36; tone=cold; kind=PHOTO; line=On her deck, Detroit, 1919. University of Windsor",
+  "desc": "pic; file=video-18/photos/detroit-deck-1919.jpg; z=1.30>1.40; fy=.36; tone=cold; kind=PHOTO; line=On her deck, Detroit, 1919. University of Windsor",
   "optional": false,
   "gid": "G26",
   "word": 102
@@ -374,7 +374,7 @@
   "kind": "G",
   "style": "-",
   "cue": "one account says the german",
-  "desc": "film; clip=crew; in=9; fy=.45; line=1917. A German crew, on U-35. National Archives",
+  "desc": "film; clip=crew; in=8.2; fy=.52; line=1917. A German crew, on U-35. National Archives",
   "optional": false,
   "gid": "G38",
   "word": 7
@@ -464,7 +464,7 @@
   "kind": "G",
   "style": "-",
   "cue": "with the stars and stripes",
-  "desc": "pic; file=video-18/images/009.jpg; z=1.30>1.40; fx=.62; fy=.55",
+  "desc": "pic; file=video-18/images/009.jpg; z=1.30>1.40; fx=.36; fy=.60",
   "optional": false,
   "gid": "G47",
   "word": 163
@@ -534,7 +534,7 @@
   "kind": "G",
   "style": "-",
   "cue": "in early may she had",
-  "desc": "pic; file=video-18/images/009.jpg; z=1.16>1.10; fx=.35; fy=.40",
+  "desc": "pic; file=video-18/images/009.jpg; z=1.16>1.10; fx=.50; fy=.38",
   "optional": false,
   "gid": "G54",
   "word": 265
@@ -564,7 +564,7 @@
   "kind": "G",
   "style": "-",
   "cue": "a german u boat at",
-  "desc": "pic; file=video-18/images/011.jpg; z=1.22>1.34; fx=.42; fy=.60",
+  "desc": "pic; file=video-18/images/011.jpg; z=1.20>1.32; fx=.50; fy=.62",
   "optional": false,
   "gid": "G57",
   "word": 304
@@ -614,7 +614,7 @@
   "kind": "G",
   "style": "-",
   "cue": "his name was charles lockwood",
-  "desc": "pic; file=research/video-18/pictures/detroit-1919-flags-3380.jpg; crop=.045,.07,.955,.92; z=1.55>1.62; fx=.22; fy=.45; tone=cold; kind=PHOTO; line=Her tower, Detroit, 1919. University of Windsor",
+  "desc": "pic; file=video-18/photos/detroit-flags-1919.jpg; z=1.55>1.62; fx=.22; fy=.45; tone=cold; kind=PHOTO; line=Her tower, Detroit, 1919. University of Windsor",
   "optional": false,
   "gid": "G62",
   "word": 81
@@ -634,7 +634,7 @@
   "kind": "G",
   "style": "-",
   "cue": "lockwood took her up the",
-  "desc": "map; v=east; r=river@0-3.4; p=montreal,Montreal,1.8,b",
+  "desc": "map; v=east; r=stlaw@0-2.1; p=montreal,Montreal,.9,b,40",
   "optional": false,
   "gid": "G64",
   "word": 106
@@ -654,7 +654,7 @@
   "kind": "G",
   "style": "-",
   "cue": "a navy history calls her",
-  "desc": "map; v=lakes; r=lakes@.2-6; p=kingston,Lake Ontario,99,r; big=The first submarine; bx=560; by=900; bs=70; at=~first; sub=on the Great Lakes, says a Navy history; sat=~of_any",
+  "desc": "map; v=lakes; r=lakes@.2-6; p=kingston,Lake Ontario,99,r; big=The first submarine; bx=290; by=640; bs=56; at=~first; sub=says a Navy history; sat=~of_any",
   "optional": false,
   "gid": "G66",
   "word": 125
@@ -674,7 +674,7 @@
   "kind": "G",
   "style": "-",
   "cue": "by tradition a warship doesn't",
-  "desc": "pic; file=research/video-18/pictures/detroit-1919-side-3064.jpg; crop=.04,.05,.975,.86; z=1.50>1.60; fx=.30; fy=.26; tone=cold; kind=PHOTO; line=The flag she did fly. Detroit, 1919. University of Windsor",
+  "desc": "pic; file=video-18/photos/detroit-side-1919.jpg; z=1.50>1.60; fx=.30; fy=.26; tone=cold; kind=PHOTO; line=The flag she did fly. Detroit, 1919. University of Windsor",
   "optional": false,
   "gid": "G68",
   "word": 159
@@ -684,7 +684,7 @@
   "kind": "G",
   "style": "-",
   "cue": "so at one stop after",
-  "desc": "pic; file=video-18/images/016.jpg; z=1.26>1.36; fx=.45; fy=.42",
+  "desc": "pic; file=video-18/images/016.jpg; z=1.24>1.34; fx=.52; fy=.36",
   "optional": false,
   "gid": "G69",
   "word": 179
@@ -694,7 +694,7 @@
   "kind": "G",
   "style": "-",
   "cue": "in a canadian harbor arguing",
-  "desc": "pic; file=video-18/images/016.jpg; z=1.30>1.20; fx=.55; fy=.70",
+  "desc": "pic; file=video-18/images/016.jpg; z=1.30>1.20; fx=.50; fy=.70",
   "optional": false,
   "gid": "G70",
   "word": 193
@@ -704,7 +704,7 @@
   "kind": "G",
   "style": "-",
   "cue": "canadian naval officers later told",
-  "desc": "pic; file=research/video-18/pictures/detroit-1919-bow-3379.jpg; crop=.12,.05,.965,.86; z=1.45>1.52; fx=.16; fy=.42; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor",
+  "desc": "pic; file=video-18/photos/detroit-bow-1919.jpg; z=1.45>1.52; fx=.16; fy=.42; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor",
   "optional": false,
   "gid": "G71",
   "word": 202
@@ -714,7 +714,7 @@
   "kind": "G",
   "style": "-",
   "cue": "by the time she came",
-  "desc": "map; v=lakes; r=lakes@-9--4|huron@99; p=detroit,Detroit,.4,l,46",
+  "desc": "map; v=lakes; r=lakes@-9; p=detroit,Detroit,.4,l,46",
   "optional": false,
   "gid": "G72",
   "word": 211
@@ -734,7 +734,7 @@
   "kind": "G",
   "style": "-",
   "cue": "she tied up at the",
-  "desc": "pic; file=research/video-18/pictures/detroit-1919-side-3064.jpg; crop=.04,.05,.975,.86; z=1.03>1.08; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor",
+  "desc": "pic; file=video-18/photos/detroit-side-1919.jpg; z=1.03>1.08; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor",
   "optional": false,
   "gid": "G74",
   "word": 235
@@ -744,7 +744,7 @@
   "kind": "G",
   "style": "-",
   "cue": "these are real photographs of",
-  "desc": "pic; file=research/video-18/pictures/detroit-1919-bow-3379.jpg; crop=.12,.05,.965,.86; z=1.03>1.10; fx=.45; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor",
+  "desc": "pic; file=video-18/photos/detroit-bow-1919.jpg; z=1.03>1.10; fx=.45; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor",
   "optional": false,
   "gid": "G75",
   "word": 244
@@ -764,7 +764,7 @@
   "kind": "G",
   "style": "-",
   "cue": "thousands of people came down",
-  "desc": "pic; file=research/video-18/pictures/detroit-1919-flags-3380.jpg; crop=.045,.07,.955,.92; z=1.03>1.12; fx=.60; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor",
+  "desc": "pic; file=video-18/photos/detroit-flags-1919.jpg; z=1.03>1.12; fx=.60; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor",
   "optional": false,
   "gid": "G77",
   "word": 266
@@ -774,7 +774,7 @@
   "kind": "G",
   "style": "-",
   "cue": "soldiers who were just getting",
-  "desc": "pic; file=research/video-18/pictures/detroit-1919-bow-3379.jpg; crop=.12,.05,.965,.86; z=1.60>1.70; fx=.86; fy=.62; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor",
+  "desc": "pic; file=video-18/photos/detroit-bow-1919.jpg; z=1.60>1.70; fx=.86; fy=.62; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor",
   "optional": false,
   "gid": "G78",
   "word": 274
@@ -794,7 +794,7 @@
   "kind": "G",
   "style": "-",
   "cue": "even though she had been",
-  "desc": "pic; file=research/video-18/pictures/detroit-1919-deck-3062.jpg; crop=.06,.10,.97,.985; z=1.20>1.10; fy=.50; tone=cold; kind=PHOTO; line=Her deck, Detroit, 1919. University of Windsor",
+  "desc": "pic; file=video-18/photos/detroit-deck-1919.jpg; z=1.20>1.10; fy=.50; tone=cold; kind=PHOTO; line=Her deck, Detroit, 1919. University of Windsor",
   "optional": false,
   "gid": "G80",
   "word": 302
@@ -804,7 +804,7 @@
   "kind": "G",
   "style": "-",
   "cue": "everybody had read what she'd",
-  "desc": "film; clip=tower; in=8; fy=.32",
+  "desc": "film; clip=tower; in=12; fy=.42",
   "optional": false,
   "gid": "G81",
   "word": 320
@@ -824,7 +824,7 @@
   "kind": "G",
   "style": "-",
   "cue": "one advertisement said that fifty",
-  "desc": "film; clip=sink4; in=14; fy=.45; line=1917. A ship sunk by another U-boat, U-35. National Archives",
+  "desc": "film; clip=sink4; in=33.4; fy=.72; line=1917. A ship sunk by another U-boat, U-35. National Archives",
   "optional": false,
   "gid": "G83",
   "word": 334
@@ -864,7 +864,7 @@
   "kind": "G",
   "style": "-",
   "cue": "a submarine isn't ready to",
-  "desc": "film; clip=gun; in=6; fy=.40",
+  "desc": "film; clip=gun; in=17; fy=.52",
   "optional": false,
   "gid": "G87",
   "word": 18
@@ -904,7 +904,7 @@
   "kind": "G",
   "style": "-",
   "cue": "we haven't been able to",
-  "desc": "pic; file=research/video-18/pictures/detroit-1919-side-3064.jpg; crop=.04,.05,.975,.86; z=1.50>1.60; fx=.72; fy=.66; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor",
+  "desc": "pic; file=video-18/photos/detroit-side-1919.jpg; z=1.50>1.60; fx=.72; fy=.66; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor",
   "optional": false,
   "gid": "G91",
   "word": 91
@@ -914,7 +914,7 @@
   "kind": "G",
   "style": "-",
   "cue": "some of the other five",
-  "desc": "film; clip=sink2; in=16; fy=.42; line=1917. A ship sunk by another U-boat, U-35. National Archives",
+  "desc": "film; clip=sink2; in=4.2; fy=.52; line=1917. A ship sunk by another U-boat, U-35. National Archives",
   "optional": false,
   "gid": "G92",
   "word": 104
@@ -934,7 +934,7 @@
   "kind": "G",
   "style": "-",
   "cue": "a pirate draws a bigger",
-  "desc": "pic; file=research/video-18/pictures/detroit-1919-flags-3380.jpg; crop=.045,.07,.955,.92; z=1.30>1.40; fx=.52; fy=.55; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor",
+  "desc": "pic; file=video-18/photos/detroit-flags-1919.jpg; z=1.30>1.40; fx=.52; fy=.55; tone=cold; kind=PHOTO; line=Detroit, 1919. University of Windsor",
   "optional": false,
   "gid": "G94",
   "word": 145
@@ -964,7 +964,7 @@
   "kind": "G",
   "style": "-",
   "cue": "there is a ship in",
-  "desc": "pic; file=video-18/images/002.jpg; z=1.30>1.42; fx=.34; fy=.45",
+  "desc": "pic; file=video-18/images/002.jpg; z=1.28>1.40; fx=.37; fy=.50",
   "optional": false,
   "gid": "G97",
   "word": 192
@@ -994,7 +994,7 @@
   "kind": "G",
   "style": "-",
   "cue": "on the ninth of july",
-  "desc": "pic; file=video-18/images/017.jpg; z=1.02>1.10",
+  "desc": "harbor; n=60; z=1.12; big=Harbor Beach; sub=9 July 1919",
   "optional": false,
   "gid": "G100",
   "word": 18
@@ -1024,7 +1024,7 @@
   "kind": "G",
   "style": "-",
   "cue": "they came by the hundreds",
-  "desc": "pic; file=video-18/images/017.jpg; z=1.28>1.34; fx=.52; fy=.62",
+  "desc": "harbor; n=170; z=1.3",
   "optional": false,
   "gid": "G103",
   "word": 68
@@ -1044,7 +1044,7 @@
   "kind": "G",
   "style": "-",
   "cue": "at the height of the",
-  "desc": "crowd; t1=.6; t2=5.4; s2=~that's_five+2.0",
+  "desc": "crowd; plate=no; t1=.6; t2=5.4; s2=~that's_five+2.0",
   "optional": false,
   "gid": "G105",
   "word": 84
@@ -1094,7 +1094,7 @@
   "kind": "G",
   "style": "-",
   "cue": "when she reached the lakeside",
-  "desc": "pic; file=video-18/photos/milwaukee-harbor-1890s.jpg; crop=0,0,.93,1; z=1.03>1.12; fy=.45; tone=grey; kind=PHOTO; line=Milwaukee harbor, 1890s. Library of Congress",
+  "desc": "pic; file=video-18/photos/milwaukee-harbor-1890s.jpg; z=1.03>1.12; fy=.45; tone=grey; kind=PHOTO; line=Milwaukee harbor, 1890s. Library of Congress",
   "optional": false,
   "gid": "G110",
   "word": 161
@@ -1144,7 +1144,7 @@
   "kind": "G",
   "style": "-",
   "cue": "her crew handed her over",
-  "desc": "pic; file=video-18/images/003.jpg; z=1.28>1.36; fx=.42; fy=.55",
+  "desc": "pic; file=video-18/images/003.jpg; z=1.26>1.34; fx=.42; fy=.58",
   "optional": false,
   "gid": "G115",
   "word": 245
@@ -1224,7 +1224,7 @@
   "kind": "G",
   "style": "-",
   "cue": "what was left of her",
-  "desc": "pic; file=video-18/images/003.jpg; z=1.22>1.30; fx=.62; fy=.55",
+  "desc": "pic; file=video-18/images/003.jpg; z=1.20>1.28; fx=.55; fy=.52",
   "optional": false,
   "gid": "G123",
   "word": 62
@@ -1314,7 +1314,7 @@
   "kind": "G",
   "style": "-",
   "cue": "nobody came and we haven't",
-  "desc": "pic; file=video-18/images/020.jpg; z=1.30>1.22; fx=.35; fy=.50",
+  "desc": "pic; file=video-18/images/020.jpg; z=1.30>1.22; fx=.36; fy=.56",
   "optional": false,
   "gid": "G132",
   "word": 205
@@ -1364,7 +1364,7 @@
   "kind": "G",
   "style": "-",
   "cue": "this one couldn't follow them",
-  "desc": "map; v=lakes; v2=out; z0=.4; z1=6.5; r=home@1-7.4; p=chicago,Chicago,0,l; big=No way back; bx=1500; by=930; bs=80; at=~no_condition; names=none",
+  "desc": "map; v=lakes; v2=out; z0=.4; z1=6.5; r=home@1-7.4; p=chicago,Chicago,0,b,46; big=No way back; bx=1500; by=930; bs=80; at=~no_condition; names=none",
   "optional": false,
   "gid": "G137",
   "word": 68
@@ -1404,7 +1404,7 @@
   "kind": "G",
   "style": "-",
   "cue": "with four inch guns and",
-  "desc": "pic; file=research/video-18/pictures/herald-1921-06-19-gunners.jpg; crop=.03,.05,.965,.80; z=1.24>1.34; fx=.30; fy=.45; tone=cold; kind=PHOTO; line=A four-inch gun on the Wilmette, 1921. New York Herald",
+  "desc": "pic; file=video-18/photos/herald-gunners-1921.jpg; z=1.24>1.34; fx=.30; fy=.45; tone=cold; kind=PHOTO; line=A four-inch gun on the Wilmette, 1921. New York Herald",
   "optional": false,
   "gid": "G141",
   "word": 162
@@ -1484,7 +1484,7 @@
   "kind": "G",
   "style": "-",
   "cue": "that morning more than two",
-  "desc": "pic; file=video-18/images/013.jpg; z=1.26>1.36; fx=.62; fy=.45",
+  "desc": "pic; file=video-18/images/013.jpg; z=1.26>1.36; fx=.42; fy=.44",
   "optional": false,
   "gid": "G149",
   "word": 108
@@ -1524,7 +1524,7 @@
   "kind": "G",
   "style": "-",
   "cue": "they raised her the navy",
-  "desc": "pic; file=video-18/images/014.jpg; z=1.22>1.32; fx=.60; fy=.50",
+  "desc": "pic; file=video-18/images/014.jpg; z=1.22>1.32; fx=.60; fy=.55",
   "optional": false,
   "gid": "G153",
   "word": 167
@@ -1534,7 +1534,7 @@
   "kind": "G",
   "style": "-",
   "cue": "she never quite stopped being",
-  "desc": "pic; file=video-18/images/002.jpg; z=1.20>1.26; fx=.36",
+  "desc": "pic; file=video-18/images/002.jpg; z=1.20>1.26; fx=.40; fy=.52",
   "optional": false,
   "gid": "G154",
   "word": 183
@@ -1544,7 +1544,7 @@
   "kind": "G",
   "style": "-",
   "cue": "ernie pyle who would become",
-  "desc": "pic; file=research/video-18/pictures/herald-1921-06-19-gunners.jpg; crop=.03,.05,.965,.80; z=1.04>1.12; fx=.60; tone=warm; kind=PHOTO; line=On board the Wilmette, 1921. New York Herald",
+  "desc": "pic; file=video-18/photos/herald-gunners-1921.jpg; z=1.04>1.12; fx=.60; tone=warm; kind=PHOTO; line=On board the Wilmette, 1921. New York Herald",
   "optional": false,
   "gid": "G155",
   "word": 190
@@ -1564,7 +1564,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the u boat had been",
-  "desc": "pic; file=research/video-18/pictures/herald-1921-06-19-uc97-under-tow.jpg; crop=.02,.05,.985,.97; z=1.12>1.03; fy=.42; tone=cold; kind=PHOTO; line=UC-97 under tow. New York Herald, 19 June 1921",
+  "desc": "pic; file=video-18/photos/herald-tow-1921.jpg; z=1.12>1.03; fy=.42; tone=cold; kind=PHOTO; line=UC-97 under tow. New York Herald, 19 June 1921",
   "optional": false,
   "gid": "G157",
   "word": 0
@@ -1574,7 +1574,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the wilmette's log says she",
-  "desc": "map; v=shore; r=last@.5-5; p=chicago,Chicago,0,l; line=The place is approximate; big=8:17 in the morning; bx=130; by=300; bs=78; al=l; at=~seventeen",
+  "desc": "map; v=chicago; r=last@.5-5; p=chicago,Chicago,0,l,54; names=chicago; line=The place is approximate; big=8:17 in the morning; bx=1010; by=640; bs=72; al=l; at=~seventeen",
   "optional": false,
   "gid": "G158",
   "word": 10
@@ -1584,7 +1584,7 @@
   "kind": "G",
   "style": "-",
   "cue": "before noon she had the",
-  "desc": "pic; file=video-18/images/002.jpg; z=1.12>1.22; fx=.60; fy=.45",
+  "desc": "pic; file=video-18/images/002.jpg; z=1.10>1.18; fx=.58; fy=.55",
   "optional": false,
   "gid": "G159",
   "word": 23
@@ -1604,7 +1604,7 @@
   "kind": "G",
   "style": "-",
   "cue": "this picture shows two of",
-  "desc": "pic; file=research/video-18/pictures/herald-1921-06-19-gunners.jpg; crop=.03,.05,.965,.80; z=1.02>1.08; tone=cold; kind=PHOTO; line=On board the Wilmette, June 1921. New York Herald",
+  "desc": "pic; file=video-18/photos/herald-gunners-1921.jpg; z=1.02>1.08; tone=cold; kind=PHOTO; line=On board the Wilmette, June 1921. New York Herald",
   "optional": false,
   "gid": "G161",
   "word": 49
@@ -1614,7 +1614,7 @@
   "kind": "G",
   "style": "-",
   "cue": "and they had been in",
-  "desc": "pic; file=research/video-18/pictures/herald-1921-06-19-gunners.jpg; crop=.03,.05,.965,.80; z=1.34>1.46; fx=.52; fy=.36; tone=cold; kind=PHOTO; line=On board the Wilmette, June 1921. New York Herald",
+  "desc": "pic; file=video-18/photos/herald-gunners-1921.jpg; z=1.34>1.46; fx=.52; fy=.36; tone=cold; kind=PHOTO; line=On board the Wilmette, June 1921. New York Herald",
   "optional": false,
   "gid": "G162",
   "word": 62
@@ -1624,7 +1624,7 @@
   "kind": "G",
   "style": "-",
   "cue": "that missile missed said the",
-  "desc": "news; p=herald-1921-06-19-p55; a=.753,.955,.42; b=.753,.957,.40; hl=box:.762,.9575,.905,.9640@.2; read=\u201cThat missile missed\u201d; rat=.2; rs=72; ry=300; who=New York Herald, 19 June 1921; line=New York Herald, 19 June 1921. Library of Congress",
+  "desc": "news; p=herald-1921-06-19-p55; a=.753,.930,.42; b=.753,.934,.40; hl=box:.7232,.9562,.7925,.9612@.2; read=\u201cThat missile missed\u201d; rat=.2; rs=72; ry=210; who=New York Herald, 19 June 1921; line=New York Herald, 19 June 1921. Library of Congress",
   "optional": false,
   "gid": "G163",
   "word": 82
@@ -1634,7 +1634,7 @@
   "kind": "G",
   "style": "-",
   "cue": "willard and his father were",
-  "desc": "pic; file=video-18/images/001.jpg; z=1.10>1.20; fx=.40; fy=.55",
+  "desc": "pic; file=video-18/images/001.jpg; z=1.10>1.20; fx=.52; fy=.58",
   "optional": false,
   "gid": "G164",
   "word": 90
@@ -1644,7 +1644,7 @@
   "kind": "G",
   "style": "-",
   "cue": "they stood on a big",
-  "desc": "pic; file=video-18/images/001.jpg; z=1.50>1.60; fx=.40; fy=.80",
+  "desc": "pic; file=video-18/images/001.jpg; z=1.42>1.52; fx=.46; fy=.88",
   "optional": false,
   "gid": "G165",
   "word": 113
@@ -1654,7 +1654,7 @@
   "kind": "G",
   "style": "-",
   "cue": "and at every shot his",
-  "desc": "pic; file=video-18/images/021.jpg; z=1.20>1.28; fx=.42; fy=.45; gun=.5",
+  "desc": "pic; file=video-18/images/021.jpg; z=1.20>1.28; fx=.50; fy=.62; gun=.5",
   "optional": false,
   "gid": "G166",
   "word": 125
@@ -1664,7 +1664,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the heat was intense because",
-  "desc": "pic; file=video-18/images/001.jpg; z=1.50>1.58; fx=.40; fy=.42",
+  "desc": "pic; file=video-18/images/001.jpg; z=1.42>1.50; fx=.47; fy=.46",
   "optional": false,
   "gid": "G167",
   "word": 136
@@ -1674,7 +1674,7 @@
   "kind": "G",
   "style": "-",
   "cue": "shell after shell went into",
-  "desc": "pic; file=video-18/images/021.jpg; z=1.05>1.12; fx=.62; gun=.1,1.3,2.4",
+  "desc": "pic; file=video-18/images/021.jpg; z=1.24>1.36; fx=.64; fy=.36; gun=.1,1.3,2.4",
   "optional": false,
   "gid": "G168",
   "word": 148
@@ -1694,7 +1694,7 @@
   "kind": "G",
   "style": "-",
   "cue": "one newspaper said less than",
-  "desc": "news; p=tribune-1921-06-08-p1; a=.56,.936,.20; b=.56,.938,.155; hl=box:.5005,.9345,.6190,.9390@.3; line=New York Tribune, 8 June 1921. Library of Congress",
+  "desc": "news; p=tribune-1921-06-08-p1; a=.56,.936,.20; b=.56,.938,.155; hl=box:.5010,.9303,.5662,.9348@.3; line=New York Tribune, 8 June 1921. Library of Congress",
   "optional": false,
   "gid": "G170",
   "word": 176
@@ -1704,7 +1704,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the wisconsin marine historical society",
-  "desc": "pic; file=video-18/images/002.jpg; z=1.34>1.24; fx=.38; fy=.46",
+  "desc": "pic; file=video-18/images/002.jpg; z=1.34>1.24; fx=.38; fy=.52",
   "optional": false,
   "gid": "G171",
   "word": 186
@@ -1754,7 +1754,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the u boat with a",
-  "desc": "news; p=tribune-1921-06-08-p1; a=.56,.866,.17; b=.56,.868,.145; hl=box:.5075,.8643,.6205,.8690@.2|box:.5005,.8690,.6190,.8735@~seven|under:.5005,.8737,.5715,.8737@~the_lie; read=\u201cThe U-boat, with a known record of seven Allied ships sunk, was destroyed\u201d; rat=.5; line=New York Tribune, 8 June 1921. Library of Congress",
+  "desc": "news; p=tribune-1921-06-08-p1; a=.56,.866,.17; b=.56,.868,.145; hl=box:.5075,.8643,.6205,.8690@.2|box:.5005,.8690,.6190,.8735@~seven|under:.5005,.8737,.5715,.8737@~the_lie; read=\u201cThe U-boat, with a known record of seven Allied ships sunk, was destroyed\u201d; rat=.5; rs=42; line=New York Tribune, 8 June 1921. Library of Congress",
   "optional": false,
   "gid": "G176",
   "word": 260
@@ -1774,7 +1774,7 @@
   "kind": "G",
   "style": "-",
   "cue": "in nineteen sixty seven an",
-  "desc": "map; v=michigan; v2=chicago; z0=.4; z1=3.6; ringat=sunk,190@1.8; big=1967; bx=1540; by=300; bs=150; at=.5; names=none; line=Not the exact place",
+  "desc": "map; v=michigan; v2=chicago; z0=.4; z1=3.6; ringat=sunk,190@1.8; big=1967; bx=1690; by=300; bs=130; at=.5; names=none; p=chicago,Chicago,2.4,l,46; line=Not the exact place",
   "optional": false,
   "gid": "G178",
   "word": 8
@@ -1784,7 +1784,7 @@
   "kind": "G",
   "style": "-",
   "cue": "a navy captain offered to",
-  "desc": "sonar; s1=~layers; s2=~sonar+.8",
+  "desc": "sonar; s1=~layers; s2=~sonar+.4",
   "optional": false,
   "gid": "G179",
   "word": 19
@@ -1794,7 +1794,7 @@
   "kind": "G",
   "style": "-",
   "cue": "winter came and they had",
-  "desc": "map; v=chicago; ringat=sunk,190@-3; big=Nothing; bx=1540; by=300; bs=130; at=~nothing-.5; names=none; line=Not the exact place",
+  "desc": "map; v=chicago; ringat=sunk,190@-3; big=Nothing; bx=1680; by=300; bs=100; at=~nothing-.5; names=none; p=chicago,Chicago,0,l,46; line=Not the exact place",
   "optional": false,
   "gid": "G180",
   "word": 57
@@ -1814,7 +1814,7 @@
   "kind": "G",
   "style": "-",
   "cue": "a salvage company from the",
-  "desc": "area; t1=.8; f1=~found",
+  "desc": "area; t1=.8; f1=~found-.8",
   "optional": false,
   "gid": "G182",
   "word": 73
@@ -1824,7 +1824,7 @@
   "kind": "G",
   "style": "-",
   "cue": "one account says she had",
-  "desc": "pic; file=video-18/images/023.jpg; z=1.26>1.16; fx=.40; fy=.60",
+  "desc": "pic; file=video-18/images/023.jpg; z=1.24>1.14; fx=.44; fy=.62",
   "optional": false,
   "gid": "G183",
   "word": 103
@@ -1834,7 +1834,7 @@
   "kind": "G",
   "style": "-",
   "cue": "they've been back since with",
-  "desc": "pic; file=video-18/images/023.jpg; z=1.14>1.26; fx=.62; fy=.42",
+  "desc": "pic; file=video-18/images/023.jpg; z=1.14>1.28; fx=.47; fy=.42",
   "optional": false,
   "gid": "G184",
   "word": 119
@@ -1884,7 +1884,7 @@
   "kind": "G",
   "style": "-",
   "cue": "they keep the exact spot",
-  "desc": "map; v=chicago; ringat=sunk,250@.3; big=Somewhere out here; bx=1400; by=930; bs=78; at=.6; names=none; line=Not the exact place",
+  "desc": "map; v=chicago; ringat=sunk,250@.3; big=Somewhere out here; bx=1560; by=980; bs=70; at=.6; names=none; p=chicago,Chicago,0,l,46; line=Not the exact place",
   "optional": false,
   "gid": "G189",
   "word": 200
@@ -1914,7 +1914,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the fact checkers who took",
-  "desc": "pic; file=research/video-18/pictures/detroit-1919-side-3064.jpg; crop=.04,.05,.975,.86; z=1.03>1.12; tone=cold; kind=PHOTO; line=A submarine in the Great Lakes, Detroit, 1919. University of Windsor",
+  "desc": "pic; file=video-18/photos/detroit-side-1919.jpg; z=1.03>1.12; tone=cold; kind=PHOTO; line=A submarine in the Great Lakes, Detroit, 1919. University of Windsor",
   "optional": false,
   "gid": "G192",
   "word": 275
@@ -1964,7 +1964,7 @@
   "kind": "G",
   "style": "-",
   "cue": "she trained gun crews to",
-  "desc": "pic; file=research/video-18/pictures/herald-1921-06-19-gunners.jpg; crop=.03,.05,.965,.80; z=1.18>1.10; fx=.45; fy=.45; tone=warm; kind=PHOTO; line=On board the Wilmette, 1921. New York Herald",
+  "desc": "pic; file=video-18/photos/herald-gunners-1921.jpg; z=1.18>1.10; fx=.45; fy=.45; tone=warm; kind=PHOTO; line=On board the Wilmette, 1921. New York Herald",
   "optional": false,
   "gid": "G197",
   "word": 37
@@ -1984,7 +1984,7 @@
   "kind": "G",
   "style": "-",
   "cue": "she was chosen because she",
-  "desc": "pic; file=video-18/images/012.jpg; z=1.24>1.34; fx=.55; fy=.45",
+  "desc": "pic; file=video-18/images/012.jpg; z=1.24>1.34; fx=.50; fy=.62",
   "optional": false,
   "gid": "G199",
   "word": 68

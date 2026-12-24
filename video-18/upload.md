@@ -1,0 +1,118 @@
+# Video 18 upload details
+
+Upload the file sent in chat: **Why Is There a German U-Boat in Lake Michigan.mp4** (18:35 with the 20-second end screen, 1920 × 1080, 30 frames a second). The chapter times below match the final timeline of 24 December 2026.
+
+**Schedule (the chart):** Friday 25 December, 10:00 PM Nigeria time (21:00 UTC).
+
+**Order of work, important:** the film says "from today, she has a page of her own" in the Atlas. So: (1) upload the film as **Private**, (2) send its link in the chat, (3) put the finished page 53 on Gumroad, (4) only then schedule or publish the film.
+
+## Title
+
+Why Is There a German U-Boat in Lake Michigan?
+
+- 46 characters: nothing is cut off on a phone.
+- **Why it is true:** UC-97 lies in Lake Michigan off Chicago. The film answers the question at 11:41.
+- **Second title for Test & Compare:** There's a German U-Boat at the Bottom of Lake Michigan. The Navy Put It There. (77 characters, true.)
+- **Title-shape log:** a "why" question. Video 17 was "what they found", 16 and 15 were "why".
+
+## Thumbnail (three for Test & Compare, in `thumbnails/`)
+
+1. **`thumb-1-sunk-on-purpose.jpg`** (first choice): SUNK ON PURPOSE. Bright, the U-boat going down, the gunboat behind her. True, and it makes the title's question stronger.
+2. `thumb-2-one-year-to-live.jpg`: 1 YEAR TO LIVE. The whole empty boat in the mist. True: "destroyed within a year of the transfer" (the Navy's own record).
+3. `thumb-3-off-chicago.jpg`: OFF CHICAGO. The boat on the lake bed with the diving robot. True: about thirty miles off Chicago; the place is not public.
+
+All three are the owner's own Flow pictures, carry a small ILLUSTRATION label, and leave the lower right corner free for YouTube's time. Made by `tools/edit/thumb_v18.py`.
+
+## Description
+
+```
+🗺️ The Atlas in this film: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas (this U-boat's own page, and a map of 50 Great Lakes wrecks)
+
+There is a real German U-boat at the bottom of Lake Michigan. On 7 June 1921, the United States Navy took her out off Chicago and sank her with its guns. It was the same Navy that had sailed her across the Atlantic two years before.
+
+She was UC-97, a small minelayer from the First World War. The Navy showed her in port after port around the Great Lakes as the pirate that had sunk seven ships. But from the day she was handed over, she had been given one year to live. Why is she in the lake? What had she really done? And who sank her? The gunboat had a past of her own, under a different name.
+
+WATCH NEXT
+The ship full of brand-new cars: https://youtu.be/U8PIZ1j8q7g
+
+CHAPTERS
+0:00 One year to live
+1:11 A promise: destroy them within a year
+2:34 Through a German periscope: New York, 1919
+4:27 The pirate of the sea: up the river to Detroit
+6:38 Seven ships: what had she really done?
+7:56 Worth going miles to see: 5,000 visitors a day
+9:49 Cherry Avenue and Weed Street: a U-boat in Chicago
+11:06 The answer: why she is in Lake Michigan
+12:12 The other name: the gunboat's past
+13:35 The seventh of June, 1921
+15:23 Seventy-one years: looking for her
+17:14 Two ships
+
+WHAT IS REAL IN THIS FILM
+PHOTO and NEWSPAPER: real. Where a picture shows another U-boat, the label says so.
+REAL FILM: 1917, a different U-boat (U-35), not UC-97.
+DRAWING: ours, and simplified. Every position of the wreck is approximate.
+ILLUSTRATION: made with AI tools. They show the kind of scene, not the real people or moments. Every view of her under water is an illustration: the real pictures belong to the people who found her.
+Our own sums and guesses: the count of the days, and why somebody gave her seven ships. We have not found the written order to sink her in the lake.
+
+SOURCES
+U.S. Navy, Dictionary of American Naval Fighting Ships, UC-97: https://webarchive.library.unt.edu/eot2012/20120901000000/http://www.history.navy.mil/danfs/u1/uc-97.htm
+Naval War College Museum: https://navalwarcollegemuseum.blogspot.com/2018/12/newest-acquisition-u-boat-engine.html
+New-York Tribune, 8 June 1921: https://www.loc.gov/resource/sn83030214/1921-06-08/ed-1/?sp=1
+New-York Tribune, 30 April 1919: https://www.loc.gov/resource/sn83030214/1919-04-30/ed-1/?sp=7
+The Sun, 28 April 1919: https://www.loc.gov/resource/sn83030431/1919-04-28/ed-1/?sp=18
+National Archives at Chicago: https://www.archives.gov/chicago/holdings/eastland
+Wisconsin Marine Historical Society: https://wmhs.org/a-great-lakes-shipwreck-that-sank-a-german-u-boat-in-lake-michigan/
+Michigan Tech, Military History of the Upper Great Lakes: https://ss.sites.mtu.edu/mhugl/2016/10/14/german-submarine-uc-97/
+Digital Research Library of Illinois History: https://drloihjournal.blogspot.com/2018/01/chicagos-other-u-boat-the-UC-97.html
+Thumbwind: https://thumbwind.com/2025/05/06/german-u-boat-uc-97/
+ABC 7 Chicago: https://abc7chicago.com/archive/9108423/
+Lead Stories, on the 2016 fake: https://leadstories.com/hoax-alert/2016/02/nazi-submarine-discovered-great-lakes.html
+
+PICTURES
+UC-97 at Detroit, 1919: University of Windsor, Leddy Library, public domain: https://archive.org/details/3062_SWODA
+UC-97 under tow, and the gunners: New York Herald, 19 June 1921.
+U-35, 1917: Ford Motor Company Collection, National Archives: https://archive.org/details/fc-fc-4219
+Other photographs and newspapers: Library of Congress.
+
+#UBoat #LakeMichigan #Chicago
+```
+
+## Tags
+
+u boat in lake michigan, lake michigan u boat, submarine lake michigan, uc-97, german u boat documentary, sunken german u boat, ww1 u boat, ww1 german u boat, ww1 u boat documentary, world war 1 german submarines, u boat wreck, submarine documentary, lake michigan shipwrecks, bottom of lake michigan, lake michigan history, great lakes shipwrecks documentary, great lakes history, chicago history, uss wilmette, naval history documentary, great lakes files
+
+(21 tags, 477 of 500 characters. Checked on 24 December with YouTube's own search suggestions for viewers in the United States: every tag except "uc-97" (her name) and the channel name is a phrase YouTube suggests, and every one is true for the film. Left out on purpose: "u-505", which many people search but is another boat; "nazi submarine" and "ww2 u boat", which would be false; and "eastland disaster", because the film only tells it in two sentences and keeps the name for 13:05.)
+
+## Rights check (24 December)
+
+Everything on screen: Library of Congress photographs and newspapers ("No known restrictions" or printed before 1929), University of Windsor photographs (public domain), the 1917 film from the National Archives, maps from Natural Earth and the U.S. Census Bureau (public domain), the owner's own Flow pictures, and our drawings. No music, no TV footage, no other channel's clips; all sounds are made by our tools. The list with links is in `photos/SOURCES.md`. The voice needs a paid ElevenLabs plan (the free plan has no commercial licence).
+
+## Settings
+
+- Audience: not made for kids. **Altered or synthetic content: Yes** (realistic AI illustrations).
+- Category: Education. Subtitles: upload `video-18/subtitles-en.srt` (English).
+- **End screen (18:15 to 18:35):** put video 12, "A Lake Superior Shipwreck Full of New Cars. Then the Lake Froze.", in the empty frame on the right, plus Subscribe. The narrator says "the ship full of brand-new cars is on screen now", so it must be this video. Keep the left side clear: the Atlas QR code is there.
+- **Card:** at 4:41 → Link, the Atlas. Message `The Atlas in this film`, teaser `She has her own page`. The code is on screen at the same moment. No other card before 11:41, where the title is answered.
+- **QR code:** at 4:41 (about 11 seconds) and on the end screen.
+
+## Pinned comment
+
+```
+🗺️ The Atlas in this film: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas (this U-boat's own page, and a map of 50 Great Lakes wrecks)
+
+Have you ever been inside a submarine, and which one was it?
+
+Three honest notes. The pictures of her under water are our illustrations; the real ones belong to the people who found her. We don't know who first said she had sunk seven ships. And we haven't found the Navy's written order to sink her in the lake, so the answer in the film is our reading of the records.
+```
+
+## Comment rules for this video
+
+- **"Nazi submarine":** she was built in 1918, for the First World War. Say it kindly, in one line. No talk about politics.
+- **"She's in the museum in Chicago":** "That one is U-505, captured in 1944. This is an older and smaller boat, and she's still in the lake."
+- **"She was never found":** "A salvage company found her in 1992, and a Chicago television station has shown the pictures. They keep the place to themselves."
+- **"Where exactly?":** never a position, and no help with looking for her. "About thirty miles off Chicago, said the newspapers in 1921. The people who found her keep the exact spot to themselves."
+- **The *Eastland*:** always with respect. No jokes, no blame, no Atlas link. If a relative writes: thank them, short and kind.
+- **"There were U-boats in the lakes in the Second World War":** "We know of no evidence for that. This one came through the St. Lawrence with an American crew."
+- Don't write the names of the people who found her or looked for her.

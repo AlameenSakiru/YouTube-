@@ -20,7 +20,7 @@ All are illustrations, labelled ILLUSTRATION on screen. The real photographs, th
 | 014 | 9 | A new life |
 | 015 | 4 | Lock after lock |
 | 016 | 4 | The flag quarrel |
-| 017 | 6 | Harbor Beach |
+| 017 | 6 | Harbor Beach: **not in the owner's zip. Replaced by our own drawing** (`harbor` in `tools/gfx/video18.py`) |
 | 018 | 6 | Five thousand a day |
 | 019 | 7 | The retirement present |
 | 020 | 7 | Cherry Avenue and Weed Street |
@@ -28,3 +28,15 @@ All are illustrations, labelled ILLUSTRATION on screen. The real photographs, th
 | 022 | 10 | Going down |
 | 023 | 11, 12 | On the bottom |
 | 024 | 11 | The shell hole |
+
+## What was repaired (24 December)
+
+Done by `tools/gfx/video18_retouch.py`, then enlarged to 2752 × 1536:
+
+- **003:** the woods behind the empty boat became mist (the Chicago lakefront and the open lake have no hills).
+- **009:** invented lettering taken off a ferry.
+- **014:** the word "CRANE" taken off twice.
+- **021:** hills behind the gun became open lake.
+- **022:** hills behind the gunboat became open lake, and a tube on the U-boat's tower became water (the film says her periscopes had been taken out).
+
+The two thumbnail pictures (thumb-1, thumb-2) were not in the zip either. The three thumbnails are made from 022, 003 and 023.

@@ -1,6 +1,6 @@
 # Video 18: where every real picture comes from
 
-All from the Library of Congress, Prints and Photographs Division, unless it says otherwise. "NKR" = the Library's own line for the picture: "No known restrictions on publication". Every picture was printed or published before 1929. They were cropped and levelled by `tools/gfx/video18_photos.py`; nothing was painted, added or coloured.
+All from the Library of Congress, Prints and Photographs Division, unless it says otherwise. "NKR" = the Library's own line for the picture: "No known restrictions on publication". Every picture was printed or published before 1929. They were cropped and levelled by `tools/gfx/video18_photos.py`; nothing was added or coloured. The contrast of the faded ones was restored, and one long scratch was taken out of `milwaukee-harbor-1890s`.
 
 | File | What it shows | Link | Rights |
 |---|---|---|---|
@@ -19,8 +19,8 @@ All from the Library of Congress, Prints and Photographs Division, unless it say
 
 Elsewhere in the film:
 
-- **UC-97 at Detroit, 1919** (four photographs): University of Windsor, Leddy Library, Public Domain: https://archive.org/details/3062_SWODA (also 3064, 3379, 3380).
-- **UC-97 under tow, and the gunners of the *Wilmette*:** *New York Herald*, 19 June 1921, page 55.
+- **UC-97 at Detroit, 1919** (`detroit-bow-1919`, `detroit-side-1919`, `detroit-deck-1919`, `detroit-flags-1919`): University of Windsor, Leddy Library, Public Domain: https://archive.org/details/3062_SWODA (also 3064, 3379, 3380).
+- **UC-97 under tow, and the gunners of the *Wilmette*** (`herald-tow-1921`, `herald-gunners-1921`): *New York Herald*, 19 June 1921, page 55, cut from the scanned page (Library of Congress).
 - **Newspaper pages** (`papers/`): *The Sun*, 28 April 1919, page 18; *New-York Tribune*, 30 April 1919, page 7, and 8 June 1921, page 1; *New York Herald*, 19 June 1921, page 55 (Library of Congress, Chronicling America).
 - **Film of 1917:** U-35, Ford Motor Company Collection, National Archives FC-FC-4219: https://archive.org/details/fc-fc-4219. Always labelled "U-35, another U-boat".
 - **Maps:** Natural Earth and the U.S. Census Bureau, both public domain (`geo.npz`, made by `tools/gfx/video18_geo.py`). The Atlas wall map is ours.

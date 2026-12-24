@@ -315,6 +315,7 @@ def pic(cr, t, d, kv):
 
 _TON = {}
 _CAP = {}
+_LUT = {}
 
 
 def film(cr, t, d, kv):
@@ -325,7 +326,9 @@ def film(cr, t, d, kv):
     if n != c[1]:
         if not c[1] < n <= c[1] + 4: c[0].set(cv2.CAP_PROP_POS_FRAMES, n); c[1] = n - 1
         while c[1] < n: ok, f = c[0].read(); c[1] += 1; c[2] = f if ok else c[2]
-    fr = cv2.cvtColor(c[2], cv2.COLOR_BGR2RGB); z0, z1 = [float(v) for v in kv.get('z', '1.0>1.04').split('>')]; paint(cr, kenburns(fr, t, d, z0, z1, fl(kv, 'fx', .5), fl(kv, 'fy', .5)))
+    k = (p, kv.get('in'))                                                # one curve for the whole shot (no flicker): fuller blacks, a cool print
+    if k not in _LUT: g = cv2.cvtColor(c[2], cv2.COLOR_BGR2GRAY)[60:-60, 60:-60]; lo, hi = np.percentile(g, 1), np.percentile(g, 99); u = np.clip((np.arange(256, dtype=np.float32) - lo) / max(40, hi - lo), 0, 1) ** 1.18 * .90 + .03; _LUT[k] = np.dstack([np.clip(255 * u * x, 0, 255) for x in (.93, .985, 1.03)]).astype(np.uint8).reshape(256, 1, 3)
+    g = cv2.cvtColor(c[2], cv2.COLOR_BGR2GRAY); fr = cv2.LUT(cv2.merge([g, g, g]), _LUT[k]); z0, z1 = [float(v) for v in kv.get('z', '1.0>1.04').split('>')]; paint(cr, kenburns(fr, t, d, z0, z1, fl(kv, 'fx', .5), fl(kv, 'fy', .5)))
     dust(cr, t, .8); tag(cr, 'REAL FILM', kv.get('line', '1917. U-35, another U-boat. National Archives'), ease(seg(t, .2, .7)))
 
 
@@ -427,6 +430,7 @@ ROUTE = {
     'atlantic': [(1.30, 51.94), (1.2, 50.9), (-1.5, 50.2), (-6.0, 48.6), (-14, 44.5), (-25.6, 38.6), (-38, 38.4), (-52, 39.3), (-64, 40.0), (-72.4, 40.35), (-73.95, 40.52), (-74.02, 40.69)],
     'coast': [(-74.02, 40.69), (-73.9, 40.45), (-71.5, 40.65), (-69.3, 41.0), (-66.3, 42.7), (-64.3, 43.9), (-63.45, 44.40), (-63.55, 44.63)],
     'river': [(-63.55, 44.63), (-63.3, 44.35), (-61.6, 44.9), (-60.0, 45.8), (-59.9, 47.2), (-61.2, 48.2), (-63.6, 49.3), (-65.8, 49.4), (-67.6, 48.85), (-69.0, 48.15), (-70.2, 47.3), (-71.2, 46.82), (-72.5, 46.33), (-73.53, 45.50), (-74.7, 45.03), (-75.5, 44.70), (-76.3, 44.20)],
+    'stlaw': [(-71.2, 46.82), (-72.5, 46.33), (-73.53, 45.50), (-74.7, 45.03), (-75.5, 44.70), (-76.3, 44.20), (-77.0, 43.75), (-77.7, 43.62)],
     'lakes': [(-76.3, 44.20), (-77.0, 43.70), (-78.6, 43.50), (-79.25, 43.22), (-79.25, 42.88), (-80.2, 42.62), (-81.6, 42.15), (-82.6, 41.86), (-83.10, 42.05), (-83.10, 42.27), (-83.03, 42.325)],
     'huron': [(-83.03, 42.325), (-82.86, 42.42), (-82.50, 42.62), (-82.45, 42.95), (-82.38, 43.10), (-82.50, 43.80), (-82.62, 43.85)],
     'michigan': [(-82.62, 43.85), (-82.60, 44.10), (-83.0, 44.90), (-83.6, 45.55), (-84.73, 45.83), (-85.4, 45.75), (-86.3, 45.00), (-87.0, 44.1), (-87.70, 43.15), (-87.86, 43.03), (-87.72, 42.80), (-87.75, 42.73), (-87.62, 42.40), (-87.58, 41.89)],
@@ -468,7 +472,7 @@ def map_(cr, t, d, kv):
     for n, lo, la, sz in NAMES.get(nv, []): x, y = V(lo, la); hand(cr, n, x, y, sz * fl(kv, 'ns', 1), .42, INK2, 'c')
     e = None
     for r in [x for x in kv.get('r', '').split('|') if x]:                   # r = name@from-to | name (already sailed)
-        n, _, w = r.partition('@'); a, _, b = w.partition('-'); f = ease(seg(t, float(a), float(b or float(a) + 3))) if w else 1.0
+        n, _, w = r.partition('@'); a, b = re.fullmatch(r'(-?[\d.]+)(?:-(-?[\d.]+))?', w).groups() if w else (0, 0); f = ease(seg(t, float(a), float(b or float(a) + 3))) if w else 1.0
         if f > 0: e = path(cr, V, n, f, t, a=1.0 if w else .55, lw=7 if w else 5)
     if kv.get('stops'):                                     # n@from-to : the stops of the tour, one after another
         n, _, w = kv['stops'].partition('@'); a, _, b = w.partition('-'); P = np.vstack([V.arr(curve(ROUTE[k], 10)) for k in ('huron', 'michigan')]); D = np.r_[0, np.cumsum(np.hypot(*np.diff(P, axis=0).T))]; n = int(n); r_ = np.random.default_rng(24)
@@ -582,7 +586,7 @@ def boat(cr, t, d, kv):
         T = [fl(kv, 's%d' % i, v) for i, v in ((1, 1.0), (2, 2.0), (3, 3.0), (4, 4.0))]; gone = [ease(seg(t, q, q + .8)) for q in T]; parts = [p for p, g in (('scope', gone[2]),) if g <= 0] + ['rail']
         uboat(cr, x, y, L, t, parts=tuple(parts), body=(*(np.array(COLDD) * (1 - .35 * gone[0]) + np.array(DARK) * .35 * gone[0]), .92)); sea(cr, 60, W - 60, y + 14, t, 3); M = _m(x, y, L, 1)
         def part(k, u, v, label, lx, draw):
-            g = gone[k]; yy = -g * 250; cr.save(); cr.translate(0, yy); draw(1 - .15 * g); cr.restore()
+            g = gone[k]; yy = -g * (250 if k != 2 else 150); cr.save(); cr.translate(0, yy); draw(1 - .15 * g); cr.restore()
             if g > 0: px, py = M([(u, v)])[0]; hand(cr, label, px, py + yy - 74, 48, g, INK, 'c')
         part(0, .72, .02, 'engines', 0, lambda a: [ink(cr, M([(.66 + j * .055, -.022), (.66 + j * .055, .026), (.705 + j * .055, .026), (.705 + j * .055, -.022)]), 4, WARM, a, t, 440 + j, .8, True, (*WARMD, a)) for j in range(2)])
         part(1, .33, .0, 'pumps', 0, lambda a: ink(cr, [(M([(.33, 0)])[0][0] + 30 * math.cos(u), M([(.33, 0)])[0][1] + 30 * math.sin(u)) for u in np.linspace(0, 6.2, 22)], 4, WARM, a, t, 446, .8, True, (*WARMD, a)))
@@ -659,16 +663,16 @@ def sonar(cr, t, d, kv):
     """1967: the sound bounces off a layer of cold water and never reaches the bottom."""
     ground(cr, t); y0, y1, y2 = 250, 560, 930; [(cr.set_source_rgba(*c), cr.rectangle(0, a, W, b - a), cr.fill()) for c, a, b in (((*COLDD, .30), y0, y1), ((*COLDD, .62), y1, y2), ((*LAND, 1), y2, H))]; sea(cr, 40, W - 40, y0 + 4, t, 1); gunboat(cr, 640, y0, 430, t, smk=True, gun=False)
     L = ease(seg(t, fl(kv, 's1', 1.4), fl(kv, 's1', 1.4) + .8)); ink(cr, curve([(40, y1), (500, y1 + 12), (1000, y1 - 10), (1500, y1 + 10), (W - 40, y1)]), 4.4, COLD, L, t, 701, 1.6, f=L); hand(cr, 'a layer of colder water', W - 120, y1 - 30, 48, L, COLD, 'r'); uboat(cr, 1080, y2 - 14, 480, t, .85, parts=('rail',)); ink(cr, [(40, y2), (W - 40, y2)], 4.4, INK, 1, t, 702, 1.6)
-    s1 = fl(kv, 's2', 2.4)
-    for k in range(5):
-        u = (t - s1 - k * .55); 
+    s1, cold = fl(kv, 's2', 2.4), fl(kv, 's1', 1.4) + .4; cx, cy = 850, y0 + 40
+    for k in range(max(0, int((t - s1) / 1.5) - 2), int(max(0, t - s1) / 1.5) + 1):
+        t0 = s1 + k * 1.5; u = t - t0
         if u < 0: continue
         for m in range(3):
-            v = u - m * .12; r = v * 420
-            if v <= 0: continue
-            down = r < (y1 - y0 - 40); cx, cy = 850, y0 + 40; al = max(0, .9 - r / 760)
-            if down: cr.set_source_rgba(*INK, al); cr.set_line_width(4); cr.arc(cx, cy, r, math.pi * .30, math.pi * .70); cr.stroke()
-            else: rr = 2 * (y1 - cy) - r; (cr.set_source_rgba(*WARM, al), cr.set_line_width(4), cr.arc_negative(cx, 2 * y1 - cy, r, -math.pi * .34, -math.pi * .66), cr.stroke())
+            r = (u - m * .13) * 400
+            if r <= 0 or r > 900: continue
+            hit = t0 + (y1 - cy) / 400 > cold; al = max(0, .95 - r / (760 if hit else 900)); cr.new_path(); cr.set_line_width(4)
+            if not hit or r < y1 - cy: cr.set_source_rgba(*INK, al if r < y2 - cy else 0); cr.arc(cx, cy, r, math.pi * .30, math.pi * .70); cr.stroke()
+            else: cr.set_source_rgba(*WARM, al); cr.arc_negative(cx, 2 * y1 - cy, r, -math.pi * .34, -math.pi * .66); cr.stroke()
     tag(cr, 'DRAWING', kv.get('line', 'Not to scale'), ease(seg(t, .2, .7)))
 
 
@@ -798,7 +802,7 @@ def radio(cr, t, d, kv):
     ink(cr, [(x + 10, y - 90), (x + 280, y - 90), (x + 280, y - 10), (x + 10, y - 10)], 4, INK, a, t, 920, .8, True, (*hexc('#E9DFC6'), a)); u = x + 40 + 200 * (.5 + .3 * math.sin(t * 1.3)); ink(cr, [(u, y - 84), (u, y - 16)], 4, RED, a, t, 921)
     for k in (0, 1): ink(cr, [(x + 80 + k * 130 + 34 * math.cos(v), y + 110 + 34 * math.sin(v)) for v in np.linspace(0, 6.28, 24)], 4, INK, a, t, 922 + k, .8, True, (*DARK, a))
     for k in range(3): f = (t * .8 + k / 3) % 1; ink(cr, [(x + 330 + (40 + 110 * f) * math.cos(v), y + 20 + (60 + 170 * f) * math.sin(v)) for v in np.linspace(-.6, .6, 16)], 5, COLD, a * (1 - f), t, 925 + k, 1)
-    b = ease(seg(t, fl(kv, 's1', 1), fl(kv, 's1', 1) + .5)); hand(cr, kv.get('big', '\u201cNever found\u201d'), 1490, 570, 118, b, INK, 'c'); lab(cr, kv.get('sub', 'A public radio station in Michigan, November 2024'), 1490, 640, 28, b, INK2, 'c'); tag(cr, 'DRAWING', '', ease(seg(t, .2, .7)))
+    b = ease(seg(t, fl(kv, 's1', 1), fl(kv, 's1', 1) + .5)); hand(cr, kv.get('big', '\u201cNever found\u201d'), 1440, 570, 104, b, INK, 'c'); lab(cr, kv.get('sub', 'A public radio station in Michigan, November 2024'), 1440, 636, 26, b, INK2, 'c'); tag(cr, 'DRAWING', '', ease(seg(t, .2, .7)))
 
 
 def fake(cr, t, d, kv):
@@ -818,6 +822,23 @@ def fish(cr, t, d, kv):
     for k, (fx_, fy_, sc) in enumerate(((1620, y + 200, 1.3), (1180, y + 330, .8), (700, y + 260, .9))):
         xx = fx_ + (0 if k == 0 else 40 * math.sin(t * .6 + k)); ink(cr, [(xx, fy_), (xx + 36 * sc, fy_ - 20 * sc), (xx + 84 * sc, fy_ - 6 * sc), (xx + 112 * sc, fy_ - 24 * sc), (xx + 108 * sc, fy_ + 22 * sc), (xx + 84 * sc, fy_ + 6 * sc), (xx + 36 * sc, fy_ + 20 * sc)], 3.4, INK, 1 if k == 0 else .6, t, 945 + k, .8, True, (*(WARM if k == 0 else COLDD), .9))
     hand(cr, 'August 1943', 130, 190, 84, ease(seg(t, .2, .7))); lab(cr, 'President Roosevelt goes fishing', 134, 244, 32, ease(seg(t, fl(kv, 's1', 1), fl(kv, 's1', 1) + .5)), INK2); tag(cr, 'DRAWING', 'According to the Wisconsin Marine Historical Society', ease(seg(t, .2, .7)))
+
+
+def harbor(cr, t, d, kv):
+    """Harbor Beach, July 1919: a small town walks out along the pier to see her. n = how many people, z = how close."""
+    ground(cr, t); z = fl(kv, 'z', 1.0) * (1 + .03 * t / max(d, .1)); cr.save(); cr.translate(W / 2, 700); cr.scale(z, z); cr.translate(-W / 2, -700); y = 760
+    cr.set_source_rgba(*COLDD, .30); cr.rectangle(-200, y + 40, W + 400, 600); cr.fill(); ink(cr, curve([(-100, y - 10), (160, y - 60), (420, y - 24), (560, y + 20)]), 4, INK, .8, t, 960, 1.4)
+    for k, (hx, hw) in enumerate(((60, 90), (190, 74), (310, 84))): hy = y - 50 - 8 * (k == 1); ink(cr, [(hx, hy + 40), (hx, hy - 20), (hx + hw / 2, hy - 58), (hx + hw, hy - 20), (hx + hw, hy + 40)], 3.6, INK, 1, t, 962 + k, .9, True, (*hexc('#39434D'), 1))
+    ink(cr, [(250, y + 6), (1760, y + 6), (1760, y + 58), (250, y + 58)], 4.4, INK, 1, t, 966, 1, True, (*hexc('#333D46'), 1)); [ink(cr, [(x, y + 58), (x, y + 120)], 6, INK2, .8, t, 970 + i, .8) for i, x in enumerate(range(330, 1760, 150))]
+    lighthouse(cr, 1640, y + 4, 1.55, t); uboat(cr, 900, y + 96, 700, t, 1, parts=('gun', 'scope', 'rail', 'num')); sea(cr, 40, W - 40, y + 128, t, 3); r = np.random.default_rng(9); n = int(fl(kv, 'n', 70))
+    for i in range(n):
+        x = 270 + ((r.uniform(0, 1) * 1220 + t * r.uniform(16, 40)) % 1220); yy = y + 2 + r.uniform(-5, 7); h = r.uniform(38, 52) * (.72 if r.random() < .22 else 1); b = 2 * math.sin(t * 7 + i); c = [INK, INK2, WARM, COLD][int(r.integers(0, 4))]
+        w = math.sin(t * 7 + i) * h * .10; cr.set_line_cap(cairo.LINE_CAP_ROUND); cr.new_path(); cr.set_source_rgba(*c, .95); cr.set_line_width(h * .10)
+        for q in (w, -w): cr.move_to(x, yy - h * .42 + b); cr.line_to(x + q, yy); cr.stroke()
+        cr.set_line_width(h * .24); cr.move_to(x, yy - h * .42 + b); cr.line_to(x, yy - h * .66 + b); cr.stroke(); cr.set_source_rgba(*hexc('#D9C3A6'), 1); cr.arc(x, yy - h * .90 + b, h * .115, 0, 7); cr.fill(); cr.set_source_rgba(*INK, .95); cr.set_line_width(h * .065); cr.move_to(x - h * .17, yy - h * .97 + b); cr.line_to(x + h * .17, yy - h * .97 + b); cr.stroke(); cr.rectangle(x - h * .09, yy - h * 1.09 + b, h * .18, h * .11); cr.fill()
+    cr.restore()
+    if kv.get('big'): hand(cr, kv['big'], W / 2 - 60, 250, 120, ease(seg(t, .3, .8)), INK, 'c'); hand(cr, kv.get('sub', ''), W / 2 - 60, 330, 58, ease(seg(t, .6, 1.1)), COLD, 'c')
+    tag(cr, 'DRAWING', kv.get('line', 'Harbor Beach, Michigan, July 1919'), ease(seg(t, .2, .7)))
 
 
 def steam(cr, t, d, kv):
@@ -886,7 +907,7 @@ def end(cr, t, d, kv):
 
 # ---------------------------------------------------------------- putting it together
 SHOTS = {'card': card, 'pic': pic, 'film': film, 'news': news, 'map': map_, 'boat': boat, 'six': six, 'seven': seven, 'two': two, 'days': days, 'crowd': crowd, 'sonar': sonar, 'area': area, 'depth': depth, 'quote': quote, 'atlas': atlas, 'end': end,
-         'date': date, 'war': war, 'answer': answer, 'dial': dial, 'sign': sign, 'letter': letter, 'print': print_, 'pano': pano, 'desk': desk, 'radio': radio, 'fake': fake, 'fish': fish, 'steam': steam}
+         'date': date, 'war': war, 'answer': answer, 'dial': dial, 'sign': sign, 'letter': letter, 'print': print_, 'pano': pano, 'desk': desk, 'radio': radio, 'fake': fake, 'fish': fish, 'steam': steam, 'harbor': harbor}
 NOPLATE = ('card', 'days', 'atlas', 'end', 'quote', 'date', 'answer')
 # when the plate changes: section, words, days left, date on the plate, heading. None = the plate goes away.
 EVENTS = [(2, 'that was day one', 366, '23 MARCH 1919'), (3, 'on the third of april', 355, '3 APRIL 1919'), (3, 'two days short of new york', 333, '25 APRIL 1919'), (3, 'on sunday the twenty seventh', 331, '27 APRIL 1919'), (3, 'two days later the german boats', 329, '29 APRIL 1919'), (3, 'in early may', 320, 'EARLY MAY 1919'),
@@ -959,7 +980,7 @@ def fx(g):
     if kind == 'six' and kv.get('go'): ev += [(fl(kv, 'go', 0) + i * .3, 'knock') for i in range(5)]
     if kind == 'atlas': ev += [(fl(kv, 'pg', 5.4), 'paper')]
     if kind == 'area': ev.append((fl(kv, 'f1', 4), 'ping'))
-    if kind == 'sonar': ev += [(fl(kv, 's2', 2.4) + i * .55, 'ping') for i in range(0, 5, 2)]
+    if kind == 'sonar': ev += [(fl(kv, 's2', 2.4) + i * 3.0, 'ping') for i in range(5)]
     for q in [x for x in kv.get('gun', '').split(',') if x]: ev.append((float(q), 'gun'))
     return [(t, k) for t, k in ev if 0 <= t < d - .05]
 
