@@ -326,9 +326,12 @@ def film(cr, t, d, kv):
     if n != c[1]:
         if not c[1] < n <= c[1] + 4: c[0].set(cv2.CAP_PROP_POS_FRAMES, n); c[1] = n - 1
         while c[1] < n: ok, f = c[0].read(); c[1] += 1; c[2] = f if ok else c[2]
-    k = (p, kv.get('in'))                                                # one curve for the whole shot (no flicker): fuller blacks, a cool print
-    if k not in _LUT: g = cv2.cvtColor(c[2], cv2.COLOR_BGR2GRAY)[60:-60, 60:-60]; lo, hi = np.percentile(g, 1), np.percentile(g, 99); u = np.clip((np.arange(256, dtype=np.float32) - lo) / max(40, hi - lo), 0, 1) ** 1.18 * .90 + .03; _LUT[k] = np.dstack([np.clip(255 * u * x, 0, 255) for x in (.93, .985, 1.03)]).astype(np.uint8).reshape(256, 1, 3)
-    g = cv2.cvtColor(c[2], cv2.COLOR_BGR2GRAY); fr = cv2.LUT(cv2.merge([g, g, g]), _LUT[k]); z0, z1 = [float(v) for v in kv.get('z', '1.0>1.04').split('>')]; paint(cr, kenburns(fr, t, d, z0, z1, fl(kv, 'fx', .5), fl(kv, 'fy', .5)))
+    # every frame gets the same blacks and whites (the old print flickers and fades), then a cool tone
+    k = (p, kv.get('in')); g = cv2.cvtColor(c[2], cv2.COLOR_BGR2GRAY); q = np.percentile(g[60:-60:4, 60:-60:4], (1, 50, 99)); st = _LUT.get(k)
+    if st is None or st[0] != n: _LUT[k] = st = (n, q if st is None or abs(n - st[0]) > 6 else .3 * st[1] + .7 * q)
+    lo, md, hi = st[1]; u = np.clip((np.arange(256, dtype=np.float32) - lo) / max(40, hi - lo), 0, 1); m = min(.92, max(.35, (md - lo) / max(40, hi - lo))); u = u ** max(1.0, min(1.9, math.log(.70) / math.log(m))) * .90 + .03
+    fr = cv2.LUT(cv2.merge([g, g, g]), np.dstack([np.clip(255 * u * x, 0, 255) for x in (.93, .985, 1.03)]).astype(np.uint8).reshape(256, 1, 3))
+    z0, z1 = [float(v) for v in kv.get('z', '1.0>1.04').split('>')]; paint(cr, kenburns(fr, t, d, z0, z1, fl(kv, 'fx', .5), fl(kv, 'fy', .5)))
     dust(cr, t, .8); tag(cr, 'REAL FILM', kv.get('line', '1917. U-35, another U-boat. National Archives'), ease(seg(t, .2, .7)))
 
 
