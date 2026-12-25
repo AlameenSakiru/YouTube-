@@ -236,6 +236,7 @@ T[9] = swap(LIVE[9].strip(), [
      'National Park Service, Lake Superior geology, on the rift: https://www.nps.gov/articles/000/lake-superior-geology.htm\nU.S. Geological Survey, the kiyi and its deep-water eyes: https://www.usgs.gov/news/yule-contributes-study-coregonus-kiyi-deep-water-vision-evolution'),
     ('\n\nSources:\n', '\n\nLake Superior\'s shipwrecks are in our Shipwreck Atlas, a map and guidebook of 50 wrecks: ' + A + '\n\nSources:\n')])
 T[10] = swap(LIVE[10].strip(), [
+    ('are simplified drawings, and the wreck positions on the maps are approximate, because NOAA does not publish them.', 'are simplified drawings, and the wreck positions on the maps are approximate.'),
     ('a wooden ship from 1894 sits upright on the bottom with her three masts still standing.', 'a wooden ship lost in 1894 sits upright on the bottom with her three masts still standing.'),
     ('NOAA Thunder Bay National Marine Sanctuary: Ironton; Ohio', 'NOAA Thunder Bay National Marine Sanctuary, the Ironton: https://thunderbay.noaa.gov/shipwrecks/ironton.html\nThe Ohio: https://thunderbay.noaa.gov/shipwrecks/ohio.html\nThe Choctaw: https://thunderbay.noaa.gov/shipwrecks/choctaw.html'),
     ('Wisconsin Shipwrecks: Moonlight (1874)\nWikipedia: SS Ohio (1875); Moonlight (ship); SS Choctaw; Robert Ballard; Thunder Bay National Marine Sanctuary\n', 'Wisconsin Shipwrecks, the Moonlight (1874): https://wisconsinshipwrecks.org/Vessel/Details/441\n')])

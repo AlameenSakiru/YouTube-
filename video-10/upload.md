@@ -53,6 +53,14 @@ The survivors' words are from the Duluth News Tribune, 27 September 1894, as quo
 
 ## Tags
 
+**25 December 2026, new list** (17 tags, 417 of 500 characters with quotes):
+
+```
+ironton shipwreck, perfectly preserved shipwreck, well preserved shipwreck, best preserved shipwrecks, lake huron shipwrecks, shipwreck alley, thunder bay national marine sanctuary, great lakes shipwrecks, great lakes shipwrecks documentary, wooden shipwreck, old wooden shipwrecks, schooner barge, presque isle michigan, lake huron, shipwreck documentary, great lakes documentary, great lakes files
+```
+
+The first list:
+
 ```
 lake huron shipwrecks, perfectly preserved shipwreck, well preserved shipwreck, bottom of lake huron, shipwreck alley, thunder bay shipwreck, thunder bay national marine sanctuary, great lakes shipwrecks, great lakes shipwrecks documentary, great lakes shipwreck stories, great lakes mysteries, lake huron, shipwreck found, ironton shipwreck, ironton schooner, ohio shipwreck, schooner barge, noaa shipwreck, 1894 shipwreck
 ```

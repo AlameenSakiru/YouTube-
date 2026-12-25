@@ -14,22 +14,26 @@ IDS = {3: 'aWo0gVdwdH8', 4: '58agCjwnQ4g', 5: 'IF51e2R4irs', 6: 'kaMXB_y4msU', 7
 
 
 def read(k):
-    time.sleep(k * 1.5)
+    time.sleep(k * .8)
     try: return urllib.request.urlopen(urllib.request.Request(f'https://www.youtube.com/feeds/videos.xml?channel_id={CH}', headers={'User-Agent': 'research-script/1.0'}), timeout=25).read().decode('utf8')
     except Exception as e: return ''
 
 
 folder, nums = sys.argv[1], [int(x) for x in sys.argv[2:]]
-with ThreadPoolExecutor(3) as ex: F = [f for f in ex.map(read, range(8)) if f]
-best, copies = {}, {}
-for f in F:
-    for e in re.findall(r'<entry>(.*?)</entry>', f, re.S):
-        i, up = re.search(r'<yt:videoId>(.*?)<', e)[1], re.search(r'<updated>(.*?)<', e)[1]; copies.setdefault(i, set()).add(up)
-        if i not in best or up > best[i][0]: best[i] = (up, html.unescape(re.search(r'<title>(.*?)</title>', e)[1]), html.unescape(re.search(r'<media:description>(.*?)</media:description>', e, re.S)[1]).strip())
-print(len(F), 'copies of the feed read')
+best, copies, n_read = {}, {}, 0
+want = {n: open(f'{folder}/video-{n:02d}-description.txt', encoding='utf8').read().strip() for n in nums}
+for turn in range(3):                                      # stops as soon as everything asked for is live
+    with ThreadPoolExecutor(5) as ex: F = [f for f in ex.map(read, range(5)) if f]
+    n_read += len(F)
+    for f in F:
+        for e in re.findall(r'<entry>(.*?)</entry>', f, re.S):
+            i, up = re.search(r'<yt:videoId>(.*?)<', e)[1], re.search(r'<updated>(.*?)<', e)[1]; copies.setdefault(i, set()).add(up)
+            if i not in best or up > best[i][0]: best[i] = (up, html.unescape(re.search(r'<title>(.*?)</title>', e)[1]), html.unescape(re.search(r'<media:description>(.*?)</media:description>', e, re.S)[1]).strip())
+    if all(best.get(IDS[n], (0, 0, ''))[2] == want[n] for n in nums): break
+print(n_read, 'copies of the feed read')
 for n in nums:
     if IDS[n] not in best: print(f'video {n}: not in the feed'); continue
-    up, title, d = best[IDS[n]]; ours = open(f'{folder}/video-{n:02d}-description.txt', encoding='utf8').read().strip()
+    up, title, d = best[IDS[n]]; ours = want[n]
     print(f'video {n}: ' + ('LIVE, word for word' if d == ours else 'old text in every copy') + f' | {up[:16]} | {title[:70]} | {len(copies[IDS[n]])} different copies')
     if d != ours:
         for l in list(difflib.unified_diff(ours.split('\n'), d.split('\n'), lineterm='', n=0))[3:7]: print('     ', l[:130])
