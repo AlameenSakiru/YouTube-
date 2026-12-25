@@ -10,7 +10,8 @@ from build_map import HERE, SANS, SERIF, INK, MUTED, Sheet, surface
 from build_guide import W, H, M, LAKES, wreck_page
 
 FILMS = {'GL51': ('A Lake Superior Shipwreck Full of New Cars. Then the Lake Froze.', 'https://youtu.be/U8PIZ1j8q7g'),
-         'GL52': ('A Lake Superior Shipwreck Full of New Cars. Then the Lake Froze.', 'https://youtu.be/U8PIZ1j8q7g')}
+         'GL52': ('A Lake Superior Shipwreck Full of New Cars. Then the Lake Froze.', 'https://youtu.be/U8PIZ1j8q7g'),
+         'GL53': ('Why Is There a German U-Boat in Lake Michigan?', 'https://youtu.be/p1uk94pxRoc')}
 
 
 def main():

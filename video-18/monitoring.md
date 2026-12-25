@@ -1,6 +1,6 @@
 # Video 18: what to check after publishing
 
-"Why Is There a German U-Boat in Lake Michigan?" Planned for Friday 25 December 2026, 10 PM Nigeria time (21:00 UTC).
+"Why Is There a German U-Boat in Lake Michigan?" https://youtu.be/p1uk94pxRoc . **Published on Friday 25 December 2026 at 19:00 UTC (8 PM Nigeria time)**, two hours earlier than planned.
 
 | When | What to look at | Compare with |
 |---|---|---|
@@ -12,3 +12,11 @@
 **No automatic change at 4% click rate.** Judge Home and Suggested after 24 hours; use Test & Compare first.
 
 What is new in this film, so that we can learn from it: a countdown plate in the corner, chapter cards with their own 2.5 seconds, no music, more real pictures than AI pictures, and the title answered at 11:41 with a second secret kept for 13:05.
+
+## Log
+
+| When (UTC) | What | Note |
+|---|---|---|
+| 2026-12-25 19:00 | **Published** (time from the channel feed). Subscribers 5,570 | Start |
+| 2026-12-25 20:37 | 12 public views at 1 hour 37 minutes. Page checked from outside: title right; the owner's SUNK ON PURPOSE is live; the description is ours word for word, in the version before the humanizer (one paragraph with three questions; correct, so leave it). Tags, card, end screen, pinned comment and the AI label can't be seen from here | At about 2 hours: video 17 had 26, video 14 more. Judge after 24 hours |
+| 2026-12-25 20:40 | Gumroad still has the old text at 20:37. Extra page 53 now carries this film's link and QR code; new file 6 sent to the owner, so it needs only one upload | The film says "from today, she has a page of her own" |
