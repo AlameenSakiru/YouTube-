@@ -1,5 +1,7 @@
 # Video 10 upload details
 
+**25 December 2026: new description in `research/channel-review-2026-12-25/v4/video-10-description.txt`** (waiting for the owner to paste it). Wikipedia is gone from the source list.
+
 Copy these into YouTube Studio when you upload `A Ship From 1894, Perfectly Preserved at the Bottom of Lake Huron.mp4`. Chapter times match the final cut (15:26 long).
 
 **The Atlas is on sale** (Selar since 7 December 2026; Gumroad since 10 December, the link used from then on): https://greatlakesfiles.gumroad.com/l/shipwreck-atlas. The video says the link is in the description and the pinned comment, at 11:03 and 15:00; both are filled in below.

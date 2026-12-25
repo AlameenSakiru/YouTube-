@@ -1,4 +1,5 @@
 """Video 5, new thumbnail (25 Dec 2026): the captain of the Myron on the roof of his pilothouse (our illustration 030).
+"20+": a report of 1919 gives 20 hours, the public library in Sault Ste. Marie 20 to almost 40.
 It replaces the drained lake bed, which looked like video 4's thumbnail. Usage: python3 tools/edit/thumb_v05.py"""
 import os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
@@ -21,6 +22,6 @@ def words(txt, x, base, width, col, stroke):
     im.alpha_composite(lay.filter(ImageFilter.GaussianBlur(9))); ImageDraw.Draw(im).text((x, base), txt, font=f, fill=col, stroke_width=stroke, stroke_fill=(6, 10, 16), anchor='ls'); return f.size
 
 
-print(words('20 HOURS', 44, 838, 800, (255, 212, 0), 12), words('ON THIS ROOF', 46, 1000, 800, (255, 255, 255), 10))
+print(words('20+ HOURS', 44, 838, 800, (255, 212, 0), 12), words('ON THIS ROOF', 46, 1000, 800, (255, 255, 255), 10))
 f = ImageFont.truetype(BOLD, 26); d = ImageDraw.Draw(im); tw = d.textlength('ILLUSTRATION', font=f); d.rounded_rectangle((34, 28, 34 + tw + 28, 72), 6, fill=(8, 12, 18, 225)); d.text((48, 33), 'ILLUSTRATION', font=f, fill='white')
-o = R + 'video-05/thumbnails/thumb-2-20-hours.jpg'; im.convert('RGB').save(o, quality=91, optimize=True); print(o, os.path.getsize(o) // 1024, 'KB')
+o = R + 'video-05/thumbnails/thumb-3-20-plus-hours.jpg'; im.convert('RGB').save(o, quality=91, optimize=True); print(o, os.path.getsize(o) // 1024, 'KB')

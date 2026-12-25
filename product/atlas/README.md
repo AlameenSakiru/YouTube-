@@ -27,6 +27,8 @@ Data:
 
 To change a fact: edit `wrecks.csv` or `guide.json`, then run the two build commands again. The wreck number comes from the id (GL07 is number 7) and is the same on every map, card and page.
 
+**Update, 25 December 2026, later:** pages 8, 12 and 20 of the guidebook corrected after a fact check: the *Henry B. Smith* left Marquette at about 4 pm (not 10 am), the *Bannockburn* has a second source (MPR News), and the *Cedarville* page names the Maritime Administration's "nearly split in half". The shop text says "almost a century" for the *Smith*.
+
 **Update, 25 December 2026:** the notes on the wreck pages were rewritten in plain words (humanizer check, `research/channel-review-2026-12-25/human-check.md`), and the shop text is new (top of `listing.md`). On Gumroad the files are separate PDFs numbered 0 to 6; this update changes numbers 1 and 6.
 
 **Update, 24 December 2026:** on sale at Gumroad for $4.99; 40 visits and no sale so far, because almost nobody sees the link: see `sell-plan.md`. Fixed a printing mistake on guidebook page 8 (a long source name ran into the video title), and added film links for the *Ironton* and the *Carl D. Bradley* (five films now). The same day every page of every file was tested with the new `check_pages.py`: fixed the 11 x 17 lake maps (the wreck list was printed over itself), guidebook page 44, city names hidden behind numbers (Kingston, Oswego, Milwaukee), and gold rings that covered the first letter of a name. Run `check_pages.py` and `check_maps.py` after every build. New shop pictures: `python3 build_shop_images.py`. The build needs `pip install qrcode pypdfium2`.

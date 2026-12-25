@@ -1,5 +1,7 @@
 # Video 9 upload details
 
+**25 December 2026: new description in `research/channel-review-2026-12-25/v4/video-09-description.txt`** (waiting for the owner to paste it). Wikipedia is gone from the source list.
+
 Copy these into YouTube Studio when you upload `People Reached the Moon Before the Very Bottom of Lake Superior.mp4`. Chapter times match the final cut (12:51 long).
 
 ## Title

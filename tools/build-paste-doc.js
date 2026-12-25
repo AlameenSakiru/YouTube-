@@ -19,5 +19,5 @@ spec.parts.forEach((s, k) => {
 const doc = new Document({ title: spec.title,
   numbering: { config: [{ reference: "num", levels: [{ level: 0, format: LevelFormat.DECIMAL, text: "%1.", alignment: AlignmentType.LEFT, style: { paragraph: { indent: { left: 460, hanging: 360 } } } }] }] },
   styles: { default: { document: { run: { font: FONT, size: 22, color: INK } }, title: { run: { font: FONT, size: 40, bold: true, color: INK }, paragraph: { spacing: { after: 100 } } }, heading2: { run: { font: FONT, size: 27, bold: true, color: INK }, paragraph: { spacing: { before: 300, after: 110 }, keepNext: true } } } },
-  sections: [{ properties: { page: { size: { width: 12240, height: 15840 }, margin: { top: 1300, bottom: 1200, left: 1300, right: 1300 } } }, children: kids }] });
+  sections: [{ properties: { page: { size: { width: 12240, height: 15840 }, margin: { top: 950, bottom: 850, left: 1100, right: 1100 } } }, children: kids }] });
 Packer.toBuffer(doc).then((b) => { fs.writeFileSync(OUT, b); console.log("wrote", OUT, b.length, "bytes"); });

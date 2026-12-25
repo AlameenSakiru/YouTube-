@@ -113,3 +113,9 @@ The owner's review was right on all three points, and version 3 follows it:
 3. **The About text promised too much.** It now says that the newer films list their sources and that we are adding them to the first ones. Videos 1 and 2 get their sources too.
 
 Video 5's title is the owner's: **"The Other Shipwrecks Near the Edmund Fitzgerald"** (47 characters).
+
+## The fact check of version 3 (25 December)
+
+The owner had version 3 checked line by line. Most of its points were right, and version 4 follows them. For some, the original document showed that the film was right after all. Everything is in `v4/sources-check.md`. The three most important changes: the *Fitzgerald* drew more than 27 feet, not 25 (video 3); the *Smith* left at about 4 pm, not 10 am (our own misreading, also corrected in the Atlas); the sources disagree on whether the *Cedarville* is in one piece (videos 4 and 7).
+
+New Word file: `v4/Texts to paste, version 4.docx` (videos 1 to 10 and 14, About, Gumroad).

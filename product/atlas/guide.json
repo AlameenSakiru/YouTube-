@@ -25,7 +25,7 @@
  "GL02": {
   "story": "The Henry B. Smith was a 545-foot steel freighter built at Lorain, Ohio, in 1906. On November 9, 1913, she left Marquette with a load of iron ore, bound for the Soo, as the storm later called the White Hurricane was building over the lakes. She was never seen again. All 25 crew were lost, and wreckage came ashore on nearby beaches in the days that followed. For a century nobody knew where she lay. Shipwreck hunters located her in May 2013, about 30 miles north of Marquette in 535 feet of water. According to Wikipedia she sits upright and largely whole, though split in two amidships, with her ore spread over the lakebed.",
   "see": "You can't visit her. The wreck lies about 30 miles offshore in 535 feet of water, far beyond any diver without specialist equipment, and it is the resting place of her crew.",
-  "unsure": "The National Weather Service says she left Marquette around 10 am and sank about 6 pm on November 9; Wikipedia says she left at about 5 pm and sank on November 9 or 10. Only Wikipedia gives her dimensions, depth and condition.",
+  "unsure": "The National Weather Service says she left Marquette at about 4 pm and sank at about 6 pm on November 9; Wikipedia says she left at about 5 pm and sank on November 9 or 10. Only Wikipedia gives her dimensions, her exact depth and her condition.",
   "sources": [
    {
     "name": "Wikipedia: SS Henry B. Smith",
@@ -34,6 +34,10 @@
    {
     "name": "National Weather Service: The White Hurricane Storm of November 1913, a retrospective",
     "url": "https://www.weather.gov/media/greatlakes/1913Retrospective.pdf"
+   },
+   {
+    "name": "MPR News: 100-year-old wreck of Henry B. Smith found (2013)",
+    "url": "https://www.mprnews.org/story/2013/07/01/100-year-old-wreck-of-henry-b-smith-found"
    }
   ]
  },
@@ -85,11 +89,15 @@
  "GL06": {
   "story": "Bannockburn was a Canadian steel freighter, 245 feet long, built in England in 1893. On November 21, 1902, she was crossing Lake Superior in snowy weather. Around noon the captain of the steamer Algonquin watched her through binoculars, about 40 miles off Isle Royale and 80 miles off Keweenaw Point. When he looked again a few minutes later she was gone. That night the crew of the passenger steamer Huronic reported lights they took to be hers. Nothing more was heard. A cork life preserver from the ship was found on the beach near Grand Marais in December. All 20 of her crew were lost, and no wreck has ever been located. Within a year sailors were calling her the Flying Dutchman of the Great Lakes.",
   "see": "There is nothing to visit. The Bannockburn has never been found, and nobody knows within many miles where on Lake Superior she went down. Her story survives in the accounts of the ships that last saw her.",
-  "unsure": "Everything on this page comes from Wikipedia. We had no second source to check it against.",
+  "unsure": "MPR News confirms the storm of November 1902, the crew of 20 and her nickname. The rest of this page comes only from Wikipedia.",
   "sources": [
    {
     "name": "Wikipedia: SS Bannockburn",
     "url": "https://en.wikipedia.org/wiki/SS_Bannockburn"
+   },
+   {
+    "name": "MPR News: Lake Superior's missing ships (2018)",
+    "url": "https://www.mprnews.org/story/2018/07/08/search-continues-for-undiscovered-great-lakes-shipwrecks-lake-superior"
    }
   ]
  },
@@ -194,7 +202,7 @@
  "GL13": {
   "story": "Cedarville was launched at River Rouge, Michigan, in 1927 as the A.F. Harvey and was 604 feet long. In the winter of 1957 to 1958 she was converted to a self-unloader for the limestone trade. On May 7, 1965, she left Port Calcite, near Rogers City, with 14,411 tons of limestone and a crew of 35. In thick fog in the Straits of Mackinac the Norwegian ship Topdalsfjord struck her port side. Her captain tried to reach shallow water near Mackinaw City. At 10:25 am, still several miles out, she rolled over and sank. Twenty-five men were rescued and 10 were lost. According to the Straits of Mackinac Shipwreck Preserve she lies intact on her starboard side, rolled most of the way over.",
   "see": "The wreck lies about 3.5 miles southeast of the Mackinac Bridge in 40 to 110 feet of water. The Straits of Mackinac Shipwreck Preserve rates it an intermediate to advanced dive and warns that her size and upside-down position can confuse divers. The preserve marks the site with mooring buoys from about late May to mid-September. Three divers have died on this wreck.",
-  "unsure": "Wikipedia says the wreck lies in two halves; the preserve, which manages the site, says she is intact. Wikipedia gives her length as 588 feet, which the preserve identifies as her keel length, and dates her conversion to 1956 rather than the winter of 1957 to 1958.",
+  "unsure": "Wikipedia says the wreck lies in two halves; the preserve, which manages the site, says she is intact; the U.S. Maritime Administration says she is nearly split in half. Wikipedia gives her length as 588 feet, which the preserve identifies as her keel length, and dates her conversion to 1956 rather than the winter of 1957 to 1958.",
   "sources": [
    {
     "name": "Straits of Mackinac Shipwreck Preserve: Cedarville",
@@ -203,6 +211,10 @@
    {
     "name": "Wikipedia: SS Cedarville",
     "url": "https://en.wikipedia.org/wiki/SS_Cedarville"
+   },
+   {
+    "name": "U.S. Maritime Administration: the rescue ship Weissenburg",
+    "url": "https://www.maritime.dot.gov/history/gallant-ship-award/mv-weissenburg"
    }
   ]
  },

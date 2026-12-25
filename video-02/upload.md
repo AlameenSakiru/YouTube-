@@ -1,5 +1,7 @@
 # Video 2 upload details
 
+**25 December 2026: new description in `research/channel-review-2026-12-25/v4/video-02-description.txt`** (waiting for the owner to paste it). New title: "The Night Lake Erie Flooded Buffalo in 1844" ("deadliest" is not proven).
+
 Copy these into YouTube Studio when you upload `video-02.mp4`. Chapter times match the final cut (14:11 long).
 
 ## Title

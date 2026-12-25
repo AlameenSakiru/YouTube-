@@ -7,10 +7,11 @@ All the research rules in one place (collected 18 December 2026 from the channel
 1. **Two independent sources for every fact on screen.** If only one source has it, leave it out or say plainly whose claim it is ("according to Frank Mays...").
 2. **Wikipedia never counts as a source.** It can point to sources, but it is never one. The same goes for wreck-listing sites (Wrecksite, Shotline Diving and similar).
 3. **Independence:** two reports from the same wire service on the same day count as one source. A reprint counts as the original (Alpena News articles on Boatnerd are the Alpena News).
-4. **Only what was actually opened.** Each fact sheet marks what was read in full ([O]) and what came from machine-read newspaper text ([OCR]). Every quote shown on screen is checked against the page image first.
+4. **Only what was actually opened.** Each fact sheet marks what was read in full ([O]) and what came from machine-read newspaper text ([OCR]). Every quote shown on screen is checked against the page image first. **Slides, tables and forms are always read as a picture:** in the copied text of a slide the hour stood apart from its sentence, and we had the *Henry B. Smith* leaving at 10 am instead of 4 pm (25 December).
 5. **When sources disagree, the film says so,** on screen and in the description (lengths, depths, times, distances). We do not pick the most dramatic number.
-6. **Never overstate.** Uncertain or unmeasured claims are attributed ("archaeologists say..."), never stated as fact, and never put in a title.
+6. **Never overstate.** Uncertain or unmeasured claims are attributed ("archaeologists say..."), never stated as fact, and never put in a title. "Deadliest", "worst", "first" and "only" need an official source that says so. **Chapter names and thumbnails are claims too.**
 7. **Numbers carry their source and their range** ("an estimated 6,000 wrecks", "hundreds of trillions"). We drop big numbers that no source backs, even if other channels use them.
+   - **When somebody doubts a number, open the original document before changing it.** On 25 December a careful fact check was right on most points, but the sailing directions, a permit of 1953 and the Coast Guard's report showed that three of the doubted numbers in our films were correct (`research/channel-review-2026-12-25/v4/sources-check.md`).
 8. **Wreck positions are shown as approximate areas only.**
 
 ## 2. People and sensitive subjects

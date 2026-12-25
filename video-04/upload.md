@@ -1,6 +1,6 @@
 # Video 4 upload details
 
-**25 December 2026: the live description lacks the sources.** The new one is in `research/channel-review-2026-12-25/v3/video-04-description.txt` (waiting for the owner to paste it). Title and thumbnail stay.
+**25 December 2026: the live description lacks the sources.** The new one is in `research/channel-review-2026-12-25/v4/video-04-description.txt` (waiting for the owner to paste it). Title and thumbnail stay.
 
 Copy these into YouTube Studio when you upload `video-04.mp4`. Chapter times match the final cut (13:12 long).
 

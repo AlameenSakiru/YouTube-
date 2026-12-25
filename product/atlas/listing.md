@@ -9,9 +9,9 @@ If you like the Great Lakes Files films, this is the map that goes with them.
 
 YOU'LL FIND
 
-⚓ The Edmund Fitzgerald, the most famous wreck on the lakes
+⚓ The Edmund Fitzgerald, the ship in the Gordon Lightfoot song
 
-⚓ A freighter that left port in 1913 and stayed lost for a century
+⚓ A freighter that left port in 1913 and stayed lost for almost a century
 
 ⚓ A wooden ship that sank in 1894 and still stands upright on the bottom
 

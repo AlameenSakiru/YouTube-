@@ -1,5 +1,7 @@
 # Video 6 upload details
 
+**25 December 2026: new description in `research/channel-review-2026-12-25/v4/video-06-description.txt`** (waiting for the owner to paste it). Leaving Marquette at about 4 pm (Weather Service, slide 32), not 10 am.
+
 Copy these into YouTube Studio when you upload `A Ship Vanished in Lake Superior in 1913.mp4`. Chapter times match the final cut (13:21 long).
 
 ## Title

@@ -1,0 +1,195 @@
+{
+ "title": "Texts to paste, version 4",
+ "intro": "25 December 2026. Use only this file; throw versions 2 and 3 away. In YouTube Studio, open Content, click the video, make the change, then click Save. Copy the grey boxes exactly as they are. While you are on each video's page, click Show more and check that Altered content is set to Yes. The texts for tonight's video 18 are in their own file, upload-text.",
+ "parts": [
+  {
+   "h": "1. Video 3: Something About the Edmund Fitzgerald's Wreck No Longer Makes Sense",
+   "steps": [
+    "Delete the whole description and paste the box below.",
+    "Click Show more and look at Tags. If you see true crime, funeral report or consumer forensics there, delete them.",
+    "Leave the title and the thumbnail as they are."
+   ],
+   "boxes": [
+    {
+     "label": "Description for video 3",
+     "file": "video-03-description.txt"
+    }
+   ]
+  },
+  {
+   "h": "2. Video 5: We Drained the Edmund Fitzgerald's Graveyard. Here's What Was Hidden.",
+   "newPage": true,
+   "steps": [
+    "Paste the new title.",
+    "Upload the new thumbnail: thumb-3-20-plus-hours.jpg.",
+    "Delete the whole description and paste the box below."
+   ],
+   "boxes": [
+    {
+     "label": "New title for video 5",
+     "text": "The Other Shipwrecks Near the Edmund Fitzgerald"
+    },
+    {
+     "label": "Description for video 5",
+     "file": "video-05-description.txt"
+    }
+   ]
+  },
+  {
+   "h": "3. Video 4: We Drained the Water Under the Mackinac Bridge. Here's What Was Hidden",
+   "newPage": true,
+   "steps": [
+    "Delete the whole description and paste the box below.",
+    "Leave the title and the thumbnail as they are. This is your most watched video."
+   ],
+   "boxes": [
+    {
+     "label": "Description for video 4",
+     "file": "video-04-description.txt"
+    }
+   ]
+  },
+  {
+   "h": "4. Video 14: They Found a Lost Ship in Lake Huron. They Couldn't Read Her Name",
+   "newPage": true,
+   "steps": [
+    "Delete the whole description and paste the box below.",
+    "Leave the title and the thumbnail as they are."
+   ],
+   "boxes": [
+    {
+     "label": "Description for video 14",
+     "file": "video-14-description.txt"
+    }
+   ]
+  },
+  {
+   "h": "5. Video 6: A Ship Vanished in Lake Superior in 1913. It Was Found 100 Years Later",
+   "newPage": true,
+   "steps": [
+    "Delete the whole description and paste the box below."
+   ],
+   "boxes": [
+    {
+     "label": "Description for video 6",
+     "file": "video-06-description.txt"
+    }
+   ]
+  },
+  {
+   "h": "6. Video 7: A Freighter Sank Near the Mackinac Bridge. Her Captain Took the Blame",
+   "newPage": true,
+   "steps": [
+    "Delete the whole description and paste the box below."
+   ],
+   "boxes": [
+    {
+     "label": "Description for video 7",
+     "file": "video-07-description.txt"
+    }
+   ]
+  },
+  {
+   "h": "7. Video 8: Water Has Broken Into Ohio's Salt Mine Under Lake Erie",
+   "newPage": true,
+   "steps": [
+    "Upload the new thumbnail: thumb-3-salt-dissolves.jpg.",
+    "Delete the whole description and paste the box below."
+   ],
+   "boxes": [
+    {
+     "label": "Description for video 8",
+     "file": "video-08-description.txt"
+    }
+   ]
+  },
+  {
+   "h": "8. Video 9: A Robot Reached the Very Bottom of Lake Superior. Nobody Had Been There in 40 Years",
+   "newPage": true,
+   "steps": [
+    "Delete the whole description and paste the box below."
+   ],
+   "boxes": [
+    {
+     "label": "Description for video 9",
+     "file": "video-09-description.txt"
+    }
+   ]
+  },
+  {
+   "h": "9. Video 10: A Ship From 1894, Perfectly Preserved at the Bottom of Lake Huron",
+   "newPage": true,
+   "steps": [
+    "Delete the whole description and paste the box below."
+   ],
+   "boxes": [
+    {
+     "label": "Description for video 10",
+     "file": "video-10-description.txt"
+    }
+   ]
+  },
+  {
+   "h": "10. Video 1: The Lake Michigan Tsunami That Killed 8 in Chicago on a Calm, Sunny Morning",
+   "newPage": true,
+   "steps": [
+    "This video has no sources under it yet. Delete the whole description and paste the box below.",
+    "Leave the title as it is."
+   ],
+   "boxes": [
+    {
+     "label": "Description for video 1",
+     "file": "video-01-description.txt"
+    }
+   ]
+  },
+  {
+   "h": "11. Video 2: Buffalo's Deadliest Natural Disaster Came From Lake Erie, Not Snow",
+   "newPage": true,
+   "steps": [
+    "Paste the new title.",
+    "This video has no sources under it yet. Delete the whole description and paste the box below."
+   ],
+   "boxes": [
+    {
+     "label": "New title for video 2",
+     "text": "The Night Lake Erie Flooded Buffalo in 1844"
+    },
+    {
+     "label": "Description for video 2",
+     "file": "video-02-description.txt"
+    }
+   ]
+  },
+  {
+   "h": "12. The About text of the channel",
+   "newPage": true,
+   "steps": [
+    "In YouTube Studio, open Customization, then Profile, then Description.",
+    "Delete the old text and paste the box below. Do this after the videos above."
+   ],
+   "boxes": [
+    {
+     "label": "About text",
+     "file": "about.txt"
+    }
+   ]
+  },
+  {
+   "h": "13. The Atlas on Gumroad",
+   "newPage": true,
+   "steps": [
+    "Under Content, delete these two files: 1 Guidebook (62 pages).pdf and the one that starts with 6 Extra pages.",
+    "Upload the two files I sent with this document. They have the same numbers, 1 and 6. If you already uploaded a number 1 from me this morning, replace it with this one: three pages are corrected.",
+    "Leave the other files.",
+    "Delete the old description and paste the box below. Leave the name, the price and the pictures as they are. Save."
+   ],
+   "boxes": [
+    {
+     "label": "Description for the shop page",
+     "file": "shop.txt"
+    }
+   ]
+  }
+ ]
+}

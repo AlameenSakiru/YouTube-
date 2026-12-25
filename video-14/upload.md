@@ -1,5 +1,7 @@
 # Video 14 upload details
 
+**25 December 2026: new description in `research/channel-review-2026-12-25/v4/video-14-description.txt`** (waiting for the owner to paste it). The teacup is attributed, the number of mussels is left out.
+
 Upload `video-14/video-14.mp4` (about 19:52 with the 20-second end screen). Chapter times match the final timeline of 18 December (version 2: real NOAA footage and archive photos added, the Lake Champlain paragraph cut).
 
 **Schedule:** Friday 18 December 2026, **8:00 PM Nigeria time** (19:00 UTC, 2 PM in New York): moved forward by the user from Sunday 20 December.

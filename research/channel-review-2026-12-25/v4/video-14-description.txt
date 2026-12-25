@@ -1,0 +1,39 @@
+In June 2023 two filmmakers, exploring Lake Huron by remote camera, found a wooden ship about 280 feet down and remarkably intact. Canadian Geographic reports that an unbroken teacup lay in the sand beside her. They couldn't read her name, because quagga mussels had covered her stern.
+
+This film follows how the team worked out who she probably was without scraping her clean: from her size, and from the coal on the lake bed around her. It also shows how the same mussels are hiding the names of shipwrecks across the Great Lakes, and why fewer of them live in Lake Superior.
+
+How this film was made: real footage, photographs and reports are labelled ARCHIVE or DOCUMENT (the underwater footage is NOAA's, from other Thunder Bay wrecks, shown without sound); maps and charts drawn by us from real figures are labelled DATA or DIAGRAM. Pictures of scenes no camera recorded are illustrations made with Google Flow and labelled ILLUSTRATION. The real footage of this wreck belongs to the filmmakers, Inspired Planet Productions, whose documentary is "All Too Clear". Living people are named by their role only. We leave out the exact site; all wreck positions in the film are approximate areas.
+
+0:00 A ship with no name to read
+1:31 Three missing ships
+3:24 Why cold, fresh water keeps old ships
+5:00 How the mussels arrived
+6:41 The nameboard of the Kyle Spangler
+8:29 A father and daughter find a wreck
+10:59 Why the water got so clear
+12:37 What mussels do to a wreck
+14:30 Why mussels spread less widely in Lake Superior
+16:33 A fire, and a longer ship
+18:41 What is lost with the names
+
+Where the sources disagree: the year 1989 is agreed for the first quagga mussels in the region, but not the place. The Africa left Ashtabula on October 4 or 5, 1895. How fast mussels damage wrecks is, in NOAA's words, "still not clear". The wreck is likely the Africa; that is not confirmed.
+
+Another lost ship and her survivors, the Carl D. Bradley: https://youtu.be/oGEILwCFGCc
+A schooner still standing in Lake Huron: https://youtu.be/_dqsqXgBJXs
+50 Great Lakes wrecks on one map: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas
+
+Pictures and data:
+Underwater footage: NOAA, "Earth is Blue" (Thunder Bay National Marine Sanctuary, February 2020), public domain: https://sanctuaries.noaa.gov/earthisblue/wk273-tbnms-invasive-mussels.html
+Library of Congress, no known restrictions, loc.gov/item/ plus: 2016808279 Ashtabula; 2016796621 Kingston; 2016814720 lumber barge; 2016817876 Marquette; 2016801773 Harbor Point; 2019633041 Owen Sound; 2016647669 Chicago, 1871. None shows the Africa, the Severn or the G.L. Newman.
+Kyle Spangler nameboard (2011), anchor (2008) and site drawing, mussel maps of Lake Michigan: NOAA, public domain.
+Coastlines: GSHHG (Wessel and Smith, 1996), GNU LGPL v3: https://github.com/GenericMappingTools/gshhg-gmt
+
+Sources:
+Canadian Geographic (6 Oct 2023): https://canadiangeographic.ca/articles/documentary-filmmakers-find-1895-steamship-wreck-in-lake-huron/
+The Associated Press via Michigan Public (25 Sept 2023): https://www.michiganpublic.org/environment-climate-change/2023-09-25/historians-race-to-find-great-lakes-shipwrecks-before-quagga-mussels-destroy-the-sites
+NOAA, Thunder Bay condition report: https://sanctuaries.noaa.gov/science/condition/tbnms/pressures.html
+Wisconsin Historical Society, field report 2023-24: https://wisconsinshipwrecks.org/Files/2023-2024_Field_Report.pdf
+Great Lakes Shipwreck Historical Society, the Tom Boy: https://shipwreckmuseum.com/the-black-powder-captain-and-the-wreck-of-the-tom-boy/
+Great Lakes Now, Lake Superior's few mussels: https://www.greatlakesnow.org/2025/09/10/as-mussels-ravage-great-lakes-whitefish-lake-superior-survives-for-now/
+
+#GreatLakes #Shipwrecks #LakeHuron
