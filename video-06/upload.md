@@ -53,6 +53,14 @@ Video confirms 1913 Lake Superior shipwreck (MPR News, July 2013)
 
 ## Tags
 
+**25 December 2026, new list** (17 tags, 414 of 500 characters with quotes; the *Edmund Fitzgerald* is out, she has one sentence in this film):
+
+```
+henry b smith, henry b smith shipwreck, ss henry b smith, great lakes storm of 1913, 1913 great lakes storm, white hurricane, white hurricane 1913, lake superior shipwrecks, lake superior storm, lake superior mysteries, marquette michigan, great lakes shipwrecks, great lakes shipwrecks documentary, great lakes storms documentary, great lakes freighters, shipwreck documentary, great lakes files
+```
+
+The first list:
+
 ```
 henry b smith, henry b smith shipwreck, ss henry b smith, great lakes storm of 1913, 1913 great lakes storm, white hurricane, lake superior shipwreck, lake superior shipwrecks, marquette michigan, shipwreck found, great lakes shipwrecks, great lakes mysteries, edmund fitzgerald, Great Lakes Files
 ```

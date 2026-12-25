@@ -38,7 +38,7 @@ All the research rules in one place (collected 18 December 2026 from the channel
     - **No Wikipedia in a description,** not even in old ones: rule 2. The sources listed are the ones we opened.
     - **Corrections in YouTube's own format:** after the chapters, "Correction:" on a line of its own, then the time and the reason (`6:01 The Vienna...`). YouTube then shows a "View corrections" card at that second ([help page](https://support.google.com/youtube/answer/57404?hl=en)).
     - **No two thumbnails with the same words or the same layout** (video 8's "2,000 FT BELOW" copied video 4's "295 FT BELOW").
-    - **After publishing, compare the live description with our sheet:** the sources, the AI note and the hashtags must be there, because the channel's About section promises them. Hashtags only for what is in the film: YouTube may remove a video for unrelated ones. (Lessons of 25 December, `research/channel-review-2026-12-25/review.md`.)
+    - **After publishing, compare the live description with our sheet:** the sources, the AI note and the hashtags must be there, because the channel's About section promises them. Hashtags only for what is in the film: YouTube may remove a video for unrelated ones. (Lessons of 25 December, `research/channel-review-2026-12-25/review.md`.) The check is `tools/monitor/live_texts.py`; it reads several copies of the feed, because YouTube keeps old ones around for a while.
 
 ## 5. Choosing a topic
 
