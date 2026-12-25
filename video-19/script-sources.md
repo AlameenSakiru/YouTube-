@@ -2,7 +2,7 @@
 
 Title: **200 Feet of the Edmund Fitzgerald Are Missing. The Navy Filmed the Rest.** (72 characters). Script: [voiceover-sections.json](voiceover-sections.json), recording document [voiceover-script.docx](voiceover-script.docx).
 
-**Version 4, final.** An independent reader gave version 2 seven out of ten; an independent checker compared 236 claims with the documents. Everything they found is worked in (list at the end).
+**Version 5, final (25 December 2026).** 13 chapters, 3,234 words, about 18.7 minutes of voice at 173 words a minute, about 19 and a half minutes of film. An independent reader gave version 2 seven out of ten and version 4 eight ("record it: yes"); an independent checker compared 236 claims with the documents. Everything they found is worked in (list at the end).
 
 **Shape:** a search. The count of the pieces changes each time somebody looks (one, two, three, then two and a field), and the film ends on the drawing where the ship is whole. A bar of 729 feet stands in the picture and fills up; the narrator never points at it.
 
@@ -52,7 +52,6 @@ Title: **200 Feet of the Edmund Fitzgerald Are Missing. The Navy Filmed the Rest
 | 20 May 1976: her name on the stern, upside down, with the home port | Museum (date, upside down); NOAA 1979 ("reading the ship's name and home port on the stern"); CG figure 11 shows both words upside down |
 | "very probably" | CG 49 |
 | 12 dives, 20 to 28 May, 56 hours 5 minutes, 43,255 feet of tape (8.2 miles) | CG 51; NTSB |
-| 895 or 985 photographs | CG 51, Talk 345 and two books: 895. The internet copy of the NTSB report: 985. That copy says that its text "has been edited", so the film says "in the copy that's on the internet" |
 | **6.** Leaning 15 degrees; mud at the 28-foot mark; draft 27 feet 2 inches forward when she left | CG 52, 53 and 4; NTSB. Putting the two numbers side by side is ours |
 | The windows, front and back | Talk, scan pages 344 and 345 (one source, a federal one: the film says "the slide show") |
 | List of floating things, number 18 the spray bottle | CG 45 and 46, word for word |
@@ -62,14 +61,14 @@ Title: **200 Feet of the Edmund Fitzgerald Are Missing. The Navy Filmed the Rest
 | A cover weighs about 14,000 pounds | NTSB, statement of the chairman |
 | **7.** Superstructure buried, rudder and propeller undamaged, two dents, torn edge 12 to 15 feet high, near hatch 18 | CG 53, 54; NTSB (one report puts the break in front of 18, the other behind) |
 | No scrapes or gouges on the plating that could be seen | NTSB, "Possible Grounding" |
-| The passages below the deck ("tunnels") | CG 3; clipping of 14 December 1975 |
+| Galley, mess room and dining rooms at the back, cabins at both ends, two passages below the deck ("tunnels") for bad weather | CG 3; clipping of 14 December 1975 |
 | **8.** Field of torn metal; mud in mounds; pellets; no order to be seen; three hatch frames in a row by the stern, one with "11" | CG 51, 54; NTSB; CG figure 10; a picture of "a section of the tunnel": Talk 345 |
 | "was actually an area of debris badly distorted and broken up" | Talk, scan page 346, word for word |
 | That the rough patch of the first sonar was the missing middle | Our reading; the film says "probably" |
 | 11 is the middle one of 21 hatches (**not** the middle of the ship: that is about 60 feet further back) | Arithmetic; CG 4 |
 | **9.** Broke on the surface: the captain of the *Wilfred Sykes*; the team of 1980 | LSM; Fitz Online; FOX |
 | The Coast Guard: possible, but "less likely"; wind over 50 knots, no drifting; the halves "within a ship length", 540 feet from end to end, at an angle | CG 98 and 51, figure 6 |
-| Brittle and ductile edges; "brutal fracture" | CG 54; Talk, scan page 348, word for word |
+| Straight edges (brittle) and curved ones (ductile); a sign that it happened at the bottom | CG 54; Talk, scan page 348 ("indicating they resulted from the vessel striking the bottom") |
 | "either when it hit bottom or as it descended"; not on the surface | NTSB, word for word |
 | **10.** Water in the hold, hatch covers blamed, bow down, wall of water, "a matter of seconds", cargo ran forward, middle "disintegrated", stern on top | CG 92, 97 and 98; NTSB ("the midship portion disintegrated"). Many on the lakes disagree: LSM, Museum |
 | 729 feet long, 530 feet deep | CG 3 and 51 |
@@ -86,13 +85,14 @@ Title: **200 Feet of the Edmund Fitzgerald Are Missing. The Navy Filmed the Rest
 ## What the two independent checks changed
 
 - **Wrong, and out:** "the exact middle of the ship" (it is the middle hatch); the third piece "right behind the bow" (it lies close to the stern); "the search began with a plane" (men and ships had been searching since the first night); our own theory that the open cargo space explains the break (the bow has eight of those hatches and held).
-- **Too strong, and softened:** the Coast Guard called a break on the surface possible but less likely; the cover of hatch one; "nobody can find any order"; 895 and 985.
-- **Cut:** a joke about the typist's word "ducal", a birthday card, the fine, the quarrel about hatch eighteen, and the question to the viewers right after the families' wish (it belongs in the pinned comment).
-- **Better:** the two theories now come before the answer; fewer numbers that sound alike (529, 530, 540, 500, 199); the captain has his name; the last sentence is the first one again.
+- **Too strong, and softened:** the Coast Guard called a break on the surface possible but less likely; the cover of hatch one; "nobody can find any order"; the hearings were "paused", not stopped.
+- **Cut:** the typist's slips "brutal" and "ducal", a birthday card, the swapped digits 895 and 985 (the 985 stands only in an edited internet copy of the NTSB report), a second dive that ended inside the wreck, the fine, the quarrel about hatch eighteen, and the question to the viewers right after the families' wish (it belongs in the pinned comment).
+- **Better:** the two theories now come before the answer; fewer numbers that sound alike (529, 530, 540, 500, 199); the captain has his name, and the galley and the passages show that people lived there; the last sentence is the first one again.
 
 ## Left out on purpose
 
 - What the 1994 expedition filmed, and the pilothouse door that a camera found open in 1989.
+- That the man who saw the crack was on the private trip of 1994: he talks about it himself in public, but next to the families' complaint it would sound like blame. If somebody asks, say yes.
 - Names of living people. The sonar man, the operator, the divers and the captain of the *Sykes* are named by what they did.
 - The minisub *Pisces III*: the talk puts it in the North Sea, the NOAA book off Ireland.
 - The fine: up to $1,000,000 today (Act, section 69 (3)); an amendment of 2026 will make it $3,000,000 on a day not yet named. Good for the description or a reply, after a fresh look at the law.
