@@ -119,3 +119,9 @@ Video 5's title is the owner's: **"The Other Shipwrecks Near the Edmund Fitzgera
 The owner had version 3 checked line by line. Most of its points were right, and version 4 follows them. For some, the original document showed that the film was right after all. Everything is in `v4/sources-check.md`. The three most important changes: the *Fitzgerald* drew more than 27 feet, not 25 (video 3); the *Smith* left at about 4 pm, not 10 am (our own misreading, also corrected in the Atlas); the sources disagree on whether the *Cedarville* is in one piece (videos 4 and 7).
 
 New Word file: `v4/Texts to paste, version 4.docx` (videos 1 to 10 and 14, About, Gumroad).
+
+### What is live (the owner pastes one video at a time)
+
+| Video | Description | Title, thumbnail | Tags |
+|---|---|---|---|
+| 3 | Live 25 Dec, 10:02 UTC, checked word for word | stay | Replaced (the owner's word; tags can't be seen from outside) |

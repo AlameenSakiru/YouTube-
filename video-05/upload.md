@@ -60,6 +60,14 @@ SS Edmund Fitzgerald, including the load line, the steward's deposition and Raym
 
 ## Tags
 
+**25 December 2026, new list for the new title** (18 tags, 465 of 500 characters with the quotes that YouTube counts):
+
+```
+edmund fitzgerald, edmund fitzgerald wreck, edmund fitzgerald documentary, edmund fitzgerald wreck site, whitefish point edmund fitzgerald, whitefish point, graveyard of the great lakes, lake superior shipwrecks, sunken ships in lake superior, shipwrecks in lake superior, bottom of lake superior, lake superior storm, ss myron, ss john b cowle, great lakes shipwrecks, great lakes shipwrecks documentary, shipwreck documentary, great lakes files
+```
+
+The first list, of 26 November ("we drained the lake" is out, that format is retired):
+
 Paste this into the Tags box (under 500 characters). Every tag except the channel name is a phrase YouTube suggests while typing (checked 26 November).
 
 ```
