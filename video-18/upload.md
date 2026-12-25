@@ -111,7 +111,8 @@ Everything on screen: Library of Congress photographs and newspapers ("No known 
 - Audience: not made for kids. **Altered or synthetic content: Yes** (realistic AI illustrations).
 - Category: Education. Subtitles: upload the file `subtitles-en.srt` (English).
 - **End screen (18:15 to 18:35):** put video 12, "A Lake Superior Shipwreck Full of New Cars. Then the Lake Froze.", in the empty frame on the right, plus Subscribe. The narrator says "the ship full of brand-new cars is on screen now", so it must be this video. Keep the left side clear: the Atlas QR code is there.
-- **Card:** at 4:41 → Link, the Atlas. Message: "The Atlas in this film". Teaser: "She has her own page". The code is on screen at the same moment. No other card before 11:41, where the title is answered.
+- **Card 1, at 4:41:** Link, https://greatlakesfiles.gumroad.com/l/shipwreck-atlas. Title: "Great Lakes Shipwreck Atlas". Message: "The Atlas in this film". Teaser: "She has her own page". The Atlas is on screen from 4:41 to 4:52. No other card before 11:41, where the title is answered.
+- **Card 2, at 16:36 (optional):** the same link, title and message. Teaser: "50 wrecks on one map". The narrator says that the finders keep the exact spot to themselves.
 - **QR code:** at 4:41 (about 11 seconds) and on the end screen.
 
 ## Pinned comment
