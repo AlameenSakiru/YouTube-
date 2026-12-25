@@ -2,7 +2,7 @@
 
 Title: **200 Feet of the Edmund Fitzgerald Are Missing. The Navy Filmed the Rest.** (72 characters). Script: [voiceover-sections.json](voiceover-sections.json), recording document [voiceover-script.docx](voiceover-script.docx).
 
-**Version 5, final (25 December 2026).** 13 chapters, 3,234 words, about 18.7 minutes of voice at 173 words a minute, about 19 and a half minutes of film. An independent reader gave version 2 seven out of ten and version 4 eight ("record it: yes"); an independent checker compared 236 claims with the documents. Everything they found is worked in (list at the end).
+**Version 5, final (25 December 2026).** 13 chapters, 3,257 words, about 18.8 minutes of voice at 173 words a minute, about 19 and a half minutes of film. An independent reader gave version 2 seven out of ten and version 4 eight ("record it: yes"); an independent checker compared 236 claims with the documents. Everything they found is worked in (list at the end).
 
 **Shape:** a search. The count of the pieces changes each time somebody looks (one, two, three, then two and a field), and the film ends on the drawing where the ship is whole. A bar of 729 feet stands in the picture and fills up; the narrator never points at it.
 
@@ -75,6 +75,7 @@ Title: **200 Feet of the Edmund Fitzgerald Are Missing. The Navy Filmed the Rest
 | 26,116 long tons; pellets like marbles | CG 4; Museum |
 | A mark of a shoal on the middle could only be in that field | Our reasoning, from CG 53 and NTSB |
 | **11.** "We were actually on the Edmund Fitzgerald and didn't realize it"; "I think we're in the ship" | FOX, word for word; Minnesota Public Radio tells the same |
+| The crane for the hatch covers and the spare propeller blade not found (the idea came from a viewer of video 17) | NTSB, "Wreckage": "Neither the spare propeller blade nor the hatch cover crane was visible and they have not been located"; both on her deck: CG 5, 95 and 96 |
 | The bell "also missing" | CG 53 |
 | 4 July 1995, armored suit, cut from the ship at the families' request, with its stand; a copy with 29 names in its place; the first one at Whitefish Point, rung every 10 November | Museum; Fitz Online; FOX; WHS |
 | **12.** No approval since 1995; the private expedition of 1994 and the families | MPR; FOX |
