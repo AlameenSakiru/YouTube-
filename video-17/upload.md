@@ -86,7 +86,7 @@ edmund fitzgerald, ss edmund fitzgerald, edmund fitzgerald documentary, edmund f
 
 ## Rights check (23 December)
 
-Everything on screen: the Coast Guard file (National Archives, use unrestricted; it includes one X-ray company form from 1970, page 64), the 1977 and 1978 federal reports, four Library of Congress photographs (Jack Delano 1943, HAER 2000), two CC0 photographs (Gary Todd), the owner's own Flow pictures and our drawings. No music, no TV footage, no other channel's clips; all sounds are made by our tools. The voice needs a paid ElevenLabs plan (the free plan has no commercial licence). Open: the ship's photo in the owner's REPAIRS ORDERED thumbnail.
+Everything on screen: the Coast Guard file (National Archives, use unrestricted; it includes one X-ray company form from 1970, page 64), the 1977 and 1978 federal reports, four Library of Congress photographs (Jack Delano 1943, HAER 2000), two CC0 photographs (Gary Todd), the owner's own Flow pictures and our drawings. No music, no TV footage, no other channel's clips; all sounds are made by our tools. The voice needs a paid ElevenLabs plan (the free plan has no commercial licence). **(25 December: the voice comes from AI33 Pro, now OpenSpeaker; the licence is unclear, see `docs/10-voice-design-prompt.md`.)** Open: the ship's photo in the owner's REPAIRS ORDERED thumbnail.
 
 ## Settings
 

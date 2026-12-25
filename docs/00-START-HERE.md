@@ -25,7 +25,7 @@ Read this first. It hands the Great Lakes Files (GLF) channel over to a new chat
    - **Allowed:** US federal works, anything published before 1929, CC0, CC BY, the owner's Google Flow images, and written permission.
    - **Not allowed:** CC BY-SA/NC/ND, TV footage, other channels' videos, fair use, and anything with an unclear owner.
    - The GSHHG coastline data used in maps so far is LGPL, which is not on the allowed list. **From video 19 on, draw maps with US federal shoreline data (NOAA, USGS):** our rule already allows it, so no decision is needed. Films 1 to 18 and the Atlas keep their GSHHG credit.
-3. `docs/05-script-and-production.md` (script and production), `research/channel-safety-rules.md`, `docs/10-voice-design-prompt.md` (ElevenLabs voice).
+3. `docs/05-script-and-production.md` (script and production), `research/channel-safety-rules.md`, `docs/10-voice-design-prompt.md` (the voice; **the owner uses AI33 Pro, now OpenSpeaker, which gives no clear commercial licence:** see the last part of that file).
 4. **Title shapes:** never more than two of the same shape in a row. Video 14 was "two sentences, event then twist"; video 15 went out as a "why" question, so video 16 is free to use either shape (just not three of one in a row). "We Drained…" is retired.
 5. **Comments:**
    - don't ask commenters questions in replies;

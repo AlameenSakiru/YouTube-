@@ -104,7 +104,7 @@ u boat in lake michigan, lake michigan u boat, uboat lake michigan, submarine la
 
 ## Rights check (24 December)
 
-Everything on screen: Library of Congress photographs and newspapers ("No known restrictions" or printed before 1929), University of Windsor photographs (public domain), the 1917 film from the National Archives, maps from Natural Earth and the U.S. Census Bureau (public domain), the owner's own Flow pictures, and our drawings. No music, no TV footage, no other channel's clips; all sounds are made by our tools. The list with links is in `photos/SOURCES.md`. The voice needs a paid ElevenLabs plan (the free plan has no commercial licence).
+Everything on screen: Library of Congress photographs and newspapers ("No known restrictions" or printed before 1929), University of Windsor photographs (public domain), the 1917 film from the National Archives, maps from Natural Earth and the U.S. Census Bureau (public domain), the owner's own Flow pictures, and our drawings. No music, no TV footage, no other channel's clips; all sounds are made by our tools. The list with links is in `photos/SOURCES.md`. The voice needs a paid ElevenLabs plan (the free plan has no commercial licence). **(25 December: the voice comes from AI33 Pro, now OpenSpeaker; the licence is unclear, see `docs/10-voice-design-prompt.md`.)**
 
 ## Settings
 

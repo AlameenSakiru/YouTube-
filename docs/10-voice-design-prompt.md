@@ -75,3 +75,21 @@ Check: U C (the two letters), Blohm and Voss (BLOHM and FOSS), Gott mit uns (GOT
 ## The two Word files for a recording (from video 18)
 
 The owner wants the voice text and the prompt as Word files. `node tools/build-elevenlabs-doc.js video-NN/voiceover-sections.json video-NN/elevenlabs.json video-NN/elevenlabs-paste.docx video-NN/elevenlabs-prompt.docx` makes both: one holds only the spoken words, so that select all, copy and paste is safe; the other holds the settings, the words to listen for (with the minute they come), and the voice prompt from the top of this page.
+
+## The licence of the voice (25 December 2026)
+
+The owner makes the voice with **AI33 Pro** (ai33.pro), a paid credit service that is now called **OpenSpeaker** (openspeaker.ai). That is not a paid ElevenLabs plan. What the pages say (all opened on 25 December):
+
+- **OpenSpeaker, home page:** "independently operated and is not affiliated with the AI providers named on this site." The audio "may come from OpenSpeaker rather than the provider you selected."
+- **OpenSpeaker, Terms of Service** (last updated 8 September 2026), part 9: "You retain rights you lawfully hold in your input and output." It "does not promise that output is unique, registrable, non-infringing or legally suitable." The word "commercial" does not appear, neither as a permission nor as a ban.
+- **ElevenLabs, Terms:** commercial use only "through a paid subscription plan" (or an authorized reseller); accounts may not be shared.
+- **YouTube Help (2490020):** for monetization, "ensure that you have all the necessary rights to commercially use all visual and audio elements"; with software it depends on "the scope, limitations, and commercial permissions of the license".
+
+**So:** nobody forbids it in writing, and nobody gives the owner a commercial licence either. If YouTube or ElevenLabs asks for proof, there is none.
+
+**What to do:**
+
+1. The owner writes to openspeaker.ai@gmail.com and asks for the permission in writing; keep the answer and the receipts.
+2. From video 19 on: an own plan with a clear licence. ElevenLabs on its website takes 1 credit per character; our scripts have 16,000 to 23,000 characters. Starter ($1 the first month, then $6): 30,000 credits, one film. Creator ($11, then $22): 121,000 credits, five to seven films. Pro ($99): 600,000 credits, one film a day.
+3. Before paying: find out whether the narrator's voice (name, and which library) can be used there too, so that the channel keeps its voice.
+
