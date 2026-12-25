@@ -54,6 +54,14 @@ Whiskey Island mine; Salina Group; Retsof, New York (Wikipedia)
 
 ## Tags
 
+**25 December 2026, new list** (19 tags, 447 of 500 characters with quotes). People now search for the news itself: "morton salt mine water leak", "shut down" and "fairport ohio" are all suggestions today:
+
+```
+salt mine under lake erie, morton salt mine, morton salt mine water leak, morton salt mine shut down, morton salt mine under lake erie, morton salt mine fairport ohio, fairport harbor salt mine, fairport harbor ohio, lake erie salt mines, cleveland salt mine, retsof salt mine collapse, detroit salt mine, goderich salt mine, salt mining, dunkleosteus, lake erie, lake erie documentary, great lakes documentary, great lakes files
+```
+
+The first list:
+
 ```
 lake erie, salt mine, fairport harbor, fairport harbor salt mine, morton salt, salt mine flooding, whiskey island mine, cleveland salt mine, retsof mine, retsof salt mine collapse, michigan basin, salina salt, dunkleosteus, great lakes geology, road salt shortage, ohio road salt, goderich salt mine, Great Lakes Files
 ```
