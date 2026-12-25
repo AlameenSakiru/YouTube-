@@ -76,6 +76,8 @@ A dark room, a projector, a click. Each slide starts as the officer's little dra
 | 11 | The door closes | What the families asked for. 500 metres. No diving, no robots, no sonar, no camera without a licence. Up to $1,000,000, soon $3,000,000 |
 | 12 | The last slide | The talk ends with her first voyage: "This was the EDMUND FITZGERALD on her maiden run on better days." Should anyone ever go back? |
 
+**Changed on 25 December, after the independent reading of videos 15 to 18** (rules in docs/05): no three questions at the start, although chapter 1 above lists them; the slide counter stays in the picture and the narrator never points at it; each part is built round somebody doing something (the officer giving the talk, the sonar man, the ship's dog, the operator at the controls, the diver with six minutes); no "one more" announcements; the end is the last slide itself, not a balanced sentence.
+
 ## Facts and sources
 
 | Fact | Sources |

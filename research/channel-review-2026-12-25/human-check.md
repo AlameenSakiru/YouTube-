@@ -44,3 +44,15 @@ Both were read before use. The first is text only. The second only reads files: 
 | 18 | 7% | 17% |
 
 Video 17 fell back into the choppy style of the first films. Video 19 must not.
+
+## The independent reader: scripts 15 to 18
+
+A reader who had not written the texts, with the humanizer's rules in hand:
+
+- **18: "a person telling a story", with jokes and opinions.** Three small cuts suggested; the film is finished, so they stay.
+- **17: "the best material, the most mannered delivery".** Short verdict lines sound like a crime trailer.
+- **15 and 16: good stories told like a presentation.** Hardly any people in them.
+
+Counted by the reader (15 / 16 / 17 / 18): paragraphs that open with And, But or So 24 / 13 / 26 / 2; paragraphs that end on a quotation 18 / 0 / 12 / 7; suspense by announcement 6 / 7 / 6 / 5; orders to the viewer 8 / 12 / 11 / 2; named people 0 / 0 / 0 / 6.
+
+The six rules that follow from it are in `docs/05-script-and-production.md`, and the ones that can be counted are in `tools/humanizer/check.py`.

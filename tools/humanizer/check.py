@@ -41,7 +41,7 @@ def sents(p):          # a full stop after "No.", "Co.", "St.", "U.S." or an ini
 
 SHAPES = [
     ('says what it is not first', 2, r"\b(?:is|was|are|were|does|did|do|has|have|had|could|would|will|can)(?:n't| not)\b[^.!?\n]{2,90}[.!?;,] (?:It|She|He|They|This|That|But|Instead)(?:'s| is| was| are| were|'re)?\b|(?:^|[.!?] )Not (?:just |only |because |by |from |with |in |a |an |the |on |as )[^.!?\n]{1,70}[.!?]"),
-    ('announces the next line', 1, r"\b(?:here's|here is) (?:the (?:thing|strange|odd|part|problem|twist|catch|question)|what|where|how|why|something)[^.!?\n]{0,60}|there's (?:just |only )?one (?:problem|catch|thing)|but there was one|what happened next|then came the|(?:two|three|a few) honest|to be honest"),
+    ('announces the next line', 1, r"\b(?:here's|here is) (?:the (?:thing|strange|odd|part|problem|twist|catch|question)|what|where|how|why|something)[^.!?\n]{0,60}|there's (?:just |only )?one (?:problem|catch|thing)|but there was one|what happened next|then came the|(?:two|three|a few) honest|to be honest|one more (?:surprise|scare|change|twist|thing|puzzle|question)|(?:the )?strange(?:st)? (?:part|thing|twist)|hold on to (?:it|that)|(?:But|Now|So) look at"),
     ('gives the viewer orders', 4, r"(?:^|[.!?] )(?:Remember|Hold on to|Keep that|Look at|Look closely|Imagine|Picture|Watch|Think about|Now look|Listen)\b[^.!?\n]{0,60}"),
     ('No this. No that.', 0, r"\bNo [^.!?\n]{1,40}[.!?] No [^.!?\n]{1,40}[.!?]"),
     ('three questions in a row', 0, r"[^.!?\n]+\? [^.!?\n]+\? [^.!?\n]+\?"),
@@ -70,6 +70,9 @@ def main(files):
         def say(name, got, limit, ex): print('   %-4s %-34s %3d (limit %d)%s' % ('OK' if got <= limit else 'LOOK', name, got, limit, '' if got <= limit else ': ' + ' | '.join(x.strip()[:70] for x in ex[:6])))
         if len(S) >= 8:
             say('sentences of 1 to 4 words', len(short), round(.08 * len(S)), short); say('paragraphs that end on a punch line', len(close), max(1, round(len(long) / 6)), close); say('three sentences with the same start', len(same), round(2 * k), same)
+        if len(p) >= 20:
+            link = [x for x in p if re.match(r'(And|But|So)\b', x)]; quote = [x[-70:] for x in p if re.search(r'["”][.!?]?$', x.strip())]; first = re.findall(r'[^.!?\n]+\?', ' '.join(t.split()[:260]))
+            say('paragraphs that open And, But, So', len(link), round(.08 * len(p)), link); say('paragraphs that end on a quotation', len(quote), round(.05 * len(p)), quote); say('questions in the opening', len(first), 1, first)
         for name, lim, rx in SHAPES:
             m = [x[0] for x in re.finditer('(' + rx + ')', t, re.M)]; say(name, len(m), round(lim * k) if n > 1500 else min(lim, 1), m)
         if f.endswith('.json') and n > 1500:

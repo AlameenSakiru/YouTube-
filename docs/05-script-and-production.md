@@ -20,11 +20,22 @@ The timings in the template below are for a 12-minute video. For 15 minutes, giv
 
 ## Writing rules
 
-- One idea per sentence. Short sentences are easier to voice and to follow.
+- One idea per sentence. Short sentences are easier to voice and to follow, but not a string of fragments: at most 8% of the sentences have four words or fewer.
 - Put a number or a name in almost every paragraph.
-- Every 60–90 seconds, open a new question before you close the last one.
+- Keep one thing open at all times, but let the story do it. Don't announce it ("here's the strangest part", "one more surprise", "hold on to that").
 - Cut any paragraph that does not move the story forward.
 - Read the script aloud before recording. Rewrite anything you stumble on.
+
+### Rules from the independent reading of videos 15 to 18 (25 December 2026)
+
+A reader who had not written them found the same moves in all four: an odd fact, three questions and a "So" line to open; short verdicts to close a paragraph; a balanced pair and "is on screen now" to end. Video 18 was the best, because people act in it, not reports. For the next scripts:
+
+1. A paragraph ends on a short line only if that line adds a fact. At most three punch lines in a film.
+2. Never announce a surprise, a puzzle or "one more" thing. Tell it.
+3. Build each part round a person doing or saying something (a living person by role, a historical one by name where the record allows it).
+4. No list of questions at the start, and no device that comes back in every chapter (the ballot, the arrows, the form, the clock). A device may be in the picture without the narrator pointing at it.
+5. Name a source once in each part, and again only where sources disagree. No quotation as the last line of a paragraph, unless it is the best line there.
+6. End on something the viewer can see. Keep the dry jokes and the honest admissions ("we couldn't settle why"): they are the most human lines.
 
 ### Does it sound like a person? (from 25 December 2026)
 
