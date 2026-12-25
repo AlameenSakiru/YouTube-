@@ -1,0 +1,88 @@
+# Which of our videos look like the same template?
+
+**Checked on 25 December 2026** for the owner, who wanted to remove or hide videos that look generic. All 17 public videos and video 18 (scheduled for tonight).
+
+## Answer
+
+**Remove nothing.** One pair really looks like one template: videos 4 and 5 ("We Drained..."). The fix is a new title and thumbnail for video 5, not hiding it. If one video ever has to go, it is video 5, never video 4 or 3.
+
+**More urgent than templates:** the live descriptions of videos 3, 4 and 5 (see "What to fix").
+
+## The rule
+
+YouTube Help, [channel monetization policies](https://support.google.com/youtube/answer/1311392?hl=en), opened 25 December 2026:
+
+- "Generic or repetitive content includes content that looks like it's made with a template, or that may feel repetitive to viewers after watching several videos in a row from the same channel."
+- "We know many channels create content that follows a similar pattern. What's important is that the substance of each video should be materially varied."
+- Allowed: "Same intro and outro for your videos, but the bulk of your content is different."
+- Not allowed: "Image slideshows, templated storylines, or scrolling text with minimal or no narrative", and AI content "made with generic or unoriginal templates giving the impression of mass production".
+- It is judged on the whole channel. Reviewers may look at the main theme, the most viewed videos, the newest videos, the biggest share of watch time, titles, thumbnails, descriptions and the About section.
+
+The channel was accepted into the Partner Program by 16 December 2026, when videos 3 to 7 were already public.
+
+## What was compared
+
+- **Scripts:** every six-word phrase in all 153 pairs of the 18 scripts (`script-pairs.csv`).
+- **Structure:** chapters, opening, ending, votes and guesses.
+- **Look:** the public thumbnail and three public frames of each video, plus our own edit settings. The finished files of videos 1 to 10 are not stored here.
+- **Titles and live descriptions** (descriptions of videos 3 to 17; YouTube's public feed shows only the last 15).
+- **Not checked:** the hidden tags. They can only be seen in Studio.
+
+## What was found
+
+| Group | What is the same | What is different | Verdict |
+|---|---|---|---|
+| **4 and 5** | Title pattern, the "drain the lake" idea, the depth gauge, the thumbnail (drained lake bed, rusty ship, yellow number), "let the water back", the question at the end. 137 shared phrases, the most of any pair, but only 6.9% of the script | The place, the ships, the stories | **The only real look-alikes.** New title and thumbnail for 5 |
+| 3, 6, 7 (and 4, 5) | Caption and label style; a guess or suspects, then "your verdict" at the end | The ships and stories. 6 and 7 share 0.3% of their words, what 3 shares with 4 and 5 is mostly the channel's greeting and the "like and subscribe" lines | Keep |
+| 8 | The label style of 4 to 7 | A salt mine under a lake, no vote, no captions | Keep |
+| 13 and 14 | The same dark text cards | Not one shared phrase | Keep |
+| 1, 2, 9, 10, 11, 12, 15, 16, 17, 18 | Nothing that matters | Each has its own look | Keep |
+
+The median pair of scripts shares no six-word phrase at all.
+
+**One more thing that repeats:** three pictures of the *Fitzgerald* in the storm (video 3's pictures 040, 059 and 062) appear in videos 3, 5, 11 and 17. Borrowed pictures are 11% of video 5's shots, 13% of video 11's and 12% of video 17's. Video 19 is about the *Fitzgerald* again, so it gets new pictures.
+
+## Every video
+
+Views on 25 December, 05:02 UTC. "Per day" is the last 24 hours.
+
+| # | Video | Views | Share of all | Per day | Advice |
+|---|---|---|---|---|---|
+| 1 | Lake Michigan tsunami | 701 | 0.1% | 7 | Keep |
+| 2 | Buffalo's deadliest disaster | 924 | 0.1% | 4 | Keep |
+| 3 | Something About the Fitzgerald's Wreck | 123,232 | 18.1% | 76 | Keep. **Fix the description today** |
+| 4 | We Drained the Water Under the Mackinac Bridge | 415,478 | 61.2% | 1,077 | Keep, never hide. New description |
+| 5 | We Drained the Fitzgerald's Graveyard | 11,176 | 1.6% | 16 | Keep. **New title and thumbnail**, new description |
+| 6 | A Ship Vanished in Lake Superior in 1913 | 18,940 | 2.8% | 21 | Keep. Delete the quote mark |
+| 7 | A Freighter Sank Near the Mackinac Bridge | 10,056 | 1.5% | 11 | Keep. Delete the quote mark |
+| 8 | Ohio's salt mine | 5,287 | 0.8% | 14 | Keep |
+| 9 | A Robot Reached the Very Bottom | 1,691 | 0.2% | 1 | Keep |
+| 10 | A Ship From 1894 | 36,529 | 5.4% | 259 | Keep |
+| 11 | The Last Ship to Talk to the Fitzgerald | 4,580 | 0.7% | 30 | Keep |
+| 12 | A Shipwreck Full of New Cars | 39,018 | 5.7% | 683 | Keep |
+| 13 | The Shipwreck That Proved Two Survivors Right | 612 | 0.1% | 17 | Keep |
+| 14 | They Couldn't Read Her Name | 6,573 | 1.0% | 130 | Keep |
+| 15 | Niagara Falls Turned Off | 388 | 0.1% | 19 | Keep |
+| 16 | A Hidden Current Near the Mackinac Bridge | 280 | 0.0% | 34 | Keep |
+| 17 | What the Coast Guard Found | 3,658 | 0.5% | 3,331 | Keep |
+
+**What hiding would cost.** Videos 3 to 7, the group with the most in common, are 85% of all views. Videos 3 and 4 alone are 79%. Eight films end by sending viewers to video 3 or 4 (6, 7, 8, 9, 11, 15, 16, 17). Video 4's narrator announces video 5 ("next, we're going to drain the Graveyard of the Great Lakes"), so hiding video 5 would leave that promise empty.
+
+**Weak videos do not need hiding either.** YouTube's [performance FAQ](https://support.google.com/youtube/answer/141805?hl=en), on whether one weak video hurts the channel: "What matters is how viewers reply to each video when it's recommended to them."
+
+## What to fix
+
+Paste-ready in `Fixes for five older videos.docx`.
+
+1. **Video 3, hashtags.** The live description carries #TrueCrime, #FuneralReport and #ConsumerForensics. They were never in our sheet and have nothing to do with the film. [YouTube's hashtag rule](https://support.google.com/youtube/answer/6390658?hl=en): "Misleading or unrelated hashtags may result in the removal of your video or playlist." This is our second-best video.
+2. **Videos 3, 4 and 5: the sources are missing, and video 3 has no AI note.** The channel's About section says "the sources are listed in every video description" and "Every video says so" about AI pictures. Reviewers read the About section.
+3. **Videos 3 to 7 start with a stray quote mark** (`"The Edmund Fitzgerald is No. 1...`).
+4. **Video 5:** title "The Other Ships Lost in the Edmund Fitzgerald's Graveyard" (57 characters), thumbnail `video-05/thumbnails/thumb-2-20-hours.jpg`. The captain of the *Myron* held on to the floating roof of his pilothouse for twenty hours: the film tells it at 3:27.
+
+The new descriptions are the live ones plus the missing parts. They also bring the Atlas link in front of YouTube's "more" and add two links to other films.
+
+## For the next films
+
+- Our newest videos matter as much as the old ones to a reviewer. Every new film keeps its own shape and look. This counts double if we publish every day.
+- No picture in more than two films.
+- After publishing, compare the live description with our sheet: sources, AI note, hashtags.

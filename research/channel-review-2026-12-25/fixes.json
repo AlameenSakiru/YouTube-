@@ -1,0 +1,62 @@
+{
+ "title": "Fixes for five older videos",
+ "intro": "In YouTube Studio, open Content, click the video, make the change, then click Save. Copy the grey boxes exactly as they are. Do video 3 first.",
+ "parts": [
+  {
+   "h": "Video 3: Something About the Edmund Fitzgerald's Wreck No Longer Makes Sense",
+   "steps": [
+    "Delete the whole description and paste the box below. Three hashtags in the old one had nothing to do with the film, and the sources and the AI note were missing.",
+    "Click Show more and look at Tags. If you see true crime, funeral report or consumer forensics there, delete them.",
+    "Check that Altered content is set to Yes.",
+    "Leave the title and the thumbnail as they are."
+   ],
+   "boxes": [
+    {
+     "label": "Description for video 3",
+     "file": "video-03-description.txt"
+    }
+   ]
+  },
+  {
+   "h": "Video 4: We Drained the Water Under the Mackinac Bridge. Here's What Was Hidden",
+   "newPage": true,
+   "steps": [
+    "Delete the whole description and paste the box below. It adds the sources and links to two of your other films.",
+    "Leave the title and the thumbnail as they are. This is your best video."
+   ],
+   "boxes": [
+    {
+     "label": "Description for video 4",
+     "file": "video-04-description.txt"
+    }
+   ]
+  },
+  {
+   "h": "Video 5: We Drained the Edmund Fitzgerald's Graveyard. Here's What Was Hidden.",
+   "newPage": true,
+   "steps": [
+    "Paste the new title, so it no longer copies video 4.",
+    "Upload the new thumbnail: thumb-2-20-hours.jpg.",
+    "Delete the whole description and paste the box below."
+   ],
+   "boxes": [
+    {
+     "label": "New title for video 5",
+     "text": "The Other Ships Lost in the Edmund Fitzgerald's Graveyard"
+    },
+    {
+     "label": "Description for video 5",
+     "file": "video-05-description.txt"
+    }
+   ]
+  },
+  {
+   "h": "Videos 6 and 7: delete one character",
+   "steps": [
+    "Open the description of A Ship Vanished in Lake Superior in 1913. It Was Found 100 Years Later.",
+    "Delete the quote mark at the very start, before the word The. Save.",
+    "Do the same for A Freighter Sank Near the Mackinac Bridge. Her Captain Took the Blame."
+   ]
+  }
+ ]
+}

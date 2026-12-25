@@ -32,6 +32,8 @@ All the research rules in one place (collected 18 December 2026 from the channel
 17. **The title and thumbnail must be true, and the video must deliver them.** No shock that the film does not back ("what they found will shock you").
 18. **Tags only for what is in the video.** No other channels' names, no popular but unrelated topics.
 19. **Vary the format and the title shape:** never more than two in a row of either. "We Drained..." is retired (another channel's format).
+    - **No picture in more than two films** (the storm pictures of the *Fitzgerald* are in four: videos 3, 5, 11 and 17).
+    - **After publishing, compare the live description with our sheet:** the sources, the AI note and the hashtags must be there, because the channel's About section promises them. Hashtags only for what is in the film: YouTube may remove a video for unrelated ones. (Lessons of 25 December, `research/channel-review-2026-12-25/review.md`.)
 
 ## 5. Choosing a topic
 
