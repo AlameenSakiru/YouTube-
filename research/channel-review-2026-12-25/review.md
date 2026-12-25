@@ -150,4 +150,4 @@ Check with `python3 -I tools/monitor/live_texts.py research/channel-review-2026-
 | Wreck lists in the sources of 10 and 12 | Half true: wisconsinshipwrecks.org is not a hobby list, it is the state's own record (Wisconsin Historical Society and Sea Grant); our line for video 10 did not say so | The line for video 10 names the Society; video 12 already did, beside the newspapers of 1929 and the federal inquiry |
 | Video 1: seven or eight dead | True, and rule 6 says that a disputed number never goes in a title | New title: The Lake Michigan Tsunami That Hit Chicago on a Calm, Sunny Morning |
 
-Live on 25 December, 12:55 UTC: video 1's new title and video 13's new thumbnail. Still to paste: the last chapter names of 6, 7 and 5, and one line in 10.
+Live on 25 December, 12:55 UTC: video 1's new title and video 13's new thumbnail. The new chapter names of 5, 6 and 7 and the line in 10 followed at 12:57 UTC, checked word for word. **The whole list is done; only Gumroad is left.**
