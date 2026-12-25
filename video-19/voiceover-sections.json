@@ -2,7 +2,7 @@
  "video": 19,
  "title": "200 Feet of the Edmund Fitzgerald Are Missing. The Navy Filmed the Rest.",
  "folder": "video-19/voice",
- "voice": "Your own narrator, the same voice as videos 10 to 18. This film is a search with a tape measure: calm, exact and curious, with a dry smile in three places (the dog, the two digits, the duke). Slow and quiet for the windows, the bell and the last drawing.",
+ "voice": "Your own narrator, the same voice as videos 10 to 18. This film is a search with a tape measure: calm, exact and curious, with a dry smile in two places (the dog and the two digits). Slow and quiet for the windows, the bell and the last drawing.",
  "pronNote": "These are the words an AI voice is most likely to say wrong. If a word comes out wrong, type it the way the last column shows and record that part again.",
  "pron": [
   [
@@ -11,19 +11,24 @@
    "Curve Three"
   ],
   [
-   "brittle, brutal",
-   "BRIT-ul, BROO-tul: two clearly different words",
-   "brittle, brootal"
+   "N T S B",
+   "the four letters, one by one",
+   "N.T.S.B."
   ],
   [
-   "ductile, ducal",
-   "DUK-tul, DOO-kul: two clearly different words",
-   "duck-tile, dook-ul"
+   "McSorley",
+   "mik-SOR-lee",
+   "Mick Sorley"
   ],
   [
    "Barrow",
    "BA-roh",
    "Barro"
+  ],
+  [
+   "Wilfred Sykes",
+   "WIL-frid SIKES (rhymes with bikes)",
+   "Wilfred Sikes"
   ],
   [
    "Cousteau",
@@ -49,6 +54,11 @@
    "Woodrush",
    "WOOD-rush",
    "Wood-rush"
+  ],
+  [
+   "brutal fracture",
+   "BROO-tul: it must NOT sound like \"brittle\"",
+   "brootal fracture"
   ]
  ],
  "done": [
@@ -59,47 +69,47 @@
  "sections": [
   {
    "title": "Five hundred and twenty-nine feet",
-   "dir": "Plain and close, like somebody reading a tape measure. Leave a small stop after each number. The hockey rink is friendly. The last two sentences are quiet.",
+   "dir": "Plain and close, like somebody reading a tape measure. Leave a small stop after each number. The hockey rink is friendly. The last paragraph is quiet and slow.",
    "paras": [
     "The Edmund Fitzgerald was seven hundred and twenty-nine feet long. When the United States Navy sent a camera down to her, it found five hundred and twenty-nine.",
-    "That was in May of nineteen seventy-six, six months after she sank. Her bow was standing in the mud, five hundred and thirty feet down in Lake Superior. There were two hundred and seventy-six feet of it. A little way off lay her stern, upside down, and that was two hundred and fifty-three. One of the two federal reports has a phrase for what wasn't there. \"A missing two-hundred-foot midship portion.\"",
-    "Two hundred feet is the length of a hockey rink, and she was almost as wide as one. So picture a rink made of steel, nearly forty feet high, and a camera that goes looking for it on the floor of a lake, and comes back without it.",
-    "Nobody took it, and nobody is hiding it. The steel is still down there. But an early drawing of this wreck, made from sonar, shows the middle of the ship lying right behind the bow, in one piece. When the camera got there, it wasn't. This is how they went looking for it, and where it turned out to be.",
-    "Twenty-nine men were lost with her. This is their grave, and we'll treat it like one."
+    "That was in May of nineteen seventy-six, six months after she sank. Her bow was standing in the mud at the bottom of Lake Superior. It measured two hundred and seventy-six feet. A little way off lay her stern, upside down, and that was two hundred and fifty-three. The rest is what one of the two federal reports calls \"a missing two-hundred-foot midship portion\" of the ship.",
+    "Two hundred feet is the length of a hockey rink, and she was almost as wide as one. So picture a rink made of steel, nearly forty feet high, and then picture losing it on the floor of a lake.",
+    "The steel is still down there. Nobody has ever taken it away. But an early drawing of this wreck, made from sonar, shows the middle of the ship lying right behind the bow, in one piece. When the camera got there, it wasn't. This is how they went looking for it, and where it turned out to be.",
+    "The Fitzgerald went down in a storm, on the tenth of November, nineteen seventy-five, with her captain, Ernest McSorley, and the twenty-eight men who sailed with him. This is their grave, and we'll treat it like one."
    ]
   },
   {
    "title": "Not the sonar operator",
-   "dir": "A storyteller's pace. \"It notices iron\" is dry. The marble is a small magic trick: do it slowly. The dog gets a real pause before it, and no laugh in the voice.",
+   "dir": "The first paragraph is serious. \"It notices iron\" is dry. The marble is a small magic trick: do it slowly. The dog gets a real pause before it, and no laugh in the voice.",
    "paras": [
-    "The search began with a plane. On the fourteenth of November, four days after the storm, the Navy flew over the lake with an instrument made for finding submarines. It notices iron. Seventeen miles from Whitefish Point, it noticed a great deal of iron, all in one place. The official report calls it \"a strong single magnetic contact,\" and says there was a little oil on the water.",
+    "On the night of the thirteenth of November, three days after the storm, the search for the men was suspended. The next day, a Navy plane went out to look for the ship. It carried an instrument made for finding submarines. It notices iron. Seventeen miles from Whitefish Point, it noticed a great deal of iron, all in one place. The official report calls it \"a strong single magnetic contact,\" and says there was a little oil on the water.",
     "So the first time anybody looked, there was one thing down there.",
-    "That same day, a Coast Guard cutter called the Woodrush began towing a sonar back and forth over the spot. The best explanation of that sonar we've come across is in the ship's own file, at the National Archives. It's the script for a slide show, sixteen typed pages, and we suppose that somebody from the Coast Guard used to read it out beside a projector. There's no name on it, and no date, and the slides are gone. But next to the words, somebody has drawn every one of them in pen. That's seventy-six little pictures, in seventy-six little boxes. Everything marked FILE in this film is real. Everything marked ILLUSTRATION is ours.",
-    "This is how it explains the sonar. Lay a flashlight on the floor, and put a marble in front of it. Now look straight down, at the shadow, and describe the marble.",
-    "It took them half a day. The picture was poor, because the weather was, but now there were two things down there. They were large, they were close together, and each of them was about three hundred feet long.",
-    "One of the slides shows somebody leaning over the sonar set. \"This is not the sonar operator,\" says the script. It was the ship's mascot, who was \"quite fascinated by the sounds of the sonar pings.\" We've spent some time on this drawing, and we're fairly sure it's a dog."
+    "That same day, a Coast Guard cutter called the Woodrush began towing a sonar back and forth over the spot. Sonar is hard to explain, and the best try we've come across is in the ship's own file, at the National Archives. It's the typed script of a Coast Guard slide show. The slides are gone, but beside the words there's a little pen drawing of each one. In this film, those are marked FILE. The pictures marked ILLUSTRATION are ours.",
+    "Lay a flashlight on the floor, it says, and put a marble in front of it. Now look straight down, at the shadow, and describe the marble.",
+    "Half a day later, the Woodrush had found her. The picture was poor, because the weather was, but now there were two things down there. They were large, they were close together, and each of them was about three hundred feet long.",
+    "One of those drawings shows somebody leaning over the sonar set. \"This is not the sonar operator,\" says the script. It was the ship's mascot, who was \"quite fascinated by the sounds of the sonar pings.\" We've spent some time on this drawing, and we're fairly sure it's a dog."
    ]
   },
   {
    "title": "Three pieces",
    "dir": "Curious and unhurried. Slow down for the sketch, piece by piece. \"And nothing was missing\" is simply a fact. The Atlas lines are friendly and quick.",
    "paras": [
-    "The Coast Guard's board of inquiry wanted a better look, so a week later the Woodrush went out again, this time with a sonar man from a company in Virginia. For three days, in heavy wind and seas, they towed the thing past the wreck, eighty times.",
-    "He took the recordings home, and his company built a model. It was a small one, of a broken ship on a lake bed. They wanted to know whether a wreck lying like that would throw shadows like these.",
-    "Then the board asked him to draw what he thought was there, and this is the slide. The bow is here, pointing toward Whitefish Point, which is where she'd been trying to get to. The stern is over here. And close behind the bow, between the two of them, there's a third piece, with straight sides. That's the middle of the ship.",
+    "The Coast Guard wanted a better look, so a week later the Woodrush went out again, this time with a sonar man from a company in Virginia. For three days, in heavy wind and seas, they towed the thing past the wreck, eighty times.",
+    "Back home, his company built a model. It was a small one, of a broken ship on a lake bed, and they used it to check that they were reading the shadows right.",
+    "Then he drew what he thought was there, and this is the slide. The bow is here, pointing toward Whitefish Point, which is where she'd been trying to get to. The stern is over here. And close behind the bow, there's a third piece, with straight sides. That's the middle of the ship.",
     "The third time anybody looked, there were three things down there, and nothing was missing.",
-    "The place is just inside Canadian water. It's on the wall map of our Great Lakes Shipwreck Atlas, and she has a page of her own in there, like every other ship on that map. The link is right under this video."
+    "The Fitzgerald has a page in our Great Lakes Shipwreck Atlas, and her place is marked on the wall map. The link is right under this video."
    ]
   },
   {
    "title": "The ultimate witness",
-   "dir": "A courtroom calm. Let \"The vessel itself\" stand alone. The four ways are quick and practical, until the divers: then slower. The last sentence is quiet and firm.",
+   "dir": "A courtroom calm. Let \"The vessel itself\" stand alone. The four ways are quick and practical, until the divers: then slower. The last two sentences are quiet and firm.",
    "paras": [
-    "On the thirteenth of December, in Cleveland, Rear Admiral Winford Barrow stopped the hearings. His board had listened to forty-five witnesses. There were officials from the company, and sailors who had served in her, and people who had loaded her. Not one of them had seen her go.",
+    "On the thirteenth of December, in Cleveland, Rear Admiral Winford Barrow stopped the hearings. The Coast Guard had listened to forty-five witnesses. There were officials from the company, and sailors who had served in her, and people who had loaded her. Not one of them had seen her go.",
     "There was still an \"ultimate witness\" to be heard, he told reporters. \"The vessel itself.\"",
     "In the spring, the Navy's cameras would go down to her. They would look at her plates and her hatches, and they would find out, the Associated Press reported, \"exactly how many pieces the Fitzgerald broke into.\" The sonar said two, or maybe three.",
-    "How do you question a ship that's five hundred and thirty feet down? The board had thought of four ways to do it, and the slide show goes through them.",
-    "They could lower a camera on a line. That was cheap, but they wouldn't know what they had photographed until it was over. They could send a small submarine, with two or three people in it. But then they'd need a second one, standing by to rescue the first. They could send divers. A diver could work down there for about twenty minutes, and after that he'd have to rest in a diving bell for about four hours. If he got caught in the wreck, they probably couldn't save him. The board, said the experts, \"should be prepared to lose at least one diver.\" Or they could send a machine, with nobody in it.",
+    "But how do you question a ship at the bottom of Lake Superior? The slide show goes through the four ways they had thought of.",
+    "They could lower a camera on a line. That was cheap, but they wouldn't know what they had photographed until it was over. They could send a small submarine, with two or three people in it. But then they'd need a second one, standing by to rescue the first. They could send divers. A diver could work down there for about twenty minutes, and after that he'd have to rest in a diving bell for about four hours. If he got caught in the wreck, they probably couldn't save him. The experts said that they \"should be prepared to lose at least one diver.\" Or they could send a machine, with nobody in it.",
     "Twenty-nine men had died already. They sent the machine."
    ]
   },
@@ -108,12 +118,12 @@
    "dir": "Friendly and a little amused. The bomb and the parachute are told dryly, as if it happens every day. Then slower and lower in the mud. A long beat before \"Edmund Fitzgerald.\" The subscribe line is light.",
    "paras": [
     "It was a robot, and the Navy owned it. It was called CURV Three, and you say it like the curve in a road. Think of an open metal frame, about as long as a car, with lamps, motors, two television cameras and a mechanical arm. A cable ran from the robot up to the Woodrush, and into a van that stood on her deck. In the van there was a chair. And the man in the chair, the slide show says, was the man who had come up with the idea in the first place.",
-    "The first one was built to pick up practice torpedoes from the sea floor, and over the years these robots fetched hundreds of them. One of them also fetched a hydrogen bomb. In nineteen sixty-six, two American planes had collided over the coast of Spain, and the bomb was lying at the bottom of the Mediterranean. On its last dive, the robot got tangled up in the bomb's parachute, and couldn't get out. So they pulled up the two of them together.",
+    "The first of these robots was built to pick up practice torpedoes from the sea floor. In nineteen sixty-six, it was sent to fetch a hydrogen bomb. Two American planes had collided over the coast of Spain, and the bomb was lying at the bottom of the Mediterranean. On its last dive, the robot got tangled up in the bomb's parachute, and couldn't get out. So they pulled up the two of them together.",
     "On the twentieth of May, nineteen seventy-six, its younger brother went down in Lake Superior.",
     "The man in the chair had a sonar screen on his left, and controls for forward, for back, and for down. He didn't need one for up. The robot was built to float, so whenever he let go, it rose.",
     "The mud was the trouble. Every time the robot moved, the lake bed came up around it, and there was less to see. But on that first day, there were letters in the light, and they were upside down. Edmund Fitzgerald. Above that, her home port, upside down as well. Milwaukee.",
-    "Until then, the board could only say that this was \"very probably\" the Fitzgerald. Now somebody had read it off her stern.",
-    "They made twelve dives in nine days, and they came home with more than eight miles of videotape. The Coast Guard says there were eight hundred and ninety-five photographs as well. The National Transportation Safety Board, which wrote the other report, says nine hundred and eighty-five. Somebody has swapped two digits, and we can't tell you who. If you like history with the mistakes left in, subscribe. We find a lot of them."
+    "Until then, the Coast Guard could only say that this was \"very probably\" the Fitzgerald. Now somebody had read it off her stern.",
+    "They made twelve dives in nine days, and they came home with more than eight miles of videotape. The Coast Guard's report says there were eight hundred and ninety-five photographs as well. The other report, by the National Transportation Safety Board, says nine hundred and eighty-five. Somebody has swapped two digits, and we can't tell you who. If you like history with the mistakes left in, subscribe."
    ]
   },
   {
@@ -121,86 +131,85 @@
    "dir": "A slow walk from the front of the ship to the torn edge. Exact and quiet. After the spray bottle, say nothing for two full seconds. \"Before it gets to nine, it stops\": and you stop too.",
    "paras": [
     "Her bow stands almost upright, leaning about fifteen degrees, and it has dug itself in. You can read how deep from the numbers on her side, the ones that show how low a ship is floating. When she left the dock at Superior, the water at her bow stood at twenty-seven feet, two inches. The mud stands at twenty-eight. She's sitting in the lake bed about as deep as she used to sit in the lake.",
-    "Above that is the pilothouse. At the front, the windows are broken, and the glass that's left in them points inward. Something hit them from outside. At the back of the same room, the glass was blown from the inside out. The slide show gives both of those facts, and adds nothing. Neither will we.",
-    "There's an official list, though, of the things that were found floating after the storm. The oars are on it, and the life rings, and a wooden stool. Number eighteen is \"one plastic spray bottle, white, marked Pilothouse Window.\"",
-    "Behind the pilothouse comes the deck, with the hatches where the cargo went in. There were twenty-one, numbered from the front. The cover of hatch one is lying inside the hatch, buckled, as if something had pressed it in from above. The robot went in as well. In one slide you can see part of its own white arm. It was sitting on iron ore, which had run forward and filled up the front of the hold.",
-    "Hatches three and four are under the mud. In hatch six, a cover is standing on its end. These covers weighed about seven tons apiece. One was found a short way off, folded to a right angle, like a birthday card.",
+    "Above that is the pilothouse. At the front, the windows are broken, and the glass that's left in them points inward. Something hit them from outside. At the back of the same room, the glass was blown from the inside out. The slide show says no more than that.",
+    "There's an official list of the things that were found floating after the storm. The oars are on it, and the life rings, and a wooden stool. Number eighteen is \"one plastic spray bottle, white, marked Pilothouse Window.\"",
+    "Behind the pilothouse comes the deck, with the hatches where the cargo went in. There were twenty-one, numbered from the front. The cover of hatch one is lying inside the hatch, buckled, as if something had pressed it in from above. The robot went in as well. One slide shows part of its own white arm, and iron ore. The ore had run forward, and filled up the front of the hold, and the robot was sitting on it.",
+    "In hatch six, a cover is standing on its end. These covers weighed about seven tons apiece. One was lying a short way off, folded to a right angle.",
     "Then the deck starts to climb. Near hatch seven, the steel has been bent upward, and it keeps on rising, past seven, and past eight. Before it gets to nine, it stops."
    ]
   },
   {
    "title": "The wrong way up",
-   "dir": "Matter of fact, a little lower. The shoal question is a real question, so ask it honestly. The list of what ought to be there builds slowly, and the sketch comes back at the end.",
+   "dir": "Matter of fact, a little lower. The shoal question is a real question, so ask it honestly. The gap builds slowly, and the sketch comes back at the end.",
    "paras": [
-    "A hundred and seventy feet away, everything is upside down. The cabins at the back of the ship are underneath, buried in the mud. What you can see is her bottom, with the rudder and the propeller on top, standing up in the open water. Neither of them is damaged, and the rudder is straight.",
-    "The robot went over that bottom very closely. The board was wondering if she had touched a shoal that afternoon, near Caribou Island, and rock leaves marks. There were a couple of dents. But there wasn't one scrape or gouge, says the Safety Board, on any part of her bottom that could be seen.",
+    "Not far away, everything is upside down. The cabins at the back of the ship are underneath, buried in the mud. What you can see is her bottom, with the rudder and the propeller on top, standing up in the open water. Neither of them is damaged, and the rudder is straight.",
+    "The robot went over that bottom very closely. The Coast Guard was wondering if she had touched a shoal that afternoon, near Caribou Island, and rock leaves marks. There were a couple of dents. But there wasn't one scrape or gouge on any part of her bottom that could be seen.",
     "That's the trouble, though. The stern is the only place where her bottom can be seen. The bow has sunk into the mud up to her waterline. And as for the middle, somebody would have to find it first.",
-    "The plates run on for two hundred and fifty-three feet, and then they end in a torn edge, twelve or fifteen feet high. One report puts that break just in front of hatch eighteen. The other one puts it just behind.",
-    "So now we know what ought to be lying in the gap. Hatches nine to seventeen, or maybe eighteen. That makes nine or ten openings in the deck, with the holds under them, and the sides of the ship, and two long passages below the deck, where the crew could walk from one end of her to the other without going out in the weather. On the sketch, all of that was one block, with straight sides."
+    "The plates of the stern run on for two hundred and fifty-three feet, and end near hatch eighteen, in a torn edge about twice as high as a man.",
+    "So that's the gap. It starts at hatch nine, and it ends somewhere near hatch eighteen. There ought to be nine or ten hatches in it, with the holds under them, and the sides of the ship. And there ought to be two long passages, just below the deck, where the crew could walk from one end of her to the other without going out in the weather. On the sonar man's drawing, all of that was one block, with straight sides."
    ]
   },
   {
    "title": "Number eleven",
-   "dir": "The heart of the film. Flat and careful through the wreckage. Then a pattern, and the voice wakes up. A full stop before and after \"Eleven.\" The arithmetic that follows is quiet wonder, not triumph.",
+   "dir": "The heart of the film. Flat and careful through the wreckage. \"It didn't look like a ship anymore\" is quiet. Then a pattern, and the voice wakes up. A full stop before and after \"Eleven.\"",
    "paras": [
-    "There wasn't a block. There was a field of torn metal, between the two halves and out to both sides, some two hundred feet across. There was heavy plate in it, twisted out of shape, and big mounds of mud, with iron ore on them and in them. One picture shows a piece of that passage under the deck.",
+    "There wasn't a block. There was a field of torn metal, between the two halves and out to both sides. There was heavy plate in it, twisted out of shape, and big mounds of mud, with iron ore on them and in them. One picture shows a piece of that passage under the deck.",
     "The investigators tried to go through it in some kind of order. The report says there wasn't any to find. With most of it, they couldn't even tell what part of the ship it had come from.",
-    "The sonar had been right that there was something in that place. It just wasn't one thing. The slide show puts it very plainly. What the sonar had taken for one piece \"was actually an area of debris,\" and about a third of the ship was in it.",
-    "Then, close beside the stern, the camera came to something that did have an order. Three hatch frames were lying there, in a row, the same distance apart. They'd been torn out of the ship, and they were damaged, but they were still in line, just as they had been on her deck. They still had their clamps on. And one of them had a number.",
+    "The sonar had been right that there was something in that place. But what it had taken for one piece \"was actually an area of debris,\" the slide show says, \"badly distorted and broken up,\" and a good deal of it was under the mud.",
+    "So the Navy had filmed the missing part of the Edmund Fitzgerald, too. It didn't look like a ship anymore.",
+    "Then, close beside the stern, the camera came to something that did have an order. Three hatch frames were lying there, in a row, the same distance apart. They'd been torn out of the ship, and they were damaged, but they were still in line, just as they had been on her deck. And one of them had a number.",
     "Eleven.",
-    "She had twenty-one hatches. There were ten in front of that one, and ten behind it. In that whole field of wreckage, the one piece that anybody could put a number to came from the exact middle of the ship."
+    "She had twenty-one hatches. There were ten in front of that one, and ten behind it. In that whole field of wreckage, the one piece that anybody could put a number to was the middle one."
    ]
   },
   {
-   "title": "How she came apart",
-   "dir": "Explain it with your hands. Slow for the two numbers, faster for the marbles, and then stop on \"under the stern.\"",
+   "title": "Two stories",
+   "dir": "Fair to both sides. The first story is told with respect: these were people who knew the lake. The broken plate and the stretched steel are a small lesson, clear and simple.",
    "paras": [
-    "How does the middle of a ship go to pieces, when both of her ends hold together?",
-    "Nobody saw it, and both reports admit that they can't be sure. But the Coast Guard's board did set down what it believed. All that day, water had been getting into her cargo hold, and she'd been floating lower and lower, with her bow down. Then the bow went into a wall of water, and didn't come up again.",
-    "Two of her numbers matter here. The lake is five hundred and thirty feet deep in that place, and the ship was seven hundred and twenty-nine feet long. If you could stand her on end, a hundred and ninety-nine feet of her would stick out of the water. We're not saying that she went down like that. But she was long enough to touch the bottom with one end, while the other was still not far below the waves.",
-    "It was over in \"a matter of seconds,\" the board believed. Twenty-six thousand tons of iron ore, in pellets about the size of marbles, ran downhill toward the bow. That's what the robot was sitting on, in hatch one. The bow plowed into the lake bed. The middle, both reports say, \"disintegrated.\" And the stern, with its cargo gone, rolled over, rode up onto what was left, and came to rest on top of it.",
-    "That's where the two hundred feet are. Some of it is lying between the two halves, and some beside them. And if the board was right, the rest of it is under the stern.",
-    "Neither report says why it was the middle that broke up, and not the ends. You can see something, though, in the way she was built. The front of the ship and the engine room at the back were closed off by watertight walls. Between them was the cargo space, more than five hundred feet of it, with a row of big openings along the top, and only two walls across the inside, which weren't watertight at all. We can't prove that this is the reason. It's our reading, and not theirs."
+    "How does the middle of a ship go to pieces, when both of her ends hold together? Nobody saw it happen. There are two stories.",
+    "In the first one, she broke in two on the surface, bent too far by the waves. The captain of the Wilfred Sykes, who sailed through the same storm, believed that. So did the team that made the first dive to her in a submarine, in nineteen eighty, from Jacques Cousteau's ship, the Calypso.",
+    "In the second one, she went under whole, and broke on the bottom. That's what the Coast Guard believed, and its reasons are still lying there. If she had come apart on the surface, in that wind, one half of her, or both, would have floated for a while, and drifted. But the two halves are close together, lying at an angle, and the whole wreck, from one end to the other, is shorter than the ship was.",
+    "Then there's the steel. When it's brittle, it snaps, and it leaves a straight, flat edge, like a broken plate. When it bends and stretches first, the edge comes out curved and twisted. Every edge that they looked at closely was curved. The slide show says so, too, although whoever typed it had never met the word. There was no evidence, it says, of any \"brutal fracture\" at all.",
+    "The N T S B looked at the same wreck, and it also believed that she had gone down in one piece. She came apart, it wrote, \"either when it hit bottom or as it descended,\" but not on the surface."
    ]
   },
   {
-   "title": "In the manner of a duke",
-   "dir": "The broken plate and the stretched steel are a small lesson: clear and simple. The duke is said with a perfectly straight face. Then the other opinion gets a fair hearing.",
+   "title": "A matter of seconds",
+   "dir": "Explain it with your hands. Calm at first, then faster with the marbles. \"The bow had stopped\" and the next sentence are short and hard. Then slow, slow, to the last words.",
    "paras": [
-    "The investigators examined the torn edges, too. When steel is brittle, it snaps, and it leaves a straight, flat edge, like a broken plate. When it's ductile, it stretches first, and the edge comes out curved and twisted. Every edge that they looked at closely was curved.",
-    "The slide show agrees, more or less. Whoever typed it had never met those two words. So brittle has become \"brutal,\" and ductile has become \"ducal.\" In the government's own file, the steel of the Edmund Fitzgerald tore in the manner of a duke.",
-    "Not everybody accepts the board's story. There are people who think she broke on the surface, bent too far by the waves. One captain who sailed through the same storm believed it. So did the team that made the first dive to her in a submarine, in nineteen eighty, from Jacques Cousteau's ship, the Calypso.",
-    "The board's answer was the wind, which was blowing at more than fifty knots. If she had come apart up there, it said, the pieces would have floated for a while, and drifted. And they didn't. The whole wreck, from one end to the other, is about five hundred and forty feet long. That's shorter than the ship was.",
-    "The Safety Board looked at the same thing, and agreed. She went down whole, and she broke \"either when it hit bottom or as it descended,\" and not before."
+    "This is how the Coast Guard pictured it. All that day, water had been getting into her cargo hold. The Coast Guard blamed the hatch covers for that, and plenty of people on the lakes have never accepted it. However it got in, she was floating lower and lower, with her bow down. Then the bow went into a wall of water, and didn't come up again.",
+    "She was longer than the water was deep. So her bow could be at the bottom of the lake, while her stern was still not far below the waves.",
+    "It took \"a matter of seconds,\" says the report. Twenty-six thousand tons of iron ore, in pellets about the size of marbles, ran downhill toward the bow. That's what the robot was sitting on, in hatch one. The bow plowed into the lake bed, and stopped. The stern was still coming. Between them was the middle, and both reports use the same word for what happened to it. It \"disintegrated.\" Then the stern, with its cargo gone, rolled over, rode up onto what was left, and came to rest on top of it.",
+    "So that's where the two hundred feet are. Some of it is lying between the two halves, and some beside them. And if the Coast Guard was right, the rest of it is under the stern.",
+    "It's also why the question about the shoal has never gone away. If rock ever left a mark on the middle of her bottom, the mark is in that field, or underneath it."
    ]
   },
   {
-   "title": "Also missing",
-   "dir": "Warm and slow. \"The bell wasn't\" is quiet, not a trick. After \"with twenty-nine names on it,\" wait.",
+   "title": "I think we're in the ship",
+   "dir": "Closer to the microphone, a little faster: this is a story told in the dark. Then slow down again for the bell. After \"with twenty-nine names on it,\" wait.",
    "paras": [
-    "The middle isn't the only thing that the Coast Guard couldn't find. There had been antennas on the roof of the pilothouse, and the ship's bell. By the time the robot got there, says the report, they were \"also missing.\"",
-    "The bell wasn't. Nineteen years later, the families asked for something from the ship that they could hold on to. On the Fourth of July, nineteen ninety-five, a diver went down to her in an armored suit, a kind of one-man submarine with arms and legs. He cut the bell off the ship, still on its stand. It had been there the whole time.",
-    "Fifty-six hours of looking, and nobody had seen it. So when these reports say missing, read it as not seen.",
+    "People have been back since then, in small submarines, and it isn't easy to find your way down there. In nineteen ninety-four, one of them was watching the lake bed go by under his lamps when he saw a giant crack in the ground. It wasn't the ground. \"We were actually on the Edmund Fitzgerald,\" he told a television station, \"and didn't realize it.\" On another dive, they were looking for the hatch covers when the sonar turned bright red. The pilot said, \"I think we're in the ship.\"",
+    "So it's possible to be right on top of her, and not know it. That may be what happened with the bell.",
+    "The middle isn't the only thing that was reported missing in nineteen seventy-six. There had been antennas on the roof of the pilothouse, and the ship's bell. When the robot got there, they were \"also missing,\" says the Coast Guard's report.",
+    "The bell wasn't. Nineteen years later, the families asked for something from the ship that they could hold on to. On the Fourth of July, nineteen ninety-five, a diver went down to her in an armored suit, a kind of one-man submarine with arms and legs. He cut the bell off the ship, still on its stand. The robot had spent fifty-six hours down there, and nobody had seen it.",
     "They put another bell in its place, with twenty-nine names on it. The first one is in the museum at Whitefish Point. Every year, on the tenth of November, they ring it."
    ]
   },
   {
-   "title": "Five hundred meters",
-   "dir": "Even and factual. The three things from the law are read out one by one. Be fair to both sides at the end: this is a real question, and it's friendly.",
+   "title": "Left alone",
+   "dir": "Even and factual. The three things from the law are read out one by one. Fair to both sides, and no drama on the last words.",
    "paras": [
-    "Nobody has been given permission to visit her since. The year before the bell, a private expedition had come back with pictures that the families never wanted anyone to take, and they asked Canada to close the place.",
-    "Since two thousand and six, there has been a circle around her, five hundred meters in every direction. Without a license, you can't dive in it, and you can't take a submarine in. And the law goes on. You can't use a \"remotely operated vehicle.\" You can't use a \"side scan sonar,\" or a \"camera.\" It's as if somebody had walked around the Woodrush, and written down everything on her deck.",
-    "The fine can be up to a million Canadian dollars, and a change that Ontario passed in twenty twenty-six will make it three million.",
-    "So the measuring has stopped. One of the men who went down in nineteen ninety-four says that on the last sonar pictures, from about thirty years ago, you can't make out her first eight hatches at all. He thinks it was the sonar that failed, and not the ship. He would like to go back and look. Many of the families would like her to be left alone.",
-    "If it were up to you, would you send one more camera? Tell us in the comments."
+    "That was the last visit that Canada approved. The year before, a private expedition had come back with pictures that the families never wanted anyone to take, and they asked for the place to be closed.",
+    "Since two thousand and six, there has been a circle around her, about a third of a mile in every direction. Without a license, you can't dive in it, and you can't take a submarine in. You can't use a \"remotely operated vehicle,\" or a \"side scan sonar,\" or a \"camera.\" It's as if somebody had walked around the deck of the Woodrush, and written down everything on it.",
+    "The man who saw the crack in the ground would like to look again. On the last sonar pictures, from about thirty years ago, you can't make out her first eight hatches at all. Either her deck has fallen in, or something was wrong with the sonar. He thinks it was the sonar. But he can't go and see, and many of the families would rather that she was left alone."
    ]
   },
   {
    "title": "On better days",
-   "dir": "Almost a whisper. No sadness in it, only care. Follow the pen from the pilothouse to the stern. Then silence.",
+   "dir": "Almost a whisper. No sadness in it, only care. Follow the pen from the pilothouse to the stern. The last sentence is the first sentence of the film, come home.",
    "paras": [
     "Near the end of the slide show, after the mud and the torn steel, there's a picture from her first voyage. \"This was the Edmund Fitzgerald,\" says the script, \"on her maiden run on better days.\"",
-    "The slide is gone, like all the others, and there's only the drawing. It's not much bigger than a postage stamp. The pilothouse is at one end of it, and the cabins are at the other. Between them is her deck, hatch one to hatch twenty-one, and whoever drew it has done the whole of it in a single line."
+    "The slide is gone, like all the others, and there's only the drawing. It isn't much bigger than a postage stamp. The pilothouse is at one end, and the cabins are at the other. Between them is her deck, from hatch one to hatch twenty-one, in a single line. All seven hundred and twenty-nine feet of her."
    ]
   }
  ]
