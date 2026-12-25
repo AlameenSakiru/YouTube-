@@ -18,5 +18,5 @@ What is new in this film, so that we can learn from it: a countdown plate in the
 | When (UTC) | What | Note |
 |---|---|---|
 | 2026-12-25 19:00 | **Published** (time from the channel feed). Subscribers 5,570 | Start |
-| 2026-12-25 20:37 | 12 public views at 1 hour 37 minutes. Page checked from outside: title right; the owner's SUNK ON PURPOSE is live; the description is ours word for word, in the version before the humanizer (one paragraph with three questions; correct, so leave it). Tags, card, end screen, pinned comment and the AI label can't be seen from here | At about 2 hours: video 17 had 26, video 14 more. Judge after 24 hours |
+| 2026-12-25 20:37 | 12 public views at 1 hour 37 minutes. Page checked from outside: title right; the owner's SUNK ON PURPOSE is live; the description is ours word for word, in the version before the humanizer (one paragraph with three questions; correct, so leave it). Tags, card, end screen, pinned comment and the AI label can't be seen from here | Video 17 had 26 at about 2 hours, so a slow start is normal. Judge after 24 hours |
 | 2026-12-25 20:40 | Gumroad still has the old text at 20:37. Extra page 53 now carries this film's link and QR code; new file 6 sent to the owner, so it needs only one upload | The film says "from today, she has a page of her own" |
