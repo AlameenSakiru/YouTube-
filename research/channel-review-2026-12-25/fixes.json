@@ -1,9 +1,9 @@
 {
- "title": "Fixes for five older videos",
- "intro": "In YouTube Studio, open Content, click the video, make the change, then click Save. Copy the grey boxes exactly as they are. Do video 3 first.",
+ "title": "Texts to paste, 25 December 2026",
+ "intro": "This file replaces the first one, \"Fixes for five older videos\". In YouTube Studio, open Content, click the video, make the change, then click Save. Copy the grey boxes exactly as they are. The texts for tonight's video 18 are in their own file, upload-text.",
  "parts": [
   {
-   "h": "Video 3: Something About the Edmund Fitzgerald's Wreck No Longer Makes Sense",
+   "h": "1. Video 3: Something About the Edmund Fitzgerald's Wreck No Longer Makes Sense",
    "steps": [
     "Delete the whole description and paste the box below. Three hashtags in the old one had nothing to do with the film, and the sources and the AI note were missing.",
     "Click Show more and look at Tags. If you see true crime, funeral report or consumer forensics there, delete them.",
@@ -18,7 +18,21 @@
    ]
   },
   {
-   "h": "Video 4: We Drained the Water Under the Mackinac Bridge. Here's What Was Hidden",
+   "h": "2. Video 14: They Found a Lost Ship in Lake Huron. They Couldn't Read Her Name",
+   "newPage": true,
+   "steps": [
+    "Delete the whole description and paste the box below. The old one sounds machine-made and says the thumbnail is a NOAA photograph, which is wrong.",
+    "Leave the title and the thumbnail as they are."
+   ],
+   "boxes": [
+    {
+     "label": "Description for video 14",
+     "file": "video-14-description.txt"
+    }
+   ]
+  },
+  {
+   "h": "3. Video 4: We Drained the Water Under the Mackinac Bridge. Here's What Was Hidden",
    "newPage": true,
    "steps": [
     "Delete the whole description and paste the box below. It adds the sources and links to two of your other films.",
@@ -32,7 +46,7 @@
    ]
   },
   {
-   "h": "Video 5: We Drained the Edmund Fitzgerald's Graveyard. Here's What Was Hidden.",
+   "h": "4. Video 5: We Drained the Edmund Fitzgerald's Graveyard. Here's What Was Hidden.",
    "newPage": true,
    "steps": [
     "Paste the new title, so it no longer copies video 4.",
@@ -51,11 +65,31 @@
    ]
   },
   {
-   "h": "Videos 6 and 7: delete one character",
+   "h": "5. The About text of the channel",
+   "newPage": true,
    "steps": [
-    "Open the description of A Ship Vanished in Lake Superior in 1913. It Was Found 100 Years Later.",
-    "Delete the quote mark at the very start, before the word The. Save.",
-    "Do the same for A Freighter Sank Near the Mackinac Bridge. Her Captain Took the Blame."
+    "In YouTube Studio, open Customization, then Profile, then Description.",
+    "Delete the old text and paste the box below. The old one says all pictures are AI illustrations. Since video 11 your films also show real photographs and film."
+   ],
+   "boxes": [
+    {
+     "label": "About text",
+     "file": "about.txt"
+    }
+   ]
+  },
+  {
+   "h": "6. Three small ones",
+   "steps": [
+    "A Ship Vanished in Lake Superior in 1913. It Was Found 100 Years Later: delete the quote mark at the very start of the description.",
+    "A Freighter Sank Near the Mackinac Bridge. Her Captain Took the Blame: delete the quote mark at the very start of the description.",
+    "A Robot Reached the Very Bottom of Lake Superior. Nobody Had Been There in 40 Years: in the first paragraph, replace the last sentence (What it found at the very bottom was not what anyone expected.) with the box below."
+   ],
+   "boxes": [
+    {
+     "label": "New last sentence of the first paragraph",
+     "file": "video-09-sentence.txt"
+    }
    ]
   }
  ]

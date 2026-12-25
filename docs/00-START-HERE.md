@@ -139,6 +139,7 @@ Each folder has `upload.md` (title, description, tags, pinned comment) and `moni
 
   Use a different look for video 19.
 - **Check the shots before joining them** (both read the finished clips):
+  - `python3 tools/humanizer/check.py FILE...` before the owner sees a script, description or comment: does it sound like a person? (docs/05, "Does it sound like a person?")
   - `VIDEO=video-NN python3 -I tools/edit/check_empty.py` lists shots that show only the background for too long. In video 18 it found six quotes and the answer card starting on an empty screen for 2 to 6 seconds. Start a quote on its first words and keep a picture up until then.
   - `VIDEO=video-NN python3 -I tools/edit/check_motion.py /path/prefix` puts the start, middle and end of every drawn shot on contact sheets: labels cut off, titles crossing, map edges.
   - Each clip carries the fade from the shot before it. After changing a shot, render **the next one too**.

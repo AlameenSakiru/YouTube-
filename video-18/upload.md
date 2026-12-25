@@ -39,7 +39,7 @@ There is a real German U-boat at the bottom of Lake Michigan, and the United Sta
 
 UC-97 was a small German submarine from the First World War, built to lay mines. In 1919 the Navy showed her in port after port around the Great Lakes as the pirate that had sunk seven ships. But from the day she was handed over, she had been given one year to live.
 
-So why is she in the lake? What had she really done? And who was it that sank her? That gunboat had a past of her own, under a different name.
+This film goes through the records to find out why she ended up in the lake and what she had really done in the war. It also follows the gunboat that sank her, which had a past of her own under a different name.
 
 WATCH NEXT
 A Lake Superior Shipwreck Full of New Cars. Then the Lake Froze: https://youtu.be/U8PIZ1j8q7g
@@ -122,7 +122,7 @@ Everything on screen: Library of Congress photographs and newspapers ("No known 
 
 Have you ever been inside a submarine, and which one was it?
 
-Three honest notes. The pictures of her under water are our illustrations; the real ones belong to the people who found her. We don't know who first said she had sunk seven ships. And we haven't found the Navy's written order to sink her in the lake, so the answer in the film is our reading of the records.
+The underwater pictures of her in this film are our illustrations. The real ones belong to the people who found her. We don't know who first said she had sunk seven ships, and we haven't found the Navy's written order to sink her in the lake, so what the film says about that is our reading of the records.
 ```
 
 ## Comment rules for this video

@@ -26,6 +26,16 @@ The timings in the template below are for a 12-minute video. For 15 minutes, giv
 - Cut any paragraph that does not move the story forward.
 - Read the script aloud before recording. Rewrite anything you stumble on.
 
+### Does it sound like a person? (from 25 December 2026)
+
+Every script, description, pinned comment, shop text and Atlas page goes through this before the owner sees it:
+
+1. `python3 tools/humanizer/check.py FILE...` : a word checker for AI phrases, our own habits with limits, and phrases that already stand in earlier films. "LOOK" means: read those lines, don't just change them.
+2. Read the text aloud with the rules in `.claude/skills/humanizer/SKILL.md` ([blader/humanizer](https://github.com/blader/humanizer), MIT). Its rule "you can add a fact you know to be true" does NOT apply here: our rule of two opened sources comes first.
+3. After a rewrite: `python3 tools/humanizer/check.py --facts OLD NEW`. No number, name, link or quote may get lost.
+
+The word checker comes from [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) (MIT), commit 31c6a9a of 24 December 2026; the humanizer is version 5.0.2. This is about good writing. It hides nothing: the AI labels and "Altered content: Yes" stay.
+
 ## Title and thumbnail rules
 
 - Decide the title and thumbnail **before** writing the script. If you cannot make a title you would click, choose another topic.
