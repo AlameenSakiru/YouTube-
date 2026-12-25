@@ -68,6 +68,16 @@ Lake Huron, the Alpena–Amberley Ridge (Wikipedia): https://en.wikipedia.org/wi
 
 ## Tags
 
+**25 December 2026.** The live list (sent by the owner) was not ours: 29 tags, six of them about a tunnel under the lakes, which the film names in two sentences, and three lakes that aren't its subject. No other channel's name. New list (23 tags, 477 of 500 characters with quotes), with the good ones kept and "mackinaw bridge" for the common misspelling (YouTube's help page: tags help with misspellings, "otherwise, tags play a minimal role"):
+
+```
+mackinac bridge, mackinaw bridge, under the mackinac bridge, mackinac bridge underwater, mackinac bridge documentary, mackinac bridge history, straits of mackinac, straits of mackinac shipwreck, mackinaw city, cedarville shipwreck, ss cedarville, line 5 pipeline, enbridge line 5, line 5 michigan, underwater waterfall, great lakes drained, great lakes shipwrecks, lake huron shipwrecks, great lakes, lake michigan, lake huron, michigan, great lakes files
+```
+
+YouTube's search now suggests this film's title by itself: "we drained the water under the mackinac bridge". **Never change this title.**
+
+The first list, of 21 November:
+
 Paste this into the Tags box (472 characters, inside the 500 limit). Every tag except the channel name is a phrase YouTube suggests while typing (checked 21 November), ordered from most to least searched within each topic.
 
 ```
