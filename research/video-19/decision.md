@@ -1,5 +1,54 @@
 # Video 19: what to make next
 
+> **Rechecked on 25 December 2026, 13:00 UTC, because the owner asked "are you sure?". The ship stays, the idea changes.** The text below the line is the morning's decision and holds the sources; where it disagrees with this part, this part counts.
+
+## The pick now
+
+**The missing middle of the *Edmund Fitzgerald*.** The Navy's camera found two big pieces: a bow of 276 feet and a stern of 253. Together 529. She was 729 feet long. Where are the other 200 feet?
+
+- **Title:** 200 Feet of the Edmund Fitzgerald Are Missing. The Navy Filmed the Rest. (72 characters)
+- **For the title test in Studio:** Where Are the Missing 200 Feet of the Edmund Fitzgerald? (56)
+- **Thumbnail:** the two pieces on the lake bed, the outline of the gap, a yellow measure, 200 FEET MISSING (sketch: `video-19/thumbnails/idea-200-feet-missing.jpg`; the real one gets a Flow picture with the same gap, and the words not at the top, because videos 10 and 14 have them there).
+
+**True word by word:**
+
+- National Transportation Safety Board, 1978: "an upright bow section, an inverted stern section, and debris from **a missing 200-foot midship portion**."
+- Coast Guard, 1977: bow "approximately 276 feet long", stern "approximately 253 feet long", ship 729 ft. The stern came "to rest upside-down **atop the disintegrated middle portion of the ship**." That is the answer in the last third of the film.
+- The film must say in the first minute that the middle is not lost: it lies in pieces. No hint of a cover-up.
+
+**Nobody has this film.** Eight searches, 120 videos: not one title about the middle, a missing part or the 200 feet ("Two Halves on the Bottom" has 2,073 views).
+
+## Why the robot had to go
+
+Films by channels of 1,000 to 20,000 subscribers, hits and misses together (`data/recheck-25-dec.csv`):
+
+| Idea | Last year: films, 10,000+ | Last 45 days: films, 10,000+ | 50,000+ in 45 days | Middle film, 45 days |
+|---|---|---|---|---|
+| *Fitzgerald* with "inside", "left", "still" | 14, 57% | 7, 57% | 29% | 18,005 |
+| *Fitzgerald* reached by a robot, drone, camera, divers | 16, 50% | 7, **29%** | **0%** | 3,142 |
+| Raised or salvaged ships (plan B) | 26, 50% | 10, 60% | 50% | 17,799 |
+
+- "Robot" is one of the weakest words in a wreck title (21 films, 14% passed 10,000, middle 462). "They Sent a Robot to the Edmund Fitzgerald" got 3,142, two "drone" and "camera" copies 128 and 118. Our own robot film, video 9, has 1,692.
+- 162 films about her came out in three weeks, most by tiny copy channels (middle: 21 views). Only a film with something new stands out.
+- "Forbidden wrecks" looks tempting (one film: 1,063,058 views in two weeks, 1,600 subscribers), but its copies got 7,307, 465, 443, 417 and 89, and the Great Lakes version 554. Not for us. The law stays the last part of the film.
+
+## Shape: a measure that fills up
+
+A bar of 729 feet stands on the screen. Each piece that the camera finds is laid on it. New for us (17 was an open file, 18 a countdown and a newsreel).
+
+1. 276 and 253: the sum that doesn't work out. 2. The search in November 1975, with the ship's dog. 3. Four ways to look, and the robot (Navy film of 1966). 4. The bow, foot by foot: the name, the windows, the bell that isn't there, the robot inside hatch 1, the cover standing on its end in hatch 6. 5. Where the deck bends up and stops, between hatches 8 and 9. 6. The stern, 170 feet away, upside down, the propeller perfect. 7. What should be in between: nine or ten of her 21 hatches. 8. The debris: three coamings in a row, one with the number 11. 9. Where the middle went: the Board, the Coast Guard, and the version they thought less likely. 10. Who came later, and why nobody may look now. 11. The last slide: her maiden voyage, "on better days"; the bar is full.
+
+**Where the reports disagree (show it):** the stern starts "between hatches Nos. 17 and 18" (NTSB) or at "the after end of hatch No. 18" (Coast Guard); 985 or 895 photographs; bow inclined 15 degrees.
+
+## Before it goes out
+
+- It is the second *Fitzgerald* film in three uploads. **Look at video 17 after 72 hours (26 December, 21:00 UTC):** at 39 hours it had 4,014, more than the cars film (3,462, now 39,113). If it has stopped by then, plan B (the raised schooner *Alvin Clark*) goes first and this film second. The script is useful either way.
+- How sure: about half of the films like this by channels of our size pass 10,000 views. No idea is safe.
+
+---
+
+# The decision of the morning (sources and material)
+
 **Status:** recommended on 25 December 2026, waiting for the owner's yes. Collected 25 December, 05:10 to 05:45 UTC: 10,777 videos and 3,928 channels (new searches plus the collection of 24 December). Tables: `data/topics.csv`, `data/films.csv`.
 
 ## The pick
