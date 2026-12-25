@@ -72,7 +72,7 @@ Views on 25 December, 05:02 UTC. "Per day" is the last 24 hours.
 
 ## What to fix
 
-Paste-ready in `Fixes for five older videos.docx`.
+Paste-ready in `Texts to paste, version 2.docx`.
 
 1. **Video 3, hashtags.** The live description carries #TrueCrime, #FuneralReport and #ConsumerForensics. They were never in our sheet and have nothing to do with the film. [YouTube's hashtag rule](https://support.google.com/youtube/answer/6390658?hl=en): "Misleading or unrelated hashtags may result in the removal of your video or playlist." This is our second-best video.
 2. **Videos 3, 4 and 5: the sources are missing, and video 3 has no AI note.** The channel's About section says "the sources are listed in every video description" and "Every video says so" about AI pictures. Reviewers read the About section.
@@ -86,3 +86,21 @@ The new descriptions are the live ones plus the missing parts. They also bring t
 - Our newest videos matter as much as the old ones to a reviewer. Every new film keeps its own shape and look. This counts double if we publish every day.
 - No picture in more than two films.
 - After publishing, compare the live description with our sheet: sources, AI note, hashtags.
+
+## A second audit, sent by the owner (25 December, later)
+
+The owner sent a five-page "Template Audit" made elsewhere (public titles, thumbnails, descriptions, chapters and preview frames; no captions). It reaches the same answer: **keep all 17 public, video 5 first.** Point by point:
+
+| What the audit says | Checked | Result |
+|---|---|---|
+| Video 5 repeats video 4's way of telling; reconsider it only if long stretches of the script repeat | Our full scripts: about 10% of the words are shared, and the longest identical stretch is 40 words, the "like and subscribe" request | Video 5 stays |
+| The head-on wreck picture at 12:50 in video 5 and 7:20 in video 6 may stand for two ships | Both times the narrator is talking about the *Edmund Fitzgerald* ("broken in two, with all twenty-nine men") | Correct as it is |
+| Descriptions 3 to 7 all open with the Atlas; our new texts for 3 and 5 still did | True | **Fixed:** line 1 is the film's own question, line 2 the Atlas link, still visible without "more" |
+| Unrelated hashtags on video 3, stray quote marks | True, already on our list | In the Word file |
+| Title for video 5: "Why So Many Ships Sank Near Whitefish Point" | "Why so many ships" films: 0 of 7 passed 10,000 views; "Whitefish" finds mostly films about the fish; films about the *Fitzgerald*'s wreck by channels of our size: 48% passed 10,000 | We keep "The Other Ships Lost in the Edmund Fitzgerald's Graveyard" |
+| Video 8's "2,000 FT BELOW" echoes video 4's "295 FT BELOW" | True, we had missed it | **New thumbnail:** `video-08/thumbnails/thumb-2-salt-dissolves.jpg` |
+| Video 13's thumbnail resembles 10 and 14; video 7: "TWO PLANS" instead of "HIS FAULT?" | True, but these two get 11 to 17 views a day | Optional, later |
+| Retire "drain and refill" | Already retired after video 5 | - |
+
+New Word file: `Texts to paste, version 2.docx`.
+

@@ -1,5 +1,7 @@
 # Video 8 upload details
 
+**25 December 2026: new thumbnail proposed** (`thumbnails/thumb-2-salt-dissolves.jpg`): the old one ("2,000 FT BELOW") echoes video 4's "295 FT BELOW". Waiting for the owner.
+
 Copy these into YouTube Studio when you upload `The Great Lakes Are Hiding an Ancient Sea of Salt.mp4`. Chapter times match the final cut (16:04 long).
 
 ## Title
