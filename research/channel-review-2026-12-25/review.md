@@ -149,3 +149,5 @@ Check with `python3 -I tools/monitor/live_texts.py research/channel-review-2026-
 | Thumbnails of 10, 13 and 14 look alike | True: a wreck, a robot with a light, words across the top | `video-13/thumbnails/thumb-7-torn-photo.jpg`: the real photograph of 1927, torn in two, "ONE PIECE," THEY SAID (the owners' magazine of 1959: "she appeared in one piece"; the film says it at 14:59) |
 | Wreck lists in the sources of 10 and 12 | Half true: wisconsinshipwrecks.org is not a hobby list, it is the state's own record (Wisconsin Historical Society and Sea Grant); our line for video 10 did not say so | The line for video 10 names the Society; video 12 already did, beside the newspapers of 1929 and the federal inquiry |
 | Video 1: seven or eight dead | True, and rule 6 says that a disputed number never goes in a title | New title: The Lake Michigan Tsunami That Hit Chicago on a Calm, Sunny Morning |
+
+Live on 25 December, 12:55 UTC: video 1's new title and video 13's new thumbnail. Still to paste: the last chapter names of 6, 7 and 5, and one line in 10.
