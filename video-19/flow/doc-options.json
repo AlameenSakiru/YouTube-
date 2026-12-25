@@ -2,6 +2,6 @@
  "video": 19,
  "videoTitle": "200 Feet of the Edmund Fitzgerald Are Missing. The Navy Filmed the Rest.",
  "title": "Video 19 Flow images",
- "summary": "31 image prompts, then 3 prompts for the thumbnail on the last page. Save each image as 001.jpg, 002.jpg and so on (16:9), in the order of this list. Save the thumbnail pictures as thumb-1.jpg, thumb-2.jpg and thumb-3.jpg.",
+ "summary": "32 image prompts, then 3 prompts for the thumbnail on the last page. Save each image as 001.jpg, 002.jpg and so on (16:9), in the order of this list. Save the thumbnail pictures as thumb-1.jpg, thumb-2.jpg and thumb-3.jpg.",
  "order": "Each prompt is one paragraph, so it pastes as one line. Line 1 is image 001, line 2 is image 002, and so on. The film's pictures must look like PAINTINGS, not photographs. Check every image: no lettering or numbers anywhere, no faces, and nobody in the wreck. The front piece of the ship stands upright, the back piece lies upside down with the propeller on top. If a picture shows a ship from an ocean liner, a sailing ship or a warship, run it again."
 }
