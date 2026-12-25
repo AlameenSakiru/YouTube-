@@ -68,4 +68,4 @@ New files for Gumroad: "1 Guidebook (62 pages).pdf" and "6 Extra pages, ships fr
 
 ## What the owner has to do
 
-Everything to paste is in `Texts to paste, version 2.docx` (made from `fixes.json` by `tools/build-paste-doc.js`), video 18's texts in `video-18/upload-text.docx`.
+Everything to paste is in `v3/Texts to paste, version 3.docx` (made from `fixes.json` by `tools/build-paste-doc.js`), video 18's texts in `video-18/upload-text.docx`.

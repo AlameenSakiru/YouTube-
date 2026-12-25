@@ -1,11 +1,11 @@
 {
- "title": "Texts to paste, version 2",
+ "title": "Texts to paste, version 3",
  "intro": "25 December 2026. Use this file and throw the older ones away. In YouTube Studio, open Content, click the video, make the change, then click Save. Copy the grey boxes exactly as they are. The texts for tonight's video 18 are in their own file, upload-text.",
  "parts": [
   {
    "h": "1. Video 3: Something About the Edmund Fitzgerald's Wreck No Longer Makes Sense",
    "steps": [
-    "Delete the whole description and paste the box below. Three hashtags in the old one had nothing to do with the film, and the sources and the AI note were missing.",
+    "Delete the whole description and paste the box below.",
     "Click Show more and look at Tags. If you see true crime, funeral report or consumer forensics there, delete them.",
     "Check that Altered content is set to Yes.",
     "Leave the title and the thumbnail as they are."
@@ -21,14 +21,14 @@
    "h": "2. Video 5: We Drained the Edmund Fitzgerald's Graveyard. Here's What Was Hidden.",
    "newPage": true,
    "steps": [
-    "Paste the new title, so it no longer copies video 4.",
+    "Paste the new title.",
     "Upload the new thumbnail: thumb-2-20-hours.jpg.",
     "Delete the whole description and paste the box below."
    ],
    "boxes": [
     {
      "label": "New title for video 5",
-     "text": "The Other Ships Lost in the Edmund Fitzgerald's Graveyard"
+     "text": "The Other Shipwrecks Near the Edmund Fitzgerald"
     },
     {
      "label": "Description for video 5",
@@ -40,7 +40,7 @@
    "h": "3. Video 4: We Drained the Water Under the Mackinac Bridge. Here's What Was Hidden",
    "newPage": true,
    "steps": [
-    "Delete the whole description and paste the box below. It adds the sources and links to two of your other films.",
+    "Delete the whole description and paste the box below.",
     "Leave the title and the thumbnail as they are. This is your best video."
    ],
    "boxes": [
@@ -54,7 +54,7 @@
    "h": "4. Video 14: They Found a Lost Ship in Lake Huron. They Couldn't Read Her Name",
    "newPage": true,
    "steps": [
-    "Delete the whole description and paste the box below. The old one sounds machine-made and says the thumbnail is a NOAA photograph, which is wrong.",
+    "Delete the whole description and paste the box below.",
     "Leave the title and the thumbnail as they are."
    ],
    "boxes": [
@@ -65,53 +65,76 @@
    ]
   },
   {
-   "h": "5. Video 8: Water Has Broken Into Ohio's Salt Mine Under Lake Erie",
+   "h": "5. Video 1: The Lake Michigan Tsunami That Killed 8 in Chicago on a Calm, Sunny Morning",
    "newPage": true,
    "steps": [
-    "Upload the new thumbnail: thumb-2-salt-dissolves.jpg. The old one (2,000 FT BELOW) looks like video 4's (295 FT BELOW).",
-    "Change nothing else."
-   ]
-  },
-  {
-   "h": "6. Videos 6 and 7: new first lines",
-   "steps": [
-    "A Ship Vanished in Lake Superior in 1913. It Was Found 100 Years Later: delete the first line of the description (it starts with a quote mark) and paste the first box.",
-    "A Freighter Sank Near the Mackinac Bridge. Her Captain Took the Blame: do the same with the second box."
+    "This video has no sources under it yet. Delete the whole description and paste the box below."
    ],
    "boxes": [
     {
-     "label": "First lines for A Ship Vanished in Lake Superior in 1913",
-     "file": "video-06-first-lines.txt"
-    },
-    {
-     "label": "First lines for A Freighter Sank Near the Mackinac Bridge",
-     "file": "video-07-first-lines.txt"
+     "label": "Description for video 1",
+     "file": "video-01-description.txt"
     }
    ]
   },
   {
-   "h": "7. Video 9 and video 12: one line each",
+   "h": "6. Video 2: Buffalo's Deadliest Natural Disaster Came From Lake Erie, Not Snow",
+   "newPage": true,
    "steps": [
-    "A Robot Reached the Very Bottom of Lake Superior: in the first paragraph, replace the last sentence (What it found at the very bottom was not what anyone expected.) with the first box.",
-    "A Lake Superior Shipwreck Full of New Cars: this film brings many visitors every day. In the description, click right after the first sentence (it ends with across the ice.), press Enter, paste the second box and press Enter again."
+    "This video has no sources under it yet. Delete the whole description and paste the box below."
+   ],
+   "boxes": [
+    {
+     "label": "Description for video 2",
+     "file": "video-02-description.txt"
+    }
+   ]
+  },
+  {
+   "h": "7. Video 6: A Ship Vanished in Lake Superior in 1913. It Was Found 100 Years Later",
+   "newPage": true,
+   "steps": [
+    "Delete the whole description and paste the box below."
+   ],
+   "boxes": [
+    {
+     "label": "Description for video 6",
+     "file": "video-06-description.txt"
+    }
+   ]
+  },
+  {
+   "h": "8. Video 7: A Freighter Sank Near the Mackinac Bridge. Her Captain Took the Blame",
+   "newPage": true,
+   "steps": [
+    "Delete the whole description and paste the box below."
+   ],
+   "boxes": [
+    {
+     "label": "Description for video 7",
+     "file": "video-07-description.txt"
+    }
+   ]
+  },
+  {
+   "h": "9. Video 8 and video 9: two small ones",
+   "newPage": true,
+   "steps": [
+    "Water Has Broken Into Ohio's Salt Mine Under Lake Erie: upload the new thumbnail, thumb-2-salt-dissolves.jpg. Change nothing else.",
+    "A Robot Reached the Very Bottom of Lake Superior: in the first paragraph of the description, replace the last sentence (What it found at the very bottom was not what anyone expected.) with the box below."
    ],
    "boxes": [
     {
      "label": "New sentence for video 9",
      "file": "video-09-sentence.txt"
-    },
-    {
-     "label": "New second line for video 12",
-     "file": "video-12-line.txt"
     }
    ]
   },
   {
-   "h": "8. The About text of the channel",
-   "newPage": true,
+   "h": "10. The About text of the channel",
    "steps": [
     "In YouTube Studio, open Customization, then Profile, then Description.",
-    "Delete the old text and paste the box below. The old one says all pictures are AI illustrations. Since video 11 your films also show real photographs and film."
+    "Delete the old text and paste the box below. Do this last, after videos 1 to 7 have their sources."
    ],
    "boxes": [
     {
@@ -121,7 +144,7 @@
    ]
   },
   {
-   "h": "9. The Atlas on Gumroad",
+   "h": "11. The Atlas on Gumroad",
    "newPage": true,
    "steps": [
     "Under Content, delete these two files: 1 Guidebook (62 pages).pdf and the one that starts with 6 Extra pages.",

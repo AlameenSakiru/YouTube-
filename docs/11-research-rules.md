@@ -33,7 +33,9 @@ All the research rules in one place (collected 18 December 2026 from the channel
 18. **Tags only for what is in the video.** No other channels' names, no popular but unrelated topics.
 19. **Vary the format and the title shape:** never more than two in a row of either. "We Drained..." is retired (another channel's format).
     - **No picture in more than two films** (the storm pictures of the *Fitzgerald* are in four: videos 3, 5, 11 and 17).
-    - **The first line of a description belongs to the film** (its own question, at most about 65 characters). The Atlas link is line 2 and must start before character 110, so both show without "more". Only when the narrator says "the first line under this video" (video 18) does the link come first.
+    - **Descriptions (the owner's decision, 25 December):** each one opens in its own way (a fact, a scene, a date; not the same question-and-link pattern) and the shop link stands below the story. Only when the narrator says "the first line under this video" (video 18) does the link come first.
+    - **No Wikipedia in a description,** not even in old ones: rule 2. The sources listed are the ones we opened.
+    - **Corrections in YouTube's own format:** after the chapters, "Correction:" on a line of its own, then the time and the reason (`6:01 The Vienna...`). YouTube then shows a "View corrections" card at that second ([help page](https://support.google.com/youtube/answer/57404?hl=en)).
     - **No two thumbnails with the same words or the same layout** (video 8's "2,000 FT BELOW" copied video 4's "295 FT BELOW").
     - **After publishing, compare the live description with our sheet:** the sources, the AI note and the hashtags must be there, because the channel's About section promises them. Hashtags only for what is in the film: YouTube may remove a video for unrelated ones. (Lessons of 25 December, `research/channel-review-2026-12-25/review.md`.)
 

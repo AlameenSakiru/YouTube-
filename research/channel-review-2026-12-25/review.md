@@ -72,7 +72,7 @@ Views on 25 December, 05:02 UTC. "Per day" is the last 24 hours.
 
 ## What to fix
 
-Paste-ready in `Texts to paste, version 2.docx`.
+Paste-ready in `v3/Texts to paste, version 3.docx`.
 
 1. **Video 3, hashtags.** The live description carries #TrueCrime, #FuneralReport and #ConsumerForensics. They were never in our sheet and have nothing to do with the film. [YouTube's hashtag rule](https://support.google.com/youtube/answer/6390658?hl=en): "Misleading or unrelated hashtags may result in the removal of your video or playlist." This is our second-best video.
 2. **Videos 3, 4 and 5: the sources are missing, and video 3 has no AI note.** The channel's About section says "the sources are listed in every video description" and "Every video says so" about AI pictures. Reviewers read the About section.
@@ -104,3 +104,12 @@ The owner sent a five-page "Template Audit" made elsewhere (public titles, thumb
 
 New Word file: `Texts to paste, version 2.docx`.
 
+## The review of version 2 (25 December)
+
+The owner's review was right on all three points, and version 3 follows it:
+
+1. **21 Wikipedia links** in the texts for videos 3, 4 and 5, against our own rule. They are gone. The main facts were checked again against independent sources (`v3/sources-check.md`). That check found **two errors in the films**: the *Vienna* sank in 1892, not 1873 (video 5), and a boat marked *Cerisoles* did come ashore (video 3). Both descriptions now carry a correction in YouTube's own format.
+2. **The question-and-shop-link pattern** at the top of almost every text. Each description now opens in its own way, and the link stands below the story. The price of that: the link no longer shows without "more".
+3. **The About text promised too much.** It now says that the newer films list their sources and that we are adding them to the first ones. Videos 1 and 2 get their sources too.
+
+Video 5's title is the owner's: **"The Other Shipwrecks Near the Edmund Fitzgerald"** (47 characters).

@@ -1,6 +1,6 @@
 # Video 3 upload details
 
-**25 December 2026: the live description has three unrelated hashtags and lacks the sources and the AI note.** The corrected one is in `research/channel-review-2026-12-25/video-03-description.txt` (waiting for the owner to paste it).
+**25 December 2026: the live description has three unrelated hashtags and lacks the sources and the AI note.** The corrected one is in `research/channel-review-2026-12-25/v3/video-03-description.txt` (waiting for the owner to paste it).
 
 Copy these into YouTube Studio when you upload `video-03.mp4`. Chapter times match the final cut (16:28 long).
 
