@@ -130,5 +130,6 @@ New Word file: `v4/Texts to paste, version 4.docx` (videos 1 to 10 and 14, About
 | 14 | Live 25 Dec, 10:18 UTC, checked word for word | stay | Replaced (the owner's word) |
 | 6 | Live 25 Dec, 10:21 UTC, checked word for word | stay | Replaced (the owner's word) |
 | 7 | Live 25 Dec, 10:23 UTC, checked word for word | stay | Replaced (the owner's word) |
+| 8 | Live 25 Dec, 10:25 UTC, checked word for word | The owner's remake of SALT DISSOLVES is live, checked | Replaced (the owner's word) |
 
 Check with `python3 -I tools/monitor/live_texts.py research/channel-review-2026-12-25/v4 3 4 5`: YouTube hands out old and new copies of its feed side by side, so one look is not enough (we told the owner at 10:14 that video 4 was not live, and it was).

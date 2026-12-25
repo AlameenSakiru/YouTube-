@@ -1,6 +1,6 @@
 # Video 8 upload details
 
-**25 December 2026: new thumbnail proposed** (`thumbnails/thumb-3-salt-dissolves.jpg`: still water between the pillars, no jet from the roof, because nobody knows yet where the water comes from) and a new description (`research/channel-review-2026-12-25/v4/video-08-description.txt`): the old one ("2,000 FT BELOW") echoes video 4's "295 FT BELOW". Waiting for the owner.
+**25 December 2026, all live since 10:25 UTC (checked): the description and the owner's own sharper remake of the new thumbnail, `thumbnails/thumb-4-live-owner.jpg`.** Our proposal was (`thumbnails/thumb-3-salt-dissolves.jpg`: still water between the pillars, no jet from the roof, because nobody knows yet where the water comes from) and a new description (`research/channel-review-2026-12-25/v4/video-08-description.txt`): the old one ("2,000 FT BELOW") echoes video 4's "295 FT BELOW". Waiting for the owner.
 
 Copy these into YouTube Studio when you upload `The Great Lakes Are Hiding an Ancient Sea of Salt.mp4`. Chapter times match the final cut (16:04 long).
 

@@ -52,6 +52,14 @@ Wikipedia: J. Val Klump; Lake Superior; Midcontinent Rift System; Kiyi; Deepwate
 
 ## Tags
 
+**25 December 2026, new list** (18 tags, 496 of 500 characters with quotes; left out: "hidden below the great lakes", the name of somebody else's film):
+
+```
+bottom of lake superior, what's at the bottom of lake superior, exploring the bottom of lake superior, diving to the bottom of lake superior, deepest part of lake superior, deepest point in lake superior, how deep is lake superior, depth of lake superior, lake superior deep dive, lake superior underwater, lake superior documentary, lake superior mysteries, johnson sea link, siscowet lake trout, midcontinent rift, underwater robot, great lakes documentary, great lakes files
+```
+
+The first list:
+
 ```
 bottom of lake superior, what's at the bottom of lake superior, diving to the bottom of lake superior, deepest part of lake superior, lake superior deepest point, how deep is lake superior, superior maximus, lake superior underwater drone, lake superior submarine, lake superior zombie fish, lake superior time capsule, lake superior documentary, great lakes documentary, bottom of the great lakes, lake superior, Great Lakes Files
 ```
