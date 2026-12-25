@@ -1,0 +1,112 @@
+# Video 19: what to make next
+
+**Status:** recommended on 25 December 2026, waiting for the owner's yes. Collected 25 December, 05:10 to 05:45 UTC: 10,777 videos and 3,928 channels (new searches plus the collection of 24 December). Tables: `data/topics.csv`, `data/films.csv`.
+
+## The pick
+
+**The robot that went inside the *Edmund Fitzgerald* in 1976, told with the Coast Guard's own slide talk.**
+
+- **Title:** A Navy Robot Went Inside the Edmund Fitzgerald in 1976. Here's What It Saw. (75 characters)
+- **Second, for Test & Compare:** Nobody Is Allowed to Film the Edmund Fitzgerald. In 1976, a Robot Did. (70 characters)
+- **Thumbnail words:** NOW IT'S ILLEGAL (they add something new and don't repeat the title). For the test: 895 PHOTOS.
+- **Thumbnail picture:** bright blue-green water, the robot with two lamps on, close to the big white bow with her name on it. Not a dark picture, no arrows, no fake "breaking news" bars, no people.
+- **Title-shape log:** 17 "what they found", 18 "why is there a", 19 "somebody did something, here's what it saw". Different from both.
+
+**True word by word:** CURV III was the U.S. Navy's robot. On page 12 of the talk: "This is the inside of No. 1 hatch coaming. The white mechanism in the foreground is the arm of the CURVE vehicle. At this point the CURVE is sitting on taconite in No. 1 [hold]". The film must say plainly that "inside" means inside the first cargo hatch, sitting on the ore.
+
+## Why this one: the numbers
+
+**1. Films by channels of our size** (1,000 to 20,000 subscribers, last year, 7 minutes or longer, hits and misses counted together)
+
+| Subject | Films | 10,000+ views (likely range) | 50,000+ | 3 times the channel's normal | Middle film |
+|---|---|---|---|---|---|
+| ***Fitzgerald*, with "inside" in the title** | 10 | **70%** (40 to 89%) | 50% | 60% | 64,664 |
+| Ships that are off-limits or forbidden | 9 | 56% (27 to 81%) | 22% | 56% | 14,624 |
+| Mackinac | 10 | 50% (24 to 76%) | 30% | 40% | 10,878 |
+| ***Fitzgerald*: the wreck, pictures, what is left** | 27 | **48%** (31 to 66%) | 37% | 44% | 6,481 |
+| Raised and salvaged ships | 17 | 47% (26 to 69%) | 29% | **76%** | 8,339 |
+| Working freighters | 16 | 44% | 25% | 56% | 9,149 |
+| Lake Superior itself | 52 | 42% | 21% | 40% | 4,766 |
+| *Fitzgerald*: everything else (storm, theories, crew) | 26 | 31% | 19% | 35% | 1,315 |
+| Trains and car ferries | 20 | 15% | 0% | 5% | 1,218 |
+
+Small groups: use them to compare, not to predict. Search shows popular videos first, so every rate is probably too high. With tiny channels included, "*Fitzgerald* + inside" is 45% of 20 films, and every rate falls.
+
+**2. It is hot this week.** "What's Left Inside the Edmund Fitzgerald" (3,450 subscribers): 624,000 views in 6 days, 147 times that channel's normal. "After 51 Years on the Bottom..." (28 subscribers): 72,000 in 3 days. "How Did a 729-Foot Ship Sink Without an SOS?" (1,450 subscribers): 82,000 in 10 days.
+
+**3. "A camera reached..." works.** "A Camera Reached USS Scorpion" 162,905 and "A Camera Reached USS Thresher" 142,334, both on a channel of 1,370 subscribers (47 and 53 times its normal).
+
+**4. Our own record.** Video 3, about the wreck, has 123,000 views, our second best. Video 17 had 2,631 in its first day and is still climbing: this film gives those viewers the next one.
+
+**5. What speaks against it, honestly**
+
+- "Why is it off-limits" alone is not enough: 143,473 and 26,575 for two channels, but 580, 432 and 2 for three others. So the law is the last part of our film, not the title.
+- "Why..." titles about her do badly (2 of 33 passed 10,000).
+- A tiny channel already has "Navy Robot Went Down to the Edmund Fitzgerald" (475 views). Ours must win with what only we have: the talk and its drawings.
+- It is our second *Fitzgerald* film in three uploads. The next one after it should be another ship (plan B).
+
+## What we have that nobody else shows
+
+1. **The Coast Guard's slide talk** (file NAID 580061499, pages 334 to 349, copies in `pages/`). Sixteen typed pages, written after the investigation. Beside the words somebody drew every slide by hand: **76 little drawings.** The slides themselves are not in the file. I found no film that mentions the talk. No name and no date are on it (it mentions the review by the National Transportation Safety Board, so 1977 or later).
+2. **Six official drawings of the wreck**, made from the 1976 pictures (Coast Guard report 1977, figures 6 to 11, copies in `drawings/`): the bow with her name, the stern upside down with her name upside down.
+3. **Real Navy film of this kind of robot, in colour:** *Footprints in the Sea*, U.S. Department of Defense, 1966, marked CC0: https://archive.org/details/gov.dod.dimoc.25183. The robot is in the last five minutes (19:00 to 23:40): in the water, its control panel, its lamps, its claw over the bottom. It shows the earlier CURV, not CURV III: the label must say so.
+4. **The law, read in full,** with a change of 2026 that I found in no film.
+
+## The story: a slide show (a new shape)
+
+A dark room, a projector, a click. Each slide starts as the officer's little drawing and opens into the full picture (our drawing, the official drawing, the Navy film or a labelled illustration). A slide counter in the corner: 1 of 76.
+
+| # | Chapter | What happens |
+|---|---|---|
+| 1 | The first slide | A tiny drawing of a ship with FITZG. on it. Somebody drew 76 of them. The slides are gone from the folder. Three questions: what did the robot see, what did it miss, and why is nobody allowed to look now? |
+| 2 | The dog on the *Woodrush* | The search by sonar, November 1975. One slide shows the ship's dog, "quite fascinated by the sounds of the sonar pings" |
+| 3 | Four ways to look | A camera on a line, a robot, a small submarine, or divers. "Be prepared to lose at least one diver" |
+| 4 | The robot | Its family had picked up torpedoes, a hydrogen bomb off Spain and a lost minisub. 20 May 1976, 530 feet down |
+| 5 | Her name | The first pictures: a plate, a propeller blade, the name |
+| 6 | The windows | At the front the glass was broken from outside. At the back it was blown out from inside |
+| 7 | Inside | The robot sits on the ore in the first hatch. Its own arm is in the picture |
+| 8 | Upside down | The stern, the rudder straight, the propeller undamaged. A third of the ship is in pieces between |
+| 9 | What the robot missed | The report says the bell is missing. In 1995 a diver cut it from her roof. In 1989 a camera found the pilothouse door open |
+| 10 | The visitors | 1980, 1989, 1994, 1995. Two crews got lost in the dark: "I think we're in the ship". Two scuba divers had six minutes |
+| 11 | The door closes | What the families asked for. 500 metres. No diving, no robots, no sonar, no camera without a licence. Up to $1,000,000, soon $3,000,000 |
+| 12 | The last slide | The talk ends with her first voyage: "This was the EDMUND FITZGERALD on her maiden run on better days." Should anyone ever go back? |
+
+## Facts and sources
+
+| Fact | Sources |
+|---|---|
+| 20 to 28 May 1976, twelve dives, 56 hours 5 minutes on the bottom, 43,255 feet of video tape, 895 colour photographs | Coast Guard report 1977, pages 50 and 51 (opened); the talk rounds them to 57 hours and 43,000 feet |
+| 530 feet of water; bow upright, 276 feet; stern upside down, 253 feet; 170 feet apart; the name readable on both | Report, pages 51 to 54, and figures 6 to 11 |
+| Front windows broken inward by "an outside force"; rear windows "blown from the inside out" | The talk, pages 11 and 12. One source, a federal one: say "the talk says" |
+| The robot inside No. 1 hatch | The talk, page 12 |
+| The four ways to look, and the risk for divers | The talk, pages 9 and 10 |
+| Bell missing in 1976 | Report, page 53. Recovered on 4 July 1995: Wisconsin Shipwrecks; FOX 9 |
+| 1980: two-man submarine from Cousteau's *Calypso*, 24 September | S.S. Edmund Fitzgerald Online; FOX 9 |
+| 1989: robot survey, late August; pilothouse door open | S.S. Edmund Fitzgerald Online; FOX 9 |
+| 1994: two expeditions; crews lost in the dark, one inside the ship without knowing it | FOX 9 (words of the divers); Minnesota Public Radio, 6 November 2025 |
+| 1 September 1995: two scuba divers, the only ones ever to touch her by hand, six minutes | Wisconsin Shipwrecks; WGRD |
+| No permit since 1995 | Minnesota Public Radio; FOX 9 |
+| Ontario Regulation 11/06: 500 metres around the wreck, in force since 25 January 2006 | ontario.ca, opened 25 December 2026 |
+| Forbidden without a licence: diving, any submersible, any device that can survey, "including a side scan sonar or a camera" | Ontario Heritage Act, section 48 (1), paragraph 3, opened |
+| Fine up to $1,000,000; a 2026 amendment will make it $3,000,000 "on a day to be named" | Ontario Heritage Act, section 69 (3) and its note (2026, chapter 14, schedule 17, section 24), opened. **Not in force yet on 10 December 2026: say "soon", check again before recording** |
+
+Links: report https://archive.org/details/DTIC_ADA049806 ; talk https://catalog.archives.gov/id/580061499 ; law https://www.ontario.ca/laws/regulation/060011 and https://www.ontario.ca/laws/statute/90o18 ; https://www.fox2detroit.com/news/edmund-fitzgerald-hasnt-been-explored-30-years-will-ever-be-another-dive ; https://www.mprnews.org/story/2025/11/06/new-documentary-follows-divers-down-to-wreck-of-edmund-fitzgerald ; https://ssedmundfitzgerald.org/expeditions ; https://wisconsinshipwrecks.org/Vessel/Details/854 ; https://wgrd.com/ixp/691/p/secret-dive-edmund-fitzgerald-michigan/
+
+**Still to do before the script:** a second source for where the bell sat, for the robot's earlier jobs (the bomb of 1966, the minisub *Pisces III* of 1973), and for the 1994 dates.
+
+## Rules for this film
+
+- **The wreck is a grave.** 29 men, a number only. No remains, no victims, no crew in any picture. The 1994 discovery gets one careful sentence, because it explains the law.
+- The windows and the open door say something about the last moments. Report the fact, then stop. No guesses about the men.
+- Don't settle why she sank. The talk gives the Coast Guard's view; the divers disagree with each other.
+- The names on the typed pages are blurred, and living people are named by role.
+- No clips from the expeditions of 1980 to 1995: they belong to others.
+- We don't tell anyone how to get there, and we say that breaking the rule is a crime.
+
+## Plan B, and good for video 20: the *Alvin Clark*
+
+**Title:** This Ship Lasted 105 Years at the Bottom of Lake Michigan. On Land, She Lasted 25. (82 characters)
+
+A schooner that sank in 1864, was found in 1967 by a diver who came to free a fishing net, and was raised in 1969 in excellent condition. She became a tourist sight at Menominee, fell apart in the open air, and was broken up in 1994. Raised ships do well for channels of our size (47% passed 10,000; three in four beat the channel's normal three times over). The nearest film about her has 4,254 views and is 11 years old. Sources opened: [Wisconsin Shipwrecks](https://wisconsinshipwrecks.org/Vessel/Details/787), [Wisconsin Marine Historical Society](https://wmhs.org/?p=4007). They disagree on the number of dead (two or three) and on the month of the end. Few free photographs so far: that is its weak point.
+
+**Later:** ships full of trains (15% passed 10,000, none 50,000: weaker than I thought on 24 December). **Dropped:** the *Eastland* as a film of its own (93 films, 2% passed 10,000), Navy planes in Lake Michigan (9%), ships that broke in half (4%), lakes lighthouses (0 of 24).
