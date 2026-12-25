@@ -23,4 +23,4 @@ m = re.search(r'data-page="([^"]+)"', get(SHOP))
 if m:
     p = json.loads(html.unescape(m.group(1)))['props']['product']
     print('shop: %s | $%.2f | %d pictures | %s | "You\'ll get" %s | refund %s | ratings %d' % (p['name'][:70], p['price_cents'] / 100, len(p['covers']),
-          p['file_summaries']['product'].get('formats'), 'filled' if p.get('summary') else 'empty', 'set' if p.get('refund_policy') else 'empty', p['ratings']['count']))
+          str(p['file_summaries']['product'].get('count'))+' files, '+format(p['file_summaries']['product'].get('total_size') or 0,',')+' bytes', 'filled' if p.get('summary') else 'empty', 'set' if p.get('refund_policy') else 'empty', p['ratings']['count']))
