@@ -115,7 +115,7 @@ Nobody can really drain the Straits, of course. Lake-bed maps, sonar and divers 
 {chapters(4, {'1:41': 'The Cedarville'})}
 
 Corrections:
-3:07 The Cedarville is not in two separate pieces. The preserve that looks after the wreck calls her intact, with a crack in the middle; the U.S. Maritime Administration says nearly split in half. She lies on her starboard side, mostly upside down.
+3:07 We say that the Cedarville lies in two pieces. The preserve that looks after the wreck calls her intact, with a crack in the middle; the U.S. Maritime Administration says nearly split in half. She lies on her starboard side, mostly upside down.
 5:35 The same here. Thank you to the divers who told us.
 
 Sources:
@@ -248,7 +248,7 @@ How this film was made: real footage, photographs and reports are labelled ARCHI
 
 {chapters(14, {'0:00': 'A ship with no name to read', '1:31': 'Three missing ships', '3:24': 'Why cold, fresh water keeps old ships', '5:00': 'How the mussels arrived', '6:41': 'The nameboard of the Kyle Spangler', '8:29': 'A father and daughter find a wreck', '10:59': 'Why the water got so clear', '12:37': 'What mussels do to a wreck', '14:30': 'Why mussels spread less widely in Lake Superior', '16:33': 'A fire, and a longer ship', '18:41': 'What is lost with the names'})}
 
-Where the sources disagree: the year 1989 is agreed for the first quagga mussels in the region, but not the place. The Africa left Ashtabula on October 4 or 5, 1895. How fast mussels damage wrecks is, in NOAA's words, "still not clear". The wreck is likely the Africa; that is not confirmed.
+Where the sources disagree: the year 1989 is agreed for the first quagga mussels in the region, but not the place. The Africa left Ashtabula on October 4 or 5, 1895. NOAA expects that mussels weaken wrecks, but says the long-term effect is still unclear. The wreck is likely the Africa; that is not confirmed.
 
 Another lost ship and her survivors, the Carl D. Bradley: https://youtu.be/oGEILwCFGCc
 A schooner still standing in Lake Huron: https://youtu.be/_dqsqXgBJXs
