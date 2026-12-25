@@ -6,6 +6,16 @@
  "pronNote": "These are the words an AI voice is most likely to say wrong. If a word comes out wrong, type it the way the last column shows and record that part again.",
  "pron": [
   [
+   "bow (11 times)",
+   "rhymes with cow: the front of a ship",
+   "bough"
+  ],
+  [
+   "had read it off",
+   "\"red\", not \"reed\"",
+   "had red it off"
+  ],
+  [
    "CURV Three",
    "one word, like the curve of a road",
    "Curve Three"
