@@ -1,6 +1,6 @@
 # Video 5 upload details
 
-**25 December 2026: new title and thumbnail proposed,** so this film no longer copies video 4: "The Other Shipwrecks Near the Edmund Fitzgerald" (the owner's wording), `thumbnails/thumb-4-on-the-roof.jpg` (the owner's own remake of our thumb-3: the man now kneels on the roof, which is what the words say), description in `research/channel-review-2026-12-25/v4/video-05-description.txt` (waiting for the owner to paste). The film gives a wrong year for the *Vienna* (6:01): she sank in 1892.
+**25 December 2026: new title and thumbnail,** so this film no longer copies video 4: "The Other Shipwrecks Near the Edmund Fitzgerald" (the owner's wording), `thumbnails/thumb-4-on-the-roof.jpg` (the owner's own remake of our thumb-3: the man now kneels on the roof, which is what the words say), description in `research/channel-review-2026-12-25/v4/video-05-description.txt` (**all live since 25 December, 10:08 UTC,** checked). The film gives a wrong year for the *Vienna* (6:01): she sank in 1892.
 
 Copy these into YouTube Studio when you upload `We Drained the Edmund Fitzgerald's Graveyard.mp4`. Chapter times match the final cut (15:24 long).
 
