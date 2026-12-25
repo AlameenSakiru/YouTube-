@@ -9,6 +9,7 @@
 - **Title:** A Navy Robot Went Inside the Edmund Fitzgerald in 1976. Here's What It Saw. (75 characters)
 - **Second, for Test & Compare:** Nobody Is Allowed to Film the Edmund Fitzgerald. In 1976, a Robot Did. (70 characters)
 - **Thumbnail words:** NOW IT'S ILLEGAL (they add something new and don't repeat the title). For the test: 895 PHOTOS.
+- **Thumbnail, better idea (25 December, later):** the real robot's "face", two glowing lamps in the dark (3:42 or 3:52 of our cut of the Navy film), large on the left, and the bow with her name beside it as an illustration. A real 1966 picture that no other channel uses.
 - **Thumbnail picture:** bright blue-green water, the robot with two lamps on, close to the big white bow with her name on it. Not a dark picture, no arrows, no fake "breaking news" bars, no people.
 - **Title-shape log:** 17 "what they found", 18 "why is there a", 19 "somebody did something, here's what it saw". Different from both.
 
@@ -49,7 +50,11 @@ Small groups: use them to compare, not to predict. Search shows popular videos f
 
 1. **The Coast Guard's slide talk** (file NAID 580061499, pages 334 to 349, copies in `pages/`). Sixteen typed pages, written after the investigation. Beside the words somebody drew every slide by hand: **76 little drawings.** The slides themselves are not in the file. I found no film that mentions the talk. No name and no date are on it (it mentions the review by the National Transportation Safety Board, so 1977 or later).
 2. **Six official drawings of the wreck**, made from the 1976 pictures (Coast Guard report 1977, figures 6 to 11, copies in `drawings/`): the bow with her name, the stern upside down with her name upside down.
-3. **Real Navy film of this kind of robot, in colour:** *Footprints in the Sea*, U.S. Department of Defense, 1966, marked CC0: https://archive.org/details/gov.dod.dimoc.25183. The robot is in the last five minutes (19:00 to 23:40): in the water, its control panel, its lamps, its claw over the bottom. It shows the earlier CURV, not CURV III: the label must say so.
+3. **Real Navy film of this kind of robot, in colour:** *Footprints in the Sea*, U.S. Department of Defense, 1966, marked CC0: https://archive.org/details/gov.dod.dimoc.25183. The robot is in the last five minutes. It shows an earlier CURV, not CURV III: the label must say so ("An earlier CURV, U.S. Navy film, 1966"). Saved as `video-19/footage/video/curv-1966.mp4` (277 seconds, 720 x 480, not in the repository; it is bytes 834000000 to the end of https://dn801204.us.archive.org/0/items/gov.dod.dimoc.25183/gov.dod.dimoc.25183.mpeg). Six frames: `look/robot-film-1966.jpg`. Times in our file:
+   - 0:00 to 0:14 the support boats; 0:15 to 0:28 the robot on deck; 0:29 to 0:44 lowered into the sea; 0:45 and 1:25 and 2:45 the operator at the controls; 0:50 the robot going down; 0:55 to 1:04 men paying out the cable; 1:30 to 1:39 the sonar screen and dials
+   - 1:05 to 3:19 daylight under water: frame, floats, lamps, and the claw closing on an old torpedo
+   - **3:20 to 4:35 at night on the bottom: the picture on the robot's own TV screen, two glowing lamps coming closer like a face, the arm and the claw.** The best shots for this film, and for the thumbnail
+   - The narrator does not say where the night scenes were filmed. Don't say it was the search for the bomb off Spain.
 4. **The law, read in full,** with a change of 2026 that I found in no film.
 
 ## The story: a slide show (a new shape)

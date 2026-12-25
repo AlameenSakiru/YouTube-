@@ -45,3 +45,6 @@ video-18/*.mp4
 
 # video 18: the 1917 film is cut again with tools/gfx/video18_film.sh
 video-18/film/*.mp4
+video-19/build/
+video-19/*.mp4
+video-19/footage/video/
