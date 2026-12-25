@@ -81,6 +81,14 @@ National Transportation Safety Board, Marine Accident Report: SS Edmund Fitzgera
 
 ## Tags
 
+**25 December 2026: replace the live tags.** The owner sent the list that was live: it held another channel's name ("The Forgotten History Channel"), two unrelated tags ("funeral report", "consumer forensics") and tags about bodies. Tags like that break YouTube's rule on misleading metadata and our rule 18. The new list (18 tags, 466 of 500 characters with the quotes that YouTube counts; all but the French ships and the channel name are phrases YouTube suggests today):
+
+```
+edmund fitzgerald, ss edmund fitzgerald, edmund fitzgerald documentary, what sank the edmund fitzgerald, edmund fitzgerald theories, edmund fitzgerald sinking, edmund fitzgerald wreck, edmund fitzgerald three sisters, superior shoal, lake superior shoal, lake superior underwater mountain, bannockburn ship, inkerman and cerisoles, lake superior shipwrecks, great lakes shipwrecks, lake superior mysteries, shipwreck documentary, great lakes files
+```
+
+The first list, of November 2026:
+
 Paste this into the Tags box. It is 472 characters, inside YouTube's 500 limit. Rechecked on 18 November: every tag except the channel name is a phrase YouTube suggests while typing, ordered from most to least searched.
 
 ```

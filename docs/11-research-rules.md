@@ -31,7 +31,7 @@ All the research rules in one place (collected 18 December 2026 from the channel
 ## 4. Titles, thumbnails and metadata
 
 17. **The title and thumbnail must be true, and the video must deliver them.** No shock that the film does not back ("what they found will shock you").
-18. **Tags only for what is in the video.** No other channels' names, no popular but unrelated topics.
+18. **Tags only for what is in the video.** No other channels' names, no popular but unrelated topics. **Never copy a tag list from another video:** on 25 December video 3 turned out to carry another channel's name, "funeral report" and "consumer forensics". When the owner opens a video in Studio, ask for its tags and check them.
 19. **Vary the format and the title shape:** never more than two in a row of either. "We Drained..." is retired (another channel's format).
     - **No picture in more than two films** (the storm pictures of the *Fitzgerald* are in four: videos 3, 5, 11 and 17).
     - **Descriptions (the owner's decision, 25 December):** each one opens in its own way (a fact, a scene, a date; not the same question-and-link pattern) and the shop link stands below the story. Only when the narrator says "the first line under this video" (video 18) does the link come first.
