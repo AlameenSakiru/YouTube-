@@ -63,6 +63,14 @@ The research is in [research/keywords-2026-11-12.md](../research/keywords-2026-1
 
 ## Tags
 
+**25 December 2026, new list** (21 tags, 463 of 500 characters with quotes):
+
+```
+lake michigan tsunami, tsunami in lake michigan, meteotsunami, meteo tsunami, meteotsunami lake michigan, great lakes tsunami, chicago tsunami, lake michigan seiche, seiche, what is a seiche, seiche wave, chicago 1954, montrose harbor chicago, lake michigan dangerous waves, why is lake michigan so dangerous, lake michigan waves, lake michigan rip currents, lake michigan documentary, chicago history, great lakes documentary, great lakes files
+```
+
+The first list:
+
 Paste this into the Tags box (under "Show more"). It is 490 characters, inside YouTube's 500 limit:
 
 ```
