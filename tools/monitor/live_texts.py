@@ -4,7 +4,7 @@
 
 YouTube serves the feed from several servers, and some keep an old copy for a while (25 Dec 2026: video 5 was new at 10:10
 and old again at 10:19). So the feed is read a few times and the newest copy of each video counts. "old" can still mean
-"not here yet": before telling the owner that something is missing, ask for a look in Studio.
+"not here yet": it took up to 8 minutes that day (video 9). Before telling the owner that something is missing, ask for a look in Studio.
 The feed holds the last 15 videos only."""
 import difflib, html, re, sys, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
