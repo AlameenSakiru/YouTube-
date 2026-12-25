@@ -57,6 +57,14 @@ The research is in [research/keywords-video-02.md](../research/keywords-video-02
 
 ## Tags
 
+**25 December 2026, new list** (21 tags, 426 of 500 characters with quotes):
+
+```
+lake erie seiche, seiche lake erie, lake erie seiche 2025, seiche, seiche wave, what is a seiche, buffalo history, buffalo ny history, buffalo new york history, buffalo flood, lake erie storm, lake erie disaster, lake erie flooding, lake erie waves, lake erie history, lake erie documentary, erie canal history, great lakes storms, great lakes storms documentary, great lakes documentary, great lakes files
+```
+
+The first list:
+
 Paste this into the Tags box (under "Show more"). It is 448 characters, inside YouTube's 500 limit:
 
 ```
