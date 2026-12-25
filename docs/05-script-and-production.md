@@ -36,6 +36,9 @@ A reader who had not written them found the same moves in all four: an odd fact,
 4. No list of questions at the start, and no device that comes back in every chapter (the ballot, the arrows, the form, the clock). A device may be in the picture without the narrator pointing at it.
 5. Name a source once in each part, and again only where sources disagree. No quotation as the last line of a paragraph, unless it is the best line there.
 6. End on something the viewer can see. Keep the dry jokes and the honest admissions ("we couldn't settle why"): they are the most human lines.
+7. **From video 19 on: two readers before the owner sees a script.** One fresh reader who gets only the text (where would you click away, what is hard by ear, says who?), and one checker who gets the text and the documents and reports only errors. For video 19 they found that the author had read a drawing the wrong way round and had called the middle hatch "the exact middle of the ship". Both would have been in the film.
+8. Numbers that sound alike (529, 530, 540) can't be told apart by ear: keep one, show the others on the screen.
+9. When there are two theories, tell both BEFORE the answer. After the answer a film has about three minutes left.
 
 ### Does it sound like a person? (from 25 December 2026)
 
