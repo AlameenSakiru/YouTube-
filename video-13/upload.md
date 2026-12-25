@@ -1,5 +1,7 @@
 # Video 13 upload details
 
+**25 December 2026: new thumbnail,** `thumbnails/thumb-7-torn-photo.jpg` (built by `tools/edit/thumb_v13_torn.py`), because the old one looked like videos 10 and 14. Title and description stay.
+
 Upload `video-13/video-13.mp4` (about 18:58). Chapter times match the final timeline of 16 December (after the background was tightened so the storm starts at 5:01).
 
 ## Title

@@ -146,7 +146,7 @@ Where the sources disagree: the film says at least 240 ships were lost near Whit
 
 Nobody can really drain Lake Superior, of course. Divers, sonar and shipwreck records have shown what's down there. The depths in the chapter list are levels of our imaginary drain, not the exact depth of each wreck. The images in this video are AI illustrations, not photographs. Maps and diagrams are approximate and not to scale. Some of these wrecks are graves; nothing in this video shows human remains.
 
-{chapters(5, {'6:59': '200 feet: the Comet'})}
+{chapters(5, {'6:59': '200 feet: the Comet', '14:22': 'What sank the Fitzgerald?'})}
 
 Correction:
 6:01 The Vienna was built in 1873. She sank in September 1892.
@@ -176,7 +176,7 @@ Where the sources disagree: the film has her leaving at about five in the aftern
 
 The pictures in this video are AI illustrations, not photographs or footage of the wreck. The sonar screens, maps and diagrams are illustrations, approximate and not to scale. The wreck is a grave; nothing in this video shows human remains.
 
-{chapters(6)}
+{chapters(6, {'10:45': 'The hatches, the storm or the decision', '12:18': 'What do you think sank her?'})}
 
 Sources:
 National Weather Service, the "White Hurricane" of November 1913: https://www.weather.gov/media/greatlakes/1913Retrospective.pdf
@@ -196,7 +196,7 @@ In our Mackinac Bridge video we said the Cedarville lies in two halves. The pres
 
 The pictures in this video are AI illustrations, not photographs or footage of the real ships or the wreck. The maps and diagrams are illustrations; positions marked approximate are approximate. The wreck is protected, and nothing in this video shows any of the men who died.
 
-{chapters(7)}
+{chapters(7, {'8:41': 'Captain, company or fog', '10:47': 'The bell in Rogers City'})}
 
 Sources:
 {PRES}
@@ -239,7 +239,7 @@ T[10] = swap(LIVE[10].strip(), [
     ('are simplified drawings, and the wreck positions on the maps are approximate, because NOAA does not publish them.', 'are simplified drawings, and the wreck positions on the maps are approximate.'),
     ('a wooden ship from 1894 sits upright on the bottom with her three masts still standing.', 'a wooden ship lost in 1894 sits upright on the bottom with her three masts still standing.'),
     ('NOAA Thunder Bay National Marine Sanctuary: Ironton; Ohio', 'NOAA Thunder Bay National Marine Sanctuary, the Ironton: https://thunderbay.noaa.gov/shipwrecks/ironton.html\nThe Ohio: https://thunderbay.noaa.gov/shipwrecks/ohio.html\nThe Choctaw: https://thunderbay.noaa.gov/shipwrecks/choctaw.html'),
-    ('Wisconsin Shipwrecks: Moonlight (1874)\nWikipedia: SS Ohio (1875); Moonlight (ship); SS Choctaw; Robert Ballard; Thunder Bay National Marine Sanctuary\n', 'Wisconsin Shipwrecks, the Moonlight (1874): https://wisconsinshipwrecks.org/Vessel/Details/441\n')])
+    ('Wisconsin Shipwrecks: Moonlight (1874)\nWikipedia: SS Ohio (1875); Moonlight (ship); SS Choctaw; Robert Ballard; Thunder Bay National Marine Sanctuary\n', 'Wisconsin Historical Society, survey record of the schooner Moonlight (1874): https://wisconsinshipwrecks.org/Vessel/Details/441\n')])
 
 T[14] = f"""In June 2023 two filmmakers, exploring Lake Huron by remote camera, found a wooden ship about 280 feet down and remarkably intact. Canadian Geographic reports that an unbroken teacup lay in the sand beside her. They couldn't read her name, because quagga mussels had covered her stern.
 

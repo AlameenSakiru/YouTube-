@@ -139,3 +139,13 @@ New Word file: `v4/Texts to paste, version 4.docx` (videos 1 to 10 and 14, About
 | Gumroad | The owner does it later tonight. **Files 1 and 6 must be there before video 18 goes public (21:00 UTC):** the narrator says the U-boat has her own page "from today" | - | - |
 
 Check with `python3 -I tools/monitor/live_texts.py research/channel-review-2026-12-25/v4 3 4 5`: YouTube hands out old and new copies of its feed side by side, so one look is not enough (we told the owner at 10:14 that video 4 was not live, and it was).
+
+## "Remaining concerns" (the owner sent this table on 25 December, about 11:50 Nigeria time)
+
+| Point | Checked | Done |
+|---|---|---|
+| Videos 4 and 5 keep the drainage format | True; the format was retired after video 5 | Nothing to do |
+| Videos 6 and 7 end on the same two chapter names | True, and video 5 (and 3) also ended on "Your verdict" | New names for the last chapters of 5, 6 and 7, taken from what is said there |
+| Thumbnails of 10, 13 and 14 look alike | True: a wreck, a robot with a light, words across the top | `video-13/thumbnails/thumb-7-torn-photo.jpg`: the real photograph of 1927, torn in two, "ONE PIECE," THEY SAID (the owners' magazine of 1959: "she appeared in one piece"; the film says it at 14:59) |
+| Wreck lists in the sources of 10 and 12 | Half true: wisconsinshipwrecks.org is not a hobby list, it is the state's own record (Wisconsin Historical Society and Sea Grant); our line for video 10 did not say so | The line for video 10 names the Society; video 12 already did, beside the newspapers of 1929 and the federal inquiry |
+| Video 1: seven or eight dead | True, and rule 6 says that a disputed number never goes in a title | New title: The Lake Michigan Tsunami That Hit Chicago on a Calm, Sunny Morning |
