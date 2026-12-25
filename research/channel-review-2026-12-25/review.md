@@ -126,3 +126,4 @@ New Word file: `v4/Texts to paste, version 4.docx` (videos 1 to 10 and 14, About
 |---|---|---|---|
 | 3 | Live 25 Dec, 10:02 UTC, checked word for word | stay | Replaced (the owner's word; tags can't be seen from outside) |
 | 5 | Live 25 Dec, 10:08 UTC, checked word for word | New title and the owner's thumbnail live, checked | Replaced (the owner's word) |
+| 4 | Saved in Studio 25 Dec, 10:16 UTC (the owner's screenshot, the Save button is grey); the public feed still showed the old text then: check again | stay | Replaced (the owner's word) |

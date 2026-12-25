@@ -67,6 +67,14 @@ Where the sources disagree, the film says so or leaves the number out: the count
 
 ## Tags
 
+**25 December 2026, new list** (19 tags, 473 of 500 characters with quotes; the search phrases checked today):
+
+```
+quagga mussels, quagga mussels great lakes, zebra mussels great lakes, invasive mussels, great lakes invasive species, lake huron shipwrecks, lake huron shipwreck, great lakes shipwrecks, great lakes shipwrecks documentary, steamship africa, bruce peninsula shipwreck, kyle spangler, trinidad shipwreck, tom boy shipwreck, thunder bay national marine sanctuary, lake superior shipwrecks, shipwreck documentary, great lakes documentary, great lakes files
+```
+
+The first list:
+
 quagga mussels, zebra mussels great lakes, great lakes shipwrecks, lake huron shipwreck, lake huron shipwrecks, steamship africa, africa shipwreck lake huron, bruce peninsula shipwreck, invasive mussels shipwrecks, mussels on shipwrecks, shipwreck identification, trinidad shipwreck, kyle spangler shipwreck, thunder bay national marine sanctuary, lake michigan shipwrecks, lake superior shipwrecks, tom boy shipwreck, great lakes documentary
 
 (Under 500 YouTube characters. Only things in the video; no other channels' or films' names.)
