@@ -46,6 +46,14 @@ Wisconsin Marine Historical Society
 
 ## Tags
 
+**25 December 2026, new list** (18 tags, 414 of 500 characters with quotes):
+
+```
+ss cedarville, cedarville shipwreck, ss cedarville shipwreck, cedarville sinking, mackinac bridge, straits of mackinac, straits of mackinac shipwreck, topdalsfjord, weissenburg, rogers city michigan, carl d bradley, lake huron shipwrecks, great lakes shipwrecks, great lakes shipwrecks documentary, great lakes freighters, great lakes freighters documentary, shipwreck documentary, great lakes files
+```
+
+The first list:
+
 ```
 cedarville, ss cedarville, cedarville shipwreck, mackinac bridge, straits of mackinac, straits of mackinac shipwreck preserve, topdalsfjord, weissenburg, lake huron shipwreck, great lakes shipwrecks, rogers city michigan, carl d bradley, mackinaw city, great lakes mysteries, Great Lakes Files
 ```
