@@ -164,3 +164,10 @@ Advice: keep $4.99 for the first 10 sales and the first ratings, then try $9.99.
 ## Later
 
 A printed poster in a YouTube shop (the shelf under each video). Gumroad is not one of YouTube's shop partners, and Fourthwall says it cannot support sellers in Nigeria ([help](https://help.fourthwall.com/frequently-asked-questions/payments-and-pricing/payout-methods-by-country)). Shopify, Spring and Spreadshop are still to be checked.
+
+## The shop checked from outside (25 December 2026, 21:27 UTC)
+
+- **Text:** all 22 lines of `research/channel-review-2026-12-25/v4/shop.txt` are live, word for word.
+- **Files:** the page itself says how many files there are and how many bytes together (`file_summaries.product.count` and `total_size` in its data). 7 files, 31,384,554 bytes: exactly the sum of our files with the new guidebook (2,277,286) and the new extra pages (130,527). So both are in.
+- **Forgotten, and made the same evening:** file 5, "Everything, all print sizes.zip", still held the old guidebook (*Henry B. Smith* "10 am"). The new ZIP (26,463,007 bytes) has the corrected guidebook and a folder "5 Extra pages". Once it is uploaded, the total must be **31,488,383 bytes**.
+- **Rule:** a corrected PDF goes into the ZIP as well. After every change in the shop, compare `total_size` with the sum of our files.
