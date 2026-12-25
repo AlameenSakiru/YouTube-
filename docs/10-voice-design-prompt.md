@@ -91,5 +91,6 @@ The owner makes the voice with **AI33 Pro** (ai33.pro), a paid credit service th
 
 1. The owner writes to openspeaker.ai@gmail.com and asks for the permission in writing; keep the answer and the receipts.
 2. From video 19 on: an own plan with a clear licence. ElevenLabs on its website takes 1 credit per character; our scripts have 16,000 to 23,000 characters. Starter ($1 the first month, then $6): 30,000 credits, one film. Creator ($11, then $22): 121,000 credits, five to seven films. Pro ($99): 600,000 credits, one film a day.
-3. Before paying: find out whether the narrator's voice (name, and which library) can be used there too, so that the channel keeps its voice.
+3. **The narrator is our own voice, made with the prompt at the top of this file** (the owner reminded me on 25 December, after I had asked for "the name of the voice": don't ask that again). So no library voice and no voice owner can complain. The licence question is about the tool that reads the text, not about the voice.
+4. AI33 Pro's app has no tool for making a voice from a description, only "Clone voices". So he was probably made on elevenlabs.io (Voice Design) and copied over. If he is still in the owner's ElevenLabs account under "My Voices", a paid plan there keeps exactly the same narrator, with a commercial licence. Open question to the owner: where was he made, and is he still there?
 
