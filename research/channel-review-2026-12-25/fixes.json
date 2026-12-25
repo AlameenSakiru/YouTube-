@@ -79,7 +79,22 @@
    ]
   },
   {
-   "h": "6. Three small ones",
+   "h": "6. The Atlas on Gumroad",
+   "newPage": true,
+   "steps": [
+    "Under Content, delete these two files: 1 Guidebook (62 pages).pdf and the one that starts with 6 Extra pages.",
+    "Upload the two new files I sent. They have the same numbers, 1 and 6. Leave the other files.",
+    "Delete the old description and paste the box below. Leave the name, the price and the pictures as they are. Save."
+   ],
+   "boxes": [
+    {
+     "label": "Description for the shop page",
+     "file": "shop.txt"
+    }
+   ]
+  },
+  {
+   "h": "7. Three small ones",
    "steps": [
     "A Ship Vanished in Lake Superior in 1913. It Was Found 100 Years Later: delete the quote mark at the very start of the description.",
     "A Freighter Sank Near the Mackinac Bridge. Her Captain Took the Blame: delete the quote mark at the very start of the description.",
@@ -90,7 +105,8 @@
      "label": "New last sentence of the first paragraph",
      "file": "video-09-sentence.txt"
     }
-   ]
+   ],
+   "newPage": true
   }
  ]
 }

@@ -56,3 +56,16 @@ A reader who had not written the texts, with the humanizer's rules in hand:
 Counted by the reader (15 / 16 / 17 / 18): paragraphs that open with And, But or So 24 / 13 / 26 / 2; paragraphs that end on a quotation 18 / 0 / 12 / 7; suspense by announcement 6 / 7 / 6 / 5; orders to the viewer 8 / 12 / 11 / 2; named people 0 / 0 / 0 / 6.
 
 The six rules that follow from it are in `docs/05-script-and-production.md`, and the ones that can be counted are in `tools/humanizer/check.py`.
+
+## The independent reader: the Atlas and the shop page
+
+- **The 50 stories: "read naturally, like a careful person writing".** The small notes under them sounded generated: "judged from that figure" on 20 pages, "rests on Wikipedia alone" on 12, "could not be read" on 13.
+- **64 edits** in `guide.json`, `extra.json`, `wrecks.csv` and `build_guide.py`; the facts checked page by page with the fact guard. The notes now say "Only Wikipedia gives her length" or "We could not open the preserve's own page". The heading "What the sources do not agree on" is now "What is less certain", because it also holds facts that only one source gives. The Charles S. Price page no longer contradicts itself.
+- **The shop page:** "COSTS LESS THAN LUNCH" and four of the five "right now" lines are out, "You can walk up to part of a shipwreck" is exact, and the three extra pages are named. New text: `shop.txt`.
+- The reader found no sources for three pages; they are there, my text copy had lost them.
+
+New files for Gumroad: "1 Guidebook (62 pages).pdf" and "6 Extra pages, ships from our newest films.pdf" (built by `build_guide.py` and `build_extra.py`). The other five files stay.
+
+## What the owner has to do
+
+Everything to paste is in `Texts to paste, 25 December.docx` (made from `fixes.json` by `tools/build-paste-doc.js`), video 18's texts in `video-18/upload-text.docx`.

@@ -1,3 +1,53 @@
+# Shop text of 25 December 2026 (checked with the humanizer; replaces the ones below)
+
+```
+You can walk up to part of a shipwreck on a Lake Huron beach. This atlas shows you where.
+
+It puts 50 Great Lakes shipwrecks on one big map and gives each one its own page: what happened to her, where she lies, and whether you can still see her today.
+
+If you like the Great Lakes Files films, this is the map that goes with them.
+
+YOU'LL FIND
+
+⚓ The Edmund Fitzgerald, the most famous wreck on the lakes
+
+⚓ A freighter that left port in 1913 and stayed lost for a century
+
+⚓ A wooden ship that sank in 1894 and still stands upright on the bottom
+
+⚓ 4 ships nobody has ever found, one of them missing since 1679
+
+⚓ 7 wrecks you can see without diving: from a beach, an island trail, a kayak or a glass-bottom boat
+
+Read it on your tablet or computer, print the map for your wall, or take the guidebook on your next trip around the lakes. It also makes a good gift for anyone who loves them.
+
+WHAT YOU GET
+
+🗺️ The wall map: all five lakes, 50 wrecks, up to 36 x 24 inches
+
+📖 The 62-page guidebook: one page for every wreck
+
+🧭 5 lake maps, one for each lake
+
+🃏 50 wreck cards to print and cut out, good for kids and classrooms
+
+➕ 3 extra pages from our newest films: two ships full of new cars, and the German U-boat in Lake Michigan
+
+DOWNLOAD
+
+You get the files as soon as you pay. They are PDFs, so nothing is mailed to you.
+
+SOURCES AND REFUNDS
+
+Every wreck page lists its sources and says where they disagree. If a file won't open or print, write to us: we'll help you or give your money back.
+
+GOOD TO KNOW
+
+Not for navigation or dive planning. Made with the help of AI tools and checked against the sources on each page. For your own home or one classroom; please don't share the files or sell prints.
+```
+
+---
+
 # Store listing: The Great Lakes Shipwreck Atlas
 
 Copy these into Selar (the selling site chosen on 7 December 2026). Upload `out/Great-Lakes-Shipwreck-Atlas.zip` as the product file and `out/cover.jpg` as the cover.

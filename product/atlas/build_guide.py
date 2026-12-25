@@ -114,7 +114,7 @@ def wreck_page(S, r, g, rows, pageno, lake):
     for k, v in facts:
         v = v.strip()
         if k == 'Depth' and not v and kind == 'lost': continue
-        if not v or (k == 'Lives lost' and v == 'Unknown'): v = 'Not recorded in the sources read' if k in ('Lives lost', 'Length', 'Depth', 'Built') else ''
+        if not v or (k == 'Lives lost' and v == 'Unknown'): v = 'Not recorded in our sources' if k in ('Lives lost', 'Length', 'Depth', 'Built') else ''
         if not v: continue
         S.font(SANS, 9.6); S.text(k.upper(), fx, y, COAST, 1, tracking=1.6)
         y = para(S, v, fx + lab, y, fw - lab, 12.6, SANS, INK, 0.95, 1.28) + 7.5
@@ -128,7 +128,7 @@ def wreck_page(S, r, g, rows, pageno, lake):
     fy = H - 84 - sum(len(x) for x in names) * 15
     if vid: fy = min(fy, H - 84 - qs)
     blocks = [('The story', g.get('story') or r['hook'], False), ('How to see it', g.get('see') or ways(r), False)]
-    if g.get('unsure'): blocks.append(('What the sources do not agree on', g['unsure'], True))
+    if g.get('unsure'): blocks.append(('What is less certain', g['unsure'], True))
     tw = W - 2 * M; avail = fy - 26 - y
     for size in (17.0, 16.3, 15.6, 15.0, 14.4, 13.8, 13.2, 12.6, 12.0):
         need = 0
@@ -244,12 +244,12 @@ def use(S, rows, n, num):
                     'how many lives were lost, and when the wreck was found.',
                     'The story, in a few sentences.',
                     'How to see it: what an ordinary visitor can do today, from a walk on a beach to a museum display to a dive.',
-                    'What the sources do not agree on, when they disagree.',
+                    'What is less certain: where the sources disagree, or where only one of them gives a figure.',
                     'The sources, so you can read more and check us.'], y) + 12
     y = h2(S, 'How the facts were checked', y)
     y = bullets(S, ['Every figure in this book was checked against the sources listed on its page: a national marine sanctuary, a national park, a state or '
                     'provincial preserve, a museum, a research group, a news report or Wikipedia. Wherever we could, we used two.',
-                    'When two sources disagree, the page says so. When no source gives a figure, the page says "not recorded in the sources read" '
+                    'When two sources disagree, the page says so. When no source gives a figure, the page says "not recorded in our sources" '
                     'instead of guessing.',
                     'Positions on the maps are the ones published by the body that looks after the wreck, a research group, or Wikipedia. A ring instead of a dot '
                     'means we show only the general area: no position has been made public, or the site is a grave or its position is withheld.',
@@ -373,7 +373,7 @@ def credits(S, rows, n, num):
              'with a ring are placed from a written description of the area and are not positions.', M, y, W - 2 * M, 15.4) + 16
     y = h2(S, 'How this atlas was made', y)
     y = para(S, 'This atlas was researched, written and designed with the help of AI tools. Every fact was then checked against the pages listed as '
-             'sources, and anything that could not be confirmed was left out. If you find a mistake, tell us in the comments on the channel and '
+             'sources, and where they disagree, the page says so. If you find a mistake, tell us in the comments on the channel and '
              'we will correct the next edition.', M, y, W - 2 * M, 15.4) + 16
     y = h2(S, 'Your copy', y)
     y = para(S, 'This copy is for you and your household, or for one teacher\'s classroom. Print it as often as you like for those uses. Please do not '
