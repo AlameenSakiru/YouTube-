@@ -16,11 +16,11 @@ Why Is There a German U-Boat in Lake Michigan?
 
 - 46 characters: nothing is cut off on a phone.
 - **Why it is true:** UC-97 lies in Lake Michigan off Chicago. The film answers the question at 11:41, in three points on screen.
-- **Second title for Test & Compare:** There's a German U-Boat at the Bottom of Lake Michigan. The Navy Put It There. (77 characters, true.)
+- **Second title for Test & Compare:** There's a German U-Boat at the Bottom of Lake Michigan. The Navy Put It There. (78 characters, true.)
 - **Checked again on 24 December (evening, the owner asked):** nobody uses this exact title. The nearest is "Why Is There a German U-Boat At The Bottom of Lake Michigan ?" (103 views, a dark picture that repeats the title). The rival film about Chicago's lakefront, with the U-boat in its title, is at 9,197 views after about a day (5,452 at 18 hours): people want this subject now. Keep the title.
 - **Title-shape log:** a "why" question. Video 17 was "what they found", 16 and 15 were "why".
 
-**Change of 26 December (click rate 2.7% at 10 h 41 min, watch time 7:30):** new title "There's a German U-Boat at the Bottom of Lake Michigan. The Navy Put It There." (77 characters) with the new thumbnail `thumb-4-off-chicago-skyline.jpg` (the wreck on the lake bed, the finders' boat, Chicago on the horizon; made by `tools/edit/thumb_v18_b.py B`). Reserve: `thumb-5-sunk-in-1921.jpg`, the owner's picture with words that open a question (the war was over in 1918). True: about 30 miles off Chicago; sunk 7 June 1921; position and distance are not to scale, so it carries the ILLUSTRATION label.
+**Change of 26 December (click rate 2.7% at 10 h 41 min, watch time 7:30):** new title "There's a German U-Boat at the Bottom of Lake Michigan. The Navy Put It There." (78 characters) with the new thumbnail `thumb-4-off-chicago-skyline.jpg` (the wreck on the lake bed, the finders' boat, Chicago on the horizon; made by `tools/edit/thumb_v18_b.py B`). Reserve: `thumb-5-sunk-in-1921.jpg`, the owner's picture with words that open a question (the war was over in 1918). True: about 30 miles off Chicago; sunk 7 June 1921; position and distance are not to scale, so it carries the ILLUSTRATION label.
 
 ## Thumbnail (three for Test & Compare, in `thumbnails/`)
 
