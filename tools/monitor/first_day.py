@@ -2,6 +2,7 @@
 """First-day views of each film next to the hours since the film before it.
 
 Usage: python3 -I tools/monitor/first_day.py
+The pattern it shows (less than 48 hours = weak) did not hold on 652 other channels: see research/what-moves-views.md. It is a list, not a rule.
 Reads tracker/publish-times.csv (add a row for every new film, time from the channel feed)
 and tracker/public-stats.csv (public counters, read every two hours; values between two readings are interpolated).
 """

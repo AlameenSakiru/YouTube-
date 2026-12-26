@@ -22,6 +22,8 @@ Why Is There a German U-Boat in Lake Michigan?
 
 **Change of 26 December (click rate 2.7% at 10 h 41 min, watch time 7:30):** new title "There's a German U-Boat at the Bottom of Lake Michigan. The Navy Put It There." (78 characters) with the new thumbnail `thumb-4-off-chicago-skyline.jpg` (the wreck on the lake bed, the finders' boat, Chicago on the horizon; made by `tools/edit/thumb_v18_b.py B`). Reserve: `thumb-5-sunk-in-1921.jpg`, the owner's picture with words that open a question (the war was over in 1918). True: about 30 miles off Chicago; sunk 7 June 1921; position and distance are not to scale, so it carries the ILLUSTRATION label.
 
+**Title for the A/B test (26 December, evening):** Chicago's Other German U-Boat Is at the Bottom of Lake Michigan (63 characters). Why: the biggest films next to this subject are about the museum U-boat in Chicago, U-505 ("America Stole A German Submarine And Stuck It In Chicago" 4,494,637 views, "Why Chicago Has a German U-Boat" 1,248,906; "Why Lake Michigan Has a Submarine" 260,771). Their viewers don't know us. True: U-505 stands in the museum, UC-97 lies about 30 miles off Chicago, and the film names the museum boat in chapter 7 ("a different one"). In Studio: Content, the film, Title box, A/B Testing, Title only; the live title first, because the first one stays if nobody wins.
+
 ## Thumbnail (three for Test & Compare, in `thumbnails/`)
 
 1. **`thumb-0-sunk-on-purpose-owner.jpg`** (the owner's own, 24 December, first choice): SUNK ON PURPOSE. The U-boat large and close with UC97 on her tower, bright blue water, the gunboat small behind her. The best of all.

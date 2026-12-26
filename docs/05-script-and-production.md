@@ -58,7 +58,7 @@ The word checker comes from [conorbronsdon/avoid-ai-writing](https://github.com/
 - Thumbnail: one image, three to five words of text at most, readable at phone size.
 - The thumbnail text should add to the title, not repeat it.
 - **Title shapes tested on 1,914 history, ship and lake films by small channels (24 December 2026).** Good: "Why Is There a [strange thing] in [a place people know]?" (4 of 9 passed 10,000 views, against 15% of all). Weak: "Why the Navy / America built or put..." (0 of 28), "...Nobody Could Find It" (usually half the channel's normal). Titles that promise something strange you can picture **at the bottom of the lake**, or what is **still inside**, fit our own best films (4, 10, 12). Small groups: a guide, not a law.
-- **No more "Why" titles on this channel (26 December 2026).** Our seven films over 10,000 views all have a statement with a surprise, mostly two sentences ("A Lake Superior Shipwreck Full of New Cars. Then the Lake Froze."). The three that went out with "Why" are at 397, 298 and 64.
+- **"Why" titles are fine (tested 26 December 2026).** Our three "Why" films are weak, but on 652 channels of our size "Why" titles do exactly as well as others (539 films). The subject and a true, clear promise count more than the shape. Words that go with more views in our niche: "inside", "found", the *Fitzgerald*; with fewer: Navy, Coast Guard, submarines. See `research/what-moves-views.md`.
 - **The thumbnail words must never answer the question that the title asks.** Video 18 had "Why Is There a German U-Boat in Lake Michigan?" with SUNK ON PURPOSE: 2.7% clicks, although people who clicked stayed 7:30.
 - The video must deliver what the title promises in the first minute.
 
