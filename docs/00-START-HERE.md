@@ -32,6 +32,7 @@ Read this first. It hands the Great Lakes Files (GLF) channel over to a new chat
    - post the Atlas link only when it answers the comment;
    - no reply or heart on comments that argue politics.
 6. **Publishing times:** 10 PM Nigeria time Monday to Saturday (21:00 UTC), 8 PM on Sunday (19:00 UTC). The owner may publish more often.
+   - **Space between films, to be tested with video 19: at least three days, not every day (26 December 2026).** Of the 13 films since number 6, the seven that came 48 hours or more after the film before had 2,050 to 6,774 public views on day one; the six that came sooner had 132 to 1,377. No exception so far. Not proven: all seven strong ones are about lost ships or the *Fitzgerald*, four of the six weak ones are not, and YouTube says that growth is not correlated with the time between uploads (https://support.google.com/youtube/answer/141805). Look again after every film: `python3 -I tools/monitor/first_day.py` (add the new film to `tracker/publish-times.csv` first).
 7. **QR code:** a small corner Atlas QR code in the first 3 minutes (not the first 60 seconds), and another near the end. The Atlas is at https://greatlakesfiles.gumroad.com/l/shipwreck-atlas.
 
 ## Conduct (keep all of these)

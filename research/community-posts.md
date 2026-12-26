@@ -46,3 +46,21 @@ Text: `Which lake should our next story come from?`
 Options: `Superior` / `Michigan` / `Huron` / `Erie` / `Ontario`
 
 Only post this if the result will really decide the next video.
+
+## 5. Quiz for video 18, the U-boat (26 December 2026, sent to the owner)
+
+Her low number of impressions is the reason: YouTube can show posts on the home page and in the Subscriptions feed (https://support.google.com/youtube/answer/9409631). The quiz must not give away the two secrets of the film (the seven ships, and the gunboat's old name). Steps: youtube.com, Create, Create post, Quiz.
+
+Question:
+```
+In 1921 the U.S. Navy sank a German U-boat in Lake Michigan. How long did it take until somebody found her?
+
+The whole story: https://youtu.be/p1uk94pxRoc
+```
+Answers: `7 years` / `31 years` / `71 years` (correct) / `She was never found`
+
+Explanation:
+```
+71 years. A salvage company from the Chicago area found her with sonar in 1992.
+```
+Facts: chapter 11 of the script (1992, A and T Recovery, sonar: several sources in `video-18/script-sources.md`).
