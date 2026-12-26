@@ -42,7 +42,7 @@ A bar of 729 feet stands on the screen. Each piece that the camera finds is laid
 
 ## Before it goes out
 
-- It is the second *Fitzgerald* film in three uploads. **Look at video 17 after 72 hours (26 December, 21:00 UTC):** at 39 hours it had 4,014, more than the cars film (3,462, now 39,113). If it has stopped by then, plan B (the raised schooner *Alvin Clark*) goes first and this film second. The script is useful either way.
+- It is the second *Fitzgerald* film in three uploads. **Look at video 17 after 72 hours (26 December, 21:00 UTC):** at 39 hours it had 4,014, more than the cars film (3,462, now 39,113). If it has stopped by then, plan B (the raised schooner *Alvin Clark*) goes first and this film second. The script is useful either way. **Answer on 26 December, 20:37 UTC: it has not stopped (6,697 at 70 hours, 63 an hour, the third best of videos 8 to 17 at that age). Video 19 goes first, the *Alvin Clark* is video 20.**
 - How sure: about half of the films like this by channels of our size pass 10,000 views. No idea is safe.
 
 ---
