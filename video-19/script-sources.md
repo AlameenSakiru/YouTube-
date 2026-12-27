@@ -110,3 +110,13 @@ The owner asked again: "is it the best". A fresh reader with the text only gave 
 - **Not taken over:** the Atlas moment stays at about three minutes (one before minute five is our rule), although the reader found it a little early.
 - **Titles:** the reader doesn't like "The Navy Filmed the Rest", because the film says that the Navy had filmed the missing part, too. For the A/B test: (1) They Found the Edmund Fitzgerald. 200 Feet of Her Were Missing. (2) The Edmund Fitzgerald Was 729 Feet Long. They Found Only 529.
 - The new lines have not been marked again.
+
+## Production notes (27 December 2026, evening)
+
+- **Look: "the foldout"** (`tools/gfx/video19.py`), a science magazine of the 1970s: cream paper with two folds, flat printed colors, a yellow tape measure of 729 feet that fills up on the chapter pages. Look sample sent to the owner on 27 December.
+- **Plan:** `video-19/shot-plan.txt`, 205 shots with the chapter pages, 19:35 with the end card. The dark frames wait for the owner's paintings 001 to 032 in `video-19/images/`.
+- **Recording:** `video-19/voice/original/`. The word "bow" is wrong in 6 of 11 places; six short paragraphs are to be recorded again (`voice/patch-1.txt`). When they come: check with `tools/voice/bow_check.py`, cut them in at the paragraph pauses (chapters 1, 2, 3, 7, 10), then `tools/align-voice.py`, `tools/shotplan.py --json`, `tools/time-shots.py`, `build.py plan`.
+- **Original pages on screen:** report pages 39, 46, 49, 51, 52, 53, 54 and 98 (`research/video-19/report/`, from https://archive.org/details/DTIC_ADA049806), slide talk pages 334 to 348. The yellow marker finds the words by itself (`words.json`, made by `tools/voice/page_words.py`).
+- **Maps:** NOAA, "Bathymetry of Lake Superior", 3 arc-seconds, https://www.ncei.noaa.gov/products/great-lakes-bathymetry (public domain; NOAA calls this grid a draft). Credit line for the description: "Maps: depths and shores of Lake Superior from NOAA". Her route and the place of the wreck are drawn as approximate.
+- **Our own estimate in one drawing:** the sinking is drawn to scale (729 feet of ship, 530 feet of water) after page 98 of the report; the label says that nobody saw it.
+- **Kept off the screen:** the operator's name on page 344 of the talk (a private person), and the drawing "10 days, 57 hours" on page 345 (the report says 56 hours, 5 minutes).
