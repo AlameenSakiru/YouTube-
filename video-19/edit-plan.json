@@ -35,7 +35,7 @@
   "gid": "G03",
   "word": 24,
   "t": 7.35,
-  "d": 1.8,
+  "d": 2.2,
   "line": "five hundred and twenty nine that was in may of nineteen seventy"
  },
  {
@@ -47,8 +47,8 @@
   "optional": false,
   "gid": "G04",
   "word": 29,
-  "t": 9.2,
-  "d": 4.4,
+  "t": 9.53,
+  "d": 4.9,
   "line": "that was in may of nineteen seventy six six months after she"
  },
  {
@@ -60,8 +60,8 @@
   "optional": false,
   "gid": "G05",
   "word": 42,
-  "t": 13.59,
-  "d": 6.5,
+  "t": 14.42,
+  "d": 6.2,
   "line": "her bow was standing in the mud at the bottom of lake"
  },
  {
@@ -73,8 +73,8 @@
   "optional": false,
   "gid": "G06",
   "word": 63,
-  "t": 20.040000000000003,
-  "d": 6.4,
+  "t": 20.650000000000002,
+  "d": 6.1,
   "line": "a little way off lay her stern upside down and that was"
  },
  {
@@ -86,8 +86,8 @@
   "optional": false,
   "gid": "G07",
   "word": 80,
-  "t": 26.400000000000002,
-  "d": 5.7,
+  "t": 26.78,
+  "d": 5.3,
   "line": "one of the two federal reports calls the rest a missing two"
  },
  {
@@ -99,7 +99,7 @@
   "optional": false,
   "gid": "G08",
   "word": 96,
-  "t": 32.06,
+  "t": 32.04,
   "d": 12.6,
   "line": "two hundred feet is the length of a hockey rink and she"
  },
@@ -112,7 +112,7 @@
   "optional": false,
   "gid": "G09",
   "word": 136,
-  "t": 44.68,
+  "t": 44.660000000000004,
   "d": 4.1,
   "line": "the steel is still down there nobody has ever taken it away"
  },
@@ -125,7 +125,7 @@
   "optional": false,
   "gid": "G10",
   "word": 148,
-  "t": 48.76,
+  "t": 48.74,
   "d": 9.3,
   "line": "but an early drawing of this wreck made from sonar shows the"
  },
@@ -138,8 +138,8 @@
   "optional": false,
   "gid": "G11",
   "word": 175,
-  "t": 58.07,
-  "d": 3.1,
+  "t": 58.050000000000004,
+  "d": 3.0,
   "line": "when the camera got there it wasn't this is how they went"
  },
  {
@@ -151,7 +151,7 @@
   "optional": false,
   "gid": "G12",
   "word": 182,
-  "t": 61.120000000000005,
+  "t": 61.1,
   "d": 4.0,
   "line": "this is how they went looking for it and where it turned"
  },
@@ -164,7 +164,7 @@
   "optional": false,
   "gid": "G13",
   "word": 197,
-  "t": 65.16999999999999,
+  "t": 65.14999999999999,
   "d": 6.3,
   "line": "and it still matters one of the four people on the federal"
  },
@@ -177,8 +177,8 @@
   "optional": false,
   "gid": "G14",
   "word": 216,
-  "t": 71.47999999999999,
-  "d": 3.1,
+  "t": 71.46,
+  "d": 3.0,
   "line": "that she had touched rock on her last afternoon if he was"
  },
  {
@@ -190,7 +190,7 @@
   "optional": false,
   "gid": "G15",
   "word": 225,
-  "t": 74.53,
+  "t": 74.50999999999999,
   "d": 3.8,
   "line": "if he was right the mark could be on the part that"
  },
@@ -203,7 +203,7 @@
   "optional": false,
   "gid": "G16",
   "word": 239,
-  "t": 78.33999999999999,
+  "t": 78.32,
   "d": 5.2,
   "line": "the fitzgerald went down in a storm on the tenth of november"
  },
@@ -216,8 +216,8 @@
   "optional": false,
   "gid": "G17",
   "word": 254,
-  "t": 83.57,
-  "d": 7.8,
+  "t": 83.55,
+  "d": 7.7,
   "line": "with her captain ernest mcsorley and the twenty eight men who sailed"
  },
  {
@@ -230,7 +230,7 @@
   "gid": "G18",
   "word": 0,
   "t": 0.0,
-  "d": 7.2,
+  "d": 6.2,
   "line": "on the night of the thirteenth of november three days after the"
  },
  {
@@ -242,8 +242,8 @@
   "optional": false,
   "gid": "G19",
   "word": 20,
-  "t": 7.159999999999999,
-  "d": 4.2,
+  "t": 6.2299999999999995,
+  "d": 3.9,
   "line": "the next day a navy plane came looking for the ship itself"
  },
  {
@@ -255,8 +255,8 @@
   "optional": false,
   "gid": "G20",
   "word": 32,
-  "t": 11.35,
-  "d": 5.3,
+  "t": 10.17,
+  "d": 5.0,
   "line": "it carried an instrument made for finding submarines it notices iron seventeen"
  },
  {
@@ -268,8 +268,8 @@
   "optional": false,
   "gid": "G21",
   "word": 43,
-  "t": 16.67,
-  "d": 5.8,
+  "t": 15.219999999999999,
+  "d": 6.6,
   "line": "seventeen miles from whitefish point it noticed a great deal of iron"
  },
  {
@@ -281,8 +281,8 @@
   "optional": false,
   "gid": "G22",
   "word": 59,
-  "t": 22.48,
-  "d": 7.3,
+  "t": 21.82,
+  "d": 7.4,
   "line": "the official report calls it a strong single magnetic contact and says"
  },
  {
@@ -294,7 +294,7 @@
   "optional": false,
   "gid": "G23",
   "word": 79,
-  "t": 29.76,
+  "t": 29.23,
   "d": 3.8,
   "line": "so the first time anybody looked there was one thing down there"
  },
@@ -307,7 +307,7 @@
   "optional": false,
   "gid": "G24",
   "word": 91,
-  "t": 33.61,
+  "t": 33.08,
   "d": 3.1,
   "line": "that same day a coast guard cutter called the woodrush began towing"
  },
@@ -320,7 +320,7 @@
   "optional": false,
   "gid": "G25",
   "word": 101,
-  "t": 36.690000000000005,
+  "t": 36.160000000000004,
   "d": 5.4,
   "line": "began towing a sonar back and forth over the spot sonar is"
  },
@@ -333,7 +333,7 @@
   "optional": false,
   "gid": "G26",
   "word": 116,
-  "t": 42.120000000000005,
+  "t": 41.59,
   "d": 8.8,
   "line": "and the best try we've come across is in the fitzgerald's own"
  },
@@ -346,7 +346,7 @@
   "optional": false,
   "gid": "G27",
   "word": 143,
-  "t": 50.940000000000005,
+  "t": 50.410000000000004,
   "d": 5.7,
   "line": "the slides aren't with it but beside the words there's a little"
  },
@@ -359,7 +359,7 @@
   "optional": false,
   "gid": "G28",
   "word": 162,
-  "t": 56.620000000000005,
+  "t": 56.09,
   "d": 5.7,
   "line": "in this film those are marked file the pictures marked illustration are"
  },
@@ -372,7 +372,7 @@
   "optional": false,
   "gid": "G29",
   "word": 175,
-  "t": 62.35,
+  "t": 61.82,
   "d": 4.7,
   "line": "lay a flashlight on the floor it says and put a marble"
  },
@@ -385,7 +385,7 @@
   "optional": false,
   "gid": "G30",
   "word": 191,
-  "t": 67.08999999999999,
+  "t": 66.55999999999999,
   "d": 4.2,
   "line": "now look straight down at the shadow and describe the marble half"
  },
@@ -398,7 +398,7 @@
   "optional": false,
   "gid": "G31",
   "word": 202,
-  "t": 71.32,
+  "t": 70.78999999999999,
   "d": 8.2,
   "line": "half a day later the woodrush had found her the picture was"
  },
@@ -411,7 +411,7 @@
   "optional": false,
   "gid": "G32",
   "word": 227,
-  "t": 79.47999999999999,
+  "t": 78.94999999999999,
   "d": 5.5,
   "line": "they were large they were close together and each of them was"
  },
@@ -424,7 +424,7 @@
   "optional": false,
   "gid": "G33",
   "word": 244,
-  "t": 85.00999999999999,
+  "t": 84.47999999999999,
   "d": 5.8,
   "line": "near them the bottom looked rough for the moment the searchers took"
  },
@@ -437,7 +437,7 @@
   "optional": false,
   "gid": "G34",
   "word": 260,
-  "t": 90.75999999999999,
+  "t": 90.22999999999999,
   "d": 3.6,
   "line": "one of those drawings shows somebody leaning over the sonar set this"
  },
@@ -450,7 +450,7 @@
   "optional": false,
   "gid": "G35",
   "word": 271,
-  "t": 94.39,
+  "t": 93.86999999999999,
   "d": 9.0,
   "line": "this is not the sonar operator says the script it was the"
  },
@@ -463,7 +463,7 @@
   "optional": false,
   "gid": "G36",
   "word": 296,
-  "t": 103.35,
+  "t": 102.82,
   "d": 3.0,
   "line": "we've spent some time on this drawing and we're fairly sure it's"
  },
@@ -476,7 +476,7 @@
   "optional": false,
   "gid": "G37",
   "word": 305,
-  "t": 106.30999999999999,
+  "t": 105.78999999999999,
   "d": 2.0,
   "line": "fairly sure it's a dog the fitzgerald has a page in our"
  },
@@ -489,7 +489,7 @@
   "optional": false,
   "gid": "G38",
   "word": 310,
-  "t": 108.33,
+  "t": 107.8,
   "d": 9.4,
   "line": "the fitzgerald has a page in our great lakes shipwreck atlas and"
  },
@@ -542,7 +542,7 @@
   "gid": "G42",
   "word": 77,
   "t": 23.64,
-  "d": 6.0,
+  "d": 6.6,
   "line": "then he drew what he thought was there and in the slide"
  },
  {
@@ -554,8 +554,8 @@
   "optional": false,
   "gid": "G43",
   "word": 98,
-  "t": 29.610000000000003,
-  "d": 4.4,
+  "t": 30.25,
+  "d": 4.8,
   "line": "pointing toward whitefish point which is where she'd been trying to get"
  },
  {
@@ -567,8 +567,8 @@
   "optional": false,
   "gid": "G44",
   "word": 111,
-  "t": 34.04,
-  "d": 8.2,
+  "t": 35.07,
+  "d": 8.5,
   "line": "the stern is over here and between the two of them close"
  },
  {
@@ -580,7 +580,7 @@
   "optional": false,
   "gid": "G45",
   "word": 136,
-  "t": 42.24,
+  "t": 43.57,
   "d": 5.0,
   "line": "the third time anybody looked there were three things down there and"
  },
@@ -1412,8 +1412,8 @@
   "optional": false,
   "gid": "G109",
   "word": 122,
-  "t": 38.65,
-  "d": 12.1,
+  "t": 38.660000000000004,
+  "d": 11.5,
   "line": "that's the trouble though the stern is the only place where her"
  },
  {
@@ -1425,8 +1425,8 @@
   "optional": false,
   "gid": "G110",
   "word": 161,
-  "t": 50.71,
-  "d": 9.0,
+  "t": 50.13,
+  "d": 8.9,
   "line": "the plates of the stern run on for two hundred and fifty"
  },
  {
@@ -1438,7 +1438,7 @@
   "optional": false,
   "gid": "G111",
   "word": 191,
-  "t": 59.660000000000004,
+  "t": 59.07,
   "d": 11.1,
   "line": "that's the gap it starts at hatch nine and it ends somewhere"
  },
@@ -1451,7 +1451,7 @@
   "optional": false,
   "gid": "G112",
   "word": 227,
-  "t": 70.72999999999999,
+  "t": 70.14,
   "d": 3.8,
   "line": "and there ought to be two long passages just below the deck"
  },
@@ -1464,8 +1464,8 @@
   "optional": false,
   "gid": "G113",
   "word": 239,
-  "t": 74.53999999999999,
-  "d": 2.6,
+  "t": 73.96,
+  "d": 2.8,
   "line": "in bad weather that was how a man who slept at the"
  },
  {
@@ -1477,8 +1477,8 @@
   "optional": false,
   "gid": "G114",
   "word": 251,
-  "t": 77.16999999999999,
-  "d": 2.6,
+  "t": 76.74,
+  "d": 2.4,
   "line": "front could get to his supper at the back on the sonar"
  },
  {
@@ -1490,7 +1490,7 @@
   "optional": false,
   "gid": "G115",
   "word": 260,
-  "t": 79.75,
+  "t": 79.16999999999999,
   "d": 4.3,
   "line": "on the sonar man's drawing all of that was still in one"
  },
@@ -1907,7 +1907,7 @@
   "gid": "G147",
   "word": 0,
   "t": 0.0,
-  "d": 6.2,
+  "d": 5.9,
   "line": "this is how the coast guard pictured it all that day water"
  },
  {
@@ -1919,8 +1919,8 @@
   "optional": false,
   "gid": "G148",
   "word": 19,
-  "t": 6.159999999999999,
-  "d": 5.7,
+  "t": 5.89,
+  "d": 5.5,
   "line": "the coast guard blamed the hatch covers for that and plenty of"
  },
  {
@@ -1932,7 +1932,7 @@
   "optional": false,
   "gid": "G149",
   "word": 39,
-  "t": 11.85,
+  "t": 11.43,
   "d": 8.9,
   "line": "whichever way it got in she was floating lower and lower with"
  },
@@ -1945,7 +1945,7 @@
   "optional": false,
   "gid": "G150",
   "word": 68,
-  "t": 20.71,
+  "t": 20.330000000000002,
   "d": 8.0,
   "line": "she was longer than the water was deep so her bow could"
  },
@@ -1958,7 +1958,7 @@
   "optional": false,
   "gid": "G151",
   "word": 97,
-  "t": 28.740000000000002,
+  "t": 28.330000000000002,
   "d": 3.1,
   "line": "it took a matter of seconds says the report twenty six thousand"
  },
@@ -1971,7 +1971,7 @@
   "optional": false,
   "gid": "G152",
   "word": 106,
-  "t": 31.82,
+  "t": 31.46,
   "d": 7.6,
   "line": "twenty six thousand tons of iron ore in pellets about the size"
  },
@@ -1984,7 +1984,7 @@
   "optional": false,
   "gid": "G153",
   "word": 125,
-  "t": 39.440000000000005,
+  "t": 39.08,
   "d": 3.4,
   "line": "that's what the robot was sitting on in hatch one the bow"
  },
@@ -1997,7 +1997,7 @@
   "optional": false,
   "gid": "G154",
   "word": 135,
-  "t": 42.88,
+  "t": 42.52,
   "d": 5.2,
   "line": "the bow plowed into the lake bed with the rest of the"
  },
@@ -2010,8 +2010,8 @@
   "optional": false,
   "gid": "G155",
   "word": 153,
-  "t": 48.09,
-  "d": 6.3,
+  "t": 47.72,
+  "d": 6.4,
   "line": "for what happened to the middle both reports use the same word"
  },
  {
@@ -2023,7 +2023,7 @@
   "optional": false,
   "gid": "G156",
   "word": 167,
-  "t": 54.43,
+  "t": 54.07,
   "d": 7.8,
   "line": "then the stern with its cargo gone rolled over rode up onto"
  },
@@ -2036,7 +2036,7 @@
   "optional": false,
   "gid": "G157",
   "word": 190,
-  "t": 62.26,
+  "t": 61.9,
   "d": 2.5,
   "line": "so that's where the two hundred feet are some of it is"
  },
@@ -2049,7 +2049,7 @@
   "optional": false,
   "gid": "G158",
   "word": 198,
-  "t": 64.77,
+  "t": 64.41,
   "d": 4.5,
   "line": "some of it is lying between the two halves and some beside"
  },
@@ -2062,7 +2062,7 @@
   "optional": false,
   "gid": "G159",
   "word": 211,
-  "t": 69.28999999999999,
+  "t": 68.92999999999999,
   "d": 3.9,
   "line": "and if the coast guard was right the rest of it is"
  },
@@ -2075,7 +2075,7 @@
   "optional": false,
   "gid": "G160",
   "word": 226,
-  "t": 73.19,
+  "t": 72.83,
   "d": 2.4,
   "line": "that leaves the question of the shoal open if rock ever did"
  },
@@ -2088,7 +2088,7 @@
   "optional": false,
   "gid": "G161",
   "word": 234,
-  "t": 75.61999999999999,
+  "t": 75.25999999999999,
   "d": 6.1,
   "line": "if rock ever did leave a mark on the middle of her"
  },
