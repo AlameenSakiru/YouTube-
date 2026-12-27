@@ -39,7 +39,7 @@ A reader who had not written them found the same moves in all four: an odd fact,
 7. **From video 19 on: two readers before the owner sees a script.** One fresh reader who gets only the text (where would you click away, what is hard by ear, says who?), and one checker who gets the text and the documents and reports only errors. For video 19 they found that the author had read a drawing the wrong way round and had called the middle hatch "the exact middle of the ship". Both would have been in the film.
 8. Numbers that sound alike (529, 530, 540) can't be told apart by ear: keep one, show the others on the screen.
 9. When there are two theories, tell both BEFORE the answer. After the answer a film has about three minutes left.
-10. Every ship film: warn about "bow" (rhymes with cow) and "had read" (red) in the list of words to listen for.
+10. Every ship film: the voice text writes "bough" for the front of a ship (the tool does it by itself; subtitles keep "bow"). The voice said "bow" like "go" in 6 of 11 places in video 19, and in 5 of 16 places in videos 7 to 13, which are published. Test every recording for it: `tools/voice/bow_check.py VIDEO`. Listen for "had read" (red), too.
 
 ### Does it sound like a person? (from 25 December 2026)
 

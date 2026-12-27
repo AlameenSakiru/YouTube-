@@ -11,6 +11,10 @@ const LIMIT = 10000;                  // characters in one recording, if ElevenL
 const must = (ok, why) => { if (!ok) { console.error("STOP: " + why); process.exit(1); } };
 
 // ---- checks -------------------------------------------------------------------------------------------------
+// The voice says "bow" (front of a ship) like "go" about every second time (video 19: 6 of 11), so the voice text spells it as it sounds.
+// voiceover-sections.json keeps the right spelling for subtitles. More pairs: "spoken": [["regex", "as spoken"], ...] in the options file.
+const spoken = [["\\bbow\\b", "bough"], ["\\bBow\\b", "Bough"], ...(o.spoken || [])].map(([a, b]) => [new RegExp(a, "g"), b]);
+for (const s of secs) s.paras = s.paras.map((p) => spoken.reduce((t, [a, b]) => t.replace(a, b), p));
 const paras = secs.flatMap((s) => s.paras), full = paras.join("\n");
 const cut = paras.findIndex((p) => p.startsWith(o.secondHalf));
 must(cut > 0 && paras.filter((p) => p.startsWith(o.secondHalf)).length === 1, "the second half must start exactly one paragraph");
