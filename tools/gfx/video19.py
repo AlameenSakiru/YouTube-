@@ -577,7 +577,7 @@ def measure(cr, t, d, kv):
     e_ = on(t, fl(kv, 'scar', 1e9)); e_ > 0 and (cr.set_source_rgba(*RUST, e_), cr.set_line_width(8), cr.new_path(), cr.save(), cr.translate(X(376), y - 6), cr.scale(120, 34), cr.arc(0, 0, 1, 0, 6.2832), cr.restore(), cr.stroke(), poly(cr, [(X(340), y - 12), (X(362), y - 3), (X(380), y - 13), (X(412), y - 5)], False), cr.set_line_width(6), cr.stroke())
     n = kv.get('num', 'go'); a = on(t, .1, .3); font(cr, HEAD, 230); nx = 110 + 3 * max(tw(cr, q) for q in '0123456789') + 10
     if n == 'go': put(cr, f'{int(round(ft))}', 110, 330, 230, HEAD, INK, a); put(cr, 'feet', nx, 330, 110, SEMI, INK, a)
-    if n == 'gap': v = 729 - 200 * ease(q); put(cr, f'{int(round(v))}', 110, 330, 230, HEAD, RUST if q > 0 else INK, 1); put(cr, kv.get('unit', 'feet found'), nx, 330, 110, SEMI, INK, 1)
+    if n == 'gap': v = 729 - 200 * ease(q); put(cr, f'{int(round(v))}', 110, 330, 230, HEAD, RUST if q > 0 else INK, 1); put(cr, kv.get('unit', 'feet found') if q > 0 else 'feet', nx, 330, 110, SEMI, INK, 1)
     if n not in ('go', 'gap', 'no'): para(cr, n, 110, 250, fl(kv, 'ns', 120), 1650, HEAD, INK, a, 1.05)
     by = ty + 70
     for k, a0, a1, lab in (('bow', 0, CUTB, kv.get('bowlab', '276 feet')), ('stern', CUTS, 729, kv.get('sternlab', '253 feet')), ('miss', CUTB, CUTS, kv.get('misslab', '200 missing'))):
@@ -623,7 +623,7 @@ def rink(cr, t, d, kv):
             cr.set_source_rgba(*INK, .22); cr.set_line_width(1.6); [(cr.move_to(*P(q, y1)), cr.line_to(*P(q, y1, hh)), cr.stroke()) for q in range(20, 200, 20)]; [(cr.move_to(*P(0, y1, q)), cr.line_to(*P(200, y1, q)), cr.stroke()) for q in (10, 20, 30) if q < hh]
         F([P(dx + 0, y0, hh), P(dx + 200, y0, hh), P(dx + 200, y1, hh), P(dx + 0, y1, hh)], mix(HULL, ORANGE, .12), al)
         for i in range(8): h = 14 + i * 24; F([P(dx + h - 5.5, 18.5, hh), P(dx + h + 5.5, 18.5, hh), P(dx + h + 5.5, 66.5, hh), P(dx + h - 5.5, 66.5, hh)], mix(HULLD, MUDL, .45), al)
-    b = on(t, .5) * (1 - w) * (1 - u); bracket(cr, P(0, 0)[0], P(200, 0)[0], P(0, 0)[1] - 26, 1, '200 feet', 84, b, INK); put(cr, 'An ice hockey rink', P(100, 85)[0], P(100, 85)[1] + 84, 56, SEMI, INK, b * (1 - a1), 'c'); put(cr, 'The missing part of the ship', P(100, 85)[0], P(100, 85)[1] + 84, 56, SEMI, RUST, b * a1, 'c')
+    b = on(t, .5) * (1 - w) * (1 - on(t, s2 - .15, .35)); bracket(cr, P(0, 0)[0], P(200, 0)[0], P(0, 0)[1] - 26, 1, '200 feet', 84, b, INK); put(cr, 'An ice hockey rink', P(100, 85)[0], P(100, 85)[1] + 84, 56, SEMI, INK, b * (1 - a1), 'c'); put(cr, 'The missing part of the ship', P(100, 85)[0], P(100, 85)[1] + 84, 56, SEMI, RUST, b * a1, 'c')
     c = on(t, s2 + 1.0) * (1 - w)
     if c > 0:
         A, B = P(200, 80), P(200, 80, 39); x = A[0] + 60; m = (A[1] + B[1]) / 2; cr.set_source_rgba(*INK, c); cr.set_line_width(5); poly(cr, [(A[0] + 14, A[1]), (A[0] + 34, A[1]), (B[0] + 34, B[1]), (B[0] + 14, B[1])], False); cr.stroke()
@@ -900,14 +900,14 @@ def curv(cr, t, d, kv):
 # ---------------------------------------------------------------- how deep she sits
 def draft(cr, t, d, kv):
     """The numbers on her bow. s1 = the water when she left, 27 feet 2 inches; s2 = the mud now, 28 feet."""
-    a, b = on(t, fl(kv, 's1', .8), .8), on(t, fl(kv, 's2', 4), 1.2); page(cr, mix(SEA_, TEAL, .55 * b)); u = 92; Y = lambda ft: 560 - (ft - 27.6) * u
+    a, b = on(t, .15, .8), on(t, fl(kv, 's2', 4), 1.2); page(cr, mix(SEA_, TEAL, .55 * b)); u = 92; Y = lambda ft: 560 - (ft - 27.6) * u
     cr.move_to(700, -20); cr.line_to(742, H + 20); cr.line_to(W + 20, H + 20); cr.line_to(W + 20, -20); cr.close_path(); g = cairo.LinearGradient(700, 0, 1300, 0); g.add_color_stop_rgb(0, *HULLD); g.add_color_stop_rgb(.35, *HULL); g.add_color_stop_rgb(1, *mix(HULL, ORANGE, .12)); cr.set_source(g); cr.fill_preserve(); cr.set_source_rgb(*INK); cr.set_line_width(6); cr.stroke()
     cr.set_source_rgba(*INK, .20); cr.set_line_width(2.4); [(cr.move_to(700, y), cr.line_to(W, y - 6), cr.stroke()) for y in (170, 480, 800)]
     for f in range(22, 34): put(cr, str(f), 830, Y(f), 58, BOLD, WHITE); cr.set_source_rgba(*WHITE, .8); cr.rectangle(778, Y(f) - 3, 34, 5); cr.fill()
     y = Y(27.17)
     if a > 0 and b < 1: cr.set_source_rgba(*TEAL, .62 * a * (1 - b)); cr.rectangle(-10, y, W + 20, H); cr.fill(); cr.push_group(); water(cr, y, t, a, WHITE, 6, 2); cr.pop_group_to_source(); cr.paint_with_alpha(1 - b)
     if b > 0: cr.push_group(); bed(cr, Y(28) + (1 - b) * 420, mix(MUDL, MUD, .5), 1, 6, 11); bed(cr, Y(28) + 70 + (1 - b) * 420, mix(MUD, MUDD, .3), .55, 9, 16); cr.pop_group_to_source(); cr.paint()
-    s2_ = fl(kv, 's2', 4); a_, b_ = a * (1 - on(t, s2_ - .1, .3)), on(t, s2_ + .35, .4); x = 1010; put(cr, 'When she left the dock', x, Y(27.17) - 190, 50, SEMI, WHITE, a_); put(cr, '27 feet 2 inches', x, Y(27.17) - 96, 100, HEAD, WHITE, a_); put(cr, 'In the mud, 1976', x, Y(28) - 190, 50, SEMI, WHITE, b_); put(cr, '28 feet', x, Y(28) - 76, 130, HEAD, MUST, b_)
+    s2_ = fl(kv, 's2', 4); a_, b_ = on(t, fl(kv, 's1', .8)) * (1 - on(t, s2_ - .1, .3)), on(t, s2_ + .35, .4); x = 1010; put(cr, 'When she left the dock', x, Y(27.17) - 190, 50, SEMI, WHITE, a_); put(cr, '27 feet 2 inches', x, Y(27.17) - 96, 100, HEAD, WHITE, a_); put(cr, 'In the mud, 1976', x, Y(28) - 190, 50, SEMI, WHITE, b_); put(cr, '28 feet', x, Y(28) - 76, 130, HEAD, MUST, b_)
     if b > 0: cr.set_source_rgba(*MUST, b); cr.set_line_width(6); cr.move_to(764, Y(28)); cr.line_to(980, Y(28)); cr.stroke()
     printed(cr); tag(cr, 'DRAWING', kv.get('line', 'Ours. The numbers are from the 1977 report'), on(t, .2))
 
@@ -927,6 +927,7 @@ def steel(cr, t, d, kv):
             else: hn = h / 2 * (1 - .62 * q); E = [(edge - sg * br * (6 + 30 * abs(math.sin(i * 1.3 + (0 if sg < 0 else 1.6)))) + sg * -8 * math.sin(math.pi * i / 10) * br, y - hn + 2 * hn * i / 10) for i in range(11)]
             poly(cr, top + E + bot[::-1]); g = cairo.LinearGradient(0, y - h / 2, 0, y + h / 2); g.add_color_stop_rgba(0, *hexc('#B9C3C6'), vis); g.add_color_stop_rgba(1, *hexc('#7C888D'), vis); cr.set_source(g); cr.fill_preserve(); cr.set_source_rgba(*INK, vis); cr.set_line_width(4); cr.stroke()
             ax = X + sg * 34; cr.set_source_rgba(*RUST, vis); cr.set_line_width(12); cr.move_to(ax, y); cr.line_to(ax + sg * 74, y); cr.stroke(); poly(cr, [(ax + sg * 112, y), (ax + sg * 66, y - 30), (ax + sg * 66, y + 30)]); cr.fill()
+        if gap < .5: g = cairo.LinearGradient(0, y - h / 2, 0, y + h / 2); g.add_color_stop_rgba(0, *hexc('#B9C3C6'), vis); g.add_color_stop_rgba(1, *hexc('#7C888D'), vis); hn = h / 2 * (1 - .62 * q) - 2.4; cr.set_source(g); cr.rectangle(m - 5, y - hn, 10, 2 * hn); cr.fill()
         put(cr, 'A straight, flat edge' if k == 0 else 'A curved, twisted edge', m, y + 150, 52, SEMI, INK, on(t, (s1 if k == 0 else s3) + .3), 'c')
     if t > s4 - .1: a = on(t, s4); cr.set_source_rgba(*RUST, a); cr.set_line_width(10); cr.save(); cr.translate(m, 712); cr.scale(600, 172); cr.new_path(); cr.arc(0, 0, 1, -1.2, -1.2 + 6.4 * a); cr.restore(); cr.stroke(); put(cr, 'What they found on the wreck', m, 956, 58, HEAD, RUST, a, 'c')
     printed(cr); tag(cr, 'DRAWING', kv.get('line', 'Ours. Simplified'), on(t, .2))
@@ -986,19 +987,19 @@ def story(cr, t, d, kv):
     put(cr, kv.get('head', 'Story 1: she breaks on the surface' if n == '1' else 'Story 2: she breaks at the bottom'), W / 2, 982, 76, HEAD, WHITE, on(t, .1), 'c'); printed(cr); tag(cr, 'DRAWING', kv.get('line', 'Ours. To scale: 729 feet of ship, 530 feet of water'), on(t, .2))
 
 
-def dive(cr, z, t, s1, s2, s3, xl, bob=0.0, ore=0.0, s0=None):
+def dive(cr, z, t, s1, s2, s3, xl, bob=0.0, ore=0.0, s0=None, rollat=None):
     """She goes down whole, bow first (s1), the bow meets the bottom (s2), everything lies still (s3). xl = where her bow is at the start."""
     f = seg(t, s1, s2); h = ease(seg(t, s2, s2 + 1.2)); s0 = s1 if s0 is None else s0; tilt = math.radians(2.6) * on(t, s0 - 2, 2); end = math.radians(38); q = ease(min(1, f * 1.08))
     th = tilt + (end - tilt) * q; low = 27 + bob * (1 - f) / z.s + (530 + 12 - 729 * math.sin(end) - 27) * f ** 1.6; bx0, by0 = xl + (729 * (1 - math.cos(th))) * z.s * .55 - 40 * f * z.s, z.y0 + (low + 729 * math.sin(th)) * z.s
     if h <= 0: part(cr, z, 'all', bx0, by0, th); return bx0, by0, th
     fin = math.radians(4); tb = th + (fin - th) * h; bx1 = bx0 - 26 * h * z.s; by1 = by0 + (z.yb + 27 * z.s - by0) * h; cx, cy = bx0 + 376 * z.s * math.cos(th), by0 - 376 * z.s * math.sin(th)
-    u = ease(seg(t, s2 + .5, s3)); roll = math.cos(math.pi * ease(seg(t, s2 + .9, s3 - .1))); sx0, sy0 = bx0 + 602 * z.s * math.cos(th), by0 - 602 * z.s * math.sin(th); sx1, sy1 = bx0 + 470 * z.s, z.yb - 30 * z.s; q = math.sin(math.pi * u) * 26 * z.s; ts = th + (math.radians(-6) - th) * u
+    u = ease(seg(t, s2 + .5, s3)); roll = math.cos(math.pi * ease(seg(t, s2 + .9 if rollat is None else rollat, s3 - .1 if rollat is None else min(rollat + 2.6, s3 - .1) if rollat < s3 - 1 else 1e9))); sx0, sy0 = bx0 + 602 * z.s * math.cos(th), by0 - 602 * z.s * math.sin(th); sx1, sy1 = bx0 + 470 * z.s, z.yb - 30 * z.s; q = math.sin(math.pi * u) * 26 * z.s; ts = th + (math.radians(-6) - th) * u
     cloud(cr, bx1 + 60 * z.s, z.yb, t, s2 + .1, z.s); chips(cr, z, t, s2 + .3, cx, cy, 95, drift=(bx0 + 330 * z.s) - cx); part(cr, z, 'bow', bx1, by1, tb); part(cr, z, 'stern', sx0 + (sx1 - sx0) * u, sy0 + (sy1 - sy0) * u - q, ts, roll, 602, 14 if roll > 0 else 14); cloud(cr, sx1, z.yb, t, s3 - .3, z.s, 5); return bx1, by1, tb
 
 
 def sink(cr, t, d, kv):
     """The Coast Guard's picture of it. w = water in the hold (seconds), s1 = the bow goes under, s2 = the bow meets the bottom, s3 = at rest; ore = the ore runs forward; dims, deep = words."""
-    z = Sea(1.28, 185); s1, s2, s3 = fl(kv, 's1', 4), fl(kv, 's2', 9), fl(kv, 's3', 13); scene(cr, z, t); xl = W / 2 - 380 * z.s; x, y, th = dive(cr, z, min(t, fl(kv, 'stop', 1e9)), s1, s2, s3, xl, 5 * math.sin(t * 1.5), s0=s1)
+    z = Sea(1.28, 185); s1, s2, s3 = fl(kv, 's1', 4), fl(kv, 's2', 9), fl(kv, 's3', 13); scene(cr, z, t); xl = W / 2 - 380 * z.s; x, y, th = dive(cr, z, min(t, fl(kv, 'stop', 1e9)), s1, s2, s3, xl, 5 * math.sin(t * 1.5), s0=s1, rollat=float(kv['rollat']) if kv.get('rollat') else None)
     o = fl(kv, 'ore', 1e9)
     if t > o - .6 and t < s2 + .6:                          # the hold laid open: pellets run to the front
         f = ease(seg(t, o, o + 2.2)); a = on(t, o - .6, .5) * (1 - on(t, s2 + .1, .5)); r = np.random.default_rng(9); cr.save(); cr.translate(x, y); cr.rotate(-th); cr.scale(z.s, -z.s); cr.rectangle(84, 7, 516, 29); cr.clip(); cr.set_source_rgba(*mix(PAPER, MUDL, .3), .96 * a); cr.paint()
@@ -1036,6 +1037,7 @@ def nums(cr, t, d, kv):
     """Up to three big numbers: n1..n3, l1..l3 (words, | = new line), s1..s3 = seconds."""
     bg = hexc(kv['bg']) if kv.get('bg') else TEAL; page(cr, bg); c = INK if sum(bg) > 1.6 else WHITE; k = [i for i in (1, 2, 3) if kv.get(f'n{i}')]; w = 1700 / len(k); stripes(cr, 110, 150, 1700, 9, cols=(MUST, ORANGE, RUST, AQUA if c == WHITE else TEAL))
     for j, i in enumerate(k): x = 110 + j * w; a = on(t, fl(kv, f's{i}', .2 + .8 * j)); s = kv[f'n{i}']; put(cr, s, x, 600 + 24 * (1 - a), fl(kv, 'cs', 330 if len(s) < 3 else 250), HEAD, MUST if c == WHITE else RUST, a); para(cr, kv.get(f'l{i}', ''), x + 6, 704, 58, w - 70, SEMI, c, a, 1.16)
+    if kv.get('top'): put(cr, kv['top'], 112, 268, 72, SEMI, c, on(t, .05))
     printed(cr); tag(cr, kv.get('kind', ''), kv.get('line', ''), on(t, .2))
 
 
@@ -1129,9 +1131,9 @@ def end(cr, t, d, kv):
 
 def tags(cr, t, d, kv):
     """What the labels mean. s1 FILE, s2 ILLUSTRATION."""
-    page(cr, PAPER)
+    page(cr, PAPER); put(cr, 'In this film', 170, 168, 84, HEAD, INK, on(t, .05)); stripes(cr, 170, 200, 520, 7, a=on(t, .05))
     for i, (k, c, l) in enumerate((('FILE', RUST, 'From the Coast Guard’s file'), ('ILLUSTRATION', ORANGE, 'Painted for this film'))):
-        a = out(seg(t, fl(kv, f's{i + 1}', .2 + i), fl(kv, f's{i + 1}', .2 + i) + .5)); y = 250 + i * 330; x = 170 - 500 * (1 - a)
+        a = out(seg(t, fl(kv, f's{i + 1}', .2 + i), fl(kv, f's{i + 1}', .2 + i) + .5)); y = 310 + i * 300; x = 170 - 500 * (1 - a)
         if a <= 0: continue
         font(cr, BOLD, 92); w = tw(cr, k, 8) + 110; cr.set_source_rgba(*INK, .2 * a); cr.rectangle(x + 10, y + 12, w, 170); cr.fill(); cr.set_source_rgba(*c, a); cr.rectangle(x, y, w, 170); cr.fill(); put(cr, k, x + 55, y + 118, 92, BOLD, WHITE, a, ls=8); put(cr, l, x + w + 50, y + 108, 64, SEMI, INK, a)
     printed(cr)
@@ -1164,11 +1166,11 @@ def roll(cr, t, d, kv):
 def missing_list(cr, t, d, kv):
     """What the robot didn't find in 1976. s1..s4; back = the bell was there after all."""
     page(cr, PAPER); put(cr, kv.get('top', 'Also missing in 1976'), 150, 220, 120, HEAD, INK, on(t, .1)); stripes(cr, 150, 262, 1620, 8)
-    for i, l in enumerate(('The crane for the hatch covers', 'The spare propeller blade', 'The antennas on the pilothouse', 'The ship’s bell')):
-        a = on(t, fl(kv, f's{i + 1}', 1e9)); y = 420 + i * 146; k = on(t, fl(kv, 'back', 1e9)) if i == 3 else 0
+    for i, l in enumerate(('The middle of the ship', 'The crane for the hatch covers', 'The spare propeller blade', 'The antennas on the pilothouse', 'The ship’s bell')):
+        s_ = fl(kv, f's{i}', 1e9 if i else .5); a = on(t, s_); y = 392 + i * 128; bk = fl(kv, 'back', 1e9) if i == 4 else 1e9; k = on(t, bk + .3)
         if a <= 0: continue
-        cr.set_source_rgba(*INK, a); cr.set_line_width(5); cr.rectangle(154, y - 52, 58, 58); cr.stroke(); put(cr, l, 260, y, 72, SEMI, INK, a); a2 = on(t, fl(kv, f's{i + 1}', 1e9) + .5); a2 and put(cr, 'not found', 1764, y, 56, ITAL, RUST, a2 * (1 - k), 'r')
-        if k > 0: cr.set_source_rgba(*TEAL, k); cr.set_line_width(12); poly(cr, [(162, y - 26), (180, y - 4), (226, y - 66)], False); cr.stroke(); put(cr, 'still there', 1764, y, 62, HEAD, TEAL, k, 'r')
+        cr.set_source_rgba(*INK, a); cr.set_line_width(5); cr.rectangle(154, y - 50, 56, 56); cr.stroke(); put(cr, l, 256, y, 68, SEMI, INK, a); put(cr, 'not found' if i else 'called missing', 1764, y, 54, ITAL, RUST, on(t, s_ + .5) * (1 - on(t, bk, .25)), 'r')
+        if k > 0: cr.set_source_rgba(*TEAL, k); cr.set_line_width(12); poly(cr, [(162, y - 26), (180, y - 4), (224, y - 64)], False); cr.stroke(); put(cr, 'still there', 1764, y, 60, HEAD, TEAL, k, 'r')
     printed(cr); tag(cr, 'DRAWING', kv.get('line', 'Our list, after the two reports'), on(t, .2))
 
 
