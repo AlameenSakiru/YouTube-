@@ -71,7 +71,8 @@ Title: **200 Feet of the Edmund Fitzgerald Are Missing. The Navy Filmed the Rest
 | Straight edges (brittle) and curved ones (ductile); a sign that it happened at the bottom | CG 54; Talk, scan page 348 ("indicating they resulted from the vessel striking the bottom") |
 | "either when it hit bottom or as it descended"; not on the surface | NTSB, word for word |
 | **10.** Water in the hold, hatch covers blamed, bow down, wall of water, "a matter of seconds", cargo ran forward, middle "disintegrated", stern on top | CG 92, 97 and 98; NTSB ("the midship portion disintegrated"). Many on the lakes disagree: LSM, Museum |
-| 729 feet long, 530 feet deep | CG 3 and 51 |
+| 729 feet long, 530 feet deep (said as "a tenth of a mile down": 530 / 5,280 = 0.1004) | CG 3 and 51 |
+| 1: one of the four people on the safety board came to the "firm conclusion" that she had touched rock on her last afternoon | NTSB 29 (four signatures: King, McAdams, Driver, Hogue) and the dissent, pages 32 to 35: "it is my firm conclusion that the FITZGERALD shoaled and sustained her initial damage shortly before 1530". Not named in the film. "The mark could be on the part that was missing" is our reasoning |
 | 26,116 long tons; pellets like marbles | CG 4; Museum |
 | A mark of a shoal on the middle could only be in that field | Our reasoning, from CG 53 and NTSB |
 | **11.** "We were actually on the Edmund Fitzgerald and didn't realize it"; "I think we're in the ship" | FOX, word for word; Minnesota Public Radio tells the same |
@@ -97,3 +98,15 @@ Title: **200 Feet of the Edmund Fitzgerald Are Missing. The Navy Filmed the Rest
 - Names of living people. The sonar man, the operator, the divers and the captain of the *Sykes* are named by what they did.
 - The minisub *Pisces III*: the talk puts it in the North Sea, the NOAA book off Ireland.
 - The fine: up to $1,000,000 today (Act, section 69 (3)); an amendment of 2026 will make it $3,000,000 on a day not yet named. Good for the description or a reply, after a fresh look at the law.
+
+## Version 6 (27 December 2026, evening), FINAL
+
+The owner asked again: "is it the best". A fresh reader with the text only gave version 5 **8.5 out of 10** (an average good history film: 6.5) and named a few weak spots. Eight small changes, 3,257 to 3,320 words:
+
+- **Chapter 1: why the missing part matters,** in the first minute: the board member who believed she had touched rock. It is answered at the end of chapter 10.
+- **Chapter 4: how deep she lies.** The reader wanted "five hundred and thirty feet"; that sounds like the 529 of the opening, so it is "a tenth of a mile".
+- **Chapter 12:** the sonar "has been wrong about her before", which ties that part to the story.
+- **For the ear:** "Curve Three" typed as it is spoken (**on screen and in the subtitles write CURV III**); "Whichever way it got in"; "the Board wrote"; "on the afternoon of the storm"; "The old bell".
+- **Not taken over:** the Atlas moment stays at about three minutes (one before minute five is our rule), although the reader found it a little early.
+- **Titles:** the reader doesn't like "The Navy Filmed the Rest", because the film says that the Navy had filmed the missing part, too. For the A/B test: (1) They Found the Edmund Fitzgerald. 200 Feet of Her Were Missing. (2) The Edmund Fitzgerald Was 729 Feet Long. They Found Only 529.
+- The new lines have not been marked again.
