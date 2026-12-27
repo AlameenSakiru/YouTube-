@@ -1,0 +1,223 @@
+# kind | style | cue (words in the script where the shot starts) | description
+# Video 19: "the foldout". Cream paper with two folds, flat colors of the 1970s, a yellow tape measure of 729 feet that fills up.
+# Drawn by tools/gfx/video19.py. ~word_word = the moment these words are spoken. Chapter pages (2 to 13) are put in by build.py.
+# Tags: ILLUSTRATION (the owner's paintings), FILE (slide talk), OFFICIAL DRAWING and REPORT (1977), REAL FILM (Navy, 1966), DRAWING (ours), MAP (NOAA).
+
+== 1
+G|-|the edmund fitzgerald was seven|measure; go=.15,3.2
+G|-|when the united states navy|film; in=219.3; z=1.04>1.12
+G|-|five hundred and twenty nine|measure; num=gap; gap=.30
+G|-|that was in may of|pic; file=video-19/images/001.jpg; z=1.02>1.10; cap=May 1976; cat=.4; cs=110
+G|-|her bow was standing in|fig; n=07; a=.50,.40,.98; b=.46,.42,.86; tape=1462,765,160,765,0,276@~it_measured-.3-~seventy_six_feet+.4; num=l
+G|-|a little way off lay|fig; n=11; a=.40,.50,1.02; b=.46,.55,.86; cap=253 feet; cat=~two_hundred_and_fifty; cs=110; al=r
+G|-|one of the two federal|measure; num=no; gap=-3; bow=-1; stern=-1; miss=~missing; y=700; say=“a missing 200-foot midship portion”; who=National Transportation Safety Board, 1978; sat=~a_missing
+G|-|two hundred feet is the|rink; s1=~and_she_was; s2=~so_picture; s3=~then_picture
+G|-|the steel is still down|pic; file=video-19/images/022.jpg; z=1.04>1.14
+G|-|but an early drawing of|sketch; p=340; box=.10,.475,.375,.625; w=1000; al=r; d0=.1; d1=2.6; big=An early|drawing; sub=made from sonar; tint=mid@~the_middle_of; labs=The middle,.47,.215,l@~the_middle_of
+G|-|when the camera got there|sketch; p=340; box=.10,.475,.375,.625; w=1000; al=r; d0=-3; d1=-2; gone=~it_wasn't; big=May 1976; b1=-1
+G|-|this is how they went|film; in=234.5; mode=tv
+G|-|and it still matters one|quote; q=One of the four members|of the safety board:|“firm conclusion”; s1=.1; s2=.3; s3=~firm_conclusion; who=National Transportation Safety Board, 1978; w=~firm_conclusion+.6; cs=112; bg=#1F6A70
+G|-|that she had touched rock|map; v=lake; v2=east; m1=3.2; ring=~touched_rock; names=caribou,Caribou Island,26,16,46,l@.6; route=.1-2.6
+G|-|if he was right the|measure; num=no; gap=-3; scar=~the_mark; bowlab= ; misslab=The mark?; miss=~the_mark
+G|-|the fitzgerald went down in|pic; file=video-19/images/027.jpg; z=1.03>1.12; cap=10 November 1975; cat=~on_the_tenth
+G|-|with her captain ernest|pic; file=video-19/images/001.jpg; z=1.30>1.14; fx=.62; fy=.55
+
+== 2
+G|-|on the night of the|pic; file=video-19/images/002.jpg; z=1.03>1.12; cap=13 November 1975; cat=.5
+G|-|the next day a navy|pic; file=video-19/images/003.jpg; z=1.03>1.12
+G|-|it carried an instrument made|pic; file=video-19/images/003.jpg; z=1.30>1.42; fx=.72; fy=.48
+G|-|seventeen miles from whitefish|map; v=east; v2=near; m1=3.4; miles=.9; pin=~a_great_deal; names=point,Whitefish Point,-20,64,52,r@.5
+G|-|the official report calls it|report; p=39; ya=.42; yb=.45; hl=a strong single magnetic contact@~a_strong|slight oil slick was observed@~a_little_oil
+G|-|so the first time anybody|wreck; look=one; big=1; b1=~one_thing; sub=thing on the bottom; b2=~one_thing+.4
+G|-|that same day a coast|pic; file=video-19/images/004.jpg; z=1.02>1.10
+G|-|began towing a sonar back|sonar; s1=.3; s2=1.9
+G|-|and the best try we've|file; p=334; a=.5,.50,2.1; b=.5,.32,1.35; m1=6
+G|-|the slides aren't with it|file; p=339; a=.40,.24,1.05; b=.30,.62,.80
+G|-|in this film those are|tags; s1=~marked_file; s2=~marked_illustration
+G|-|lay a flashlight on the|pic; file=video-19/images/005.jpg; z=1.03>1.14; fx=.45
+G|-|now look straight down at|sketch; p=339; box=.115,.738,.335,.897; w=880; al=l; d0=.1; d1=2.2; big=“describe|the marble”; bs=100; b1=~describe
+G|-|half a day later the|wreck; look=two; p0=.3; p1=5; big=2; b1=~two_things; sub=things on the bottom; b2=~two_things+.4
+G|-|they were large they were|wreck; look=two; p0=-3; p1=-2; big=2; b1=-1; sub=things on the bottom; b2=-1; lab=1; l1=~about_three
+G|-|near them the bottom looked|wreck; look=two; p0=-3; p1=-2; ring=.665,.42,.10,.17@~looked_rough; big=Spilled cargo?; bs=72; b1=~spilled_cargo
+G|-|one of those drawings shows|file; p=339; a=.5,.40,1.5; b=.27,.11,.52
+G|-|this is not the sonar|sketch; p=339; box=.095,.090,.34,.187; w=1000; al=l; d0=.1; d1=4.2; big=“This is not the sonar operator.”; bs=88; b1=.5; sub=The script of the slide talk; b2=1.6
+G|-|we've spent some time on|sketch; p=339; box=.095,.090,.34,.187; w=1360; y=100; d0=-3; d1=-2
+G|-|fairly sure it's a dog|pic; file=video-19/images/006.jpg; z=1.03>1.08
+G|-|the fitzgerald has a page|atlas; mp=~the_place_where; qr=~the_link_is
+
+== 3
+G|-|the coast guard wanted a|sketch; p=339; box=.045,.282,.375,.380; w=1360; al=c; y=230; d0=.2; d1=4.0; say=A week later, the Woodrush went out again.; sat=~went_out
+G|-|for three days in heavy|passes; end=~eighty_times+.5
+G|-|back home his company built|pic; file=video-19/images/007.jpg; z=1.03>1.14
+G|-|then he drew what he|sketch; p=340; box=.10,.475,.375,.625; w=1000; al=r; d0=.2; d1=3.8; tint=bow@~the_bow_is; labs=Bow,.58,.64,l@~the_bow_is; big=His drawing; sub=As it stands in the slide talk
+G|-|pointing toward whitefish point which|map; v=near; pin=.1; aim=.5; names=point,Whitefish Point,-20,64,52,r@.3
+G|-|the stern is over here|sketch; p=340; box=.10,.475,.375,.625; w=1000; al=r; d0=-3; d1=-2; tint=bow@-1|stern@.1|mid@~third_piece; labs=Bow,.58,.64,l@-1|Stern,.16,.28,l@.1|The middle,.47,.215,l@~that's_the_middle; big=His drawing; b1=-1; sub=As it stands in the slide talk; b2=-1
+G|-|the third time anybody looked|wreck; look=three; p0=.1; p1=2.4; big=3; b1=~three_things; sub=things. Nothing missing.; b2=~nothing_was
+
+== 4
+G|-|on the thirteenth of december|pic; file=video-19/images/008.jpg; z=1.02>1.10; cap=13 December 1975; cat=.4
+G|-|the coast guard had listened|nums; n1=45; l1=witnesses; s1=~forty_five; cs=420; bg=#F4EBD7
+G|-|there were officials from the|sketch; p=341; box=.140,.156,.340,.270; w=900; al=l; d0=.1; d1=2.6; big=“At the|conclusion of|the hearings”; bs=78; b1=.6
+G|-|not one of them had|quote; q=Not one of them|had seen her go.; s1=.05; s2=.5; cs=150; bg=#133F4B
+G|-|there was still an ultimate|quote; q=The “ultimate witness”:|“The vessel itself.”; s1=~ultimate; s2=~the_vessel; cs=128; who=Rear Admiral Winford Barrow, December 1975; w=~he_said; bg=#BC4A2B
+G|-|in the spring the navy's|pic; file=video-19/images/011.jpg; z=1.03>1.12
+G|-|they would look at her|quote; q=“exactly how many pieces|the Fitzgerald broke into”; s1=~exactly; s2=~the_fitzgerald_broke; who=Associated Press, December 1975; w=~the_associated; cs=112; bg=#C5DFD6
+G|-|the sonar said two or|wreck; look=three; p0=-3; p1=-2; big=2 or 3?; b1=.2
+G|-|but how do you question|sink; s1=-14; s2=-10; s3=-7; head=A tenth of a mile down; h1=~a_tenth
+G|-|the slide show goes through|sketch; p=342; box=.080,.622,.290,.768; w=850; al=c; d0=.1; d1=2.6
+G|-|they could lower a camera|ways; on=1@.1|2@~they_could_send_a_small; sub2=99
+G|-|but then they'd need a|pic; file=video-19/images/009.jpg; z=1.03>1.12
+G|-|they could send divers a|pic; file=video-19/images/010.jpg; z=1.03>1.10
+G|-|about twenty minutes and after|clock; s1=.1; s2=~four_hours-.6
+G|-|if he got caught in|file; p=343; a=.60,.16,1.1; b=.62,.185,.84; hl=should be prepared to lose at least one diver@~should_be_prepared
+G|-|or they could send a|ways; on=1@-3|2@-2|3@-1|4@.2
+G|-|twenty nine men had died|film; in=33; z=1.02>1.10
+
+== 5
+G|-|it was a robot and|curv; top=CURV III; tt=~curve_three; sub=You say it like the curve in a road; car=~about_as_long; car2=~with_lamps; s1=~lamps; s2=~motors; s3=~two_television; s4=~a_mechanical
+G|-|a cable ran from the|pic; file=video-19/images/011.jpg; z=1.35>1.22; fx=.66; fy=.52
+G|-|in the van there was|sketch; p=343; box=.055,.795,.305,.935; w=1000; al=c; d0=.1; d1=2.4
+G|-|the slide show says was|sketch; p=344; box=.125,.082,.340,.194; w=940; al=l; d0=.1; d1=2.6; big=The idea|was his.; b1=~the_idea
+G|-|the first of these robots|film; in=13.6; z=1.02>1.08
+G|-|torpedoes from the sea floor|film; in=138; z=1.03>1.10
+G|-|in nineteen sixty six it|film; in=27; cap=1966; cat=.2; cs=130
+G|-|two american planes had collided|film; in=74; z=1.02>1.12
+G|-|on its last dive the|pic; file=video-19/images/012.jpg; z=1.02>1.14
+G|-|if you like history with|film; in=54; z=1.02>1.08
+G|-|on the twentieth of may|pic; file=video-19/images/014.jpg; z=1.02>1.12; cap=20 May 1976; cat=.4; cs=100
+G|-|the man in the chair|pic; file=video-19/images/013.jpg; z=1.28>1.42; fx=.40; fy=.46; fx1=.60
+G|-|he didn't need one for|film; in=118; z=1.02>1.08
+G|-|the mud was the trouble|film; in=234.5; mode=tv; z=1.0>1.10
+G|-|but on that first day|pic; file=video-19/images/015.jpg; z=1.02>1.16; fx=.44
+G|-|edmund fitzgerald above that|fig; n=11; a=.62,.70,.52; b=.625,.735,.32; m1=3
+G|-|until then the coast guard|report; p=49; ya=.62; yb=.66; zb=1.07; hl=very probably that of@~very_probably
+G|-|now somebody had read it|fig; n=11; a=.625,.735,.32; b=.625,.735,.30; turn=.3
+G|-|they made twelve dives in|nums; n1=12; l1=dives; s1=.1; n2=9; l2=days; s2=~nine_days; n3=8+; l3=miles of|videotape; s3=~eight_miles; cs=300
+G|-|two federal reports came out|covers; s1=~one_from_the_coast; s2=~one_from_the_national
+
+== 6
+G|-|to see what was missing|fig; n=07; a=.52,.44,1.0; b=.62,.44,.80; tape=1462,765,160,765,0,276@.5-14; lin=1; num=l
+G|-|her bow stands almost upright|fig; n=08; a=.37,.42,.92; b=.37,.48,.72
+G|-|you can read how deep|pic; file=video-19/images/016.jpg; z=1.02>1.16; fy1=.66
+G|-|when she left the dock|draft; s1=~twenty_seven; s2=~the_mud_stands
+G|-|she's sitting in the lake|pic; file=video-19/images/016.jpg; z=1.45>1.32; fx=.46; fy=.74
+G|-|above that is the pilothouse|pic; file=video-19/images/017.jpg; z=1.02>1.14
+G|-|at the back of the|fig; n=07; a=.66,.34,.50; b=.655,.255,.27; ring=.44,.52,.16,.13@~from_the_inside
+G|-|the slide show says no|file; p=345; a=.60,.42,1.2; b=.62,.44,.80; hl=the glass was blown from the inside out@.4
+G|-|there's an official list of|report; p=46; ya=.30; yb=.44; hl=One wooden stool@~a_wooden
+G|-|number eighteen is one plastic|report; p=46; ya=.58; yb=.60; zb=.95; hl=One plastic spray bottle, white, marked "Pilothouse Window."@~one_plastic
+G|-|marked pilothouse window|pic; file=video-19/images/018.jpg; z=1.02>1.10
+G|-|behind the pilothouse comes the|deck; top=21 hatches
+G|-|on hatch one the cover|fig; n=07; a=.60,.40,.55; b=.49,.385,.30; m1=3; ring=.62,.50,.17,.17@~is_gone
+G|-|the robot went in as|sketch; p=345; box=.078,.145,.302,.262; w=980; al=l; d0=.1; d1=3.2; big=Inside|hatch one; sub=The white arm, and iron ore; b2=~iron_ore
+G|-|the ore had run forward|pic; file=video-19/images/019.jpg; z=1.02>1.14
+G|-|in hatch six a cover|fig; n=07; a=.30,.385,.40; b=.27,.375,.24; m1=2.5; ring=.485,.36,.10,.24@1.2
+G|-|these covers weighed about seven|fig; n=07; a=.35,.24,.44; b=.266,.218,.21; m0=1.6; m1=4.6
+G|-|then the deck starts to|pic; file=video-19/images/020.jpg; z=1.02>1.16; fx1=.56
+G|-|and it keeps on rising|fig; n=07; a=.24,.40,.42; b=.15,.385,.26
+G|-|before it gets to nine|fig; n=09; a=.44,.56,.92; b=.46,.70,.66; cap=276 feet; cat=~it_stops; cs=120
+
+== 7
+G|-|not far away everything is|pic; file=video-19/images/015.jpg; z=1.20>1.06; fx=.40
+G|-|at the back of the|roll; s1=.5; s2=~all_of_that; s3=~buried; s4=~the_rudder; s5=~the_propeller
+G|-|standing up in the open|fig; n=11; a=.58,.52,.62; b=.56,.52,.36; ring=.50,.46,.21,.30@~neither
+G|-|the robot went over that|film; in=251; z=1.02>1.10
+G|-|the coast guard was wondering|map; v=east; ring=~touched_a_shoal; names=caribou,Caribou Island,26,16,46,l@.3|michi,Michipicoten Island,0,-54,42,c@.3; route=-9--8; pin=.2
+G|-|there were a couple of|fig; n=11; a=.40,.42,.80; b=.52,.50,.56
+G|-|that's the trouble though the|measure; num=no; gap=-3; stern=~the_stern_is; sternlab=in the open; bow=~the_bow_has; bowlab=in the mud; miss=~the_middle; misslab=not found
+G|-|the plates of the stern|fig; n=10; a=.33,.46,.86; b=.50,.60,.44; cap=253 feet; cat=~two_hundred; cs=110; al=r
+G|-|that's the gap it starts|deck; gap=.2; top=Hatch 9 to hatch 18; gh=~nine_or_ten
+G|-|and there ought to be|passage; s1=~two_long; s2=99
+G|-|in bad weather that was|pic; file=video-19/images/021.jpg; z=1.02>1.12
+G|-|front could get to his|passage; s1=-9; s2=.1; s2b=2.7
+G|-|on the sonar man's drawing|sketch; p=340; box=.10,.475,.375,.625; w=1000; al=r; d0=-3; d1=-2; tint=mid@.3; labs=In one piece,.47,.215,l@~in_one; big=His drawing; b1=-1
+
+== 8
+G|-|what the camera found there|pic; file=video-19/images/022.jpg; z=1.02>1.12
+G|-|there was heavy plate in|fig; n=10; a=.62,.66,.52; b=.70,.72,.34
+G|-|in one of the pictures|sketch; p=345; box=.085,.038,.322,.132; w=1080; al=c; d0=.1; d1=2.6; say=“a section of the tunnel of the vessel”; sat=1.6
+G|-|the investigators went through it|report; p=54; ya=.48; yb=.50; hl=no regular order to it could be determined by visual examination@~they_couldn't
+G|-|with most of it they|pic; file=video-19/images/022.jpg; z=1.45>1.60; fx=.66; fy=.60
+G|-|the sonar had been right|wreck; look=three; p0=-3; p1=-2; ring=.70,.27,.105,.17@.9
+G|-|but what it had taken|file; p=346; a=.60,.40,1.15; b=.62,.415,.84; hl=was actually an area of debris badly distorted and broken up@~was_actually
+G|-|and a good deal of|pic; file=video-19/images/022.jpg; z=1.50>1.38; fx=.34; fy=.72
+G|-|so the navy had filmed|measure; num=no; gap=-3; fill=.5
+G|-|it didn't look like a|wreck; look=real; s=2.1; cx=930; cy=600; names=0; f0=-3; f1=-2
+G|-|and it had probably been|wreck; look=two; p0=-3; p1=-2; ring=.665,.42,.10,.17@~in_that_rough; big=The first look; bs=80; b1=.3
+G|-|then close beside the stern|fig; n=10; a=.45,.60,.92; b=.30,.665,.46; m0=1.2; m1=5; lit=f1,f2,f3; lt=~three_hatch
+G|-|in a row the same|pic; file=video-19/images/023.jpg; z=1.02>1.14
+G|-|they'd been torn out of|fig; n=10; a=.30,.665,.40; b=.28,.67,.32; lit=f1,f2,f3
+G|-|and one of them had|quote; q=11; who=The number on one of the hatch frames; bg=#EDB233; cs=560; s1=~eleven; w=~eleven+.5; al=c
+G|-|she had twenty one hatches|deck; l=-1; f=~ten_in_front; b=~ten_behind; m=~the_middle_one
+
+== 9
+G|-|how does the middle of|wreck; look=real; s=1.75; cx=960; f0=-3; f1=-2; names=0
+G|-|nobody saw it happen there|quote; q=Nobody saw it.|There are two stories.; s2=~there_are; cs=130; bg=#133F4B
+G|-|in the first one she|story; n=1; s1=~broke_in_two; s2=~bent; s3=~bent+2.6
+G|-|the captain of the wilfred|pic; file=video-19/images/025.jpg; z=1.02>1.12
+G|-|so did the team that|nums; n1=1980; l1=The first dive to her in a submarine, from Jacques Cousteau's ship, the Calypso; s1=.2; cs=360; bg=#133F4B
+G|-|in the second one she|story; n=2; s1=-2.0; s2=1.5; s3=4.1
+G|-|the coast guard thought that|report; p=98; ya=.42; yb=.43; hl=considered less likely@~more_likely
+G|-|if she had come apart|story; n=1; s1=-2; s2=~would_have_floated; s3=~drifted+.4; head=Halves that float drift apart
+G|-|but the two halves are|wreck; look=real; s=1.35; cy=400; cx=1250; f0=-3; f1=-2; span=~the_whole_wreck
+G|-|then there's the steel when|steel; s1=~snaps; s2=~bends_and; s3=~comes_out
+G|-|every edge that they looked|pic; file=video-19/images/026.jpg; z=1.30>1.44; fx=.68; fy=.52
+G|-|so the steel hadn't snapped|report; p=54; ya=.60; yb=.62; hl=curving, twisted edges@.8
+G|-|and the slide show takes|file; p=348; a=.60,.19,1.15; b=.62,.205,.84; hl=they resulted from the vessel striking the bottom@.8
+G|-|the n t s b looked|story; n=1; s1=-9; s2=-8; s3=-6; cross=~ruled; head=Story 1; line=Ours. The NTSB ruled this story out
+G|-|she came apart the board|quote; q=“either when it hit bottom|or as it descended”; s1=~either_when; s2=~or_as_it; cs=118; who=National Transportation Safety Board, 1978; w=~the_board_wrote; bg=#BC4A2B
+
+== 10
+G|-|this is how the coast|pic; file=video-19/images/027.jpg; z=1.02>1.10; fx=.44
+G|-|the coast guard blamed the|fig; n=07; a=.44,.385,.58; b=.36,.385,.42
+G|-|whichever way it got in|sink; s1=~then_the_bow; s2=~then_the_bow+5.5; s3=99; ore=99; head=Lower and lower; h1=~lower_and
+G|-|she was longer than the|sink; s1=-7; s2=1.6; s3=99; stop=1.59; dims=.3
+G|-|it took a matter of|report; p=98; ya=.34; yb=.33; hl=Within a matter of seconds@~a_matter
+G|-|twenty six thousand tons of|pic; file=video-19/images/028.jpg; z=1.02>1.12; fx1=.44
+G|-|that's what the robot was|pic; file=video-19/images/019.jpg; z=1.28>1.38; fy=.58
+G|-|the bow plowed into the|sink; s1=-7; s2=.5; s3=7.5
+G|-|for what happened to the|report; p=98; ya=.33; yb=.31; zb=.96; hl=the midships structure disintegrated@~disintegrated-.8
+G|-|then the stern with its|sink; s1=-9; s2=-1.1; s3=5.8
+G|-|so that's where the two|wreck; look=real; s=2.2; cx=900; cy=640; names=0; f0=-3; f1=-2; tilefix=0
+G|-|some of it is lying|fig; n=06; a=.47,.42,.70; b=.45,.36,.50; ring=.56,.52,.25,.40@~and_some
+G|-|and if the coast guard|fig; n=10; a=.40,.52,.80; b=.52,.62,.50
+G|-|that leaves the question of|measure; num=no; gap=-3; fill=-5; scar=.6; miss=~open; misslab=The mark?
+G|-|if rock ever did leave|pic; file=video-19/images/022.jpg; z=1.12>1.02; fx=.40
+
+== 11
+G|-|people have been back since|pic; file=video-19/images/009.jpg; z=1.30>1.16; fx=.44
+G|-|on one of those dives|pic; file=video-19/images/029.jpg; z=1.02>1.16
+G|-|it wasn't the ground we|quote; q=“We were actually on|the Edmund Fitzgerald|and didn’t realize it.”; s1=~we_were; s2=~the_edmund; s3=~and_didn't; cs=118; who=One of the divers, to a television station; w=~he_told; bg=#133F4B
+G|-|so it's possible to be|pic; file=video-19/images/001.jpg; z=1.50>1.30; fx=.60; fy=.60
+G|-|the middle isn't the only|missing; s1=~the_crane; s2=~the_spare
+G|-|and on the roof of|pic; file=video-19/images/017.jpg; z=1.45>1.32; fx=.52; fy=.26
+G|-|when the robot got there|report; p=53; ya=.44; yb=.46; hl=and the ship's bell, which had been installed on top of the pilothouse, are also missing@.6
+G|-|the bell wasn't nineteen years|missing; s1=-3; s2=-3; s3=-3; s4=-3; back=.2
+G|-|the families asked for something|pic; file=video-19/images/017.jpg; z=1.30>1.16; fy=.40
+G|-|on the fourth of july|pic; file=video-19/images/030.jpg; z=1.02>1.14; cap=4 July 1995; cat=.4
+G|-|he cut the bell off|pic; file=video-19/images/030.jpg; z=1.40>1.54; fx=.58; fy=.50
+G|-|the robot had spent fifty|report; p=51; ya=.32; yb=.31; hl=logging a total of 56 hours, 5 minutes@~fifty_six
+G|-|they put another bell in|pic; file=video-19/images/031.jpg; z=1.02>1.12
+G|-|the old bell is in|map; v=near; names=point,Whitefish Point,-20,64,60,r@.2|point,The bell is in the museum here,30,10,60,l@.6; line=Depths and shores: NOAA
+G|-|every year on the tenth|quote; q=10 November; who=Every year, they ring it.; cs=190; bg=#133F4B; al=c
+
+== 12
+G|-|the trip to fetch the|nums; n1=1995; l1=The last dive to her that Canada approved; s1=.2; cs=360; bg=#F4EBD7
+G|-|the year before a private|pic; file=video-19/images/018.jpg; z=1.22>1.10; fx=.66; fy=.34
+G|-|since two thousand and six|circle; c0=~a_circle; st=~without_a; s1=~can't_dive; s2=~a_submarine; s3=~remotely; s4=~side_scan; s5=~camera
+G|-|it's as if somebody had|pic; file=video-19/images/011.jpg; z=1.02>1.12; fx=.36
+G|-|the man who saw the|pic; file=video-19/images/029.jpg; z=1.35>1.48; fy=.62
+G|-|you can't make out her|deck; q8=.3; top=The last sonar pictures
+G|-|either her deck has fallen|fig; n=07; a=.42,.385,.52; b=.36,.385,.40
+G|-|he thinks it was the|wreck; look=three; p0=-3; p1=-2; big=3?; b1=.3; sub=The sonar had been wrong before; b2=~wrong_about
+G|-|others who have been down|pic; file=video-19/images/001.jpg; z=1.08>1.18; fx=.40
+G|-|and many of the families|pic; file=video-19/images/031.jpg; z=1.36>1.24; fy=.40
+
+== 13
+G|-|near the end of the|file; p=348; a=.50,.45,1.6; b=.24,.525,.58
+G|-|this was the edmund fitzgerald|sketch; p=348; box=.055,.486,.335,.564; w=1380; al=c; y=250; d0=.1; d1=4.5; say=“on her maiden run on better days”; sat=~on_her_maiden
+G|-|the slide itself isn't in|file; p=348; a=.24,.525,.58; b=.36,.52,1.15
+G|-|the pilothouse is at one|sketch; p=348; box=.055,.486,.335,.564; w=1560; al=c; d0=-3; d1=-2
+G|-|between them is her deck|pic; file=video-19/images/032.jpg; z=1.02>1.12
+G|-|all seven hundred and twenty|measure; go=.1,2.4
+G|-|feet of her|end; n1=10 days before she sank; n2=The U-boat in Lake Michigan

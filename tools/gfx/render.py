@@ -28,7 +28,7 @@ def frame(gid, t, d, i=0):
     s, cr = new_surface()
     REG[gid](cr, t, d)
     s.flush()
-    if GFX_SET in ('video16', 'video17', 'video18'): return to_array(s)   # the clean looks: no grain
+    if GFX_SET in ('video16', 'video17', 'video18', 'video19'): return to_array(s)   # the clean looks: no grain
     return grain(to_array(s), 0, 4)  # one still grain pattern: keeps the files small
 
 

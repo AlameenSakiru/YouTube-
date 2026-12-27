@@ -1,0 +1,1932 @@
+[
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "the edmund fitzgerald was seven",
+  "desc": "measure; go=.15,3.2",
+  "optional": false,
+  "gid": "G01",
+  "word": 0
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "when the united states navy",
+  "desc": "film; in=219.3; z=1.04>1.12",
+  "optional": false,
+  "gid": "G02",
+  "word": 11
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "five hundred and twenty nine",
+  "desc": "measure; num=gap; gap=.30",
+  "optional": false,
+  "gid": "G03",
+  "word": 24
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "that was in may of",
+  "desc": "pic; file=video-19/images/001.jpg; z=1.02>1.10; cap=May 1976; cat=.4; cs=110",
+  "optional": false,
+  "gid": "G04",
+  "word": 29
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "her bow was standing in",
+  "desc": "fig; n=07; a=.50,.40,.98; b=.46,.42,.86; tape=1462,765,160,765,0,276@~it_measured-.3-~seventy_six_feet+.4; num=l",
+  "optional": false,
+  "gid": "G05",
+  "word": 42
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "a little way off lay",
+  "desc": "fig; n=11; a=.40,.50,1.02; b=.46,.55,.86; cap=253 feet; cat=~two_hundred_and_fifty; cs=110; al=r",
+  "optional": false,
+  "gid": "G06",
+  "word": 63
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "one of the two federal",
+  "desc": "measure; num=no; gap=-3; bow=-1; stern=-1; miss=~missing; y=700; say=\u201ca missing 200-foot midship portion\u201d; who=National Transportation Safety Board, 1978; sat=~a_missing",
+  "optional": false,
+  "gid": "G07",
+  "word": 80
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "two hundred feet is the",
+  "desc": "rink; s1=~and_she_was; s2=~so_picture; s3=~then_picture",
+  "optional": false,
+  "gid": "G08",
+  "word": 96
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "the steel is still down",
+  "desc": "pic; file=video-19/images/022.jpg; z=1.04>1.14",
+  "optional": false,
+  "gid": "G09",
+  "word": 136
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "but an early drawing of",
+  "desc": "sketch; p=340; box=.10,.475,.375,.625; w=1000; al=r; d0=.1; d1=2.6; big=An early|drawing; sub=made from sonar; tint=mid@~the_middle_of; labs=The middle,.47,.215,l@~the_middle_of",
+  "optional": false,
+  "gid": "G10",
+  "word": 148
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "when the camera got there",
+  "desc": "sketch; p=340; box=.10,.475,.375,.625; w=1000; al=r; d0=-3; d1=-2; gone=~it_wasn't; big=May 1976; b1=-1",
+  "optional": false,
+  "gid": "G11",
+  "word": 175
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "this is how they went",
+  "desc": "film; in=234.5; mode=tv",
+  "optional": false,
+  "gid": "G12",
+  "word": 182
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "and it still matters one",
+  "desc": "quote; q=One of the four members|of the safety board:|\u201cfirm conclusion\u201d; s1=.1; s2=.3; s3=~firm_conclusion; who=National Transportation Safety Board, 1978; w=~firm_conclusion+.6; cs=112; bg=#1F6A70",
+  "optional": false,
+  "gid": "G13",
+  "word": 197
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "that she had touched rock",
+  "desc": "map; v=lake; v2=east; m1=3.2; ring=~touched_rock; names=caribou,Caribou Island,26,16,46,l@.6; route=.1-2.6",
+  "optional": false,
+  "gid": "G14",
+  "word": 216
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "if he was right the",
+  "desc": "measure; num=no; gap=-3; scar=~the_mark; bowlab= ; misslab=The mark?; miss=~the_mark",
+  "optional": false,
+  "gid": "G15",
+  "word": 225
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "the fitzgerald went down in",
+  "desc": "pic; file=video-19/images/027.jpg; z=1.03>1.12; cap=10 November 1975; cat=~on_the_tenth",
+  "optional": false,
+  "gid": "G16",
+  "word": 239
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "with her captain ernest",
+  "desc": "pic; file=video-19/images/001.jpg; z=1.30>1.14; fx=.62; fy=.55",
+  "optional": false,
+  "gid": "G17",
+  "word": 254
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "on the night of the",
+  "desc": "pic; file=video-19/images/002.jpg; z=1.03>1.12; cap=13 November 1975; cat=.5",
+  "optional": false,
+  "gid": "G18",
+  "word": 0
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "the next day a navy",
+  "desc": "pic; file=video-19/images/003.jpg; z=1.03>1.12",
+  "optional": false,
+  "gid": "G19",
+  "word": 20
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "it carried an instrument made",
+  "desc": "pic; file=video-19/images/003.jpg; z=1.30>1.42; fx=.72; fy=.48",
+  "optional": false,
+  "gid": "G20",
+  "word": 32
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "seventeen miles from whitefish",
+  "desc": "map; v=east; v2=near; m1=3.4; miles=.9; pin=~a_great_deal; names=point,Whitefish Point,-20,64,52,r@.5",
+  "optional": false,
+  "gid": "G21",
+  "word": 43
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "the official report calls it",
+  "desc": "report; p=39; ya=.42; yb=.45; hl=a strong single magnetic contact@~a_strong|slight oil slick was observed@~a_little_oil",
+  "optional": false,
+  "gid": "G22",
+  "word": 59
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "so the first time anybody",
+  "desc": "wreck; look=one; big=1; b1=~one_thing; sub=thing on the bottom; b2=~one_thing+.4",
+  "optional": false,
+  "gid": "G23",
+  "word": 79
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "that same day a coast",
+  "desc": "pic; file=video-19/images/004.jpg; z=1.02>1.10",
+  "optional": false,
+  "gid": "G24",
+  "word": 91
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "began towing a sonar back",
+  "desc": "sonar; s1=.3; s2=1.9",
+  "optional": false,
+  "gid": "G25",
+  "word": 101
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the best try we've",
+  "desc": "file; p=334; a=.5,.50,2.1; b=.5,.32,1.35; m1=6",
+  "optional": false,
+  "gid": "G26",
+  "word": 116
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "the slides aren't with it",
+  "desc": "file; p=339; a=.40,.24,1.05; b=.30,.62,.80",
+  "optional": false,
+  "gid": "G27",
+  "word": 143
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "in this film those are",
+  "desc": "tags; s1=~marked_file; s2=~marked_illustration",
+  "optional": false,
+  "gid": "G28",
+  "word": 162
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "lay a flashlight on the",
+  "desc": "pic; file=video-19/images/005.jpg; z=1.03>1.14; fx=.45",
+  "optional": false,
+  "gid": "G29",
+  "word": 175
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "now look straight down at",
+  "desc": "sketch; p=339; box=.115,.738,.335,.897; w=880; al=l; d0=.1; d1=2.2; big=\u201cdescribe|the marble\u201d; bs=100; b1=~describe",
+  "optional": false,
+  "gid": "G30",
+  "word": 191
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "half a day later the",
+  "desc": "wreck; look=two; p0=.3; p1=5; big=2; b1=~two_things; sub=things on the bottom; b2=~two_things+.4",
+  "optional": false,
+  "gid": "G31",
+  "word": 202
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "they were large they were",
+  "desc": "wreck; look=two; p0=-3; p1=-2; big=2; b1=-1; sub=things on the bottom; b2=-1; lab=1; l1=~about_three",
+  "optional": false,
+  "gid": "G32",
+  "word": 227
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "near them the bottom looked",
+  "desc": "wreck; look=two; p0=-3; p1=-2; ring=.665,.42,.10,.17@~looked_rough; big=Spilled cargo?; bs=72; b1=~spilled_cargo",
+  "optional": false,
+  "gid": "G33",
+  "word": 244
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "one of those drawings shows",
+  "desc": "file; p=339; a=.5,.40,1.5; b=.27,.11,.52",
+  "optional": false,
+  "gid": "G34",
+  "word": 260
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "this is not the sonar",
+  "desc": "sketch; p=339; box=.095,.090,.34,.187; w=1000; al=l; d0=.1; d1=4.2; big=\u201cThis is not the sonar operator.\u201d; bs=88; b1=.5; sub=The script of the slide talk; b2=1.6",
+  "optional": false,
+  "gid": "G35",
+  "word": 271
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "we've spent some time on",
+  "desc": "sketch; p=339; box=.095,.090,.34,.187; w=1360; y=100; d0=-3; d1=-2",
+  "optional": false,
+  "gid": "G36",
+  "word": 296
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "fairly sure it's a dog",
+  "desc": "pic; file=video-19/images/006.jpg; z=1.03>1.08",
+  "optional": false,
+  "gid": "G37",
+  "word": 305
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "the fitzgerald has a page",
+  "desc": "atlas; mp=~the_place_where; qr=~the_link_is",
+  "optional": false,
+  "gid": "G38",
+  "word": 310
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the coast guard wanted a",
+  "desc": "sketch; p=339; box=.045,.282,.375,.380; w=1360; al=c; y=230; d0=.2; d1=4.0; say=A week later, the Woodrush went out again.; sat=~went_out",
+  "optional": false,
+  "gid": "G39",
+  "word": 0
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "for three days in heavy",
+  "desc": "passes; end=~eighty_times+.5",
+  "optional": false,
+  "gid": "G40",
+  "word": 27
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "back home his company built",
+  "desc": "pic; file=video-19/images/007.jpg; z=1.03>1.14",
+  "optional": false,
+  "gid": "G41",
+  "word": 44
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "then he drew what he",
+  "desc": "sketch; p=340; box=.10,.475,.375,.625; w=1000; al=r; d0=.2; d1=3.8; tint=bow@~the_bow_is; labs=Bow,.58,.64,l@~the_bow_is; big=His drawing; sub=As it stands in the slide talk",
+  "optional": false,
+  "gid": "G42",
+  "word": 77
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "pointing toward whitefish point which",
+  "desc": "map; v=near; pin=.1; aim=.5; names=point,Whitefish Point,-20,64,52,r@.3",
+  "optional": false,
+  "gid": "G43",
+  "word": 98
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the stern is over here",
+  "desc": "sketch; p=340; box=.10,.475,.375,.625; w=1000; al=r; d0=-3; d1=-2; tint=bow@-1|stern@.1|mid@~third_piece; labs=Bow,.58,.64,l@-1|Stern,.16,.28,l@.1|The middle,.47,.215,l@~that's_the_middle; big=His drawing; b1=-1; sub=As it stands in the slide talk; b2=-1",
+  "optional": false,
+  "gid": "G44",
+  "word": 111
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the third time anybody looked",
+  "desc": "wreck; look=three; p0=.1; p1=2.4; big=3; b1=~three_things; sub=things. Nothing missing.; b2=~nothing_was",
+  "optional": false,
+  "gid": "G45",
+  "word": 136
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "on the thirteenth of december",
+  "desc": "pic; file=video-19/images/008.jpg; z=1.02>1.10; cap=13 December 1975; cat=.4",
+  "optional": false,
+  "gid": "G46",
+  "word": 0
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "the coast guard had listened",
+  "desc": "nums; n1=45; l1=witnesses; s1=~forty_five; cs=420; bg=#F4EBD7",
+  "optional": false,
+  "gid": "G47",
+  "word": 14
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "there were officials from the",
+  "desc": "sketch; p=341; box=.140,.156,.340,.270; w=900; al=l; d0=.1; d1=2.6; big=\u201cAt the|conclusion of|the hearings\u201d; bs=78; b1=.6",
+  "optional": false,
+  "gid": "G48",
+  "word": 23
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "not one of them had",
+  "desc": "quote; q=Not one of them|had seen her go.; s1=.05; s2=.5; cs=150; bg=#133F4B",
+  "optional": false,
+  "gid": "G49",
+  "word": 42
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "there was still an ultimate",
+  "desc": "quote; q=The \u201cultimate witness\u201d:|\u201cThe vessel itself.\u201d; s1=~ultimate; s2=~the_vessel; cs=128; who=Rear Admiral Winford Barrow, December 1975; w=~he_said; bg=#BC4A2B",
+  "optional": false,
+  "gid": "G50",
+  "word": 50
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "in the spring the navy's",
+  "desc": "pic; file=video-19/images/011.jpg; z=1.03>1.12",
+  "optional": false,
+  "gid": "G51",
+  "word": 64
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "they would look at her",
+  "desc": "quote; q=\u201cexactly how many pieces|the Fitzgerald broke into\u201d; s1=~exactly; s2=~the_fitzgerald_broke; who=Associated Press, December 1975; w=~the_associated; cs=112; bg=#C5DFD6",
+  "optional": false,
+  "gid": "G52",
+  "word": 75
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "the sonar said two or",
+  "desc": "wreck; look=three; p0=-3; p1=-2; big=2 or 3?; b1=.2",
+  "optional": false,
+  "gid": "G53",
+  "word": 101
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "but how do you question",
+  "desc": "sink; s1=-14; s2=-10; s3=-7; head=A tenth of a mile down; h1=~a_tenth",
+  "optional": false,
+  "gid": "G54",
+  "word": 108
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "the slide show goes through",
+  "desc": "sketch; p=342; box=.080,.622,.290,.768; w=850; al=c; d0=.1; d1=2.6",
+  "optional": false,
+  "gid": "G55",
+  "word": 129
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "they could lower a camera",
+  "desc": "ways; on=1@.1|2@~they_could_send_a_small; sub2=99",
+  "optional": false,
+  "gid": "G56",
+  "word": 141
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "but then they'd need a",
+  "desc": "pic; file=video-19/images/009.jpg; z=1.03>1.12",
+  "optional": false,
+  "gid": "G57",
+  "word": 177
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "they could send divers a",
+  "desc": "pic; file=video-19/images/010.jpg; z=1.03>1.10",
+  "optional": false,
+  "gid": "G58",
+  "word": 190
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "about twenty minutes and after",
+  "desc": "clock; s1=.1; s2=~four_hours-.6",
+  "optional": false,
+  "gid": "G59",
+  "word": 201
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "if he got caught in",
+  "desc": "file; p=343; a=.60,.16,1.1; b=.62,.185,.84; hl=should be prepared to lose at least one diver@~should_be_prepared",
+  "optional": false,
+  "gid": "G60",
+  "word": 219
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "or they could send a",
+  "desc": "ways; on=1@-3|2@-2|3@-1|4@.2",
+  "optional": false,
+  "gid": "G61",
+  "word": 245
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "twenty nine men had died",
+  "desc": "film; in=33; z=1.02>1.10",
+  "optional": false,
+  "gid": "G62",
+  "word": 255
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "it was a robot and",
+  "desc": "curv; top=CURV III; tt=~curve_three; sub=You say it like the curve in a road; car=~about_as_long; car2=~with_lamps; s1=~lamps; s2=~motors; s3=~two_television; s4=~a_mechanical",
+  "optional": false,
+  "gid": "G63",
+  "word": 0
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "a cable ran from the",
+  "desc": "pic; file=video-19/images/011.jpg; z=1.35>1.22; fx=.66; fy=.52",
+  "optional": false,
+  "gid": "G64",
+  "word": 46
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "in the van there was",
+  "desc": "sketch; p=343; box=.055,.795,.305,.935; w=1000; al=c; d0=.1; d1=2.4",
+  "optional": false,
+  "gid": "G65",
+  "word": 65
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "the slide show says was",
+  "desc": "sketch; p=344; box=.125,.082,.340,.194; w=940; al=l; d0=.1; d1=2.6; big=The idea|was his.; b1=~the_idea",
+  "optional": false,
+  "gid": "G66",
+  "word": 78
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "the first of these robots",
+  "desc": "film; in=13.6; z=1.02>1.08",
+  "optional": false,
+  "gid": "G67",
+  "word": 96
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "torpedoes from the sea floor",
+  "desc": "film; in=138; z=1.03>1.10",
+  "optional": false,
+  "gid": "G68",
+  "word": 107
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "in nineteen sixty six it",
+  "desc": "film; in=27; cap=1966; cat=.2; cs=130",
+  "optional": false,
+  "gid": "G69",
+  "word": 112
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "two american planes had collided",
+  "desc": "film; in=74; z=1.02>1.12",
+  "optional": false,
+  "gid": "G70",
+  "word": 124
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "on its last dive the",
+  "desc": "pic; file=video-19/images/012.jpg; z=1.02>1.14",
+  "optional": false,
+  "gid": "G71",
+  "word": 145
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "if you like history with",
+  "desc": "film; in=54; z=1.02>1.08",
+  "optional": false,
+  "gid": "G72",
+  "word": 171
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "on the twentieth of may",
+  "desc": "pic; file=video-19/images/014.jpg; z=1.02>1.12; cap=20 May 1976; cat=.4; cs=100",
+  "optional": false,
+  "gid": "G73",
+  "word": 182
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "the man in the chair",
+  "desc": "pic; file=video-19/images/013.jpg; z=1.28>1.42; fx=.40; fy=.46; fx1=.60",
+  "optional": false,
+  "gid": "G74",
+  "word": 198
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "he didn't need one for",
+  "desc": "film; in=118; z=1.02>1.08",
+  "optional": false,
+  "gid": "G75",
+  "word": 219
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "the mud was the trouble",
+  "desc": "film; in=234.5; mode=tv; z=1.0>1.10",
+  "optional": false,
+  "gid": "G76",
+  "word": 238
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "but on that first day",
+  "desc": "pic; file=video-19/images/015.jpg; z=1.02>1.16; fx=.44",
+  "optional": false,
+  "gid": "G77",
+  "word": 261
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "edmund fitzgerald above that",
+  "desc": "fig; n=11; a=.62,.70,.52; b=.625,.735,.32; m1=3",
+  "optional": false,
+  "gid": "G78",
+  "word": 277
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "until then the coast guard",
+  "desc": "report; p=49; ya=.62; yb=.66; zb=1.07; hl=very probably that of@~very_probably",
+  "optional": false,
+  "gid": "G79",
+  "word": 289
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "now somebody had read it",
+  "desc": "fig; n=11; a=.625,.735,.32; b=.625,.735,.30; turn=.3",
+  "optional": false,
+  "gid": "G80",
+  "word": 304
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "they made twelve dives in",
+  "desc": "nums; n1=12; l1=dives; s1=.1; n2=9; l2=days; s2=~nine_days; n3=8+; l3=miles of|videotape; s3=~eight_miles; cs=300",
+  "optional": false,
+  "gid": "G81",
+  "word": 312
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "two federal reports came out",
+  "desc": "covers; s1=~one_from_the_coast; s2=~one_from_the_national",
+  "optional": false,
+  "gid": "G82",
+  "word": 330
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "to see what was missing",
+  "desc": "fig; n=07; a=.52,.44,1.0; b=.62,.44,.80; tape=1462,765,160,765,0,276@.5-14; lin=1; num=l",
+  "optional": false,
+  "gid": "G83",
+  "word": 0
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "her bow stands almost upright",
+  "desc": "fig; n=08; a=.37,.42,.92; b=.37,.48,.72",
+  "optional": false,
+  "gid": "G84",
+  "word": 11
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "you can read how deep",
+  "desc": "pic; file=video-19/images/016.jpg; z=1.02>1.16; fy1=.66",
+  "optional": false,
+  "gid": "G85",
+  "word": 26
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "when she left the dock",
+  "desc": "draft; s1=~twenty_seven; s2=~the_mud_stands",
+  "optional": false,
+  "gid": "G86",
+  "word": 47
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "she's sitting in the lake",
+  "desc": "pic; file=video-19/images/016.jpg; z=1.45>1.32; fx=.46; fy=.74",
+  "optional": false,
+  "gid": "G87",
+  "word": 72
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "above that is the pilothouse",
+  "desc": "pic; file=video-19/images/017.jpg; z=1.02>1.14",
+  "optional": false,
+  "gid": "G88",
+  "word": 89
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "at the back of the",
+  "desc": "fig; n=07; a=.66,.34,.50; b=.655,.255,.27; ring=.44,.52,.16,.13@~from_the_inside",
+  "optional": false,
+  "gid": "G89",
+  "word": 115
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the slide show says no",
+  "desc": "file; p=345; a=.60,.42,1.2; b=.62,.44,.80; hl=the glass was blown from the inside out@.4",
+  "optional": false,
+  "gid": "G90",
+  "word": 130
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "there's an official list of",
+  "desc": "report; p=46; ya=.30; yb=.44; hl=One wooden stool@~a_wooden",
+  "optional": false,
+  "gid": "G91",
+  "word": 138
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "number eighteen is one plastic",
+  "desc": "report; p=46; ya=.58; yb=.60; zb=.95; hl=One plastic spray bottle, white, marked \"Pilothouse Window.\"@~one_plastic",
+  "optional": false,
+  "gid": "G92",
+  "word": 165
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "marked pilothouse window",
+  "desc": "pic; file=video-19/images/018.jpg; z=1.02>1.10",
+  "optional": false,
+  "gid": "G93",
+  "word": 173
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "behind the pilothouse comes the",
+  "desc": "deck; top=21 hatches",
+  "optional": false,
+  "gid": "G94",
+  "word": 176
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "on hatch one the cover",
+  "desc": "fig; n=07; a=.60,.40,.55; b=.49,.385,.30; m1=3; ring=.62,.50,.17,.17@~is_gone",
+  "optional": false,
+  "gid": "G95",
+  "word": 198
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the robot went in as",
+  "desc": "sketch; p=345; box=.078,.145,.302,.262; w=980; al=l; d0=.1; d1=3.2; big=Inside|hatch one; sub=The white arm, and iron ore; b2=~iron_ore",
+  "optional": false,
+  "gid": "G96",
+  "word": 226
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the ore had run forward",
+  "desc": "pic; file=video-19/images/019.jpg; z=1.02>1.14",
+  "optional": false,
+  "gid": "G97",
+  "word": 244
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "in hatch six a cover",
+  "desc": "fig; n=07; a=.30,.385,.40; b=.27,.375,.24; m1=2.5; ring=.485,.36,.10,.24@1.2",
+  "optional": false,
+  "gid": "G98",
+  "word": 264
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "these covers weighed about seven",
+  "desc": "fig; n=07; a=.35,.24,.44; b=.266,.218,.21; m0=1.6; m1=4.6",
+  "optional": false,
+  "gid": "G99",
+  "word": 274
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "then the deck starts to",
+  "desc": "pic; file=video-19/images/020.jpg; z=1.02>1.16; fx1=.56",
+  "optional": false,
+  "gid": "G100",
+  "word": 293
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "and it keeps on rising",
+  "desc": "fig; n=07; a=.24,.40,.42; b=.15,.385,.26",
+  "optional": false,
+  "gid": "G101",
+  "word": 308
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "before it gets to nine",
+  "desc": "fig; n=09; a=.44,.56,.92; b=.46,.70,.66; cap=276 feet; cat=~it_stops; cs=120",
+  "optional": false,
+  "gid": "G102",
+  "word": 318
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "not far away everything is",
+  "desc": "pic; file=video-19/images/015.jpg; z=1.20>1.06; fx=.40",
+  "optional": false,
+  "gid": "G103",
+  "word": 0
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "at the back of the",
+  "desc": "roll; s1=.5; s2=~all_of_that; s3=~buried; s4=~the_rudder; s5=~the_propeller",
+  "optional": false,
+  "gid": "G104",
+  "word": 7
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "standing up in the open",
+  "desc": "fig; n=11; a=.58,.52,.62; b=.56,.52,.36; ring=.50,.46,.21,.30@~neither",
+  "optional": false,
+  "gid": "G105",
+  "word": 51
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the robot went over that",
+  "desc": "film; in=251; z=1.02>1.10",
+  "optional": false,
+  "gid": "G106",
+  "word": 67
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the coast guard was wondering",
+  "desc": "map; v=east; ring=~touched_a_shoal; names=caribou,Caribou Island,26,16,46,l@.3|michi,Michipicoten Island,0,-54,42,c@.3; route=-9--8; pin=.2",
+  "optional": false,
+  "gid": "G107",
+  "word": 75
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "there were a couple of",
+  "desc": "fig; n=11; a=.40,.42,.80; b=.52,.50,.56",
+  "optional": false,
+  "gid": "G108",
+  "word": 99
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "that's the trouble though the",
+  "desc": "measure; num=no; gap=-3; stern=~the_stern_is; sternlab=in the open; bow=~the_bow_has; bowlab=in the mud; miss=~the_middle; misslab=not found",
+  "optional": false,
+  "gid": "G109",
+  "word": 122
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the plates of the stern",
+  "desc": "fig; n=10; a=.33,.46,.86; b=.50,.60,.44; cap=253 feet; cat=~two_hundred; cs=110; al=r",
+  "optional": false,
+  "gid": "G110",
+  "word": 161
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "that's the gap it starts",
+  "desc": "deck; gap=.2; top=Hatch 9 to hatch 18; gh=~nine_or_ten",
+  "optional": false,
+  "gid": "G111",
+  "word": 191
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "and there ought to be",
+  "desc": "passage; s1=~two_long; s2=99",
+  "optional": false,
+  "gid": "G112",
+  "word": 227
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "in bad weather that was",
+  "desc": "pic; file=video-19/images/021.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G113",
+  "word": 239
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "front could get to his",
+  "desc": "passage; s1=-9; s2=.1; s2b=2.7",
+  "optional": false,
+  "gid": "G114",
+  "word": 251
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "on the sonar man's drawing",
+  "desc": "sketch; p=340; box=.10,.475,.375,.625; w=1000; al=r; d0=-3; d1=-2; tint=mid@.3; labs=In one piece,.47,.215,l@~in_one; big=His drawing; b1=-1",
+  "optional": false,
+  "gid": "G115",
+  "word": 260
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "what the camera found there",
+  "desc": "pic; file=video-19/images/022.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G116",
+  "word": 0
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "there was heavy plate in",
+  "desc": "fig; n=10; a=.62,.66,.52; b=.70,.72,.34",
+  "optional": false,
+  "gid": "G117",
+  "word": 20
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "in one of the pictures",
+  "desc": "sketch; p=345; box=.085,.038,.322,.132; w=1080; al=c; d0=.1; d1=2.6; say=\u201ca section of the tunnel of the vessel\u201d; sat=1.6",
+  "optional": false,
+  "gid": "G118",
+  "word": 43
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the investigators went through it",
+  "desc": "report; p=54; ya=.48; yb=.50; hl=no regular order to it could be determined by visual examination@~they_couldn't",
+  "optional": false,
+  "gid": "G119",
+  "word": 58
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "with most of it they",
+  "desc": "pic; file=video-19/images/022.jpg; z=1.45>1.60; fx=.66; fy=.60",
+  "optional": false,
+  "gid": "G120",
+  "word": 76
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the sonar had been right",
+  "desc": "wreck; look=three; p0=-3; p1=-2; ring=.70,.27,.105,.17@.9",
+  "optional": false,
+  "gid": "G121",
+  "word": 93
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "but what it had taken",
+  "desc": "file; p=346; a=.60,.40,1.15; b=.62,.415,.84; hl=was actually an area of debris badly distorted and broken up@~was_actually",
+  "optional": false,
+  "gid": "G122",
+  "word": 105
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "and a good deal of",
+  "desc": "pic; file=video-19/images/022.jpg; z=1.50>1.38; fx=.34; fy=.72",
+  "optional": false,
+  "gid": "G123",
+  "word": 128
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "so the navy had filmed",
+  "desc": "measure; num=no; gap=-3; fill=.5",
+  "optional": false,
+  "gid": "G124",
+  "word": 138
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "it didn't look like a",
+  "desc": "wreck; look=real; s=2.1; cx=930; cy=600; names=0; f0=-3; f1=-2",
+  "optional": false,
+  "gid": "G125",
+  "word": 151
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "and it had probably been",
+  "desc": "wreck; look=two; p0=-3; p1=-2; ring=.665,.42,.10,.17@~in_that_rough; big=The first look; bs=80; b1=.3",
+  "optional": false,
+  "gid": "G126",
+  "word": 158
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "then close beside the stern",
+  "desc": "fig; n=10; a=.45,.60,.92; b=.30,.665,.46; m0=1.2; m1=5; lit=f1,f2,f3; lt=~three_hatch",
+  "optional": false,
+  "gid": "G127",
+  "word": 180
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "in a row the same",
+  "desc": "pic; file=video-19/images/023.jpg; z=1.02>1.14",
+  "optional": false,
+  "gid": "G128",
+  "word": 201
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "they'd been torn out of",
+  "desc": "fig; n=10; a=.30,.665,.40; b=.28,.67,.32; lit=f1,f2,f3",
+  "optional": false,
+  "gid": "G129",
+  "word": 208
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "and one of them had",
+  "desc": "quote; q=11; who=The number on one of the hatch frames; bg=#EDB233; cs=560; s1=~eleven; w=~eleven+.5; al=c",
+  "optional": false,
+  "gid": "G130",
+  "word": 233
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "she had twenty one hatches",
+  "desc": "deck; l=-1; f=~ten_in_front; b=~ten_behind; m=~the_middle_one",
+  "optional": false,
+  "gid": "G131",
+  "word": 241
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "how does the middle of",
+  "desc": "wreck; look=real; s=1.75; cx=960; f0=-3; f1=-2; names=0",
+  "optional": false,
+  "gid": "G132",
+  "word": 0
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "nobody saw it happen there",
+  "desc": "quote; q=Nobody saw it.|There are two stories.; s2=~there_are; cs=130; bg=#133F4B",
+  "optional": false,
+  "gid": "G133",
+  "word": 17
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "in the first one she",
+  "desc": "story; n=1; s1=~broke_in_two; s2=~bent; s3=~bent+2.6",
+  "optional": false,
+  "gid": "G134",
+  "word": 25
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "the captain of the wilfred",
+  "desc": "pic; file=video-19/images/025.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G135",
+  "word": 42
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "so did the team that",
+  "desc": "nums; n1=1980; l1=The first dive to her in a submarine, from Jacques Cousteau's ship, the Calypso; s1=.2; cs=360; bg=#133F4B",
+  "optional": false,
+  "gid": "G136",
+  "word": 56
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "in the second one she",
+  "desc": "story; n=2; s1=-2.0; s2=1.5; s3=4.1",
+  "optional": false,
+  "gid": "G137",
+  "word": 79
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "the coast guard thought that",
+  "desc": "report; p=98; ya=.42; yb=.43; hl=considered less likely@~more_likely",
+  "optional": false,
+  "gid": "G138",
+  "word": 92
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "if she had come apart",
+  "desc": "story; n=1; s1=-2; s2=~would_have_floated; s3=~drifted+.4; head=Halves that float drift apart",
+  "optional": false,
+  "gid": "G139",
+  "word": 111
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "but the two halves are",
+  "desc": "wreck; look=real; s=1.35; cy=400; cx=1250; f0=-3; f1=-2; span=~the_whole_wreck",
+  "optional": false,
+  "gid": "G140",
+  "word": 136
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "then there's the steel when",
+  "desc": "steel; s1=~snaps; s2=~bends_and; s3=~comes_out",
+  "optional": false,
+  "gid": "G141",
+  "word": 163
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "every edge that they looked",
+  "desc": "pic; file=video-19/images/026.jpg; z=1.30>1.44; fx=.68; fy=.52",
+  "optional": false,
+  "gid": "G142",
+  "word": 196
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "so the steel hadn't snapped",
+  "desc": "report; p=54; ya=.60; yb=.62; hl=curving, twisted edges@.8",
+  "optional": false,
+  "gid": "G143",
+  "word": 205
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the slide show takes",
+  "desc": "file; p=348; a=.60,.19,1.15; b=.62,.205,.84; hl=they resulted from the vessel striking the bottom@.8",
+  "optional": false,
+  "gid": "G144",
+  "word": 218
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "the n t s b looked",
+  "desc": "story; n=1; s1=-9; s2=-8; s3=-6; cross=~ruled; head=Story 1; line=Ours. The NTSB ruled this story out",
+  "optional": false,
+  "gid": "G145",
+  "word": 233
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "she came apart the board",
+  "desc": "quote; q=\u201ceither when it hit bottom|or as it descended\u201d; s1=~either_when; s2=~or_as_it; cs=118; who=National Transportation Safety Board, 1978; w=~the_board_wrote; bg=#BC4A2B",
+  "optional": false,
+  "gid": "G146",
+  "word": 249
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "this is how the coast",
+  "desc": "pic; file=video-19/images/027.jpg; z=1.02>1.10; fx=.44",
+  "optional": false,
+  "gid": "G147",
+  "word": 0
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "the coast guard blamed the",
+  "desc": "fig; n=07; a=.44,.385,.58; b=.36,.385,.42",
+  "optional": false,
+  "gid": "G148",
+  "word": 19
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "whichever way it got in",
+  "desc": "sink; s1=~then_the_bow; s2=~then_the_bow+5.5; s3=99; ore=99; head=Lower and lower; h1=~lower_and",
+  "optional": false,
+  "gid": "G149",
+  "word": 39
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "she was longer than the",
+  "desc": "sink; s1=-7; s2=1.6; s3=99; stop=1.59; dims=.3",
+  "optional": false,
+  "gid": "G150",
+  "word": 68
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "it took a matter of",
+  "desc": "report; p=98; ya=.34; yb=.33; hl=Within a matter of seconds@~a_matter",
+  "optional": false,
+  "gid": "G151",
+  "word": 97
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "twenty six thousand tons of",
+  "desc": "pic; file=video-19/images/028.jpg; z=1.02>1.12; fx1=.44",
+  "optional": false,
+  "gid": "G152",
+  "word": 106
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "that's what the robot was",
+  "desc": "pic; file=video-19/images/019.jpg; z=1.28>1.38; fy=.58",
+  "optional": false,
+  "gid": "G153",
+  "word": 125
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "the bow plowed into the",
+  "desc": "sink; s1=-7; s2=.5; s3=7.5",
+  "optional": false,
+  "gid": "G154",
+  "word": 135
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "for what happened to the",
+  "desc": "report; p=98; ya=.33; yb=.31; zb=.96; hl=the midships structure disintegrated@~disintegrated-.8",
+  "optional": false,
+  "gid": "G155",
+  "word": 153
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "then the stern with its",
+  "desc": "sink; s1=-9; s2=-1.1; s3=5.8",
+  "optional": false,
+  "gid": "G156",
+  "word": 167
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "so that's where the two",
+  "desc": "wreck; look=real; s=2.2; cx=900; cy=640; names=0; f0=-3; f1=-2; tilefix=0",
+  "optional": false,
+  "gid": "G157",
+  "word": 190
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "some of it is lying",
+  "desc": "fig; n=06; a=.47,.42,.70; b=.45,.36,.50; ring=.56,.52,.25,.40@~and_some",
+  "optional": false,
+  "gid": "G158",
+  "word": 198
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "and if the coast guard",
+  "desc": "fig; n=10; a=.40,.52,.80; b=.52,.62,.50",
+  "optional": false,
+  "gid": "G159",
+  "word": 211
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "that leaves the question of",
+  "desc": "measure; num=no; gap=-3; fill=-5; scar=.6; miss=~open; misslab=The mark?",
+  "optional": false,
+  "gid": "G160",
+  "word": 226
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "if rock ever did leave",
+  "desc": "pic; file=video-19/images/022.jpg; z=1.12>1.02; fx=.40",
+  "optional": false,
+  "gid": "G161",
+  "word": 234
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "people have been back since",
+  "desc": "pic; file=video-19/images/009.jpg; z=1.30>1.16; fx=.44",
+  "optional": false,
+  "gid": "G162",
+  "word": 0
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "on one of those dives",
+  "desc": "pic; file=video-19/images/029.jpg; z=1.02>1.16",
+  "optional": false,
+  "gid": "G163",
+  "word": 19
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "it wasn't the ground we",
+  "desc": "quote; q=\u201cWe were actually on|the Edmund Fitzgerald|and didn\u2019t realize it.\u201d; s1=~we_were; s2=~the_edmund; s3=~and_didn't; cs=118; who=One of the divers, to a television station; w=~he_told; bg=#133F4B",
+  "optional": false,
+  "gid": "G164",
+  "word": 45
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "so it's possible to be",
+  "desc": "pic; file=video-19/images/001.jpg; z=1.50>1.30; fx=.60; fy=.60",
+  "optional": false,
+  "gid": "G165",
+  "word": 65
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "the middle isn't the only",
+  "desc": "missing; s1=~the_crane; s2=~the_spare",
+  "optional": false,
+  "gid": "G166",
+  "word": 87
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "and on the roof of",
+  "desc": "pic; file=video-19/images/017.jpg; z=1.45>1.32; fx=.52; fy=.26",
+  "optional": false,
+  "gid": "G167",
+  "word": 126
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "when the robot got there",
+  "desc": "report; p=53; ya=.44; yb=.46; hl=and the ship's bell, which had been installed on top of the pilothouse, are also missing@.6",
+  "optional": false,
+  "gid": "G168",
+  "word": 141
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "the bell wasn't nineteen years",
+  "desc": "missing; s1=-3; s2=-3; s3=-3; s4=-3; back=.2",
+  "optional": false,
+  "gid": "G169",
+  "word": 155
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "the families asked for something",
+  "desc": "pic; file=video-19/images/017.jpg; z=1.30>1.16; fy=.40",
+  "optional": false,
+  "gid": "G170",
+  "word": 161
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "on the fourth of july",
+  "desc": "pic; file=video-19/images/030.jpg; z=1.02>1.14; cap=4 July 1995; cat=.4",
+  "optional": false,
+  "gid": "G171",
+  "word": 175
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "he cut the bell off",
+  "desc": "pic; file=video-19/images/030.jpg; z=1.40>1.54; fx=.58; fy=.50",
+  "optional": false,
+  "gid": "G172",
+  "word": 203
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "the robot had spent fifty",
+  "desc": "report; p=51; ya=.32; yb=.31; hl=logging a total of 56 hours, 5 minutes@~fifty_six",
+  "optional": false,
+  "gid": "G173",
+  "word": 214
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "they put another bell in",
+  "desc": "pic; file=video-19/images/031.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G174",
+  "word": 229
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "the old bell is in",
+  "desc": "map; v=near; names=point,Whitefish Point,-20,64,60,r@.2|point,The bell is in the museum here,30,10,60,l@.6; line=Depths and shores: NOAA",
+  "optional": false,
+  "gid": "G175",
+  "word": 242
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "every year on the tenth",
+  "desc": "quote; q=10 November; who=Every year, they ring it.; cs=190; bg=#133F4B; al=c",
+  "optional": false,
+  "gid": "G176",
+  "word": 252
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "the trip to fetch the",
+  "desc": "nums; n1=1995; l1=The last dive to her that Canada approved; s1=.2; cs=360; bg=#F4EBD7",
+  "optional": false,
+  "gid": "G177",
+  "word": 0
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "the year before a private",
+  "desc": "pic; file=video-19/images/018.jpg; z=1.22>1.10; fx=.66; fy=.34",
+  "optional": false,
+  "gid": "G178",
+  "word": 13
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "since two thousand and six",
+  "desc": "circle; c0=~a_circle; st=~without_a; s1=~can't_dive; s2=~a_submarine; s3=~remotely; s4=~side_scan; s5=~camera",
+  "optional": false,
+  "gid": "G179",
+  "word": 41
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "it's as if somebody had",
+  "desc": "pic; file=video-19/images/011.jpg; z=1.02>1.12; fx=.36",
+  "optional": false,
+  "gid": "G180",
+  "word": 92
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "the man who saw the",
+  "desc": "pic; file=video-19/images/029.jpg; z=1.35>1.48; fy=.62",
+  "optional": false,
+  "gid": "G181",
+  "word": 110
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "you can't make out her",
+  "desc": "deck; q8=.3; top=The last sonar pictures",
+  "optional": false,
+  "gid": "G182",
+  "word": 131
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "either her deck has fallen",
+  "desc": "fig; n=07; a=.42,.385,.52; b=.36,.385,.40",
+  "optional": false,
+  "gid": "G183",
+  "word": 141
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "he thinks it was the",
+  "desc": "wreck; look=three; p0=-3; p1=-2; big=3?; b1=.3; sub=The sonar had been wrong before; b2=~wrong_about",
+  "optional": false,
+  "gid": "G184",
+  "word": 154
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "others who have been down",
+  "desc": "pic; file=video-19/images/001.jpg; z=1.08>1.18; fx=.40",
+  "optional": false,
+  "gid": "G185",
+  "word": 176
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "and many of the families",
+  "desc": "pic; file=video-19/images/031.jpg; z=1.36>1.24; fy=.40",
+  "optional": false,
+  "gid": "G186",
+  "word": 189
+ },
+ {
+  "sec": 13,
+  "kind": "G",
+  "style": "-",
+  "cue": "near the end of the",
+  "desc": "file; p=348; a=.50,.45,1.6; b=.24,.525,.58",
+  "optional": false,
+  "gid": "G187",
+  "word": 0
+ },
+ {
+  "sec": 13,
+  "kind": "G",
+  "style": "-",
+  "cue": "this was the edmund fitzgerald",
+  "desc": "sketch; p=348; box=.055,.486,.335,.564; w=1380; al=c; y=250; d0=.1; d1=4.5; say=\u201con her maiden run on better days\u201d; sat=~on_her_maiden",
+  "optional": false,
+  "gid": "G188",
+  "word": 21
+ },
+ {
+  "sec": 13,
+  "kind": "G",
+  "style": "-",
+  "cue": "the slide itself isn't in",
+  "desc": "file; p=348; a=.24,.525,.58; b=.36,.52,1.15",
+  "optional": false,
+  "gid": "G189",
+  "word": 36
+ },
+ {
+  "sec": 13,
+  "kind": "G",
+  "style": "-",
+  "cue": "the pilothouse is at one",
+  "desc": "sketch; p=348; box=.055,.486,.335,.564; w=1560; al=c; d0=-3; d1=-2",
+  "optional": false,
+  "gid": "G190",
+  "word": 56
+ },
+ {
+  "sec": 13,
+  "kind": "G",
+  "style": "-",
+  "cue": "between them is her deck",
+  "desc": "pic; file=video-19/images/032.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G191",
+  "word": 69
+ },
+ {
+  "sec": 13,
+  "kind": "G",
+  "style": "-",
+  "cue": "all seven hundred and twenty",
+  "desc": "measure; go=.1,2.4",
+  "optional": false,
+  "gid": "G192",
+  "word": 85
+ },
+ {
+  "sec": 13,
+  "kind": "G",
+  "style": "-",
+  "cue": "feet of her",
+  "desc": "end; n1=10 days before she sank; n2=The U-boat in Lake Michigan",
+  "optional": false,
+  "gid": "G193",
+  "word": 91
+ }
+]

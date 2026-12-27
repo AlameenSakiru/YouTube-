@@ -26,6 +26,7 @@ W, H, FPS, SR = 1920, 1080, 30, 48000
 GAP = 0.6          # silence between sections
 CARD_LEAD = 0.0    # seconds a chapter card is shown before the voice of its section starts (needs a larger GAP)
 END_CARD = 16.0    # seconds the end card stays up (YouTube end screens need 5 to 20)
+END_DELAY = 0.0    # > 0: the last shot (the end card) starts this many seconds after the last word, whatever its cue says
 CHANNEL = os.environ.get('CHANNEL_NAME', 'Great Lakes Files')  # shown in the corner of the whole video
 
 # dramatic pauses: (section, words that end the line, extra seconds)
@@ -129,6 +130,7 @@ def plan():
         seq.append(g)
     if CARD_LEAD:                                          # a card between the sections, drawn by the graphics kit ('card; n=2')
         for s in sections[1:]: seq.append(dict(sec=s['sec'], kind='G', style='-', cue='', desc='card; n=%d' % s['sec'], gid='G9%02d' % s['sec'], word=0, t=0.0, T=s['start'] - CARD_LEAD))
+    if END_DELAY: seq[-1 if not CARD_LEAD else len(shots) - 1]['T'] = total_voice_end + END_DELAY
     seq.sort(key=lambda g: g['T'])
     end_T = max(total_voice_end + 1.0, seq[-1]['T'] + END_CARD)
     for a_, b_ in zip(seq, seq[1:]):
