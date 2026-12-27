@@ -1043,19 +1043,22 @@ SHOTS.update(curv=curv, draft=draft, steel=steel, story=story, sink=sink, passag
 
 
 # ---------------------------------------------------------------- the map (NOAA's depths of Lake Superior: video-19/superior.npz, made by tools/gfx/video19_geo.py)
-PLACES = {'point': (-84.957, 46.771), 'wreck': (-85.110, 46.998), 'caribou': (-85.80, 47.36), 'michi': (-85.76, 47.76), 'dock': (-92.05, 46.71), 'shoal': (-85.84, 47.46)}
+PLACES = {'point': (-84.964, 46.7685), 'wreck': (-85.110, 46.998), 'caribou': (-85.80, 47.36), 'michi': (-85.76, 47.76), 'dock': (-92.05, 46.71), 'shoal': (-85.84, 47.46)}
 ROUTE = [(-92.02, 46.72), (-91.2, 47.02), (-90.0, 47.52), (-89.0, 47.72), (-88.2, 47.78), (-87.3, 47.98), (-86.6, 48.10), (-86.20, 47.98), (-86.08, 47.74), (-85.92, 47.62), (-85.66, 47.50), (-85.45, 47.36), (-85.28, 47.18), (-85.11, 46.998)]
 VIEWS = {'lake': (-88.35, 47.65, 9.6), 'east': (-85.55, 47.22, 2.9), 'near': (-85.12, 46.90, 1.05), 'site': (-85.11, 46.998, .30)}
 
 
 @functools.lru_cache(None)
-def lake():
-    """Printed map: land in paper colour, water in five blues by depth, a thin shoreline. Gives the picture and its corners."""
-    z = np.load(os.path.join(V19, 'superior.npz')); g = z['depth'].astype(np.float32); x0, y1, st = [float(v) for v in z['geo']]; dry = (g <= 0) | ~np.isfinite(g); q = cv2.GaussianBlur(np.where(dry, 0, g), (0, 0), 1.2)
-    cols = [mix(SEA_, WHITE, .10), SEA_, mix(SEA_, AQUA, .55), AQUA, mix(AQUA, TEAL, .32), mix(AQUA, TEAL, .56)]; im = np.empty(g.shape + (3,), np.float32); im[:] = np.array(cols[0]) * 255
-    for lim, c in zip((20, 60, 120, 180, 250), cols[1:]): im[q > lim] = np.array(c) * 255
-    im = cv2.GaussianBlur(im, (0, 0), .7); land = cv2.GaussianBlur(dry.astype(np.float32), (0, 0), .8)[..., None]; im = im * (1 - land) + np.array(mix(PAPER, PAPER2, .55), np.float32) * 255 * land
-    e = cv2.morphologyEx(dry.astype(np.uint8), cv2.MORPH_GRADIENT, np.ones((3, 3), np.uint8)).astype(np.float32); e = cv2.GaussianBlur(e, (0, 0), .7)[..., None] * .75; return np.clip(im * (1 - e) + np.array(INK, np.float32) * 255 * e, 0, 255).astype(np.uint8), x0, y1, st
+def lake(which='whole'):
+    """Printed map: land in paper color, water in six blues by depth, a thin shoreline. Gives the picture and its corner. Kept in the build folder."""
+    x0, y1, st = [float(v) for v in np.load(os.path.join(V19, 'superior.npz'))[which + '_geo']]; p = os.path.join(V19, 'build', f'lake-{which}.png')
+    if not os.path.exists(p):
+        q = np.load(os.path.join(V19, 'superior.npz'))[which]; dry = q == 0; k = np.ones((3, 3), np.uint8); dry = cv2.morphologyEx(dry.astype(np.uint8), cv2.MORPH_CLOSE, k); dry = cv2.morphologyEx(dry, cv2.MORPH_OPEN, k); d = cv2.GaussianBlur(np.where(dry > 0, 0, (q.astype(np.float32) - 1) * 2), (0, 0), 1.6 if which == 'whole' else 3.0)
+        cols = [mix(SEA_, WHITE, .35), mix(SEA_, WHITE, .05), mix(SEA_, AQUA, .50), AQUA, mix(AQUA, TEAL, .28), mix(AQUA, TEAL, .50)]; im = np.empty(q.shape + (3,), np.uint8); im[:] = [int(255 * c) for c in cols[0]]
+        for lim, c in zip((18, 60, 120, 180, 250), cols[1:]): im[d > lim] = [int(255 * v) for v in c]
+        im = cv2.GaussianBlur(im, (0, 0), .8); im[dry > 0] = [int(255 * c) for c in mix(PAPER, PAPER2, .55)]; e = cv2.morphologyEx(dry, cv2.MORPH_GRADIENT, k); im[e > 0] = [int(255 * c) for c in mix(INK, AQUA, .22)]; im = cv2.GaussianBlur(im, (0, 0), .7)
+        os.makedirs(os.path.dirname(p), exist_ok=True); cv2.imwrite(p + f'.{os.getpid()}.png', im[:, :, ::-1], [16, 2]); os.replace(p + f'.{os.getpid()}.png', p)
+    return cv2.imread(p)[:, :, ::-1], x0, y1, st
 
 
 class Chart:
@@ -1071,8 +1074,8 @@ def pin(cr, P, t, a, c=RUST, r=15):
 def map_(cr, t, d, kv):
     """v > v2 = views (m0, m1 = the move); names = place,Text,dx,dy,size,al@time | ...; route = a-b; miles = time; ring = time (Caribou shoals); pin = time."""
     a, b = VIEWS[kv.get('v', 'lake')], VIEWS[kv.get('v2', kv.get('v', 'lake'))]; f = ease(seg(t, fl(kv, 'm0', .3), fl(kv, 'm1', d))); sp = a[2] * (b[2] / a[2]) ** f * (1 - .03 * t / max(d, .1)); g = (a[2] - a[2] * (b[2] / a[2]) ** f) / (a[2] - b[2]) if a[2] != b[2] else f
-    C = Chart(a[0] + (b[0] - a[0]) * g, a[1] + (b[1] - a[1]) * g, sp); im, x0, y1, st = lake(); s = C.k * st; sy = C.ky * st; ox, oy = C(x0, y1); page(cr, mix(PAPER, PAPER2, .55)); px, sf = pixels(cr); fr = cv2.cvtColor(px, cv2.COLOR_BGRA2BGR); M = np.array([[s, 0, ox], [0, sy, oy]]); src = im[:, :, ::-1]
-    if s < .5: k = ('lake', 'h'); _HALF.setdefault(k, cv2.resize(im, None, fx=.5, fy=.5, interpolation=cv2.INTER_AREA)); src = _HALF[k][:, :, ::-1]; M[:, :2] *= 2
+    C = Chart(a[0] + (b[0] - a[0]) * g, a[1] + (b[1] - a[1]) * g, sp); which = 'east' if sp < 3.0 else 'whole'; im, x0, y1, st = lake(which); s = C.k * st; sy = C.ky * st; ox, oy = C(x0, y1); page(cr, mix(PAPER, PAPER2, .55)); px, sf = pixels(cr); fr = cv2.cvtColor(px, cv2.COLOR_BGRA2BGR); M = np.array([[s, 0, ox], [0, sy, oy]]); src = im[:, :, ::-1]
+    if s < .5: k = (which, 'h'); _HALF.setdefault(k, cv2.resize(im, None, fx=.5, fy=.5, interpolation=cv2.INTER_AREA)); src = _HALF[k][:, :, ::-1]; M[:, :2] *= 2
     cv2.warpAffine(src, M, (W, H), fr, flags=cv2.INTER_LINEAR if s < 1 else cv2.INTER_CUBIC, borderMode=cv2.BORDER_TRANSPARENT); px[:, :, :3] = fr; sf.mark_dirty()
     if kv.get('route'):
         r0, r1 = [float(v) for v in kv['route'].split('-')]; q = ease(seg(t, r0, r1)); P = np.array([C(*p) for p in ROUTE]); D = np.r_[0, np.cumsum(np.hypot(*np.diff(P, axis=0).T))]; L = D[-1] * q; u = np.r_[np.arange(0, L, 7), L]; X, Y = np.interp(u, D, P[:, 0]), np.interp(u, D, P[:, 1])

@@ -134,7 +134,7 @@
   "kind": "G",
   "style": "-",
   "cue": "that she had touched rock",
-  "desc": "map; v=lake; v2=east; m1=3.2; ring=~touched_rock; names=caribou,Caribou Island,26,16,46,l@.6; route=.1-2.6",
+  "desc": "map; v=lake; v2=east; m1=3.2; ring=~touched_rock; names=caribou,Caribou Island,26,16,46,l@.6; route=.1-2.6; line=Depths and shores: NOAA. Her route is approximate",
   "optional": false,
   "gid": "G14",
   "word": 216
@@ -204,7 +204,7 @@
   "kind": "G",
   "style": "-",
   "cue": "seventeen miles from whitefish",
-  "desc": "map; v=east; v2=near; m1=3.4; miles=.9; pin=~a_great_deal; names=point,Whitefish Point,-20,64,52,r@.5",
+  "desc": "map; v=east; v2=near; m1=3.4; miles=.9; pin=~a_great_deal; names=point,Whitefish Point,26,18,52,l@.5",
   "optional": false,
   "gid": "G21",
   "word": 43
@@ -424,7 +424,7 @@
   "kind": "G",
   "style": "-",
   "cue": "pointing toward whitefish point which",
-  "desc": "map; v=near; pin=.1; aim=.5; names=point,Whitefish Point,-20,64,52,r@.3",
+  "desc": "map; v=near; pin=.1; aim=.5; names=point,Whitefish Point,26,18,52,l@.3",
   "optional": false,
   "gid": "G43",
   "word": 98
@@ -1064,7 +1064,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the coast guard was wondering",
-  "desc": "map; v=east; ring=~touched_a_shoal; names=caribou,Caribou Island,26,16,46,l@.3|michi,Michipicoten Island,0,-54,42,c@.3; route=-9--8; pin=.2",
+  "desc": "map; v=east; ring=~touched_a_shoal; names=caribou,Caribou Island,26,16,46,l@.3|michi,Michipicoten Island,0,-54,42,c@.3; route=0-0.01; pin=.2; line=Depths and shores: NOAA. Her route is approximate",
   "optional": false,
   "gid": "G107",
   "word": 75
@@ -1744,7 +1744,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the old bell is in",
-  "desc": "map; v=near; names=point,Whitefish Point,-20,64,60,r@.2|point,The bell is in the museum here,30,10,60,l@.6; line=Depths and shores: NOAA",
+  "desc": "map; v=near; names=point,Whitefish Point,26,18,56,l@.2; cap=The bell is|in the museum|at the Point; cat=.5; line=Depths and shores: NOAA",
   "optional": false,
   "gid": "G175",
   "word": 242

@@ -17,7 +17,7 @@ G|-|but an early drawing of|sketch; p=340; box=.10,.475,.375,.625; w=1000; al=r;
 G|-|when the camera got there|sketch; p=340; box=.10,.475,.375,.625; w=1000; al=r; d0=-3; d1=-2; gone=~it_wasn't; big=May 1976; b1=-1
 G|-|this is how they went|film; in=234.5; mode=tv
 G|-|and it still matters one|quote; q=One of the four members|of the safety board:|“firm conclusion”; s1=.1; s2=.3; s3=~firm_conclusion; who=National Transportation Safety Board, 1978; w=~firm_conclusion+.6; cs=112; bg=#1F6A70
-G|-|that she had touched rock|map; v=lake; v2=east; m1=3.2; ring=~touched_rock; names=caribou,Caribou Island,26,16,46,l@.6; route=.1-2.6
+G|-|that she had touched rock|map; v=lake; v2=east; m1=3.2; ring=~touched_rock; names=caribou,Caribou Island,26,16,46,l@.6; route=.1-2.6; line=Depths and shores: NOAA. Her route is approximate
 G|-|if he was right the|measure; num=no; gap=-3; scar=~the_mark; bowlab= ; misslab=The mark?; miss=~the_mark
 G|-|the fitzgerald went down in|pic; file=video-19/images/027.jpg; z=1.03>1.12; cap=10 November 1975; cat=~on_the_tenth
 G|-|with her captain ernest|pic; file=video-19/images/001.jpg; z=1.30>1.14; fx=.62; fy=.55
@@ -26,7 +26,7 @@ G|-|with her captain ernest|pic; file=video-19/images/001.jpg; z=1.30>1.14; fx=.
 G|-|on the night of the|pic; file=video-19/images/002.jpg; z=1.03>1.12; cap=13 November 1975; cat=.5
 G|-|the next day a navy|pic; file=video-19/images/003.jpg; z=1.03>1.12
 G|-|it carried an instrument made|pic; file=video-19/images/003.jpg; z=1.30>1.42; fx=.72; fy=.48
-G|-|seventeen miles from whitefish|map; v=east; v2=near; m1=3.4; miles=.9; pin=~a_great_deal; names=point,Whitefish Point,-20,64,52,r@.5
+G|-|seventeen miles from whitefish|map; v=east; v2=near; m1=3.4; miles=.9; pin=~a_great_deal; names=point,Whitefish Point,26,18,52,l@.5
 G|-|the official report calls it|report; p=39; ya=.42; yb=.45; hl=a strong single magnetic contact@~a_strong|slight oil slick was observed@~a_little_oil
 G|-|so the first time anybody|wreck; look=one; big=1; b1=~one_thing; sub=thing on the bottom; b2=~one_thing+.4
 G|-|that same day a coast|pic; file=video-19/images/004.jpg; z=1.02>1.10
@@ -50,7 +50,7 @@ G|-|the coast guard wanted a|sketch; p=339; box=.045,.282,.375,.380; w=1360; al=
 G|-|for three days in heavy|passes; end=~eighty_times+.5
 G|-|back home his company built|pic; file=video-19/images/007.jpg; z=1.03>1.14
 G|-|then he drew what he|sketch; p=340; box=.10,.475,.375,.625; w=1000; al=r; d0=.2; d1=3.8; tint=bow@~the_bow_is; labs=Bow,.58,.64,l@~the_bow_is; big=His drawing; sub=As it stands in the slide talk
-G|-|pointing toward whitefish point which|map; v=near; pin=.1; aim=.5; names=point,Whitefish Point,-20,64,52,r@.3
+G|-|pointing toward whitefish point which|map; v=near; pin=.1; aim=.5; names=point,Whitefish Point,26,18,52,l@.3
 G|-|the stern is over here|sketch; p=340; box=.10,.475,.375,.625; w=1000; al=r; d0=-3; d1=-2; tint=bow@-1|stern@.1|mid@~third_piece; labs=Bow,.58,.64,l@-1|Stern,.16,.28,l@.1|The middle,.47,.215,l@~that's_the_middle; big=His drawing; b1=-1; sub=As it stands in the slide talk; b2=-1
 G|-|the third time anybody looked|wreck; look=three; p0=.1; p1=2.4; big=3; b1=~three_things; sub=things. Nothing missing.; b2=~nothing_was
 
@@ -122,7 +122,7 @@ G|-|not far away everything is|pic; file=video-19/images/015.jpg; z=1.20>1.06; f
 G|-|at the back of the|roll; s1=.5; s2=~all_of_that; s3=~buried; s4=~the_rudder; s5=~the_propeller
 G|-|standing up in the open|fig; n=11; a=.58,.52,.62; b=.56,.52,.36; ring=.50,.46,.21,.30@~neither
 G|-|the robot went over that|film; in=251; z=1.02>1.10
-G|-|the coast guard was wondering|map; v=east; ring=~touched_a_shoal; names=caribou,Caribou Island,26,16,46,l@.3|michi,Michipicoten Island,0,-54,42,c@.3; route=-9--8; pin=.2
+G|-|the coast guard was wondering|map; v=east; ring=~touched_a_shoal; names=caribou,Caribou Island,26,16,46,l@.3|michi,Michipicoten Island,0,-54,42,c@.3; route=0-0.01; pin=.2; line=Depths and shores: NOAA. Her route is approximate
 G|-|there were a couple of|fig; n=11; a=.40,.42,.80; b=.52,.50,.56
 G|-|that's the trouble though the|measure; num=no; gap=-3; stern=~the_stern_is; sternlab=in the open; bow=~the_bow_has; bowlab=in the mud; miss=~the_middle; misslab=not found
 G|-|the plates of the stern|fig; n=10; a=.33,.46,.86; b=.50,.60,.44; cap=253 feet; cat=~two_hundred; cs=110; al=r
@@ -198,7 +198,7 @@ G|-|on the fourth of july|pic; file=video-19/images/030.jpg; z=1.02>1.14; cap=4 
 G|-|he cut the bell off|pic; file=video-19/images/030.jpg; z=1.40>1.54; fx=.58; fy=.50
 G|-|the robot had spent fifty|report; p=51; ya=.32; yb=.31; hl=logging a total of 56 hours, 5 minutes@~fifty_six
 G|-|they put another bell in|pic; file=video-19/images/031.jpg; z=1.02>1.12
-G|-|the old bell is in|map; v=near; names=point,Whitefish Point,-20,64,60,r@.2|point,The bell is in the museum here,30,10,60,l@.6; line=Depths and shores: NOAA
+G|-|the old bell is in|map; v=near; names=point,Whitefish Point,26,18,56,l@.2; cap=The bell is|in the museum|at the Point; cat=.5; line=Depths and shores: NOAA
 G|-|every year on the tenth|quote; q=10 November; who=Every year, they ring it.; cs=190; bg=#133F4B; al=c
 
 == 12
