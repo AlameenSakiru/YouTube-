@@ -37,6 +37,15 @@ A strong film just before doesn't hurt the next one either (550 films less than 
 | Starts with "The" | 996 | 16% | x0.82 (0.70 to 0.97) |
 | Under 45 characters | 923 | 15% | x0.83 (0.70 to 0.99) |
 
+## Our own channel: ships of the Great Lakes against everything else (27 December, 04:37 UTC)
+
+| Subject | Films | Over 4,000 views |
+|---|---|---|
+| A Great Lakes ship: 6, 7, 10, 11, 12, 13, 14, 17 | 8 | 7 (only 13, the *Bradley*, not) |
+| Something else: 8 salt mine, 9 robot, 15 Niagara, 16 currents, 18 U-boat | 5 | 1 (the salt mine, 5,292) |
+
+Thirteen films are few, and a split like this comes up by luck about 3 times in 100. But it fits what YouTube says about its home page ("How often your audience watches a channel or topic", https://support.google.com/youtube/answer/141805), and films 1 to 5 are left out because the channel was new. **Recommended to the owner on 27 December: the next films are about ships of the Great Lakes (19 the *Fitzgerald*, 20 the *Alvin Clark*); another subject only as a planned test.**
+
 ## How to read this
 
 - These words mostly stand for the subject. Writing "inside" on a film that shows no inside would be a lie and would not help.
