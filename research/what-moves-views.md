@@ -46,6 +46,12 @@ A strong film just before doesn't hurt the next one either (550 films less than 
 
 Thirteen films are few, and a split like this comes up by luck about 3 times in 100. But it fits what YouTube says about its home page ("How often your audience watches a channel or topic", https://support.google.com/youtube/answer/141805), and films 1 to 5 are left out because the channel was new. **Recommended to the owner on 27 December: the next films are about ships of the Great Lakes (19 the *Fitzgerald*, 20 the *Alvin Clark*); another subject only as a planned test.**
 
+## Added on 27 December
+
+- **Length:** on channels with 1,000 to 20,000 subscribers, films of 10 to 45 minutes reach 10,000 views equally often (51 to 56%); 45 minutes and more 47%. Very long films only look better because big channels make them.
+- **"Still" in the title:** x1.13 (0.98 to 1.29); together with a ship, train or bridge x1.28 (0.96 to 1.70). Not proven.
+- **Living ships of the Great Lakes against wrecks:** see `research/channel-to-model/decision.md`.
+
 ## How to read this
 
 - These words mostly stand for the subject. Writing "inside" on a film that shows no inside would be a lie and would not help.
