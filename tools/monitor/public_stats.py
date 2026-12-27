@@ -54,6 +54,9 @@ def number(s):
 def read():
     page = fetch('https://www.youtube.com/%s/videos' % HANDLE)
     d = initial(page)
+    if not d:  # now and then YouTube sends a page without data: wait and ask once more
+        import time
+        time.sleep(8); page = fetch('https://www.youtube.com/%s/videos' % HANDLE); d = initial(page)
     if not d: sys.exit('Could not read the channel page.')
     head = []
     for h in ('pageHeaderViewModel', 'c4TabbedHeaderRenderer'): walk(d, h, head)
