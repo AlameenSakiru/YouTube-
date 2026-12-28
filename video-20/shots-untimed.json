@@ -394,7 +394,7 @@
   "kind": "G",
   "style": "-",
   "cue": "about thirty years later a",
-  "desc": "fly; light=gold; a=44.70,-86.62,14500,344,.11,54; b=44.76,-86.63,13800,344,.11,54; lv=0>-55@~it_showed-~far_lower+1.0; g=0; labs=Lake Michigan,44.98/-86.66,.4,0,0,64",
+  "desc": "fly; light=gold; a=44.70,-86.62,14500,344,.11,54; b=44.76,-86.63,13800,344,.11,54; lv=0>-55@~it_showed-~far_lower+1.0; g=0; labs=Lake Michigan,45.16/-86.62,.4,0,0,64",
   "optional": false,
   "gid": "G40",
   "word": 135

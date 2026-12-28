@@ -50,7 +50,7 @@ G|-|the bed is about a|cut; s1=~a_mile; s2=~eight_story
 G|-|we followed it for thirty|fly; light=morning; a=45.88,-87.00,9000,184,.17,56; b=45.70,-87.02,7000,176,.17,56; lv=-34; g=0; labs=Washington Island,washington,~washington_island,0,-130,46
 G|-|until it ended in the|fly; light=morning; lv=-55; g=0; a=45.08,-86.06,14500,302,.10,56; b=45.14,-86.18,12500,302,.10,56; labs=the delta,45.335/-86.60,~a_delta-.5,70,120,60
 G|-|traces of it turned up|chart; v=45.52,-87.02,74 > 45.54,-87.02,64; cap=The 1920s; ct=~nineteen_twenties; cx=110; cy=190; river=.4,~no_sense; labs=Washington Island,washington,.2,0,16,42|Little Bay de Noc,45.79/-86.96,.3,170,0,40
-G|-|about thirty years later a|fly; light=gold; a=44.70,-86.62,14500,344,.11,54; b=44.76,-86.63,13800,344,.11,54; lv=0>-55@~it_showed-~far_lower+1.0; g=0; labs=Lake Michigan,44.98/-86.66,.4,0,0,64
+G|-|about thirty years later a|fly; light=gold; a=44.70,-86.62,14500,344,.11,54; b=44.76,-86.63,13800,344,.11,54; lv=0>-55@~it_showed-~far_lower+1.0; g=0; labs=Lake Michigan,45.16/-86.62,.4,0,0,64
 G|-|this floor was probably dry|fly; light=gold; lv=-32; g=0; a=45.36,-86.60,11500,283,.12,56; b=45.37,-86.68,10500,282,.12,56
 G|-|and the river he thought|pic; file=video-20/images/011.jpg; z=1.02>1.09
 G|-|ice was still blocking superior's|lakes; v=46.15,-85.6,8.4 > 45.75,-85.9,7.4; ice=.2; way=46.55/-86.6,46.35/-86.75,46.05/-86.95,45.75/-87.02,45.45/-87.0,45.42/-86.75,45.3/-86.3@~so_the_lake-~across_this_floor+.8@river; labs=~Ice,46.95/-83.9,.5,0,20,110|Lake Superior,47.0/-86.7,.2,0,0,56|Green Bay,45.2/-87.5,~across_this,-60,120,50

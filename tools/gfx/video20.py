@@ -188,7 +188,7 @@ def labels(cr, kv, at, t, d):
         la, lo = PLACE[pl] if pl in PLACE else tuple(float(w) for w in pl.split('/')); p = at(la, lo, 60)
         if not p or not (-200 < p[0] < W + 200 and -200 < p[1] < H + 200): continue
         x, y = p[:2]; tx, ty = x + dx, y + dy; k = ease(a); L_ = n.split('^'); font(cr, ITAL, sz); w = max(tw(cr, l) for l in L_); al = 'c' if abs(dx) < 60 else ('l' if dx > 0 else 'r'); x0 = tx - {'l': 0, 'c': w / 2, 'r': w}[al]; h = sz * 1.1 * len(L_); up = dy < 0
-        dark or shade(cr, x0 - 20, ty - sz if up else ty - sz * .2, w + 40, h + 10, .34 * a); cr.set_source_rgba(*CREAM, 0 if dark or (dx == 0 and dy == 0) else .85 * a); cr.set_line_width(2.6); cr.move_to(x, y); ye = ty + 14 + (len(L_) - 1) * sz * 1.1 if up else ty - sz * .95; cr.line_to(x + (tx - x) * k * .92, y + (ye - y) * k); cr.stroke(); cr.arc(x, y, 6.5, 0, 7); cr.fill()
+        dark or shade(cr, x0 - 20, ty - sz if up or (dx == 0 and dy == 0) else ty - sz * .2, w + 40, h + 10, .34 * a); cr.set_source_rgba(*CREAM, 0 if dark or (dx == 0 and dy == 0) else .85 * a); cr.set_line_width(2.6); cr.move_to(x, y); ye = ty + 14 + (len(L_) - 1) * sz * 1.1 if up else ty - sz * .95; cr.line_to(x + (tx - x) * k * .92, y + (ye - y) * k); cr.stroke(); cr.arc(x, y, 6.5, 0, 7); cr.fill()
         for i, l in enumerate(L_): put(cr, l, tx, ty + i * sz * 1.1, sz, ITAL, LAKED if dark else CREAM, a, al, sh=0 if dark else .55)
 
 
