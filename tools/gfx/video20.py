@@ -97,6 +97,15 @@ def canvas():
 def weave(im): return cv2.multiply(im, canvas(), scale=1 / 200)
 
 
+_S, _C = 1.17, 1.09
+_VIV = np.float32([[_C * ((1 - _S) * w + (_S if i == j else 0)) for j, w in enumerate((.30, .59, .11))] + [128 * (1 - _C) - 2] for i in range(3)])
+
+
+def vivid(im):
+    """A little more contrast and colour for the landscapes: they are seen on small screens."""
+    return cv2.transform(im, _VIV)
+
+
 # ---------------------------------------------------------------- flights
 def rng(s):
     """'1.2-4' -> [1.2, 4]; a first number below zero is allowed: '-1-.1'."""
@@ -216,7 +225,7 @@ def soundings():
 
 
 def fly(cr, t, d, kv):
-    lev = level_at(kv, t, d); im, at = L.view(camera(kv, t, d), kv.get('light', 'morning'), lev, steps=int(fl(kv, 'steps', 900))); blit(cr, weave(im))
+    lev = level_at(kv, t, d); im, at = L.view(camera(kv, t, d), kv.get('light', 'morning'), lev, steps=int(fl(kv, 'steps', 900))); blit(cr, weave(vivid(im)))
     if 'num' in kv:                                         # num = 1.0-6.0,8.0: the depth numbers appear between these seconds and go away after the third
         v = kv['num'].split(','); a, b = rng(v[0]); go_ = 1 - on(t, float(v[1]), .8) if len(v) > 1 else 1; S = soundings()
         for i, (la, lo, f) in enumerate(S):
@@ -306,7 +315,7 @@ def lamp_on(cr, kv, at, t):
 
 def flat(cr, t, d, kv):
     """v = lat,lon,km > lat,lon,km: the ground from above."""
-    A = [key(q) for q in kv['v'].split('>')]; f = ease(seg(t, fl(kv, 'c0', 0), fl(kv, 'c1', d))); v = [x + (y - x) * f for x, y in zip(A[0], A[-1])] if len(A) > 1 else A[0]; lev = level_at(kv, t, d); im, at = L.flat(v[0], v[1], v[2], kv.get('light', 'morning'), lev); im = shallow(im, v, kv, t); blit(cr, weave(im)); 'plume' in kv and plume_on(cr, kv, at, t, v[2])
+    A = [key(q) for q in kv['v'].split('>')]; f = ease(seg(t, fl(kv, 'c0', 0), fl(kv, 'c1', d))); v = [x + (y - x) * f for x, y in zip(A[0], A[-1])] if len(A) > 1 else A[0]; lev = level_at(kv, t, d); im, at = L.flat(v[0], v[1], v[2], kv.get('light', 'morning'), lev); im = shallow(im, v, kv, t); blit(cr, weave(vivid(im))); 'plume' in kv and plume_on(cr, kv, at, t, v[2])
     if 'river' in kv: q = kv['river'].split('@'); m = [float(x) for x in q[0].split('-')]; s = rng(q[1]); line_on(cr, at, RIV, m[0], m[0] + (m[1] - m[0]) * seg(t, *s), hexc('#7FE0E8'), fl(kv, 'rw', 8), .92)
     if 'path' in kv: q = kv['path'].split('@'); m = [float(x) if re.match(r'^[\d.]+$', x) else mile_of(x) for x in q[0].split('>')]; s = rng(q[1]) if len(q) > 1 else (0, d); mm = m[0] + (m[-1] - m[0]) * ease(seg(t, *s)); steps_on(cr, at, 0, mm, 1, fl(kv, 'pg', .9)); walker(cr, at, mm, on(t, .1), kv.get('light') in ('night', 'dusk'), t)
     if 'burn' in kv:
@@ -340,7 +349,7 @@ def pic(cr, t, d, kv):
 def back(cr, kv, t, d, t0=0.0):
     """What a quotation stands on: a painting, a flight, or water. It is bright until the words come (t0), then it steps back."""
     if 'file' in kv: fr = painted(kv, t, d, '1.05>1.12')
-    elif 'a' in kv: fr, _ = L.view(camera(kv, t, d), kv.get('light', 'morning'), level_at(kv, t, d), steps=700)
+    elif 'a' in kv: fr = vivid(L.view(camera(kv, t, d), kv.get('light', 'morning'), level_at(kv, t, d), steps=700)[0])
     else: fr = D.stage(-40, 1400, kv.get('light', 'day'), kv.get('sea', 'dark'), floor=False)
     k = on(t, t0 - .7, .8) if t0 > 1.2 and ('file' in kv or 'a' in kv) else 1.0; b = fl(kv, 'blur', 5) * k; fr = cv2.GaussianBlur(fr, (0, 0), b) if b > .4 else fr; blit(cr, weave(cv2.convertScaleAbs(fr, alpha=1 - (1 - fl(kv, 'dim', .42)) * k))); return k
 
@@ -994,7 +1003,7 @@ def dock(cr, t, d, kv):
 
 def end(cr, t, d, kv):
     """The last twenty seconds: the bay is full again, two frames for the next films, the code."""
-    im, at = L.view(camera({'a': '45.02,-86.95,9500,312,.13,56', 'b': '45.00,-86.90,10200,314,.13,56'}, t, d), 'dusk', 0.0, steps=700); blit(cr, weave(im)); cr.set_source_rgba(.02, .03, .06, .30); cr.paint(); a = on(t, .1); put(cr, 'Watch next', 110, 158, 112, HEAD, CREAM, a, sh=.9)
+    im, at = L.view(camera({'a': '45.02,-86.95,9500,312,.13,56', 'b': '45.00,-86.90,10200,314,.13,56'}, t, d), 'dusk', 0.0, steps=700); blit(cr, weave(vivid(im))); cr.set_source_rgba(.02, .03, .06, .30); cr.paint(); a = on(t, .1); put(cr, 'Watch next', 110, 158, 112, HEAD, CREAM, a, sh=.9)
     for x, n in ((110, kv.get('n1', '')), (850, kv.get('n2', ''))): cr.set_source_rgba(*YEL, .95 * a); cr.rectangle(x - 6, 226, 702, 400); cr.fill(); cr.set_source_rgba(*NIGHT, a); cr.rectangle(x, 232, 690, 388); cr.fill(); [put(cr, l_, x, 694 + i_ * 60, 52, SEMI, CREAM, a, sh=.9) for i_, l_ in enumerate(n.split('|'))]
     qr(cr, 1600, 232, 230, a); put(cr, 'The Atlas:', 1600, 520, 44, HEAD, CREAM, a, sh=.9); para(cr, 'link under|this video', 1600, 570, 38, 260, BODY, CREAM, a, 1.2, sh=.9)
 

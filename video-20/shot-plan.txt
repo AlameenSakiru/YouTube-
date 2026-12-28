@@ -59,7 +59,7 @@ G|-|the gap it used is|pic; file=video-20/images/012.jpg; z=1.02>1.12
 G|-|all that water had to|lakes; v=45.75,-85.9,7.4 > 45.8,-84.95,3.6; c0=~another_river; way=45.45/-87.0,45.42/-86.75,45.3/-86.3,45.5/-85.6,45.8/-84.9,45.75/-84.2@.2-~another_river@river; ring=45.815/-84.73,~mackinac_bridge,86; labs=the Mackinac Bridge,45.815/-84.73,~mackinac_bridge,-90,-190,64; big=We drained that one, too; bs=~and_we've; bx=110; by=960; bz=80; bc=y
 
 == 5
-G|-|then comes death's door the|fly; light=morning; a=@door,13.5,292,2800,.47,52; b=@door,10.5,296,2500,.50,52; path=.7>1.6@0-9; labs=the islands,45.345/-86.93,~the_islands,60,130,50|Door Peninsula,45.262/-87.03,~tip_of,90,120,50
+G|-|then comes death's door the|fly; light=morning; a=@door,13.5,292,2800,.47,52; b=@door,11.8,295,2600,.49,52; path=.7>1.6@0-9; labs=the islands,45.345/-86.93,~the_islands,60,130,50|Door Peninsula,45.262/-87.03,~tip_of,90,120,50
 G|-|there would be about eighty|pic; file=video-20/images/013.jpg; z=1.02>1.12; head=0>80; hs=.2; hd=1.6
 G|-|the government's sailing directions of|say; a=45.33,-86.80,3000,250,.25,56; b=45.33,-86.84,2900,250,.25,56; light=storm; lv=0; g=0; dim=.62; q=“certain destruction awaits@~certain_destruction|the craft going ashore”@~the_craft; who=Sailing Directions for Lake Michigan, Green Bay and the Strait of Mackinac, 1906; ws=.8; sz=112
 G|-|by seventeen twenty eight the|chart; v=45.30,-86.98,46 > 45.30,-86.98,40; cap=1728; ct=.3; cx=110; cy=190; labs=Cap a la Mort,45.262/-87.075,~the_word_death,0,0,76
