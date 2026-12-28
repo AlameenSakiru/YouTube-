@@ -113,6 +113,38 @@ def gun(dur=2.8):
     return ((np.sin(2 * np.pi * np.cumsum(62 * np.exp(-t * 2.2) + 28) / SR) * env_exp(n, .34) + .55 * w * env_exp(n, .75)) * np.minimum(1, t / .004)).astype(np.float32)
 
 
+def lowpass(w, k):
+    """A cheap soft filter: two moving averages."""
+    k = np.ones(k) / k; return np.convolve(np.convolve(w, k, 'same'), k, 'same')
+
+
+def water(dur, seed=81):
+    """Much water running away over a floor: a broad soft rush with gurgles under it (video 20)."""
+    n = int(dur * SR); t = np.arange(n) / SR; r = np.random.default_rng(seed); w = lowpass(r.normal(0, 1, n), 9); w /= w.std() + 1e-9; lo = lowpass(r.normal(0, 1, n), 160); lo /= lo.std() + 1e-9
+    m = np.interp(t, np.arange(0, dur + 1, .22), r.uniform(.55, 1.0, len(np.arange(0, dur + 1, .22)))); e = np.minimum(1, t / 1.1) * np.minimum(1, np.maximum(0, dur - t) / 1.6); return ((.55 * w * m + .75 * lo) * e).astype(np.float32)
+
+
+def steps(dur, seed=91):
+    """Boots on damp silt: one soft dull step after the other, not quite regular."""
+    n = int(dur * SR); r = np.random.default_rng(seed); s = np.zeros(n + SR, np.float32); k = np.arange(int(.20 * SR)) / SR; x = .25; i = 0
+    while x < dur - .1:
+        b = lowpass(r.normal(0, 1, len(k)), 40); b = b / (np.abs(b).max() + 1e-9) * np.exp(-k / .045) + .22 * lowpass(r.normal(0, 1, len(k)), 5) * np.exp(-np.abs(k - .07) / .03); j = int(x * SR); s[j:j + len(k)] += (b * (1.0 if i % 2 else .82) * np.minimum(1, k / .004)).astype(np.float32); x += .62 + r.normal(0, .025); i += 1
+    return s[:n]
+
+
+def fire(dur, seed=101):
+    """A big fire far off: a low breath and dry cracks."""
+    n = int(dur * SR); t = np.arange(n) / SR; r = np.random.default_rng(seed); lo = lowpass(r.normal(0, 1, n), 110); lo /= lo.std() + 1e-9; s = .5 * lo * (.8 + .2 * np.sin(2 * np.pi * .4 * t)); k = np.arange(int(.03 * SR)) / SR
+    for _ in range(int(dur * 9)): j = int(r.uniform(0, max(1, n - len(k)))); s[j:j + len(k)] += r.normal(0, 1, len(k)) * np.exp(-k / r.uniform(.0015, .006)) * r.uniform(.4, 2.6)
+    return (s * np.minimum(1, t / .6) * np.minimum(1, np.maximum(0, dur - t) / .8)).astype(np.float32)
+
+
+def creak(dur=1.5, seed=111):
+    """Wood and cable under strain."""
+    n = int(dur * SR); t = np.arange(n) / SR; r = np.random.default_rng(seed); f = 105 + 60 * np.sin(np.pi * t / dur) + 9 * np.sin(2 * np.pi * 3.1 * t); ph = np.cumsum(f) / SR; s = (2 * (ph % 1) - 1) * (.5 + .5 * np.sin(2 * np.pi * np.cumsum(17 + 9 * np.sin(2 * np.pi * .9 * t)) / SR)) ** 3
+    return (lowpass(s, 7) * np.sin(np.pi * t / dur) ** .8).astype(np.float32)
+
+
 def place(buf, s, t0, gain):
     i = int(t0 * SR)
     if i >= len(buf): return
@@ -248,6 +280,9 @@ def make(tl, V, BUILD, cfg=None, depth_T=()):
             for dt, kind in events(g, cfg):
                 if kind.startswith('horn:'):
                     _, ln, q = kind.split(':'); place(fx, horn(float(ln)), g['T'] + dt, 0.05 if q == 'q' else 0.09); continue
+                long_ = kind.split(':')[0]
+                if long_ in ('water', 'steps', 'fire'): place(fx, {'water': water, 'steps': steps, 'fire': fire}[long_](float(kind.split(':')[1]), 80 + kk), g['T'] + dt, {'water': .030, 'steps': .075, 'fire': .022}[long_]); kk += 1; continue
+                if kind == 'creak': place(fx, creak(), g['T'] + dt, .060); continue
                 if kind.startswith('projector:'): place(fx, projector(float(kind.split(':')[1]), 51 + kk % 7), g['T'] + dt, 0.020); kk += 1; continue
                 if kind in ('flap', 'gun'): place(fx, flap() if kind == 'flap' else gun(), g['T'] + dt, 0.050 if kind == 'flap' else 0.24); continue
                 kk += 1

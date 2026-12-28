@@ -39,7 +39,8 @@ def make(src, dst, s=44.20, e=-85.62):
 @functools.lru_cache(1)
 def ground():
     """Heights in metres (0 = the lake), and what is drawn: the lake floor EX times deeper, the hills flattened."""
-    z = np.load(DATA)['z'].astype(np.float32) / 20; z = np.where(z < 0, cv2.GaussianBlur(z, (0, 0), .7), z)
+    z = np.load(DATA)['z'].astype(np.float32) / 20; r0, c0 = -xy(45.2842, 0)[1] / CELL, xy(0, -86.9190)[0] / CELL; yy, xx = np.mgrid[0:13, 0:13]; i, j = int(r0) - 6, int(c0) - 6          # Pilot Island (3.7 acres) is smaller than a cell of the grid: put in by hand at its real place
+    q = np.hypot(yy + i + .5 - r0, xx + j + .5 - c0); z[i:i + 13, j:j + 13] = np.maximum(z[i:i + 13, j:j + 13], np.where(q < 1.9, 4.0, -.6 - 1.1 * (q - 1.9))); z = np.where(z < 0, cv2.GaussianBlur(z, (0, 0), .7), z)
     up = np.maximum(z, 0); h = np.where(z < 0, z * EX, (13 * (1 - np.exp(-up / 13)) + .035 * up) * EX); return z, h.astype(np.float32)
 
 
@@ -67,6 +68,7 @@ LIGHT = {
     'gold': dict(az=236, el=10, sun=(1.26, .95, .58), sh=(.36, .38, .50), top=(88, 116, 150), mid=(196, 180, 160), hor=(255, 206, 128), glow=(255, 214, 120), haze=(238, 200, 148), dist=115, cloud=.9),
     'dusk': dict(az=250, el=5, sun=(1.02, .62, .46), sh=(.27, .28, .42), top=(48, 56, 92), mid=(120, 98, 122), hor=(236, 146, 96), glow=(255, 176, 96), haze=(150, 116, 122), dist=95, cloud=.9),
     'night': dict(az=150, el=26, sun=(.44, .54, .74), sh=(.17, .21, .33), top=(12, 19, 42), mid=(28, 42, 74), hor=(66, 86, 122), glow=(98, 118, 154), haze=(40, 54, 86), dist=75, cloud=.35),
+    'storm': dict(az=290, el=14, sun=(.66, .70, .70), sh=(.25, .29, .33), top=(44, 54, 64), mid=(96, 108, 112), hor=(156, 162, 154), glow=(176, 180, 166), haze=(124, 134, 132), dist=70, cloud=1.0),
     'smoke': dict(az=275, el=12, sun=(.86, .42, .22), sh=(.16, .12, .13), top=(30, 20, 22), mid=(84, 44, 30), hor=(214, 92, 36), glow=(255, 140, 50), haze=(110, 58, 38), dist=42, cloud=1.0),
 }
 

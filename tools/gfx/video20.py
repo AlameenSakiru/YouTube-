@@ -15,7 +15,7 @@ import cairo
 import cv2
 import video20_land as L
 import video20_draw as D
-from video19 import ease, out, seg, on, mix, spec, fl, font, tw, text, wrap, rrect, poly, pixels, blit, hexc, load, kenburns, _find, _when
+from video20_base import ease, out, seg, on, mix, spec, fl, font, tw, text, wrap, rrect, poly, pixels, blit, hexc, load, kenburns, _find, _when, sync
 
 cv2.setNumThreads(1)
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -26,8 +26,8 @@ CREAM = hexc('#FBF3E2'); INK = hexc('#1D1A17'); YEL = hexc('#FFC928'); YELD = he
 HEAD, SEMI, ITAL, DISP, BODY, BOLD = 'Caslon20 Bold', 'Caslon20', 'Caslon20 Italic', 'Caslon20 Display', 'Alegreya20 Medium', 'Alegreya20 Bold'
 
 # ---------------------------------------------------------------- places and ways (positions of wrecks are approximate areas)
-PLACE = {'door': (45.295, -86.965), 'pilot': (45.284, -86.919), 'empty': (45.212, -87.400), 'jennibel': (45.130, -87.420), 'hackley': (45.078, -87.460), 'newman': (45.046, -87.490), 'brown': (44.968, -87.550), 'city': (44.545, -87.990),
-         'washington': (45.380, -86.900), 'rock': (45.412, -86.822), 'chambers': (45.187, -87.357), 'green': (45.056, -87.493), 'escanaba': (45.745, -87.055), 'menominee': (45.100, -87.605), 'peshtigo': (45.054, -87.749), 'oconto': (44.892, -87.850), 'eggharbor': (45.047, -87.290), 'suamico': (44.710, -88.000), 'sturgeon': (44.880, -87.400)}
+PLACE = {'door': (45.295, -86.965), 'pilot': (45.2842, -86.9190), 'empty': (45.212, -87.400), 'jennibel': (45.130, -87.420), 'hackley': (45.078, -87.460), 'newman': (45.050, -87.488), 'brown': (44.968, -87.550), 'city': (44.545, -87.990),
+         'washington': (45.380, -86.900), 'rock': (45.412, -86.822), 'chambers': (45.187, -87.357), 'green': (45.0590, -87.4977), 'escanaba': (45.745, -87.055), 'menominee': (45.100, -87.605), 'peshtigo': (45.054, -87.749), 'oconto': (44.892, -87.850), 'eggharbor': (45.047, -87.290), 'suamico': (44.710, -88.000), 'sturgeon': (44.880, -87.400)}
 WALK = [PLACE['door'], (45.320, -87.040), (45.295, -87.160), PLACE['empty'], PLACE['jennibel'], PLACE['hackley'], PLACE['newman'], PLACE['brown'], (44.80, -87.72), (44.66, -87.90), (44.575, -87.975), PLACE['city']]
 RIVER = [(45.760, -87.015), (45.700, -87.040), (45.660, -87.054), (45.620, -87.059), (45.580, -87.062), (45.540, -87.060), (45.505, -87.045), (45.475, -87.020), (45.450, -86.985), (45.440, -86.940), (45.440, -86.880), (45.446, -86.830), (45.436, -86.795), (45.405, -86.778), (45.380, -86.745), (45.360, -86.700)]
 
@@ -184,9 +184,11 @@ def labels(cr, kv, at, t, d):
 
 
 def words(cr, kv, t, d):
-    """big = one|two lines; bs = when; sub = a smaller line; bx, by = where; cap = a short caption with a date."""
+    """big = one|two lines (or ^); bs = when; sub = a smaller line; bx, by = where; cap, ct = a short caption with a date."""
+    if kv.get('cap') and kv.get('_kind') != 'card':
+        a = window(kv.get('ct', '.4'), t, d); x, y, sz = fl(kv, 'cx', 100), fl(kv, 'cy', 178), fl(kv, 'cz', 84); font(cr, HEAD, sz); a > 0 and (shade(cr, x - 30, y - sz, tw(cr, kv['cap']) + 60, sz * 1.2, .45 * a), put(cr, kv['cap'], x, y, sz, HEAD, CREAM, a, sh=.9))
     if kv.get('big'):
-        a = window(kv.get('bs', '.3'), t, d); sz = fl(kv, 'bz', 110); x, y = fl(kv, 'bx', 110), fl(kv, 'by', 760); al = kv.get('bal', 'l'); T = kv['big'].split('|'); font(cr, HEAD, sz); w = max(tw(cr, l) for l in T); x0 = x - {'l': 0, 'c': w / 2, 'r': w}[al]
+        a = window(kv.get('bs', '.3'), t, d); sz = fl(kv, 'bz', 110); x, y = fl(kv, 'bx', 110), fl(kv, 'by', 760); al = kv.get('bal', 'l'); T = kv['big'].replace('^', '|').split('|'); font(cr, HEAD, sz); w = max(tw(cr, l) for l in T); x0 = x - {'l': 0, 'c': w / 2, 'r': w}[al]
         if a > 0:
             shade(cr, x0 - 40, y - sz, w + 80, sz * 1.12 * len(T) + (70 if kv.get('sub') else 0), .55 * a); [put(cr, l, x, y + i * sz * 1.08, sz, HEAD, YEL if kv.get('bc') == 'y' else CREAM, a, al) for i, l in enumerate(T)]
             kv.get('sub') and para(cr, kv['sub'], x, y + (len(T) - 1) * sz * 1.08 + 74, fl(kv, 'sz', 48), fl(kv, 'sw', 1500), ITAL, CREAM, a * on(t, float(kv.get('ss', kv.get('bs', '.3').partition('-')[0])) + .25), al=al)
@@ -196,7 +198,7 @@ def gauge(cr, kv, t, d, lev=None):
     """The water that would stand over your head: head = feet, or the falling level of a draining flight."""
     if lev is None and 'head' not in kv: return
     a = on(t, fl(kv, 'hs', .4), .6); x, y0, y1 = W - 150, 180, 860; ft = -lev * 3.2808 if lev is not None else None
-    if lev is None: v = kv['head'].split('>'); u = ease(seg(t, fl(kv, 'hs', .4), fl(kv, 'hs', .4) + 1.6)); ft = float(v[0]) + (float(v[-1]) - float(v[0])) * u if len(v) > 1 else float(v[0]) * u
+    if lev is None: v = kv['head'].split('>'); h0 = fl(kv, 'hs', .4); u = ease(seg(t, h0, float(kv['he']) if 'he' in kv else h0 + fl(kv, 'hd', 1.6))); ft = float(v[0]) + (float(v[-1]) - float(v[0])) * u if len(v) > 1 else float(v[0]) * u
     k = min(1, ft / 165); y = y0 + (y1 - y0) * k; g = cairo.LinearGradient(x - 230, 0, W, 0); g.add_color_stop_rgba(0, .04, .05, .07, 0); g.add_color_stop_rgba(1, .04, .05, .07, .46 * a); cr.set_source(g); cr.rectangle(x - 230, 0, W - x + 230, H); cr.fill(); cr.set_source_rgba(*CREAM, .75 * a); cr.set_line_width(3); cr.move_to(x, y0); cr.line_to(x, y1); cr.stroke()
     for f in range(0, 161, 20): q = y0 + (y1 - y0) * f / 165; cr.move_to(x - (14 if f % 40 else 22), q); cr.line_to(x, q); cr.stroke(); f % 40 == 0 and f and put(cr, str(f), x - 34, q + 9, 27, BODY, CREAM, .8 * a * min(1, abs(q - y) / 60), 'r', sh=.3)
     put(cr, 'lake level', x + 6, y0 - 22, 30, ITAL, CREAM, a, 'c'); cr.set_source_rgba(*LAKE, .85 * a); cr.set_line_width(13); cr.move_to(x + 9, y0 if lev is None else y); cr.line_to(x + 9, y if lev is None else y1); cr.stroke(); cr.set_source_rgba(*YEL, a); cr.move_to(x + 4, y); cr.line_to(x + 34, y - 15); cr.line_to(x + 34, y + 15); cr.close_path(); cr.fill()
@@ -225,8 +227,15 @@ def fly(cr, t, d, kv):
     if 'river' in kv: v = kv['river'].split('@'); m = [float(q) for q in v[0].split('-')]; s = rng(v[1]); f = seg(t, s[0], s[1]); line_on(cr, at, RIV, m[0], m[0] + (m[1] - m[0]) * f, hexc('#7FE0E8'), fl(kv, 'rw', 7), .92)
     if 'path' in kv:                                        # path = from-to@start-end (miles along the way): footprints and the walker
         v = kv['path'].split('@'); m = [float(q) if re.match(r'^[\d.]+$', q) else mile_of(q) for q in v[0].split('>')]; s = rng(v[1]) if len(v) > 1 else (0, d); f = ease(seg(t, *s)); mm = m[0] + (m[-1] - m[0]) * f; steps_on(cr, at, 0, mm, fl(kv, 'pa', 1)); walker(cr, at, mm, on(t, .1), kv.get('light') in ('night', 'dusk'), t)
-    way_on(cr, kv, at, t); 'fire' in kv and fire_on(cr, at, kv, t); labels(cr, kv, at, t, d); ring_on(cr, kv, at, t, d); 'head' in kv and gauge(cr, kv, t, d); lev > -59.9 and 'lv' in kv and kv.get('g', '1') == '1' and gauge(cr, kv, t, d, lev); words(cr, kv, t, d)
+    way_on(cr, kv, at, t); 'fire' in kv and fire_on(cr, at, kv, t); labels(cr, kv, at, t, d); ring_on(cr, kv, at, t, d); 'lamp' in kv and lamp_on(cr, kv, at, t); 'head' in kv and gauge(cr, kv, t, d); lev > -59.9 and 'lv' in kv and kv.get('g', '1') == '1' and gauge(cr, kv, t, d, lev); words(cr, kv, t, d)
     'notag' in kv or tag(cr, 'REAL DEPTHS', kv.get('line', 'NOAA · drawn 38 times deeper than they are'), on(t, .2))
+
+
+def plume_on(cr, kv, at, t, km):
+    """A stain that comes out of the Fox River and spreads through the lower bay (a sign for the chemicals, not a measurement)."""
+    a = seg(t, float(kv['plume']), float(kv['plume']) + 4.5); r = np.random.default_rng(5); k = W / km
+    for i in range(90):
+        u = r.uniform(0, 1) ** .8; la, lo = 44.545 + .20 * u + r.normal(0, .010 + .028 * u), -87.985 + .13 * u + r.normal(0, .010 + .036 * u); e = ease(seg(a, u * .75, u * .75 + .25)); p = at(la, lo); e > 0 and D.puff(cr, p[0], p[1], (1.2 + 2.6 * u) * k * (.5 + .5 * e), hexc('#C7772B'), .20 * e, i)
 
 
 def shallow(im, v, kv, t):
@@ -283,9 +292,19 @@ def fire_on(cr, at, kv, t):
     cr.set_operator(cairo.OPERATOR_OVER)
 
 
+def lamp_on(cr, kv, at, t):
+    """lamp = place,when,size: the light of a lighthouse, with a beam that goes round."""
+    for q in kv['lamp'].split('|'):
+        v = q.split(','); la, lo = PLACE[v[0]] if v[0] in PLACE else tuple(float(u) for u in v[0].split('/')); a = on(t, float(v[1]), .8); p = at(la, lo, 260); R = float(v[2]) if len(v) > 2 else 200
+        if a <= 0 or not p: continue
+        cr.save(); cr.translate(p[0], p[1]); cr.set_operator(cairo.OPERATOR_SCREEN); g = cairo.RadialGradient(0, 0, 0, 0, 0, R); g.add_color_stop_rgba(0, 1, .95, .75, .95 * a); g.add_color_stop_rgba(.12, 1, .85, .50, .60 * a); g.add_color_stop_rgba(1, 1, .7, .3, 0); cr.set_source(g); cr.arc(0, 0, R, 0, 7); cr.fill(); an = t * .9
+        for o in (0, math.pi): x = math.cos(an + o); k = abs(math.sin(an + o)); g = cairo.LinearGradient(0, 0, x * R * 4, 0); g.add_color_stop_rgba(0, 1, .92, .66, .55 * a * (1 - .6 * k)); g.add_color_stop_rgba(1, 1, .85, .5, 0); cr.set_source(g); poly(cr, [(0, -4), (x * R * 4, -R * .32), (x * R * 4, R * .32), (0, 4)]); cr.fill()
+        cr.set_operator(cairo.OPERATOR_OVER); cr.restore()
+
+
 def flat(cr, t, d, kv):
     """v = lat,lon,km > lat,lon,km: the ground from above."""
-    A = [key(q) for q in kv['v'].split('>')]; f = ease(seg(t, fl(kv, 'c0', 0), fl(kv, 'c1', d))); v = [x + (y - x) * f for x, y in zip(A[0], A[-1])] if len(A) > 1 else A[0]; lev = level_at(kv, t, d); im, at = L.flat(v[0], v[1], v[2], kv.get('light', 'morning'), lev); im = shallow(im, v, kv, t); blit(cr, weave(im))
+    A = [key(q) for q in kv['v'].split('>')]; f = ease(seg(t, fl(kv, 'c0', 0), fl(kv, 'c1', d))); v = [x + (y - x) * f for x, y in zip(A[0], A[-1])] if len(A) > 1 else A[0]; lev = level_at(kv, t, d); im, at = L.flat(v[0], v[1], v[2], kv.get('light', 'morning'), lev); im = shallow(im, v, kv, t); blit(cr, weave(im)); 'plume' in kv and plume_on(cr, kv, at, t, v[2])
     if 'river' in kv: q = kv['river'].split('@'); m = [float(x) for x in q[0].split('-')]; s = rng(q[1]); line_on(cr, at, RIV, m[0], m[0] + (m[1] - m[0]) * seg(t, *s), hexc('#7FE0E8'), fl(kv, 'rw', 8), .92)
     if 'path' in kv: q = kv['path'].split('@'); m = [float(x) if re.match(r'^[\d.]+$', x) else mile_of(x) for x in q[0].split('>')]; s = rng(q[1]) if len(q) > 1 else (0, d); mm = m[0] + (m[-1] - m[0]) * ease(seg(t, *s)); steps_on(cr, at, 0, mm, 1, fl(kv, 'pg', .9)); walker(cr, at, mm, on(t, .1), kv.get('light') in ('night', 'dusk'), t)
     way_on(cr, kv, at, t); labels(cr, kv, at, t, d); ring_on(cr, kv, at, t, d); words(cr, kv, t, d); tag(cr, 'REAL DEPTHS', kv.get('line', 'NOAA'), on(t, .2))
@@ -309,7 +328,6 @@ def painted(kv, t, d, z='1.02>1.10'):
 def pic(cr, t, d, kv):
     """file = a painting; z = 1.02>1.10; fx, fy (> fx2, fy2) = where the camera looks; big, sub, cap = words; head = feet of water over your head."""
     fr = weave(painted(kv, t, d)); blit(cr, fr)
-    if 'cap' in kv: put(cr, kv['cap'], fl(kv, 'cx', 100), fl(kv, 'cy', 178), fl(kv, 'cz', 84), HEAD, CREAM, window(kv.get('ct', '.4'), t, d), kv.get('cal', 'l'), sh=.9)
     words(cr, kv, t, d); 'head' in kv and gauge(cr, kv, t, d); tag(cr, 'ILLUSTRATION', kv.get('line', 'Painted for this film'), on(t, .2))
 
 
@@ -516,7 +534,7 @@ def lakes(cr, t, d, kv):
     """v = lat,lon,width in degrees > ...; way = lat/lon,...@a-b(@kind); labs; quest = lat/lon@when|...; ice = when."""
     A = [key(q) for q in kv['v'].split('>')]; f = ease(seg(t, fl(kv, 'c0', 0), fl(kv, 'c1', d))); a, b = A[0], A[-1]; sp = a[2] * (b[2] / a[2]) ** f * (1 - .02 * t / max(d, 1)); g = f if a[2] == b[2] else min(1, max(0, (a[2] - a[2] * (b[2] / a[2]) ** f) / (a[2] - b[2]))); la, lo = a[0] + (b[0] - a[0]) * g, a[1] + (b[1] - a[1]) * g; k = W / sp; im, half = lakes_(); cx, cy = (lo - LW) * PXD, (merc(LN) - merc(la)) * PXD; q = k / PXD; src = im
     if q < .55: src = half; cx, cy, q = cx / 2, cy / 2, q * 2
-    M = np.float32([[q, 0, W / 2 - q * cx], [0, q, H / 2 - q * cy]]); fr = cv2.warpAffine(src, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); blit(cr, weave(fr)); P = lambda la_, lo_: (W / 2 + (lo_ - lo) * k, H / 2 - (merc(la_) - merc(la)) * k)
+    M = np.float32([[q, 0, W / 2 - q * cx], [0, q, H / 2 - q * cy]]); fr = cv2.warpAffine(src, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); blit(cr, weave(fr)); P = lambda la_, lo_: (W / 2 + (lo_ - lo) * k, H / 2 - (merc(la_) - merc(la)) * k); 'dark' in kv and (cr.set_source_rgba(.04, .02, .04, float(kv['dark'])), cr.paint())
     at = lambda la_, lo_, up=0: (*P(la_, lo_), 0.0, True)
     if 'ice' in kv:
         e = on(t, float(kv['ice']), .8); r = np.random.default_rng(6)
@@ -530,6 +548,11 @@ def lakes(cr, t, d, kv):
         if m > 0 and st == 'river': i = min(range(len(Q)), key=lambda j: abs(Q[j][0] - m)); j = max(0, i - 6); (x1, y1), (x0, y0) = P(*Q[i][1:]), P(*Q[j][1:]); an = math.atan2(y1 - y0, x1 - x0); cr.set_source_rgba(*c, 1); poly(cr, [(x1 + 34 * math.cos(an), y1 + 34 * math.sin(an)), (x1 + 22 * math.cos(an + 2.2), y1 + 22 * math.sin(an + 2.2)), (x1 + 22 * math.cos(an - 2.2), y1 + 22 * math.sin(an - 2.2))]); cr.fill()
     for z_ in kv.get('quest', '').split('|'):
         if z_: p, _, w = z_.partition('@'); la_, lo_ = [float(u) for u in p.split('/')]; e = out(seg(t, float(w), float(w) + .45)); x, y = P(la_, lo_); put(cr, '?', x, y + 42 - 24 * (1 - e), 118, HEAD, YEL, e, 'c', sh=.9)
+    for z_ in kv.get('burn', '').split('|'):
+        if not z_: continue
+        p, _, w = z_.partition('@'); la_, lo_ = [float(u) for u in p.split('/')]; e = on(t, float(w), .8); x, y = P(la_, lo_); cr.set_operator(cairo.OPERATOR_SCREEN); r = np.random.default_rng(7)
+        for i in range(26): q = .6 + .4 * math.sin(t * r.uniform(3, 7) + i); xx, yy, R = x + r.normal(0, 26), y + r.normal(0, 20), r.uniform(26, 90); g_ = cairo.RadialGradient(xx, yy, 0, xx, yy, R); g_.add_color_stop_rgba(0, 1, .66, .22, .55 * q * e); g_.add_color_stop_rgba(.4, 1, .30, .06, .28 * q * e); g_.add_color_stop_rgba(1, .7, .05, 0, 0); cr.set_source(g_); cr.arc(xx, yy, R, 0, 7); cr.fill()
+        cr.set_operator(cairo.OPERATOR_OVER)
     labels(cr, kv, at, t, d); ring_on(cr, kv, at, t, d); words(cr, kv, t, d); tag(cr, 'MAP', kv.get('line', 'Shores: Natural Earth, U.S. Census Bureau'), on(t, .2))
 
 
@@ -639,14 +662,18 @@ def crane_barge(cr, x, y, s=1.0, a=1.0):
 
 
 def crane(cr, t, d, kv):
-    """August 1964, at night: two cables, one crane. s1 cables, s2 the pull, s3 the stern tears off."""
-    s1, s2, s3 = fl(kv, 's1', .8), fl(kv, 's2', 3), fl(kv, 's3', 6); yw, yf, S = 285, 940, 5.4; blit(cr, ground_(yw, yf, 'night')); D.beams(cr, t, yw, .05); pull = seg(t, s2, s3); sh = 2.2 * math.sin(t * 31) * pull * (t < s3); x = 1000; brk = ease(seg(t, s3, s3 + .7)); xb, xs = x + 40 * S, x - 40 * S; tip = crane_barge(cr, 1000, yw - 6 + 5 * pull * (t < s3 + .1), 1.05); a = ease(seg(t, s1, s1 + 1.0)); yt = yf - 12 * S
+    """Two cables, one crane. 1964, at night: s1 cables, s2 the pull, s3 the stern tears off. ship = hackley: 1981, the mud holds her."""
+    hk = kv.get('ship') == 'hackley'; li = kv.get('light', 'night'); s1, s2, s3 = fl(kv, 's1', .8), fl(kv, 's2', 3), fl(kv, 's3', 6); yw, yf, S = 285, 940, 6.4 if hk else 5.4; im = ground_(yw, yf, li, 'dark' if hk else None); blit(cr, im); D.beams(cr, t, yw, .05); pull = seg(t, s2, min(s3, s2 + 2.5)); live = t < s3; sh = 2.2 * math.sin(t * 31) * pull * live; x = 1000; brk = ease(seg(t, s3, s3 + .7)); h_ = 34 if hk else 40; xb, xs = x + h_ * S, x - h_ * S; tip = crane_barge(cr, 1000, yw - 6 + 5 * pull * (t < s3 + .1), 1.05); a = ease(seg(t, s1, s1 + 1.0)); yt = yf - (8 if hk else 12) * S
     if a > 0: D.chain(cr, tip[0], tip[1], tip[0] + (xb - tip[0]) * a, tip[1] + (yt - tip[1]) * a, 6); D.chain(cr, tip[0], tip[1], tip[0] + (xs - tip[0] - 60 * brk) * a, tip[1] + (yt - tip[1] - 190 * brk) * a, 6)
-    D.schooner(cr, x, yf + 2 - 3 * pull * (t < s3) + sh, S, look='drowned', L=95, yards=False, inside=('wood', 1), broken=brk * .9)
+    if hk: D.steamer(cr, x, yf + 8 - 3 * pull + sh, S, look='drowned', cabins=False)
+    else: D.schooner(cr, x, yf + 2 - 3 * pull * live + sh, S, look='drowned', L=95, yards=False, inside=('wood', 1), broken=brk * .9)
+    r = np.random.default_rng(4)
     if brk > 0:
-        r = np.random.default_rng(4)
         for i in range(60): q = seg(t, s3, s3 + 2.6); an = r.uniform(-2.9, -.2); v = r.uniform(40, 260) * out(q); D.puff(cr, xs + 70 + v * math.cos(an), yf - 26 + v * math.sin(an) * .7, r.uniform(30, 105) * (.4 + q), mix(MUD, INK, .35), .42 * (1 - q), an)
-    D.mound(cr, x, 900, yf, 22, ground_(yw, yf, 'night')); D.surface(cr, t, yw, light='night'); D.motes(cr, t, yw, 50, .3); words(cr, kv, t, d); tag(cr, 'DRAWING', kv.get('line', 'The Jennibel, August 1964. Simplified'), on(t, .2))
+    if hk and pull > 0:
+        for i in range(26): u = (t * .5 + r.random()) % 1; D.puff(cr, x + r.uniform(-300, 300), yf - 20 - 90 * u, 30 + 70 * u, mix(MUD, INK, .35), .30 * (1 - u) * pull, i)
+        put(cr, 'The mud held her.', x, yf + 92, 70, HEAD, YEL, on(t, s2 + .8), 'c', sh=.9)
+    D.mound(cr, x, 1000 if hk else 900, yf, 44 if hk else 22, im); D.surface(cr, t, yw, light=li); D.motes(cr, t, yw, 50, .3); words(cr, kv, t, d); tag(cr, 'DRAWING', kv.get('line', 'The Jennibel, August 1964. Simplified'), on(t, .2))
 
 
 def size(cr, t, d, kv):
@@ -679,6 +706,13 @@ def echo(cr, t, d, kv):
 def stand(cr, t, d, kv):
     """She stands on the floor and the years go by: y = 1864>1967@from-to; look = dark; also: 19 = the depth line of nineteen fathoms."""
     yw, yf, S = 165, 940, 6.6; li = kv.get('light', 'day'); blit(cr, ground_(yw, yf, li, kv.get('sea'))); D.beams(cr, t, yw, .13 if kv.get('sea') != 'dark' else .07); D.schooner(cr, 1130, yf + 6, S, look='drowned', marks=True, t=t); D.surface(cr, t, yw, light=li); D.motes(cr, t, yw, 70, .5)
+    for k_, l_ in (('ms', 'both masts still up'), ('mk', 'her loading marks')):
+        a = on(t, fl(kv, k_, 1e9))
+        if a <= 0: continue
+        if k_ == 'ms':
+            for q in (72, 38): xx = 1130 + (q - 52.5) * S; cr.set_source_rgba(*YEL, .85 * a); cr.set_line_width(5); cr.move_to(xx - 26, yf - 12 * S); cr.line_to(xx - 26, yf - 12 * S - (58 * S - 20) * a); cr.stroke()
+            put(cr, l_, 560, yf - 46 * S, 72, HEAD, YEL, a, 'c', sh=.9)
+        else: cr.new_path(); cr.set_source_rgba(*YEL, a); cr.set_line_width(6); cr.arc(1130 + 45 * S, yf - 5.4 * S, 62, -1.4, -1.4 + 6.4 * a); cr.stroke(); put(cr, l_, 1130 + 57 * S, yf - 14 * S, 60, HEAD, YEL, a, sh=.9)
     if 'y' in kv: v, _, w_ = kv['y'].partition('@'); a, b = [float(q) for q in v.split('>')]; s = rng(w_); f = seg(t, *s); f = f * f * (3 - 2 * f); put(cr, '%d' % round(a + (b - a) * f), 120, 560, 230, HEAD, CREAM, on(t, .1), sh=.9); put(cr, 'years under water: %d' % round((b - a) * f), 126, 650, 58, ITAL, YEL, on(t, s[0]), sh=.9)
     if 'f19' in kv: a = on(t, float(kv['f19']), 1.2); measure(cr, 560, yw, yf, '19 fathoms', a, -1, 74); put(cr, '114 feet', 526, (yw + yf) / 2 + 96, 52, ITAL, CREAM, a, 'r', sh=.9)
     words(cr, kv, t, d); 'notag' in kv or tag(cr, 'DRAWING', kv.get('line', 'Her height and the depth to scale'), on(t, .2))
@@ -760,6 +794,121 @@ SHOTS.update(pic=pic, say=say, two=two, ruler=ruler, lines=lines, chart=chart, c
 SHOTS.update(turn=turn, crane=crane, size=size, echo=echo, stand=stand, dig=dig, lift=lift, bars=bars, fates=fates)
 
 
+# ---------------------------------------------------------------- more scenes
+def rain_(cr, t, a=.4, n=170, y1=H, slant=.32, seed=3):
+    r = np.random.default_rng(seed); cr.set_line_width(2.4)
+    for i in range(n): v = r.uniform(900, 1500); xx = (r.uniform(0, W) + v * t) % (W + 200) - 100; yy = (r.uniform(0, y1) + v * slant * t) % y1; cr.set_source_rgba(.95, .97, .95, a); cr.new_path(); cr.move_to(xx, yy); cr.line_to(xx - 46, yy - 46 * slant); cr.stroke()
+
+
+def jen(cr, t, d, kv):
+    """The Jennibel today, with the water gone: upright, leaning, her stern torn off, firewood in the hold. s1 = 95 feet, s2 = the firewood is named."""
+    air = kv.get('wet', '0') == '0'; li = kv.get('light', 'dusk'); yf, S = 850, 12.6; blit(cr, ground_(-60 if not air else 300, yf, li, None, air, 6)); z = 1 + .05 * t / max(d, 1); cr.save(); cr.translate(W / 2, yf); cr.scale(z, z); cr.translate(-W / 2, -yf); x = 1010; cr.set_source_rgba(.02, .03, .05, .35); cr.save(); cr.translate(x - 20, yf + 14); cr.scale(700, 26); cr.arc(0, 0, 1, 0, 7); cr.restore(); cr.fill(); D.schooner(cr, x, yf + 12, S, look='wood' if air else 'drowned', L=95, masts=(0, 0), rig=0, yards=False, inside=('wood', 1), broken=1.0, rot=-.022); D.mound(cr, x, 1320, yf + 10, 20, ground_(-60 if not air else 300, yf, li, None, air, 6))
+    a = on(t, fl(kv, 's1', 1e9), .9)
+    if a > 0: x0, x1, y = x - 47.5 * S, x + 47.5 * S, yf - 262; cr.set_source_rgba(*YEL, a); cr.set_line_width(6); cr.move_to(x0, y); cr.line_to(x0 + (x1 - x0) * a, y); [(cr.move_to(q, y - 17), cr.line_to(q, y + 17)) for q in (x0, x0 + (x1 - x0) * a)]; cr.stroke(); put(cr, '95 feet', (x0 + x1) / 2, y - 34, 82, HEAD, YEL, a, 'c', sh=.9)
+    b = on(t, fl(kv, 's2', 1e9)); b > 0 and put(cr, 'still full of firewood', x + 40, yf + 104, 66, ITAL, CREAM, b, 'c', sh=.9)
+    cr.restore(); not air and (D.beams(cr, t, 0, .12), D.motes(cr, t, 0, 60, .4)); words(cr, kv, t, d); tag(cr, 'DRAWING', kv.get('line', 'The Jennibel today. Simplified'), on(t, .2))
+
+
+def medals(cr, t, d, kv):
+    """Silver from the government (s1), gold from New York (s2)."""
+    blit(cr, ground_(-60, 1500, 'dusk', 'dusk', False, 51, False)); cr.set_source_rgba(.02, .03, .05, .30); cr.paint()
+    for x, s_, c0, c1, rb, l1, l2 in ((640, fl(kv, 's1', .3), '#F1F2EE', '#8D9596', '#2D5E8E', 'silver', 'for lifesaving'), (1280, fl(kv, 's2', 2), '#FFE08A', '#B07A16', '#A8402C', 'gold', 'from New York')):
+        a = out(seg(t, s_, s_ + .7))
+        if a <= 0: continue
+        sw = .05 * math.sin(t * 1.7 + x) * math.exp(-max(0, t - s_) * .5); cr.save(); cr.translate(x, 60 - 500 * (1 - a)); cr.rotate(sw); cr.set_source_rgb(*hexc(rb)); poly(cr, [(-62, 0), (62, 0), (44, 300), (-44, 300)]); cr.fill(); cr.set_source_rgba(1, 1, 1, .35); poly(cr, [(-14, 0), (14, 0), (10, 300), (-10, 300)]); cr.fill(); g = cairo.RadialGradient(-60, 390, 10, 0, 450, 190); g.add_color_stop_rgb(0, *hexc(c0)); g.add_color_stop_rgb(1, *hexc(c1)); cr.set_source(g); cr.arc(0, 450, 165, 0, 7); cr.fill(); cr.set_source_rgba(*INK, .35); cr.set_line_width(5); cr.arc(0, 450, 146, 0, 7); cr.stroke(); cr.set_source_rgba(*INK, .55); poly(cr, [(-13, 386), (13, 386), (24, 484), (-24, 484)]); cr.fill(); cr.rectangle(-19, 378, 38, 7); cr.rectangle(-10, 354, 20, 22); poly(cr, [(-15, 353), (15, 353), (0, 336)]); cr.fill(); cr.set_line_width(6); [(cr.move_to(-104, 508 + i * 20), cr.curve_to(-50, 494 + i * 20, 50, 522 + i * 20, 104, 508 + i * 20)) for i in range(3)]; cr.stroke(); cr.restore(); put(cr, l1, x, 790, 96, HEAD, CREAM, a, 'c', sh=.9); put(cr, l2, x, 862, 54, ITAL, CREAM, a, 'c', sh=.9)
+    words(cr, kv, t, d); tag(cr, 'DRAWING', kv.get('line', 'Not the real medals'), on(t, .2))
+
+
+def wheel(cr, t, d, kv):
+    """The steering wheel in the pilothouse, the squall outside: it is pulled over (s1) and does not hold (s2)."""
+    blit(cr, ground_(700, 1500, 'storm', None, False, 19, False)); tilt = .05 * math.sin(t * 1.3); D.surface(cr, t * 1.6, 700, light='storm', amp=16); rain_(cr, t, .5, 220, 760); cr.set_source_rgb(*hexc('#2B1F16')); cr.rectangle(0, 0, W, 96); cr.rectangle(0, 800, W, 280); [cr.rectangle(x, 0, 46, H) for x in (0, 610, 1264, 1874)]; cr.fill(); cr.set_source_rgba(*hexc('#8A6642'), .55); cr.rectangle(0, 800, W, 10); cr.rectangle(0, 88, W, 8); cr.fill(); s1, s2 = fl(kv, 's1', .6), fl(kv, 's2', 3); u = ease(seg(t, s1, s1 + 1.6)); an = -1.15 * u + (1.0 * ease(seg(t, s2, s2 + .7))) + .035 * math.sin(t * 23) * u; cr.save(); cr.translate(960, 640); cr.rotate(an + tilt); cw = hexc('#7A4E2C'); cd = hexc('#3B2415')
+    for i in range(8): cr.save(); cr.rotate(i * math.pi / 4); cr.set_source_rgb(*cd); rrect(cr, -17, -418, 34, 402, 12); cr.fill(); cr.set_source_rgb(*cw); rrect(cr, -12, -414, 20, 396, 9); cr.fill(); cr.set_source_rgb(*hexc('#C39A5E')); rrect(cr, -14, -420, 28, 86, 13); cr.fill(); cr.restore()
+    for r_, w, c in ((292, 58, cd), (292, 44, cw), (302, 7, hexc('#B68654')), (268, 5, hexc('#C9A050'))): cr.new_path(); cr.arc(0, 0, r_, 0, 7); cr.set_source_rgb(*c); cr.set_line_width(w); cr.stroke()
+    for r_, c in ((76, cd), (66, cw), (30, hexc('#C9A050')), (13, cd)): cr.new_path(); cr.arc(0, 0, r_, 0, 7); cr.set_source_rgb(*c); cr.fill()
+    cr.restore(); words(cr, kv, t, d); tag(cr, 'DRAWING', kv.get('line', 'Not her real wheel'), on(t, .2))
+
+
+def squall(cr, t, d, kv):
+    """A small steamer goes down. ship = hackley or brown; s1 she fills, s2 her cabins are torn off (or the bang), s3 she is gone; boat = a lifeboat gets away at this moment; night."""
+    li = 'night' if 'night' in kv else 'storm'; yw, S = 600, 9.6; blit(cr, ground_(yw, 1500, li, None, False, 23, False)); s1, s2, s3 = fl(kv, 's1', .6), fl(kv, 's2', 3), fl(kv, 's3', 7); u, v, w = ease(seg(t, s1, s2)), seg(t, s2, s2 + 3.2), ease(seg(t, s3, s3 + 3.0)); x = 980; bob = 9 * math.sin(t * 1.6); rot = .05 * math.sin(t * 1.25) - .16 * u - .30 * w; y = yw + 4.2 * S + bob + 34 * u + 470 * w
+    if w < 1: D.steamer(cr, x, y, S, rot=rot, cabins=t < s2 + .12, look='white')
+    r = np.random.default_rng(6)
+    if t > s2:
+        for i in range(26):
+            T = t - s2; vx, vy = r.uniform(-330, 420), r.uniform(-520, -160); x0, y0 = x + r.uniform(-260, 260), yw - r.uniform(60, 210); px_ = x0 + vx * min(T, 1.6) + 16 * max(0, T - 1.6); py_ = min(y0 + vy * T + 480 * T * T, yw + 6 + 7 * math.sin(t * 1.7 + i) + r.uniform(0, 60)); k = r.uniform(.6, 1.5); cr.save(); cr.translate(px_, py_); cr.rotate(r.uniform(-1, 1) * (1 if py_ < yw - 20 else .12) + T * r.uniform(-3, 3) * (py_ < yw - 20)); cr.set_source_rgb(*mix(hexc('#D9D2BF'), hexc('#7C705C'), r.uniform(0, .6))); cr.rectangle(-46 * k, -9 * k, 92 * k, 18 * k); cr.fill()
+            if i % 3 == 0: cr.set_source_rgb(*hexc('#31424A')); cr.rectangle(-26 * k, -5 * k, 15 * k, 10 * k); cr.rectangle(6 * k, -5 * k, 15 * k, 10 * k); cr.fill()
+            cr.restore()
+    if 'bang' in kv and s2 <= t < s2 + 2.4:
+        q = (t - s2) / 2.4; [D.puff(cr, x + r.uniform(-240, 240) * (1 + q), yw - 90 - 330 * q * r.uniform(.4, 1.2), (70 + 200 * q) * r.uniform(.6, 1.2), (.90, .90, .86), .55 * (1 - q), i) for i in range(16)]
+    D.over(cr, 0, W, yw, li, .86, t * 1.4)
+    if 'boat' in kv:
+        e = ease(seg(t, float(kv['boat']), float(kv['boat']) + 4)); bx_, by_ = x - 330 - 380 * e, yw + 26 + 7 * math.sin(t * 1.9); a = on(t, float(kv['boat']) - .4); cr.set_source_rgba(*hexc('#D9C9A2'), a); cr.move_to(bx_ - 88, by_ - 22); cr.line_to(bx_ + 88, by_ - 24); cr.line_to(bx_ + 64, by_ + 14); cr.line_to(bx_ - 62, by_ + 14); cr.close_path(); cr.fill(); crew(cr, [(bx_ + q, by_ - 26) for q in (-52, -26, 2, 30, 54)], a, .95, hexc('#101820'))
+    'night' in kv or rain_(cr, t, .42, 200, H, .30); words(cr, kv, t, d); tag(cr, 'DRAWING', kv.get('line', 'Simplified'), on(t, .2))
+
+
+def finder(cr, t, d, kv):
+    """A fish finder's screen: the bottom goes by, a shape with arms stands on it; then a child's crayon makes an octopus of it (s2)."""
+    page_(cr, hexc('#10171B')); x0, y0, w, h = 230, 96, 1460, 800; cr.set_source_rgb(*hexc('#2A3135')); rrect(cr, x0 - 46, y0 - 46, w + 92, h + 92, 46); cr.fill(); cr.save(); cr.rectangle(x0, y0, w, h); cr.clip(); g = cairo.LinearGradient(0, y0, 0, y0 + h); g.add_color_stop_rgb(0, *hexc('#0C3A66')); g.add_color_stop_rgb(1, *hexc('#0A2342')); cr.set_source(g); cr.paint(); s1 = fl(kv, 's1', 1.6); off = 210 * min(t, s1); xc = x0 + w * .52; yb = y0 + 610; cr.set_source_rgba(.6, .8, 1, .16); cr.set_line_width(2)
+    for i in range(1, 6): cr.move_to(x0, y0 + i * 130); cr.line_to(x0 + w, y0 + i * 130); cr.stroke()
+    n = lambda q: 13 * math.sin(q / 170) + 6 * math.sin(q / 53); sx = xc + 210 * s1 - off
+    for q in range(0, w, 6): y = yb + n(q + off); cr.set_source_rgb(*hexc('#E8622C')); cr.rectangle(x0 + q, y, 6, 22); cr.fill(); cr.set_source_rgb(*hexc('#F2B33A')); cr.rectangle(x0 + q, y + 22, 6, 34); cr.fill(); cr.set_source_rgb(*hexc('#7E3D1B')); cr.rectangle(x0 + q, y + 56, 6, 400); cr.fill()
+    r = np.random.default_rng(4); arms = [(-250, 60, -140), (-178, 128, -96), (-104, 172, -60), (-36, 196, -20), (36, 200, 22), (104, 170, 62), (178, 126, 98), (252, 58, 142)]
+    for wd, c in ((34, '#E8622C'), (17, '#F2B33A')):
+        for a, hgt, b in arms: cr.set_source_rgba(*hexc(c), .92); cr.set_line_width(wd * .72); cr.set_line_cap(cairo.LINE_CAP_ROUND); cr.new_path(); cr.move_to(sx + a, yb + 8); cr.curve_to(sx + a - 6, yb - hgt * .5, sx + a * .8, yb - hgt * .92, sx + b, yb - hgt); cr.stroke()
+    for i in range(int(t * 2) + 3): q = x0 + (r.uniform(0, w) - off * .7) % w; y = y0 + r.uniform(90, 420); cr.set_source_rgba(*hexc('#7FD6A0'), .75); cr.set_line_width(6); cr.new_path(); cr.arc(q, y + 24, 27, math.pi * 1.2, math.pi * 1.8); cr.stroke()
+    cr.restore(); u = seg(t, fl(kv, 's2', 1e9), fl(kv, 's2', 1e9) + 2.0)
+    if u > 0:
+        P = [[(sx - 150 + 150 * (1 - math.cos(q)) , yb - 205 - 165 * math.sin(q)) for q in np.linspace(0, math.pi, 30)]] + [[(sx + b * 1.05 + (a * 1.32 - b * 1.05) * v + 20 * math.sin(v * 9 + a), yb - 200 + (236 - 20 * (abs(a) < 60)) * v) for v in np.linspace(0, 1, 26)] for a, _h, b in arms] + [[(sx - 60 + 24 * math.cos(q), yb - 268 + 28 * math.sin(q)) for q in np.linspace(0, 6.4, 20)], [(sx + 60 + 24 * math.cos(q), yb - 268 + 28 * math.sin(q)) for q in np.linspace(0, 6.4, 20)], [(sx - 48 + 96 * v, yb - 222 + 24 * math.sin(math.pi * v)) for v in np.linspace(0, 1, 14)]]; tot = sum(len(p) for p in P); k = int(u * tot); rr = np.random.default_rng(1)
+        for p in P:
+            m = min(len(p), k); k -= m
+            if m > 1:
+                for o in range(3): cr.set_source_rgba(*mix(YEL, hexc('#FF7FB0'), .85), .62); cr.set_line_width(9); cr.set_line_join(cairo.LINE_JOIN_ROUND); poly(cr, [(a + rr.normal(0, 2.6), b + rr.normal(0, 2.6)) for a, b in p[:m]], False); cr.stroke()
+    put(cr, '14.5 ft' if 'dep' in kv else '', x0 + 40, y0 + 92, 78, BOLD, CREAM, .9, sh=0); words(cr, kv, t, d); tag(cr, 'DRAWING', kv.get('line', 'Not the real screen'), on(t, .2))
+
+
+def tv(cr, t, d, kv):
+    """An old television: the name the whole country knew. s1 = the name comes."""
+    page_(cr, hexc('#17120E')); g = cairo.RadialGradient(960, 470, 100, 960, 470, 1100); g.add_color_stop_rgba(0, .55, .42, .28, .55); g.add_color_stop_rgba(1, .1, .07, .05, 0); cr.set_source(g); cr.paint(); x, y, w, h = 330, 90, 1260, 800; cr.set_source_rgba(0, 0, 0, .45); rrect(cr, x + 16, y + 22, w, h, 40); cr.fill(); g = cairo.LinearGradient(0, y, 0, y + h); g.add_color_stop_rgb(0, *hexc('#8A5A33')); g.add_color_stop_rgb(1, *hexc('#4E301A')); cr.set_source(g); rrect(cr, x, y, w, h, 40); cr.fill(); sx, sy, sw, sh_ = x + 50, y + 50, 900, 700; cr.set_source_rgb(*hexc('#15110E')); rrect(cr, sx - 16, sy - 16, sw + 32, sh_ + 32, 70); cr.fill(); cr.save(); rrect(cr, sx, sy, sw, sh_, 64); cr.clip(); z = .5; cr.save(); cr.translate(sx - 120, sy + 30); cr.scale(.60, .60); blit(cr, ground_(165, 940, 'day', 'dark')); D.schooner(cr, 960, 946, 6.6, look='drowned', t=t); D.beams(cr, t, 165, .10); cr.restore(); cr.restore()
+    s = cr.get_target(); s.flush(); a = np.ndarray((H, W, 4), np.uint8, s.get_data()); q = a[sy:sy + sh_, sx:sx + sw, :3]; m = (q.astype(np.float32) @ np.float32([.20, .55, .25])); n = np.random.default_rng(int(t * 30)).normal(0, 9, (sh_ // 2, sw // 2)).astype(np.float32); m = m * 1.65 + 26 + cv2.resize(n, (sw, sh_), interpolation=cv2.INTER_NEAREST); m *= .90 + .10 * np.sin(np.arange(sh_) * 2.1)[:, None]; yy, xx = np.mgrid[0:sh_, 0:sw]; m *= 1 - .45 * np.clip(np.hypot((xx - sw / 2) / (sw * .62), (yy - sh_ / 2) / (sh_ * .62)) - .55, 0, 1); mask = np.zeros((sh_, sw), np.uint8); cv2.rectangle(mask, (0, 0), (sw, sh_), 255, -1); R = 64
+    for cx_, cy_ in ((0, 0), (sw, 0), (0, sh_), (sw, sh_)): cv2.rectangle(mask, (cx_ - R, cy_ - R), (cx_ + R, cy_ + R), 0, -1)
+    for cx_, cy_ in ((R, R), (sw - R, R), (R, sh_ - R), (sw - R, sh_ - R)): cv2.circle(mask, (cx_, cy_), R, 255, -1)
+    gm = np.clip(m, 0, 255)[..., None]; k = (mask / 255.0)[..., None]; q[:] = np.clip(q * (1 - k) + gm * np.float32((1.0, .99, .93)) * k, 0, 255).astype(np.uint8); s.mark_dirty(); e = on(t, fl(kv, 's1', 1), .4); shade(cr, sx + 60, sy + 420, sw - 120, 200, .6 * e); put(cr, 'The Mystery Ship', sx + sw / 2, sy + 500, 92, HEAD, CREAM, e, 'c', sh=.9); put(cr, 'from Nineteen Fathoms', sx + sw / 2, sy + 588, 64, HEAD, CREAM, on(t, fl(kv, 's1', 1) + .5, .4), 'c', sh=.9); cr.set_source_rgb(*hexc('#D8C39A'))
+    for i, yk in enumerate((230, 390)): cr.new_path(); cr.arc(x + 1108, y + yk, 54, 0, 7); cr.fill()
+    cr.set_source_rgb(*hexc('#3A2413')); [(cr.save(), cr.translate(x + 1108, y + yk), cr.rotate(r_), cr.rectangle(-5, -48, 10, 44), cr.fill(), cr.restore()) for yk, r_ in ((230, .7), (390, -1.1))]; [cr.rectangle(x + 1032, y + 500 + i * 24, 152, 9) for i in range(8)]; cr.fill(); cr.set_source_rgb(*hexc('#2A1A0E')); cr.rectangle(x + 120, y + h, 40, 90); cr.rectangle(x + w - 160, y + h, 40, 90); cr.fill(); words(cr, kv, t, d); tag(cr, 'DRAWING', kv.get('line', 'Our picture on the screen. The name is real'), on(t, .2))
+
+
+def sail(cr, t, d, kv):
+    """The Alvin Clark under full sail; name = when her name comes."""
+    li = kv.get('light', 'gold'); yw, S = 760, 8.4; blit(cr, ground_(yw, 1500, li, None, False, 29, False)); b = 5 * math.sin(t * 1.2); x = 1180 + 90 * (t / max(d, 1) - .5); D.schooner(cr, x, yw + 5.4 * S + b, S, look='wood', sails=1, t=t, rot=.012 * math.sin(t * 1.1)); D.over(cr, 0, W, yw, li, .82, t); cr.set_source_rgba(1, 1, .96, .5)
+    for i in range(9): q = (t * .8 + i / 9) % 1; cr.new_path(); cr.arc(x + 50 * S - q * 940, yw + 16 + 13 * math.sin(i * 2.1), 14 * (1 - q) + 2, 0, 7); cr.fill()
+    words(cr, kv, t, d); tag(cr, 'DRAWING', kv.get('line', 'The Alvin Clark. Simplified'), on(t, .2))
+
+
+def rise(cr, t, d, kv):
+    """Four cranes in the river at Marinette: s1 they take the weight, s2 the bowsprit comes out; pump = the water is pumped out; go = the cables are let go and she floats."""
+    yw, S = 640, 9.0; blit(cr, ground_(yw, 1000, 'day', None, False, 13)); X4 = [1000 + q * S for q in (-40, -14, 12, 38)]; go_ = seg(t, fl(kv, 'go', 1e9), fl(kv, 'go', 1e9) + 1.2); up = -96 + 96 * ease(seg(t, fl(kv, 's1', .6), fl(kv, 's2', 4) + 2.0)) if 'pump' not in kv else 0; b = (3 * math.sin(t * 1.1) if go_ > 0 else 0); y = yw + 62 - up * .9 + b; rot = -.10 * (1 - ease(seg(t, fl(kv, 's2', 4), fl(kv, 's2', 4) + 2.4))) if 'pump' not in kv else 0
+    D.schooner(cr, 1000, y, S, look='drowned', masts=(0, 0), rig=0, yards=False, rot=rot)
+    for i, q in enumerate(X4):
+        tip = (q, 96 + 6 * math.sin(i)); bx_ = q + (-150 if i < 2 else 150); cr.set_source_rgb(*hexc('#C98B2C' if i % 2 else '#B5532F')); cr.new_path(); cr.set_line_width(9); cr.move_to(bx_ - 9, yw - 26); cr.line_to(*tip); cr.move_to(bx_ + 9, yw - 26); cr.line_to(*tip); cr.stroke(); cr.set_line_width(4); [(cr.move_to(bx_ - 8 + (tip[0] - bx_) * k_, yw - 26 + (tip[1] - yw + 26) * k_), cr.line_to(bx_ + 8 + (tip[0] - bx_) * (k_ + .07), yw - 26 + (tip[1] - yw + 26) * (k_ + .07))) for k_ in np.arange(.04, .92, .08)]; cr.stroke(); cr.set_source_rgb(*hexc('#3F4A4C')); cr.rectangle(bx_ - 74, yw - 30, 148, 40); cr.fill(); cr.set_source_rgb(*hexc('#C9B27A')); cr.rectangle(bx_ - 30, yw - 66, 60, 38); cr.fill(); cr.set_source_rgb(*hexc('#2A3437')); cr.rectangle(bx_ - 20, yw - 58, 40, 16); cr.fill(); D.chain(cr, tip[0], tip[1], q, tip[1] + (y - 10 * S - tip[1]) * (1 - .55 * go_), 5)
+        if go_ < .05: cr.set_source_rgb(*hexc('#C9B892')); cr.set_line_width(5); cr.move_to(q, y - 10 * S); cr.line_to(q, y); cr.stroke()
+    if 'pump' in kv and go_ < .3:
+        r = np.random.default_rng(3)
+        for sx in (720, 1290):
+            for i in range(46): u = (t * 1.2 + r.random()) % 1; cr.set_source_rgba(.86, .95, .97, .75 * (1 - .6 * u)); cr.new_path(); cr.arc(sx - 170 * u * r.uniform(.8, 1.15), yw - 62 + 250 * u * u * r.uniform(.6, 1), r.uniform(3, 8), 0, 7); cr.fill()
+    D.over(cr, 0, W, yw, 'day', .62, t); words(cr, kv, t, d); tag(cr, 'DRAWING', kv.get('line', 'Simplified'), on(t, .2))
+
+
+def pay(cr, t, d, kv):
+    """Who paid for an old ship: a whole country (s1) and one man (s2)."""
+    blit(cr, ground_(-60, 1500, 'dusk', 'dusk', False, 37, False)); cr.set_source_rgba(.02, .03, .05, .30); cr.paint(); s1, s2 = fl(kv, 's1', .5), fl(kv, 's2', 4)
+    a = on(t, .1); put(cr, 'The Vasa, Sweden', 480, 200, 78, HEAD, CREAM, a, 'c', sh=.9); put(cr, 'The Alvin Clark', 1440, 200, 78, HEAD, CREAM, on(t, fl(kv, 'n2', s2)), 'c', sh=.9); cr.set_source_rgba(*CREAM, .3); cr.set_line_width(3); cr.move_to(960, 130); cr.line_to(960, 900); cr.stroke()
+    for i in range(96): e = on(t, s1 + i * .014, .3); crew(cr, [(120 + (i % 16) * 48, 420 + (i // 16) * 78)], e, 1.35, CREAM)
+    e = on(t, s2 + .2, .5); crew(cr, [(1440, 620)], e, 2.6, YEL); put(cr, 'a whole country', 480, 920, 62, ITAL, CREAM, on(t, s1 + .6), 'c', sh=.9); put(cr, 'one man', 1440, 920, 62, ITAL, YEL, e, 'c', sh=.9); words(cr, kv, t, d); tag(cr, 'DRAWING', kv.get('line', 'Who paid to keep the ship'), on(t, .2))
+
+
+SHOTS.update(jen=jen, medals=medals, wheel=wheel, squall=squall, finder=finder, tv=tv, sail=sail, rise=rise, pay=pay)
+
+
 # ---------------------------------------------------------------- our Atlas, the chapter pages, the end
 def qr(cr, x0, y0, size, a=1.0):
     import segno
@@ -819,11 +968,16 @@ def card(cr, t, d, kv):
 
 def dock(cr, t, d, kv):
     """The Alvin Clark at her dock in Menominee, bare masts, no sails; rain = when it rains."""
-    li = kv.get('light', 'dusk'); yw, S = 700, 8.6; blit(cr, ground_(yw, 1500, li, None, False, 8, False)); b = 2.5 * math.sin(t * .9); D.schooner(cr, 1000, yw + 5.6 * S + b, S, look='wood', t=t, rot=.004 * math.sin(t * .7)); D.over(cr, 0, W, yw, li, .80, t); c = hexc('#1D1712'); cr.set_source_rgb(*c)
+    li = kv.get('light', 'dusk'); yw, S = 700, 8.6; blit(cr, ground_(yw, 1500, li, None, False, 8, False)); b = 2.5 * math.sin(t * .9); D.schooner(cr, 1000, yw + 5.6 * S + b, S, look='wood', t=t, rot=.004 * math.sin(t * .7), masts=(0, 0) if 'tent' in kv else (1, 1), rig=0 if 'tent' in kv else 1, yards='tent' not in kv); D.over(cr, 0, W, yw, li, .80, t); c = hexc('#1D1712'); cr.set_source_rgb(*c)
     for i in range(12): cr.rectangle(-40 + i * 178, yw + 30, 26, 420)
     cr.fill(); cr.rectangle(0, yw + 26, W, 40); cr.fill(); cr.set_source_rgb(*hexc('#4B3B2C')); cr.rectangle(0, yw + 26, W, 9); cr.fill()
     for x_ in (560, 1470): cr.set_source_rgb(*c); cr.rectangle(x_ - 9, yw - 8, 18, 40); cr.fill()
     D.chain(cr, 560, yw + 2, 1000 - 50 * S, yw - 5 * S, 4, sag=16); D.chain(cr, 1470, yw + 2, 1000 + 50 * S, yw - 8 * S, 4, sag=14)
+    if 'crowd' in kv:
+        v, _, w = kv['crowd'].partition('@'); a, c1 = [float(q) for q in v.split('>')]; n = a + (c1 - a) * seg(t, *rng(w)); r = np.random.default_rng(4); [crew(cr, [(120 + ((i * 397) % 1680) + 4 * math.sin(t * .8 + i), yw + 24)], min(1, max(0, n - i)), 1.7, mix(hexc('#1C2430'), hexc(('#7A2F22', '#2C4E63', '#6B5A2E')[i % 3]), .5)) for i in range(int(a))]
+    if 'tent' in kv:
+        cr.new_path(); cr.move_to(1000 - 62 * S, yw + 26); cr.curve_to(1000 - 60 * S, yw - 330, 1000 + 62 * S, yw - 350, 1000 + 66 * S, yw + 26); cr.close_path(); cr.set_source_rgba(.90, .95, .97, .50); cr.fill_preserve(); cr.set_source_rgba(1, 1, 1, .75); cr.set_line_width(4); cr.stroke()
+        for q in range(-50, 60, 13): cr.set_source_rgba(1, 1, 1, .34); cr.set_line_width(3); cr.move_to(1000 + q * S, yw + 24); cr.curve_to(1000 + q * S * .96, yw - 160, 1000 + q * S * .9, yw - 230, 1000 + q * S * .82, yw - 262 + abs(q) * .9); cr.stroke()
     if 'rain' in kv:
         r = np.random.default_rng(3); k = on(t, float(kv['rain']), .8); cr.set_line_width(2.2)
         for i in range(260): v = r.uniform(1100, 1700); xx = (r.uniform(0, W) - .16 * v * t) % W; yy = (r.uniform(0, H) + v * t) % H; cr.set_source_rgba(.92, .94, .96, .30 * k); cr.new_path(); cr.move_to(xx, yy); cr.line_to(xx + 7, yy - 44); cr.stroke()
@@ -851,3 +1005,55 @@ def render_spec(desc, gid=None):
 def frame(desc, t, d):
     """One frame as an RGB picture (for tests)."""
     s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); cr = cairo.Context(s); render_spec(desc)(cr, t, d); a, _ = pixels(cr); return cv2.cvtColor(a, cv2.COLOR_BGRA2RGB)
+
+
+_DESC = {}
+
+
+def _t(v, i=0):
+    """The first number of '1.2-4@..' and the like."""
+    m = re.findall(r'-?[\d.]+', v); return float(m[i]) if len(m) > i else None
+
+
+def fx(g):
+    """Quiet sounds for a shot: [(seconds, kind)], from the same word-synced spec as the picture."""
+    kind, kv = spec(_DESC[g['gid']]); d = g['dur_final']; ev = []; at = lambda *K: [float(kv[k]) for k in K if kv.get(k)]
+    if kind == 'card': n = int(kv['n']); kind2, k2 = spec(CARDS[n][0]); ev += [(.1, 'steps:%.2f' % (d - .2))] if 'path' in k2 else [(.1, 'fire:%.2f' % d)] if k2.get('light') == 'smoke' else [(.1, 'water:%.2f' % d)] if n == 16 else []
+    if kind in ('fly', 'flat'):
+        if '>' in kv.get('lv', ''): v, _, w = kv['lv'].partition('@'); a, b = rng(w) if w else (0, d); ev.append((max(0, a), 'water:%.2f' % (min(b, d) - max(0, a) + 1.2)))
+        if 'path' in kv: a, b = rng(kv['path'].split('@')[1]) if '@' in kv['path'] else (0, d); b > .5 and ev.append((max(0, a), 'steps:%.2f' % min(d, b - max(0, a))))
+        if kv.get('light') == 'smoke': ev.append((0, 'fire:%.2f' % d))
+        ev += [(float(q.split(',')[1].split('-')[0]), 'pencil') for q in kv.get('ring', '').split('|') if q]
+    if kind == 'pic':
+        if any(q in kv['file'] for q in ('/033', '/034', '/035', '/036', '/053')): ev.append((0, 'fire:%.2f' % d))
+        ev += [(q, 'gun') for q in at('gun')] + [(q, 'horn:2.4:q') for q in at('horn')] + [(q, 'creak') for q in at('creak')]
+    if kind in ('chart', 'atlas'): ev.append((.05, 'paper'))
+    if kind == 'chart': ev += [(q, 'pencil') for q in at('num')]
+    if kind == 'atlas': ev += [(.4, 'paper'), (fl(kv, 'mp', 2.5) + 2.3, 'pencil'), (fl(kv, 'qr', 6), 'paper')]
+    if kind == 'cal': ev += [(float(q.split(',')[2]), 'tick') for q in kv.get('days', '').split('|') if q] + [(float(q.split(',')[2]) + .3, 'knock') for q in kv.get('days', '').split('|') if q]
+    if kind == 'say': ev += [(float(q.partition('@')[2]), 'pencil') for q in kv['q'].split('|')[:1] if '@' in q]
+    if kind == 'echo': ev += [(q, 'ping') for q in np.arange(.4, d - 1, 2.6)]
+    if kind == 'finder': ev += [(q, 'pencil') for q in np.arange(fl(kv, 's2', 9), min(d, fl(kv, 's2', 9) + 2), .5)]
+    if kind == 'crane': ev += [(fl(kv, 's2', 3), 'creak'), (fl(kv, 's2', 3) + 1.4, 'creak'), (fl(kv, 's3', 6), 'boom')]
+    if kind == 'squall': ev += [(fl(kv, 's2', 3), 'boom')] if 0 < fl(kv, 's2', 3) < d else []
+    if kind == 'wheel': ev += [(fl(kv, 's1', 1), 'creak'), (fl(kv, 's2', 3), 'creak')]
+    if kind == 'tv': ev += [(.1, 'click')]
+    if kind == 'rock': ev += [(q, 'knock') for q in at('s1', 's2', 's3')]
+    if kind == 'lift' and kv.get('look') == 'cranks': ev += [(q, 'tick') for q in np.arange(max(.2, fl(kv, 's1', 0)), d - .2, .31)]
+    if kind == 'lift' and kv.get('look') != 'cranks': ev += [(fl(kv, 's1', 1) + i * .28, 'knock') for i in range(6)]
+    if kind == 'rise': ev += [(q, 'creak') for q in at('s1', 's2')]
+    if kind == 'turn': ev += [(fl(kv, 's1', 1), 'creak')] if fl(kv, 's1', 1) > 0 else [(fl(kv, 's3', 1), 'water:3.5')]
+    if kind == 'dig': ev += [(.1, 'water:%.2f' % (d - .1))]
+    if kind in ('stand', 'ruler', 'cut', 'lines', 'jen', 'size', 'bars'): ev += [(q, 'pencil') for q in at('f19', 's70', 's1', 's2', 's3') if q < 90]
+    return [(max(0, t), k) for t, k in ev if -.5 <= t < d - .05]
+
+
+def _build():
+    a = os.path.join(V20, 'voice', 'word-timings.json'); p = os.path.join(os.environ.get('BUILD_DIR', os.path.join(V20, 'build')), 'timeline.json')
+    if not (os.path.exists(a) and os.path.exists(p)): return
+    al, tl = json.load(open(a)), json.load(open(p))
+    for s in tl['shots']:
+        if s.get('kind') == 'G': d = sync(s['desc'], s, tl, al); _DESC[s['gid']] = d; G[s['gid']] = render_spec(d, s['gid'])
+
+
+_build()

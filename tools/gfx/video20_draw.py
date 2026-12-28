@@ -8,7 +8,7 @@ import math, functools
 import numpy as np
 import cairo
 import cv2
-from video19 import hexc, mix, ease, seg, on, poly, blit, rrect
+from video20_base import hexc, mix, ease, seg, on, poly, blit, rrect
 
 W, H = 1920, 1080
 SKY = {'day': ('#8FB4C8', '#E9E2C8'), 'gold': ('#93A7AF', '#F6CF8C'), 'dusk': ('#4A4C72', '#E89A6A'), 'night': ('#0A1122', '#26344F'), 'storm': ('#3C4A52', '#8D968F')}
