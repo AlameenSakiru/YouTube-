@@ -210,7 +210,7 @@ def gauge(cr, kv, t, d, lev=None):
     if lev is None: v = kv['head'].split('>'); h0 = fl(kv, 'hs', .4); u = ease(seg(t, h0, float(kv['he']) if 'he' in kv else h0 + fl(kv, 'hd', 1.6))); ft = float(v[0]) + (float(v[-1]) - float(v[0])) * u if len(v) > 1 else float(v[0]) * u
     k = min(1, ft / 165); y = y0 + (y1 - y0) * k; g = cairo.LinearGradient(x - 230, 0, W, 0); g.add_color_stop_rgba(0, .04, .05, .07, 0); g.add_color_stop_rgba(1, .04, .05, .07, .46 * a); cr.set_source(g); cr.rectangle(x - 230, 0, W - x + 230, H); cr.fill(); cr.set_source_rgba(*CREAM, .75 * a); cr.set_line_width(3); cr.move_to(x, y0); cr.line_to(x, y1); cr.stroke()
     for f in range(0, 161, 20): q = y0 + (y1 - y0) * f / 165; cr.move_to(x - (14 if f % 40 else 22), q); cr.line_to(x, q); cr.stroke(); f % 40 == 0 and f and put(cr, str(f), x - 34, q + 9, 27, BODY, CREAM, .8 * a * min(1, abs(q - y) / 60), 'r', sh=.3)
-    put(cr, 'lake level', x + 6, y0 - 22, 30, ITAL, CREAM, a, 'c'); cr.set_source_rgba(*LAKE, .85 * a); cr.set_line_width(13); cr.move_to(x + 9, y0 if lev is None else y); cr.line_to(x + 9, y if lev is None else y1); cr.stroke(); cr.set_source_rgba(*YEL, a); cr.move_to(x + 4, y); cr.line_to(x + 34, y - 15); cr.line_to(x + 34, y + 15); cr.close_path(); cr.fill()
+    put(cr, kv.get('hl', 'lake level'), x + 6, y0 - 22, 30, ITAL, CREAM, a, 'c'); cr.set_source_rgba(*LAKE, .85 * a); cr.set_line_width(13); cr.move_to(x + 9, y0 if lev is None else y); cr.line_to(x + 9, y if lev is None else y1); cr.stroke(); cr.set_source_rgba(*YEL, a); cr.move_to(x + 4, y); cr.line_to(x + 34, y - 15); cr.line_to(x + 34, y + 15); cr.close_path(); cr.fill()
     round(ft) and put(cr, '%d ft' % round(ft), x - 34, y + 17, 52, HEAD, YEL, a, 'r')
 
 

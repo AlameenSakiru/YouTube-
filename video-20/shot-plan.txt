@@ -9,8 +9,8 @@ G|-|the best thing anybody ever|fly; light=morning; g=0; a=45.84,-87.00,9600,187
 G|-|it was the fall of|pic; file=video-20/images/001.jpg; z=1.02>1.10; cap=Fall 1967; ct=.5-5.4
 G|-|when something down there took|pic; file=video-20/images/001.jpg; z=1.42>1.60; fx=.42; fy=.60
 G|-|nets cost money so the|flat; v=45.13,-87.37,62 > 45.13,-87.37,56; lv=0; light=noon; way=eggharbor,45.10/-87.35,45.125/-87.42,45.17/-87.43,empty@~a_man_from-~out_to_shipwrecks; ring=empty,.2,54; labs=The net,empty,.3,-90,-90,54|Egg Harbor,eggharbor,~egg_harbor,70,70,54|Chambers Island,chambers,.6,70,-70,42
-G|-|he followed the line down|pic; file=video-20/images/002.jpg; z=1.02>1.12; head=0>50; hs=.4; he=~fifty_feet
-G|-|at a hundred feet the|pic; file=video-20/images/003.jpg; z=1.02>1.10; head=50>100; hs=-1; hd=1.2
+G|-|he followed the line down|pic; file=video-20/images/002.jpg; z=1.02>1.12; head=0>50; hs=.4; he=~fifty_feet; hl=surface
+G|-|at a hundred feet the|pic; file=video-20/images/003.jpg; z=1.02>1.10; head=50>100; hs=-1; hd=1.2; hl=surface
 G|-|it was wrapped around the|pic; file=video-20/images/003.jpg; z=1.28>1.44; fx=.55
 G|-|she was standing upright in|pic; file=video-20/images/004.jpg; z=1.02>1.12
 G|-|they found both her masts|stand; sea=dark; ms=~masts_still; mk=~loading_marks
@@ -91,7 +91,7 @@ G|-|from death's door you walk|fly; light=gold; a=@empty,24,246,4000,.44,50; b=@
 G|-|you don't notice it because|pic; file=video-20/images/005.jpg; z=1.12>1.22; fy=.55
 G|-|two hours later when the|pic; file=video-20/images/018.jpg; z=1.02>1.13
 G|-|she's a schooner ninety five|jen; s1=~ninety_five; s2=~stacked_with
-G|-|this isn't the ship from|pic; file=video-20/images/018.jpg; z=1.30>1.42; big=The Jennibel; bs=~the_jennibel; by=930; bz=110
+G|-|this isn't the ship from|pic; file=video-20/images/018.jpg; z=1.30>1.42; big=The Jennibel; bs=~the_jennibel; by=230; bz=110
 G|-|she was on her way|turn; s1=~rolled_her_over-.3; s2=99; s3=999
 G|-|her crew climbed up onto|pic; file=video-20/images/019.jpg; z=1.02>1.10
 G|-|a tug that was lying|pic; file=video-20/images/020.jpg; z=1.02>1.12
@@ -154,7 +154,7 @@ G|-|one of the children in|pic; file=video-20/images/035.jpg; z=1.36>1.22; fx=.5
 G|-|south of green island you|fly; light=night; a=@brown,15.5,212,2600,.46,50; b=@brown,11.5,212,2300,.50,50; path=newman>brown@-6-4.2
 G|-|toward midnight your lamp finds|pic; file=video-20/images/037.jpg; z=1.02>1.12
 G|-|they belong to a steamer|squall; ship=brown; night=1; s1=~her_crew-1.0; s2=~with_a_bang; s3=~with_a_bang+1.2; bang=1; boat=~her_crew; line=The W. L. Brown, 21 October 1886. Simplified
-G|-|the engine was pulled out|pic; file=video-20/images/037.jpg; z=1.32>1.46; fx=.52; fy=.46
+G|-|the engine was pulled out|pic; file=video-20/images/037.jpg; z=1.32>1.46; fx=.52; fy=.80
 G|-|toward morning it's the mud|fly; light=morning; a=@44.93/-87.60,14,214,2700,.50,52; b=@44.92/-87.61,12,214,2500,.50,52; path=brown>46.4@-1-6
 G|-|if you or your parents|pic; file=video-20/images/038.jpg; z=1.02>1.13
 G|-|for years mills on the|flat; v=44.625,-87.86,38 > 44.625,-87.87,36; light=noon; lv=0; plume=~went_into; labs=the Fox River,44.548/-87.985,~fox_river,120,-40,56; big=700,000 pounds^of PCBs; bs=~seven_hundred-.3; bx=1110; by=640; bz=92
