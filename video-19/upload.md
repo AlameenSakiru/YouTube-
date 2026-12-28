@@ -84,9 +84,9 @@ Lake Superior depths, NOAA: https://www.ncei.noaa.gov/products/great-lakes-bathy
 
 ## Tags
 
-edmund fitzgerald, ss edmund fitzgerald, edmund fitzgerald wreck, edmund fitzgerald shipwreck, edmund fitzgerald documentary, edmund fitzgerald wreck found, edmund fitzgerald stern, edmund fitzgerald bell, edmund fitzgerald rov, edmund fitzgerald investigation, edmund fitzgerald sinking animation, edmund fitzgerald explained, bottom of lake superior, lake superior shipwrecks, side scan sonar shipwreck, great lakes shipwreck documentary, great lakes files
+edmund fitzgerald, what happened to the edmund fitzgerald, how did the edmund fitzgerald split in half, edmund fitzgerald wreck, edmund fitzgerald documentary, ss edmund fitzgerald, edmund fitzgerald found, edmund fitzgerald explained, edmund fitzgerald cause, edmund fitzgerald sinking, edmund fitzgerald shipwreck, edmund fitzgerald theory, edmund fitzgerald bell, edward fitzgerald ship, lake superior shipwrecks, great lakes shipwrecks documentary, great lakes files
 
-(Researched on 27 December with YouTube's own search suggestions for viewers in the United States: 34 searches, 166 phrases. Every tag except the channel name is a phrase YouTube suggests, and every one is true for the film. **Not used, because they would be untrue:** "wreck footage", "underwater footage", "dive footage", "rov footage", "expedition 94", "body", "coast guard audio". **Left out on purpose:** the song and its singer.)
+(Researched on 28 December for the new title with YouTube's own search suggestions: 254 searches in the United States and Canada, 937 different phrases; `research/video-19/data/tags-28-dec.csv`. Every tag except the channel name is a phrase that YouTube suggests, and every one is true for the film. New: "how did the edmund fitzgerald split in half" (suggested from ten different beginnings, it is this film's question) and "edward fitzgerald ship", the common mistake with her name; YouTube Help says that tags are useful for exactly that and otherwise "play a minimal role". **Not used, because they would be untrue:** wreck footage, underwater footage, dive footage, drone footage, real time, simulation, expedition 94. **Out of respect:** body, remains, victims, crew member found. **Also left out:** the song and its singer, names of people and of other channels.)
 
 ## Rights check (27 December)
 
