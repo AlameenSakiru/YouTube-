@@ -15,14 +15,14 @@ import cv2
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
 DATA = os.path.join(ROOT, 'video-20', 'bay.npz')
-CELL = 75.0; LAT0, LON0 = 46.085, -88.0; KY = 111132.0; KX = 111320.0 * math.cos(math.radians(45.25))
+CELL = 75.0; LAT0, LON0 = 46.085, -88.75; KY = 111132.0; KX = 111320.0 * math.cos(math.radians(45.25))
 EX = 38.0                                            # depths are drawn this many times deeper
 
 
 def xy(lat, lon): return (lon - LON0) * KX, (lat - LAT0) * KY           # metres east and north of the north-west corner
 
 
-def make(src, dst, s=44.42, e=-85.62):
+def make(src, dst, s=44.20, e=-85.62):
     sys.path.insert(0, HERE); import video19_geo as G
     V, _ = G.netcdf(src); rd = lambda k: np.fromfile(src, V[k][1], int(np.prod(V[k][0])), offset=V[k][2]).reshape(V[k][0])
     X, Y, Z = rd('x').astype(np.float64), rd('y').astype(np.float64), rd('z').astype(np.float32)
@@ -31,7 +31,9 @@ def make(src, dst, s=44.42, e=-85.62):
     lon = LON0 + (np.arange(w) + .5) * CELL / KX; lat = LAT0 - (np.arange(h) + .5) * CELL / KY
     mx = np.tile(((lon - X[0]) / (X[1] - X[0])).astype(np.float32), (h, 1)); my = np.tile(((lat - Y[0]) / (Y[1] - Y[0])).astype(np.float32)[:, None], (1, w))
     gap = ~np.isfinite(Z); print('cells without a number: %.1f%%' % (100 * gap.mean())); Z = np.where(gap, 30.0, Z).astype(np.float32)      # only land far from the shore
-    z = cv2.remap(Z, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); np.savez_compressed(dst, z=np.round(z * 20).astype(np.int16)); print(z.shape, 'deepest %.1f m' % z.min(), os.path.getsize(dst) // 1024, 'KB')
+    z = cv2.remap(Z, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); k = np.clip((X[0] - lon) * KX / CELL / 60, 0, 1).astype(np.float32); wild = 34 + 9 * noise(z.shape, 90, 5) + 5 * noise(z.shape, 28, 6)
+    z = np.where(k[None] > 0, np.maximum(z, 2) * (1 - k) + np.maximum(wild, 6) * k, z).astype(np.float32)          # west of the grid (88 degrees) there is only land: drawn by us, no depths there
+    z = np.where(z > 1.5, np.round(z), np.round(z * 20) / 20); np.savez_compressed(dst, z=np.round(z * 20).astype(np.int16)); print(z.shape, 'deepest %.1f m' % z.min(), os.path.getsize(dst) // 1024, 'KB')
 
 
 @functools.lru_cache(1)
@@ -64,7 +66,7 @@ LIGHT = {
     'noon': dict(az=190, el=34, sun=(1.04, 1.0, .92), sh=(.46, .50, .56), top=(84, 130, 180), mid=(160, 192, 214), hor=(226, 226, 214), glow=(250, 240, 214), haze=(212, 216, 212), dist=140, cloud=.7),
     'gold': dict(az=236, el=10, sun=(1.26, .95, .58), sh=(.36, .38, .50), top=(88, 116, 150), mid=(196, 180, 160), hor=(255, 206, 128), glow=(255, 214, 120), haze=(238, 200, 148), dist=115, cloud=.9),
     'dusk': dict(az=250, el=5, sun=(1.02, .62, .46), sh=(.27, .28, .42), top=(48, 56, 92), mid=(120, 98, 122), hor=(236, 146, 96), glow=(255, 176, 96), haze=(150, 116, 122), dist=95, cloud=.9),
-    'night': dict(az=150, el=30, sun=(.30, .37, .52), sh=(.10, .13, .21), top=(9, 14, 30), mid=(19, 29, 52), hor=(44, 58, 86), glow=(74, 90, 122), haze=(26, 36, 58), dist=60, cloud=.35),
+    'night': dict(az=150, el=26, sun=(.44, .54, .74), sh=(.17, .21, .33), top=(12, 19, 42), mid=(28, 42, 74), hor=(66, 86, 122), glow=(98, 118, 154), haze=(40, 54, 86), dist=75, cloud=.35),
     'smoke': dict(az=275, el=12, sun=(.86, .42, .22), sh=(.16, .12, .13), top=(30, 20, 22), mid=(84, 44, 30), hor=(214, 92, 36), glow=(255, 140, 50), haze=(110, 58, 38), dist=42, cloud=1.0),
 }
 
