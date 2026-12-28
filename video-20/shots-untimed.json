@@ -1,0 +1,2062 @@
+[
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "the best thing anybody ever",
+  "desc": "fly; light=morning; g=0; a=45.84,-87.00,9600,187,.17,54; b=45.80,-87.01,8800,186,.17,54; lv=0>-34@~green_bay-~water_out+1.4",
+  "optional": false,
+  "gid": "G01",
+  "word": 0
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "it was the fall of",
+  "desc": "pic; file=video-20/images/001.jpg; z=1.02>1.10; cap=Fall 1967; ct=.5-5.4",
+  "optional": false,
+  "gid": "G02",
+  "word": 27
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "when something down there took",
+  "desc": "pic; file=video-20/images/001.jpg; z=1.42>1.60; fx=.42; fy=.60",
+  "optional": false,
+  "gid": "G03",
+  "word": 48
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "nets cost money so the",
+  "desc": "flat; v=45.13,-87.37,62 > 45.13,-87.37,56; lv=0; light=noon; way=eggharbor,45.10/-87.35,45.125/-87.42,45.17/-87.43,empty@~a_man_from-~out_to_shipwrecks; ring=empty,.2,54; labs=The net,empty,.3,-90,-90,54|Egg Harbor,eggharbor,~egg_harbor,70,70,54|Chambers Island,chambers,.6,70,-70,42",
+  "optional": false,
+  "gid": "G04",
+  "word": 60
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "he followed the line down",
+  "desc": "pic; file=video-20/images/002.jpg; z=1.02>1.12; head=0>50; hs=.4; he=~fifty_feet",
+  "optional": false,
+  "gid": "G05",
+  "word": 90
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "at a hundred feet the",
+  "desc": "pic; file=video-20/images/003.jpg; z=1.02>1.10; head=50>100; hs=-1; hd=1.2",
+  "optional": false,
+  "gid": "G06",
+  "word": 123
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "it was wrapped around the",
+  "desc": "pic; file=video-20/images/003.jpg; z=1.28>1.44; fx=.55",
+  "optional": false,
+  "gid": "G07",
+  "word": 135
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "she was standing upright in",
+  "desc": "pic; file=video-20/images/004.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G08",
+  "word": 144
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "they found both her masts",
+  "desc": "stand; sea=dark; ms=~masts_still; mk=~loading_marks",
+  "optional": false,
+  "gid": "G09",
+  "word": 164
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "nobody knew her name the",
+  "desc": "chart; v=45.13,-87.28,96 > 45.205,-87.385,27; c1=4.4; num=~the_depth_of; labs=Chambers Island,chambers,.2,0,10,44",
+  "optional": false,
+  "gid": "G10",
+  "word": 181
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "so when we drained green",
+  "desc": "fly; light=morning; a=@empty,34,205,8200,.42,52; b=@empty,15,214,4200,.46,52; ring=empty,~off_chambers,70; labs=Chambers Island,chambers,~off_chambers+.6,60,-110,46",
+  "optional": false,
+  "gid": "G11",
+  "word": 199
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "the mud is there and",
+  "desc": "pic; file=video-20/images/005.jpg; z=1.02>1.09",
+  "optional": false,
+  "gid": "G12",
+  "word": 220
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "nobody can really drain green",
+  "desc": "fly; light=morning; a=44.30,-87.72,15000,14,.12,46; b=44.43,-87.70,12800,14,.12,46; c1=22; num=~have_measured-~hundred_thousand,~left_out; lv=0>-49@~left_out+.3-~this_film+1.0; labs=Green Bay (the city),city,.6-6,70,-170,46|Death's Door,door,.9-6,-10,-110,44; big=600,000 depths; bs=~hundred_thousand-.3-~left_out-.3; bx=1010; by=1000; bz=92",
+  "optional": false,
+  "gid": "G13",
+  "word": 0
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "the ships on it are",
+  "desc": "pic; file=video-20/images/014.jpg; z=1.05>1.10",
+  "optional": false,
+  "gid": "G14",
+  "word": 54
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "it isn't a deep bay",
+  "desc": "ruler; m=44>12; go=~seventy_feet+.8-~stuck_up; s70=~seventy_feet; dp=~good_ruler; light=gold",
+  "optional": false,
+  "gid": "G15",
+  "word": 60
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "in more than half of",
+  "desc": "flat; v=45.17,-86.95,152 > 45.17,-86.97,146; light=morning; lv=0; sh=70@.3; big=More than half^of the bay^is shallower; bs=.8; bx=1120; by=420; bz=92",
+  "optional": false,
+  "gid": "G16",
+  "word": 89
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "and any kid in a",
+  "desc": "pic; file=video-20/images/006.jpg; z=1.03>1.12",
+  "optional": false,
+  "gid": "G17",
+  "word": 106
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "unluckily she sank in the",
+  "desc": "ruler; m=14>49; go=-.4-~other_half+.3; s70=-9; under=She sank in^the other half@~other_half; dp=-9; light=gold",
+  "optional": false,
+  "gid": "G18",
+  "word": 116
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "she wasn't on the chart",
+  "desc": "lines; s2=~two_hundred; s3=~a_ship_can",
+  "optional": false,
+  "gid": "G19",
+  "word": 123
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "from death's door where the",
+  "desc": "flat; v=45.02,-87.20,172 > 45.00,-87.25,164; light=morning; path=door>city@~death's_door-~seventy_three+.6; labs=Death's Door,door,~death's_door,110,-60,56|The city of Green Bay,city,~the_city,130,60,56; big=73 miles; bs=~seventy_three; bx=1290; by=600; bz=130; bc=y",
+  "optional": false,
+  "gid": "G20",
+  "word": 161
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "with the water gone you",
+  "desc": "pic; file=video-20/images/007.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G21",
+  "word": 180
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "we'll go in october because",
+  "desc": "cal; days=3,1903,~because_that's,s|8,1871,~because_that's+.35|17,1892,~because_that's+.7|21,1886,~because_that's+1.05,s|28,1891,~because_that's+1.4|28,1892,~because_that's+1.75; sub=The days these ships came down; ss=~most_of",
+  "optional": false,
+  "gid": "G22",
+  "word": 201
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "and at the end we'll",
+  "desc": "fly; light=gold; a=@empty,24,214,5200,.46,52; b=@empty,13,220,3600,.48,52; ring=empty,~empty_place,74",
+  "optional": false,
+  "gid": "G23",
+  "word": 214
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "on the eighteenth of september",
+  "desc": "pic; file=video-20/images/008.jpg; z=1.02>1.12; gun=~one_gun",
+  "optional": false,
+  "gid": "G24",
+  "word": 0
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "and sailed for niagara she",
+  "desc": "lakes; v=45.0,-83.9,17 > 44.6,-83.3,15.4; way=45.45/-86.75,45.75/-85.9,45.88/-84.75,45.6/-83.6,44.6/-82.6,43.4/-82.2,42.35/-82.95,41.9/-82.8,42.1/-81.2,42.7/-79.4,43.05/-79.0@.3-~niagara_river; labs=Washington Island,45.38/-86.9,.2,0,-150,46|Niagara,43.08/-79.05,.6,40,-120,54|built here^the same year,43.08/-79.05,~same_year,60,150,50; big=The Griffon; bs=~the_griffon; bx=110; by=190; bz=104",
+  "optional": false,
+  "gid": "G25",
+  "word": 27
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "he stayed behind himself with",
+  "desc": "pic; file=video-20/images/009.jpg; z=1.02>1.10",
+  "optional": false,
+  "gid": "G26",
+  "word": 66
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "that night they were halfway",
+  "desc": "fly; light=night; lv=0; g=0; a=@45.27/-86.93,17,300,3000,.54,52; b=@45.27/-86.93,14,300,2700,.54,52; way=45.335/-86.905,45.29/-86.925,45.255/-86.955@.2-5; labs=Washington Island,45.36/-86.90,.4,60,-110,46",
+  "optional": false,
+  "gid": "G27",
+  "word": 82
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the men shouted to one",
+  "desc": "pic; file=video-20/images/009.jpg; z=1.34>1.50; fx=.46; fy=.58",
+  "optional": false,
+  "gid": "G28",
+  "word": 100
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the griffon was somewhere out",
+  "desc": "fly; light=night; lv=0; g=0; a=45.30,-86.62,1700,96,.40,50; b=45.30,-86.52,1700,96,.40,50",
+  "optional": false,
+  "gid": "G29",
+  "word": 121
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "people have been finding her",
+  "desc": "lakes; v=44.9,-84.6,13 > 44.9,-84.6,12.2; quest=45.55/-86.6@.4|44.7/-86.9@.9|43.2/-87.0@1.3|45.35/-85.6@~lake_michigan+.5|45.75/-83.4@~lake_huron|44.9/-82.4@~lake_huron+.4|45.6/-81.9@~lake_huron+.8|43.9/-82.6@~lake_huron+1.2; labs=Lake Michigan,43.9/-87.0,~lake_michigan,0,0,56|Lake Huron,44.4/-82.3,~lake_huron,0,0,56",
+  "optional": false,
+  "gid": "G30",
+  "word": 135
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the wisconsin historical society keeps",
+  "desc": "say; a=45.35,-86.80,3000,250,.25,56; b=45.35,-86.84,2900,250,.25,56; light=night; lv=0; g=0; dim=.6; q=*The Wisconsin Historical Society on every find so far:@.4|not enough evidence@~enough_evidence; kind=SOURCE; line=wisconsinshipwrecks.org, in our words; sz=128",
+  "optional": false,
+  "gid": "G31",
+  "word": 149
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the griffon sailed out of",
+  "desc": "two; f1=video-20/images/008.jpg; l1=The Griffon|Lost, never found; s1=.2; f2=video-20/images/004.jpg; l2=The ship in the net|Found, then lost; s2=~with_the_ship; x1=.5; x2=.5",
+  "optional": false,
+  "gid": "G32",
+  "word": 177
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the griffon has a page",
+  "desc": "atlas; mp=~shipwreck_atlas; qr=~the_wall_map",
+  "optional": false,
+  "gid": "G33",
+  "word": 208
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "close to where the griffon",
+  "desc": "fly; light=gold; g=0; a=45.29,-86.70,9400,312,.15,58; b=45.31,-86.76,8800,316,.15,58; lv=0>-31@~fifty_years-~water_is",
+  "optional": false,
+  "gid": "G34",
+  "word": 0
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "north of washington island the",
+  "desc": "pic; file=video-20/images/010.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G35",
+  "word": 33
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "the bed is about a",
+  "desc": "cut; s1=~a_mile; s2=~eight_story",
+  "optional": false,
+  "gid": "G36",
+  "word": 55
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "we followed it for thirty",
+  "desc": "fly; light=morning; a=45.88,-87.00,9000,184,.17,56; b=45.70,-87.02,7000,176,.17,56; lv=-34; g=0; labs=Washington Island,washington,~washington_island,0,-130,46",
+  "optional": false,
+  "gid": "G37",
+  "word": 76
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "until it ended in the",
+  "desc": "fly; light=morning; lv=-55; g=0; a=45.08,-86.06,14500,302,.10,56; b=45.14,-86.18,12500,302,.10,56; labs=the delta,45.335/-86.60,~a_delta-.5,70,120,60",
+  "optional": false,
+  "gid": "G38",
+  "word": 99
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "traces of it turned up",
+  "desc": "chart; v=45.52,-87.02,74 > 45.54,-87.02,64; cap=The 1920s; ct=~nineteen_twenties; cx=110; cy=190; river=.4,~no_sense; labs=Washington Island,washington,.2,0,16,42|Little Bay de Noc,45.79/-86.96,.3,170,0,40",
+  "optional": false,
+  "gid": "G39",
+  "word": 109
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "about thirty years later a",
+  "desc": "fly; light=gold; a=44.70,-86.62,14500,344,.11,54; b=44.76,-86.63,13800,344,.11,54; lv=0>-55@~it_showed-~far_lower+1.0; g=0; labs=Lake Michigan,45.0/-86.45,.4,0,0,64",
+  "optional": false,
+  "gid": "G40",
+  "word": 135
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "this floor was probably dry",
+  "desc": "fly; light=gold; lv=-32; g=0; a=45.36,-86.60,11500,283,.12,56; b=45.37,-86.68,10500,282,.12,56",
+  "optional": false,
+  "gid": "G41",
+  "word": 161
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the river he thought",
+  "desc": "pic; file=video-20/images/011.jpg; z=1.02>1.09",
+  "optional": false,
+  "gid": "G42",
+  "word": 183
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "ice was still blocking superior's",
+  "desc": "lakes; v=46.15,-85.6,8.4 > 45.75,-85.9,7.4; ice=.2; way=46.55/-86.6,46.35/-86.75,46.05/-86.95,45.75/-87.02,45.45/-87.0,45.42/-86.75,45.3/-86.3@~so_the_lake-~across_this_floor+.8@river; labs=~Ice,46.95/-83.9,.5,0,20,110|Lake Superior,47.0/-86.7,.2,0,0,56|Green Bay,45.2/-87.5,~across_this,-60,120,50",
+  "optional": false,
+  "gid": "G43",
+  "word": 193
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "and at times it may",
+  "desc": "pic; file=video-20/images/011.jpg; z=1.30>1.46; fx=.52; fy=.62; big=10,000 to 5,000 years ago; bs=~ten_thousand; by=930; bz=96",
+  "optional": false,
+  "gid": "G44",
+  "word": 220
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "the gap it used is",
+  "desc": "pic; file=video-20/images/012.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G45",
+  "word": 242
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "all that water had to",
+  "desc": "lakes; v=45.75,-85.9,7.4 > 45.8,-84.95,3.6; c0=~another_river; way=45.45/-87.0,45.42/-86.75,45.3/-86.3,45.5/-85.6,45.8/-84.9,45.75/-84.2@.2-~another_river@river; ring=45.815/-84.73,~mackinac_bridge,86; labs=the Mackinac Bridge,45.815/-84.73,~mackinac_bridge,-90,-190,64; big=We drained that one, too; bs=~and_we've; bx=110; by=960; bz=80; bc=y",
+  "optional": false,
+  "gid": "G46",
+  "word": 263
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "then comes death's door the",
+  "desc": "fly; light=morning; a=@door,13.5,292,2800,.47,52; b=@door,10.5,296,2500,.50,52; path=.7>1.6@0-9; labs=the islands,45.345/-86.93,~the_islands,60,130,50|Door Peninsula,45.262/-87.03,~tip_of,-40,130,50",
+  "optional": false,
+  "gid": "G47",
+  "word": 0
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "there would be about eighty",
+  "desc": "pic; file=video-20/images/013.jpg; z=1.02>1.12; head=0>80; hs=.2; hd=1.6",
+  "optional": false,
+  "gid": "G48",
+  "word": 30
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "the government's sailing directions of",
+  "desc": "say; a=45.33,-86.80,3000,250,.25,56; b=45.33,-86.84,2900,250,.25,56; light=storm; lv=0; g=0; dim=.62; q=\u201ccertain destruction awaits@~certain_destruction|the craft going ashore\u201d@~the_craft; who=Sailing directions, U.S. Hydrographic Office, 1906; ws=.8; sz=112",
+  "optional": false,
+  "gid": "G49",
+  "word": 51
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "by seventeen twenty eight the",
+  "desc": "chart; v=45.30,-86.98,46 > 45.30,-86.98,40; cap=1728; ct=.3; cx=110; cy=190; labs=Cap a la Mort,45.262/-87.075,~the_word_death,0,0,76",
+  "optional": false,
+  "gid": "G50",
+  "word": 69
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "people tell a story about",
+  "desc": "fly; light=dusk; lv=0; g=0; a=@pilot,13,300,1700,.50,52; b=@pilot,10,304,1500,.50,52",
+  "optional": false,
+  "gid": "G51",
+  "word": 85
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "in the oldest versions that",
+  "desc": "say; a=@pilot,10,304,1500,.50,52; b=@pilot,8.6,306,1450,.50,52; light=dusk; lv=0; g=0; dim=.60; q=*In the oldest written versions@.3|no war party@~no_war_party|only a sudden storm@~sudden_storm; kind=SOURCE; line=Wisconsin Historical Society, in our words; sz=116",
+  "optional": false,
+  "gid": "G52",
+  "word": 104
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "what's really lying here off",
+  "desc": "pic; file=video-20/images/014.jpg; z=1.02>1.13",
+  "optional": false,
+  "gid": "G53",
+  "word": 126
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the forest was the first",
+  "desc": "fly; light=storm; lv=0; g=0; a=@pilot,8.2,306,1250,.46,50; b=@pilot,5.6,308,1000,.48,50; lamp=pilot,.3,210",
+  "optional": false,
+  "gid": "G54",
+  "word": 0
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the twenty eighth of october",
+  "desc": "rock; s1=.9",
+  "optional": false,
+  "gid": "G55",
+  "word": 17
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the next fall on the",
+  "desc": "cal; days=28,1891,-5|17,1892,~seventeenth_of; sub=The next fall; ss=.2",
+  "optional": false,
+  "gid": "G56",
+  "word": 39
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "was running through the door",
+  "desc": "rock; s1=-9; s2=~threw_her_up",
+  "optional": false,
+  "gid": "G57",
+  "word": 52
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "when a third ship came",
+  "desc": "pic; file=video-20/images/015.jpg; z=1.02>1.11",
+  "optional": false,
+  "gid": "G58",
+  "word": 92
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "and it was the twenty",
+  "desc": "cal; days=28,1891,-5|17,1892,-5|28,1892,~twenty_eighth; sub=A year to the day; ss=~a_year_to",
+  "optional": false,
+  "gid": "G59",
+  "word": 109
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "it was eight in the",
+  "desc": "rock; s1=-9; s2=-9; s3=.9; snow=1",
+  "optional": false,
+  "gid": "G60",
+  "word": 123
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "her captain described afterwards what",
+  "desc": "pic; file=video-20/images/016.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G61",
+  "word": 132
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "he told the captain to",
+  "desc": "pic; file=video-20/images/016.jpg; z=1.36>1.52; fx=.50; fy=.56",
+  "optional": false,
+  "gid": "G62",
+  "word": 164
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "a single misstep would have",
+  "desc": "say; file=video-20/images/016.jpg; q=\u201cA single misstep@.1|would have carried us@~would_have|into deep water.\u201d@~into_deep; who=The captain of the Nichols; ws=1.0; sz=116",
+  "optional": false,
+  "gid": "G63",
+  "word": 196
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the others jumped one at",
+  "desc": "pic; file=video-20/images/015.jpg; z=1.34>1.48; fx=.50; fy=.50",
+  "optional": false,
+  "gid": "G64",
+  "word": 209
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the captain's old father and",
+  "desc": "pic; file=video-20/images/016.jpg; z=1.55>1.36; fx=.36; fy=.54",
+  "optional": false,
+  "gid": "G65",
+  "word": 224
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "sixteen people sat in that",
+  "desc": "pic; file=video-20/images/017.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G66",
+  "word": 240
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "knudsen got a silver medal",
+  "desc": "medals; s1=~silver_medal-.2; s2=~a_gold_one-.2",
+  "optional": false,
+  "gid": "G67",
+  "word": 259
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "between eighteen thirty seven and",
+  "desc": "fleet; s1=~two_dozen-.4; s2=~didn't_take",
+  "optional": false,
+  "gid": "G68",
+  "word": 273
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the society gives the credit",
+  "desc": "fly; light=dusk; lv=0; g=0; a=@pilot,7.5,300,1200,.48,50; b=@pilot,6.0,304,1000,.48,50; lamp=pilot,.1,230",
+  "optional": false,
+  "gid": "G69",
+  "word": 312
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "if you'd like to come",
+  "desc": "pic; file=video-20/images/007.jpg; z=1.22>1.34; fx=.50; fy=.58; big=Subscribe; bs=~subscribe; bx=110; by=220; bz=104; bc=y; sub=and come along on the next walk; sz=54",
+  "optional": false,
+  "gid": "G70",
+  "word": 331
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "from death's door you walk",
+  "desc": "fly; light=gold; a=@empty,24,246,4000,.44,50; b=@empty,15,246,3000,.47,50; path=14>empty@0-~chambers_island; ring=empty,~cross_the_place,80; labs=Chambers Island,chambers,~chambers_island-1.0,40,-120,48",
+  "optional": false,
+  "gid": "G71",
+  "word": 0
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "you don't notice it because",
+  "desc": "pic; file=video-20/images/005.jpg; z=1.12>1.22; fy=.55",
+  "optional": false,
+  "gid": "G72",
+  "word": 32
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "two hours later when the",
+  "desc": "pic; file=video-20/images/018.jpg; z=1.02>1.13",
+  "optional": false,
+  "gid": "G73",
+  "word": 42
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "she's a schooner ninety five",
+  "desc": "jen; s1=~ninety_five; s2=~stacked_with",
+  "optional": false,
+  "gid": "G74",
+  "word": 59
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "this isn't the ship from",
+  "desc": "pic; file=video-20/images/018.jpg; z=1.30>1.42; big=The Jennibel; bs=~the_jennibel; by=930; bz=110",
+  "optional": false,
+  "gid": "G75",
+  "word": 83
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "she was on her way",
+  "desc": "turn; s1=~rolled_her_over-.3; s2=99; s3=999",
+  "optional": false,
+  "gid": "G76",
+  "word": 96
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "her crew climbed up onto",
+  "desc": "pic; file=video-20/images/019.jpg; z=1.02>1.10",
+  "optional": false,
+  "gid": "G77",
+  "word": 125
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "a tug that was lying",
+  "desc": "pic; file=video-20/images/020.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G78",
+  "word": 135
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "until she filled and sank",
+  "desc": "turn; s1=-9; s2=-6; s3=~filled_and-.2",
+  "optional": false,
+  "gid": "G79",
+  "word": 153
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "then in november of nineteen",
+  "desc": "pic; file=video-20/images/021.jpg; z=1.02>1.12; cap=November 1959; ct=.4-5",
+  "optional": false,
+  "gid": "G80",
+  "word": 171
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "a diver from chicago was",
+  "desc": "pic; file=video-20/images/022.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G81",
+  "word": 191
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "what he found was a",
+  "desc": "pic; file=video-20/images/023.jpg; z=1.02>1.13",
+  "optional": false,
+  "gid": "G82",
+  "word": 217
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "he couldn't leave her alone",
+  "desc": "flat; v=45.13,-87.32,54 > 45.10,-87.31,44; light=gold; lv=0; ring=jennibel,.2,56; labs=The Jennibel,jennibel,.3,-90,-90,54|Egg Harbor,eggharbor,~egg_harbor,70,70,56",
+  "optional": false,
+  "gid": "G83",
+  "word": 240
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "that's how egg harbor came",
+  "desc": "pic; file=video-20/images/024.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G84",
+  "word": 260
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the government gave him the",
+  "desc": "pic; file=video-20/images/022.jpg; z=1.36>1.48; fx=.46",
+  "optional": false,
+  "gid": "G85",
+  "word": 279
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "in august of nineteen sixty",
+  "desc": "pic; file=video-20/images/025.jpg; z=1.02>1.12; cap=August 1964; ct=.4-4.6",
+  "optional": false,
+  "gid": "G86",
+  "word": 288
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "they put cables around her",
+  "desc": "crane; s1=.3; s2=~began_to_pull; s3=~tore_through",
+  "optional": false,
+  "gid": "G87",
+  "word": 309
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the man from egg harbor",
+  "desc": "flat; v=45.10,-87.40,46 > 45.10,-87.40,42; light=dusk; lv=0; ring=jennibel,.1,56; labs=The Jennibel,jennibel,.2,-90,-90,54; big=He won in court; bs=~and_won; bx=110; by=920; bz=96",
+  "optional": false,
+  "gid": "G88",
+  "word": 352
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "then the question came up",
+  "desc": "pic; file=video-20/images/026.jpg; z=1.02>1.12; big=Costs, but no damages; bs=~but_no_damages-.4; by=930; bz=92",
+  "optional": false,
+  "gid": "G89",
+  "word": 364
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "three years after that another",
+  "desc": "fly; light=gold; lv=0; g=0; a=@empty,16,240,2600,.50,50; b=@empty,13,240,2300,.50,50; ring=empty,.6,80; big=1967; bs=.4; bx=110; by=210; bz=140; bc=y",
+  "optional": false,
+  "gid": "G90",
+  "word": 389
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "it's dark by the time",
+  "desc": "fly; light=night; a=@hackley,13.5,208,2200,.46,50; b=@hackley,11,208,2000,.50,50; path=hackley>hackley@0-1",
+  "optional": false,
+  "gid": "G91",
+  "word": 0
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "she sits upright with her",
+  "desc": "pic; file=video-20/images/027.jpg; z=1.02>1.12; head=0>110; hs=~a_hundred_and-.4; hd=1.4",
+  "optional": false,
+  "gid": "G92",
+  "word": 10
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "she was a little wooden",
+  "desc": "size; s1=~seventy_nine; s2=~the_egg_harbor",
+  "optional": false,
+  "gid": "G93",
+  "word": 30
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "on the third of october",
+  "desc": "flat; v=45.07,-87.45,50 > 45.07,-87.45,44; light=gold; lv=0; way=menominee,45.10/-87.52,45.085/-87.47@~she_left-~nineteen_people+1.6; labs=Menominee,menominee,~menominee,-50,-90,54|Egg Harbor,eggharbor,~egg_harbor,60,80,54|Green Island,green,~nineteen_people,0,100,40; cap=3 October 1903; ct=.4; cx=700; cy=170",
+  "optional": false,
+  "gid": "G94",
+  "word": 59
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "within the hour a squall",
+  "desc": "pic; file=video-20/images/028.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G95",
+  "word": 86
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "her purser a man named",
+  "desc": "wheel; s1=~took_hold; s2=~couldn't_move",
+  "optional": false,
+  "gid": "G96",
+  "word": 96
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "she began to fill he",
+  "desc": "squall; s1=.4; s2=~tearing_her; s3=99; line=The Hackley, 1903. Simplified",
+  "optional": false,
+  "gid": "G97",
+  "word": 134
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "so he gave an order",
+  "desc": "say; file=video-20/images/028.jpg; blur=9; dim=.34; q=\u201cI gave orders for the men@~the_men_were|to put the women on it first.\u201d@~the_women_on; who=Purser Blakefield, New York Times, 5 October 1903; ws=1.2; sz=100",
+  "optional": false,
+  "gid": "G98",
+  "word": 167
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "they did so and behaved",
+  "desc": "say; light=storm; sea=storm; dim=.55; q=\u201cThey did so, and behaved well,@.1|every man remaining on the sinking boat@~every_man|until the women had been placed@~until_the_women|on pieces of the cabin@~on_pieces|and other wreckage.\u201d@~and_other; who=Purser Blakefield; ws=1.2; sz=84",
+  "optional": false,
+  "gid": "G99",
+  "word": 183
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "after that each man grabbed",
+  "desc": "squall; s1=-9; s2=-4; s3=.8; line=The Hackley, 1903. Simplified",
+  "optional": false,
+  "gid": "G100",
+  "word": 214
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "they held on all night",
+  "desc": "squall; night=1; s1=-9; s2=-9; s3=-9; line=The night of 3 October 1903. Simplified",
+  "optional": false,
+  "gid": "G101",
+  "word": 230
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the steamer sheboygan found them",
+  "desc": "pic; file=video-20/images/029.jpg; z=1.02>1.12; big=8 of 19; bs=~eight_of; bx=110; by=930; bz=130",
+  "optional": false,
+  "gid": "G102",
+  "word": 243
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "nobody found the hackley until",
+  "desc": "echo; s1=~picked_something; s2=~something_up+.9; cap=Late 1979; ct=.3; cx=112; cy=150; cz=76",
+  "optional": false,
+  "gid": "G103",
+  "word": 269
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "two years later the man",
+  "desc": "flat; v=45.09,-87.45,46 > 45.09,-87.47,42; light=dusk; lv=0; ring=hackley,.2,56; labs=The Hackley,hackley,.3,80,90,54|his museum,menominee,~a_museum,-40,-100,56|Egg Harbor,eggharbor,.4,50,80,48",
+  "optional": false,
+  "gid": "G104",
+  "word": 298
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "his crew got the cables",
+  "desc": "crane; ship=hackley; s1=-.6; s2=~but_the_mud; s3=99; light=day; line=The Hackley, 1981. Simplified",
+  "optional": false,
+  "gid": "G105",
+  "word": 326
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "what came up was her",
+  "desc": "pic; file=video-20/images/030.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G106",
+  "word": 341
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "two miles on is green",
+  "desc": "fly; light=noon; lv=0; g=0; a=@green,8.6,316,1250,.46,50; b=@green,7.0,316,1100,.48,50; labs=Green Island,green,~green_island,0,-120,54",
+  "optional": false,
+  "gid": "G107",
+  "word": 0
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "on the twenty third of",
+  "desc": "pic; file=video-20/images/031.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G108",
+  "word": 6
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "he thought he'd found the",
+  "desc": "finder; s1=-3; s2=~green_bay_octopus-.6",
+  "optional": false,
+  "gid": "G109",
+  "word": 33
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "it was the ribs of",
+  "desc": "pic; file=video-20/images/032.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G110",
+  "word": 60
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "the state's archaeologists say it",
+  "desc": "flat; v=45.056,-87.485,13 > 45.054,-87.487,10; light=noon; lv=0; ring=newman,.8,90; labs=Green Island,green,.2,-60,-110,50|the George Newman,newman,~george_newman,80,130,58",
+  "optional": false,
+  "gid": "G111",
+  "word": 67
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "the girl was a little",
+  "desc": "pic; file=video-20/images/031.jpg; z=1.40>1.54; fx=.56; fy=.52",
+  "optional": false,
+  "gid": "G112",
+  "word": 95
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "the next spring her school",
+  "desc": "pic; file=video-20/images/032.jpg; z=1.34>1.22; fx=.48; fy=.56",
+  "optional": false,
+  "gid": "G113",
+  "word": 112
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "at three miles an hour",
+  "desc": "fly; light=night; a=@newman,14,206,2300,.46,50; b=@newman,11,206,2100,.50,50; path=hackley>newman@0-4.6; labs=9 in the evening,newman,~nine_in,110,-130,60",
+  "optional": false,
+  "gid": "G114",
+  "word": 0
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "it was sunday the eighth",
+  "desc": "fly; light=smoke; lv=0; g=0; fire=.2; a=44.94,-87.20,5600,292,.20,58; b=44.97,-87.26,5200,293,.20,58; cap=8 October 1871; ct=.3-5",
+  "optional": false,
+  "gid": "G115",
+  "word": 24
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "and there was so much",
+  "desc": "fly; light=smoke; lv=0; g=0; fire=-3; a=@green,10,300,1600,.50,52; b=@green,7.6,300,1400,.52,52; lamp=green,~kept_his,210; labs=Green Island,green,~green_island,130,120,48",
+  "optional": false,
+  "gid": "G116",
+  "word": 43
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "that night the fire reached",
+  "desc": "flat; v=45.06,-87.62,40 > 45.06,-87.64,36; light=smoke; lv=0; burn=peshtigo,~reached_the; way=green,peshtigo@~thirteen_miles-.4-~thirteen_miles+1.6; labs=Green Island,green,.2,40,100,50|Peshtigo,peshtigo,~peshtigo,-40,-110,62; big=13 miles; bs=~thirteen_miles; bx=960; by=900; bz=96; bal=c",
+  "optional": false,
+  "gid": "G117",
+  "word": 67
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "more than twelve hundred people",
+  "desc": "say; a=@peshtigo,17,300,2600,.44,52; b=@peshtigo,15,300,2500,.44,52; light=smoke; lv=0; g=0; blur=7; dim=.55; q=More than 1,200 people@.2|*800 of them in Peshtigo@~eight_hundred; kind=SOURCE; line=Green Bay Press-Gazette, on the National Weather Service's site; sz=126",
+  "optional": false,
+  "gid": "G118",
+  "word": 87
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "it's known as the deadliest",
+  "desc": "lakes; v=43.6,-87.4,10.6 > 43.6,-87.4,9.8; dark=.45; burn=45.05/-87.75@-1|41.88/-87.65@~chicago_burned-.3; labs=Peshtigo,45.05/-87.75,.2,-80,60,58|Chicago,41.88/-87.65,~chicago_burned,-90,-60,58; big=The same night; bs=~the_same_night; bx=1080; by=560; bz=92; bc=y",
+  "optional": false,
+  "gid": "G119",
+  "word": 102
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "the drews saw it as",
+  "desc": "pic; file=video-20/images/033.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G120",
+  "word": 126
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "then burning scraps started to",
+  "desc": "pic; file=video-20/images/034.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G121",
+  "word": 137
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "samuel and the oldest children",
+  "desc": "pic; file=video-20/images/034.jpg; z=1.34>1.48; fx=.50; fy=.45",
+  "optional": false,
+  "gid": "G122",
+  "word": 155
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "his wife mary had the",
+  "desc": "pic; file=video-20/images/035.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G123",
+  "word": 170
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "and at nine o'clock a",
+  "desc": "pic; file=video-20/images/036.jpg; z=1.02>1.13",
+  "optional": false,
+  "gid": "G124",
+  "word": 188
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "that night drew had a",
+  "desc": "fly; light=dusk; lv=0; g=0; a=@green,7.5,318,1300,.48,50; b=@green,6.2,318,1200,.50,50; lamp=green,.1,220; ring=newman,~never_came,60",
+  "optional": false,
+  "gid": "G125",
+  "word": 212
+ },
+ {
+  "sec": 10,
+  "kind": "G",
+  "style": "-",
+  "cue": "one of the children in",
+  "desc": "pic; file=video-20/images/035.jpg; z=1.36>1.22; fx=.52; fy=.42",
+  "optional": false,
+  "gid": "G126",
+  "word": 242
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "south of green island you",
+  "desc": "fly; light=night; a=@brown,15.5,212,2600,.46,50; b=@brown,11.5,212,2300,.50,50; path=newman>brown@-6-4.2",
+  "optional": false,
+  "gid": "G127",
+  "word": 0
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "toward midnight your lamp finds",
+  "desc": "pic; file=video-20/images/037.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G128",
+  "word": 8
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "they belong to a steamer",
+  "desc": "squall; ship=brown; night=1; s1=~her_crew-1.0; s2=~with_a_bang; s3=~with_a_bang+1.2; bang=1; boat=~her_crew; line=The W. L. Brown, 21 October 1886. Simplified",
+  "optional": false,
+  "gid": "G129",
+  "word": 28
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "the engine was pulled out",
+  "desc": "pic; file=video-20/images/037.jpg; z=1.32>1.46; fx=.52; fy=.46",
+  "optional": false,
+  "gid": "G130",
+  "word": 70
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "toward morning it's the mud",
+  "desc": "fly; light=morning; a=@44.93/-87.60,14,214,2700,.50,52; b=@44.92/-87.61,12,214,2500,.50,52; path=brown>46.4@-1-6",
+  "optional": false,
+  "gid": "G131",
+  "word": 93
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "if you or your parents",
+  "desc": "pic; file=video-20/images/038.jpg; z=1.02>1.13",
+  "optional": false,
+  "gid": "G132",
+  "word": 104
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "for years mills on the",
+  "desc": "flat; v=44.625,-87.86,38 > 44.625,-87.87,36; light=noon; lv=0; plume=~went_into; labs=the Fox River,44.548/-87.985,~fox_river,120,-40,56; big=700,000 pounds^of PCBs; bs=~seven_hundred-.3; bx=1240; by=640; bz=96",
+  "optional": false,
+  "gid": "G133",
+  "word": 143
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "the cleanup took seventeen years",
+  "desc": "fly; light=noon; lv=0; g=0; a=44.40,-88.03,5200,24,.22,52; b=44.41,-88.02,5000,24,.22,52; big=17 years|more than $1 billion; bs=~seventeen_years-.2; by=760; bz=110",
+  "optional": false,
+  "gid": "G134",
+  "word": 173
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "then it gets light and",
+  "desc": "pic; file=video-20/images/039.jpg; z=1.02>1.13",
+  "optional": false,
+  "gid": "G135",
+  "word": 192
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "turn around we walked right",
+  "desc": "pic; file=video-20/images/040.jpg; z=1.02>1.08",
+  "optional": false,
+  "gid": "G136",
+  "word": 229
+ },
+ {
+  "sec": 11,
+  "kind": "G",
+  "style": "-",
+  "cue": "we walked right past the",
+  "desc": "fly; light=morning; a=44.42,-88.09,5600,32,.24,54; b=44.44,-88.07,5400,32,.24,54; path=door>city@-9--8; ring=empty,~best_of,74; labs=five o'clock^yesterday,empty,~at_five,0,-150,56",
+  "optional": false,
+  "gid": "G137",
+  "word": 231
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "it took the divers months",
+  "desc": "stand; sea=dark; big=Which ship?; bs=~which_ship; by=560; bz=130",
+  "optional": false,
+  "gid": "G138",
+  "word": 0
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "a bowl from her galley",
+  "desc": "pic; file=video-20/images/041.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G139",
+  "word": 12
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "in a sailor's bag there",
+  "desc": "pic; file=video-20/images/041.jpg; z=1.42>1.56; fx=.62; fy=.56",
+  "optional": false,
+  "gid": "G140",
+  "word": 23
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "the name and an old",
+  "desc": "sail; big=The Alvin Clark|1846; bs=~the_alvin_clark; bx=100; by=250; bz=120",
+  "optional": false,
+  "gid": "G141",
+  "word": 41
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "on wednesday the twenty ninth",
+  "desc": "flat; v=45.12,-87.42,116 > 45.11,-87.44,110; light=gold; lv=0; way=45.36/-86.98,45.31/-87.12,45.27/-87.30,45.20/-87.42,45.08/-87.50,44.97/-87.60,44.91/-87.72,44.89/-87.80,oconto@~on_her_way-~all_her_sails; ring=empty,~with_all,56; labs=Oconto,oconto,~oconto,-60,-90,54|Death's Door,door,.4,60,-70,46; cap=29 June 1864; ct=.4; cx=100; cy=178",
+  "optional": false,
+  "gid": "G142",
+  "word": 71
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "at about five in the",
+  "desc": "pic; file=video-20/images/042.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G143",
+  "word": 99
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "and it laid her on",
+  "desc": "pic; file=video-20/images/042.jpg; z=1.34>1.50; fx=.52; fy=.55",
+  "optional": false,
+  "gid": "G144",
+  "word": 126
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "there was talk of raising",
+  "desc": "stand; sea=dark; z=1.75>1.60; zx=1000; zy=820",
+  "optional": false,
+  "gid": "G145",
+  "word": 151
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "then on the last day",
+  "desc": "say; light=dusk; sea=dusk; dim=.6; q=*31 December 1864@.4|\u201csubsequently raised@~subsequently_raised|and repaired at Chicago.\u201d@~and_repaired|!Wrong.@~a_mistake; who=Chicago Tribune; ws=~chicago_tribune; sz=112",
+  "optional": false,
+  "gid": "G146",
+  "word": 162
+ },
+ {
+  "sec": 12,
+  "kind": "G",
+  "style": "-",
+  "cue": "she was at the bottom",
+  "desc": "stand; sea=dark; y=1864>1967@~a_hundred_and-~anybody_found; ms=99",
+  "optional": false,
+  "gid": "G147",
+  "word": 193
+ },
+ {
+  "sec": 13,
+  "kind": "G",
+  "style": "-",
+  "cue": "by the time they had",
+  "desc": "tv; s1=~the_mystery_ship",
+  "optional": false,
+  "gid": "G148",
+  "word": 0
+ },
+ {
+  "sec": 13,
+  "kind": "G",
+  "style": "-",
+  "cue": "in the first winter the",
+  "desc": "pic; file=video-20/images/004.jpg; z=1.40>1.26; fx=.50; fy=.62; big=Raise her?|All of her?; bs=~whether_to; by=850; bz=104",
+  "optional": false,
+  "gid": "G149",
+  "word": 40
+ },
+ {
+  "sec": 13,
+  "kind": "G",
+  "style": "-",
+  "cue": "engineers and salvage experts said",
+  "desc": "say; light=day; sea=dusk; dim=.62; q=*Engineers and salvage experts:@.1|\u201cThe pros@~too_dangerous-1.0|wouldn\u2019t touch it!\u201d@~too_dangerous-.6; who=The divers\u2019 own brochure, 1969; ws=.6; sz=132",
+  "optional": false,
+  "gid": "G150",
+  "word": 58
+ },
+ {
+  "sec": 13,
+  "kind": "G",
+  "style": "-",
+  "cue": "advice came in from everywhere",
+  "desc": "say; light=day; sea=dusk; dim=.62; q=*Advice from everywhere:@.1|\u201csuggestions that@~some_of_it|the entire crew was@~the_entire_crew|feeble minded\u201d@~feeble_minded; who=The divers\u2019 own brochure, 1969; ws=.6; sz=120",
+  "optional": false,
+  "gid": "G151",
+  "word": 67
+ },
+ {
+  "sec": 13,
+  "kind": "G",
+  "style": "-",
+  "cue": "the divers voted to do",
+  "desc": "dig; m=1>.97; line=Cut open. Simplified",
+  "optional": false,
+  "gid": "G152",
+  "word": 84
+ },
+ {
+  "sec": 13,
+  "kind": "G",
+  "style": "-",
+  "cue": "a shipyard in marinette lent",
+  "desc": "pic; file=video-20/images/043.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G153",
+  "word": 104
+ },
+ {
+  "sec": 13,
+  "kind": "G",
+  "style": "-",
+  "cue": "one diver at a time",
+  "desc": "pic; file=video-20/images/044.jpg; z=1.02>1.13",
+  "optional": false,
+  "gid": "G154",
+  "word": 126
+ },
+ {
+  "sec": 13,
+  "kind": "G",
+  "style": "-",
+  "cue": "they were sport divers all",
+  "desc": "dig; m=.8>.08; n=~three_thousand; line=Cut open. Simplified",
+  "optional": false,
+  "gid": "G155",
+  "word": 163
+ },
+ {
+  "sec": 13,
+  "kind": "G",
+  "style": "-",
+  "cue": "up came a spare compass",
+  "desc": "pic; file=video-20/images/045.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G156",
+  "word": 186
+ },
+ {
+  "sec": 13,
+  "kind": "G",
+  "style": "-",
+  "cue": "there were clay pipes and",
+  "desc": "pic; file=video-20/images/045.jpg; z=1.42>1.54; fx=.62; fy=.60",
+  "optional": false,
+  "gid": "G157",
+  "word": 201
+ },
+ {
+  "sec": 13,
+  "kind": "G",
+  "style": "-",
+  "cue": "and there was a crock",
+  "desc": "pic; file=video-20/images/046.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G158",
+  "word": 210
+ },
+ {
+  "sec": 13,
+  "kind": "G",
+  "style": "-",
+  "cue": "several of the divers tried",
+  "desc": "pic; file=video-20/images/046.jpg; z=1.36>1.48; fx=.52; fy=.46; big=\u201cawful\u201d; bs=~awful-.1; bx=960; by=930; bz=170; bal=c; bc=y",
+  "optional": false,
+  "gid": "G159",
+  "word": 249
+ },
+ {
+  "sec": 13,
+  "kind": "G",
+  "style": "-",
+  "cue": "in february of nineteen sixty",
+  "desc": "pic; file=video-20/images/047.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G160",
+  "word": 269
+ },
+ {
+  "sec": 13,
+  "kind": "G",
+  "style": "-",
+  "cue": "the cost to bring her",
+  "desc": "say; file=video-20/images/047.jpg; q=\u201cThe cost to bring her ashore@.1|is one thing&semi the cost@~is_one_thing|to preserve her@~to_preserve|is quite another.\u201d@~is_quite; who=Letter of a wood expert, 26 February 1969; ws=1.0; sz=100",
+  "optional": false,
+  "gid": "G161",
+  "word": 293
+ },
+ {
+  "sec": 13,
+  "kind": "G",
+  "style": "-",
+  "cue": "he thought it would be",
+  "desc": "stand; light=day; ms=99",
+  "optional": false,
+  "gid": "G162",
+  "word": 312
+ },
+ {
+  "sec": 14,
+  "kind": "G",
+  "style": "-",
+  "cue": "they went ahead the man",
+  "desc": "crane; s1=-9; s2=.8; s3=~the_jennibel-.4",
+  "optional": false,
+  "gid": "G163",
+  "word": 0
+ },
+ {
+  "sec": 14,
+  "kind": "G",
+  "style": "-",
+  "cue": "the masts were lifted out",
+  "desc": "lift; look=tunnels; s1=~washed_six; s2=~a_steel_cable",
+  "optional": false,
+  "gid": "G164",
+  "word": 17
+ },
+ {
+  "sec": 14,
+  "kind": "G",
+  "style": "-",
+  "cue": "the cables went up to",
+  "desc": "lift; look=cranks; s1=~turned_by; s2=99; up=0>0; big=By hand; bs=~by_hand; bx=96; by=600; bz=120",
+  "optional": false,
+  "gid": "G165",
+  "word": 48
+ },
+ {
+  "sec": 14,
+  "kind": "G",
+  "style": "-",
+  "cue": "in the same week of",
+  "desc": "moon; big=July 1969; bs=.4; by=230; bz=110",
+  "optional": false,
+  "gid": "G166",
+  "word": 86
+ },
+ {
+  "sec": 14,
+  "kind": "G",
+  "style": "-",
+  "cue": "volunteers on green bay turned",
+  "desc": "pic; file=video-20/images/048.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G167",
+  "word": 102
+ },
+ {
+  "sec": 14,
+  "kind": "G",
+  "style": "-",
+  "cue": "a hundred turns lifted her",
+  "desc": "lift; look=cranks; s1=-1; s2=.2; s3=~seventeen_hours-.3; up=8>70@~five_inches-~seventeen_hours+1.6",
+  "optional": false,
+  "gid": "G168",
+  "word": 109
+ },
+ {
+  "sec": 14,
+  "kind": "G",
+  "style": "-",
+  "cue": "when she was hanging close",
+  "desc": "flat; v=45.16,-87.50,44 > 45.13,-87.54,38; light=gold; lv=0; way=empty,45.16/-87.48,45.11/-87.57,menominee@.2-~to_marinette+.6; labs=Marinette,menominee,~to_marinette,-60,-100,58|the empty place,empty,.4,-70,-50,50",
+  "optional": false,
+  "gid": "G169",
+  "word": 123
+ },
+ {
+  "sec": 14,
+  "kind": "G",
+  "style": "-",
+  "cue": "on the twenty ninth of",
+  "desc": "rise; s1=~four_cranes; s2=~her_bowsprit; cap=29 July 1969; ct=.4-5; cx=100; cy=180",
+  "optional": false,
+  "gid": "G170",
+  "word": 136
+ },
+ {
+  "sec": 14,
+  "kind": "G",
+  "style": "-",
+  "cue": "her bowsprit came up out",
+  "desc": "pic; file=video-20/images/049.jpg; z=1.02>1.13; horn=~all_blew",
+  "optional": false,
+  "gid": "G171",
+  "word": 162
+ },
+ {
+  "sec": 14,
+  "kind": "G",
+  "style": "-",
+  "cue": "they pumped the lake out",
+  "desc": "rise; pump=1; go=~they_let_go+.5",
+  "optional": false,
+  "gid": "G172",
+  "word": 190
+ },
+ {
+  "sec": 14,
+  "kind": "G",
+  "style": "-",
+  "cue": "she floated she had been",
+  "desc": "pic; file=video-20/images/050.jpg; z=1.02>1.14",
+  "optional": false,
+  "gid": "G173",
+  "word": 206
+ },
+ {
+  "sec": 15,
+  "kind": "G",
+  "style": "-",
+  "cue": "they dried her slowly in",
+  "desc": "dock; light=day; tent=1",
+  "optional": false,
+  "gid": "G174",
+  "word": 0
+ },
+ {
+  "sec": 15,
+  "kind": "G",
+  "style": "-",
+  "cue": "in june of nineteen seventy",
+  "desc": "dock; light=day; crowd=34>34@0-1; cap=June 1970; ct=.4-5; cx=100; cy=180",
+  "optional": false,
+  "gid": "G175",
+  "word": 10
+ },
+ {
+  "sec": 15,
+  "kind": "G",
+  "style": "-",
+  "cue": "a boy from milwaukee came",
+  "desc": "pic; file=video-20/images/051.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G176",
+  "word": 30
+ },
+ {
+  "sec": 15,
+  "kind": "G",
+  "style": "-",
+  "cue": "he photographs shipwrecks now he's",
+  "desc": "pic; file=video-20/images/051.jpg; z=1.34>1.46; fx=.46; fy=.58",
+  "optional": false,
+  "gid": "G177",
+  "word": 52
+ },
+ {
+  "sec": 15,
+  "kind": "G",
+  "style": "-",
+  "cue": "for a few years it",
+  "desc": "dock; light=gold; crowd=34>3@~the_visitors-~thinned_out+.8",
+  "optional": false,
+  "gid": "G178",
+  "word": 66
+ },
+ {
+  "sec": 15,
+  "kind": "G",
+  "style": "-",
+  "cue": "sweden had raised an old",
+  "desc": "pay; s1=~the_whole_country-.2; s2=99; n2=99",
+  "optional": false,
+  "gid": "G179",
+  "word": 79
+ },
+ {
+  "sec": 15,
+  "kind": "G",
+  "style": "-",
+  "cue": "the alvin clark lay at",
+  "desc": "pic; file=video-20/images/052.jpg; z=1.02>1.10",
+  "optional": false,
+  "gid": "G180",
+  "word": 97
+ },
+ {
+  "sec": 15,
+  "kind": "G",
+  "style": "-",
+  "cue": "and what she had was",
+  "desc": "pay; s1=-9; s2=~the_man_from-.2",
+  "optional": false,
+  "gid": "G181",
+  "word": 110
+ },
+ {
+  "sec": 15,
+  "kind": "G",
+  "style": "-",
+  "cue": "he asked for grants and",
+  "desc": "say; file=video-20/images/052.jpg; q=Grants: none@~got_none-.2|The town: no@~to_the_town|Other ports: no@~other_ports; kind=WHAT HE TRIED; sz=112",
+  "optional": false,
+  "gid": "G182",
+  "word": 120
+ },
+ {
+  "sec": 15,
+  "kind": "G",
+  "style": "-",
+  "cue": "in nineteen seventy six he",
+  "desc": "say; light=storm; sea=storm; dim=.5; q=*People spend all kinds of money to build copies of old ships,@~people_spend|\u201cand we can\u2019t get a dime@~and_we|to preserve this ship.\u201d@~to_preserve; who=The man from Egg Harbor, 1976; ws=.5; sz=112",
+  "optional": false,
+  "gid": "G183",
+  "word": 141
+ },
+ {
+  "sec": 15,
+  "kind": "G",
+  "style": "-",
+  "cue": "on the coast guard's books",
+  "desc": "dock; light=day; big=The oldest merchant ship|of her kind; bs=~the_oldest; bx=100; by=190; bz=84",
+  "optional": false,
+  "gid": "G184",
+  "word": 170
+ },
+ {
+  "sec": 15,
+  "kind": "G",
+  "style": "-",
+  "cue": "in nineteen eighty four he",
+  "desc": "pic; file=video-20/images/026.jpg; z=1.30>1.42; fx=.50",
+  "optional": false,
+  "gid": "G185",
+  "word": 184
+ },
+ {
+  "sec": 15,
+  "kind": "G",
+  "style": "-",
+  "cue": "michigan's tax tribunal cut his",
+  "desc": "say; file=video-20/images/026.jpg; dim=.30; q=!worthless@~worthless-.1; who=Michigan Tax Tribunal, 1984 (Associated Press); ws=.4; sz=220; x=330",
+  "optional": false,
+  "gid": "G186",
+  "word": 209
+ },
+ {
+  "sec": 15,
+  "kind": "G",
+  "style": "-",
+  "cue": "the next summer she burned",
+  "desc": "pic; file=video-20/images/053.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G187",
+  "word": 221
+ },
+ {
+  "sec": 15,
+  "kind": "G",
+  "style": "-",
+  "cue": "that ship has ruined my",
+  "desc": "say; file=video-20/images/053.jpg; dim=.32; q=\u201cThat ship has ruined@.1|my health and my life.\u201d@~my_health; who=Associated Press, 19 June 1985; ws=1.0; sz=116",
+  "optional": false,
+  "gid": "G188",
+  "word": 235
+ },
+ {
+  "sec": 15,
+  "kind": "G",
+  "style": "-",
+  "cue": "and he said that he'd",
+  "desc": "pic; file=video-20/images/053.jpg; z=1.38>1.50; fx=.50; fy=.50",
+  "optional": false,
+  "gid": "G189",
+  "word": 248
+ },
+ {
+  "sec": 15,
+  "kind": "G",
+  "style": "-",
+  "cue": "we couldn't find out how",
+  "desc": "say; light=night; sea=night; dim=.8; q=*We couldn\u2019t find out how the case ended.@.3|*So we left his name out of this film.@~so_we've_left; kind=; sz=130",
+  "optional": false,
+  "gid": "G190",
+  "word": 266
+ },
+ {
+  "sec": 15,
+  "kind": "G",
+  "style": "-",
+  "cue": "the fire didn't finish her",
+  "desc": "pic; file=video-20/images/054.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G191",
+  "word": 290
+ },
+ {
+  "sec": 15,
+  "kind": "G",
+  "style": "-",
+  "cue": "the wood had been safe",
+  "desc": "bars; s0=-9; s1=~a_hundred_and; s2=~twenty_five",
+  "optional": false,
+  "gid": "G192",
+  "word": 316
+ },
+ {
+  "sec": 15,
+  "kind": "G",
+  "style": "-",
+  "cue": "in nineteen ninety four a",
+  "desc": "pic; file=video-20/images/054.jpg; z=1.46>1.34; fx=.52; fy=.58; cap=1994; ct=.3",
+  "optional": false,
+  "gid": "G193",
+  "word": 342
+ },
+ {
+  "sec": 15,
+  "kind": "G",
+  "style": "-",
+  "cue": "she'd been standing where the",
+  "desc": "pic; file=video-20/images/055.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G194",
+  "word": 364
+ },
+ {
+  "sec": 15,
+  "kind": "G",
+  "style": "-",
+  "cue": "if you ever stood on",
+  "desc": "pic; file=video-20/images/051.jpg; z=1.02>1.10; big=Did you stand on her deck?; bs=~tell_us; by=930; bz=88",
+  "optional": false,
+  "gid": "G195",
+  "word": 379
+ },
+ {
+  "sec": 16,
+  "kind": "G",
+  "style": "-",
+  "cue": "the man who wrote the",
+  "desc": "pic; file=video-20/images/047.jpg; z=1.22>1.32; fx=.50",
+  "optional": false,
+  "gid": "G196",
+  "word": 0
+ },
+ {
+  "sec": 16,
+  "kind": "G",
+  "style": "-",
+  "cue": "since nineteen eighty eight old",
+  "desc": "flat; v=45.10,-87.33,86 > 45.10,-87.33,80; light=gold; ring=jennibel,.6,40|hackley,.9,40|newman,1.2,40|brown,1.5,40|pilot,1.8,40; labs=Jennibel,jennibel,.6,-100,-60,46|Hackley,hackley,.9,110,40,46|Newman,newman,1.2,-120,30,46|W. L. Brown,brown,1.5,-90,80,46|three ships,pilot,1.8,40,-90,46; big=They stay^where they are; bs=~leaves_them; bx=1330; by=760; bz=92",
+  "optional": false,
+  "gid": "G197",
+  "word": 14
+ },
+ {
+  "sec": 16,
+  "kind": "G",
+  "style": "-",
+  "cue": "when the archaeologists had measured",
+  "desc": "pic; file=video-20/images/032.jpg; z=1.20>1.10; fy=.54",
+  "optional": false,
+  "gid": "G198",
+  "word": 33
+ },
+ {
+  "sec": 16,
+  "kind": "G",
+  "style": "-",
+  "cue": "in august of twenty twenty",
+  "desc": "jen; wet=1; light=day; big=National Register of Historic Places; bs=~national_register; bx=960; by=200; bz=80; bal=c; sub=August 2026; sz=60",
+  "optional": false,
+  "gid": "G199",
+  "word": 47
+ },
+ {
+  "sec": 16,
+  "kind": "G",
+  "style": "-",
+  "cue": "since the nineteen sixties people",
+  "desc": "fates; s1=~the_jennibel; s2=~hackley_wouldn't; h=~still_here-.2; s3=~the_alvin_clark; g=~that's_gone-.1",
+  "optional": false,
+  "gid": "G200",
+  "word": 71
+ },
+ {
+  "sec": 16,
+  "kind": "G",
+  "style": "-",
+  "cue": "so we put the water",
+  "desc": "fly; light=morning; g=0; a=@hackley,17,24,5200,.46,54; b=@hackley,14,24,4800,.48,54; lv=-37>-12@.2-~her_bricks+1; labs=the Hackley,hackley,.3,0,-130,56",
+  "optional": false,
+  "gid": "G201",
+  "word": 116
+ },
+ {
+  "sec": 16,
+  "kind": "G",
+  "style": "-",
+  "cue": "and over the three ships",
+  "desc": "pic; file=video-20/images/056.jpg; z=1.02>1.10",
+  "optional": false,
+  "gid": "G202",
+  "word": 130
+ },
+ {
+  "sec": 16,
+  "kind": "G",
+  "style": "-",
+  "cue": "and it fills the river",
+  "desc": "fly; light=morning; g=0; a=45.83,-87.01,9000,186,.17,56; b=45.80,-87.01,8800,186,.17,56; lv=-38>-10@.1-4.6",
+  "optional": false,
+  "gid": "G203",
+  "word": 138
+ },
+ {
+  "sec": 16,
+  "kind": "G",
+  "style": "-",
+  "cue": "off chambers island it closes",
+  "desc": "chart; v=45.205,-87.385,30 > 45.12,-87.28,84; c0=~chart_is; c1=~nothing_else+2; num=.6; labs=Chambers Island,chambers,.1,0,10,44",
+  "optional": false,
+  "gid": "G204",
+  "word": 147
+ },
+ {
+  "sec": 16,
+  "kind": "G",
+  "style": "-",
+  "cue": "a few miles farther on",
+  "desc": "pic; file=video-20/images/057.jpg; z=1.02>1.16",
+  "optional": false,
+  "gid": "G205",
+  "word": 171
+ },
+ {
+  "sec": 16,
+  "kind": "G",
+  "style": "-",
+  "cue": "hold",
+  "desc": "end; n1=What\u2019s under|the Mackinac Bridge; n2=The missing middle|of the Fitzgerald",
+  "optional": false,
+  "gid": "G206",
+  "word": 200
+ }
+]

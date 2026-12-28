@@ -187,6 +187,23 @@ def steamer(cr, x, y, s, a=1.0, look='white', L=79.0, rot=0.0, flip=False, cabin
     cr.restore()
 
 
+def freighter(cr, x, y, s, a=1.0, L=140.0, rot=0.0, cabins=True):
+    """A wooden freight steamer of 1880 from the side (the W. L. Brown: 140 feet, two masts): cabin and funnel at the back, pilothouse near the bow, open deck between."""
+    D = 14.0; k = L / 105; c0, c1, c2, rail = [hexc(h) for h in ('#7B4A33', '#4A2C1E', '#2C1A12', '#D9C49A')]; cr.save(); cr.translate(x, y); cr.rotate(rot); cr.scale(s, -s); cr.translate(-L / 2, 0)
+    for mx in (96, 50): cr.set_source_rgb(*hexc('#8A6440')); cr.set_line_width(1.5); cr.move_to(mx, D * .7); cr.line_to(mx - .8, 62); cr.stroke(); cr.set_source_rgba(*c2, .6); cr.set_line_width(max(.2, .9 / s)); [(cr.move_to(mx + q, D * .8), cr.line_to(mx - .6, 56)) for q in (-9, 9)]; cr.stroke()
+    if cabins:
+        def house(x0, x1, y0, y1): cr.set_source_rgb(*hexc('#E3D8BE')); cr.rectangle(x0, y0, x1 - x0, y1 - y0); cr.fill(); cr.set_source_rgb(*hexc('#8B3A28')); cr.rectangle(x0 - .8, y1, x1 - x0 + 1.6, .9); cr.fill()
+        house(8, 38, D * .78, 19.5); house(14, 30, 20.4, 26); house(108, 120, D * .9, 21); house(109.5, 118.5, 21.9, 27.5); cr.set_source_rgb(*hexc('#2C3D45')); [cr.rectangle(q, 14.4, 2.2, 2.8) for q in range(11, 36, 5)]; [cr.rectangle(q, 22.2, 2, 2.4) for q in (16, 20.5, 25)]; [cr.rectangle(q, 23.4, 1.8, 2.6) for q in (111, 114, 117)]; cr.fill(); cr.set_source_rgb(*hexc('#24211E')); cr.rectangle(20, 26.9, 5.2, 17); cr.fill()
+    _hull(cr, L, D, c0, c1, c2, rail, s, None); cr.set_source_rgb(*mix(c1, c2, .5)); cr.rectangle(-3, .3, 6, 8); cr.fill(); cr.restore()
+
+
+def galleon(cr, x, y, s, a=1.0, c='#FBF3E2'):
+    """A sign for a big old warship: high stern, three masts (the Vasa)."""
+    cr.save(); cr.translate(x, y); cr.scale(s, s); cr.set_source_rgba(*hexc(c), a); cr.move_to(-62, -34); cr.line_to(-44, -30); cr.line_to(-30, -10); cr.line_to(34, -8); cr.line_to(52, -18); cr.line_to(78, -30); cr.line_to(56, -4); cr.line_to(46, 16); cr.line_to(-46, 16); cr.line_to(-56, -6); cr.close_path(); cr.fill(); cr.set_line_width(2.8)
+    for mx, h in ((-34, 62), (0, 84), (34, 70)): cr.move_to(mx, -8); cr.line_to(mx, -h); [(cr.move_to(mx - w, -h * f), cr.line_to(mx + w, -h * f)) for f, w in ((.55, 15), (.80, 10))]; cr.stroke()
+    cr.restore()
+
+
 def chain(cr, x0, y0, x1, y1, w=5, c='#C9B892', a=1.0, sag=0.0):
     """A steel cable or a rope."""
     P = [(x0 + (x1 - x0) * u, y0 + (y1 - y0) * u + sag * 4 * u * (1 - u)) for u in np.linspace(0, 1, 24)]

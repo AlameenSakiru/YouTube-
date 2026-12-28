@@ -5,24 +5,24 @@
 # Cameras: lat,lon,height,heading,horizon,field of view - or @place,km before it,heading,height,row on the screen,field of view.
 
 == 1
-G|-|the best thing anybody ever|fly; light=morning; g=0; a=45.84,-87.00,9600,187,.17,54; b=45.80,-87.01,8800,186,.17,54; lv=0>-46@~green_bay-~water_out+1.6
+G|-|the best thing anybody ever|fly; light=morning; g=0; a=45.84,-87.00,9600,187,.17,54; b=45.80,-87.01,8800,186,.17,54; lv=0>-34@~green_bay-~water_out+1.4
 G|-|it was the fall of|pic; file=video-20/images/001.jpg; z=1.02>1.10; cap=Fall 1967; ct=.5-5.4
 G|-|when something down there took|pic; file=video-20/images/001.jpg; z=1.42>1.60; fx=.42; fy=.60
-G|-|nets cost money so the|flat; v=45.13,-87.37,62 > 45.13,-87.37,56; lv=0; light=noon; way=eggharbor,45.13/-87.30,empty@~a_man_from-~out_to_shipwrecks; ring=empty,.2,54; labs=The net,empty,.3,-90,-90,54|Egg Harbor,eggharbor,~egg_harbor,70,70,54|Chambers Island,chambers,.6,70,-70,42
+G|-|nets cost money so the|flat; v=45.13,-87.37,62 > 45.13,-87.37,56; lv=0; light=noon; way=eggharbor,45.10/-87.35,45.125/-87.42,45.17/-87.43,empty@~a_man_from-~out_to_shipwrecks; ring=empty,.2,54; labs=The net,empty,.3,-90,-90,54|Egg Harbor,eggharbor,~egg_harbor,70,70,54|Chambers Island,chambers,.6,70,-70,42
 G|-|he followed the line down|pic; file=video-20/images/002.jpg; z=1.02>1.12; head=0>50; hs=.4; he=~fifty_feet
 G|-|at a hundred feet the|pic; file=video-20/images/003.jpg; z=1.02>1.10; head=50>100; hs=-1; hd=1.2
 G|-|it was wrapped around the|pic; file=video-20/images/003.jpg; z=1.28>1.44; fx=.55
 G|-|she was standing upright in|pic; file=video-20/images/004.jpg; z=1.02>1.12
 G|-|they found both her masts|stand; sea=dark; ms=~masts_still; mk=~loading_marks
 G|-|nobody knew her name the|chart; v=45.13,-87.28,96 > 45.205,-87.385,27; c1=4.4; num=~the_depth_of; labs=Chambers Island,chambers,.2,0,10,44
-G|-|so when we drained green|fly; light=morning; a=@empty,34,205,8200,.42,52; b=@empty,15,214,4200,.46,52; ring=empty,~off_chambers,70; labs=Chambers Island,chambers,~off_chambers+.6,-60,-120,46
+G|-|so when we drained green|fly; light=morning; a=@empty,34,205,8200,.42,52; b=@empty,15,214,4200,.46,52; ring=empty,~off_chambers,70; labs=Chambers Island,chambers,~off_chambers+.6,60,-110,46
 G|-|the mud is there and|pic; file=video-20/images/005.jpg; z=1.02>1.09
 
 == 2
 G|-|nobody can really drain green|fly; light=morning; a=44.30,-87.72,15000,14,.12,46; b=44.43,-87.70,12800,14,.12,46; c1=22; num=~have_measured-~hundred_thousand,~left_out; lv=0>-49@~left_out+.3-~this_film+1.0; labs=Green Bay (the city),city,.6-6,70,-170,46|Death's Door,door,.9-6,-10,-110,44; big=600,000 depths; bs=~hundred_thousand-.3-~left_out-.3; bx=1010; by=1000; bz=92
 G|-|the ships on it are|pic; file=video-20/images/014.jpg; z=1.05>1.10
 G|-|it isn't a deep bay|ruler; m=44>12; go=~seventy_feet+.8-~stuck_up; s70=~seventy_feet; dp=~good_ruler; light=gold
-G|-|in more than half of|flat; v=45.17,-86.95,152 > 45.17,-86.97,146; light=morning; lv=0; sh=70@.3; big=More than half^of the bay is^shallower than that; bs=.8; bx=1090; by=420; bz=84
+G|-|in more than half of|flat; v=45.17,-86.95,152 > 45.17,-86.97,146; light=morning; lv=0; sh=70@.3; big=More than half^of the bay^is shallower; bs=.8; bx=1120; by=420; bz=92
 G|-|and any kid in a|pic; file=video-20/images/006.jpg; z=1.03>1.12
 G|-|unluckily she sank in the|ruler; m=14>49; go=-.4-~other_half+.3; s70=-9; under=She sank in^the other half@~other_half; dp=-9; light=gold
 G|-|she wasn't on the chart|lines; s2=~two_hundred; s3=~a_ship_can
@@ -33,11 +33,11 @@ G|-|and at the end we'll|fly; light=gold; a=@empty,24,214,5200,.46,52; b=@empty,
 
 == 3
 G|-|on the eighteenth of september|pic; file=video-20/images/008.jpg; z=1.02>1.12; gun=~one_gun
-G|-|and sailed for niagara she|lakes; v=45.2,-83.5,17 > 44.6,-82.8,14.6; way=45.45/-86.75,45.75/-85.9,45.88/-84.75,45.6/-83.6,44.6/-82.6,43.4/-82.2,42.35/-82.95,41.9/-82.8,42.1/-81.2,42.7/-79.4,43.05/-79.0@.3-~niagara_river; labs=Washington Island,45.38/-86.9,.2,-90,-130,46|Niagara,43.08/-79.05,.6,40,-120,54|built here^the same year,43.08/-79.05,~same_year,60,150,50; big=The Griffon; bs=~the_griffon; bx=110; by=190; bz=104
+G|-|and sailed for niagara she|lakes; v=45.0,-83.9,17 > 44.6,-83.3,15.4; way=45.45/-86.75,45.75/-85.9,45.88/-84.75,45.6/-83.6,44.6/-82.6,43.4/-82.2,42.35/-82.95,41.9/-82.8,42.1/-81.2,42.7/-79.4,43.05/-79.0@.3-~niagara_river; labs=Washington Island,45.38/-86.9,.2,0,-150,46|Niagara,43.08/-79.05,.6,40,-120,54|built here^the same year,43.08/-79.05,~same_year,60,150,50; big=The Griffon; bs=~the_griffon; bx=110; by=190; bz=104
 G|-|he stayed behind himself with|pic; file=video-20/images/009.jpg; z=1.02>1.10
-G|-|that night they were halfway|fly; light=night; lv=0; g=0; a=@45.20/-87.02,17,206,2700,.52,52; b=@45.20/-87.02,14,206,2500,.52,52; way=45.33/-86.98,45.26/-87.00,45.20/-87.03@.2-5; labs=Washington Island,washington,.4,-40,-120,46
+G|-|that night they were halfway|fly; light=night; lv=0; g=0; a=@45.27/-86.93,17,300,3000,.54,52; b=@45.27/-86.93,14,300,2700,.54,52; way=45.335/-86.905,45.29/-86.925,45.255/-86.955@.2-5; labs=Washington Island,45.36/-86.90,.4,60,-110,46
 G|-|the men shouted to one|pic; file=video-20/images/009.jpg; z=1.34>1.50; fx=.46; fy=.58
-G|-|the griffon was somewhere out|fly; light=night; lv=0; g=0; a=45.42,-86.95,1500,84,.40,50; b=45.42,-86.86,1500,84,.40,50
+G|-|the griffon was somewhere out|fly; light=night; lv=0; g=0; a=45.30,-86.62,1700,96,.40,50; b=45.30,-86.52,1700,96,.40,50
 G|-|people have been finding her|lakes; v=44.9,-84.6,13 > 44.9,-84.6,12.2; quest=45.55/-86.6@.4|44.7/-86.9@.9|43.2/-87.0@1.3|45.35/-85.6@~lake_michigan+.5|45.75/-83.4@~lake_huron|44.9/-82.4@~lake_huron+.4|45.6/-81.9@~lake_huron+.8|43.9/-82.6@~lake_huron+1.2; labs=Lake Michigan,43.9/-87.0,~lake_michigan,0,0,56|Lake Huron,44.4/-82.3,~lake_huron,0,0,56
 G|-|the wisconsin historical society keeps|say; a=45.35,-86.80,3000,250,.25,56; b=45.35,-86.84,2900,250,.25,56; light=night; lv=0; g=0; dim=.6; q=*The Wisconsin Historical Society on every find so far:@.4|not enough evidence@~enough_evidence; kind=SOURCE; line=wisconsinshipwrecks.org, in our words; sz=128
 G|-|the griffon sailed out of|two; f1=video-20/images/008.jpg; l1=The Griffon|Lost, never found; s1=.2; f2=video-20/images/004.jpg; l2=The ship in the net|Found, then lost; s2=~with_the_ship; x1=.5; x2=.5
@@ -47,9 +47,9 @@ G|-|the griffon has a page|atlas; mp=~shipwreck_atlas; qr=~the_wall_map
 G|-|close to where the griffon|fly; light=gold; g=0; a=45.29,-86.70,9400,312,.15,58; b=45.31,-86.76,8800,316,.15,58; lv=0>-31@~fifty_years-~water_is
 G|-|north of washington island the|pic; file=video-20/images/010.jpg; z=1.02>1.12
 G|-|the bed is about a|cut; s1=~a_mile; s2=~eight_story
-G|-|we followed it for thirty|fly; light=morning; a=45.88,-87.00,9000,184,.17,56; b=45.70,-87.02,7000,176,.17,56; lv=-34; g=0; labs=Little Bay de Noc,45.80/-87.01,~little_bay,130,-60,46|Washington Island,washington,~washington_island,0,-130,46
+G|-|we followed it for thirty|fly; light=morning; a=45.88,-87.00,9000,184,.17,56; b=45.70,-87.02,7000,176,.17,56; lv=-34; g=0; labs=Washington Island,washington,~washington_island,0,-130,46
 G|-|until it ended in the|fly; light=morning; lv=-55; g=0; a=45.08,-86.06,14500,302,.10,56; b=45.14,-86.18,12500,302,.10,56; labs=the delta,45.335/-86.60,~a_delta-.5,70,120,60
-G|-|traces of it turned up|chart; v=45.52,-87.02,74 > 45.54,-87.02,64; cap=The 1920s; ct=~nineteen_twenties; cx=110; cy=190; labs=Washington Island,washington,.2,0,16,42|Little Bay de Noc,45.79/-86.96,.3,170,0,40
+G|-|traces of it turned up|chart; v=45.52,-87.02,74 > 45.54,-87.02,64; cap=The 1920s; ct=~nineteen_twenties; cx=110; cy=190; river=.4,~no_sense; labs=Washington Island,washington,.2,0,16,42|Little Bay de Noc,45.79/-86.96,.3,170,0,40
 G|-|about thirty years later a|fly; light=gold; a=44.70,-86.62,14500,344,.11,54; b=44.76,-86.63,13800,344,.11,54; lv=0>-55@~it_showed-~far_lower+1.0; g=0; labs=Lake Michigan,45.0/-86.45,.4,0,0,64
 G|-|this floor was probably dry|fly; light=gold; lv=-32; g=0; a=45.36,-86.60,11500,283,.12,56; b=45.37,-86.68,10500,282,.12,56
 G|-|and the river he thought|pic; file=video-20/images/011.jpg; z=1.02>1.09
@@ -59,7 +59,7 @@ G|-|the gap it used is|pic; file=video-20/images/012.jpg; z=1.02>1.12
 G|-|all that water had to|lakes; v=45.75,-85.9,7.4 > 45.8,-84.95,3.6; c0=~another_river; way=45.45/-87.0,45.42/-86.75,45.3/-86.3,45.5/-85.6,45.8/-84.9,45.75/-84.2@.2-~another_river@river; ring=45.815/-84.73,~mackinac_bridge,86; labs=the Mackinac Bridge,45.815/-84.73,~mackinac_bridge,-90,-190,64; big=We drained that one, too; bs=~and_we've; bx=110; by=960; bz=80; bc=y
 
 == 5
-G|-|then comes death's door the|fly; light=morning; a=@door,13.5,292,2800,.47,52; b=@door,10.5,296,2500,.50,52; path=.7>1.6@0-9; labs=Washington Island,45.35/-86.93,~the_islands,120,-120,48|Door Peninsula,45.27/-87.01,~tip_of,-150,-120,48
+G|-|then comes death's door the|fly; light=morning; a=@door,13.5,292,2800,.47,52; b=@door,10.5,296,2500,.50,52; path=.7>1.6@0-9; labs=the islands,45.345/-86.93,~the_islands,60,130,50|Door Peninsula,45.262/-87.03,~tip_of,-40,130,50
 G|-|there would be about eighty|pic; file=video-20/images/013.jpg; z=1.02>1.12; head=0>80; hs=.2; hd=1.6
 G|-|the government's sailing directions of|say; a=45.33,-86.80,3000,250,.25,56; b=45.33,-86.84,2900,250,.25,56; light=storm; lv=0; g=0; dim=.62; q=“certain destruction awaits@~certain_destruction|the craft going ashore”@~the_craft; who=Sailing directions, U.S. Hydrographic Office, 1906; ws=.8; sz=112
 G|-|by seventeen twenty eight the|chart; v=45.30,-86.98,46 > 45.30,-86.98,40; cap=1728; ct=.3; cx=110; cy=190; labs=Cap a la Mort,45.262/-87.075,~the_word_death,0,0,76
@@ -87,7 +87,7 @@ G|-|the society gives the credit|fly; light=dusk; lv=0; g=0; a=@pilot,7.5,300,12
 G|-|if you'd like to come|pic; file=video-20/images/007.jpg; z=1.22>1.34; fx=.50; fy=.58; big=Subscribe; bs=~subscribe; bx=110; by=220; bz=104; bc=y; sub=and come along on the next walk; sz=54
 
 == 7
-G|-|from death's door you walk|fly; light=gold; a=@empty,24,246,4000,.44,50; b=@empty,15,246,3000,.47,50; path=14>empty@0-~chambers_island; ring=empty,~cross_the_place,80; labs=Chambers Island,chambers,~chambers_island,-80,-130,48
+G|-|from death's door you walk|fly; light=gold; a=@empty,24,246,4000,.44,50; b=@empty,15,246,3000,.47,50; path=14>empty@0-~chambers_island; ring=empty,~cross_the_place,80; labs=Chambers Island,chambers,~chambers_island-1.0,40,-120,48
 G|-|you don't notice it because|pic; file=video-20/images/005.jpg; z=1.12>1.22; fy=.55
 G|-|two hours later when the|pic; file=video-20/images/018.jpg; z=1.02>1.13
 G|-|she's a schooner ninety five|jen; s1=~ninety_five; s2=~stacked_with
@@ -139,9 +139,9 @@ G|-|the next spring her school|pic; file=video-20/images/032.jpg; z=1.34>1.22; f
 G|-|at three miles an hour|fly; light=night; a=@newman,14,206,2300,.46,50; b=@newman,11,206,2100,.50,50; path=hackley>newman@0-4.6; labs=9 in the evening,newman,~nine_in,110,-130,60
 G|-|it was sunday the eighth|fly; light=smoke; lv=0; g=0; fire=.2; a=44.94,-87.20,5600,292,.20,58; b=44.97,-87.26,5200,293,.20,58; cap=8 October 1871; ct=.3-5
 G|-|and there was so much|fly; light=smoke; lv=0; g=0; fire=-3; a=@green,10,300,1600,.50,52; b=@green,7.6,300,1400,.52,52; lamp=green,~kept_his,210; labs=Green Island,green,~green_island,130,120,48
-G|-|that night the fire reached|flat; v=45.06,-87.62,40 > 45.06,-87.64,36; light=smoke; lv=0; way=green,peshtigo@~thirteen_miles-.4-~thirteen_miles+1.6; labs=Green Island,green,.2,40,100,50|Peshtigo,peshtigo,~peshtigo,-40,-110,62; big=13 miles; bs=~thirteen_miles; bx=960; by=900; bz=96; bal=c
+G|-|that night the fire reached|flat; v=45.06,-87.62,40 > 45.06,-87.64,36; light=smoke; lv=0; burn=peshtigo,~reached_the; way=green,peshtigo@~thirteen_miles-.4-~thirteen_miles+1.6; labs=Green Island,green,.2,40,100,50|Peshtigo,peshtigo,~peshtigo,-40,-110,62; big=13 miles; bs=~thirteen_miles; bx=960; by=900; bz=96; bal=c
 G|-|more than twelve hundred people|say; a=@peshtigo,17,300,2600,.44,52; b=@peshtigo,15,300,2500,.44,52; light=smoke; lv=0; g=0; blur=7; dim=.55; q=More than 1,200 people@.2|*800 of them in Peshtigo@~eight_hundred; kind=SOURCE; line=Green Bay Press-Gazette, on the National Weather Service's site; sz=126
-G|-|it's known as the deadliest|lakes; v=43.6,-87.4,10.6 > 43.6,-87.4,9.8; dark=.45; burn=45.05/-87.75@-1|41.88/-87.65@~chicago_burned-.3; labs=Peshtigo,45.05/-87.75,.2,-80,60,58|Chicago,41.88/-87.65,~chicago_burned,-90,-60,58; big=The same night; bs=~the_same_night; bx=1140; by=560; bz=96; bc=y
+G|-|it's known as the deadliest|lakes; v=43.6,-87.4,10.6 > 43.6,-87.4,9.8; dark=.45; burn=45.05/-87.75@-1|41.88/-87.65@~chicago_burned-.3; labs=Peshtigo,45.05/-87.75,.2,-80,60,58|Chicago,41.88/-87.65,~chicago_burned,-90,-60,58; big=The same night; bs=~the_same_night; bx=1080; by=560; bz=92; bc=y
 G|-|the drews saw it as|pic; file=video-20/images/033.jpg; z=1.02>1.12
 G|-|then burning scraps started to|pic; file=video-20/images/034.jpg; z=1.02>1.12
 G|-|samuel and the oldest children|pic; file=video-20/images/034.jpg; z=1.34>1.48; fx=.50; fy=.45
@@ -153,11 +153,11 @@ G|-|one of the children in|pic; file=video-20/images/035.jpg; z=1.36>1.22; fx=.5
 == 11
 G|-|south of green island you|fly; light=night; a=@brown,15.5,212,2600,.46,50; b=@brown,11.5,212,2300,.50,50; path=newman>brown@-6-4.2
 G|-|toward midnight your lamp finds|pic; file=video-20/images/037.jpg; z=1.02>1.12
-G|-|they belong to a steamer|squall; night=1; s1=~her_crew-1.0; s2=~with_a_bang; s3=~with_a_bang+1.2; bang=1; boat=~her_crew; line=The W. L. Brown, 21 October 1886. Simplified
+G|-|they belong to a steamer|squall; ship=brown; night=1; s1=~her_crew-1.0; s2=~with_a_bang; s3=~with_a_bang+1.2; bang=1; boat=~her_crew; line=The W. L. Brown, 21 October 1886. Simplified
 G|-|the engine was pulled out|pic; file=video-20/images/037.jpg; z=1.32>1.46; fx=.52; fy=.46
-G|-|toward morning it's the mud|fly; light=morning; a=44.94,-87.58,4800,214,.20,52; b=44.90,-87.62,4500,214,.20,52; path=brown>47@0-6
+G|-|toward morning it's the mud|fly; light=morning; a=@44.93/-87.60,14,214,2700,.50,52; b=@44.92/-87.61,12,214,2500,.50,52; path=brown>46.4@-1-6
 G|-|if you or your parents|pic; file=video-20/images/038.jpg; z=1.02>1.13
-G|-|for years mills on the|flat; v=44.63,-87.86,42 > 44.64,-87.86,40; light=noon; lv=0; plume=~went_into; labs=the Fox River,44.545/-87.985,~fox_river,-80,70,54; big=700,000 pounds of PCBs; bs=~seven_hundred; bx=110; by=190; bz=88
+G|-|for years mills on the|flat; v=44.625,-87.86,38 > 44.625,-87.87,36; light=noon; lv=0; plume=~went_into; labs=the Fox River,44.548/-87.985,~fox_river,120,-40,56; big=700,000 pounds^of PCBs; bs=~seven_hundred-.3; bx=1240; by=640; bz=96
 G|-|the cleanup took seventeen years|fly; light=noon; lv=0; g=0; a=44.40,-88.03,5200,24,.22,52; b=44.41,-88.02,5000,24,.22,52; big=17 years|more than $1 billion; bs=~seventeen_years-.2; by=760; bz=110
 G|-|then it gets light and|pic; file=video-20/images/039.jpg; z=1.02>1.13
 G|-|turn around we walked right|pic; file=video-20/images/040.jpg; z=1.02>1.08
@@ -168,18 +168,18 @@ G|-|it took the divers months|stand; sea=dark; big=Which ship?; bs=~which_ship; 
 G|-|a bowl from her galley|pic; file=video-20/images/041.jpg; z=1.02>1.12
 G|-|in a sailor's bag there|pic; file=video-20/images/041.jpg; z=1.42>1.56; fx=.62; fy=.56
 G|-|the name and an old|sail; big=The Alvin Clark|1846; bs=~the_alvin_clark; bx=100; by=250; bz=120
-G|-|on wednesday the twenty ninth|flat; v=45.08,-87.45,112 > 45.06,-87.48,104; light=gold; lv=0; way=45.36/-86.98,45.30/-87.12,45.26/-87.30,45.18/-87.44,45.05/-87.60,44.93/-87.76,oconto@~on_her_way-~all_her_sails; ring=empty,~with_all,56; labs=Oconto,oconto,~oconto,-60,-90,54|Death's Door,door,.4,80,-60,46; cap=29 June 1864; ct=.4; cx=1200; cy=190
+G|-|on wednesday the twenty ninth|flat; v=45.12,-87.42,116 > 45.11,-87.44,110; light=gold; lv=0; way=45.36/-86.98,45.31/-87.12,45.27/-87.30,45.20/-87.42,45.08/-87.50,44.97/-87.60,44.91/-87.72,44.89/-87.80,oconto@~on_her_way-~all_her_sails; ring=empty,~with_all,56; labs=Oconto,oconto,~oconto,-60,-90,54|Death's Door,door,.4,60,-70,46; cap=29 June 1864; ct=.4; cx=100; cy=178
 G|-|at about five in the|pic; file=video-20/images/042.jpg; z=1.02>1.12
 G|-|and it laid her on|pic; file=video-20/images/042.jpg; z=1.34>1.50; fx=.52; fy=.55
-G|-|there was talk of raising|stand; sea=dark
-G|-|then on the last day|say; light=dusk; sea=dusk; dim=.6; q=“subsequently raised@~subsequently_raised|and repaired at Chicago.”@~and_repaired|!Wrong.@~a_mistake; who=Chicago Tribune, 31 December 1864; ws=~chicago_tribune; sz=112
+G|-|there was talk of raising|stand; sea=dark; z=1.75>1.60; zx=1000; zy=820
+G|-|then on the last day|say; light=dusk; sea=dusk; dim=.6; q=*31 December 1864@.4|“subsequently raised@~subsequently_raised|and repaired at Chicago.”@~and_repaired|!Wrong.@~a_mistake; who=Chicago Tribune; ws=~chicago_tribune; sz=112
 G|-|she was at the bottom|stand; sea=dark; y=1864>1967@~a_hundred_and-~anybody_found; ms=99
 
 == 13
 G|-|by the time they had|tv; s1=~the_mystery_ship
 G|-|in the first winter the|pic; file=video-20/images/004.jpg; z=1.40>1.26; fx=.50; fy=.62; big=Raise her?|All of her?; bs=~whether_to; by=850; bz=104
-G|-|engineers and salvage experts said|say; light=day; sea=dark; q=“The pros@~too_dangerous-1.4|wouldn’t touch it!”@~too_dangerous-.9; who=The divers’ own brochure, 1969; ws=.6; sz=132
-G|-|advice came in from everywhere|say; light=day; sea=dark; q=“suggestions that@~some_of_it|the entire crew was@~the_entire_crew|feeble minded”@~feeble_minded; who=The divers’ own brochure, 1969; ws=.6; sz=120
+G|-|engineers and salvage experts said|say; light=day; sea=dusk; dim=.62; q=*Engineers and salvage experts:@.1|“The pros@~too_dangerous-1.0|wouldn’t touch it!”@~too_dangerous-.6; who=The divers’ own brochure, 1969; ws=.6; sz=132
+G|-|advice came in from everywhere|say; light=day; sea=dusk; dim=.62; q=*Advice from everywhere:@.1|“suggestions that@~some_of_it|the entire crew was@~the_entire_crew|feeble minded”@~feeble_minded; who=The divers’ own brochure, 1969; ws=.6; sz=120
 G|-|the divers voted to do|dig; m=1>.97; line=Cut open. Simplified
 G|-|a shipyard in marinette lent|pic; file=video-20/images/043.jpg; z=1.02>1.12
 G|-|one diver at a time|pic; file=video-20/images/044.jpg; z=1.02>1.13
@@ -189,17 +189,17 @@ G|-|there were clay pipes and|pic; file=video-20/images/045.jpg; z=1.42>1.54; fx
 G|-|and there was a crock|pic; file=video-20/images/046.jpg; z=1.02>1.12
 G|-|several of the divers tried|pic; file=video-20/images/046.jpg; z=1.36>1.48; fx=.52; fy=.46; big=“awful”; bs=~awful-.1; bx=960; by=930; bz=170; bal=c; bc=y
 G|-|in february of nineteen sixty|pic; file=video-20/images/047.jpg; z=1.02>1.12
-G|-|the cost to bring her|say; file=video-20/images/047.jpg; q=“The cost to bring her ashore@.1|is one thing; the cost@~is_one_thing|to preserve her@~to_preserve|is quite another.”@~is_quite; who=Letter of a wood expert, 26 February 1969; ws=1.0; sz=100
+G|-|the cost to bring her|say; file=video-20/images/047.jpg; q=“The cost to bring her ashore@.1|is one thing&semi the cost@~is_one_thing|to preserve her@~to_preserve|is quite another.”@~is_quite; who=Letter of a wood expert, 26 February 1969; ws=1.0; sz=100
 G|-|he thought it would be|stand; light=day; ms=99
 
 == 14
 G|-|they went ahead the man|crane; s1=-9; s2=.8; s3=~the_jennibel-.4
 G|-|the masts were lifted out|lift; look=tunnels; s1=~washed_six; s2=~a_steel_cable
-G|-|the cables went up to|lift; look=cranks; s1=~turned_by; s2=99; up=0>0
+G|-|the cables went up to|lift; look=cranks; s1=~turned_by; s2=99; up=0>0; big=By hand; bs=~by_hand; bx=96; by=600; bz=120
 G|-|in the same week of|moon; big=July 1969; bs=.4; by=230; bz=110
 G|-|volunteers on green bay turned|pic; file=video-20/images/048.jpg; z=1.02>1.12
 G|-|a hundred turns lifted her|lift; look=cranks; s1=-1; s2=.2; s3=~seventeen_hours-.3; up=8>70@~five_inches-~seventeen_hours+1.6
-G|-|when she was hanging close|flat; v=45.16,-87.50,44 > 45.13,-87.54,38; light=gold; lv=0; way=empty,45.16/-87.48,45.11/-87.57,menominee@.2-~to_marinette+.6; labs=Marinette,menominee,~to_marinette,-60,-100,58|the empty place,empty,.4,80,80,50
+G|-|when she was hanging close|flat; v=45.16,-87.50,44 > 45.13,-87.54,38; light=gold; lv=0; way=empty,45.16/-87.48,45.11/-87.57,menominee@.2-~to_marinette+.6; labs=Marinette,menominee,~to_marinette,-60,-100,58|the empty place,empty,.4,-70,-50,50
 G|-|on the twenty ninth of|rise; s1=~four_cranes; s2=~her_bowsprit; cap=29 July 1969; ct=.4-5; cx=100; cy=180
 G|-|her bowsprit came up out|pic; file=video-20/images/049.jpg; z=1.02>1.13; horn=~all_blew
 G|-|they pumped the lake out|rise; pump=1; go=~they_let_go+.5
@@ -231,7 +231,7 @@ G|-|if you ever stood on|pic; file=video-20/images/051.jpg; z=1.02>1.10; big=Did
 
 == 16
 G|-|the man who wrote the|pic; file=video-20/images/047.jpg; z=1.22>1.32; fx=.50
-G|-|since nineteen eighty eight old|flat; v=45.10,-87.33,86 > 45.10,-87.33,80; light=gold; ring=jennibel,.6,40|hackley,.9,40|newman,1.2,40|brown,1.5,40|pilot,1.8,40; labs=Jennibel,jennibel,.6,-100,-60,46|Hackley,hackley,.9,110,40,46|Newman,newman,1.2,-120,30,46|W. L. Brown,brown,1.5,-90,80,46|three ships,pilot,1.8,40,-90,46; big=They stay where they are; bs=~leaves_them; bx=960; by=950; bz=76; bal=c
+G|-|since nineteen eighty eight old|flat; v=45.10,-87.33,86 > 45.10,-87.33,80; light=gold; ring=jennibel,.6,40|hackley,.9,40|newman,1.2,40|brown,1.5,40|pilot,1.8,40; labs=Jennibel,jennibel,.6,-100,-60,46|Hackley,hackley,.9,110,40,46|Newman,newman,1.2,-120,30,46|W. L. Brown,brown,1.5,-90,80,46|three ships,pilot,1.8,40,-90,46; big=They stay^where they are; bs=~leaves_them; bx=1330; by=760; bz=92
 G|-|when the archaeologists had measured|pic; file=video-20/images/032.jpg; z=1.20>1.10; fy=.54
 G|-|in august of twenty twenty|jen; wet=1; light=day; big=National Register of Historic Places; bs=~national_register; bx=960; by=200; bz=80; bal=c; sub=August 2026; sz=60
 G|-|since the nineteen sixties people|fates; s1=~the_jennibel; s2=~hackley_wouldn't; h=~still_here-.2; s3=~the_alvin_clark; g=~that's_gone-.1
@@ -240,4 +240,4 @@ G|-|and over the three ships|pic; file=video-20/images/056.jpg; z=1.02>1.10
 G|-|and it fills the river|fly; light=morning; g=0; a=45.83,-87.01,9000,186,.17,56; b=45.80,-87.01,8800,186,.17,56; lv=-38>-10@.1-4.6
 G|-|off chambers island it closes|chart; v=45.205,-87.385,30 > 45.12,-87.28,84; c0=~chart_is; c1=~nothing_else+2; num=.6; labs=Chambers Island,chambers,.1,0,10,44
 G|-|a few miles farther on|pic; file=video-20/images/057.jpg; z=1.02>1.16
-G|-|hold|end; n1=The river under the Mackinac Bridge; n2=The Edmund Fitzgerald
+G|-|hold|end; n1=What’s under|the Mackinac Bridge; n2=The missing middle|of the Fitzgerald

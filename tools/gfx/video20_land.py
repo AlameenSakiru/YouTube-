@@ -73,8 +73,15 @@ LIGHT = {
 }
 
 
-@functools.lru_cache(4)
+@functools.lru_cache(9)
 def lit(name):
+    """Ground colours under this light in three sizes. Worked out once and kept in the build folder (the name has the sizes and dates of what it depends on)."""
+    k = '%s-%d-%d' % (name, os.path.getmtime(os.path.abspath(__file__)), os.path.getmtime(DATA)); d = os.path.join(ROOT, 'video-20', 'build', 'light'); p = os.path.join(d, k + '.npz')
+    if not os.path.exists(p): os.makedirs(d, exist_ok=True); t = p + '.%d.npz' % os.getpid(); np.savez(t, *[np.clip(q, 0, 255).astype(np.uint8) for q in _lit(name)[:3]]); os.replace(t, p)
+    z = np.load(p); return [z['arr_%d' % i] for i in range(3)]
+
+
+def _lit(name):
     """Ground colours under this light, with the long shadows of a low sun, and three smaller copies for the distance."""
     L = LIGHT[name]; z, h = ground(); a = math.radians(L['az']); e = math.radians(L['el']); sx, sy, sz = math.sin(a) * math.cos(e), math.cos(a) * math.cos(e), math.sin(e)
     hs = cv2.GaussianBlur(h, (0, 0), .9) * .55; gy, gx = np.gradient(hs, CELL); n = 1 / np.sqrt(gx * gx + gy * gy + 1); d = np.clip((-gx * sx + gy * sy + sz) * n, 0, None) / max(sz, .25) * .62
@@ -114,10 +121,10 @@ def view(cam, light='morning', level=-99.0, size=(1920, 1080), steps=1000):
     A = np.zeros((H + 1, W), np.int32); A[ri[ks, cs], cs] = ks + 1; idx = np.where(A > 0, np.arange(H + 1, dtype=np.int32)[:, None], 0); np.maximum.accumulate(idx, 0, out=idx); C = np.arange(W)[None]; K = A[idx, C][:H]
     seen = K > 0; k = np.maximum(K - 1, 0); k0 = np.maximum(k - 1, 0); r1, r0 = row[k, C], cm[k0, C]; rr = np.arange(H, dtype=np.float32)[:, None] + .5; q = np.clip((r0 - rr) / np.maximum(r0 - r1, 1e-3), 0, 1); S = s[k0] + (s[k] - s[k0]) * q
     px = (cam['x'] + S * (fw[0] + u[None] * rt[0])); py = (cam['y'] + S * (fw[1] + u[None] * rt[1])); mx = (px / CELL - .5).astype(np.float32); my = (-py / CELL - .5).astype(np.float32)
-    P = lit(light); lod = np.log2(np.maximum(S / f * 2.2 / CELL, 1e-3)); out = cv2.remap(P[0], mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    P = lit(light); lod = np.log2(np.maximum(S / f * 2.2 / CELL, 1e-3)); out = cv2.remap(P[0], mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
     for i, kk in ((1, 4), (2, 16)):
         w = np.clip(lod - (i - 1) * 2 + .3, 0, 1)[..., None]
-        if w.max() > 0: out += (cv2.remap(P[i], (mx + .5) / kk - .5, (my + .5) / kk - .5, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE) - out) * w
+        if w.max() > 0: out += (cv2.remap(P[i], (mx + .5) / kk - .5, (my + .5) / kk - .5, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE).astype(np.float32) - out) * w
     LT = LIGHT[light]; dep = level - cv2.remap(z, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
     if level > -98:
         sun = np.float32(LT['sun']) + np.float32(LT['sh']); tint = np.float32((28, 84, 96)) * sun * .72; deep = np.float32((14, 52, 72)) * sun * .72; t = np.exp(-np.maximum(dep, 0) / 5.5)[..., None]; wat = out * np.float32((.62, .84, .82)) * t + (tint * .55 + deep * .45) * (1 - t)
@@ -142,7 +149,7 @@ def flat(lat, lon, km, light='morning', level=-99.0, size=(1920, 1080), rot=0.0)
     W, H = size; z, h = ground(); x, y = xy(lat, lon); p = km * 1000 / W / CELL; a = math.radians(rot); c, sn = math.cos(a) * p, math.sin(a) * p; cx, cy = x / CELL - .5, -y / CELL - .5
     M = np.float32([[c, sn, cx - c * W / 2 - sn * H / 2], [-sn, c, cy + sn * W / 2 - c * H / 2]]); P = lit(light); i = 0 if p < 2.2 else 1; kk = 1 if i == 0 else 4; Mi = M.copy()
     if kk > 1: Mi = M / kk; Mi[:, 2] = (M[:, 2] + .5) / kk - .5
-    out = cv2.warpAffine(P[i], Mi, (W, H), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_REPLICATE); LT = LIGHT[light]
+    out = cv2.warpAffine(P[i], Mi, (W, H), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_REPLICATE).astype(np.float32); LT = LIGHT[light]
     if level > -98:
         dep = level - cv2.warpAffine(z, M, (W, H), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_REPLICATE); sun = np.float32(LT['sun']) + np.float32(LT['sh']); t = np.exp(-np.maximum(dep, 0) / 5.5)[..., None]
         wat = out * np.float32((.62, .84, .82)) * t + (np.float32((28, 84, 96)) * .55 + np.float32((14, 52, 72)) * .45) * sun * .72 * (1 - t); m = np.clip(dep / .35, 0, 1)[..., None]; wet = np.exp(-np.maximum(-dep, 0) / 1.6)[..., None] * (dep < 0)[..., None]
