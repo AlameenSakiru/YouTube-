@@ -21,7 +21,11 @@
 
 ## The *Alpena* as 21
 
-Demand is proven ("Why a 1942 Steam Freighter Still Sails", a channel with 251 subscribers: 36,096 views in 5 days), but that film is new, and ours should not come right behind it.
+She is the film that came out of the research the owner asked for on 27 December (which channel to learn from: Shaft Alley, old ships that still exist). The *Alvin Clark* did not come from it: she was plan B for video 19 in the topic research of 24 and 25 December.
+
+**Why the order changed, honestly:** the first reason I gave the owner was weak. "Why a 1942 Steam Freighter Still Sails" (a channel with 251 subscribers, 36,096 views in 5 days) was already known on 27 December, and there it counted as proof of demand. The better reason is our own record: the six wreck films without the *Fitzgerald* have a middle of 14,549 views, our only film about a living ship has 4,635. The forecast for a living-ship film on our channel was about 10,000. So the two are close, and the owner decides.
+
+**What we take over from Shaft Alley for the *Alvin Clark*, too:** what is there today in the first minute (the parking lot), and real daylight pictures.
 
 ## Facts so far (every one needs a second, independent source)
 
