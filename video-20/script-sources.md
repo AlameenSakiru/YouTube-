@@ -27,7 +27,7 @@ Title: **We Drained Green Bay. Here's What Was Hidden at the Bottom** (58 charac
 | Parkman | Francis Parkman, *The Discovery of the Great West*, 1870 | https://www.gutenberg.org/cache/epub/9997/pg9997.txt |
 | WGNHS | Wisconsin Geological and Natural History Survey | https://home.wgnhs.wisc.edu/minerals/ferromanganese-nodules/ |
 | WPR | Wisconsin Public Radio, 2 September 2020 and 19 May 2023 | https://www.wpr.org/animals/1b-cleanup-lower-fox-river-complete , https://www.wpr.org/shows/new-book-revisits-state-federal-fight-remove-pcbs-lower-fox-river-and-bay-green-bay |
-| DNR | Wisconsin Department of Natural Resources, 2020 and 2022 | https://dnr.wisconsin.gov/newsroom/release/37611 , /65636 |
+| DNR | Wisconsin Department of Natural Resources, 2020 and 9 January 2023 | https://dnr.wisconsin.gov/newsroom/release/37611 , /65636 |
 | DOI | U.S. Department of the Interior: the Cat Islands | https://www.doi.gov/restoration/restoring-cat-island-chain-green-bay-wisconsin |
 | Law | Abandoned Shipwreck Act Guidelines, National Park Service | https://www.nps.gov/articles/abandoned-shipwreck-act-guidelines.htm |
 | Atlas | Our own Atlas, pages of the *Griffon* and the *Fleetwing* | `product/atlas/guide.json` |
@@ -84,9 +84,9 @@ Title: **We Drained Green Bay. Here's What Was Hidden at the Bottom** (58 charac
 | Mud, landing craft, 8-inch pipe, one diver at a time, 15 to 20 minutes, 40 degrees, about 3,300 dives, no serious accident, volunteers | Boyd 4 to 7; Rhude; WHS |
 | Compass, binoculars; writing desk, clay pipes, three pennies; the cheese, Kraft, "awful" | Boyd 7 and 8; Rhude |
 | The letter of 26 February 1969 | Rhude, word for word. Ice until April: Brochure |
-| The vote in the first winter, engineers and salvage experts against it, "suggestions that the entire crew was feeble minded" | Brochure, read from the scan, word for word |
+| The vote in the first winter, engineers and salvage experts against it, advice from everywhere, up to "absolute suggestions that the entire crew was feeble minded" | Brochure, read from the scan; the film says it in its own words |
 | **13 The week of the Moon.** Hand winches on purpose | Brochure |
-| Masts out, six cables, water jet; 100 turns = 5 inches; 75 people, 17 hours; 15 miles to Marinette | Boyd 8 and 9; Brochure; Rhude (six cables; 4 a.m. to 9 p.m.) |
+| Masts out, six cables, water jet; 100 turns = 5 inches; 17 hours; towed to Marinette | Boyd 8 and 9; Brochure; Rhude (six cables; 4 a.m. to 9 p.m.) |
 | Moon landing 20 July 1969; lift 20 July (Boyd) or 23 July (Rhude) | NASA; the film says "in the same week" |
 | 29 July, 10:24, four cranes, bowsprit, cheers and horns; thousands (4,000, 15,000 or 20,000); pumped out; two hours later afloat by herself | Rhude; Boyd 9; Brochure; WMHS; BGSU |
 | **14 What the air did.** Drying tent; open June 1970, Menominee, below the interstate bridge | Boyd 10; Rhude; WHS |
@@ -102,7 +102,7 @@ Title: **We Drained Green Bay. Here's What Was Hidden at the Bottom** (58 charac
 
 ## The two readers, 28 December 2026
 
-- **Viewer** (only the text): 8 out of 10 for version 1. Worked in: no "like" line after "She floated", a shorter river, the smoke in a chapter of its own (not under "octopus"), no initials, a clearer sentence about the three women, a shorter Atlas moment, why the diver has no name.
+- **Viewer** (only the text): 8 out of 10 for version 1, 8.5 for version 5 ("record it: yes", with a few lines swapped, which is done in version 6). Worked in: no "like" line after "She floated", a shorter river, the smoke in a chapter of its own (not under "octopus"), no initials, a clearer sentence about the three women, a shorter Atlas moment, why the diver has no name.
 - **Fact checker** (66 paragraphs against all documents): 25 points, all looked up again and worked in, among them: the canoes left a day after the *Griffon*; the vote came before the letter; 17 hours instead of 20; the "most devastating" fire is a newspaper's sentence, not the Weather Service's; 90% less in the river, not in the bay; the lumps are not metal but its oxides; the walk has to start at half past nine.
 
 ## What only one source says, and how the film says it
