@@ -12,7 +12,7 @@
 ## Why
 
 1. **Our own channel:** an old ship in perfect condition works here: film 10 (the ship from 1894) 36,866 views, film 12 (the ship full of cars) 39,213, film 14 (the ship without a name) 6,919. Our only film about a living ship, film 11, has 4,635.
-2. **Channels of our size** (table of 25 December, `../video-19/data/topics.csv`): raised and salvaged ships, 17 films in a year: 47% over 10,000 views, 29% over 50,000, 76% with at least three times their channel's normal. That is the best rate of all subjects in the table. In the last 45 days 6 of 10 passed 10,000. Small groups.
+2. **Channels of our size** (table of 25 December in `../video-19/decision.md`): raised and salvaged ships, 17 films in a year: 47% over 10,000 views, 29% over 50,000, 76% with at least three times their channel's normal. That is the best rate of all subjects in the table. In the last 45 days 6 of 10 passed 10,000. Small groups. With tiny channels included (51 films, `../video-19/data/topics.csv`) the rate falls to 22%, like every rate.
 3. **Nobody has the story** (four searches, 28 December, `data/rivals-28-dec.csv`): one real film, "The Mystery Ship Alvin Clark", 11 years old, 4,257 views.
 4. **It has an ending that nobody expects**, and a question that is still open: should a ship be raised at all? The *Tom Boy* (found this month, 158,541 views for one TV report) makes that question fresh.
 5. **Variety:** not the *Fitzgerald*, after two films about her in four.
