@@ -13,7 +13,7 @@ Second title for A/B Testing: They Raised a Whole Ship From Green Bay. Where Is 
 1. `video-20/thumbnails/thumb-2-still-loaded.jpg`: STILL LOADED, the wreck of the Jennibel on the dry floor and the walker (painting, labelled).
 2. `video-20/thumbnails/thumb-1-what-cut-this.jpg`: WHAT CUT THIS?, the real river bed from NOAA's depths.
 
-## Description (4316 characters)
+## Description (4328 characters)
 
 ```
 In the fall of 1967 a fishing net off Chambers Island took hold of a wooden ship that had been standing on the floor of Green Bay since 1864, with both her masts still up. When we took the water out of the bay, we went to that place first. She isn't there any more.
@@ -43,7 +43,7 @@ CHAPTERS
 
 WATCH NEXT
 We Drained the Water Under the Mackinac Bridge. Here's What Was Hidden.: https://youtu.be/58agCjwnQ4g
-What Happened to the Middle of the Edmund Fitzgerald: LINK OF VIDEO 19
+What Happened to the Middle of the Edmund Fitzgerald: https://youtu.be/Z5Df9GOtTM8
 
 WHAT THE LABELS MEAN
 REAL DEPTHS: the shape of the floor comes from NOAA's grid of Lake Michigan. We drew the depths 38 times deeper than they are, or nobody could see them. Colors, light and sky are ours. Pilot Island is smaller than one cell of the grid, so we put it in by hand.
