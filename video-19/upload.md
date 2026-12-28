@@ -18,7 +18,9 @@ They Found the Edmund Fitzgerald. 200 Feet of Her Were Missing.
 
 ## Thumbnail
 
-Waits for the owner's three pictures. The words on it must not repeat "200 feet missing" when title 1 is used, and they must not answer the title.
+`thumbnails/thumb-1-wheres-the-rest.jpg`: WHERE'S THE REST? The ship on a sunny day, made from the owner's painting 32, but only her two ends, with a yellow tape measure across the hole. The words ask what title 1 leaves open and don't repeat it. It carries a small ILLUSTRATION label. No thumbnail of ours has looked like this: a bright day, the words at the bottom, the ship from the side.
+
+**Spare:** `thumb-2-upside-down.jpg` (her stern with the name on its head, UPSIDE DOWN).
 
 ## Description
 
