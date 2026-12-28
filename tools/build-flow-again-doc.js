@@ -1,0 +1,13 @@
+// Word file for a few pictures that have to be made again: number, reason, and the new prompt in a shaded box.
+//   node tools/build-flow-again-doc.js OUT.docx LIST.json "Title"        LIST = [[number, name, reason, prompt], ...]
+const fs = require("fs");
+const { Document, Packer, Paragraph, TextRun, HeadingLevel, Table, TableRow, TableCell, WidthType, ShadingType, BorderStyle } = require("docx");
+const [OUT, LIST, TITLE] = process.argv.slice(2); const L = JSON.parse(fs.readFileSync(LIST, "utf8"));
+const FONT = "Arial", INK = "1F2933", MUTED = "5B6675"; const run = (t, o = {}) => new TextRun({ text: t, font: FONT, size: o.size ?? 22, color: o.color ?? INK, bold: o.bold });
+const para = (t, o = {}) => new Paragraph({ spacing: { after: o.after ?? 120, line: 276 }, keepNext: o.keep, children: [run(t, o)] });
+const line = { style: BorderStyle.SINGLE, size: 4, color: "C9D3DC" };
+const box = (t) => new Table({ width: { size: 9026, type: WidthType.DXA }, columnWidths: [9026], rows: [new TableRow({ cantSplit: true, children: [new TableCell({ width: { size: 9026, type: WidthType.DXA }, shading: { type: ShadingType.CLEAR, fill: "EEF3F7" }, borders: { top: line, bottom: line, left: line, right: line }, margins: { top: 120, bottom: 120, left: 160, right: 160 }, children: [new Paragraph({ spacing: { line: 264 }, children: [run(t, { size: 20 })] })] })] })] });
+const children = [new Paragraph({ heading: HeadingLevel.TITLE, children: [new TextRun({ text: TITLE, font: FONT })] }), para("Copy each box into Flow (16:9). Send me the new pictures when they are done; the names don't matter.", { color: MUTED, after: 240 })];
+for (const [n, name, why, p] of L) children.push(new Paragraph({ heading: HeadingLevel.HEADING_2, keepNext: true, spacing: { before: 240, after: 60 }, children: [new TextRun({ text: `${n}  ${name}`, font: FONT })] }), para(why, { color: MUTED, after: 100, keep: true }), box(p), para("", { after: 60 }));
+const doc = new Document({ title: TITLE, styles: { default: { document: { run: { font: FONT, size: 22, color: INK } } }, paragraphStyles: [{ id: "Title", name: "Title", basedOn: "Normal", next: "Normal", run: { font: FONT, size: 40, bold: true, color: INK }, paragraph: { spacing: { after: 120 } } }, { id: "Heading2", name: "heading 2", basedOn: "Normal", next: "Normal", quickFormat: true, run: { font: FONT, size: 26, bold: true, color: "1F5A7A" }, paragraph: { outlineLevel: 1 } }] }, sections: [{ properties: { page: { size: { width: 11906, height: 16838 }, margin: { top: 1300, bottom: 1300, left: 1440, right: 1440 } } }, children }] });
+Packer.toBuffer(doc).then((b) => { fs.writeFileSync(OUT, b); console.log("saved", OUT); });
