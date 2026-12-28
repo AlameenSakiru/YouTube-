@@ -57,7 +57,7 @@ WHAT THE LABELS MEAN
 FILE: pages and pen drawings from a Coast Guard slide talk in the Fitzgerald's file at the National Archives.
 OFFICIAL DRAWING and REPORT: the Coast Guard's report of 1977. The color in the drawings is ours.
 REAL FILM: the Navy, 1966. It shows an earlier robot of the same kind.
-MAP: depths and shores of Lake Superior from NOAA. Her route and the place of the wreck are approximate.
+MAP: depths and shores of Lake Superior from NOAA. Her route and the place of the wreck are approximate. The small wall map from our Atlas uses the free GSHHG shorelines.
 DRAWING: ours. The sinking follows the Coast Guard's report and is drawn to scale, but nobody saw it.
 ILLUSTRATION: paintings made with AI tools for this film.
 
