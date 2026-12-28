@@ -1,5 +1,49 @@
 # Video 20: what to make next
 
+**Status: new pick on 28 December 2026, 12:15 UTC, waiting for the owner's yes.** The owner, after the *Alvin Clark* was recommended: "so we can have low views again. let us leverage on what is working". The answer below comes from the data, hits and misses together: 7,729 films of the last 60 days from 821 channels with 500 to 20,000 subscribers (`data/what-works-28-dec.csv`, collected 24 to 27 December, counted with `data/what_works.py`; the films behind it in `data/drained-mackinac-bridge-films.csv`).
+
+## The pick
+
+**Why Is There No Bridge to Mackinac Island?**
+
+Everybody who has ever stood at the ferry has asked it. And the answer is a story: in the 1920s an engineer drew a road of bridges and causeways from Cheboygan over Bois Blanc and Round Island **across Mackinac Island** to St. Ignace. It was taken seriously until the 1930s. We let the water go down between the islands with NOAA's real depths and show what such a bridge would have had to stand on. And in some winters there is a bridge after all: ice, marked with old Christmas trees.
+
+- **Titles for the A/B test:** (1) Why Is There No Bridge to Mackinac Island? We Drained the Straits to Find Out (77 characters; the question alone is 42) (2) Why Is There No Bridge to Mackinac Island? There Almost Was One (63).
+- **Thumbnail idea:** the island from above, a dotted red bridge running straight into it, the water half drained. Words: ALMOST BUILT.
+
+## Why: what works right now
+
+| Group (channels like ours, last 60 days) | Films | Over 10,000 | Over 50,000 | Over 100,000 | Middle |
+|---|---|---|---|---|---|
+| all films | 7,729 | 26% | 11% | 460 films | 1,696 |
+| "We drained ..." | 115 | 43% | 23% | 17 films | 5,088 |
+| Mackinac | 26 | 27% | 19% | 3 films | 1,594 |
+| shipwrecks | 132 | 32% | 20% | 17 films | 1,122 |
+| real time, last minutes, reconstruction | 30 | 53% | 30% | 6 films | 16,203 |
+
+1. **Our own number one is this kind of film:** "We Drained the Water Under the Mackinac Bridge", 417,660 views; all our other films together have 269,350.
+2. **"Why is there no bridge to ..." is hot now.** Newfoundland 97,708, Galveston to Bolivar 60,282, Vancouver Island 34,010 (all three "We Drained ... to Find Out"); "The Real Reason There's No Bridge Across Lake Erie" 39,219 after two days and **99,380 after three, a channel with 43 subscribers**.
+3. **Mackinac carries small channels:** "The Mackinac Bridge Just Took a Turn Nobody Saw Coming" 295,750 (533 subscribers), "Mackinac Island's Grand Hotel Is EMPTY Now" 68,817 in 16 days (1,270 subscribers).
+4. **Nobody has it.** Search on 28 December: only a 2-minute clip, 8 years old, 192 views.
+5. **It fits the season:** the ice bridge usually forms in January or early February.
+
+**Against it, honestly:** the same question did less for Toronto Island (7,555) and Pelee Island (3,509), places that few people outside Ontario know. Our own film 16 about the current near the bridge has 330 views: Mackinac alone is not enough, it needs a question that people really ask. The format cools down on big lakes: "We Drained Lake Huron" was tried by five channels, none over 815 views; mostly the first film about a place wins. **So speed counts.** YouTube does not suggest the question as a search phrase: the views must come from the home page, not from search.
+
+**"We drained" was retired on this channel** (rule in docs/11). One film after fifteen others is no template, and the drained water is only a tool here, not the whole film. It must not become a series.
+
+**Not the same as film 4:** film 4 went down under the bridge (Rock Maze, *Cedarville*, pipelines, Mackinac Falls). This one is about the island: the plan of the 1920s, the car ban, the ferries, the ice. Mackinac Falls may be mentioned in one sentence at most.
+
+## First facts (every one still needs two opened sources)
+
+- C. E. Fowler, consulting engineer from New York, proposed bridges and causeways from Cheboygan over Bois Blanc, Round Island and Mackinac Island to St. Ignace (https://www.mackinacisland.org/blog/post/bridge-to-mackinac-island-how-it-almost-got-built/, https://www.mackinacbridge.org/?p=639, seen in search results). In 1934 the Mackinac Straits Bridge Authority engaged him again; $35 million; the federal government said no (historical marker "Island-Hopping the Straits", Cheboygan). Length: 24 or 25 miles, sources differ.
+- Cars were banned by the village in 1898 (to check).
+- The ice bridge: 3.5 to 5 miles, marked with used Christmas trees; not every winter; the Coast Guard warns against it. In January 2026 it closed the water between St. Ignace and the island so that the ice could form.
+- Depths: NOAA grid of Lakes Michigan and Huron (we have it from film 4).
+
+---
+
+# The earlier pick of the same day: the *Alvin Clark* (stays on the list)
+
 **Status: recommended on 28 December 2026, 11:00 UTC (the owner: "what is our next video"), waiting for the owner's yes.** The plan of 27 December had the *Alpena* here and the *Alvin Clark* as 21. Changed after today's check: the *Alvin Clark* first, the *Alpena* as 21.
 
 ## The pick
