@@ -143,7 +143,8 @@ Each folder has `upload.md` (title, description, tags, pinned comment) and `moni
   - `python3 tools/humanizer/check.py FILE...` before the owner sees a script, description or comment: does it sound like a person? (docs/05, "Does it sound like a person?")
   - `VIDEO=video-NN python3 -I tools/edit/check_empty.py` lists shots that show only the background for too long. In video 18 it found six quotes and the answer card starting on an empty screen for 2 to 6 seconds. Start a quote on its first words and keep a picture up until then.
   - `VIDEO=video-NN python3 -I tools/edit/check_motion.py /path/prefix` puts the start, middle and end of every drawn shot on contact sheets: labels cut off, titles crossing, map edges.
-  - Each clip carries the fade from the shot before it. After changing a shot, render **the next one too**.
+  - `VIDEO=video-NN python3 -I tools/edit/check_still.py 0 4` (and 1 4, 2 4, 3 4 at the same time) lists shots in which nothing moves for 3 seconds or longer. Video 20 had 22 of them; now every drawing comes slowly closer (`PUSH` in `tools/gfx/video20.py`). Do this from the start in the next kit.
+  - Each clip carries the fade from the shot before it. After changing a shot, render **the next one too**, or, when only the fade is old, `python3 build.py refade G12 G13` (a few seconds each).
 
 **Channel to learn from (27 December 2026, recommended, waiting for the owner's yes):** Shaft Alley: old ships that are still there. As every second film, not a switch: 20 "We Drained Green Bay" with the *Alvin Clark* as its last part (28 December, after the owner's "let us leverage on what is working", waiting for the owner's yes: `research/video-20/decision.md`), then the *Alpena*, 23 the *Keewatin*, 25 the *Milwaukee Clipper*, with shipwrecks in between. Reasons, forecast and stop rule: `research/channel-to-model/decision.md`.
 
