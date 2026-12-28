@@ -394,7 +394,7 @@
   "kind": "G",
   "style": "-",
   "cue": "about thirty years later a",
-  "desc": "fly; light=gold; a=44.70,-86.62,14500,344,.11,54; b=44.76,-86.63,13800,344,.11,54; lv=0>-55@~it_showed-~far_lower+1.0; g=0; labs=Lake Michigan,45.0/-86.45,.4,0,0,64",
+  "desc": "fly; light=gold; a=44.70,-86.62,14500,344,.11,54; b=44.76,-86.63,13800,344,.11,54; lv=0>-55@~it_showed-~far_lower+1.0; g=0; labs=Lake Michigan,44.98/-86.66,.4,0,0,64",
   "optional": false,
   "gid": "G40",
   "word": 135
@@ -1174,7 +1174,7 @@
   "kind": "G",
   "style": "-",
   "cue": "more than twelve hundred people",
-  "desc": "say; a=@peshtigo,17,300,2600,.44,52; b=@peshtigo,15,300,2500,.44,52; light=smoke; lv=0; g=0; blur=7; dim=.55; q=More than 1,200 people@.2|*800 of them in Peshtigo@~eight_hundred; kind=SOURCE; line=Green Bay Press-Gazette, on the National Weather Service's site; sz=126",
+  "desc": "say; a=@peshtigo,17,300,2600,.44,52; b=@peshtigo,15,300,2500,.44,52; light=smoke; lv=0; g=0; blur=6; dim=.80; q=More than 1,200 people@.2|*800 of them in Peshtigo@~eight_hundred; kind=SOURCE; line=Green Bay Press-Gazette, on the National Weather Service's site; sz=126",
   "optional": false,
   "gid": "G118",
   "word": 87
