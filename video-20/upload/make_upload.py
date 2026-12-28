@@ -1,0 +1,47 @@
+"""Puts video-20/upload.md together: chapter times from the finished timeline, description, tags, card, end screen, pinned comment.
+    python3 video-20/upload/make_upload.py [link of video 19]"""
+import json, os, re, sys
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); V = os.path.join(R, 'video-20'); U = os.path.join(V, 'upload'); tl = json.load(open(os.path.join(V, 'build', 'timeline.json'))); mm = lambda t: '%d:%02d' % (t // 60, int(t % 60))
+N = ['The net', 'Taking out the water', 'One gun: the Griffon, 1679', 'A river on the floor of the lake', "Death's Door", 'Three ships on one rock', 'A net between two masts: the Jennibel', 'The Egg Harbor Express, 1903', 'The Green Bay octopus', 'The night of the Peshtigo fire', 'The long night to the city', 'Five in the afternoon: the Alvin Clark', 'The Mystery Ship from Nineteen Fathoms', 'The week of the Moon: she comes up', 'What the air did', 'Putting the water back']
+T = [0.0] + [s['start'] - 2.9 for s in tl['sections'][1:]]; ch = '\n'.join('%s %s' % (mm(t), n) for t, n in zip(T, N)); link = sys.argv[1] if len(sys.argv) > 1 else 'LINK OF VIDEO 19'
+d = open(os.path.join(U, 'description-top.txt')).read().replace('@@CHAPTERS@@', ch).replace('@@LINK19@@', link).strip(); tags = open(os.path.join(U, 'tags.txt')).read().strip(); at = next(s for s in tl['shots'] if s['desc'].startswith('atlas')); br = next(s for s in tl['shots'] if s['cue'] == 'all that water had to'); e = tl['shots'][-1]
+assert len(d) <= 5000 and len(tags) <= 500 and 'wikipedia' not in d.lower(), (len(d), len(tags))
+open(os.path.join(V, 'upload.md'), 'w').write(f'''# Video 20 upload details
+
+Length {mm(tl['end'])} with the 20-second end screen. **Altered content: Yes** (AI voice and paintings).
+
+## Title
+
+We Drained Green Bay. Here's What Was Hidden at the Bottom
+
+Second title for A/B Testing: They Raised a Whole Ship From Green Bay. Where Is She Now?
+
+## Description ({len(d)} characters)
+
+```
+{d}
+```
+
+## Tags ({len(','.join(t.strip() for t in tags.split(','))) + 2 * sum(' ' in t.strip() for t in tags.split(','))} of 500)
+
+{tags}
+
+## Cards
+
+1. Link to the Atlas at **{mm(at['T'] + 4)}** (the Griffon's page, "The link is under this video").
+2. Video "We Drained the Water Under the Mackinac Bridge" at **{mm(br['T'] + br['dur_final'] - 3)}** ("We drained that one, too").
+
+## End screen: {mm(e['T'])} to {mm(tl['end'])}
+
+Left frame: We Drained the Water Under the Mackinac Bridge. Right frame: What Happened to the Middle of the Edmund Fitzgerald. Subscribe button: lower middle.
+
+## Pinned comment
+
+```
+If you ever stood on the deck of the Alvin Clark in Menominee, what do you remember?
+
+The floor in this film is the real one, from NOAA's depths, only drawn deeper so that you can see it. The walk is about 77 miles.
+
+The Griffon's page and the wall map are in our Atlas: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas
+```
+'''); print(ch); print(len(d), 'characters')
