@@ -13,24 +13,34 @@
    "bough"
   ],
   [
+   "Soo Saint Marie",
+   "SOO saint muh-REE, already written as it sounds",
+   "Soo Saint Marie"
+  ],
+  [
+   "Mackinaw",
+   "MACK-in-aw, already written as it sounds",
+   "Mackinaw"
+  ],
+  [
+   "Bay dee Nock",
+   "bay dee NOCK, already written as it sounds",
+   "Bay dee Nock"
+  ],
+  [
+   "Vahsa",
+   "VAH-suh, already written as it sounds",
+   "Vahsa"
+  ],
+  [
    "Menominee",
    "muh-NOM-uh-nee",
    "Menomminee"
   ],
   [
-   "Marinette",
-   "mair-uh-NET",
-   "Marinet"
-  ],
-  [
    "Peshtigo",
    "PESH-tih-goh",
-   "Peshtigo"
-  ],
-  [
-   "Oconto",
-   "oh-KON-toh",
-   "Oconto"
+   "Peshteego"
   ],
   [
    "Escanaba",
@@ -38,14 +48,9 @@
    "Escanahba"
   ],
   [
-   "Bay de Noc",
-   "bay dee NOCK",
-   "Bay dee Nock"
-  ],
-  [
-   "Sault Ste. Marie",
-   "SOO saint muh-REE",
-   "Soo Saint Marie"
+   "Knudsen",
+   "NOOD-sun",
+   "Noodsen"
   ],
   [
    "Jennibel",
@@ -53,19 +58,9 @@
    "Jennibell"
   ],
   [
-   "Knudsen",
-   "NOOD-sun",
-   "Noodsen"
-  ],
-  [
    "La Salle",
    "luh SAL",
    "La Sal"
-  ],
-  [
-   "Griffon",
-   "GRIF-un",
-   "Griffin"
   ],
   [
    "Sheboygan",
@@ -76,18 +71,26 @@
    "PCBs",
    "the letters: P C bees",
    "P.C.B.s"
-  ],
-  [
-   "Kuralt",
-   "kur-ALT",
-   "Kuralt"
-  ],
-  [
-   "Vasa",
-   "VAH-suh",
-   "Vahsa"
   ]
  ],
  "preview": "The best thing anybody ever found at the bottom of Green Bay was caught by a fishing net. The keeper on Pilot Island was called Martin Knudsen. The river came out of Little Bay de Noc, below Escanaba, and went around Washington Island. In Menominee a boy walked on her deck with his father and thought she was a pirate ship.",
- "textName": "Video 20 voice text, FINAL"
+ "textName": "Video 20 voice text, FINAL",
+ "spoken": [
+  [
+   "Sault Ste\\. Marie",
+   "Soo Saint Marie"
+  ],
+  [
+   "Mackinac",
+   "Mackinaw"
+  ],
+  [
+   "Bay de Noc",
+   "Bay dee Nock"
+  ],
+  [
+   "Vasa",
+   "Vahsa"
+  ]
+ ]
 }
