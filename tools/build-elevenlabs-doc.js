@@ -16,11 +16,13 @@ const must = (ok, why) => { if (!ok) { console.error("STOP: " + why); process.ex
 const spoken = [["\\bbow\\b", "bough"], ["\\bBow\\b", "Bough"], ...(o.spoken || [])].map(([a, b]) => [new RegExp(a, "g"), b]);
 for (const s of secs) s.paras = s.paras.map((p) => spoken.reduce((t, [a, b]) => t.replace(a, b), p));
 const paras = secs.flatMap((s) => s.paras), full = paras.join("\n");
-const cut = paras.findIndex((p) => p.startsWith(o.secondHalf));
-must(cut > 0 && paras.filter((p) => p.startsWith(o.secondHalf)).length === 1, "the second half must start exactly one paragraph");
-must(paras[cut - 1].endsWith(o.firstHalfEnds), "the first half does not end with: " + o.firstHalfEnds);
-const halves = [paras.slice(0, cut).join("\n"), paras.slice(cut).join("\n")];
-halves.forEach((h, i) => must(h.length < LIMIT, `half ${i + 1} has ${h.length} characters`));
+// Two parts: "secondHalf" and "firstHalfEnds". Three or more (video 20): "starts": [first words of part 2, first words of part 3, ...].
+const starts = o.starts || [o.secondHalf];
+const cuts = starts.map((t) => { must(paras.filter((p) => p.startsWith(t)).length === 1, "a part must start exactly one paragraph: " + t); return paras.findIndex((p) => p.startsWith(t)); });
+must(cuts.every((c, i) => c > (i ? cuts[i - 1] : 0)), "the parts are not in order");
+if (o.firstHalfEnds) must(paras[cuts[0] - 1].endsWith(o.firstHalfEnds), "the first half does not end with: " + o.firstHalfEnds);
+const parts = [0, ...cuts].map((c, i) => paras.slice(c, cuts[i]).join("\n"));
+parts.forEach((h, i) => must(h.length < LIMIT, `part ${i + 1} has ${h.length} characters`));
 const when = (w) => { const i = full.indexOf(w); must(i >= 0, "not in the text: " + w); const m = full.slice(0, i).split(/\s+/).length / WPM; return `${Math.floor(m)}:${String(Math.floor((m % 1) * 6) * 10).padStart(2, "0")}`; };
 const md = fs.readFileSync(path.join(__dirname, "..", "docs", "10-voice-design-prompt.md"), "utf8");
 const voice = md.split("## Prompt")[1].split("```")[1].trim();
@@ -56,7 +58,7 @@ const save = (doc, out) => Packer.toBuffer(doc).then((b) => { fs.writeFileSync(o
 // ---- 1. the words, and nothing else ---------------------------------------------------------------------------
 let n = 0;
 const words = secs.flatMap((s) => s.paras.map((p, i) => new Paragraph({
-  spacing: { before: i === 0 && n > 0 ? 240 : 0, after: 160, line: 300 }, pageBreakBefore: n++ === cut, widowControl: true, children: [run(p, { size: 24 })],
+  spacing: { before: i === 0 && n > 0 ? 240 : 0, after: 160, line: 300 }, pageBreakBefore: cuts.includes(n++), widowControl: true, children: [run(p, { size: 24 })],
 })));
 save(new Document({ title: `Video ${o.video} voice text`, styles, sections: [{ properties: page, children: words }] }), OUT_TEXT);
 
@@ -82,7 +84,8 @@ save(new Document({
     h2("Words to listen for"),
     table([2500, 2560, 2700, 1600], ["In the text", "Should sound like", "Type this instead", "About when"], o.words.map((w) => [w[0], w[1], w[2], when(w[0])])),
     h2("If it says the text is too long"),
-    para(`Make two recordings. The first ends with “${o.firstHalfEnds}” The second starts with “${o.secondHalf}”, which is at the top of a new page in the text file.`),
+    para(parts.length === 2 ? `Make two recordings. The first ends with “${o.firstHalfEnds}” The second starts with “${starts[0]}”, which is at the top of a new page in the text file.`
+      : `Make ${["", "", "", "three", "four", "five"][parts.length]} recordings. A new one starts at the top of each new page in the text file: with ${starts.map((t) => `“${t}”`).join(" and with ")}.`),
     h2("Check your plan before you record"),
     para(["It must be a paid plan. ElevenLabs says that its free plan ", new ExternalHyperlink({ link: HELP, children: [new TextRun({ text: "can’t be used for anything commercial", font: FONT, size: 22, color: "1F5A7A", underline: {} })] }), ", and that includes a YouTube channel that earns money. If you are on the free plan, tell me first."]),
     h2("Only if your saved voice is lost"),
@@ -92,4 +95,4 @@ save(new Document({
     box(o.preview),
   ] }],
 }), OUT_PROMPT);
-console.log(`words ${full.split(/\s+/).length}, halves ${halves.map((h) => h.length).join(" and ")} characters`);
+console.log(`words ${full.split(/\s+/).length}, parts ${parts.map((h) => h.length).join(" and ")} characters`);

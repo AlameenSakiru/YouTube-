@@ -85,6 +85,8 @@ Standing choice (user, 6 December 2026): videos should not be shorter than 15 mi
 
 **Updated 11 December 2026 (user): from video 12, videos run 18 minutes or longer.** That means about 3,050 to 3,200 words of narration (corrected on 24 December: the narrator is faster than we thought, 173 words a minute), with the extra length coming from new, sourced material in the middle (more evidence, more reveals), not from slower reading or filler.
 
+**Look at the length of the films that work before choosing it (28 December 2026).** For video 20 we counted 47 "We drained" films with a known length: all 5 of 22 to 26 minutes passed 50,000 views, but only 3 of 16 between 14 and 22 minutes. So that script has about 4,100 words. Few films, so a guide and not a law.
+
 
 | Rule | Where it was learned |
 |---|---|
