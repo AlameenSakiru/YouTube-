@@ -227,7 +227,9 @@ def fly(cr, t, d, kv):
     if 'river' in kv: v = kv['river'].split('@'); m = [float(q) for q in v[0].split('-')]; s = rng(v[1]); f = seg(t, s[0], s[1]); line_on(cr, at, RIV, m[0], m[0] + (m[1] - m[0]) * f, hexc('#7FE0E8'), fl(kv, 'rw', 7), .92)
     if 'path' in kv:                                        # path = from-to@start-end (miles along the way): footprints and the walker
         v = kv['path'].split('@'); m = [float(q) if re.match(r'^[\d.]+$', q) else mile_of(q) for q in v[0].split('>')]; s = rng(v[1]) if len(v) > 1 else (0, d); f = ease(seg(t, *s)); mm = m[0] + (m[-1] - m[0]) * f; steps_on(cr, at, 0, mm, fl(kv, 'pa', 1)); walker(cr, at, mm, on(t, .1), kv.get('light') in ('night', 'dusk'), t)
-    way_on(cr, kv, at, t); 'fire' in kv and fire_on(cr, at, kv, t); labels(cr, kv, at, t, d); ring_on(cr, kv, at, t, d); 'lamp' in kv and lamp_on(cr, kv, at, t); 'head' in kv and gauge(cr, kv, t, d); lev > -59.9 and 'lv' in kv and kv.get('g', '1') == '1' and gauge(cr, kv, t, d, lev); words(cr, kv, t, d)
+    way_on(cr, kv, at, t); 'fire' in kv and fire_on(cr, at, kv, t); labels(cr, kv, at, t, d); ring_on(cr, kv, at, t, d); 'lamp' in kv and lamp_on(cr, kv, at, t); 'head' in kv and gauge(cr, kv, t, d); lev > -59.9 and 'lv' in kv and kv.get('g', '1') == '1' and gauge(cr, kv, t, d, lev)
+    if 'rain' in kv: k = on(t, float(kv['rain']), .9); k > 0 and (cr.set_source_rgba(.02, .03, .05, .22 * k), cr.paint(), rain_(cr, t, .42 * k, 230, H, .34))
+    words(cr, kv, t, d)
     'notag' in kv or tag(cr, 'REAL DEPTHS', kv.get('line', 'NOAA · drawn 38 times deeper than they are'), on(t, .2))
 
 
@@ -907,7 +909,7 @@ def rise(cr, t, d, kv):
 def pay(cr, t, d, kv):
     """Who paid for an old ship: a whole country (s1) and one man (s2)."""
     blit(cr, ground_(-60, 1500, 'dusk', 'dusk', False, 37, False)); cr.set_source_rgba(.02, .03, .05, .30); cr.paint(); s1, s2 = fl(kv, 's1', .5), fl(kv, 's2', 4)
-    a = on(t, .1); D.galleon(cr, 480, 352, 2.3, on(t, .3)); small_ship(cr, 1440, 372, 2.0, CREAM, on(t, fl(kv, 'n2', s2))); put(cr, 'The Vasa, Sweden', 480, 200, 78, HEAD, CREAM, a, 'c', sh=.9); put(cr, 'The Alvin Clark', 1440, 200, 78, HEAD, CREAM, on(t, fl(kv, 'n2', s2)), 'c', sh=.9); cr.set_source_rgba(*CREAM, .3); cr.set_line_width(3); cr.move_to(960, 130); cr.line_to(960, 900); cr.stroke()
+    a = on(t, .1); D.galleon(cr, 480, 392, 1.75, on(t, .3)); small_ship(cr, 1440, 384, 1.9, CREAM, on(t, fl(kv, 'n2', s2))); put(cr, 'The Vasa, Sweden', 480, 200, 78, HEAD, CREAM, a, 'c', sh=.9); put(cr, 'The Alvin Clark', 1440, 200, 78, HEAD, CREAM, on(t, fl(kv, 'n2', s2)), 'c', sh=.9); cr.set_source_rgba(*CREAM, .3); cr.set_line_width(3); cr.move_to(960, 130); cr.line_to(960, 900); cr.stroke()
     for i in range(96): e = on(t, s1 + i * .014, .3); crew(cr, [(120 + (i % 16) * 48, 488 + (i // 16) * 68)], e, 1.35, CREAM)
     e = on(t, s2 + .2, .5); crew(cr, [(1440, 660)], e, 2.6, YEL); put(cr, 'a whole country', 480, 920, 62, ITAL, CREAM, on(t, s1 + .6), 'c', sh=.9); put(cr, 'one man', 1440, 920, 62, ITAL, YEL, e, 'c', sh=.9); words(cr, kv, t, d); tag(cr, 'DRAWING', kv.get('line', 'Who paid to keep the ship'), on(t, .2))
 

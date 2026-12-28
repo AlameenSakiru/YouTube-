@@ -111,7 +111,7 @@ def sky(name, w=5760, h=900):
     return np.clip(s, 0, 255).astype(np.float32)
 
 
-def view(cam, light='morning', level=-99.0, size=(1920, 1080), steps=1000):
+def view(cam, light='morning', level=-99.0, size=(1920, 1080), steps=1000, want=None):
     """cam: x, y (metres, see xy()), z (height in drawn metres above the lake), head (degrees, 0 = north), hor (row of the horizon, share of the height), fov."""
     W, H = size; z, h = ground(); hgt, wid = z.shape; f = W / 2 / math.tan(math.radians(cam.get('fov', 50)) / 2); a = math.radians(cam['head']); fw = (math.sin(a), math.cos(a)); rt = (math.cos(a), -math.sin(a)); hy = cam.get('hor', .30) * H
     u = ((np.arange(W) + .5 - W / 2) / f).astype(np.float32); near, far = cam.get('near', 250.0), cam.get('far', 190000.0); s = (near * (far / near) ** (np.arange(steps) / (steps - 1))).astype(np.float32)
@@ -130,6 +130,7 @@ def view(cam, light='morning', level=-99.0, size=(1920, 1080), steps=1000):
         sun = np.float32(LT['sun']) + np.float32(LT['sh']); tint = np.float32((28, 84, 96)) * sun * .72; deep = np.float32((14, 52, 72)) * sun * .72; t = np.exp(-np.maximum(dep, 0) / 5.5)[..., None]; wat = out * np.float32((.62, .84, .82)) * t + (tint * .55 + deep * .45) * (1 - t)
         gr = np.clip(1 - (rr - hy) / (H * .62), 0, 1) ** 2; wat = wat + (np.float32(LT['hor']) - wat) * (.10 + .42 * gr)[..., None]; m = np.clip(dep / .35, 0, 1)[..., None]; wet = np.exp(-np.maximum(-dep, 0) / 1.6)[..., None] * (dep < 0)[..., None]
         out = out * (1 - .38 * wet * (level < -.2)) ; out = out * (1 - m) + wat * m; foam = np.exp(-(dep / .22) ** 2)[..., None] * np.clip(1.5 - S / 60000, 0, 1)[..., None]; out = out + (np.float32((255, 250, 236)) * sun * .62 - out) * (.55 * foam)
+    if want is not None: want.update(depth=np.where(seen, dep, -99), dist=np.where(seen, S, 1e9))        # for stills: how deep the water is in every pixel, and how far away it is
     hz = 1 - np.exp(-(S / (LT['dist'] * 1000)) ** 1.35); out = out + (np.float32(LT['haze']) - out) * hz[..., None].astype(np.float32)
     edge = np.clip(np.minimum(np.minimum(px, wid * CELL - px), np.minimum(-py, hgt * CELL + py)) / 9000, 0, 1).astype(np.float32); edge = edge * edge * (3 - 2 * edge); out = np.float32(LT['haze']) + (out - np.float32(LT['haze'])) * edge[..., None]
     if not seen.all():

@@ -50,6 +50,7 @@ DISPLAY = [
     ('twenty-first of October, eighteen eighty-six', '21st of October, 1886'), ('nineteen sixties', '1960s'), ('seven hundred thousand pounds', '700,000 pounds'), ('seventeen years', '17 years'), ('seventy miles', '70 miles'), ('eighteen sixty', '1860'), ('eighteen forty-six', '1846'), ('twenty-ninth of June, eighteen sixty-four', '29th of June, 1864'),
     ('a hundred and three years', '103 years'), ('forty degrees', '40 degrees'), ('fifteen or twenty minutes', '15 or 20 minutes'), ('three thousand three hundred dives', '3,300 dives'), ('a hundred and five years', '105 years'), ('Fifty years later', '50 years later'), ('nineteen sixty-nine', '1969'), ('eight inches', '8 inches'),
     ('A hundred turns', '100 turns'), ('seventeen hours', '17 hours'), ('twenty-ninth of July', '29th of July'), ('ten twenty-four', '10:24'), ('nineteen seventy-six', '1976'), ('nineteen seventy', '1970'), ('nineteen eighty-four', '1984'), ('nineteen eighty-seven', '1987'), ('twenty-five years', '25 years'), ('nineteen ninety-four', '1994'),
+    ('seventeenth of September', '17th of September'), ('eighteen eighty-one', '1881'), ('two hundred and fifty years', '250 years'), ('About thirty years', 'About 30 years'), ('nineteenth century', '19th century'), ('Dellie W', 'Dellie W.'),
     ('nineteen eighty-eight', '1988'), ('August of twenty twenty-six', 'August of 2026'), ('a hundred and forty-five years', '145 years'),
 ]
 
