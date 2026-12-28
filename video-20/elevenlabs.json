@@ -1,0 +1,24 @@
+{
+ "video": 20,
+ "title": "We Drained Green Bay. Here's What Was Hidden at the Bottom",
+ "starts": ["From Death's Door you walk south for six hours.", "It took the divers months to find out which ship they had."],
+ "sound": "Calm, close and curious, like someone walking next to you across an empty lake floor. A dry smile for the octopus, the cheese and the road sign. Serious and simple for the Hackley and the night of the fire. From “It took the divers months” on, slower and warmer. “She floated” is quiet, almost surprised.",
+ "words": [
+  ["bough", "the front of the ship (bow), written as it sounds: rhymes with cow, 2 times", "bough"],
+  ["Menominee", "muh-NOM-uh-nee", "Menomminee"],
+  ["Marinette", "mair-uh-NET", "Marinet"],
+  ["Peshtigo", "PESH-tih-goh", "Peshtigo"],
+  ["Oconto", "oh-KON-toh", "Oconto"],
+  ["Escanaba", "ess-kuh-NAH-buh", "Escanahba"],
+  ["Bay de Noc", "bay dee NOCK", "Bay dee Nock"],
+  ["Sault Ste. Marie", "SOO saint muh-REE", "Soo Saint Marie"],
+  ["Knudsen", "NOOD-sun", "Noodsen"],
+  ["La Salle", "luh SAL", "La Sal"],
+  ["Griffon", "GRIF-un", "Griffin"],
+  ["Sheboygan", "shuh-BOY-gun", "Sheboygan"],
+  ["PCBs", "the letters: P C bees", "P.C.B.s"],
+  ["Kuralt", "kur-ALT", "Kuralt"],
+  ["Vasa", "VAH-suh", "Vahsa"]
+ ],
+ "preview": "The best thing anybody ever found at the bottom of Green Bay was caught by a fishing net. The keeper on Pilot Island was called Martin Knudsen. The river came out of Little Bay de Noc, below Escanaba, and went around Washington Island. In Menominee a boy walked on her deck with his father and thought she was a pirate ship."
+}

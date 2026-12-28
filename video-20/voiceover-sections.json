@@ -6,7 +6,7 @@
  "pronNote": "These are the words an AI voice is most likely to say wrong. If a word comes out wrong, type it the way the last column shows and record that part again.",
  "pron": [
   [
-   "bow (3 times)",
+   "bow (2 times)",
    "rhymes with cow: the front of a ship",
    "bough"
   ],
@@ -88,8 +88,8 @@
  ],
  "done": [
   "Years, dates, sizes and numbers are written out as words, so the voice reads them right.",
-  "The words in quotation marks are word for word from the newspapers, the letter and the reports. Please don't change them.",
-  "The diver from Egg Harbor has no name in the film on purpose: we could not find out whether he is still alive, and we name living people only with their permission."
+  "The words in quotation marks are word for word from the newspapers, the letter, the brochure and the reports. Please don't change them.",
+  "The diver from Egg Harbor has no name in the film on purpose, and the narrator says why in \"What the air did\"."
  ],
  "sections": [
   {
@@ -97,10 +97,10 @@
    "dir": "Start low and close, like somebody telling it at a kitchen table. Slow down when the lamp finds the ship. The last two sentences are flat and quiet.",
    "paras": [
     "The best thing anybody ever found at the bottom of Green Bay was caught by a fishing net, fifty-nine years before we took the water out.",
-    "It was late October, nineteen sixty-seven. A boat called the Dellie W was dragging that net along the mud when something down there took hold of it and wouldn't let go. Nets cost money, so the crew sent for a man from Egg Harbor, on the other side of the bay, who ran a bar and took divers out to shipwrecks.",
+    "It was the fall of nineteen sixty-seven. A boat called the Dellie W was dragging that net along the mud when something down there took hold of it and wouldn't let go. Nets cost money, so the crew sent for a man from Egg Harbor, on the other side of the bay, who ran a bar and took divers out to shipwrecks.",
     "He followed the line down with a lamp. In those days the bay was black below fifty feet, and even with a light you could see about as far as you could reach. At a hundred feet the lamp showed him what had the net. It was wrapped around the front of a ship.",
-    "She was standing upright in the mud, in one piece. He came back with more divers and more lamps, and they found both her masts still up, and the loading marks still painted on her bow, clear enough to read. Nobody knew her name. The chart gave the depth of the water at that spot, and nothing else.",
-    "So when we drained Green Bay, that's where we went first. It's off Chambers Island, about halfway up the bay. The mud is there, and it's flat. The ship is gone."
+    "She was standing upright in the mud, in one piece. He came back with more divers and more lamps, and they found both her masts still up, and the loading marks painted on her bow still showed. Nobody knew her name. The chart gave the depth of the water at that spot, and nothing else.",
+    "So when we drained Green Bay, that's where we went first. It's off Chambers Island, in the middle of the bay. The mud is there, and it's flat. The ship is gone."
    ]
   },
   {
@@ -110,8 +110,8 @@
     "Nobody can really drain Green Bay, so we did it with arithmetic. The Army's engineers, and NOAA after them, have measured how deep Lake Michigan is in more than six hundred thousand places. We took their numbers for Green Bay and left out the water.",
     "There's a lot of it. If you turned Niagara Falls into the empty bay, at the rate it runs on a summer's day, you'd wait about three hundred days for it to fill up again.",
     "It isn't deep, though. The ship from the net makes a good ruler: from the mud to the tops of her masts she stood about seventy feet. In more than half of Green Bay those masts would have stuck up out of the water, and any kid in a rowboat could have found her. Unluckily, she sank in the other half.",
-    "Then how does a thing that tall stay off the chart? The boats that measured the lake went in long lines, two hundred yards apart at the closest, and more than a mile apart out in the open. A ship can stand between two lines and nobody will ever know. That's still true, so we should be plain about what you're looking at. The floor in this film is real. The ships on it are paintings.",
-    "From Death's Door, at the top of the bay, down to the city, it's seventy-three miles. With the water gone you could walk it in a day and a night, and that's what we're going to do. We'll go in October, because that's when most of the ships in this film came down. And at the end we'll go back to that empty place off Chambers Island. We know where she went."
+    "Then how does a thing that tall stay off the chart? The boats that measured the lake went in long lines, two hundred yards apart at the closest, and more than a mile apart out in the open. A ship can stand between two lines and not show up at all. That's true of these numbers, too, so we should be plain about what you're looking at. The floor in this film is real. The ships on it are paintings.",
+    "From Death's Door, where the bay opens into the big lake, down to the city, it's seventy-three miles. With the water gone you could walk it in a day and a night, and that's what we're going to do. We'll go in October, because that's when most of the ships in this film came down. And at the end we'll go back to that empty place off Chambers Island. We know where she went."
    ]
   },
   {
@@ -119,86 +119,91 @@
    "dir": "Calm. The shouting in the dark is quick and low. \"Not enough evidence\" is dry. The Atlas lines are friendly and light.",
    "paras": [
     "On the eighteenth of September, sixteen seventy-nine, a ship left one of the islands in the mouth of the bay, fired one gun to say goodbye, and sailed for Niagara. She was the Griffon. The French explorer La Salle had built her that same year in the woods by the Niagara River, and he'd loaded her with furs for the people he owed money to. He stayed behind himself, with fourteen men and four canoes.",
-    "That night the canoes were halfway between the island and the shore when a storm came down on them. The men shouted to one another in the dark so that nobody would get lost, and they made it to land. The Griffon was out in the same storm, and nobody ever saw her again.",
+    "The canoes left a day later. That night they were halfway between the island and the shore when a storm came down on them. The men shouted to one another in the dark so that nobody would get lost, and they made it to land. The Griffon was somewhere out on the lake, and nobody ever saw her again.",
     "People have been finding her ever since, in Lake Michigan and in Lake Huron. The Wisconsin Historical Society keeps a page on her, and what it says about all of those finds is that there isn't enough evidence for any of them.",
     "The Griffon sailed out of Green Bay and was never found. With the ship in the net it's the other way round. She was found, and after that we lost her.",
-    "The Griffon has a page in our Great Lakes Shipwreck Atlas. So has the Fleetwing, which took the wrong bluff for Death's Door one night in eighteen eighty-eight, ran up on a beach, and is still lying there, so close that divers walk in from the shore. The link is under this video."
+    "The Griffon has a page in our Great Lakes Shipwreck Atlas. So does the Fleetwing, which ran up on a beach near Death's Door, where divers can still walk in to her from the shore. The link is under this video."
    ]
   },
   {
    "title": "A river on the floor",
    "dir": "Wonder, but in a level voice. Take time at \"the bank of a river.\" The road sign is a small joke. Warm for the last paragraph.",
    "paras": [
-    "Close to where she sailed that day there was something that nobody noticed for almost another two hundred and fifty years. It's the first thing you see when the water is gone. North of Washington Island the ground breaks off in front of your feet, and you're standing on the bank of a river.",
+    "Close to where the Griffon sailed that day there was something that nobody noticed for almost another two hundred and fifty years. It's the first thing you see when the water is gone. North of Washington Island the ground breaks off in front of your feet, and you're standing on the bank of a river.",
     "The bed is about a mile wide, and below Escanaba its west bank is as high as an eight-story building. We followed it for thirty-five miles, out of Little Bay de Noc, across the floor of Green Bay and around Washington Island, until it ended in the deep lake, in a delta.",
-    "Traces of it turned up on the charts in the nineteen twenties, and it made no sense. Rivers don't run along the bottom of a lake, and geologists took it for granted that since the ice age the lake had only ever been higher than it is now. Then a professor in Illinois studied the mud from the bottom of Lake Michigan, and in nineteen fifty-five he showed that it had once been far lower. The floor of Green Bay had been dry land, with a few shallow lakes on it and streams running from one to the next. And the river, he thought, was Lake Superior coming through.",
-    "A professor in Marquette found the delta and worked out the rest. Ice was still blocking Superior's way out, at Sault Ste. Marie, so the lake went south. It came down through the Upper Peninsula and across this floor, and NOAA says that at times it may have been a catastrophe. That was somewhere between ten thousand and five thousand years ago. You can still drive through the gap. Highway M twenty-eight crosses it, and there's a sign.",
-    "All that water had to get out of Lake Michigan again, and it left by another river. If you've been with us for a while, you've seen that one already, under the Mackinac Bridge."
+    "Traces of it turned up on the charts in the nineteen twenties, and it made no sense. Rivers don't run along the bottom of a lake. About thirty years later a professor in Illinois studied the mud from the deep lake, and it showed that Lake Michigan had once been far lower. This floor was probably dry land then, with a few shallow lakes on it and streams running from one to the next. And the river, he thought, was Lake Superior coming through.",
+    "Ice was still blocking Superior's way out, at Sault Ste. Marie, so the lake went south. It came down through the Upper Peninsula and across this floor, and at times it may have come as a catastrophic flood. That was somewhere between ten thousand and five thousand years ago. The gap it used is still there, and where highway M twenty-eight crosses it, a road sign tells you so.",
+    "All that water had to get out of Lake Michigan again, and it left by another river. That one lies under the Mackinac Bridge, and we've drained it, too."
    ]
   },
   {
    "title": "Three ships on one rock",
-   "dir": "The heart of the first half. Dates clear and slow. Quick and low in the surf. The pantry is a smile. The last paragraph is quiet, with respect.",
+   "dir": "The heart of the first half. Dates clear and slow. Quick and low in the surf. The keeper's stores are a smile. The last paragraph is quiet, with respect.",
    "paras": [
-    "Then comes Death's Door, the gap between the islands and the tip of the Door Peninsula. We'll say that you walk into it at eleven in the morning. There would be about eighty feet of water over your head, running whichever way the wind pushed it. The government's sailing directions of nineteen oh six say that \"certain destruction awaits the craft going ashore\" here.",
-    "On paper, the name goes back to the French, to seventeen twenty-eight at least. People tell a story about a war party that was smashed on these rocks in its canoes. In the oldest versions anyone has found there is no war party yet, only some people in canoes, and a sudden storm.",
+    "Then comes Death's Door, the gap between the islands and the tip of the Door Peninsula. We'll say that you walk into it at half past nine in the morning. There would be about eighty feet of water over your head, running whichever way the wind pushed it. The government's sailing directions of nineteen oh six say that \"certain destruction awaits the craft going ashore\" here.",
+    "The French had a name with death in it for this place by seventeen twenty-eight. People tell a story about a Native American war party that was smashed on these rocks in its canoes. In the oldest versions anyone has found there's no war party yet, only Native travelers in canoes, and a sudden storm.",
     "What's really lying here, off a scrap of land called Pilot Island, is three ships in one heap.",
-    "The Forest was the first. She went on the rocks in a gale on the night of the twenty-eighth of October, eighteen ninety-one, and the lighthouse keeper, Martin Knudsen, got her five people off. The next fall, on the seventeenth of October, the J. E. Gilmore was running through the Door with no cargo when the wind went around on her and threw her up beside the Forest. Eleven days later her crew was still there, waiting for the lake to calm down, when a third ship came out of the snow, dragging both her anchors. She was the A. P. Nichols. It was the twenty-eighth of October again, a year to the day.",
+    "The Forest was the first. She went on the rocks in a gale on the night of the twenty-eighth of October, eighteen ninety-one, and her five people got safely to the lighthouse and its keeper, Martin Knudsen. The next fall, on the seventeenth of October, a schooner called the Gilmore was running through the Door with no cargo when the wind went around on her and threw her up beside the wreck of the Forest. Eleven days later her crew was still there, waiting for the lake to calm down, when a third ship came out of the snow, dragging both her anchors. She was the Nichols, and it was the twenty-eighth of October again, a year to the day.",
     "It was eight in the evening and pitch dark. Her captain described afterwards what happened. Knudsen came out from the lighthouse through the surf, picking his way along a ledge just under the water, until he was near enough to shout. He told the captain to jump. The captain jumped, and went in over his head, and when he came up the keeper had hold of him and pulled him onto the ledge. \"A single misstep would have carried us into deep water,\" the captain said. The others jumped one at a time, and one at a time Knudsen caught them. The captain's old father and the ship's cook, who was a woman, he carried to land.",
-    "Sixteen people sat in that lighthouse for about a week, and they all but emptied the keeper's pantry. He got a silver medal from the government and a gold one from New York.",
-    "Between eighteen thirty-seven and nineteen fourteen, about two dozen sailing ships were lost in Death's Door. And in the whole nineteenth century, the Wisconsin Historical Society writes, not one sailor lost their life to its currents or its rocks. The society's explanation is people like Knudsen, the keepers and the neighbors and the other ships.",
+    "Sixteen people sat in that lighthouse for about a week and ate a good part of the keeper's stores. Knudsen got a silver medal for lifesaving, and a gold one from New York.",
+    "Between eighteen thirty-seven and nineteen fourteen, about two dozen sailing ships were lost in Death's Door itself. And in the whole nineteenth century, the Wisconsin Historical Society writes, the passage didn't take the life of a single sailor. The society gives the credit to people like Knudsen: the keepers, the neighbors, and the crews of other ships.",
     "If you'd like to come along on the next walk, subscribe. There's a lot of lake left."
    ]
   },
   {
    "title": "The Egg Harbor Express",
-   "dir": "Matter of fact for the walk. Then serious. Read the purser's words simply, without acting. Leave a full second after \"All eight were men.\"",
+   "dir": "Matter of fact for the walk. Then serious. Read the purser's words simply, without acting. Leave a full second after \"the three women were not among them.\"",
    "paras": [
-    "From Death's Door you walk south for six hours. At about five in the afternoon you're off Chambers Island, and you cross the place where the net was caught. You don't notice it, because there's nothing there to notice.",
-    "It's dark by the time you get to the Erie L. Hackley. She sits upright on the floor with her boiler, her engine and a load of red bricks, a hundred and ten feet down. She was a little wooden steamer, seventy-nine feet long, that carried people and freight back and forth across the bay. They called her the Egg Harbor Express.",
-    "On the third of October, nineteen oh three, at around a quarter to six in the evening, she left Menominee for Egg Harbor with nineteen people aboard. Within the hour a squall caught her near Green Island. Her purser, Frank Blakefield, was in the pilothouse with the captain. When she wouldn't turn up into the wind he took hold of the wheel as well, and the two of them together couldn't move her. She began to fill. He ran back to let down the lifeboat and saw that there was no time left for that. The wind was tearing her cabins off, and the pieces floated. So he gave an order. The men were to put the women on the wreckage first.",
+    "From Death's Door you walk southwest all day. At about five in the afternoon you're off Chambers Island, and you cross the place where the net was caught. You don't notice it, because there's nothing there to notice.",
+    "It's dark by the time you get to the Hackley. She sits upright on the floor with her boiler, her engine and a load of red bricks, a hundred and ten feet down. She was a little wooden steamer, seventy-nine feet long, that carried people and freight back and forth across the bay. They called her the Egg Harbor Express.",
+    "On the third of October, nineteen oh three, at around a quarter to six in the evening, she left Menominee for Egg Harbor with nineteen people aboard. Within the hour a squall caught her near Green Island. Her purser, a man named Blakefield, was in the pilothouse with the captain. When she wouldn't turn up into the wind he took hold of the wheel as well, and the two of them together couldn't move her. She began to fill. He ran back to let down the lifeboat and saw that there was no time left for that. The wind was tearing her cabins off, and the pieces floated. So he gave an order. The men were to put the women on the wreckage first.",
     "\"They did so, and behaved well,\" he told the newspapers, \"every man remaining on the sinking boat until the women had been placed on pieces of the cabin and other wreckage.\" After that each man grabbed what he could, except the captain, who stayed in the pilothouse.",
-    "The steamer Sheboygan found them at about seven in the morning. Eight of the nineteen were still alive. All eight were men.",
-    "She lay there until late in nineteen seventy-nine, when a ship crossed over her that had left its sonar running. Two years later a crew came to lift her. They got cables under her hull, and the diver in charge had done it before. He was the man from Egg Harbor, the one who'd followed the net down. He had a museum by then, over in Menominee, and he wanted the Hackley to stand next to the other ship. The mud wouldn't give her up. He got her rudder and thirty-eight feet of railing."
+    "They held on all night, in a cold wind and in colder water. The steamer Sheboygan found them at about seven in the morning. Eight of the nineteen were still alive, and the three women were not among them.",
+    "Nobody found the Hackley until late in nineteen seventy-nine, when a ship that had left its sonar running passed right over her. Two years later a crew came to lift her. They got cables under her hull, and the diver in charge had done it before. He was the man from Egg Harbor, the one who'd followed the net down. He had a museum by then, over in Menominee, and he wanted the Hackley to stand next to the other ship. The mud wouldn't give her up. He got her rudder and thirty-eight feet of railing."
    ]
   },
   {
    "title": "The Green Bay octopus",
-   "dir": "Light and smiling for the girl. Then the smoke: slower, no drama, let the facts do it. Warm for the boy who became the keeper.",
+   "dir": "Light and smiling. The octopus is said with a straight face. \"Hoping for treasure\" is kind, not a joke about her.",
    "paras": [
-    "Two miles on is Green Island. On the twenty-third of August, twenty twenty-three, a father was fishing there with his daughter when his fish finder drew something big on the bottom. He thought he'd found the Hackley. She was five or six, depending on which report you read, and she thought it was a Green Bay octopus.",
-    "It was the ribs of a ship. The state's archaeologists say she's most likely the George L. Newman, and that the sand on that reef had hidden her until not long before.",
-    "At three miles an hour you reach the Newman at nine in the evening, and that's the hour when she got here herself. It was Sunday, the eighth of October, eighteen seventy-one. The woods were burning all along the west shore, and there was so much smoke on the bay that Samuel Drew, the keeper on Green Island, kept his lighthouse lit in the daytime. That night the fire reached the town of Peshtigo, thirteen miles away, and in an hour the town was gone. More than twelve hundred people died. The National Weather Service calls it the most devastating forest fire in American history. It still gets little notice outside Wisconsin, because Chicago burned on the same night.",
-    "The Drews saw it as a red line along the shore. Then burning scraps started to come down out of the sky, onto the wooden shingles of the lighthouse. Samuel and the oldest children went from one to the next and put them out. His wife, Mary, had the little ones with her, and she kept the light burning in the tower. And at nine o'clock a ship with three masts and a load of lumber came out of the smoke, sailing blind, and ran up on the reef.",
-    "That night Drew had a crew to get ashore, too. They stayed in the lighthouse for about a week and saved what they could, but the ship never came off. One of the children in the house was a boy named Frank, who'd been born on the island. When he grew up, he became the keeper of that light himself.",
-    "The archaeologists came in May of twenty twenty-four and measured what's left of the Newman. By then the girl had an award from her school. She'd been a little disappointed all the same, her father told a reporter, because she was hoping for treasure."
+    "Two miles on is Green Island. On the twenty-third of August, twenty twenty-three, a father was fishing there with his daughter when his fish finder drew something big on the bottom. He thought he'd found the Hackley. His daughter was five or six, depending on which report you read, and she thought it was a Green Bay octopus.",
+    "It was the ribs of a ship. The state's archaeologists say she's most likely the Newman, and that the sand on that reef had hidden her until not long before. The girl was a little disappointed, her father told a reporter, because she'd been hoping for treasure. The next spring her school gave her an award for it, and the archaeologists came and measured what's left of the ship."
+   ]
+  },
+  {
+   "title": "The night of the smoke",
+   "dir": "Slower and darker, no drama: let the facts do it. Warm at the end, for the boy who became the keeper.",
+   "paras": [
+    "At three miles an hour you reach the Newman at nine in the evening, and that's the hour when she got here herself. It was Sunday, the eighth of October, eighteen seventy-one. The woods were burning all along the west shore, and there was so much smoke on the bay that Samuel Drew, the keeper on Green Island, kept his lighthouse lit in the daytime. That night the fire reached the town of Peshtigo, thirteen miles away, and in an hour the town was gone. More than twelve hundred people died in the fire, eight hundred of them in Peshtigo. It's known as the deadliest wildfire in American history, and it still gets little notice outside Wisconsin, because Chicago burned on the same night.",
+    "The Drews saw it as a red line along the shore. Then burning scraps started to come down out of the sky, onto the wooden shingles of the lighthouse. Samuel and the oldest children went from one to the next and put them out. His wife, Mary, had the little ones with her, and she kept the light burning in the tower. And at nine o'clock a ship with a load of lumber came out of the smoke, sailing blind, and ran up on the reef.",
+    "That night Drew had a crew to get ashore, too. They stayed in the lighthouse for about a week and saved what they could, but the ship never came off. One of the children in the house was a boy named Frank, who'd been born on the island. When he grew up, he became the keeper of that light himself."
    ]
   },
   {
    "title": "What's in the mud",
    "dir": "Night voice, unhurried. \"They're worth nothing\" is dry. The paper is plain and neutral: no blame, only what happened.",
    "paras": [
-    "There is some, in a way. South of Green Island you walk all night. If you take a handful of the bottom and hold it under the lamp, in some places you'll find hard, dark grains in it, the biggest about the size of a peppercorn. They're metal. Two scientists reported them in nineteen sixty-eight, from five different places in Green Bay. They grow there, layer upon layer of iron and manganese around a grain of sand or stone, and the same kind of thing lies on the floor of the deep ocean. The state's geologists have looked into what the ones in the lakes are worth, and the answer is nothing.",
-    "Toward morning there's something else in the mud, or there was. If you ever signed a form, tore off the top sheet, and found your name again on the pink one underneath, you've had it in your hand. That was carbonless copy paper. For years, mills on the Fox River made it with chemicals called PCBs. Between the middle of the nineteen fifties and nineteen seventy-one, nearly seven hundred thousand pounds of them went into the river, and the river runs into the bay.",
-    "In two thousand four, crews began to take it out again. They worked for seventeen years, along thirty-nine miles of river, and removed six and a half million cubic yards of mud. That's about half a million dump trucks. It cost more than a billion dollars, and the paper companies responsible paid for it. When the state measured again at the end, there was about ninety percent less of it in the water and the mud than in two thousand six."
+    "The girl had hoped for treasure, and there is some down here, in a way. South of Green Island you walk all night. If you take a handful of the bottom and hold it under the lamp, in some places you'll find little dark lumps in it, the biggest about the size of a peppercorn. Two scientists reported them in nineteen sixty-eight, from five different places in Green Bay. They're iron and manganese, gone to something like rust, and the state's geologists say they're worth nothing. But they're the same kind of thing that lies on the floor of the deep ocean, and they grow right here, layer upon layer around a grain of sand or stone.",
+    "Toward morning there's something else in the mud, or there was. If you signed a form in the nineteen sixties, tore off the top sheet, and found your name again on the copy underneath, you may have had it in your hand. That was carbonless copy paper. For years, mills on the Fox River made it with chemicals called PCBs. Between the middle of the nineteen fifties and nineteen seventy-one, nearly seven hundred thousand pounds of them went into the river, and the river runs into the bay.",
+    "In two thousand four, crews began to take it out again. They worked for seventeen years and removed about half a million truckloads of mud. By the state's measurements, the river's water and mud have about ninety percent less of it now than in two thousand six. It cost more than a billion dollars, and the paper companies responsible paid for it."
    ]
   },
   {
    "title": "New islands",
    "dir": "Morning. Lighter, a little faster. The birds get a smile. Then stop, and say \"Turn around\" as if to somebody standing next to you.",
    "paras": [
-    "It's light again when you come to the last few miles, and there's a wall here. It's stone, eight feet high and more than four miles long, and it stands where there used to be islands. The Cat Islands were low and full of birds. In the nineteen seventies the lake stood high, the storms came down the bay, and the islands washed away.",
-    "Now they're being made again, out of mud. The harbor has to dig out its shipping channel anyway, so the clean part of that mud goes behind the wall, and the plan is to have three islands again after twenty or thirty years of it. Some of the money came out of the settlement over the paper. The birds didn't wait for the rest. A pair of piping plovers, little beach birds that are on the endangered list, moved in on the bare new ground and raised three chicks, the first here in more than seventy-five years.",
-    "By eleven in the morning you're at the mouth of the Fox River, with the city in front of you and seventy-three miles of lake floor behind you. Turn around. We walked right past the best of it, at five o'clock yesterday afternoon."
+    "It's light again when you come to the last few miles, and there's a stone wall here, more than four miles long, where there used to be islands. The Cat Islands were full of birds. In the nineteen seventies the lake stood high, and the storms washed them away.",
+    "Now they're being made again, out of the clean mud that the harbor has to dig from its shipping channel anyway. It'll take decades. The birds didn't wait that long. Piping plovers, little beach birds that are on the endangered list, moved in on the bare new ground and raised three chicks, the first here in more than seventy-five years.",
+    "A little after eleven in the morning you're at the mouth of the Fox River, with the city in front of you and more than seventy miles of lake floor behind you. Turn around. We walked right past the best of it, at five o'clock yesterday afternoon."
    ]
   },
   {
    "title": "Five in the afternoon",
    "dir": "This is where the ship gets her name: say it slowly the first time. The newspaper mistake is dry. The last sentence is quiet.",
    "paras": [
-    "It took the divers months to find out which ship they had. A bowl from her galley had been made in eighteen sixty. In a sailor's bag there was a stencil for marking his laundry, with his name cut into it. The name led them to a ship, and the ship led them to an old newspaper.",
-    "She was the Alvin Clark, built near Detroit in eighteen forty-six and named after the owner's son. On Wednesday, the twenty-ninth of June, eighteen sixty-four, she was on her way to Oconto for a load of lumber, empty, with all her sails up. At about five in the afternoon a squall that was tearing up trees on land came across the bay and laid her on her side. Her captain, her mate and one more man were lost. A passing ship picked up the rest.",
-    "There was an attempt to raise her soon afterward, and it failed. Then, on the last day of the year, the Chicago Tribune printed its list of the ships lost that season, and next to the Alvin Clark it said, \"subsequently raised and repaired at Chicago.\" That was a mistake, and it may be why nobody went on looking for her. She was at the bottom of Green Bay with her masts up, eighteen years old, and she stood there for a hundred and three years."
+    "It took the divers months to find out which ship they had. A bowl from her galley had been made in eighteen sixty. In a sailor's bag there was a stencil for marking his laundry, with his name cut into it. The name and an old newspaper led them to a ship.",
+    "She was the Alvin Clark, built near Detroit in eighteen forty-six and named after the owner's son. On Wednesday, the twenty-ninth of June, eighteen sixty-four, she was on her way to Oconto for a load of lumber, empty, with all her sails up. At about five in the afternoon a squall came across the bay, \"such as we seldom get in this quarter,\" the Green Bay paper said, tearing up trees by the roots and carrying the water along in front of it. It laid her on her side. Her captain, her mate and one more man were lost. A passing ship picked up the other two.",
+    "There was talk of raising her, and nothing came of it. Then, on the last day of the year, the Chicago Tribune had a line about her. It said that she'd been \"subsequently raised and repaired at Chicago.\" That was a mistake. She was at the bottom of Green Bay with her masts up, eighteen years old, and it was a hundred and three years before anybody found her."
    ]
   },
   {
@@ -206,20 +211,20 @@
    "dir": "Good humour, a bit quicker. The cheese is the funniest place in the film: say it with a straight face. The letter is slow and serious.",
    "paras": [
     "By the time they had her name, the whole country knew her by another one. A man on Green Bay television had called her the Mystery Ship from Nineteen Fathoms, and Walter Cronkite and Charles Kuralt were reporting on her.",
-    "The work was slow, because the inside of her was packed with mud. A shipyard in Marinette lent the divers a landing craft, and they put a pump on it, with a pipe eight inches wide. One diver at a time went down to hold the end of that pipe, in the dark, in water of forty degrees. After fifteen or twenty minutes he came up and the next one went. They were sport divers, all of them volunteers. They made about three thousand three hundred dives like that, and nobody was badly hurt.",
-    "Up came a spare compass, the captain's writing desk, and his binoculars, which still worked. There were clay pipes, and there were three pennies. And there was a crock of cheese. It was a hundred and five years old, something in it was still alive, and the experts at Kraft said it was the oldest cheese ever found that a person could eat. Several of the divers tried it. One of them put the verdict in an article, fifty years later: \"awful.\"",
-    "In February of nineteen sixty-nine, when there was still ice on the bay, a man who knew all about wood wrote a letter. By then they wanted to raise the whole ship. \"The cost to bring her ashore is one thing,\" he wrote. \"The cost to preserve her is quite another.\" He thought it would be better to leave her in the water, where she'd been safe."
+    "In the first winter the divers had taken a vote on whether to raise her, all of her. Engineers and salvage experts said it was too dangerous. Other people sent in what the museum's old brochure calls \"suggestions that the entire crew was feeble minded.\" The divers voted to do it anyway.",
+    "It was slow work, because the inside of her was packed with mud. A shipyard in Marinette lent them a landing craft, and they put a pump on it, with a pipe eight inches wide. One diver at a time went down to shovel mud into the end of that pipe, in the dark, in water of forty degrees. After fifteen or twenty minutes he came up and the next one went. They were sport divers, all of them volunteers. The whole job took about three thousand three hundred dives, and nobody was badly hurt.",
+    "Up came a spare compass, the captain's writing desk, and his binoculars, which still worked. There were clay pipes, and there were three pennies. And there was a crock of cheese. It was a hundred and five years old, something in it was still alive, and the experts at Kraft said it was the oldest cheese ever found that a person could eat. Several of the divers tried it. Fifty years later one of the team put their verdict in an article: \"awful.\"",
+    "In February of nineteen sixty-nine, when there was still ice on the bay, a man who knew all about wood wrote a letter. \"The cost to bring her ashore is one thing,\" he wrote. \"The cost to preserve her is quite another.\" He thought it would be better to leave her in the water, where she'd been safe."
    ]
   },
   {
    "title": "The week of the Moon",
    "dir": "Build slowly. The cranks are patient work. Let the crowd in, then stop. \"She floated\" is the top of the film: quiet, almost surprised.",
    "paras": [
-    "The engineers they asked said it was too dangerous. So the divers took a vote, and they voted to go ahead. They lifted the masts out of her first. They washed six tunnels through the mud under her hull with a jet of water and pulled a steel cable through each of them. The cables went up to a barge, and on the barge there were winches with cranks on them, to be turned by hand, because they were afraid that a motor would tip her out of the slings.",
-    "In the same week of July, nineteen sixty-nine, that two men walked on the Moon, volunteers on Green Bay turned those cranks. A hundred turns lifted her five inches. It took about twenty hours. When she was hanging close under the barge, they towed her in to Marinette.",
+    "They went ahead. First the masts were lifted out of her. Then the divers washed six tunnels through the mud under her hull with a jet of water, and pulled a steel cable through each of them. The cables went up to a barge, and on the barge there were winches with cranks on them, to be turned by hand, because the crew was afraid that a motor would tip her out of the slings.",
+    "In the same week of July, nineteen sixty-nine, that two men walked on the Moon, volunteers on Green Bay turned those cranks. A hundred turns lifted her five inches. It took seventy-five people seventeen hours. When she was hanging close under the barge, they towed her fifteen miles to Marinette.",
     "On the twenty-ninth of July thousands of people stood along the river. At ten twenty-four in the morning, four cranes took up the weight. Her bowsprit came up out of the water, and then her bow behind it, and the people cheered, and the boats on the river all blew their horns. They pumped the lake out of her. Two hours later they let go of the cables.",
-    "She floated. She had been under water for a hundred and five years, and she floated by herself.",
-    "If you're going to give this film a like, do it here, for her."
+    "She floated. She had been under water for a hundred and five years, and she floated by herself."
    ]
   },
   {
@@ -227,8 +232,8 @@
    "dir": "Warm for the boy. Then slower and flatter with every paragraph. No pity in the voice and no blame. \"So that's where she went\" is said simply.",
    "paras": [
     "They dried her slowly in a tent of plastic, and in June of nineteen seventy she opened to the public in Menominee, right beside the bridge between Michigan and Wisconsin. A boy from Milwaukee came with his father and walked around on her deck, and he thought she was a pirate ship. He photographs shipwrecks now. He's been down to more than a hundred of them.",
-    "For a few years it went well, and then the visitors thinned out. Sweden had raised an old warship too, the Vasa, and there the whole country paid to keep her. The Alvin Clark stood outside in the rain and the snow, and what she had was the man from Egg Harbor. He asked for grants and got none. He tried to sell her to the town, and after that to other ports. In nineteen seventy-six he said that people spend all kinds of money to build copies of old ships, \"and we can't get a dime to preserve this ship.\"",
-    "The Coast Guard called her the oldest vessel on its books that was still afloat. In nineteen eighty-four the state's tax tribunal had to rule on what she was worth, and it ruled that she was worthless. The next summer she burned. He was arrested for it. \"That ship has ruined my health and my life,\" he told a newspaper, and he said that he'd lit the fire himself.",
+    "For a few years it went well, and then the visitors thinned out. Sweden had raised an old warship too, the Vasa, and there the whole country paid to keep her. The Alvin Clark lay at her dock in the rain and the snow, and what she had was the man from Egg Harbor. He asked for grants and got none. He tried to sell her to the town, and after that to other ports. In nineteen seventy-six he said that people spend all kinds of money to build copies of old ships, \"and we can't get a dime to preserve this ship.\"",
+    "The Coast Guard called her the oldest merchant ship of her kind that it still had on its books. In nineteen eighty-four he asked to be let off the property tax, and the state's tax tribunal ruled that she was worthless. The next summer she burned. He was arrested that night and charged with arson. \"That ship has ruined my health and my life,\" he told a newspaper, and he said that he'd lit the fire himself. The lawyer of the ship's own society had great doubts about that. We couldn't find out how the case ended, or whether he's still alive to ask, so we've left his name out of this film.",
     "The fire didn't finish her. He sold her in nineteen eighty-seven to some local investors, and they set her down on a bed of gravel. The wood had been safe for a hundred and five years in cold, dark water, and twenty-five years of air were enough to rot it. In nineteen ninety-four a bulldozer broke up what was left of the Alvin Clark, and it was hauled to a landfill. She'd been standing where the marina wanted a parking lot.",
     "So that's where she went. If you ever stood on her deck in Menominee, tell us about it in the comments. You're about the only place left where she can be found."
    ]
@@ -238,8 +243,8 @@
    "dir": "Slow, like the water coming in. Name each thing kindly, as if you were saying goodnight to it. End on the anchor and stop.",
    "paras": [
     "The man who wrote the letter was right, and today the law agrees with him. Since nineteen eighty-eight old wrecks like her belong to the states, and in Wisconsin they stay where they are. When the archaeologists had measured the girl's octopus, they left her on the reef.",
-    "So we put the water back. It runs in around the new islands, and over the mud with the little grains of metal in it. It goes over the Hackley and her bricks, and over the three ships on Knudsen's rock, and it fills the river that Lake Superior cut. Off Chambers Island it closes over a flat place, and the chart is right again. It gives the depth, and there's nothing else there.",
-    "On the shore in Menominee, visitors have found a few timbers, a windlass, and an anchor. That's all there is of the best thing anybody ever found at the bottom of Green Bay."
+    "So we put the water back. It runs in around the new islands, and over the mud with the little dark lumps in it. It goes over the Hackley and her bricks, and over the three ships on Knudsen's rock, and it fills the river that Lake Superior cut. Off Chambers Island it closes over a flat place, and the chart is right again. It gives the depth, and there's nothing else there.",
+    "In Menominee, the last time anybody wrote it down, there were still some of her things in a museum that has closed, and there were a few timbers, a windlass, and an anchor. That's what is left of the best thing anybody ever found at the bottom of Green Bay."
    ]
   }
  ]
