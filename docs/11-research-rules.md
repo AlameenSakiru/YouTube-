@@ -47,6 +47,7 @@ All the research rules in one place (collected 18 December 2026 from the channel
 22. **Check crowding in Nexlev's live search before choosing a title.** Most topics are copied by low-effort AI channels within weeks, so a topic must have real material that we can show and they cannot.
 23. **Learn from our own channel:** what our viewers clicked and watched (Studio's Reach and Engagement tabs).
 24. **Every video at least 18 minutes, with its own researched story** and a fact table in its notes.
+    - **For a film about a place: go through the complete official wreck list of that place, and this year's additions to the National Register, BEFORE writing.** For Green Bay the first script missed the *Jennibel*, a schooner that still stands on the bottom with her cargo and that explains the whole story of the *Alvin Clark*. The owner's question "is that the best?" brought her to light (28 December 2026). For Wisconsin: https://wisconsinshipwrecks.org/vessel lists 792 ships with the body of water.
 
 ## 6. How the research is done
 

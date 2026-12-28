@@ -80,13 +80,28 @@ Wisconsin Shipwrecks Details/252; Parkman, *The Discovery of the Great West* (18
 - Left today: timbers, an anchor, a windlass, and items in the museum, which has closed (W, "according to recent visitors").
 - The *Vasa* was kept with national support (B).
 
+## *Jennibel*, 1881, 1959, 1964, 2026 (found on 28 December, after the first full script)
+
+Wisconsin Historical Society, field report 2024/2025, pages 25 to 45, https://wisconsinshipwrecks.org/Files/2024-2025-Field-Report.pdf (it cites the Door County Advocate of 1881, 1882, 1885 and 1964 and Dr. Boyd); https://wisconsinshipwrecks.org/Vessel/Details/314 ; press release of 26 August 2026, https://www.wisconsinhistory.org/about/media-room/jennibel-schooner-shipwreck-listed-in-the-national-register-of-historic-places/ ; register page NR2847.
+
+- Schooner, 95 feet, 1863. Morning of 17 September 1881, Death's Door, hold full of green wood (cordwood), hemlock bark on deck: squall, capsized; the crew climbed onto the upturned hull; the tug *John Gregory*, at anchor by Plum Island, took them off and towed her upside down; she filled, righted herself and sank southwest of Chambers Island, masts ten feet out of the water. Attempts to raise her with the tug failed.
+- November 1959 (once in the report: 1957): a fisherman's net caught; he cut it loose and buoyed it, the ice took the buoy. A diver from Chicago was asked to find it, bought a sonar of the Second World War, nearly two years: "an intact 95-foot schooner with both masts standing. The lost commercial net stretched across the two masts creating an overhead canopy." He moved to Door County and bought a tavern in Egg Harbor. Federal salvage rights. **He is the man who was called to the *Alvin Clark* in 1967.**
+- August 1964: a former partner, at night, cables round bow and stern, a salvage company's tug and barge with a derrick crane; mud and cordwood, suction; the after cable tore into the stern and snapped the hull. Court: guilty of infringing on his salvage rights; nobody could say what an old sunken schooner was worth; court costs, no damages.
+- Today: 108 feet, 3 miles southwest of Chambers Island, upright, leaning 11 to 20 degrees; stern torn off and lying behind her; masts gone since the 1960s; "cargo of cordwood remains neatly stacked in the hold". A popular dive. Nothing may be taken. National Register, 10 August 2026.
+
+## *W. L. Brown*, 1886
+
+https://wisconsinshipwrecks.org/Vessel/Details/629 : steamer, 21 October 1886, leak in a storm, load of iron from Escanaba (ore or pig iron, the page says both); the crew had just left in the lifeboat when she sank "with a loud explosion that blew off the superstructure"; engine and boiler recovered and used in another boat. "Lies intact and upright in 80 feet of water ... the two masts remain intact and upright" (a quotation without a date, so the film says "according to the state's list"). About 6 miles southwest of Green Island.
+
+**All 102 ships that the state lists for Green Bay were gone through on 28 December:** 31 pages say something about the wreck today; upright and whole are only the *Jennibel*, the *Hackley* and the *W. L. Brown*.
+
 ## The law today
 
 Abandoned Shipwreck Act, signed 28 April 1988: title to embedded wrecks to the states (https://www.nps.gov/articles/abandoned-shipwreck-act-guidelines.htm). Wisconsin: divers may not remove anything (B, note of the State Archaeologist).
 
 ## The walk (three miles an hour, our sum)
 
-Corrected after the fact check: the way is measured from place to place, not along one line. Start in Death's Door at half past nine in the morning. 22 miles west-southwest to the empty place west of Chambers Island: ten to five in the afternoon (the *Alvin Clark* capsized at about five). 10 miles to the *Hackley*: a quarter past eight. 2 miles to Green Island: five past nine (the *Newman* struck at nine). 43 miles to the mouth of the Fox River: twenty past eleven the next morning. About 77 miles in all; the straight line is 73. Five of the seven ships in the film were lost in October (3, 8, 17, 28 and 28 October).
+Corrected after the fact check: the way is measured from place to place, not along one line. Start in Death's Door at half past nine in the morning. 22 miles west-southwest to the empty place west of Chambers Island: ten to five in the afternoon (the *Alvin Clark* capsized at about five). 10 miles to the *Hackley*: a quarter past eight. 2 miles to Green Island: five past nine (the *Newman* struck at nine). 43 miles to the mouth of the Fox River: twenty past eleven the next morning. With the *Jennibel* and the *Brown* in the walk the times stay the same: *Jennibel* five to seven in the evening, *Brown* ten past eleven at night. About 77 miles in all; the straight line is 73. Five of the seven ships in the film were lost in October (3, 8, 17, 28 and 28 October).
 
 ## Left out on purpose
 
