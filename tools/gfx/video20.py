@@ -237,6 +237,7 @@ def fly(cr, t, d, kv):
     if 'path' in kv:                                        # path = from-to@start-end (miles along the way): footprints and the walker
         v = kv['path'].split('@'); m = [float(q) if re.match(r'^[\d.]+$', q) else mile_of(q) for q in v[0].split('>')]; s = rng(v[1]) if len(v) > 1 else (0, d); f = ease(seg(t, *s)); mm = m[0] + (m[-1] - m[0]) * f; steps_on(cr, at, 0, mm, fl(kv, 'pa', 1)); walker(cr, at, mm, on(t, .1), kv.get('light') in ('night', 'dusk'), t)
     way_on(cr, kv, at, t); 'fire' in kv and fire_on(cr, at, kv, t); labels(cr, kv, at, t, d); ring_on(cr, kv, at, t, d); 'lamp' in kv and lamp_on(cr, kv, at, t); 'head' in kv and gauge(cr, kv, t, d); lev > -59.9 and 'lv' in kv and kv.get('g', '1') == '1' and gauge(cr, kv, t, d, lev)
+    'last' in kv and last_light(cr, kv, t)
     if 'rain' in kv: k = on(t, float(kv['rain']), .9); k > 0 and (cr.set_source_rgba(.02, .03, .05, .22 * k), cr.paint(), rain_(cr, t, .42 * k, 230, H, .34))
     words(cr, kv, t, d)
     'notag' in kv or tag(cr, 'REAL DEPTHS', kv.get('line', 'NOAA · drawn 38 times deeper than they are'), on(t, .2))
@@ -301,6 +302,23 @@ def fire_on(cr, at, kv, t):
             if not p or not p[3]: continue
             k = a * (.55 + .45 * math.sin(t * (3 + w) + ph)) * w; R = max(5, min(60, 900000 / max(p[2], 1))) * w; g = cairo.RadialGradient(p[0], p[1] - R * .3, 0, p[0], p[1] - R * .3, R); g.add_color_stop_rgba(0, 1, .72, .30, .8 * k); g.add_color_stop_rgba(.3, 1, .36, .08, .45 * k); g.add_color_stop_rgba(1, .7, .08, 0, 0); cr.set_source(g); cr.arc(p[0], p[1] - R * .3, R, 0, 7); cr.fill()
     cr.set_operator(cairo.OPERATOR_OVER)
+
+
+def last_light(cr, kv, t):
+    """last = x,y,scale,when: a little ship of 1679 far out on the night lake; at 'when' her lantern goes out and she is gone."""
+    v = [float(q) for q in kv['last'].split(',')]; go = seg(t, v[3], v[3] + 1.5); a = on(t, .1, .5) * (1 - ease(go)); al = on(t, .1, .5) * (1 - ease(seg(t, v[3] - .1, v[3] + .7)))
+    if a <= 0: return
+    fl_ = .86 + .10 * math.sin(t * 9.1) + .07 * math.sin(t * 14.7 + 1); cr.save(); cr.translate(v[0] + 15 * t, v[1] + 3.5 * math.sin(t * 1.5)); cr.scale(v[2], v[2])
+    r = np.random.default_rng(1679); cr.set_operator(cairo.OPERATOR_SCREEN)
+    for i in range(15): yy = 10 + i * 8.5; w = (15 - i * .5) * r.uniform(.5, 1.2); xx = -57 + 5 * math.sin(t * 2.3 + i * 1.7) * (1 + i * .12); cr.set_source_rgba(1, .72, .32, .85 * al * fl_ * (1 - i / 15.5)); cr.rectangle(xx - w / 2, yy, w, 2.6); cr.fill()
+    cr.set_operator(cairo.OPERATOR_OVER); cr.rotate(.055 * math.sin(t * 1.5 + .8)); ink = hexc('#050912'); sail = hexc('#222C44')
+    cr.set_source_rgba(*sail, .96 * a)
+    for x0, x1, y0, y1, b in ((-25, 13, -72, -42, 4), (-19, 9, -96, -76, 3), (20, 48, -62, -36, 4)): cr.move_to(x0 + 3, y0); cr.line_to(x1 - 3, y0); cr.curve_to(x1 + b, (y0 + y1) / 2, x1 + b, y1 - 4, x1, y1); cr.line_to(x0, y1); cr.curve_to(x0 + b, y1 - 4, x0 + b, (y0 + y1) / 2, x0 + 3, y0); cr.fill()
+    cr.set_source_rgba(*ink, a); cr.set_line_width(2.4); [(cr.move_to(x, -8), cr.line_to(x, -h)) for x, h in ((-6, 106), (34, 80))]; cr.move_to(52, -14); cr.line_to(90, -31); cr.stroke(); cr.set_line_width(1.1); [(cr.move_to(*p), cr.line_to(*q)) for p, q in (((-6, -104), (34, -78)), ((34, -78), (90, -31)), ((-6, -104), (-52, -26)))]; cr.stroke()
+    cr.move_to(-66, -30); cr.line_to(-46, -26); cr.line_to(-34, -13); cr.line_to(40, -12); cr.line_to(58, -19); cr.line_to(50, 7); cr.line_to(-54, 7); cr.close_path(); cr.fill()
+    cr.set_operator(cairo.OPERATOR_SCREEN)
+    for R, k in ((130, .40), (46, .85), (12, 1.0)): g = cairo.RadialGradient(-57, -36, 0, -57, -36, R); g.add_color_stop_rgba(0, 1, .88, .56, k * al * fl_); g.add_color_stop_rgba(1, 1, .55, .15, 0); cr.set_source(g); cr.arc(-57, -36, R, 0, 7); cr.fill()
+    cr.set_operator(cairo.OPERATOR_OVER); cr.restore()
 
 
 def lamp_on(cr, kv, at, t):

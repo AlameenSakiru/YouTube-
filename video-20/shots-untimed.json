@@ -284,7 +284,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the griffon was somewhere out",
-  "desc": "fly; light=night; lv=0; g=0; a=45.30,-86.62,1700,96,.40,50; b=45.30,-86.52,1700,96,.40,50",
+  "desc": "fly; light=night; lv=0; g=0; a=45.30,-86.62,1700,96,.40,50; b=45.30,-86.60,1700,96,.40,50; last=1010,462,1.25,~nobody_ever+.25; rain=-1",
   "optional": false,
   "gid": "G29",
   "word": 121
