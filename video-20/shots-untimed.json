@@ -984,7 +984,7 @@
   "kind": "G",
   "style": "-",
   "cue": "they did so and behaved",
-  "desc": "say; light=storm; sea=storm; dim=.55; q=\u201cThey did so, and behaved well,@.1|every man remaining on the sinking boat@~every_man|until the women had been placed@~until_the_women|on pieces of the cabin@~on_pieces|and other wreckage.\u201d@~and_other; who=Purser Blakefield; ws=1.2; sz=84",
+  "desc": "say; light=storm; sea=storm; dim=.55; q=\u201cThey did so, and behaved well,@.1|every man remaining on the sinking boat@~every_man|until the women had been placed@~until_the_women|on pieces of the cabin@~on_pieces|and other wreckage.\u201d@~and_other; who=Purser Blakefield; ws=1.2; sz=84; pu=.02",
   "optional": false,
   "gid": "G99",
   "word": 183
@@ -1404,7 +1404,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the name and an old",
-  "desc": "sail; big=The Alvin Clark|1846; bs=~the_alvin_clark; bx=100; by=250; bz=120",
+  "desc": "sail; big=The Alvin Clark|1846; bs=~the_alvin_clark; bx=100; by=250; bz=120; pu=.02",
   "optional": false,
   "gid": "G141",
   "word": 41

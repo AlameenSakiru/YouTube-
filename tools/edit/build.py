@@ -747,6 +747,26 @@ def images(only=None):
             if k % 10 == 0: print('image clips', k + 1, '/', len(jobs), flush=True)
 
 
+def refade_one(job):
+    """Only the fade at the start of a finished clip is drawn again (the shot before it has changed)."""
+    g, prev = job; out = os.path.join(BUILD, 'clips', 'S%04d.mp4' % g['F0']); new = out[:-4] + '.new.mp4'; k = int(XFADE * FPS); cur, pf = producer(g), producer(prev); n = g['n']
+    d = subprocess.Popen(['ffmpeg', '-v', 'error', '-threads', '1', '-i', out, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', '-pix_fmt', 'yuv420p', new], stdin=subprocess.PIPE)
+    for i in range(n):
+        b = d.stdout.read(W * H * 3); assert len(b) == W * H * 3, (g['gid'], i)
+        if i < k: w = (i + 1) / (k + 1); w = w * w * (3 - 2 * w); b = np.clip(pf(prev['n'] + i) * (1 - w) + cur(i) * w, 0, 255).astype(np.uint8).tobytes()
+        p.stdin.write(b)
+    p.stdin.close(); p.wait(); d.stdout.close(); d.wait(); os.replace(new, out); return out
+
+
+def refade(names):
+    """refade G10 G11 ...: after a change of the shots before them, without rendering these again."""
+    seq = timeline()['shots']; jobs = [(g, seq[k - 1]) for k, g in enumerate(seq) if k and g.get('gid') in names]
+    with Pool(int(os.environ.get('JOBS', '4'))) as pool:
+        for k, out in enumerate(pool.imap_unordered(refade_one, jobs)):
+            if k % 10 == 0: print('fades', k + 1, '/', len(jobs), flush=True)
+
+
 def shots(only=None):
     """Render every shot (images and graphics) with dissolves from the shot before."""
     tl = timeline(); os.makedirs(os.path.join(BUILD, 'clips'), exist_ok=True)
@@ -948,6 +968,7 @@ if __name__ == '__main__':
     if m == 'plan': plan()
     elif m == 'images': images([int(x) for x in sys.argv[2:]] or None)
     elif m == 'graphics': graphics()
+    elif m == 'refade': refade(set(sys.argv[2:]))
     elif m == 'shots': shots(set(x if x.startswith('G') else int(x) for x in sys.argv[2:]) or None)
     elif m == 'sound':
         import sound

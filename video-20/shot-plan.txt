@@ -117,7 +117,7 @@ G|-|within the hour a squall|pic; file=video-20/images/028.jpg; z=1.02>1.12
 G|-|her purser a man named|wheel; s1=~took_hold; s2=~couldn't_move
 G|-|she began to fill he|squall; s1=.4; s2=~tearing_her; s3=99; line=The Hackley, 1903. Simplified
 G|-|so he gave an order|say; file=video-20/images/028.jpg; blur=9; dim=.34; q=“I gave orders for the men@~the_men_were|to put the women on it first.”@~the_women_on; who=Purser Blakefield, New York Times, 5 October 1903; ws=1.2; sz=100
-G|-|they did so and behaved|say; light=storm; sea=storm; dim=.55; q=“They did so, and behaved well,@.1|every man remaining on the sinking boat@~every_man|until the women had been placed@~until_the_women|on pieces of the cabin@~on_pieces|and other wreckage.”@~and_other; who=Purser Blakefield; ws=1.2; sz=84
+G|-|they did so and behaved|say; light=storm; sea=storm; dim=.55; q=“They did so, and behaved well,@.1|every man remaining on the sinking boat@~every_man|until the women had been placed@~until_the_women|on pieces of the cabin@~on_pieces|and other wreckage.”@~and_other; who=Purser Blakefield; ws=1.2; sz=84; pu=.02
 G|-|after that each man grabbed|squall; s1=-9; s2=-4; s3=.8; line=The Hackley, 1903. Simplified
 G|-|they held on all night|squall; night=1; s1=-9; s2=-9; s3=-9; line=The night of 3 October 1903. Simplified
 G|-|the steamer sheboygan found them|pic; file=video-20/images/029.jpg; z=1.02>1.12; big=8 of 19; bs=~eight_of; bx=110; by=930; bz=130
@@ -167,7 +167,7 @@ G|-|we walked right past the|fly; light=morning; a=44.42,-88.09,5600,32,.24,54; 
 G|-|it took the divers months|stand; sea=dark; big=Which ship?; bs=~which_ship; by=560; bz=130
 G|-|a bowl from her galley|pic; file=video-20/images/041.jpg; z=1.02>1.12
 G|-|in a sailor's bag there|pic; file=video-20/images/041.jpg; z=1.42>1.56; fx=.62; fy=.56
-G|-|the name and an old|sail; big=The Alvin Clark|1846; bs=~the_alvin_clark; bx=100; by=250; bz=120
+G|-|the name and an old|sail; big=The Alvin Clark|1846; bs=~the_alvin_clark; bx=100; by=250; bz=120; pu=.02
 G|-|on wednesday the twenty ninth|flat; v=45.12,-87.33,116 > 45.11,-87.36,112; light=gold; lv=0; way=45.36/-86.98,45.31/-87.12,45.27/-87.30,45.20/-87.42,45.08/-87.50,44.97/-87.60,44.91/-87.72,44.89/-87.80,oconto@~on_her_way-~all_her_sails; ring=empty,~with_all,56; labs=Oconto,oconto,~oconto,-60,-90,54|Death's Door,door,.4,60,-70,46; cap=29 June 1864; ct=.4; cx=100; cy=178
 G|-|at about five in the|pic; file=video-20/images/042.jpg; z=1.02>1.12
 G|-|and it laid her on|pic; file=video-20/images/042.jpg; z=1.34>1.50; fx=.52; fy=.55

@@ -83,6 +83,10 @@ def para(cr, s, x, y, size, width, fam=BODY, c=CREAM, a=1.0, lh=1.28, al='l', sh
 def tag(cr, kind, line='', a=1.0):
     """Every frame says what it is."""
     if a <= 0 or not kind: return
+    cr.save(); cr.identity_matrix(); tag_(cr, kind, line, a); cr.restore()                          # the label stands still, also when the drawing comes closer
+
+
+def tag_(cr, kind, line, a):
     x, y = 50, H - 74; font(cr, BOLD, 23); kw = tw(cr, kind, 1.6); font(cr, BODY, 25); lw = tw(cr, line) if line else 0; rrect(cr, x, y, kw + 32 + (lw + 26 if line else 0), 44, 8); cr.set_source_rgba(.05, .06, .08, .62 * a); cr.fill()
     put(cr, kind, x + 16, y + 30, 23, BOLD, YEL, a, ls=1.6, sh=0); line and put(cr, line, x + kw + 34, y + 30, 25, BODY, CREAM, a, sh=0)
 
@@ -904,10 +908,11 @@ def finder(cr, t, d, kv):
 def tv(cr, t, d, kv):
     """An old television: the name the whole country knew. s1 = the name comes."""
     page_(cr, hexc('#17120E')); g = cairo.RadialGradient(960, 470, 100, 960, 470, 1100); g.add_color_stop_rgba(0, .55, .42, .28, .55); g.add_color_stop_rgba(1, .1, .07, .05, 0); cr.set_source(g); cr.paint(); x, y, w, h = 330, 90, 1260, 800; cr.set_source_rgba(0, 0, 0, .45); rrect(cr, x + 16, y + 22, w, h, 40); cr.fill(); g = cairo.LinearGradient(0, y, 0, y + h); g.add_color_stop_rgb(0, *hexc('#8A5A33')); g.add_color_stop_rgb(1, *hexc('#4E301A')); cr.set_source(g); rrect(cr, x, y, w, h, 40); cr.fill(); sx, sy, sw, sh_ = x + 50, y + 50, 900, 700; cr.set_source_rgb(*hexc('#15110E')); rrect(cr, sx - 16, sy - 16, sw + 32, sh_ + 32, 70); cr.fill(); cr.save(); rrect(cr, sx, sy, sw, sh_, 64); cr.clip(); z = .5; cr.save(); cr.translate(sx - 120, sy + 30); cr.scale(.60, .60); blit(cr, ground_(165, 940, 'day', 'dark')); D.schooner(cr, 960, 946, 6.6, look='drowned', t=t); D.beams(cr, t, 165, .10); cr.restore(); cr.restore()
-    s = cr.get_target(); s.flush(); a = np.ndarray((H, W, 4), np.uint8, s.get_data()); q = a[sy:sy + sh_, sx:sx + sw, :3]; m = (q.astype(np.float32) @ np.float32([.20, .55, .25])); n = np.random.default_rng(int(t * 30)).normal(0, 9, (sh_ // 2, sw // 2)).astype(np.float32); m = m * 1.65 + 26 + cv2.resize(n, (sw, sh_), interpolation=cv2.INTER_NEAREST); m *= .90 + .10 * np.sin(np.arange(sh_) * 2.1)[:, None]; yy, xx = np.mgrid[0:sh_, 0:sw]; m *= 1 - .45 * np.clip(np.hypot((xx - sw / 2) / (sw * .62), (yy - sh_ / 2) / (sh_ * .62)) - .55, 0, 1); mask = np.zeros((sh_, sw), np.uint8); cv2.rectangle(mask, (0, 0), (sw, sh_), 255, -1); R = 64
+    M_ = cr.get_matrix(); U = (sx, sy, sw, sh_); sx, sy, sw, sh_ = int(round(M_.xx * sx + M_.x0)), int(round(M_.yy * sy + M_.y0)), int(round(M_.xx * sw / 2)) * 2, int(round(M_.yy * sh_ / 2)) * 2      # the old picture tube, also when the drawing comes closer
+    s = cr.get_target(); s.flush(); a = np.ndarray((H, W, 4), np.uint8, s.get_data()); q = a[sy:sy + sh_, sx:sx + sw, :3]; m = (q.astype(np.float32) @ np.float32([.20, .55, .25])); n = np.random.default_rng(int(t * 30)).normal(0, 9, (sh_ // 2, sw // 2)).astype(np.float32); m = m * 1.65 + 26 + cv2.resize(n, (sw, sh_), interpolation=cv2.INTER_NEAREST); m *= .90 + .10 * np.sin(np.arange(sh_) * 2.1)[:, None]; yy, xx = np.mgrid[0:sh_, 0:sw]; m *= 1 - .45 * np.clip(np.hypot((xx - sw / 2) / (sw * .62), (yy - sh_ / 2) / (sh_ * .62)) - .55, 0, 1); mask = np.zeros((sh_, sw), np.uint8); cv2.rectangle(mask, (0, 0), (sw, sh_), 255, -1); R = int(round(64 * M_.xx))
     for cx_, cy_ in ((0, 0), (sw, 0), (0, sh_), (sw, sh_)): cv2.rectangle(mask, (cx_ - R, cy_ - R), (cx_ + R, cy_ + R), 0, -1)
     for cx_, cy_ in ((R, R), (sw - R, R), (R, sh_ - R), (sw - R, sh_ - R)): cv2.circle(mask, (cx_, cy_), R, 255, -1)
-    gm = np.clip(m, 0, 255)[..., None]; k = (mask / 255.0)[..., None]; q[:] = np.clip(q * (1 - k) + gm * np.float32((1.0, .99, .93)) * k, 0, 255).astype(np.uint8); s.mark_dirty(); e = on(t, fl(kv, 's1', 1), .4); shade(cr, sx + 60, sy + 420, sw - 120, 200, .6 * e); put(cr, 'The Mystery Ship', sx + sw / 2, sy + 500, 92, HEAD, CREAM, e, 'c', sh=.9); put(cr, 'from Nineteen Fathoms', sx + sw / 2, sy + 588, 64, HEAD, CREAM, on(t, fl(kv, 's1', 1) + .5, .4), 'c', sh=.9); cr.set_source_rgb(*hexc('#D8C39A'))
+    gm = np.clip(m, 0, 255)[..., None]; k = (mask / 255.0)[..., None]; q[:] = np.clip(q * (1 - k) + gm * np.float32((1.0, .99, .93)) * k, 0, 255).astype(np.uint8); sx, sy, sw, sh_ = U; s.mark_dirty(); e = on(t, fl(kv, 's1', 1), .4); shade(cr, sx + 60, sy + 420, sw - 120, 200, .6 * e); put(cr, 'The Mystery Ship', sx + sw / 2, sy + 500, 92, HEAD, CREAM, e, 'c', sh=.9); put(cr, 'from Nineteen Fathoms', sx + sw / 2, sy + 588, 64, HEAD, CREAM, on(t, fl(kv, 's1', 1) + .5, .4), 'c', sh=.9); cr.set_source_rgb(*hexc('#D8C39A'))
     for i, yk in enumerate((230, 390)): cr.new_path(); cr.arc(x + 1108, y + yk, 54, 0, 7); cr.fill()
     cr.set_source_rgb(*hexc('#3A2413')); [(cr.save(), cr.translate(x + 1108, y + yk), cr.rotate(r_), cr.rectangle(-5, -48, 10, 44), cr.fill(), cr.restore()) for yk, r_ in ((230, .7), (390, -1.1))]; [cr.rectangle(x + 1032, y + 500 + i * 24, 152, 9) for i in range(8)]; cr.fill(); cr.set_source_rgb(*hexc('#2A1A0E')); cr.rectangle(x + 120, y + h, 40, 90); cr.rectangle(x + w - 160, y + h, 40, 90); cr.fill(); words(cr, kv, t, d); tag(cr, 'DRAWING', kv.get('line', 'Our picture on the screen. The name is real'), on(t, .2))
 
@@ -1030,10 +1035,17 @@ SHOTS.update(atlas=atlas, moon=moon, dock=dock, card=card, end=end)
 
 
 # ---------------------------------------------------------------- putting it together
+# Drawings come slowly closer, so that no picture in the film ever stands still (28 December 2026). The number is the most a drawing grows.
+PUSH = {k: .045 for k in ('say', 'squall', 'stand', 'lift', 'rock', 'crane', 'dock', 'jen', 'dig', 'fates', 'fleet', 'turn', 'rise', 'tv', 'cal', 'wheel', 'lines', 'size', 'ruler', 'sail', 'two', 'finder', 'echo', 'atlas', 'pay', 'bars', 'cut', 'moon', 'medals')}
+
+
 def render_spec(desc, gid=None):
     kind, kv = spec(desc); kv['_kind'] = kind; fn = SHOTS[kind]
 
-    def go(cr, t, d): cr.new_path(); fn(cr, t, d, kv)
+    def go(cr, t, d):
+        cr.new_path()
+        if kind not in PUSH: return fn(cr, t, d, kv)
+        z = 1 + min(.0042 * d, fl(kv, 'pu', PUSH[kind])) * t / max(d, .1); cr.save(); cr.translate(W / 2, H * .52); cr.scale(z, z); cr.translate(-W / 2, -H * .52); fn(cr, t, d, kv); cr.restore()
     return go
 
 
