@@ -227,7 +227,7 @@ G|-|the fire didn't finish her|pic; file=video-20/images/054.jpg; z=1.02>1.12
 G|-|the wood had been safe|bars; s0=-9; s1=~a_hundred_and; s2=~twenty_five
 G|-|in nineteen ninety four a|pic; file=video-20/images/054.jpg; z=1.46>1.34; fx=.52; fy=.58; cap=1994; ct=.3
 G|-|she'd been standing where the|pic; file=video-20/images/055.jpg; z=1.02>1.12
-G|-|if you ever stood on|pic; file=video-20/images/051.jpg; z=1.02>1.10; big=Did you stand on her deck?; bs=~tell_us; by=930; bz=88
+G|-|if you ever stood on|pic; file=video-20/images/051.jpg; z=1.02>1.10; big=Did you stand^on her deck?; bs=~tell_us; by=170; bz=92
 
 == 16
 G|-|the man who wrote the|pic; file=video-20/images/047.jpg; z=1.22>1.32; fx=.50

@@ -115,12 +115,29 @@ def repair(n, im):
     if n == 41: m = mask([[(610, 130), (700, 98), (860, 110), (1000, 96), (1180, 118), (1262, 170), (1262, 330), (1180, 372), (980, 372), (690, 345), (606, 300)]], 16)[..., None]; im = np.clip(im * (1 - .52 * m), 0, 255).astype(np.uint8)
     if n == 42:                                                                                   # nobody saw her go: no bystanders on the shore
         im = slide(im, [(158, 604), (340, 604), (342, 664), (300, 667), (258, 666), (250, 655), (158, 652)], 172, -4, 2.2); y, x = np.mgrid[0:H, 0:W].astype(np.float32); st = cv2.remap(im, x, np.where((y > 648) & (y < 692), 685 + .18 * (y - 650), y).astype(np.float32), cv2.INTER_CUBIC); m = mask([[(140, 656), (200, 653), (250, 655), (266, 667), (262, 690), (136, 690)]], 3)[..., None]; im = np.clip(im * (1 - m) + st * m, 0, 255).astype(np.uint8)
+    if n == 44: im = hose(im)
     if n == 45: im = repair45(im)
     if n == 50: im = low(im, [(850, 128), (880, 112), (910, 110), (940, 97), (975, 97), (1000, 118), (1025, 104), (1060, 116), (1085, 74), (1106, 78), (1124, 84), (1156, 84), (1180, 104), (1226, 106)], [(850, 140), (1000, 139), (1226, 136)], up=60, seed=12, haze=.15, x1=1226, wob=1.6)
+    if n == 53: im = crop(im, 0, .012, .872, .884)                                                 # nobody watches the fire: who was there is not known
     if n == 56:
         keep = np.maximum(mask([[(424, 330), (440, 324), (500, 344), (546, 360), (546, 404), (424, 404)]], 1.5), mask([[(222, 358), (238, 358), (250, 392), (244, 446), (214, 446), (210, 392)]], 1.2))
         im = low(im, [(0, 320), (60, 317), (140, 314), (200, 320), (280, 324), (330, 338), (420, 342), (560, 344), (700, 340), (850, 336), (930, 320), (1000, 306), (1060, 310), (1130, 320), (1200, 330), (1250, 318), (1300, 311), (1376, 305)], [(0, 368), (700, 371), (1376, 367)], up=110, seed=13, haze=.35, keep=keep); im = yellow(im, [(224, 361), (237, 361), (248, 392), (245, 418), (214, 418), (212, 392)], 1.55)
     return im
+
+
+def hose(im):
+    """Their pipe was eight inches wide: the big iron drum goes away, the hose ends in an open mouth in front of the shovel."""
+    a = im.astype(np.float32); drum = mask([cv2.ellipse2Poly((470, 414), (90, 112), 0, 0, 360, 4)], 0, ()); drum[522:] = 0; drum = np.maximum(drum, mask([[(560, 470), (440, 520), (430, 470), (540, 440)]], 0) * (np.mgrid[0:H, 0:W][0] < 492)); up = [(424, 404), (450, 405), (480, 408), (510, 416), (540, 428), (566, 439), (610, 454)]; dn = [(610, 490), (566, 478), (540, 467), (510, 456), (480, 447), (450, 443), (424, 442)]
+    pipe = mask([up + dn], .8); man = mask([[(560, 300), (700, 220), (900, 400), (900, 700), (640, 640), (590, 520), (500, 560), (490, 520), (580, 500), (600, 440)]], 0); drum = drum * (1 - (man > .5)); drum = cv2.dilate(drum, np.ones((5, 5))); known = ((drum < .5) & (pipe < .3) & (man < .5)).astype(np.float32); known[:, 700:] = 0
+    num = np.zeros_like(a); den = np.zeros((H, W, 1), np.float32)
+    for q in (10, 24, 60): b = cv2.GaussianBlur(known, (0, 0), q)[..., None]; num += cv2.GaussianBlur(a * known[..., None], (0, 0), q) / q ** 2.2; den += b / q ** 2.2
+    fill = num / np.maximum(den, 1e-6); fill = cv2.GaussianBlur(fill, (0, 0), 9); src = a[110:300, 430:600]; tex = src - cv2.GaussianBlur(src, (0, 0), 9); tex = np.tile(np.concatenate([np.concatenate([tex, tex[::-1]], 0), np.concatenate([tex, tex[::-1]], 0)[:, ::-1]], 1), (3, 5, 1))[:H, :W]; fill = fill + tex * .9
+    r = np.random.default_rng(44); y, x = np.mgrid[0:H, 0:W].astype(np.float32); m = cv2.GaussianBlur(drum, (0, 0), 3.5)[..., None]; o = a * (1 - m) + fill * m; o = o * (1 - pipe[..., None]) + a * 1.06 * pipe[..., None]
+    lay = np.zeros((H, W), np.float32)
+    for i in range(34): cx, cy = 432 + 78 * r.uniform(0, 1) ** 1.2, 470 + r.normal(0, 14); s_ = r.uniform(4, 13); lay += .20 * np.exp(-((x - cx) ** 2 + 1.7 * (y - cy) ** 2) / (2 * s_ * s_))   # mud on its way into the mouth
+    wob = cv2.GaussianBlur(r.normal(0, 1, (H, W)).astype(np.float32), (0, 0), sigmaX=7, sigmaY=3); wob2 = cv2.GaussianBlur(r.normal(0, 1, (H, W)).astype(np.float32), (0, 0), 1.6); lay = np.clip(lay * (1 + .55 * wob / wob.std()), 0, .62)[..., None]; o = o * (1 - lay) + (np.float32((62, 82, 97)) + (12 * wob2 / wob2.std())[..., None]) * lay; o = np.clip(o, 0, 255).astype(np.uint8)
+    cv2.ellipse(o, (425, 424), (12, 22), 4, 0, 360, (50, 70, 80), -1, cv2.LINE_AA); cv2.ellipse(o, (424, 424), (12, 22), 4, 250, 330, (92, 122, 134), 2, cv2.LINE_AA); cv2.ellipse(o, (423, 424), (9, 18), 4, 0, 360, (14, 19, 25), -1, cv2.LINE_AA)
+    k = mask([cv2.ellipse2Poly((425, 424), (22, 32), 0, 0, 360, 6)], 3)[..., None]; g = cv2.GaussianBlur(o, (0, 0), .8).astype(np.float32); return np.clip(o * (1 - k) + g * k, 0, 255).astype(np.uint8)
 
 
 def repair45(im):

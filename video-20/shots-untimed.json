@@ -1944,7 +1944,7 @@
   "kind": "G",
   "style": "-",
   "cue": "if you ever stood on",
-  "desc": "pic; file=video-20/images/051.jpg; z=1.02>1.10; big=Did you stand on her deck?; bs=~tell_us; by=930; bz=88",
+  "desc": "pic; file=video-20/images/051.jpg; z=1.02>1.10; big=Did you stand^on her deck?; bs=~tell_us; by=170; bz=92",
   "optional": false,
   "gid": "G195",
   "word": 379
