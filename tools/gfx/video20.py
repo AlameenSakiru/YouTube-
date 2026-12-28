@@ -647,7 +647,7 @@ def rock(cr, t, d, kv):
 def fleet(cr, t, d, kv):
     """About two dozen ships lost (s1), and in the nineteenth century not one sailor (s2)."""
     blit(cr, ground_(-60, 1500, 'dusk', 'storm', False, 17, False)); s1, s2 = fl(kv, 's1', .6), fl(kv, 's2', 5); r = np.random.default_rng(2)
-    for i in range(24): x, y = 270 + (i % 8) * 197, 250 + (i // 8) * 170; e = on(t, .1 + i * .03); u = ease(seg(t, s1 + .4 + i * .10, s1 + 1.3 + i * .10)); small_ship(cr, x, y + 26 * u + 4 * math.sin(t * 1.4 + i) * (1 - u), 1.5, CREAM, e * (1 - .62 * u), u)
+    for i in range(24): x, y = 270 + (i % 8) * 197, 250 + (i // 8) * 170; e = on(t, .1 + i * .03); u = ease(seg(t, s1 + .4 + i * .10, s1 + 1.3 + i * .10)); small_ship(cr, x + 6 * math.sin(t * .55 + i * 1.7) * u, y + 26 * u + 4 * math.sin(t * 1.4 + i) * (1 - u) + 4 * math.sin(t * .8 + i * .9) * u, 1.5, CREAM, e * (1 - .62 * u), u)
     put(cr, 'About 24 sailing ships lost, 1837 to 1914', 960, 780, 70, HEAD, CREAM, on(t, s1), 'c', sh=.9); put(cr, 'Sailors lost here in the whole 19th century: none', 960, 890, 70, HEAD, YEL, on(t, s2), 'c', sh=.9); tag(cr, 'DRAWING', 'Numbers: Wisconsin Historical Society', on(t, .2))
 
 

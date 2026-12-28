@@ -2461,7 +2461,7 @@
   "kind": "G",
   "style": "-",
   "cue": "we couldn't find out how",
-  "desc": "say; light=night; sea=night; dim=.8; q=*We couldn\u2019t find out how the case ended.@.3|*So we left his name out of this film.@~so_we've_left; kind=; sz=130",
+  "desc": "say; file=video-20/images/053.jpg; dim=.24; q=*We couldn\u2019t find out how the case ended.@.3|*So we left his name out of this film.@~so_we've_left; kind=; sz=130",
   "optional": false,
   "gid": "G190",
   "word": 266,

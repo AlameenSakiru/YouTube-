@@ -222,7 +222,7 @@ G|-|michigan's tax tribunal cut his|say; file=video-20/images/026.jpg; dim=.30; 
 G|-|the next summer she burned|pic; file=video-20/images/053.jpg; z=1.02>1.12
 G|-|that ship has ruined my|say; file=video-20/images/053.jpg; dim=.32; q=“That ship has ruined@.1|my health and my life.”@~my_health; who=Associated Press, 19 June 1985; ws=1.0; sz=116
 G|-|and he said that he'd|pic; file=video-20/images/053.jpg; z=1.38>1.50; fx=.50; fy=.50
-G|-|we couldn't find out how|say; light=night; sea=night; dim=.8; q=*We couldn’t find out how the case ended.@.3|*So we left his name out of this film.@~so_we've_left; kind=; sz=130
+G|-|we couldn't find out how|say; file=video-20/images/053.jpg; dim=.24; q=*We couldn’t find out how the case ended.@.3|*So we left his name out of this film.@~so_we've_left; kind=; sz=130
 G|-|the fire didn't finish her|pic; file=video-20/images/054.jpg; z=1.02>1.12
 G|-|the wood had been safe|bars; s0=-9; s1=~a_hundred_and; s2=~twenty_five
 G|-|in nineteen ninety four a|pic; file=video-20/images/054.jpg; z=1.46>1.34; fx=.52; fy=.58; cap=1994; ct=.3
