@@ -8,7 +8,9 @@
 
 Everybody who has ever stood at the ferry has asked it. And the answer is a story: in the 1920s an engineer drew a road of bridges and causeways from Cheboygan over Bois Blanc and Round Island **across Mackinac Island** to St. Ignace. It was taken seriously until the 1930s. We let the water go down between the islands with NOAA's real depths and show what such a bridge would have had to stand on. And in some winters there is a bridge after all: ice, marked with old Christmas trees.
 
-- **Titles for the A/B test:** (1) Why Is There No Bridge to Mackinac Island? We Drained the Straits to Find Out (77 characters; the question alone is 42) (2) Why Is There No Bridge to Mackinac Island? There Almost Was One (63).
+- **Title:** Why Is There No Bridge to Mackinac Island? There Almost Was One (63 characters; the question alone is 42).
+- **Changed on 28 December, 12:30 UTC:** the first version ended with "We Drained the Straits to Find Out". The owner asked: "dont we have something like this on our channel". Right: film 4 is "We Drained the Water Under the Mackinac Bridge. Here's What Was Hidden". With the same words this film would look like a second part. The question works without them ("The Real Reason There's No Bridge Across Lake Erie", 99,380 in three days, doesn't say "drained"). The water goes down in one scene only.
+- **Compared with the script of film 4 (28 December):** film 4 has the Rock Maze, the *Cedarville*, the pipelines, the foundations, the old river and Mackinac Falls. It never mentions the plan of the 1920s, Bois Blanc or Round Island, the ferries, the car ban or the ice bridge. None of its scenes comes back.
 - **Thumbnail idea:** the island from above, a dotted red bridge running straight into it, the water half drained. Words: ALMOST BUILT.
 
 ## Why: what works right now
