@@ -8,17 +8,18 @@ Upload the file sent in chat (19:35 with the 20-second end screen, 1920 × 1080,
 
 ## Title
 
-They Found the Edmund Fitzgerald. 200 Feet of Her Were Missing.
+What Happened to the Middle of the Edmund Fitzgerald
 
-- 63 characters. A phone shows about the first 50, so the ship's name and "200 Feet" can be read there.
-- **Why it is true:** bow 276 feet, stern 253 feet, ship 729 feet. The safety board calls the rest "a missing 200-foot midship portion" (NTSB, 1978).
-- **Second title for Test & Compare:** The Edmund Fitzgerald Was 729 Feet Long. They Found Only 529.
+- 52 characters. A phone shows almost all of it. No question mark: the thumbnail has one.
+- **Why it is true:** it is what the film is about. Bow 276 feet, stern 253 feet, ship 729 feet; the safety board calls the rest "a missing 200-foot midship portion" (NTSB, 1978), both reports say that it "disintegrated".
+- **Why it comes first now (28 December, fresh numbers):** YouTube itself suggests "what happened to the edmund fitzgerald" and "edmund fitzgerald what happened". Of 50 films about the ship (hits and misses, no songs), the ones that start with "What" do best: 5 of 9 over 10,000 views, 3 of 9 over 50,000; "They / Divers / A drone found ..." 1 of 6; "Why" 0 of 4. The biggest one now is "What's Left Inside the Edmund Fitzgerald", 734,461 views in 9 days. Small numbers, no proof. Nobody has a title about the middle. The picture shows the hole, the title asks what happened to it.
+- **Second title for Test & Compare:** They Found the Edmund Fitzgerald. 200 Feet of Her Were Missing.
 - **A/B test from the first minute** (Studio on a computer, Title box, A/B Testing, title only). Put title 1 first: if nobody wins, the first one stays.
-- **Not used:** "The Navy Filmed the Rest": the film says that the Navy had filmed the missing part, too.
+- **Not used:** "What's Missing From the Edmund Fitzgerald Wreck" (the thumbnail's picture already answers it); "The Edmund Fitzgerald Was 729 Feet Long. They Found Only 529."; "The Navy Filmed the Rest" (the film says that the Navy had filmed the missing part, too).
 
 ## Thumbnail
 
-**The owner's own picture:** `thumbnails/thumb-0-wheres-the-rest-owner-words-higher.jpg`: WHERE'S THE REST? The ship on a blueprint, her middle only drawn in thin lines, a yellow arrow pointing at it. The words ask what title 1 leaves open and don't repeat it. The words were moved up a little so that YouTube's time label doesn't cover the question mark; nothing else was changed. No thumbnail of ours has looked like this.
+**The owner's own picture:** `thumbnails/thumb-0-wheres-the-rest-owner-words-higher.jpg`: WHERE'S THE REST? The ship on a blueprint, her middle only drawn in thin lines, a yellow arrow pointing at it. The words don't repeat either title: the picture shows the hole, the title asks what happened to it. The words were moved up a little so that YouTube's time label doesn't cover the question mark; nothing else was changed. No thumbnail of ours has looked like this.
 
 **Spares:** `thumb-1-wheres-the-rest.jpg` (the same idea, made from painting 32, a sunny day) and `thumb-2-upside-down.jpg` (her stern with the name on its head).
 

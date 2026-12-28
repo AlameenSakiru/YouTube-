@@ -6,6 +6,8 @@
 >
 > **Titles for the A/B test from the first minute:** (1) They Found the Edmund Fitzgerald. 200 Feet of Her Were Missing. (63 characters; the shape of video 14, our best measured click rate, 5.3%; true: "a missing 200-foot midship portion", NTSB). (2) The Edmund Fitzgerald Was 729 Feet Long. They Found Only 529. (61; the film's own opening lines). The old title, "200 Feet of the Edmund Fitzgerald Are Missing. The Navy Filmed the Rest.", is out: the film itself says that the Navy had filmed the missing part, too. No title is proven better by numbers; the words "Navy", "feet" and "missing" make no clear difference on other channels. If title 1 wins, the thumbnail must not repeat "200 feet missing": use the empty gap and a short question.
 
+> **Title checked again on 28 December 2026, 07:50 UTC (the owner: "is this the best title, SEO best"). New first title: What Happened to the Middle of the Edmund Fitzgerald.** "What" titles lead on this ship right now (5 of 9 over 10,000 views; "They / Divers / A drone found" 1 of 6; `data/titles-28-dec.csv`), and YouTube suggests "what happened to the edmund fitzgerald" by itself. The old first title goes into the A/B test as the second one. YouTube showed a bot check during this check: nothing more was collected.
+
 ## The pick now
 
 **The missing middle of the *Edmund Fitzgerald*.** The Navy's camera found two big pieces: a bow of 276 feet and a stern of 253. Together 529. She was 729 feet long. Where are the other 200 feet?
