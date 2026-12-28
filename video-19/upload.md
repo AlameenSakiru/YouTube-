@@ -1,6 +1,6 @@
 # Video 19 upload details
 
-Upload the file sent in chat (19:35 with the 20-second end screen, 1920 × 1080, 30 frames a second). The chapter times below match the timeline of 27 December 2026; check them again after the final render.
+Upload the file sent in chat (19:35 with the 20-second end screen, 1920 × 1080, 30 frames a second). The chapter times below match the finished film (28 December 2026).
 
 **Order of work:** (1) Upload the film as Private, paste the texts, add the thumbnail. (2) Set Altered content to Yes and upload the subtitles. (3) Set the end screen and the card. (4) Start the A/B test of the two titles, then schedule the film.
 
@@ -18,9 +18,9 @@ They Found the Edmund Fitzgerald. 200 Feet of Her Were Missing.
 
 ## Thumbnail
 
-`thumbnails/thumb-1-wheres-the-rest.jpg`: WHERE'S THE REST? The ship on a sunny day, made from the owner's painting 32, but only her two ends, with a yellow tape measure across the hole. The words ask what title 1 leaves open and don't repeat it. It carries a small ILLUSTRATION label. No thumbnail of ours has looked like this: a bright day, the words at the bottom, the ship from the side.
+**The owner's own picture:** `thumbnails/thumb-0-wheres-the-rest-owner-words-higher.jpg`: WHERE'S THE REST? The ship on a blueprint, her middle only drawn in thin lines, a yellow arrow pointing at it. The words ask what title 1 leaves open and don't repeat it. The words were moved up a little so that YouTube's time label doesn't cover the question mark; nothing else was changed. No thumbnail of ours has looked like this.
 
-**Spare:** `thumb-2-upside-down.jpg` (her stern with the name on its head, UPSIDE DOWN).
+**Spares:** `thumb-1-wheres-the-rest.jpg` (the same idea, made from painting 32, a sunny day) and `thumb-2-upside-down.jpg` (her stern with the name on its head).
 
 ## Description
 

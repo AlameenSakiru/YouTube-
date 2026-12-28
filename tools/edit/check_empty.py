@@ -2,7 +2,7 @@
 
     VIDEO=video-18 python3 -I tools/edit/check_empty.py [START STEP]     # after build.py shots; START STEP splits the work
 
-Light pages, maps and pale skies can be reported by mistake: look at them, the rest is real."""
+Maps and pale skies can be reported by mistake: look at them, the rest is real."""
 import json,subprocess,sys,os,numpy as np
 from concurrent.futures import ThreadPoolExecutor
 B = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', os.environ.get('VIDEO', 'video-18'), 'build', ''); T = json.load(open(B + 'timeline.json'))['shots']; R = 5
@@ -13,7 +13,8 @@ def run(s):
     r=subprocess.run(['ffmpeg','-v','error','-threads','1','-i',f,'-vf',f'fps={R},scale=192:108','-f','rawvideo','-pix_fmt','gray','-'],capture_output=True).stdout
     x=np.frombuffer(r,np.uint8); x=x[:len(x)//(192*108)*192*108].reshape(-1,108,192).astype(int)
     x=x.copy(); m=np.ones((108,192),bool); m[:26,:36]=False; m[94:,:90]=False
-    e=[np.percentile(f_[m],99.7)-np.median(f_[m])<34 for f_ in x]; best=cur=0; at=0
+    # nothing lighter and nothing darker than the ground: works on dark and on light pages
+    e=[max(np.percentile(f_[m],99.7)-np.median(f_[m]),np.median(f_[m])-np.percentile(f_[m],.3))<34 for f_ in x]; best=cur=0; at=0
     for i,v in enumerate(e):
         cur=cur+1 if v else 0
         if cur>best: best=cur; at=i-cur+1
