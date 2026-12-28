@@ -524,7 +524,7 @@
   "kind": "G",
   "style": "-",
   "cue": "and they would find out",
-  "desc": "quote; q=\u201cexactly how many pieces|the Fitzgerald broke into\u201d; s1=~exactly; s2=~the_fitzgerald_broke; who=Associated Press, December 1975; w=.1; cs=112; bg=#C5DFD6",
+  "desc": "quote; q=They would find out|\u201cexactly how many pieces|the Fitzgerald broke into\u201d; s1=.1; s2=~exactly; s3=~the_fitzgerald_broke; who=Associated Press, December 1975; w=.1; cs=112; bg=#C5DFD6",
   "optional": false,
   "gid": "G53",
   "word": 84
@@ -1464,7 +1464,7 @@
   "kind": "G",
   "style": "-",
   "cue": "she came apart the board",
-  "desc": "quote; q=\u201ceither when it hit bottom|or as it descended\u201d; s1=~either_when; s2=~or_as_it; cs=118; who=National Transportation Safety Board, 1978; w=.1; bg=#BC4A2B",
+  "desc": "quote; q=She came apart|\u201ceither when it hit bottom|or as it descended\u201d; s1=.1; s2=~either_when; s3=~or_as_it; cs=114; who=National Transportation Safety Board, 1978; w=.1; bg=#BC4A2B",
   "optional": false,
   "gid": "G147",
   "word": 249

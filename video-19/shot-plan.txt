@@ -62,7 +62,7 @@ G|-|not one of them had|quote; q=Not one of them|had seen her go.; s1=.05; s2=.5
 G|-|there was still an ultimate|quote; q=The “ultimate witness”:|“The vessel itself.”; s1=~ultimate; s2=~the_vessel; cs=128; who=Rear Admiral Winford Barrow, December 1975; w=~he_said; bg=#BC4A2B
 G|-|in the spring the navy's|pic; file=video-19/images/011.jpg; z=1.03>1.12
 G|-|they would look at her|fig; n=07; a=.46,.385,.60; b=.30,.385,.42
-G|-|and they would find out|quote; q=“exactly how many pieces|the Fitzgerald broke into”; s1=~exactly; s2=~the_fitzgerald_broke; who=Associated Press, December 1975; w=.1; cs=112; bg=#C5DFD6
+G|-|and they would find out|quote; q=They would find out|“exactly how many pieces|the Fitzgerald broke into”; s1=.1; s2=~exactly; s3=~the_fitzgerald_broke; who=Associated Press, December 1975; w=.1; cs=112; bg=#C5DFD6
 G|-|the sonar said two or|wreck; look=three; p0=-3; p1=-2; big=2 or 3?; b1=.2
 G|-|but how do you question|sink; s1=-14; s2=-10; s3=-7; head=A tenth of a mile down; h1=~a_tenth
 G|-|the slide show goes through|sketch; p=342; box=.080,.622,.290,.768; w=850; al=c; d0=.1; d1=2.6
@@ -166,7 +166,7 @@ G|-|every edge that they looked|pic; file=video-19/images/026.jpg; z=1.30>1.44; 
 G|-|so the steel hadn't snapped|report; p=54; ya=.60; yb=.62; hl=curving, twisted edges@.8
 G|-|and the slide show takes|file; p=348; a=.60,.19,1.15; b=.62,.205,.84; hl=they resulted from the vessel striking the bottom@.8
 G|-|the n t s b looked|story; n=1; s1=-9; s2=-8; s3=-6; cross=~ruled; head=Story 1; line=Ours. The NTSB ruled this story out
-G|-|she came apart the board|quote; q=“either when it hit bottom|or as it descended”; s1=~either_when; s2=~or_as_it; cs=118; who=National Transportation Safety Board, 1978; w=.1; bg=#BC4A2B
+G|-|she came apart the board|quote; q=She came apart|“either when it hit bottom|or as it descended”; s1=.1; s2=~either_when; s3=~or_as_it; cs=114; who=National Transportation Safety Board, 1978; w=.1; bg=#BC4A2B
 
 == 10
 G|-|this is how the coast|pic; file=video-19/images/027.jpg; z=1.0>1.07
