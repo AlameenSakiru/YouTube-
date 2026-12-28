@@ -1,5 +1,38 @@
 # Video 20: what to make next
 
+**Status: pick of 28 December 2026, 13:00 UTC, waiting for the owner's yes.** The owner asked how the Mackinac Island question would perform. The forecast showed that the words "We drained" were the strongest part of the idea. So: the format that works, for a place that nobody has drained yet.
+
+## The pick: Green Bay
+
+**We Drained Green Bay. Here's What Was Hidden at the Bottom** (58 characters)
+
+**Forecast for our channel, the same method for both ideas** (each film divided by its own channel's normal, then times our normal: the middle of our last 15 films is 6,919, of our last six 527; 60,000 random draws):
+
+| | A question about Mackinac Island | First "We drained" film about a place |
+|---|---|---|
+| Films behind it | 53 | 63 |
+| Times the channel's normal, middle | 1.1 | 2.9 |
+| Middle of the forecast | 4,518 | 9,942 |
+| Middle half | 1,415 to 12,914 | 3,705 to 36,264 |
+| Under 1,500 views | 28% | 14% |
+| Over 10,000 | 29% | 50% |
+| Over 50,000 | 11% | 20% |
+| Over 100,000 | 6% | 12% |
+
+Raw numbers for channels with 1,500 to 20,000 subscribers: **first film about a place: 37 films from 13 channels, 29 over 10,000, 18 over 50,000, 10 over 100,000, middle 48,016.** Later films about the same place: 10 films, middle 17,884; tiny channels: 665. Many of the 13 channels make nothing else, so our own forecast is lower.
+
+**It is cooling:** in the last four weeks 12 of 31 first films passed 10,000 (middle 5,088). Places with many people win (Los Angeles, Okanagan Lake, Susquehanna, Kinzua, Seattle, Chicago), places without an audience fail. So it has to come out soon.
+
+**Why Green Bay:** four searches on 28 December, nobody has it. The whole country knows the name because of the Packers. Films about places of that kind: Okanagan Lake 116,257, Galveston Bay 102,249, Lake Simcoe 71,123, the Lake Erie Islands 55,917. Lake St. Clair is taken (13,160), Duluth and the Soo Locks are free (spares).
+
+**What is down there** (first facts, every one needs two opened sources): Death's Door, the passage at the mouth of the bay; the *Griffon*, last seen leaving here in September 1679, the most wanted wreck of the lakes (https://wisconsinshipwrecks.org/Vessel/Details/252); the *Alvin Clark*, raised out of the bay in 1969 (https://wisconsinshipwrecks.org/Vessel/Details/787): **our film about her becomes the last part of this one**; the *Erie L. Hackley* (1903); the legend of the Poverty Island gold (say that it is a legend); the clean-up of the Fox River.
+
+**How it differs from film 4:** another place, 15 films later, our own maps from NOAA's depths instead of approximate drawings, sources without Wikipedia. "We drained" was retired as a series (docs/11): one film is a decision of the owner, a series is not.
+
+---
+
+# Earlier the same day: the Mackinac Island question (spare)
+
 **Status: new pick on 28 December 2026, 12:15 UTC, waiting for the owner's yes.** The owner, after the *Alvin Clark* was recommended: "so we can have low views again. let us leverage on what is working". The answer below comes from the data, hits and misses together: 7,729 films of the last 60 days from 821 channels with 500 to 20,000 subscribers (`data/what-works-28-dec.csv`, collected 24 to 27 December, counted with `data/what_works.py`; the films behind it in `data/drained-mackinac-bridge-films.csv`).
 
 ## The pick
