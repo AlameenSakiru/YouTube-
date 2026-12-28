@@ -85,7 +85,7 @@ save(new Document({
     table([2500, 2560, 2700, 1600], ["In the text", "Should sound like", "Type this instead", "About when"], o.words.map((w) => [w[0], w[1], w[2], when(w[0])])),
     h2("If it says the text is too long"),
     para(parts.length === 2 ? `Make two recordings. The first ends with “${o.firstHalfEnds}” The second starts with “${starts[0]}”, which is at the top of a new page in the text file.`
-      : `Make ${["", "", "", "three", "four", "five"][parts.length]} recordings. A new one starts at the top of each new page in the text file: with ${starts.map((t) => `“${t}”`).join(" and with ")}.`),
+      : `Make ${["", "", "", "three", "four", "five"][parts.length]} recordings. ${starts.map((t, i) => `The ${["second", "third", "fourth", "fifth"][i]} starts with “${t}”`).join(" ")} Each of them stands at the top of a page in the text file.`),
     h2("Check your plan before you record"),
     para(["It must be a paid plan. ElevenLabs says that its free plan ", new ExternalHyperlink({ link: HELP, children: [new TextRun({ text: "can’t be used for anything commercial", font: FONT, size: 22, color: "1F5A7A", underline: {} })] }), ", and that includes a YouTube channel that earns money. If you are on the free plan, tell me first."]),
     h2("Only if your saved voice is lost"),
