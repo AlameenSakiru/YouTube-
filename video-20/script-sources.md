@@ -60,7 +60,7 @@ Title: **We Drained Green Bay. Here's What Was Hidden at the Bottom** (58 charac
 | **7 A net between two masts.** The *Jennibel*, 95 feet, upright and leaning 11 to 20 degrees, cordwood stacked in the hold | Report 2025, pages 35 to 41; WHS /314; Register |
 | 17 September 1881, morning, Death's Door, squall; crew on the upturned hull; tug from Plum Island; towed upside down; righted herself as she sank | Report 2025, page 32; WHS /314; Register |
 | November 1959, net cut loose; the diver from Chicago, sonar of the Second World War, almost two years; both masts standing, the net "stretched across the two masts creating an overhead canopy"; Door County, the tavern in Egg Harbor; salvage rights | Report 2025, pages 33 and 34 |
-| August 1964, former partner, at night, cables round bow and stern, a salvage company's crane, mud and wood, the stern torn; court: guilty, no value could be named, no damages | Report 2025, pages 34 and 35 (Door County Advocate 1964; Boyd) |
+| August 1964, former partner and a second man, at night, cables round bow and stern, a salvage company's crane, mud and wood, the after cable tore the stern; court: guilty, no value could be named, costs but no damages | Report 2025, pages 34 and 35 (Door County Advocate 1964; Boyd) |
 | **8 The Egg Harbor Express.** 79 feet; upright in 110 feet; boiler, engine, red bricks | BGSU; WHS /185 |
 | "Egg Harbor Express" | Boyer |
 | 3 October 1903, about 5:45 p.m., 19 aboard, Menominee to Egg Harbor, squall within the hour | WHS; Boyer; 1903 (federal report: "about one hour out") |
@@ -92,7 +92,7 @@ Title: **We Drained Green Bay. Here's What Was Hidden at the Bottom** (58 charac
 | The boy and the pirate ship, more than 100 wrecks | WMHS |
 | Visitors thinned out; *Vasa* with national support; no grants; offered to the town and to other ports; "we can't get a dime to preserve this ship" (1976) | Boyd 9 and 10; Rhude, word for word |
 | Oldest documented vessel afloat | WHS; AP |
-| Tax tribunal 1984: worthless | AP; BGSU (hearings in May 1984) |
+| Michigan's tax tribunal 1984: cut the taxes, no full exemption, worthless | AP; BGSU (hearings in May 1984) |
 | June 1985: fire, arrest that night, charged with arson, the quotation, said he had lit it, the lawyer's doubt | AP, word for word; fire also WMHS |
 | Sold 1987 to local investors; gravel; rot in 25 years; bulldozer and landfill 1994; parking lot | WHS; Rhude; Boyd 10; WMHS |
 | **16 Putting the water back.** Law of 1988, wrecks to the states; Wisconsin leaves them in place | Law; Boyd 11 (note of the State Archaeologist) |
@@ -105,6 +105,8 @@ Title: **We Drained Green Bay. Here's What Was Hidden at the Bottom** (58 charac
 
 - **Viewer** (only the text): 8 out of 10 for version 1, 8.5 for version 5 ("record it: yes"), **9 for version 8 with the *Jennibel*** ("Better. The diver now has a past"); the last swaps are in version 9. Worked in: no "like" line after "She floated", a shorter river, the smoke in a chapter of its own (not under "octopus"), no initials, a clearer sentence about the three women, a shorter Atlas moment, why the diver has no name.
 - **Fact checker** (66 paragraphs against all documents): 25 points, all looked up again and worked in, among them: the canoes left a day after the *Griffon*; the vote came before the letter; 17 hours instead of 20; the "most devastating" fire is a newspaper's sentence, not the Weather Service's; 90% less in the river, not in the bay; the lumps are not metal but its oxides; the walk has to start at half past nine.
+
+- **Second fact checker**, for the new parts (the *Jennibel*, the shorter Hackley, the night, the end): 12 points, all worked in, among them: two men came that night, and more than one cable; the sonar only "registered a target" in the vicinity of the *Hackley*; the *Jennibel* was on her way out of the bay; the cleaned-up chemicals are partly still there under caps, so the film doesn't say that they are gone; the walk goes west and a little south.
 
 ## What only one source says, and how the film says it
 
