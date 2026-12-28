@@ -8,6 +8,11 @@ We Drained Green Bay. Here's What Was Hidden at the Bottom
 
 Second title for A/B Testing: They Raised a Whole Ship From Green Bay. Where Is She Now?
 
+## Thumbnails (both in A/B Testing)
+
+1. `video-20/thumbnails/thumb-2-still-loaded.jpg`: STILL LOADED, the wreck of the Jennibel on the dry floor and the walker (painting, labelled).
+2. `video-20/thumbnails/thumb-1-what-cut-this.jpg`: WHAT CUT THIS?, the real river bed from NOAA's depths.
+
 ## Description (4316 characters)
 
 ```
