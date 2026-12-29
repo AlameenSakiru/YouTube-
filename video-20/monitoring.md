@@ -1,0 +1,22 @@
+# Video 20: what to check after publishing
+
+"We Drained Lake Michigan's Green Bay. Here's What Was Hidden at the Bottom" https://youtu.be/za8JE9ly-kk . **Published on Tuesday 29 December 2026 at 18:54 UTC (7:54 PM Nigeria time)**, about two hours earlier than the chart says, 23 hours after video 19.
+
+| When | What to look at | Compare with |
+|---|---|---|
+| 2 hours | Is it public, title, description, thumbnail (seen from outside); in Studio: Altered content Yes, card at 3:57, end screen 25:29 to 25:49, pinned comment, subtitles | `upload.md` |
+| 24 hours | Views an hour (public counter), Reach screenshot: impressions, click rate, where the views come from | First days: video 17 2,622, video 12 2,610, video 11 2,291, video 14 2,051, video 9 470, video 15 280, video 16 160, video 13 158, video 18 132 |
+| 48 hours | Retention: the first 30 seconds, the Atlas at 3:57, the empty place at the end of the walk (17:06) | The first bigger drop tells us what to shorten next time |
+| 7 days | A/B test of the two titles; Gumroad visits | |
+
+**No automatic change at 4% click rate.** Judge Home and Suggested after 24 hours; use A/B Testing first.
+
+What is new in this film, so that we can learn from it: a walk over the real floor of the bay in a day and a night, oil paintings, one walker in a yellow coat, the format "We Drained" for the second and last time.
+
+## Log
+
+| Time (UTC) | What was seen | What it means |
+|---|---|---|
+| 2026-12-29 18:54 | **Published** (time from the channel's feed). Subscribers 5,610 | Start |
+| 2026-12-29 20:36 | 40 public views at 1 hour 43 minutes. At about the same age: video 14 44 (1.3 h), video 17 26 (2 h), video 19 19 (2.6 h), video 16 13 (1 h), video 15 12 (1.3 h), video 18 12 (1.6 h), video 10 54 (1.1 h) | The best start since video 14; far too early for more |
+| 2026-12-29 20:39 | Live page: title right, the owner's STILL LOADED right, description word for word our first version. Only the sentence with "Door County, Wisconsin" is not in it yet | Not seen from outside: Altered content, card, end screen, subtitles, pinned comment, A/B test |

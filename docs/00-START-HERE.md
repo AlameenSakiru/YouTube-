@@ -77,6 +77,7 @@ Read this first. It hands the Great Lakes Files (GLF) channel over to a new chat
 | 17 | What the Coast Guard Found on the Edmund Fitzgerald 10 Days Before She Sank (published 23 Dec, about 22:35 UTC) | 7KDIVwO4eqg | video-17 |
 | 18 | How Did a German U-Boat Get Into Lake Michigan? (published 25 Dec, 19:00 UTC; retitled 26 and 29 Dec) | p1uk94pxRoc | video-18 |
 | 19 | Why the Edmund Fitzgerald Wreck Didn't Add Up (published 28 Dec, 20:00 UTC; retitled 29 Dec) | Z5Df9GOtTM8 | video-19 |
+| 20 | We Drained Lake Michigan's Green Bay. Here's What Was Hidden at the Bottom (published 29 Dec, 18:54 UTC) | za8JE9ly-kk | video-20 |
 
 Each folder has `upload.md` (title, description, tags, pinned comment) and `monitoring.md` (the log). Public view counts are in `tracker/public-stats.csv`.
 
