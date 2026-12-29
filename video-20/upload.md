@@ -85,10 +85,11 @@ Lake Michigan depths, NOAA: https://www.ncei.noaa.gov/products/great-lakes-bathy
 
 we drained green bay, bottom of lake michigan, what's at the bottom of lake michigan, lake michigan shipwrecks, lake michigan sunken ships, drain lake michigan, great lakes drained, door county shipwrecks, death's door wisconsin, wisconsin shipwreck, chambers island, green bay lake, le griffon shipwreck, the griffin shipwreck, peshtigo fire, raising a shipwreck, lake michigan mysteries, lake michigan documentary, great lakes shipwrecks documentary, great lakes files
 
-## Cards
+## Card (only one)
 
-1. Link to the Atlas at **3:57** (the Griffon's page, "The link is under this video").
-2. Video "We Drained the Water Under the Mackinac Bridge" at **5:44** ("We drained that one, too").
+Link, https://greatlakesfiles.gumroad.com/l/shipwreck-atlas, at **3:57**. Title: "Great Lakes Shipwreck Atlas". Message: "The Atlas in this film". Teaser: "The ship nobody ever found". The Griffon's page and the code are on the screen.
+
+Left out on purpose on 29 December: a video card for the Mackinac film when the narrator names it (5:44). People should stay in the new film first; the end screen leads there. It can be added later.
 
 ## End screen: 25:29 to 25:49
 

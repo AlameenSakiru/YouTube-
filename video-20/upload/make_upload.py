@@ -35,10 +35,11 @@ Why (29 December): "Green Bay" alone means football to YouTube's search box; peo
 
 {tags}
 
-## Cards
+## Card (only one)
 
-1. Link to the Atlas at **{mm(at['T'] + 4)}** (the Griffon's page, "The link is under this video").
-2. Video "We Drained the Water Under the Mackinac Bridge" at **{mm(br['T'] + br['dur_final'] - 3)}** ("We drained that one, too").
+Link, https://greatlakesfiles.gumroad.com/l/shipwreck-atlas, at **{mm(at['T'] + 4)}**. Title: "Great Lakes Shipwreck Atlas". Message: "The Atlas in this film". Teaser: "The ship nobody ever found". The Griffon's page and the code are on the screen.
+
+Left out on purpose on 29 December: a video card for the Mackinac film when the narrator names it ({mm(br['T'] + br['dur_final'] - 3)}). People should stay in the new film first; the end screen leads there. It can be added later.
 
 ## End screen: {mm(e['T'])} to {mm(tl['end'])}
 
