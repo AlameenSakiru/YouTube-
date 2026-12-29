@@ -17,12 +17,12 @@ Why (29 December): "Green Bay" alone means football to YouTube's search box; peo
 1. **`video-20/thumbnails/thumb-4-still-loaded-owner.jpg`**: STILL LOADED, the owner's own picture (29 December): the Jennibel on the dry floor, the cordwood in clear light, the walker with the lantern; labelled. Used with both titles in the A/B test. Earlier versions: `thumb-3-still-loaded-closer.jpg`, `thumb-2-still-loaded.jpg`.
 2. `video-20/thumbnails/thumb-1-what-cut-this.jpg`: WHAT CUT THIS?, the real river bed from NOAA's depths.
 
-## Description (4348 characters)
+## Description (4391 characters)
 
 ```
 In the fall of 1967 a fishing net off Chambers Island took hold of a wooden ship that had been standing at the bottom of Green Bay, an arm of Lake Michigan, since 1864, with both her masts still up. When we took the water out of the bay, we went to that place first. She isn't there any more.
 
-So this film goes for a walk to find out why. It crosses the empty bay on foot, from Death's Door down to the city, in a day and a night in October. On the way there are three ships on one rock, a schooner still full of firewood, a little steamer they called the Egg Harbor Express, a wreck that a girl took for an octopus, and the bed of a river that nobody noticed until the 1920s. The floor under your feet is the real one, from NOAA's depths.
+So this film goes for a walk to find out why. It crosses the empty bay on foot, along Door County, Wisconsin, from Death's Door down to the city of Green Bay, in a day and a night in October. On the way there are three ships on one rock, a schooner still full of firewood, a little steamer they called the Egg Harbor Express, a wreck that a girl took for an octopus, and the bed of a river that nobody noticed until the 1920s. The floor under your feet is the real one, from NOAA's depths.
 
 THE ATLAS IN THIS FILM
 The Griffon, the ship that sailed out of this bay in 1679 and was never found, has a page in our Great Lakes Shipwreck Atlas. It comes with a wall map of 50 wrecks: https://greatlakesfiles.gumroad.com/l/shipwreck-atlas
@@ -81,9 +81,9 @@ Lake Michigan depths, NOAA: https://www.ncei.noaa.gov/products/great-lakes-bathy
 #GreenBay #LakeMichigan #Shipwreck
 ```
 
-## Tags (486 of 500)
+## Tags (491 of 500)
 
-we drained green bay, what's at the bottom of lake michigan, bottom of lake michigan, lake michigan shipwreck, lake michigan sunken ships, shipwrecks in lake michigan, door county shipwrecks, death's door wisconsin, wisconsin shipwreck, alvin shipwreck, le griffon shipwreck, peshtigo fire, peshtigo fire documentary, great lakes drained, great lakes shipwrecks documentary, great lakes mysteries, shipwreck raised, green bay wisconsin, grean bay, great lakes files
+we drained green bay, bottom of lake michigan, what's at the bottom of lake michigan, lake michigan shipwrecks, lake michigan sunken ships, drain lake michigan, great lakes drained, door county shipwrecks, death's door wisconsin, wisconsin shipwreck, chambers island, green bay lake, le griffon shipwreck, the griffin shipwreck, peshtigo fire, raising a shipwreck, lake michigan mysteries, lake michigan documentary, great lakes shipwrecks documentary, great lakes files
 
 ## Cards
 
