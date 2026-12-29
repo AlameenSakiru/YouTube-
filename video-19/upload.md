@@ -11,7 +11,9 @@ Upload the file sent in chat (19:35 with the 20-second end screen, 1920 × 1080,
 **Better titles since 29 December 2026 (the owner asked for more search words):**
 
 - **A: What Really Happened to the Middle of the Edmund Fitzgerald Wreck** (65 characters) with the thumbnail 200 FEET MISSING?
-- **B: How Did the Edmund Fitzgerald Split in Half? 200 Feet Were Missing** (66 characters) with the thumbnail WHERE'S THE REST? (words higher)
+- **B: Why the Edmund Fitzgerald Wreck Didn't Add Up** (45 characters, the owner's own title) with the same thumbnail, 200 FEET MISSING? It is true to the number: 276 feet of bow and 253 feet of stern make 529, and the ship was 729 feet long. Close to our film 3 ("Something About the Edmund Fitzgerald's Wreck No Longer Makes Sense", 123,404 views): the idea works for our viewers.
+- Spare: How Did the Edmund Fitzgerald Split in Half? 200 Feet Were Missing (66 characters)
+- Both pairs have the same thumbnail, so that the test shows which title works.
 
 Why: in 751 search suggestions "wreck" comes up in 246, "what really happened to the edmund fitzgerald" and "what happened to the edmund fitzgerald" together 28 times, "how did the edmund fitzgerald split in half" 10 times; "middle", "missing" and "robot" never. Both titles are true: the film gives the answer (both reports say the middle "disintegrated") and tells both stories of how she broke. On a phone the first 50 letters still show "What Really Happened to the Middle of the Edmund F...". Rivals' titles, 29 December: `research/video-19/data/fitz-year-29-dec.json`.
 
