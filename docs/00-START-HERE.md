@@ -72,9 +72,11 @@ Read this first. It hands the Great Lakes Files (GLF) channel over to a new chat
 | 12 | A Lake Superior Shipwreck Full of New Cars… | U8PIZ1j8q7g | video-12 |
 | 13 | The Lake Michigan Shipwreck That Proved Two Survivors Right | oGEILwCFGCc | video-13 |
 | 14 | They Found a Lost Ship in Lake Huron. They Couldn't Read Her Name. (published 18 Dec) | jcsAx-YTCMo | video-14 |
-| 15 | Why Part of Niagara Falls Was Turned Off in 1969 (published 20 Dec; retitled 21 Dec) | _I1c2pV-qSM | video-15 |
-| 16 | A Hidden Current Near the Mackinac Bridge Runs Backward in Summer (published 21 Dec, about 21:34 UTC, as "Why Water Near the Mackinac Bridge Can Flow Both Ways at Once"; retitled 22 Dec) | DYspEW3eJsk | video-16 |
+| 15 | They Turned Off Part of Niagara Falls in 1969. Here's What They Found (published 20 Dec; retitled 21 and 29 Dec) | _I1c2pV-qSM | video-15 |
+| 16 | How Two Great Lakes Flow Into Each Other Under the Mackinac Bridge (published 21 Dec; retitled 22 and 29 Dec) | DYspEW3eJsk | video-16 |
 | 17 | What the Coast Guard Found on the Edmund Fitzgerald 10 Days Before She Sank (published 23 Dec, about 22:35 UTC) | 7KDIVwO4eqg | video-17 |
+| 18 | How Did a German U-Boat Get Into Lake Michigan? (published 25 Dec, 19:00 UTC; retitled 26 and 29 Dec) | p1uk94pxRoc | video-18 |
+| 19 | Why the Edmund Fitzgerald Wreck Didn't Add Up (published 28 Dec, 20:00 UTC; retitled 29 Dec) | Z5Df9GOtTM8 | video-19 |
 
 Each folder has `upload.md` (title, description, tags, pinned comment) and `monitoring.md` (the log). Public view counts are in `tracker/public-stats.csv`.
 

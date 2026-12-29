@@ -40,7 +40,7 @@ Why (29 December): "Green Bay" alone means football to YouTube's search box; peo
 
 ## End screen: {mm(e['T'])} to {mm(tl['end'])}
 
-Left frame: We Drained the Water Under the Mackinac Bridge. Right frame: What Happened to the Middle of the Edmund Fitzgerald. Subscribe button: lower middle.
+Left frame: We Drained the Water Under the Mackinac Bridge. Right frame: Why the Edmund Fitzgerald Wreck Didn't Add Up. Subscribe button: lower middle.
 
 ## Pinned comment
 

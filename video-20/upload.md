@@ -15,7 +15,7 @@ Why (29 December): "Green Bay" alone means football to YouTube's search box; peo
 1. `video-20/thumbnails/thumb-2-still-loaded.jpg`: STILL LOADED, the wreck of the Jennibel on the dry floor and the walker (painting, labelled).
 2. `video-20/thumbnails/thumb-1-what-cut-this.jpg`: WHAT CUT THIS?, the real river bed from NOAA's depths.
 
-## Description (4355 characters)
+## Description (4348 characters)
 
 ```
 In the fall of 1967 a fishing net off Chambers Island took hold of a wooden ship that had been standing at the bottom of Green Bay, an arm of Lake Michigan, since 1864, with both her masts still up. When we took the water out of the bay, we went to that place first. She isn't there any more.
@@ -45,7 +45,7 @@ CHAPTERS
 
 WATCH NEXT
 We Drained the Water Under the Mackinac Bridge. Here's What Was Hidden.: https://youtu.be/58agCjwnQ4g
-What Happened to the Middle of the Edmund Fitzgerald: https://youtu.be/Z5Df9GOtTM8
+Why the Edmund Fitzgerald Wreck Didn't Add Up: https://youtu.be/Z5Df9GOtTM8
 
 WHAT THE LABELS MEAN
 REAL DEPTHS: the shape of the floor comes from NOAA's grid of Lake Michigan. We drew the depths 38 times deeper than they are, or nobody could see them. Colors, light and sky are ours. Pilot Island is smaller than one cell of the grid, so we put it in by hand.
@@ -90,7 +90,7 @@ we drained green bay, what's at the bottom of lake michigan, bottom of lake mich
 
 ## End screen: 25:29 to 25:49
 
-Left frame: We Drained the Water Under the Mackinac Bridge. Right frame: What Happened to the Middle of the Edmund Fitzgerald. Subscribe button: lower middle.
+Left frame: We Drained the Water Under the Mackinac Bridge. Right frame: Why the Edmund Fitzgerald Wreck Didn't Add Up. Subscribe button: lower middle.
 
 ## Pinned comment
 
