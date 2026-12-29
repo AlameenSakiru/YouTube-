@@ -28,8 +28,8 @@ These words travel together (a few channels use the same pattern for every film)
 
 Good, true and shorter, and it has the exact words people type: "bottom of Lake Michigan". Kept as title B for the A/B test. Title A stays "We Drained Lake Michigan's Green Bay. Here's What Was Hidden at the Bottom", because:
 
-- **The same sentence has worked for others:** "We Drained the Gulf of Mexico. Here's What Was Hidden at the Bottom." 1,227,872 views, "We Drained Pearl Harbor. Here's What Was Hidden at the Bottom." 985,702 (two YouTube searches on 29 December, 16:45 UTC, best films of the year). In all 393 films we have measured, 44 begin with "We/They ... Drained"; 43% of them passed 10,000 views.
-- **"What's Hidden ..." wins too, but on big channels and world subjects:** Antarctica 11,256,940 and 4,814,328, "the World's Most Mysterious Places" 467,517. On lakes, small channels got 16 to 308 views with it (3 films, so only a hint).
+- **The same sentence has worked for others:** "We Drained the Gulf of Mexico. Here's What Was Hidden at the Bottom." 1,227,872 views, "We Drained Pearl Harbor. Here's What Was Hidden at the Bottom." 985,702 (two YouTube searches on 29 December, about 18:35 UTC, best films of the year). In all 393 films we have measured, 44 begin with "We/They ... Drained"; 43% of them passed 10,000 views.
+- **"What's Hidden ..." wins too, but on big channels and world subjects:** Antarctica 11,256,940 and 4,814,328, "the World's Most Mysterious Places" 467,517. With "What's Really / Still at the Bottom of ..." small channels got 16 to 308 views on Lake Superior and Niagara Falls (3 films, so only a hint).
 - **On our channel** the three films that came out with a "Why" title (15, 16, 18) have fewer than 450 views each, and our best films say what happened (4, 3, 12, 10, 6). The subjects differ too, so this is a hint, not proof.
 - **It says what the film is:** we take the water out in minute one and walk on the floor.
 - The format is still retired after this film (one written exception, video 20).
