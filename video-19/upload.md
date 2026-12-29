@@ -8,6 +8,15 @@ Upload the file sent in chat (19:35 with the 20-second end screen, 1920 × 1080,
 
 ## Title
 
+**Better titles since 29 December 2026 (the owner asked for more search words):**
+
+- **A: What Really Happened to the Middle of the Edmund Fitzgerald Wreck** (65 characters) with the thumbnail 200 FEET MISSING?
+- **B: How Did the Edmund Fitzgerald Split in Half? 200 Feet Were Missing** (66 characters) with the thumbnail WHERE'S THE REST? (words higher)
+
+Why: in 751 search suggestions "wreck" comes up in 246, "what really happened to the edmund fitzgerald" and "what happened to the edmund fitzgerald" together 28 times, "how did the edmund fitzgerald split in half" 10 times; "middle", "missing" and "robot" never. Both titles are true: the film gives the answer (both reports say the middle "disintegrated") and tells both stories of how she broke. On a phone the first 50 letters still show "What Really Happened to the Middle of the Edmund F...". Rivals' titles, 29 December: `research/video-19/data/fitz-year-29-dec.json`.
+
+**The titles before (28 December):**
+
 What Happened to the Middle of the Edmund Fitzgerald
 
 - 52 characters. A phone shows almost all of it. No question mark: the thumbnail has one.
