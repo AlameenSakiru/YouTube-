@@ -4,19 +4,21 @@ Length 25:49 with the 20-second end screen. **Altered content: Yes** (AI voice a
 
 ## Title
 
-We Drained Green Bay. Here's What Was Hidden at the Bottom
+We Drained Lake Michigan's Green Bay. Here's What Was Hidden at the Bottom
 
-Second title for A/B Testing: They Raised a Whole Ship From Green Bay. Where Is She Now?
+Second title for A/B Testing: They Raised a Whole Ship From the Bottom of Lake Michigan. Where Is She?
+
+Why (29 December): "Green Bay" alone means football to YouTube's search box; people type "Lake Michigan" with shipwrecks and "what's at the bottom of Lake Michigan". Of 218 films about drained places the titles with 61 to 75 characters did best (34% over 10,000 views, the others 18%), and so did "at the Bottom" (37% against 19%). "Shipwreck" in the title didn't help (11 films, 1 over 10,000). Numbers: `research/video-20/title-29-dec.md`.
 
 ## Thumbnails (both in A/B Testing)
 
 1. `video-20/thumbnails/thumb-2-still-loaded.jpg`: STILL LOADED, the wreck of the Jennibel on the dry floor and the walker (painting, labelled).
 2. `video-20/thumbnails/thumb-1-what-cut-this.jpg`: WHAT CUT THIS?, the real river bed from NOAA's depths.
 
-## Description (4328 characters)
+## Description (4355 characters)
 
 ```
-In the fall of 1967 a fishing net off Chambers Island took hold of a wooden ship that had been standing on the floor of Green Bay since 1864, with both her masts still up. When we took the water out of the bay, we went to that place first. She isn't there any more.
+In the fall of 1967 a fishing net off Chambers Island took hold of a wooden ship that had been standing at the bottom of Green Bay, an arm of Lake Michigan, since 1864, with both her masts still up. When we took the water out of the bay, we went to that place first. She isn't there any more.
 
 So this film goes for a walk to find out why. It crosses the empty bay on foot, from Death's Door down to the city, in a day and a night in October. On the way there are three ships on one rock, a schooner still full of firewood, a little steamer they called the Egg Harbor Express, a wreck that a girl took for an octopus, and the bed of a river that nobody noticed until the 1920s. The floor under your feet is the real one, from NOAA's depths.
 

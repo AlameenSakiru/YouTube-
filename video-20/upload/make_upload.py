@@ -12,9 +12,11 @@ Length {mm(tl['end'])} with the 20-second end screen. **Altered content: Yes** (
 
 ## Title
 
-We Drained Green Bay. Here's What Was Hidden at the Bottom
+We Drained Lake Michigan's Green Bay. Here's What Was Hidden at the Bottom
 
-Second title for A/B Testing: They Raised a Whole Ship From Green Bay. Where Is She Now?
+Second title for A/B Testing: They Raised a Whole Ship From the Bottom of Lake Michigan. Where Is She?
+
+Why (29 December): "Green Bay" alone means football to YouTube's search box; people type "Lake Michigan" with shipwrecks and "what's at the bottom of Lake Michigan". Of 218 films about drained places the titles with 61 to 75 characters did best (34% over 10,000 views, the others 18%), and so did "at the Bottom" (37% against 19%). "Shipwreck" in the title didn't help (11 films, 1 over 10,000). Numbers: `research/video-20/title-29-dec.md`.
 
 ## Thumbnails (both in A/B Testing)
 
