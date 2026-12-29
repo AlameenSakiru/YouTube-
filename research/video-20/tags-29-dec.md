@@ -16,7 +16,7 @@
 | door county shipwrecks | place 1 for "door county shipwreck" | few and small films stand there |
 | death's door wisconsin | place 1 for "death's door wisconsin" |  |
 | wisconsin shipwreck | place 1 for "wisconsin shipwreck" |  |
-| chambers island | place 2 for "chambers island" | new: where three of our ships lie |
+| chambers island | place 2 for "chambers island" | new: the island beside the Alvin Clark and the Jennibel |
 | green bay lake | place 1 for "green bay lake" | new: people who mean the water, not the football team |
 | le griffon shipwreck | place 1 for "griffon shipwreck" | chapter 3 |
 | the griffin shipwreck | place 1 for "griffin shipwreck" | new: the usual spelling mistake |
