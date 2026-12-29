@@ -28,7 +28,7 @@ They Shut Off Part of Niagara Falls. Then Came the Sprinklers.
 - **Why it is true:** only the American Falls were shut off ("part of"), and the film shows what they found: 46 holes drilled, cracks and joints mapped, solid bedrock up to 65 feet above the pool under the fallen rock, and weak spots (chapters 5 and 6).
 - The last title change was about 02:36 to 04:36 UTC on 21 December; views have been about 1 an hour since 06:36 on the 22nd.
 
-**New title and picture, 29 December (the owner and I together):** Engineers Turned Off Part of Niagara Falls in 1969. Here's What They Found (74 characters), with the owner's thumbnail **5 MONTHS DRY** (`thumb-5-months-dry-owner-1-big-engineers.jpg`). Numbers and reasons: `research/video-15-niagara/title-29-dec.md`.
+**New title and picture, 29 December (the owner and I together):** They Turned Off Part of Niagara Falls in 1969. Here's What They Found (69 characters), with the owner's thumbnail **5 MONTHS DRY** (`thumb-5-months-dry-owner-1-big-engineers.jpg`). Numbers and reasons: `research/video-15-niagara/title-29-dec.md`.
 
 ## Thumbnail
 

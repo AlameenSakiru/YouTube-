@@ -2,9 +2,13 @@
 
 The owner's idea: "What Engineers Found Beneath Niagara Falls in 1969" (50 characters), with a new thumbnail: the bare American Falls, tiny engineers beside huge boulders, 5 MONTHS / DRY.
 
-**Recommended: "Engineers Turned Off Part of Niagara Falls in 1969. Here's What They Found" (74 characters)** with that thumbnail.
+**Final: "They Turned Off Part of Niagara Falls in 1969. Here's What They Found" (69 characters)** with that thumbnail. The owner's second idea, "They Shut Off Part of Niagara Falls in 1969. Here's What They Found", brought "They" instead of "Engineers", which is better; only "Shut" becomes "Turned".
 
-- **"Turned off" is the word that carries this subject.** 14 of the most watched Niagara films of the last year have it (middle 15,956 views), 21 don't (middle 2,752). Searches: YouTube, 29 December, 07:20 UTC.
+- **"They" as the first word:** four films, 480,070, 446,216, 15,262 and 5,398 views. "Engineers" as the first word: one film, 90,705.
+- **"Turned off" against "shut off":** 14 films, middle 15,956 views, against 3 films, middle 5,951 (few films, so only a hint). When people type "when they shut off niagara falls", YouTube itself suggests "turning off niagara falls".
+- First version of this note: "Engineers Turned Off Part of Niagara Falls in 1969. Here's What They Found" (74 characters).
+
+- **"Turned off" is the word that carries this subject.** 14 of the most watched Niagara films of the last year have it (middle 15,956 views), 21 don't (middle 2,752). Searches: YouTube, 29 December, 07:15 UTC.
 - **It is hot now:** "They Turned Off Niagara Falls. Here's What They Found" has 446,216 views in 7 days.
 - **"Part of" stays:** only the American Falls was shut off, the Horseshoe kept flowing. The film says so at the start.
 - **"What they found" is true:** 46 drill holes, bedrock shelves up to 65 feet above the pool, weak spots near Prospect Point, and that the rock pile protects the falls.
