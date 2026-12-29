@@ -22,7 +22,7 @@ Why (29 December): "Green Bay" alone means football to YouTube's search box; peo
 
 ## Thumbnails (both in A/B Testing)
 
-1. `video-20/thumbnails/thumb-3-still-loaded-closer.jpg`: STILL LOADED, the wreck of the Jennibel on the dry floor and the walker (painting, labelled); larger wreck, brighter cordwood, stronger lantern, words in one line (the owner's review, 29 December). First version: `thumb-2-still-loaded.jpg`.
+1. **`video-20/thumbnails/thumb-4-still-loaded-owner.jpg`**: STILL LOADED, the owner's own picture (29 December): the Jennibel on the dry floor, the cordwood in clear light, the walker with the lantern; labelled. Used with both titles in the A/B test. Earlier versions: `thumb-3-still-loaded-closer.jpg`, `thumb-2-still-loaded.jpg`.
 2. `video-20/thumbnails/thumb-1-what-cut-this.jpg`: WHAT CUT THIS?, the real river bed from NOAA's depths.
 
 ## Description ({len(d)} characters)
