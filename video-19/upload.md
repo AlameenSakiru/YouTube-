@@ -21,6 +21,8 @@ What Happened to the Middle of the Edmund Fitzgerald
 
 **The owner's own picture:** `thumbnails/thumb-0-wheres-the-rest-owner-words-higher.jpg`: WHERE'S THE REST? The ship on a blueprint, her middle only drawn in thin lines, a yellow arrow pointing at it. The words don't repeat either title: the picture shows the hole, the title asks what happened to it. The words were moved up a little so that YouTube's time label doesn't cover the question mark; nothing else was changed. No thumbnail of ours has looked like this.
 
+**Second thumbnail for the A/B test (29 December):** `thumb-3-200-feet-missing.jpg`, her bow in the dark with the robot's light, made with `tools/edit/thumb_v19_bow.py`. Use it with the title "What Happened to the Middle of the Edmund Fitzgerald", not with the second title (the same words twice).
+
 **Spares:** `thumb-1-wheres-the-rest.jpg` (the same idea, made from painting 32, a sunny day) and `thumb-2-upside-down.jpg` (her stern with the name on its head).
 
 ## Description
