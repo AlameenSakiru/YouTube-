@@ -14,13 +14,15 @@ Length {mm(tl['end'])} with the 20-second end screen. **Altered content: Yes** (
 
 We Drained Lake Michigan's Green Bay. Here's What Was Hidden at the Bottom
 
-Second title for A/B Testing: They Raised a Whole Ship From the Bottom of Lake Michigan. Where Is She?
+Second title for A/B Testing (the owner's, 29 December): What's Hidden at the Bottom of Lake Michigan's Green Bay?
+
+Spare: They Raised a Whole Ship From the Bottom of Lake Michigan. Where Is She?
 
 Why (29 December): "Green Bay" alone means football to YouTube's search box; people type "Lake Michigan" with shipwrecks and "what's at the bottom of Lake Michigan". Of 218 films about drained places the titles with 61 to 75 characters did best (34% over 10,000 views, the others 18%), and so did "at the Bottom" (37% against 19%). "Shipwreck" in the title didn't help (11 films, 1 over 10,000). Numbers: `research/video-20/title-29-dec.md`.
 
 ## Thumbnails (both in A/B Testing)
 
-1. `video-20/thumbnails/thumb-2-still-loaded.jpg`: STILL LOADED, the wreck of the Jennibel on the dry floor and the walker (painting, labelled).
+1. `video-20/thumbnails/thumb-3-still-loaded-closer.jpg`: STILL LOADED, the wreck of the Jennibel on the dry floor and the walker (painting, labelled); larger wreck, brighter cordwood, stronger lantern, words in one line (the owner's review, 29 December). First version: `thumb-2-still-loaded.jpg`.
 2. `video-20/thumbnails/thumb-1-what-cut-this.jpg`: WHAT CUT THIS?, the real river bed from NOAA's depths.
 
 ## Description ({len(d)} characters)
