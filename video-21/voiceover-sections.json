@@ -6,9 +6,14 @@
  "pronNote": "These are the words an AI voice is most likely to say wrong. If a word comes out wrong, type it the way the last column shows and record that part again.",
  "pron": [
   [
-   "bow, bowsprit",
+   "bow (3 times)",
    "rhymes with cow: the front of a ship",
-   "bough, boughsprit"
+   "bough"
+  ],
+  [
+   "Scourge",
+   "SKURJ, rhymes with urge",
+   "Skurge"
   ],
   [
    "Marquette",
@@ -16,9 +21,14 @@
    "Markett"
   ],
   [
-   "Manitou, Manitowoc",
-   "MAN-ih-too, MAN-ih-tuh-wock",
-   "Mannitoo, Mannitowock"
+   "Manitou",
+   "MAN-ih-too",
+   "Mannitoo"
+  ],
+  [
+   "Manitowoc",
+   "MAN-ih-tuh-wock",
+   "Mannitowock"
   ],
   [
    "Kohler",

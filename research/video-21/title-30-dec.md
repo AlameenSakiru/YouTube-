@@ -3,7 +3,7 @@
 The owner: "before checking into facts / what is the title / let us do the full title research first".
 
 **Title: "Great Lakes Shipwrecks So Perfect Nobody Is Allowed to Touch Them" (65 characters)**
-**Second title for the A/B test: "Five Perfect Ships Lie in the Great Lakes. Nobody Is Allowed to Touch Them" (74 characters)**
+**Second title for the A/B test: "Seven Perfect Ships Lie in the Great Lakes. Nobody Is Allowed to Touch Them" (74 characters)**
 **Thumbnail words: SINCE 1780** (a two-masted warship standing upright on the dark bottom, both masts up, one small light). The words add something that the title doesn't say.
 
 Status: waiting for the owner's yes. Then the facts: the ships are chosen so that the title is true.
@@ -45,7 +45,7 @@ Our own film with "Perfectly Preserved" has 36,944 views. "Still standing" had o
 | Title | Letters | Verdict |
 |---|---|---|
 | **Great Lakes Shipwrecks So Perfect Nobody Is Allowed to Touch Them** | 65 | **First.** The winning shape, a free word, our core, begins with the phrase people type most ("great lakes shipwrecks") |
-| **Five Perfect Ships Lie in the Great Lakes. Nobody Is Allowed to Touch Them** | 74 | **Second, for the A/B test.** The same promise in our own best shape (two short sentences) |
+| **Seven Perfect Ships Lie in the Great Lakes. Nobody Is Allowed to Touch Them** | 74 | **Second, for the A/B test.** The same promise in our own best shape (two short sentences) |
 | Great Lakes Shipwrecks So Guarded Almost Nobody Alive Is Allowed to Touch Them | 78 | Out: a copy, and copies of it fail |
 | Great Lakes Shipwrecks So Lost They Were Only Found by Accident | 63 | Out: used twice this week, and video 20 has just told four of these ships |
 | A Ship Is Still Standing in Every Great Lake. The Last One Is From 1780 | 71 | Out as a title (my first idea): "standing" and a year are weak words. The ship of 1780 goes on the thumbnail |

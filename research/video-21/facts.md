@@ -13,6 +13,7 @@ Source: Great Lakes Shipwreck Historical Society, release of 16 December 2026, h
 - Over 2,000 kegs of black powder; summer gale; he and a teenage crewman pumped by hand for nearly 5 hours; yawl; picked up by the incoming steamer *Selah Chamberlain*. Nobody lost.
 - Upright, both masts, anchor hanging off the side, tiller, hand pump; "still with paint on it"; settled "very gently".
 - Not said: how deep, and what became of the powder.
+- **The steamer that saved the two:** Wisconsin's page and the National Register file of the *Selah Chamberlain* say it too ("rescued the crew of schooner Tom Boy", from a newspaper of 3 August 1880), but they put the loss in Lake Michigan: https://wisconsinshipwrecks.org/Vessel/Details/562 , https://npgallery.nps.gov/GetAsset/70ca09f8-3f67-418b-aa2b-62a55bcfb91d . She sank herself on 13 October 1886 and lies in 87 feet, 2 miles northeast of Sheboygan Point, in the same sanctuary as the *Walter B. Allen*: the bridge from room one to room two.
 - **Guard:** Michigan, Part 761: searching, diving and photographing are free, removing, altering or destroying is a crime: https://www.michigan.gov/egle/faqs/water-resources-protection/shipwrecks and https://www.michigan.gov/egle/about/Organization/Water-Resources/submerged-lands/shipwrecks
 
 ## Room 2. *Walter B. Allen*, Lake Michigan, 16 April 1880
@@ -24,7 +25,7 @@ Sources: National Register file 11000811 (Wisconsin Historical Society's archaeo
 - 170 feet (state page 165), upright, "amazingly intact"; "there are few schooners on the bottom of the Great Lakes more intact than this one" (state page). Steam pump on its four-wheeled cart, pipes still leading into the hull.
 - Found 1975 by recreational divers. Remaining anchor: "It appears that the remaining anchor was removed by divers, who cut the anchor chain". Wheel: removed by divers in the late 1970s, on display at the American Club at Kohler. Three stars on the transom, 0.7 feet wide: "The star on the starboard side has been removed by looters." Capstan in the Smithsonian (state page only).
 - **Masts:** the state page says that both stand; the National Register file says the mainmast "has toppled" and lies across the port rail, the foremast stands 59 feet. No cause given. The film uses the file.
-- **Guard:** Wisconsin Shipwreck Coast National Marine Sanctuary, 2021, 36 known wrecks, 962 square miles. 15 CFR 922.213: no "moving, removing, recovering, altering, destroying, possessing, or otherwise injuring", no "grappling into or anchoring on shipwreck sites" (https://www.govinfo.gov/content/pkg/CFR-2024-title15-vol3/xml/CFR-2024-title15-vol3-sec922-213.xml).
+- **Guard:** Wisconsin Shipwreck Coast National Marine Sanctuary, 2021, 36 known wrecks, 962 square miles. 15 CFR 922.213: no "moving, removing, recovering, altering, destroying, possessing, or otherwise injuring", no "grappling into or anchoring on shipwreck sites" (**put on hold until 1 October 2024, its start is not proven: not in the film**) (https://www.govinfo.gov/content/pkg/CFR-2024-title15-vol3/xml/CFR-2024-title15-vol3-sec922-213.xml).
 
 ## Room 3. *Cornelia B. Windiate*, Lake Huron, November 1875
 
@@ -45,6 +46,8 @@ Source: US Court of Appeals, Second Circuit, Northeast Research, LLC v. One Ship
 - *Caledonia*: built 1799, fur trade, armed by the British, captured, used by Perry in 1813; sold 1815 to two men of Erie, Pennsylvania, renamed *General Wayne*, last mentioned in 1818.
 - The state: a "nameless 1830s schooner that sank carrying grain"; reported length of the *General Wayne* 56 feet, "nearly 20 feet shorter" than the wreck.
 - One descendant (great-great-great-granddaughter) signed over her share; a descendant of the other man refused.
+- Why nobody ever looked for her, according to the company: both owners were active against slavery, and she may have been carrying people to freedom in Canada when she sank. The judges: "bald speculation".
+- New York's own law (Education Law, section 233, note 5 of the decision): nobody may "investigate, excavate, remove, injure, appropriate or destroy" without written permission.
 - Panel of three judges: abandoned "even assuming" she is the *General Wayne*: "utterly forgotten and undisturbed, for at least 150 years". Title to New York under the Abandoned Shipwreck Act (28 April 1988, https://www.govinfo.gov/content/pkg/USCODE-2024-title43/html/USCODE-2024-title43-chap39.htm). No salvage award.
 
 ## Room 5. *Scourge* and *Hamilton*, Lake Ontario, 8 August 1813
@@ -52,9 +55,10 @@ Source: US Court of Appeals, Second Circuit, Northeast Research, LLC v. One Ship
 Sources: "Ned Myers; or, A Life Before the Mast", edited by James Fenimore Cooper, 1843, chapters V and VI, https://www.gutenberg.org/ebooks/9788 (public domain); Parks Canada, https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=411 and https://parks.canada.ca/culture/arch/proj/page8 ; Canadian Geographic, https://canadiangeographic.ca/?p=11244 .
 
 - Ned: "a lovely evening, not a cloud visible, and the lake being as smooth as a looking-glass"; "we could almost count their ports"; ten guns; "on account of the craft's being so tender"; the rug "that you pinned at Little York" (Toronto); "this is nothing; we're neither pepper nor salt"; less than a minute; "I could not swim a stroke"; the boat he had tied up himself; pulled in three men, then Tom Goldsmith, then three more; Trant (an Irishman): "That's no news at all! for I have picked up twelve". Saved: 8 + 4 + 4 = 16.
+- Trant: "His religion was to hate an Englishman"; first the boat with the lantern, then the grog. The boat had been tied by Ned; "some one on board must have cast off this painter".
 - Lost: "over 50" (Parks Canada), 53 (Canadian Geographic); Ned thought near a hundred were on board. The film says more than fifty.
 - Found 1973 by a dentist from St. Catharines (Canadian Geographic); 90 metres (300 feet), upright, "intact", "near-pristine"; cannons on the deck of the *Hamilton*; figurehead on the *Scourge*, under mussels; one mast of the *Hamilton* standing in 2009 and 2013: **never say that all masts stand.** Visitors: Cousteau 1980, Ballard 1990. Owner: City of Hamilton.
-- **Guard:** Ontario Regulation 11/06: 750 metres (the *Edmund Fitzgerald*: 500), the only two sites in it, https://www.ontario.ca/laws/regulation/r06011 . Ontario Heritage Act 48 (1) 3: no diving, no submersible, no survey device "including a side scan sonar or a camera" without a licence; 69 (3): up to $1,000,000 (3,000,000 later, not in force on 30 December), https://www.ontario.ca/laws/statute/90o18
+- **Guard:** Ontario Regulation 11/06: 750 metres (the *Edmund Fitzgerald*: 500), the only two sites in it, https://www.ontario.ca/laws/regulation/r06011 . Ontario Heritage Act 48 (1) 3: no diving, no submersible, no survey device "including a side scan sonar or a camera" without a licence; 69 (3): up to $1,000,000 (3,000,000 later, not in force on 30 December), https://www.ontario.ca/laws/statute/90o18 . The 750 metres cover diving and robots; sonar and cameras are forbidden within 500. Consolidated text checked on 30 December: "No amendments", still only these two sites
 
 ## Room 6. *HMS Ontario*, Lake Ontario, 31 October 1780
 
@@ -64,6 +68,8 @@ Sources: the finders, 13 June 2008, https://www.shipwreckworld.com/articles/ship
 - "oldest confirmed shipwreck" in the Great Lakes (Sea Grant). 22 guns; launched 10 May 1780 on Carleton Island; "biggest British ship on the Great Lakes at the time", never saw battle (AP); boats, hats, blankets, compasses ashore 30 miles east of Fort Niagara; sails adrift; kept secret from Washington's troops (AP).
 - People: official record 74 + 9 + 4 + 1 = 88, no prisoners; a private letter: about 120 with about 30 American prisoners.
 - Search: begun 35 years before; new partner in 2002; three years, over 200 square miles; plans from British and Canadian archives. "If it wasn't for the zebra mussels, she looks like she only sunk last week" (the author of a book on her).
+
+- Around her: carved scroll at the bow; one anchor in place, one fallen beside her; many belaying pins in the rails; a small cannon under the tiller; hatch covers gone, silt inside. Payroll stories in older books; the finders don't believe them (the money would have come from Carleton Island, not from Fort Niagara). "Kept secret to protect it from looters" (*Archaeology*). AP says up to 130 people.
 
 ## The empty stand. *Alvin Clark*
 
