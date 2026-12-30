@@ -1,0 +1,2212 @@
+[
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "about five hundred feet down",
+  "desc": "pic; file=001; z=1.55>1.10; fy=.46; dim=.05; soft=.55; lamp=.9; beam=.10,.72,.30@0|.30,.60,.34@2.2|.50,.44,.46@~seven_windows-.4; run=0>500,feet down@.1-~lake_ontario",
+  "optional": false,
+  "gid": "G01",
+  "word": 0
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "it was june of two",
+  "desc": "pic; file=002; z=1.02>1.10; cap=June 2008@.3",
+  "optional": false,
+  "gid": "G02",
+  "word": 22
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "they'd seen a longboat go",
+  "desc": "pic; file=003; z=1.04>1.12; dim=.22; beam=.30,.62,.46@0|.46,.60,.46@1.6",
+  "optional": false,
+  "gid": "G03",
+  "word": 43
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "and then a rudder and",
+  "desc": "pic; file=001; z=1.30>1.22; fy=.60; fy2=.46; dim=.16; beam=.50,.84,.30@0|.18,.44,.34@~now_the_lights+.4|.80,.44,.34@~of_a_warship+.2",
+  "optional": false,
+  "gid": "G04",
+  "word": 49
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "she'd been down there since",
+  "desc": "pic; file=001; z=1.60>1.85; fx=.46; fy=.42; big=1780; bz=200; bs=~seventeen_eighty; by=930; bc=b",
+  "optional": false,
+  "gid": "G05",
+  "word": 65
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "she was leaning over to",
+  "desc": "pic; file=004; z=1.02>1.12; dim=.28; beam=.50,.72,.42@0|.50,.40,.44@~both_her_masts|.52,.16,.40@~tops_of_them; run=0>70,feet@~more_than-~seventy_feet+.5@110,900",
+  "optional": false,
+  "gid": "G06",
+  "word": 80
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "they could see cannons and",
+  "desc": "pic; file=005; z=1.10>1.22; dim=.22; beam=.46,.62,.36@0|.72,.42,.26@~her_bell",
+  "optional": false,
+  "gid": "G07",
+  "word": 105
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "she was hms ontario the",
+  "desc": "pic; file=006; z=1.02>1.12; plate=HMS Ontario^Lost 31 October 1780@~hms_ontario",
+  "optional": false,
+  "gid": "G08",
+  "word": 112
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "her finders call her the",
+  "desc": "pic; file=004; z=1.30>1.42; fy=.44; big=The oldest|confirmed shipwreck|in the Great Lakes; bz=96; bs=~the_oldest; bx=1810; bal=r; by=720; sub=as her finders say; sz=46; ss=~the_oldest+1.2",
+  "optional": false,
+  "gid": "G09",
+  "word": 130
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "one of the two engineers",
+  "desc": "pic; file=002; z=1.28>1.42; fy=.45; big=35 years; bz=170; bs=~thirty_five; bc=b; by=900",
+  "optional": false,
+  "gid": "G10",
+  "word": 142
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "they came home with more",
+  "desc": "pic; file=003; z=1.40>1.30; dim=.30; beam=.55,.50,.60@0; big=80 minutes of film; bz=112; bs=~eighty_minutes; by=900",
+  "optional": false,
+  "gid": "G11",
+  "word": 157
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "and they told the newspapers",
+  "desc": "plan; real=1; v=43.62,-77.9,5.4 > 43.50,-78.25,3.9; c1=9; notag=0; big=Where is she?; bs=~except_where; be=~off_the_southern; bz=140; by=330; bx=960; bal=c; fog=43.44/-78.95,43.50/-78.4,43.42/-77.72@~southern_shore; labs=^Lake Ontario,43.78/-77.9,.2,0,0,74|Niagara,niagara,~niagara_and,-20,62,56|Rochester,rochester,~rochester,0,72,56",
+  "optional": false,
+  "gid": "G12",
+  "word": 167
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "that was more than eighteen",
+  "desc": "pic; file=009; z=1.02>1.12; big=18 years; bz=130; bs=~eighteen_years; by=900",
+  "optional": false,
+  "gid": "G13",
+  "word": 198
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "there are other ships like",
+  "desc": "plan; nums=-9; ships=47.05/-87.6@~other_ships|43.7/-87.1@~other_ships+.3|44.7/-82.6@~other_ships+.6@3|42.3/-81.3@~other_ships+.9|43.72/-78.9@~other_ships+1.2|43.55/-79.35@~other_ships+1.4|43.75/-77.4@~other_ships+1.7; ss=.42; big=Not so much as a nail; bs=~so_much_as; bz=100; by=1000; bx=1830; bal=r",
+  "optional": false,
+  "gid": "G14",
+  "word": 215
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "they stand on the bottom",
+  "desc": "mosaic; x=.90>.36; zoom=1.05",
+  "optional": false,
+  "gid": "G15",
+  "word": 242
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "you'd expect to find a",
+  "desc": "pic; file=007; z=1.02>1.12; dim=.34; beam=.62,.18,.34@0|.60,.40,.46@~every_one|.30,.62,.36@~a_ticket_booth-.4; full=~a_ticket_booth+.5",
+  "optional": false,
+  "gid": "G16",
+  "word": 252
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "what they've got instead is",
+  "desc": "pic; file=008; z=1.03>1.12",
+  "optional": false,
+  "gid": "G17",
+  "word": 269
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "one of the ships was",
+  "desc": "pic; file=035; z=1.02>1.12",
+  "optional": false,
+  "gid": "G18",
+  "word": 275
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "two of them have a",
+  "desc": "rope; s1=~have_a_circle; s2=99; s3=99; big=up to $1,000,000; bs=~a_million; bx=1130; by=760; bz=92; bc=b",
+  "optional": false,
+  "gid": "G19",
+  "word": 291
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "and hms ontario has two",
+  "desc": "pic; file=009; z=1.30>1.42; fy=.55",
+  "optional": false,
+  "gid": "G20",
+  "word": 313
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "this film is about those",
+  "desc": "pic; file=010; z=1.02>1.16; dim=.30; beam=.50,.70,.40@0|.50,.42,.50@2.4; full=3.4",
+  "optional": false,
+  "gid": "G21",
+  "word": 325
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "so let's say that the",
+  "desc": "pic; file=010; z=1.10>1.26; dim=.34; beam=.24,.50,.46@.3|.76,.50,.46@~is_a_museum+.6",
+  "optional": false,
+  "gid": "G22",
+  "word": 0
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the sign in every",
+  "desc": "flip; file=010; p=Do not touch@~do_not_touch-.2; y=540",
+  "optional": false,
+  "gid": "G23",
+  "word": 13
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "there are six rooms and",
+  "desc": "plan; nums=~six_rooms-.2; ns=.22; room=1@~the_farther_in|2@~the_farther_in+.7|3@~the_farther_in+1.4|4@~the_farther_in+2.1|5@~the_farther_in+2.8",
+  "optional": false,
+  "gid": "G24",
+  "word": 23
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "one of the rooms has",
+  "desc": "pic; file=032; z=1.03>1.12",
+  "optional": false,
+  "gid": "G25",
+  "word": 47
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "in another one a sailor",
+  "desc": "pic; file=011; z=1.03>1.14; dim=.30; beam=.46,.62,.42@0; full=~he_can't_swim",
+  "optional": false,
+  "gid": "G26",
+  "word": 57
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the last room isn't",
+  "desc": "plan; nums=-9; v=44.6,-81.8,14 > 43.70,-78.4,6.4; c1=2.6; six=~isn't_on; room=6@~isn't_on+1.2",
+  "optional": false,
+  "gid": "G27",
+  "word": 71
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "just inside the entrance there's",
+  "desc": "pic; file=012; z=1.02>1.12; dim=.24; beam=.50,.86,.40@0|.50,.56,.50@~an_empty_stand",
+  "optional": false,
+  "gid": "G28",
+  "word": 79
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "it belongs to a ship",
+  "desc": "pic; file=012; z=1.26>1.40; fy=.62",
+  "optional": false,
+  "gid": "G29",
+  "word": 87
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "most ships on our wall",
+  "desc": "atlas; dots=~a_solid_dot-.6; me=~hms_ontario; qr=~the_map_and",
+  "optional": false,
+  "gid": "G30",
+  "word": 105
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "room one is lake superior",
+  "desc": "pic; file=013; z=1.02>1.14; dim=.24; beam=.50,.55,.44@0|.42,.58,.30@~still_paint; plate=Room one^Lake Superior@.3-4.6@tl",
+  "optional": false,
+  "gid": "G31",
+  "word": 0
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the great lakes shipwreck historical",
+  "desc": "pic; file=013; z=1.36>1.46; fx=.46; fy=.46; plate=First shown^December 2026@~middle_of_december@bl",
+  "optional": false,
+  "gid": "G32",
+  "word": 20
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the year before it had",
+  "desc": "plan; real=1; v=47.2,-87.2,6.6 > 46.75,-87.3,3.6; labs=Marquette,marquette,~marquette-.2,-24,58,58|^Lake Superior,47.35/-87.3,.1,0,0,70; grid=46.62,-87.32,46.86,-86.75@~with_a_sonar-~an_air_force+2; cap=2025@.2",
+  "optional": false,
+  "gid": "G33",
+  "word": 39
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "looking for an air force",
+  "desc": "pic; file=014; z=1.03>1.14; dim=.40; beam=.50,.50,.60@0|.52,.18,.36@~air_force_jet; full=~went_down; big=Lost in 1962; bs=~nineteen_sixty; bz=100",
+  "optional": false,
+  "gid": "G34",
+  "word": 53
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "on the second day the",
+  "desc": "sonar; look=1; s1=~something_like; cap=Day two@.2",
+  "optional": false,
+  "gid": "G35",
+  "word": 66
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the third day was dead",
+  "desc": "sonar; look=2; s1=~a_little_ship; cap=Day three@.2; go=40",
+  "optional": false,
+  "gid": "G36",
+  "word": 86
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "she was sitting upright with",
+  "desc": "pic; file=013; z=1.12>1.24; fy=.42; dim=.26; beam=.50,.60,.42@0|.50,.24,.40@~both_her_masts|.80,.46,.28@~on_her_bowsprit",
+  "optional": false,
+  "gid": "G37",
+  "word": 100
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "they never did find the",
+  "desc": "pic; file=014; z=1.44>1.58; fx=.52; fy=.24",
+  "optional": false,
+  "gid": "G38",
+  "word": 116
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "she was the tom boy",
+  "desc": "flip; file=013; p=Tom Boy^50 feet \u00b7 lost 1 August 1880@.1; y=560",
+  "optional": false,
+  "gid": "G39",
+  "word": 122
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "and she'd belonged to a",
+  "desc": "pic; file=015; z=1.04>1.14; fx=.46",
+  "optional": false,
+  "gid": "G40",
+  "word": 130
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "martin daniels was born at",
+  "desc": "tally; s1=~society_counts; gap=.22; top=Martin Daniels; sub=shipwrecks, and then this one",
+  "optional": false,
+  "gid": "G41",
+  "word": 144
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "in the end he came",
+  "desc": "pic; file=015; z=1.22>1.34; fx=.58; fy=.60",
+  "optional": false,
+  "gid": "G42",
+  "word": 170
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "he carried it from marquette",
+  "desc": "plan; real=1; v=47.5,-87.7,10 > 47.4,-87.6,8.6; way=marquette,46.9/-87.1,47.6/-87.4,47.48/-87.9@.3-3@ship2|marquette,46.75/-86.8,46.5/-86.0,46.65/-85.3@1.2-4@dash; labs=Marquette,marquette,.1,-20,56,54|^the mines,47.15/-88.75,~the_mines,0,0,60",
+  "optional": false,
+  "gid": "G43",
+  "word": 182
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "on the first of august",
+  "desc": "pic; file=016; z=1.02>1.12; cap=1 August 1880@.2; big=2,000 kegs of gunpowder; bs=~two_thousand; bz=96; by=890",
+  "optional": false,
+  "gid": "G44",
+  "word": 193
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the crew was daniels and",
+  "desc": "pic; file=016; z=1.24>1.36; fy=.55; dim=.32; beam=.46,.52,.40@0|.52,.52,.30@~one_hand_pump",
+  "optional": false,
+  "gid": "G45",
+  "word": 217
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "they worked it for nearly",
+  "desc": "pic; file=016; z=1.60>1.80; fx=.52; fy=.52; big=5 hours; bz=170; bs=~five_hours; bc=b",
+  "optional": false,
+  "gid": "G46",
+  "word": 235
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "then they got into the",
+  "desc": "pic; file=017; z=1.02>1.13; dim=.36; beam=.34,.62,.38@0|.70,.42,.42@~a_steamer|.20,.34,.30@~the_tom_boy",
+  "optional": false,
+  "gid": "G47",
+  "word": 242
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "within a month daniels had",
+  "desc": "pic; file=015; z=1.40>1.24; fx=.34; fy=.55; big=A month later; bs=.3; bz=92",
+  "optional": false,
+  "gid": "G48",
+  "word": 269
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "it's almost like a big",
+  "desc": "pic; file=018; z=1.02>1.16; plate=The shipwreck society^to Wisconsin Public Radio@~somebody_from",
+  "optional": false,
+  "gid": "G49",
+  "word": 289
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "some of her planks have",
+  "desc": "pic; file=019; z=1.02>1.12; dim=.20; beam=.30,.66,.36@0|.36,.42,.36@~the_tiller",
+  "optional": false,
+  "gid": "G50",
+  "word": 317
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "and an anchor hanging off",
+  "desc": "pic; file=013; z=1.75>1.90; fx=.66; fy=.60; dim=.25; beam=.66,.60,.28@0",
+  "optional": false,
+  "gid": "G51",
+  "word": 337
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "and that pump the guard",
+  "desc": "pic; file=019; z=1.44>1.60; fx=.62; fy=.46; dim=.16; beam=.62,.46,.30@0",
+  "optional": false,
+  "gid": "G52",
+  "word": 344
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the guard in this room",
+  "desc": "pic; file=008; z=1.16>1.28; fx=.46; plate=Guard^the law of Michigan@~the_law",
+  "optional": false,
+  "gid": "G53",
+  "word": 347
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "you may search for ships",
+  "desc": "sign; head=The law of the State of Michigan; i=+Search for ships@~search_for|+Dive to them@~dive_to_them|+Take their picture@~take_their|-Break or take anything@~break_anything; foot=without a permit, that is a crime@~that's_a_crime",
+  "optional": false,
+  "gid": "G54",
+  "word": 365
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the gunpowder is still",
+  "desc": "pic; file=020; z=1.02>1.20; dim=.10; soft=.5; beam=.50,.40,.24@0|.50,.56,.40@~still_in_her",
+  "optional": false,
+  "gid": "G55",
+  "word": 396
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "the steamer that picked those",
+  "desc": "pic; file=017; z=1.40>1.52; fx=.72; fy=.44",
+  "optional": false,
+  "gid": "G56",
+  "word": 0
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "is lying in room two",
+  "desc": "plan; nums=-9; v=45.42,-84.1,22.6 > 44.9,-86.0,15; c1=5; room=1@-9|2@.5; way=in12@0-2.6@walk; labs=the steamer,43.80/-87.45,~herself_now-.6,30,-40,54",
+  "optional": false,
+  "gid": "G57",
+  "word": 7
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "the ship we've come to",
+  "desc": "pic; file=021; z=1.02>1.10; dim=.24; beam=.30,.60,.42@0|.60,.55,.50@1.4; full=2.6; plate=Walter B. Allen^Lost 16 April 1880@~walter_b",
+  "optional": false,
+  "gid": "G58",
+  "word": 28
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "in april of that same",
+  "desc": "plan; real=1; v=43.6,-86.9,7.4 > 44.2,-86.8,5.4; way=chicago,42.9/-87.3,44.2/-86.7,manitou@~from_chicago-~put_her_on+.8@ship2; labs=Chicago,chicago,.2,-20,60,54|South Manitou Island,manitou,~south_manitou-.3,34,-24,54|^Lake Michigan,43.0/-87.0,.1,0,0,60; cap=April 1880@.2",
+  "optional": false,
+  "gid": "G59",
+  "word": 39
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "a tug came out set",
+  "desc": "pic; file=022; z=1.02>1.12; dim=.42; beam=.30,.54,.40@0|.66,.50,.34@~a_steam_pump; full=~in_tow",
+  "optional": false,
+  "gid": "G60",
+  "word": 71
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "they were just past manitowoc",
+  "desc": "plan; real=1; v=44.35,-87.0,4.8 > 44.15,-87.3,3.6; way=manitou,44.75/-86.6,44.35/-87.1,44.0/-87.42@.1-3.4@ship2; labs=Manitowoc,manitowoc,~manitowoc-.2,-24,14,58|South Manitou Island,manitou,.1,-26,-22,46",
+  "optional": false,
+  "gid": "G61",
+  "word": 87
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the waves came over",
+  "desc": "pic; file=023; z=1.02>1.16; splash=.2",
+  "optional": false,
+  "gid": "G62",
+  "word": 98
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "the tug had to come",
+  "desc": "pic; file=024; z=1.02>1.10; big=5 times; bz=170; bs=~five_times; bc=b",
+  "optional": false,
+  "gid": "G63",
+  "word": 113
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "less than twenty minutes later",
+  "desc": "pic; file=024; z=1.24>1.40; fx=.60; fy=.55; white=~it_was_snowing-~say_exactly+1.2",
+  "optional": false,
+  "gid": "G64",
+  "word": 127
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "she landed on her keel",
+  "desc": "pic; file=021; z=1.10>1.22; fy=.55; run=0>170,feet down@.3-~seventy_feet+.4; dim=.36; beam=.50,.60,.55@0",
+  "optional": false,
+  "gid": "G65",
+  "word": 148
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the state of wisconsin",
+  "desc": "say; file=021; q=\u201cthere are few schooners|on the bottom of the Great Lakes@~on_the_bottom|more intact than this one\u201d@~more_intact; who=Wisconsin Historical Society; sz=82",
+  "optional": false,
+  "gid": "G66",
+  "word": 162
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "the steam pump is on",
+  "desc": "pic; file=025; z=1.02>1.12; dim=.24; beam=.50,.46,.38@0|.50,.70,.34@~four_wheels|.74,.62,.34@~its_pipes",
+  "optional": false,
+  "gid": "G67",
+  "word": 181
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "divers found her in nineteen",
+  "desc": "pic; file=021; z=1.34>1.44; fx=.40; fy=.55; big=1975; bz=170; bs=~nineteen_seventy; bc=b",
+  "optional": false,
+  "gid": "G68",
+  "word": 203
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "the archaeologists who measured her",
+  "desc": "pic; file=021; z=1.50>1.36; fx=.62; fy=.60; dim=.30; beam=.40,.62,.32@0|.74,.62,.32@~got_off_lightly; cap=The report of 2010@.3",
+  "optional": false,
+  "gid": "G69",
+  "word": 221
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "her last anchor is gone",
+  "desc": "pic; file=026; z=1.02>1.16; dim=.16; beam=.46,.40,.30@0|.52,.62,.32@~cut_the_chain",
+  "optional": false,
+  "gid": "G70",
+  "word": 239
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "her wheel went up in",
+  "desc": "pic; file=027; z=1.10>1.02; dim=.50; beam=.50,.40,.44@0; full=2.4; plate=Kohler, Wisconsin@~kohler@br",
+  "optional": false,
+  "gid": "G71",
+  "word": 252
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "one of her masts was",
+  "desc": "pic; file=021; z=1.44>1.56; fx=.60; fy=.50; dim=.20; beam=.60,.52,.34@0",
+  "optional": false,
+  "gid": "G72",
+  "word": 273
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "and there used to be",
+  "desc": "pic; file=028; z=1.16>1.04; dim=.14; beam=.28,.42,.24@.2|.50,.42,.24@~across_her_stern|.72,.42,.24@~eight_inches",
+  "optional": false,
+  "gid": "G73",
+  "word": 298
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "there are two left",
+  "desc": "pic; file=028; z=1.34>1.50; fx=.68; fy=.44; dim=.10; beam=.72,.42,.26@0",
+  "optional": false,
+  "gid": "G74",
+  "word": 313
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "she has a guard now",
+  "desc": "plan; real=1; v=43.9,-86.9,4.6 > 43.85,-87.2,3.4; fog=43.36/-87.72,43.75/-87.52,44.18/-87.36@~national_sanctuary-.6@.55; labs=Manitowoc,manitowoc,.2,-24,14,50|Sheboygan,sheboygan,.3,-24,14,50; note=National sanctuary^since 2021@~national_sanctuary@1100,220; big=36 wrecks; bs=~thirty_six; bz=120; bx=1810; bal=r; by=880",
+  "optional": false,
+  "gid": "G75",
+  "word": 317
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "if you're good enough to",
+  "desc": "sign; file=021; head=Wisconsin Shipwreck Coast^National Marine Sanctuary; i=+Dive down and look at her@~go_down|-Everything else@~that's_all; sz=74",
+  "optional": false,
+  "gid": "G76",
+  "word": 343
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "the ship in room three",
+  "desc": "plan; nums=-9; v=45.3,-84.5,15 > 45.2,-84.5,13.6; ships=44.4/-86.75@.2@3; room=3@.1|2@~in_room_two; big=?; bz=300; bs=~supposed_to; bx=1180; by=470; bal=c",
+  "optional": false,
+  "gid": "G77",
+  "word": 0
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "in the last days of",
+  "desc": "pic; file=029; z=1.02>1.13; plate=Cornelia B. Windiate^Milwaukee, November 1875@~cornelia",
+  "optional": false,
+  "gid": "G78",
+  "word": 12
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "she was built to carry",
+  "desc": "grain; s1=~thousand_bushels; s2=~twenty_one",
+  "optional": false,
+  "gid": "G79",
+  "word": 36
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "it was bitterly cold and",
+  "desc": "pic; file=030; z=1.02>1.10",
+  "optional": false,
+  "gid": "G80",
+  "word": 59
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "to get to buffalo she",
+  "desc": "plan; nums=-9; v=44.9,-84.4,15.5; way=milwaukee,44.3/-87.0,45.55/-85.8,straits@.6-~straits_of+.3@ship3|straits,45.5/-83.6,44.4/-82.6,43.3/-82.25,porthuron@~come_down-~through_lake_huron+.6@dash; labs=Milwaukee,milwaukee,.1,-24,14,50|Buffalo,buffalo,.3,26,34,50|the straits,straits,~straits_of,20,-44,46; ss=.62",
+  "optional": false,
+  "gid": "G81",
+  "word": 68
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "she never got there and",
+  "desc": "plan; nums=-9; v=44.8,-84.4,14.4 > 44.7,-85.2,11; room=2@~few_people; ships=44.2/-86.95@.1@3; labs=^somewhere here?,43.35/-87.0,~few_people+.8,0,0,58; ss=.62",
+  "optional": false,
+  "gid": "G82",
+  "word": 98
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "in nineteen eighty six divers",
+  "desc": "plan; real=1; v=45.4,-83.4,5.2 > 45.38,-83.3,3.6; ring=presque,~divers_found+.4,60; labs=Presque Isle,45.35/-83.48,~off_presque,-24,16,60|^Lake Huron,45.05/-82.7,.1,0,0,66; cap=1986@.2",
+  "optional": false,
+  "gid": "G83",
+  "word": 114
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "she was standing upright in",
+  "desc": "mosaic; x=.10>.80; zoom=1.0; m1=~masts_still-.3; m2=~masts_still+.5; m3=~masts_still+1.3; cap=180 feet down@~a_hundred_and-6",
+  "optional": false,
+  "gid": "G84",
+  "word": 125
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "as if she'd come in",
+  "desc": "pic; file=031; z=1.02>1.12",
+  "optional": false,
+  "gid": "G85",
+  "word": 142
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "that's lake huron for more",
+  "desc": "plan; nums=-9; v=45.3,-84.5,14 > 45.2,-84.0,12; room=3@0; ships=45.15/-83.0@-1@3; ss=.70; big=110 years; bz=130; bs=~a_hundred_and; bx=1810; bal=r; by=900",
+  "optional": false,
+  "gid": "G86",
+  "word": 150
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "what happened to her is",
+  "desc": "pic; file=031; z=1.24>1.36; fy=.48; dim=.22; beam=.30,.50,.40@0|.66,.46,.40@2",
+  "optional": false,
+  "gid": "G87",
+  "word": 167
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "the sanctuary that looks after",
+  "desc": "pic; file=030; z=1.14>1.24; fx=.56",
+  "optional": false,
+  "gid": "G88",
+  "word": 174
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "in that kind of cold",
+  "desc": "pic; file=030; z=1.50>1.66; fx=.70; fy=.44",
+  "optional": false,
+  "gid": "G89",
+  "word": 187
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "until the ship won't do",
+  "desc": "mosaic; x=.10>.06; zoom=2.1>2.3; wheel=~what_the_wheel",
+  "optional": false,
+  "gid": "G90",
+  "word": 201
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "all nine of them were",
+  "desc": "pic; file=031; z=1.40>1.52; fx=.40; fy=.66; dim=.16; beam=.50,.40,.36@0|.24,.80,.24@~their_boat",
+  "optional": false,
+  "gid": "G91",
+  "word": 213
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "the guard here is another",
+  "desc": "pic; file=008; z=1.30>1.40; fx=.44; plate=The oldest sanctuary^on the Great Lakes@~the_oldest",
+  "optional": false,
+  "gid": "G92",
+  "word": 228
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "you may not recover any",
+  "desc": "sign; head=Thunder Bay^National Marine Sanctuary; i=-Recover any part@~not_recover|-Alter it@~alter_it|-Destroy it@~destroy_it|-Possess it@~possess_it|-Try@~not_try; sz=64",
+  "optional": false,
+  "gid": "G93",
+  "word": 249
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "the boat stays where it",
+  "desc": "pic; file=031; z=1.90>2.10; fx=.24; fy=.80; dim=.18; beam=.24,.80,.26@0",
+  "optional": false,
+  "gid": "G94",
+  "word": 271
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "there's a judge at the",
+  "desc": "pic; file=032; z=1.02>1.12; dim=.30; beam=.50,.60,.42@0",
+  "optional": false,
+  "gid": "G95",
+  "word": 0
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "this is lake erie and",
+  "desc": "pic; file=033; z=1.04>1.16; dim=.14; beam=.20,.50,.36@0|.60,.46,.40@~has_no_name-.4; plate=Room four^Lake Erie@.2-3@tl",
+  "optional": false,
+  "gid": "G96",
+  "word": 9
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "in two thousand three a",
+  "desc": "plan; real=1; v=42.5,-80.4,6.4 > 42.6,-79.8,4.2; labs=Dunkirk,dunkirk,~dunkirk-.2,20,62,58|Buffalo,buffalo,.3,24,10,50|^Lake Erie,42.25/-81.4,.1,0,0,66; grid=42.50,-79.95,42.68,-79.35@.5-4; cap=2003@.2",
+  "optional": false,
+  "gid": "G97",
+  "word": 21
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "and his robot found him",
+  "desc": "pic; file=033; z=1.20>1.34; fx=.60; dim=.10; soft=.55; beam=.92,.66,.20@0|.58,.50,.50@1.4",
+  "optional": false,
+  "gid": "G98",
+  "word": 36
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "she was standing in a",
+  "desc": "pic; file=033; z=1.02>1.10; run=0>170,feet@.2-~seventy_feet+.3; re=~with_the_tops; big=100 feet above her masts; bz=88; bs=~a_hundred_feet; by=250; bx=1810; bal=r",
+  "optional": false,
+  "gid": "G99",
+  "word": 44
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "down there it stays as",
+  "desc": "pic; file=034; z=1.02>1.12; big=37 \u00b0F; bz=150; bs=~of_a_refrigerator; bc=b; bx=1810; bal=r",
+  "optional": false,
+  "gid": "G100",
+  "word": 68
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "he started a company and",
+  "desc": "pic; file=035; z=1.02>1.10; plate=Arrested^August 2004@~had_her_arrested",
+  "optional": false,
+  "gid": "G101",
+  "word": 80
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "that really is the word",
+  "desc": "pic; file=035; z=1.26>1.40; fx=.52; fy=.44",
+  "optional": false,
+  "gid": "G102",
+  "word": 95
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the case was called northeast",
+  "desc": "doc; z=.62>1.02; y=.40; y2=.458; c0=.6; c1=3.4; hl=.355,.340,.29,.020@~northeast_research|.125,.444,.75,.0205@~one_shipwrecked|.125,.4645,.75,.0205@~one_shipwrecked+.7",
+  "optional": false,
+  "gid": "G103",
+  "word": 115
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "new york told the court",
+  "desc": "doc; z=.98>1.06; y=.60; hl=.39,.592,.22,.022@~state_property-1.2",
+  "optional": false,
+  "gid": "G104",
+  "word": 125
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the company said that it",
+  "desc": "pic; file=012; z=1.10>1.22; dim=.30; beam=.50,.58,.52@0",
+  "optional": false,
+  "gid": "G105",
+  "word": 136
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "first it had to find",
+  "desc": "pic; file=033; z=1.50>1.66; fx=.52; fy=.56; dim=.12; beam=.36,.56,.26@0|.60,.56,.26@~on_her_anywhere",
+  "optional": false,
+  "gid": "G106",
+  "word": 156
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "so the divers went through",
+  "desc": "pic; file=036; z=1.02>1.10; dim=.26; beam=.20,.55,.34@0|.40,.50,.40@1.2",
+  "optional": false,
+  "gid": "G107",
+  "word": 172
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "she had wheat and barley",
+  "desc": "pic; file=036; z=1.16>1.26; dim=.20; beam=.18,.48,.28@0|.36,.60,.26@~hickory_nuts",
+  "optional": false,
+  "gid": "G108",
+  "word": 179
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the archaeologists said that",
+  "desc": "pic; file=037; z=1.02>1.14; big=Whiskey; bz=150; bs=~whiskey-.2; bc=b",
+  "optional": false,
+  "gid": "G109",
+  "word": 194
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "there were watches and brass",
+  "desc": "pic; file=036; z=1.24>1.36; fx=.60; dim=.18; beam=.50,.42,.24@0|.66,.62,.22@~brass_buttons|.86,.40,.26@~furniture|.62,.36,.22@~two_compasses",
+  "optional": false,
+  "gid": "G110",
+  "word": 211
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the newest coin was from",
+  "desc": "pic; file=036; z=1.70>1.84; fx=.72; fy=.66; big=1834; bz=190; bs=~eighteen_thirty; bc=b",
+  "optional": false,
+  "gid": "G111",
+  "word": 221
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "they also found that somebody",
+  "desc": "pic; file=033; z=1.40>1.30; fx=.40; fy=.60; dim=.08; soft=.6; beam=.50,.60,.30@0; off=~had_gone_down+1.2",
+  "optional": false,
+  "gid": "G112",
+  "word": 229
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the company thought that it",
+  "desc": "pic; file=038; z=1.02>1.12; plate=Caledonia^built 1799@~the_caledonia",
+  "optional": false,
+  "gid": "G113",
+  "word": 239
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "and when the war of",
+  "desc": "pic; file=038; z=1.28>1.40; fx=.44; big=1812; bz=170; bs=~eighteen_twelve; bc=b",
+  "optional": false,
+  "gid": "G114",
+  "word": 264
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the americans captured her and",
+  "desc": "pic; file=039; z=1.02>1.13; big=Lake Erie, 1813; bz=96; bs=~lake_erie",
+  "optional": false,
+  "gid": "G115",
+  "word": 278
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "after the war two men",
+  "desc": "flip; p=Caledonia^built 1799@.1|General Wayne^Erie, Pennsylvania, 1815@~the_general|^@~no_more_word",
+  "optional": false,
+  "gid": "G116",
+  "word": 295
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "if this was the caledonia",
+  "desc": "pic; file=039; z=1.34>1.46; fx=.44; fy=.55",
+  "optional": false,
+  "gid": "G117",
+  "word": 321
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the state said that she",
+  "desc": "say; q=\u201cnameless 1830s schooner@~nameless|that sank carrying grain\u201d@~that_sank; who=The State of New York, in court",
+  "optional": false,
+  "gid": "G118",
+  "word": 335
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "its expert had compared the",
+  "desc": "size; s1=~the_general; s2=~and_this_ship; s3=~almost_twenty",
+  "optional": false,
+  "gid": "G119",
+  "word": 356
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "so the company went looking",
+  "desc": "family; s1=~a_woman; s2=~great_great; s3=~one_of_the",
+  "optional": false,
+  "gid": "G120",
+  "word": 384
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "and she signed over to",
+  "desc": "pic; file=041; z=1.30>1.42; fy=.62",
+  "optional": false,
+  "gid": "G121",
+  "word": 409
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "a descendant of the other",
+  "desc": "flip; p=The other owner^great-great-...@.1|No@~said_no; file=035",
+  "optional": false,
+  "gid": "G122",
+  "word": 423
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "there was one more thing",
+  "desc": "pic; file=033; z=1.10>1.20; fx=.46; dim=.22; beam=.30,.55,.40@0|.60,.50,.44@2.4; big=Why did nobody look for her?; bs=~never_go; bz=84",
+  "optional": false,
+  "gid": "G123",
+  "word": 435
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the company had an answer",
+  "desc": "pic; file=035; z=1.42>1.30; fx=.46",
+  "optional": false,
+  "gid": "G124",
+  "word": 458
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "they'd both been against slavery",
+  "desc": "pic; file=040; z=1.02>1.12",
+  "optional": false,
+  "gid": "G125",
+  "word": 465
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "across the lake to canada",
+  "desc": "pic; file=040; z=1.30>1.42; fx=.44; fy=.56",
+  "optional": false,
+  "gid": "G126",
+  "word": 484
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the company lost in twenty",
+  "desc": "pic; file=041; z=1.02>1.10; cap=2011@~twenty_eleven-.2-~on_the_fifth; plate=5 September 2013@~fifth_of_september@bl",
+  "optional": false,
+  "gid": "G127",
+  "word": 501
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "they called the story about",
+  "desc": "say; file=041; q=\u201cbald speculation\u201d@~bald_speculation; who=U.S. Court of Appeals, 2013; sz=150; ws=~bald_speculation+.8",
+  "optional": false,
+  "gid": "G128",
+  "word": 522
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "they didn't need to know",
+  "desc": "pic; file=033; z=1.02>1.12; dim=.18; beam=.56,.50,.44@0",
+  "optional": false,
+  "gid": "G129",
+  "word": 545
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "she'd been lying at the",
+  "desc": "say; file=033; q=\u201cutterly forgotten@~utterly_forgotten|and undisturbed,@~and_undisturbed|for at least 150 years\u201d@~for_at_least; who=U.S. Court of Appeals, 2013; sz=112",
+  "optional": false,
+  "gid": "G130",
+  "word": 561
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "and nobody had ever come",
+  "desc": "pic; file=033; z=1.34>1.44; fy=.42; dim=.20; beam=.50,.42,.46@0",
+  "optional": false,
+  "gid": "G131",
+  "word": 582
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "that made her an abandoned",
+  "desc": "flip; file=033; p=Property of^the State of New York@~belongs_to_the",
+  "optional": false,
+  "gid": "G132",
+  "word": 590
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the company didn't get the",
+  "desc": "pic; file=012; z=1.36>1.24; fy=.58",
+  "optional": false,
+  "gid": "G133",
+  "word": 605
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "in new york you may",
+  "desc": "sign; head=The law of the State of New York; i=-Dig in her@~dig_in_her|-Damage her@~damage_her|-Take anything out of her@~take_anything; foot=without written permission@~without_written",
+  "optional": false,
+  "gid": "G134",
+  "word": 620
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "so as far as we",
+  "desc": "pic; file=033; z=1.12>1.02; dim=.26; beam=.50,.50,.50@0",
+  "optional": false,
+  "gid": "G135",
+  "word": 641
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the divers never finished emptying",
+  "desc": "pic; file=037; z=1.14>1.30; dim=.12; beam=.44,.56,.30@0|.52,.56,.36@~hickory_nuts",
+  "optional": false,
+  "gid": "G136",
+  "word": 650
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "new york knows that she's",
+  "desc": "pic; file=033; z=1.62>1.80; fx=.54; fy=.56; dim=.08; beam=.40,.56,.24@0|.60,.56,.24@~it_doesn't_know",
+  "optional": false,
+  "gid": "G137",
+  "word": 672
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "there are two ships in",
+  "desc": "pic; file=052; z=1.02>1.12; dim=.26; beam=.36,.62,.46@0|.76,.30,.36@~and_the_scourge; plate=The Hamilton@~the_hamilton@bl||The Scourge@~and_the_scourge@br",
+  "optional": false,
+  "gid": "G138",
+  "word": 0
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "because a sailor called ned",
+  "desc": "pic; file=011; z=1.04>1.18; dim=.26; beam=.46,.62,.40@0; plate=Ned Myers@~ned_myers",
+  "optional": false,
+  "gid": "G139",
+  "word": 24
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "thirty years later he told",
+  "desc": "pic; file=051; z=1.02>1.10; cap=1843@.2; plate=James Fenimore Cooper@~james_fenimore@br",
+  "optional": false,
+  "gid": "G140",
+  "word": 34
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "it's lake ontario on the",
+  "desc": "pic; file=042; z=1.02>1.12; cap=7 August 1813@.2",
+  "optional": false,
+  "gid": "G141",
+  "word": 63
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "ned says that it was",
+  "desc": "pic; file=042; z=1.20>1.32; fy=.60; big=\u201cas smooth as|a looking-glass\u201d; bs=~as_smooth; bz=100; by=800",
+  "optional": false,
+  "gid": "G142",
+  "word": 94
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "and that the british were",
+  "desc": "pic; file=042; z=1.50>1.64; fx=.70; fy=.48",
+  "optional": false,
+  "gid": "G143",
+  "word": 111
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "he was on the american",
+  "desc": "pic; file=043; z=1.02>1.10; plate=The Scourge^ten guns@~the_scourge",
+  "optional": false,
+  "gid": "G144",
+  "word": 125
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "she tipped so easily that",
+  "desc": "pic; file=043; z=1.30>1.42; fx=.44; fy=.42",
+  "optional": false,
+  "gid": "G145",
+  "word": 146
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the captain told them to",
+  "desc": "pic; file=011; z=1.02>1.10; fx=.60",
+  "optional": false,
+  "gid": "G146",
+  "word": 174
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "ned lay down next to",
+  "desc": "pic; file=011; z=1.36>1.50; fx=.46; fy=.62",
+  "optional": false,
+  "gid": "G147",
+  "word": 189
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "what woke him was big",
+  "desc": "pic; file=011; z=1.70>1.60; fx=.40; fy=.60; dim=.12; soft=.6; beam=.40,.58,.24@0; off=~couldn't_see",
+  "optional": false,
+  "gid": "G148",
+  "word": 209
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "he told tom that it",
+  "desc": "say; file=011; q=\u201cThis is nothing.@~this_is_nothing|We're neither pepper nor salt.\u201d@~we're_neither; who=Tom Goldsmith; dim=.16; blur=8; sz=108; ws=~this_is_nothing+.4",
+  "optional": false,
+  "gid": "G149",
+  "word": 237
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "ned had one foot on",
+  "desc": "pic; file=044; z=1.02>1.12; flash=~lightning_came,~the_wind_came+.9; boom=~lightning_came+.7",
+  "optional": false,
+  "gid": "G150",
+  "word": 265
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "in less than a minute",
+  "desc": "pic; file=045; z=1.02>1.12; creak=.3; boom=~broken_loose",
+  "optional": false,
+  "gid": "G151",
+  "word": 283
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "he climbed out onto the",
+  "desc": "pic; file=045; z=1.34>1.54; fx=.52; fy=.50; dim=.20; beam=.44,.52,.30@0|.62,.50,.28@~as_far_as; splash=~and_jumped+.4",
+  "optional": false,
+  "gid": "G152",
+  "word": 305
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "ned myers couldn't swim",
+  "desc": "pic; file=046; z=1.02>1.05; dim=.03; lamp=99; beam=.5,.5,.3@0; big=Ned Myers couldn't swim.; bs=.2; bz=104; bx=960; by=560; bal=c",
+  "optional": false,
+  "gid": "G153",
+  "word": 324
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "he went down and came",
+  "desc": "pic; file=046; z=1.04>1.24; dim=.03; soft=.5; lamp=~something_hard; beam=.50,.52,.40@0; splash=.1",
+  "optional": false,
+  "gid": "G154",
+  "word": 336
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "it was the ship's own",
+  "desc": "pic; file=046; z=1.30>1.40; dim=.16; beam=.54,.52,.46@0",
+  "optional": false,
+  "gid": "G155",
+  "word": 356
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "he'd tied it to her",
+  "desc": "pic; file=047; z=1.02>1.14",
+  "optional": false,
+  "gid": "G156",
+  "word": 362
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "and it should have gone",
+  "desc": "pic; file=047; z=1.60>1.74; fx=.48; fy=.55",
+  "optional": false,
+  "gid": "G157",
+  "word": 376
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "somebody must have let go",
+  "desc": "pic; file=046; z=1.12>1.06; dim=.10; beam=.66,.56,.34@0",
+  "optional": false,
+  "gid": "G158",
+  "word": 384
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "he got three men into",
+  "desc": "pic; file=048; z=1.02>1.10; dim=.40; beam=.40,.55,.50@0; big=3; bz=230; bs=~three_men; bc=b; be=~the_fourth_one",
+  "optional": false,
+  "gid": "G159",
+  "word": 400
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the fourth one swam up",
+  "desc": "pic; file=048; z=1.26>1.38; fx=.60; fy=.55; plate=Tom Goldsmith@~it_was_tom",
+  "optional": false,
+  "gid": "G160",
+  "word": 407
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "tom bailed and ned hauled",
+  "desc": "pic; file=048; z=1.50>1.40; fx=.36; fy=.55; dim=.34; beam=.62,.55,.34@0|.34,.60,.36@~ned_hauled",
+  "optional": false,
+  "gid": "G161",
+  "word": 423
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "another american ship took them",
+  "desc": "pic; file=049; z=1.02>1.12; dim=.40; beam=.62,.32,.40@0; full=2.6; plate=Trant@~called_trant@br",
+  "optional": false,
+  "gid": "G162",
+  "word": 439
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "he sent the boat straight",
+  "desc": "pic; file=049; z=1.30>1.42; fx=.50; fy=.34; dim=.26; beam=.50,.30,.34@0|.74,.52,.26@~glass_of_grog-.6",
+  "optional": false,
+  "gid": "G163",
+  "word": 464
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the boat came back with",
+  "desc": "pic; file=049; z=1.44>1.34; fx=.34; fy=.70; dim=.26; beam=.34,.74,.40@0",
+  "optional": false,
+  "gid": "G164",
+  "word": 484
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "in the morning another ship",
+  "desc": "pic; file=050; z=1.02>1.12",
+  "optional": false,
+  "gid": "G165",
+  "word": 494
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "two of the schooners had",
+  "desc": "pic; file=050; z=1.34>1.44; fx=.50; fy=.56",
+  "optional": false,
+  "gid": "G166",
+  "word": 507
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "that's no news at all",
+  "desc": "say; file=050; q=\u201cThat's no news at all!@.1|For I have picked up twelve.\u201d@~for_i_have; who=Trant, by Ned Myers' account, 1843; sz=108",
+  "optional": false,
+  "gid": "G167",
+  "word": 524
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "sixteen men were saved from",
+  "desc": "total; s1=.1; s2=.8; s3=1.3; s4=~saved_from; s5=~more_than_fifty",
+  "optional": false,
+  "gid": "G168",
+  "word": 537
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the two of them landed",
+  "desc": "pic; file=052; z=1.10>1.22; run=0>300,feet down@.3-~hundred_feet+.4; cap=Found 1973@~found_them",
+  "optional": false,
+  "gid": "G169",
+  "word": 565
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the hamilton has guns on",
+  "desc": "pic; file=052; z=1.50>1.62; fx=.36; fy=.62; dim=.24; beam=.36,.60,.34@0",
+  "optional": false,
+  "gid": "G170",
+  "word": 590
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the scourge has a",
+  "desc": "pic; file=053; z=1.02>1.14; dim=.14; beam=.40,.50,.36@0|.54,.46,.44@~carved_figure",
+  "optional": false,
+  "gid": "G171",
+  "word": 597
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "jacques cousteau has been to",
+  "desc": "pic; file=053; z=1.30>1.42; fy=.44; big=1980  \u00b7  1990; bz=120; bs=.4; bc=b; sub=visitors with robots and submarines",
+  "optional": false,
+  "gid": "G172",
+  "word": 607
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the rest of us won't",
+  "desc": "plan; real=1; v=43.45,-79.3,3.4 > 43.36,-79.5,2.4; ring=hs,~the_ships_belong,54; labs=Hamilton,43.256/-79.87,~called_hamilton-.3,0,72,60|Toronto,toronto,.2,20,-20,50|^Lake Ontario,43.50/-79.05,.1,0,0,60",
+  "optional": false,
+  "gid": "G173",
+  "word": 625
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "and their guard is a",
+  "desc": "rope; s1=.2; s2=~almost_half; s3=99",
+  "optional": false,
+  "gid": "G174",
+  "word": 646
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "without a license you can't",
+  "desc": "sign; head=The law of Ontario; i=-Dive@~can't_dive|-Send down a robot@~send_down|-Run a sonar@~run_a_sonar|-Run a camera@~even_a_camera; foot=without a license: up to $1,000,000@~a_million; sz=66",
+  "optional": false,
+  "gid": "G175",
+  "word": 666
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "only one other wreck on",
+  "desc": "rope; s1=-3; s2=-3; s3=-3; s4=~the_edmund-.4",
+  "optional": false,
+  "gid": "G176",
+  "word": 702
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the last door has no",
+  "desc": "pic; file=009; z=1.02>1.14; dim=.20; beam=.24,.40,.36@0|.52,.44,.40@~just_a_wall-.6",
+  "optional": false,
+  "gid": "G177",
+  "word": 0
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "this is hms ontario the",
+  "desc": "pic; file=004; z=1.02>1.12; dim=.10; soft=.55; beam=.50,.70,.40@0|.50,.42,.60@1.0; plate=HMS Ontario^1780@.2",
+  "optional": false,
+  "gid": "G178",
+  "word": 19
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the british built her on",
+  "desc": "plan; real=1; v=43.9,-77.0,5.4 > 44.0,-76.6,3.8; ring=carleton,~an_island,56; labs=Carleton Island,carleton,~an_island+.2,-30,-46,56|^St. Lawrence River,44.62/-75.75,~st_lawrence,0,0,46|^Lake Ontario,43.62/-77.6,.1,0,0,66",
+  "optional": false,
+  "gid": "G179",
+  "word": 23
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "and when they launched her",
+  "desc": "pic; file=006; z=1.02>1.12; cap=May 1780@~may_of-.2; big=80 feet, 22 guns; bs=~the_biggest; bz=96",
+  "optional": false,
+  "gid": "G180",
+  "word": 35
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "she had twenty two guns",
+  "desc": "pic; file=006; z=1.44>1.56; fx=.54; fy=.60; dim=.42; beam=.40,.60,.32@0|.66,.60,.32@1.8",
+  "optional": false,
+  "gid": "G181",
+  "word": 56
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "all summer long she carried",
+  "desc": "plan; real=1; v=43.7,-77.7,5.0; way=niagara,43.55/-78.3,43.75/-77.3,44.05/-76.45@.1-2.4@ship2; labs=Niagara,niagara,.1,-20,62,50|Carleton Island,carleton,.1,-30,-40,46; ss=.40",
+  "optional": false,
+  "gid": "G182",
+  "word": 68
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "on the thirty first of",
+  "desc": "pic; file=054; z=1.02>1.13; cap=31 October 1780@.2",
+  "optional": false,
+  "gid": "G183",
+  "word": 81
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "and that evening a gale",
+  "desc": "pic; file=054; z=1.36>1.50; fx=.66; fy=.40; dark=.45@.6; boom=~a_gale",
+  "optional": false,
+  "gid": "G184",
+  "word": 91
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the next day some of",
+  "desc": "pic; file=055; z=1.02>1.10; dim=.34; beam=.30,.56,.44@0|.50,.70,.34@~a_few_hats|.72,.70,.26@~her_compasses; full=~her_compasses+.8",
+  "optional": false,
+  "gid": "G185",
+  "word": 98
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "a few days later they",
+  "desc": "pic; file=055; z=1.40>1.52; fx=.66; fy=.34",
+  "optional": false,
+  "gid": "G186",
+  "word": 123
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the british searched the shore",
+  "desc": "pic; file=056; z=1.02>1.14",
+  "optional": false,
+  "gid": "G187",
+  "word": 134
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "because their biggest ship was",
+  "desc": "pic; file=056; z=1.40>1.54; fx=.50; fy=.62",
+  "optional": false,
+  "gid": "G188",
+  "word": 149
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "we don't even know how",
+  "desc": "lists; s1=~the_british_list; s2=~eighty_eight; l1=~somebody_at; l2=~a_hundred_and; l3=~some_thirty; s3=~have_any_prisoners",
+  "optional": false,
+  "gid": "G189",
+  "word": 177
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "one of our two engineers",
+  "desc": "pic; file=002; z=1.12>1.24; fx=.40; cap=1970s@~early_nineteen",
+  "optional": false,
+  "gid": "G190",
+  "word": 230
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "in two thousand two he",
+  "desc": "pic; file=057; z=1.02>1.13; cap=2002@.2",
+  "optional": false,
+  "gid": "G191",
+  "word": 253
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "it took them three years",
+  "desc": "plan; real=1; v=43.6,-78.2,4.6 > 43.55,-78.25,4.0; grid=43.36,-78.95,43.64,-77.75@.1-5.6; labs=Niagara,niagara,.1,-20,62,50|Rochester,rochester,.1,0,72,50; big=200 square miles; bz=110; bs=~two_hundred; bx=960; by=250; bal=c",
+  "optional": false,
+  "gid": "G192",
+  "word": 276
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "but he'd got her plans",
+  "desc": "stern; s1=~they_saw_the-1.0; gap=.20; file=001; s2=~how_they_knew; fy=.44",
+  "optional": false,
+  "gid": "G193",
+  "word": 290
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "and then they had a",
+  "desc": "pic; file=005; z=1.02>1.12; dim=.18; beam=.20,.50,.30@0|.24,.36,.30@~carved_scroll-.2",
+  "optional": false,
+  "gid": "G194",
+  "word": 314
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "one anchor is in its",
+  "desc": "pic; file=005; z=1.26>1.36; fx=.44; fy=.60; dim=.18; beam=.42,.50,.28@0|.50,.82,.28@~dropped_down-.4",
+  "optional": false,
+  "gid": "G195",
+  "word": 328
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "many of the pins that",
+  "desc": "pic; file=058; z=1.04>1.14; dim=.18; beam=.80,.42,.32@0|.46,.52,.30@~small_cannons|.40,.84,.36@~her_hatches",
+  "optional": false,
+  "gid": "G196",
+  "word": 343
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "there was a writer who'd",
+  "desc": "pic; file=004; z=1.10>1.22; fy=.52; dim=.28; beam=.40,.60,.46@0|.58,.44,.46@2",
+  "optional": false,
+  "gid": "G197",
+  "word": 386
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "if it wasn't for the",
+  "desc": "say; file=004; q=\u201cIf it wasn't for the zebra mussels,@.1|she looks like she only sunk|last week.\u201d@~last_week; who=The author of a book about her, 2008; sz=92; dim=.42; blur=3",
+  "optional": false,
+  "gid": "G198",
+  "word": 403
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "and then the two engineers",
+  "desc": "pic; file=009; z=1.16>1.34; fx=.52; dim=.36; beam=.52,.46,.50@0; creak=.4; boom=~shut_the_door+.2",
+  "optional": false,
+  "gid": "G199",
+  "word": 420
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "for years she'd been the",
+  "desc": "pic; file=059; z=1.02>1.12; dim=.24; beam=.30,.60,.36@0|.54,.52,.42@~army's_payroll-.4",
+  "optional": false,
+  "gid": "G200",
+  "word": 440
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the engineers don't believe in",
+  "desc": "plan; real=1; v=43.85,-77.6,5.2; way=carleton,43.9/-76.9,43.6/-78.0,43.36/-79.0@.6-~way_to_fort+.8@dash|niagara,43.48/-78.6@~just_left-.4-~just_left+1.2@ship2; labs=Fort Niagara,niagara,.1,-20,66,52|Carleton Island,carleton,.1,-30,-40,46|^the money,43.93/-77.3,~the_money,0,0,56; ss=.40",
+  "optional": false,
+  "gid": "G201",
+  "word": 464
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "but the place is kept",
+  "desc": "plan; real=1; v=43.55,-78.3,3.8 > 43.55,-78.3,3.3; fog=43.44/-78.95,43.50/-78.4,43.42/-77.72@.1; note=Place withheld^to protect her from looters@~kept_secret@620,170; labs=Niagara,niagara,.1,-20,62,50|Rochester,rochester,.1,0,72,50",
+  "optional": false,
+  "gid": "G202",
+  "word": 488
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the engineers have enough film",
+  "desc": "pic; file=004; z=1.30>1.20; dim=.10; beam=.52,.44,.52@0|.56,.40,.34@3; off=~to_go_back+.1",
+  "optional": false,
+  "gid": "G203",
+  "word": 502
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "on the way out we",
+  "desc": "pic; file=012; z=1.02>1.10; dim=.24; beam=.50,.56,.50@0|.50,.86,.30@~the_alvin_clark; plate=Alvin Clark^1846@~the_alvin_clark@bc",
+  "optional": false,
+  "gid": "G204",
+  "word": 0
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "she'd stood on the bottom",
+  "desc": "pic; file=video-20/images/004.jpg; z=1.04>1.12; big=105 years; bz=130; bs=~a_hundred_and; bc=b",
+  "optional": false,
+  "gid": "G205",
+  "word": 26
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "and in nineteen sixty nine",
+  "desc": "pic; file=video-20/images/050.jpg; z=1.02>1.12; cap=1969@.2",
+  "optional": false,
+  "gid": "G206",
+  "word": 45
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "in the air she rotted",
+  "desc": "pic; file=video-20/images/055.jpg; z=1.02>1.12; cap=1994@~a_bulldozer",
+  "optional": false,
+  "gid": "G207",
+  "word": 58
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "the people who raised her",
+  "desc": "pic; file=video-20/images/051.jpg; z=1.02>1.12",
+  "optional": false,
+  "gid": "G208",
+  "word": 75
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the company in room",
+  "desc": "pic; file=033; z=1.20>1.10; dim=.30; beam=.56,.50,.50@0",
+  "optional": false,
+  "gid": "G209",
+  "word": 93
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "the lake keeps a ship",
+  "desc": "pic; file=021; z=1.02>1.12; dim=.24; beam=.40,.56,.46@0",
+  "optional": false,
+  "gid": "G210",
+  "word": 111
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "as long as people leave",
+  "desc": "pic; file=013; z=1.14>1.04; dim=.20; beam=.50,.52,.50@0",
+  "optional": false,
+  "gid": "G211",
+  "word": 127
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "there's one visitor that the",
+  "desc": "pic; file=060; z=1.40>1.24; fx=.44; fy=.56",
+  "optional": false,
+  "gid": "G212",
+  "word": 149
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "and they don't read signs",
+  "desc": "pic; file=060; z=1.08>1.02",
+  "optional": false,
+  "gid": "G213",
+  "word": 168
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "they're on the figure on",
+  "desc": "pic; file=053; z=1.10>1.22; dim=.24; beam=.52,.46,.42@0",
+  "optional": false,
+  "gid": "G214",
+  "word": 173
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "parks canada says that they",
+  "desc": "say; file=053; q=\u201cthreaten to completely cover@~threaten_to|the wrecks\u201d@~and_the_hamilton; who=Parks Canada; dim=.46; blur=4",
+  "optional": false,
+  "gid": "G215",
+  "word": 188
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "so there may come a",
+  "desc": "pic; file=018; z=1.10>1.30; fy=.50",
+  "optional": false,
+  "gid": "G216",
+  "word": 202
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "as far as anybody knows",
+  "desc": "plan; nums=-9; ships=47.05/-87.6@~all_seven-1.4|43.7/-87.1@~all_seven-1.1|44.7/-82.6@~all_seven-.8@3|42.3/-81.3@~all_seven-.5|43.72/-78.9@~all_seven-.2|43.55/-79.35@~all_seven+.1|43.75/-77.4@~all_seven+.4; ss=.44",
+  "optional": false,
+  "gid": "G217",
+  "word": 223
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "if you'd been the judge",
+  "desc": "pic; file=032; z=1.10>1.24; fy=.52; big=The company,|or the state?; bs=~the_company; bz=120; by=760",
+  "optional": false,
+  "gid": "G218",
+  "word": 247
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "and if there's a star",
+  "desc": "pic; file=061; z=1.02>1.16; dim=.52; beam=.50,.50,.60@0; full=1.6",
+  "optional": false,
+  "gid": "G219",
+  "word": 271
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "the walter b allen would",
+  "desc": "pic; file=028; z=1.24>1.40; fx=.64; fy=.44; dim=.08; beam=.72,.42,.24@0",
+  "optional": false,
+  "gid": "G220",
+  "word": 296
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "have it back",
+  "desc": "end; file=012; n1=We drained Green Bay|the ship they brought up; n2=The Ironton|perfectly preserved since 1894",
+  "optional": false,
+  "gid": "G221",
+  "word": 303
+ }
+]
