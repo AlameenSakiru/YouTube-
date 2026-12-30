@@ -1,5 +1,11 @@
 # Video 21: what to make next
 
+**30 December, evening: the owner said "yes write the full script for video 21".** Title: "Great Lakes Shipwrecks So Perfect Nobody Is Allowed to Touch Them". Facts and sources: [facts.md](facts.md). Script: `video-21/voiceover-sections.json`.
+
+**Shape (new):** a museum at night with six rooms; the farther in, the older the ship and the stricter the guard: *Tom Boy* (1880, Michigan's law), *Walter B. Allen* (1880, a sanctuary that came too late for one star), *Cornelia B. Windiate* (1875, one sentence of federal law), the nameless schooner of Lake Erie (a court), *Scourge* and *Hamilton* (1813, a circle of 750 metres), *HMS Ontario* (1780, two men who don't talk). An empty stand at the entrance is the *Alvin Clark* of video 20: the reason for all the guards.
+
+**Look (idea):** the museum's floor plan is the map of the lakes, one room per lake and a hidden room inside Lake Ontario; every ship a diorama behind glass in a dark hall, with a brass plate; people as small model figures. Different from videos 13 to 20.
+
 **30 December: the owner wants the title first. New title and shape in [title-30-dec.md](title-30-dec.md): "Great Lakes Shipwrecks So Perfect Nobody Is Allowed to Touch Them". The title ideas below are out.**
 
 **Status: proposed on 29 December 2026, 03:20 UTC.** The owner asked: "why do i feel we are moving away from our channel's main core that is why youtube isnt pushing our video / are there not new things on our channel that is trending and would make youtube push it and get views?"
