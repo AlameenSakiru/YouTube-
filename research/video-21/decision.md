@@ -4,7 +4,15 @@
 
 **Shape (new):** a museum at night with six rooms; the farther in, the older the ship and the stricter the guard: *Tom Boy* (1880, Michigan's law), *Walter B. Allen* (1880, a sanctuary that came too late for one star), *Cornelia B. Windiate* (1875, one sentence of federal law), the nameless schooner of Lake Erie (a court), *Scourge* and *Hamilton* (1813, a circle of 750 metres), *HMS Ontario* (1780, two men who don't talk). An empty stand at the entrance is the *Alvin Clark* of video 20: the reason for all the guards.
 
-**Look (idea):** the museum's floor plan is the map of the lakes, one room per lake and a hidden room inside Lake Ontario; every ship a diorama behind glass in a dark hall, with a brass plate; people as small model figures. Different from videos 13 to 20.
+**Look (decided 30 December, night):** a museum at night. Two kinds of pictures from the owner: **paintings** (the wrecks as they lie in the dark, the museum hall, today) and **dioramas** (handmade models with wooden figures: all the old stories). Prompts: `video-21/flow/flow-prompts.docx` (61 pictures, 3 for the thumbnail), list `video-21/flow/flow-list.md`. My part, kit `tools/gfx/video21.py`:
+- a **flashlight beam** that moves over a dim picture and finds the thing on the word (anchor, wheel, star);
+- the **floor plan**: the five lakes drawn as rooms with walls and doors (the straits are the doors), a small light walks through it, the hidden room six lies inside Lake Ontario;
+- **brass plates** for names and dates, **museum signs** for the rule of each guard (what you may do gets a tick, what not a cross);
+- the real pages: the first page of the court's decision; NOAA's photo mosaic of the *Windiate* (`video-21/photos/`);
+- drawn: sonar screen, circle of 750 metres, 56 feet against 75, 8 + 4 + 4, the two lists of people.
+Different from videos 13 to 20.
+
+**Voice:** the recording of 30 December is good (188 words a minute, slowed to 95%, 21:06). One word to record again: Presque Isle is "presk EEL" there (the township's website); the voice says "aisle", as in video 10.
 
 **30 December: the owner wants the title first. New title and shape in [title-30-dec.md](title-30-dec.md): "Great Lakes Shipwrecks So Perfect Nobody Is Allowed to Touch Them". The title ideas below are out.**
 
