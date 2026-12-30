@@ -72,9 +72,9 @@ def lit(fr, P, S, kv, t, d):
 def words(cr, kv, t, d):
     """big = one or more large lines (|) at bs, on the left or right; sub below; cap = a date plate at the top left; plate = a brass plate at the bottom."""
     if 'big' in kv:
-        L = kv['big'].split('|'); a = on(t, fl(kv, 'bs', .5), .45) * (1 - on(t, float(kv['be']), .4) if 'be' in kv else 1); sz = fl(kv, 'bz', 118); al = kv.get('bal', 'l'); x = fl(kv, 'bx', 110 if al == 'l' else 1810 if al == 'r' else 960); y = fl(kv, 'by', 880 - (len(L) - 1) * sz * 1.12); c = {'b': BRASSL, 'r': hexc('#F08A7C')}.get(kv.get('bc', ''), IVORY); w = max(width(cr, l, sz, HEAD) for l in L); x0 = x - {'l': 0, 'r': w, 'c': w / 2}[al]; a > 0 and shade(cr, x0 - 60, y - sz, w + 120, sz * 1.15 * len(L), .62 * a)
-        for i, l in enumerate(L): b = on(t, fl(kv, 'bs', .5) + i * .28, .45) * (a > 0) * (1 if 'be' not in kv else 1 - on(t, float(kv['be']), .4)); put(cr, l, x + (10 * (1 - b) if al == 'l' else 0), y + i * sz * 1.12, sz, HEAD, c, b, al, sh=.9)
-        kv.get('sub') and put(cr, kv['sub'], x, y + (len(L) - 1) * sz * 1.12 + fl(kv, 'sz', 50) * 1.45, fl(kv, 'sz', 50), ITAL, IVORY, on(t, fl(kv, 'ss', fl(kv, 'bs', .5) + .5)), al, sh=.9)
+        L = kv['big'].split('|'); a = on(t, fl(kv, 'bs', .5), .45) * (1 - on(t, float(kv['be']), .4) if 'be' in kv else 1); sz = fl(kv, 'bz', 118); al = kv.get('bal', 'l'); x = fl(kv, 'bx', 110 if al == 'l' else 1810 if al == 'r' else 960); y = fl(kv, 'by', 880 - (len(L) - 1) * sz * 1.12); pp = '_paper' in kv; c = {'b': hexc('#8A5A12') if pp else BRASSL, 'r': RED if pp else hexc('#F08A7C')}.get(kv.get('bc', ''), INK if pp else IVORY); w = max(width(cr, l, sz, HEAD) for l in L); x0 = x - {'l': 0, 'r': w, 'c': w / 2}[al]; a > 0 and (shade(cr, x0 - 60, y - sz, w + 120, sz * 1.15 * len(L), .62 * a) if not pp else (cr.set_source_rgba(*PAPER, .86 * a), rrect(cr, x0 - 30, y - sz * .92, w + 60, sz * 1.24 * len(L), 14), cr.fill()))
+        for i, l in enumerate(L): b = on(t, fl(kv, 'bs', .5) + i * .28, .45) * (a > 0) * (1 if 'be' not in kv else 1 - on(t, float(kv['be']), .4)); put(cr, l, x + (10 * (1 - b) if al == 'l' else 0), y + i * sz * 1.12, sz, HEAD, c, b, al, sh=0 if pp else .9)
+        kv.get('sub') and put(cr, kv['sub'], x, y + (len(L) - 1) * sz * 1.12 + fl(kv, 'sz', 50) * 1.45, fl(kv, 'sz', 50), ITAL, INK if pp else IVORY, on(t, fl(kv, 'ss', fl(kv, 'bs', .5) + .5)), al, sh=0 if pp else .9)
     if 'run' in kv:                                            # a number that runs: run=0>500,feet@a-b(@x,y)
         v, _, w = kv['run'].partition('@'); w, _, xy = w.partition('@'); v, _, unit = v.partition(','); a_, b_ = [float(q) for q in v.split('>')]; t0, t1 = rng(w); f = ease(seg(t, t0, t1)); n = int(round((a_ + (b_ - a_) * f) / 10) * 10) if abs(b_ - a_) > 100 else int(round(a_ + (b_ - a_) * f)); x, y = [float(q) for q in (xy or '110,900').split(',')]; a = on(t, t0, .3) * (1 - on(t, fl(kv, 're', 99), .4)); z = fl(kv, 'rz', 150); w1 = put(cr, f'{n:,}', x, y, z, HEAD, BRASSL, a, sh=.9); put(cr, unit, x + w1 + 26, y, z * .46, ITAL, IVORY, a, sh=.9)
     if 'cap' in kv: s, _, w = kv['cap'].partition('@'); a_, b_ = rng(w) if '-' in w[1:] else (float(w or .4), 99); plate(cr, s.replace('^', '|'), 60, 56, t, a_, fl(kv, 'cz', 58), a=1 - on(t, b_, .4))
@@ -116,7 +116,7 @@ def say(cr, t, d, kv):
 
 # ---------------------------------------------------------------- the floor plan
 merc = lambda la: math.degrees(math.log(math.tan(math.pi / 4 + math.radians(la) / 2)))
-ROOMS = {1: (47.55, -87.55, 'Lake Superior'), 2: (43.75, -87.00, 'Lake Michigan'), 3: (44.75, -82.35, 'Lake Huron'), 4: (42.22, -81.15, 'Lake Erie'), 5: (43.68, -77.75, 'Lake Ontario'), 6: (43.47, -78.35, '')}
+ROOMS = {1: (47.55, -87.55, 'Lake Superior'), 2: (42.95, -87.00, 'Lake Michigan'), 3: (44.10, -82.30, 'Lake Huron'), 4: (42.22, -81.15, 'Lake Erie'), 5: (43.70, -77.15, 'Lake Ontario'), 6: (43.47, -78.35, '')}
 PLACE = {'milwaukee': (43.03, -87.88), 'chicago': (41.88, -87.60), 'manitou': (45.02, -86.11), 'manitowoc': (44.09, -87.62), 'straits': (45.82, -84.72), 'presque': (45.33, -83.22), 'buffalo': (42.88, -78.89), 'marquette': (46.55, -87.36), 'dunkirk': (42.53, -79.50), 'niagara': (43.27, -79.06), 'rochester': (43.26, -77.60), 'carleton': (44.19, -76.29), 'sheboygan': (43.78, -87.66), 'toronto': (43.63, -79.38), 'hs': (43.307, -79.310), 'fitz': (46.998, -85.11), 'porthuron': (43.00, -82.42), 'detroit': (42.33, -83.04), 'erie': (42.13, -80.09), 'oswego': (43.46, -76.51), 'alpena': (45.06, -83.43)}
 WALKS = {'in12': [(47.0, -86.6), (46.62, -84.9), (46.25, -84.15), (45.93, -84.2), (45.83, -84.75), (45.75, -85.4), (44.4, -86.8)], 'in23': [(44.4, -86.8), (45.75, -85.4), (45.82, -84.72), (45.62, -83.9), (44.9, -82.6)], 'in34': [(44.9, -82.6), (43.4, -82.2), (43.0, -82.42), (42.6, -82.52), (42.33, -82.95), (42.05, -83.12), (42.0, -82.6), (42.2, -81.3)], 'in45': [(42.2, -81.3), (42.75, -79.4), (42.89, -78.91), (43.08, -79.05), (43.30, -79.05), (43.62, -78.3)], 'in56': [(43.66, -77.9), (43.47, -78.35)]}
 
@@ -190,11 +190,11 @@ def plan(cr, t, d, kv):
         e = ease(seg(t, float(kv['six']), float(kv['six']) + 1.4)); x, y = P(ROOMS[6][:2]); w, h = .95 * k, .52 * k
         if e > 0: cr.save(); cr.set_source_rgba(.16, .14, .12, .9); cr.set_line_width(max(3, .03 * k)); cr.set_dash([.09 * k, .06 * k]); cr.new_path(); cr.move_to(x - w / 2, y - h / 2); [cr.line_to(*q) for q in upto([(x - w / 2, y - h / 2), (x + w / 2, y - h / 2), (x + w / 2, y + h / 2), (x - w / 2, y + h / 2), (x - w / 2, y - h / 2)], e)]; cr.stroke(); cr.restore()
     for n in range(1, 6): x, y = P(ROOMS[n][:2]); at > 0 and disc(cr, x, y, .52 * k * (1 + .10 * live.get(n, 0)), str(n), on(t, fl(kv, 'nums', 0) + (n - 1) * fl(kv, 'ns', .16), .35), live.get(n, 0))
-    'six' in kv and disc(cr, *P(ROOMS[6][:2]), .20 * k, '6' if 'q6' not in kv else '?', on(t, float(kv['six']) + 1.1, .4), 1)
+    'six' in kv and disc(cr, *P(ROOMS[6][:2]), .23 * k, '6' if 'q6' not in kv else '?', on(t, float(kv['six']) + 1.1, .4), 1)
     for q in kv.get('fog', '').split('|'):
         if not q: continue
-        p, _, w = q.partition('@'); w, _, wd = w.partition('@'); e = on(t, float(w), 1.0); Q = [P(u) for u in pts(p)]; wd = float(wd or .30) * k; cr.save(); cr.new_path(); cr.append_path(path); cr.set_fill_rule(cairo.FILL_RULE_EVEN_ODD); cr.clip(); cr.set_fill_rule(cairo.FILL_RULE_WINDING); cr.set_line_cap(cairo.LINE_CAP_ROUND); cr.set_line_join(cairo.LINE_JOIN_ROUND)
-        for i in range(7): cr.set_source_rgba(.70, .20, .15, .105 * e); cr.set_line_width(wd * (1.25 - i * .13)); poly(cr, Q, False); cr.stroke()
+        p, _, w = q.partition('@'); w, _, wd = w.partition('@'); wd, _, col = wd.partition('@'); fc = (.16, .52, .34) if col == 'g' else (.70, .20, .15); e = on(t, float(w), 1.0); Q = [P(u) for u in pts(p)]; wd = float(wd or .30) * k; cr.save(); cr.new_path(); cr.append_path(path); cr.set_fill_rule(cairo.FILL_RULE_EVEN_ODD); cr.clip(); cr.set_fill_rule(cairo.FILL_RULE_WINDING); cr.set_line_cap(cairo.LINE_CAP_ROUND); cr.set_line_join(cairo.LINE_JOIN_ROUND)
+        for i in range(7): cr.set_source_rgba(*fc, .105 * e); cr.set_line_width(wd * (1.25 - i * .13)); poly(cr, Q, False); cr.stroke()
         cr.restore()
     for q in kv.get('grid', '').split('|'):
         if not q: continue
@@ -208,9 +208,9 @@ def plan(cr, t, d, kv):
         if st in ('walk', 'light'):
             cr.set_source_rgba(.50, .30, .04, .95); cr.set_line_width(max(5, .062 * k)); cr.set_dash([.01, .17 * k]); cr.set_line_cap(cairo.LINE_CAP_ROUND); poly(cr, R, False); cr.stroke(); cr.set_dash([]); x, y = R[-1]; r = 1.15 * k; cr.new_path(); gr = cairo.RadialGradient(x, y, 0, x, y, r); gr.add_color_stop_rgba(0, 1, .86, .44, .85); gr.add_color_stop_rgba(.35, 1, .84, .42, .38); gr.add_color_stop_rgba(1, 1, .84, .42, 0); cr.set_source(gr); cr.arc(x, y, r, 0, 7); cr.fill(); cr.set_source_rgb(*hexc('#7A4E0C')); cr.arc(x, y, .16 * k, 0, 7); cr.fill(); cr.set_source_rgb(1, .93, .66); cr.arc(x, y, .11 * k, 0, 7); cr.fill()
         else:
-            cr.set_source_rgba(*RED, .92); cr.set_line_width(max(5, .040 * k)); cr.set_line_cap(cairo.LINE_CAP_ROUND); cr.set_line_join(cairo.LINE_JOIN_ROUND); 'dash' in st and cr.set_dash([.02, .15 * k]); poly(cr, R, False); cr.stroke(); cr.set_dash([]); m = re.search(r'\d', st); 'ship' in st and ship(cr, R[-1][0], R[-1][1] - .04 * k, fl(kv, 'ss', .34) * k, INK, 1, int(m[0]) if m else 2, True)
+            cr.set_source_rgba(*RED, .92); cr.set_line_width(max(5, .040 * k)); cr.set_line_cap(cairo.LINE_CAP_ROUND); cr.set_line_join(cairo.LINE_JOIN_ROUND); 'dash' in st and cr.set_dash([.02, .15 * k]); poly(cr, R, False); cr.stroke(); cr.set_dash([]); m = re.search(r'\d', st); 'ship' in st and ship(cr, R[-1][0], R[-1][1] - 8, fl(kv, 'ss', 60), INK, 1, int(m[0]) if m else 2, True)
     for q in kv.get('ships', '').split('|'):
-        if q: p, _, w = q.partition('@'); w, _, m = w.partition('@'); x, y = P(pts(p)[0]); e = out(seg(t, float(w), float(w) + .5)); r = .55 * k; gr = cairo.RadialGradient(x, y, 0, x, y, r); gr.add_color_stop_rgba(0, 1, .84, .42, .9 * e); gr.add_color_stop_rgba(1, 1, .84, .42, 0); cr.set_source(gr); cr.new_path(); cr.arc(x, y, r, 0, 7); cr.fill(); ship(cr, x, y + .08 * k, fl(kv, 'ss', .30) * k * (.7 + .3 * e), INK, e, int(m or 2))
+        if q: p, _, w = q.partition('@'); w, _, m = w.partition('@'); x, y = P(pts(p)[0]); e = out(seg(t, float(w), float(w) + .5)); r = 2.0 * fl(kv, 'ss', 60); gr = cairo.RadialGradient(x, y, 0, x, y, r); gr.add_color_stop_rgba(0, 1, .84, .42, .9 * e); gr.add_color_stop_rgba(1, 1, .84, .42, 0); cr.set_source(gr); cr.new_path(); cr.arc(x, y, r, 0, 7); cr.fill(); ship(cr, x, y + 26, fl(kv, 'ss', 60) * (.7 + .3 * e), INK, e, int(m or 2))
     for q in kv.get('ring', '').split('|'):
         if q: p, w, r = q.split(','); x, y = P(pts(p.replace('/', '/'))[0] if '/' in p else PLACE[p]); u = ease(seg(t, float(w), float(w) + .7)); r = float(r) * (1 + .03 * math.sin(t * 3)); cr.set_source_rgba(*RED, 1); cr.set_line_width(8); cr.new_path(); cr.arc(x, y, r, -math.pi / 2, -math.pi / 2 + 2 * math.pi * u); u > 0 and cr.stroke(); cr.new_path()
     for q in kv.get('labs', '').split('|'):
@@ -220,7 +220,7 @@ def plan(cr, t, d, kv):
         if e > 0: w_ = width(cr, s, z, ITAL if it else HEAD); x1 = x + dx - {'l': 0, 'c': w_ / 2, 'r': w_}[al]; it or (cr.set_source_rgba(*PAPER, .78 * e), rrect(cr, x1 - 12, y + dy - z * .82, w_ + 24, z * 1.12, 8), cr.fill()); put(cr, s, x + dx, y + dy, z, ITAL if it else HEAD, hexc('#3C5A66') if it else INK, e, al, sh=0)
     m = beam_mask(W / 2, H / 2 - 20, 1010, .55); dx, dy = tremble(t * .5, 1.5); a_, s_ = pixels(cr); kk = cv2.resize(np.clip((.40 + .62 * beam_mask(W * .5 + dx, H * .47 + dy, 1000, .55))[..., None] * np.float32((.93, .985, 1.03)) * 200, 0, 255).astype(np.uint8), (W, H)); a_[..., :3] = cv2.multiply(a_[..., :3], kk, scale=1 / 200); s_.mark_dirty(); 'title' in kv and plate(cr, kv['title'].replace('^', '|'), 60, 56, t, .2, 54)
     if 'note' in kv: s, _, w = kv['note'].partition('@'); w, _, xy = w.partition('@'); x, y = [float(v) for v in (xy or '1330,860').split(',')]; plate(cr, s.replace('^', '|'), x, y, t, float(w), fl(kv, 'nz', 54), kv.get('nal', 'l'))
-    words(cr, kv, t, d); 'notag' in kv or tag(cr, 'PLAN' if arch else 'MAP', kv.get('line', 'The lakes as a building. Shores simplified' if arch else 'Shores: Natural Earth'), on(t, .2))
+    words(cr, dict(kv, _paper='1', ss=kv.get('subs', '9')), t, d); 'notag' in kv or tag(cr, 'PLAN' if arch else 'MAP', kv.get('line', 'The lakes as a building. Shores simplified' if arch else 'Shores: Natural Earth'), on(t, .2))
 
 
 
@@ -279,8 +279,8 @@ def enamel(cr, x, y, w, h, a=1.0):
 
 def sign(cr, t, d, kv):
     """The rule of a room: head = who makes it; i = +may@t|-may not@t|...; foot = a last line@t."""
-    I = [q.partition('@') for q in kv['i'].split('|')]; n = len(I); 'file' in kv and back(cr, dict(kv, dim=kv.get('dim', '.42'), blur='7'), t, d, .1); 'file' in kv or wall(cr, t, 960, 480, 900, .34); sz = fl(kv, 'sz', 66); lh = sz * 1.52; w = fl(kv, 'w', 1240); h = 216 + n * lh + (86 if 'foot' in kv else 0); x, y = fl(kv, 'x', 960) - w / 2, 500 - h / 2; a = on(t, .1, .45); y -= 24 * (1 - out(seg(t, .1, .7))); enamel(cr, x, y, w, h, a); H_ = kv['head'].split('^'); put(cr, H_[0], x + w / 2, y + 96, min(62, 62 * (w - 150) / max(1, width(cr, H_[0], 62, CAP, 2))), CAP, hexc('#24425A'), a, 'c', 2, sh=0); len(H_) > 1 and put(cr, H_[1], x + w / 2, y + 148, 40, BODY, hexc('#4C5B63'), a, 'c', sh=0); cr.set_source_rgba(*hexc('#24425A'), .5 * a); cr.rectangle(x + 90, y + 172, w - 180, 3); cr.fill()
-    for i, (s, _, t0) in enumerate(I): b = on(t, float(t0), .35); yy = y + 236 + i * lh; tick(cr, x + 120, yy - sz * .28, sz * .86, s[0] == '+', b, seg(t, float(t0), float(t0) + .45)); put(cr, s[1:], x + 196, yy, sz, HEAD if s[0] == '-' else TXT, INK if s[0] == '+' else hexc('#8E2A24'), b, sh=0)
+    I = [q.partition('@') for q in kv['i'].split('|')]; n = len(I); 'file' in kv and back(cr, dict(kv, dim=kv.get('dim', '.42'), blur='7'), t, d, .1); 'file' in kv or wall(cr, t, 960, 480, 900, .34); sz = fl(kv, 'sz', 66); lh = sz * 1.52; w = fl(kv, 'w', 1240); h = 232 + n * lh + (86 if 'foot' in kv else 0); x, y = fl(kv, 'x', 960) - w / 2, 500 - h / 2; a = on(t, .1, .45); y -= 24 * (1 - out(seg(t, .1, .7))); enamel(cr, x, y, w, h, a); H_ = kv['head'].split('^'); put(cr, H_[0], x + w / 2, y + 96, min(62, 62 * (w - 150) / max(1, width(cr, H_[0], 62, CAP, 2))), CAP, hexc('#24425A'), a, 'c', 2, sh=0); len(H_) > 1 and put(cr, H_[1], x + w / 2, y + 148, 40, BODY, hexc('#4C5B63'), a, 'c', sh=0); cr.set_source_rgba(*hexc('#24425A'), .5 * a); cr.rectangle(x + 90, y + 172, w - 180, 3); cr.fill()
+    for i, (s, _, t0) in enumerate(I): b = on(t, float(t0), .35); yy = y + 254 + i * lh; fz = min(sz, sz * (w - 270) / max(1, width(cr, s[1:], sz, HEAD if s[0] == '-' else TXT))); tick(cr, x + 120, yy - sz * .28, sz * .86, s[0] == '+', b, seg(t, float(t0), float(t0) + .45)); put(cr, s[1:], x + 196, yy, fz, HEAD if s[0] == '-' else TXT, INK if s[0] == '+' else hexc('#8E2A24'), b, sh=0)
     if 'foot' in kv: s, _, t0 = kv['foot'].partition('@'); put(cr, s, x + w / 2, y + h - 50, 46, ITAL, hexc('#24425A'), on(t, float(t0)), 'c', sh=0)
     [screw(cr, px, py, 9, a) for px in (x + 38, x + w - 38) for py in (y + 38, y + h - 38)]; tag(cr, 'THE RULE', kv.get('line', ''), on(t, .3))
 
@@ -328,9 +328,9 @@ def sea(cr, y, t, a=.75, c='#1E4F6B', amp=5):
 
 def tally(cr, t, d, kv):
     """Eight small ships go down one after the other (from s1, one every gap); the ninth stays: s9 = when it comes, n9 = its name."""
-    wall(cr, t, 960, 420, 980, .36, 'plain'); s1, gap = fl(kv, 's1', 1), fl(kv, 'gap', .32); s9 = fl(kv, 's9', 99); yw = 640; k = 0
+    wall(cr, t, 960, 420, 980, .36, 'plain'); s1, gap = fl(kv, 's1', 1), fl(kv, 'gap', .32); T = [fl(kv, 'first', s1)] + [s1 + i * gap for i in range(1 if 'first' not in kv else 0, 8 if 'first' not in kv else 7)]; yw = 640; k = 0
     for i in range(8):
-        x = 214 + i * 213; u = ease(seg(t, s1 + i * gap, s1 + i * gap + 1.5)); a = on(t, .15 + i * .05); k += t >= s1 + i * gap; cr.save(); cr.rectangle(0, 0, W, H); cr.clip(); ship(cr, x, yw - 6 + 330 * u + 5 * math.sin(t * 1.4 + i), 62, mix(BRASSL, hexc('#6E8FA0'), u), a * (1 - .45 * u), 2, u < .02, lean=-.55 * u * (1 if i % 2 else -1)); cr.restore()
+        x = 214 + i * 213; u = ease(seg(t, T[i], T[i] + 1.5)); a = on(t, .15 + i * .05); k += t >= T[i]; cr.save(); cr.rectangle(0, 0, W, H); cr.clip(); ship(cr, x, yw - 6 + 330 * u + 5 * math.sin(t * 1.4 + i), 62, mix(BRASSL, hexc('#6E8FA0'), u), a * (1 - .45 * u), 2, u < .02, lean=-.55 * u * (1 if i % 2 else -1)); cr.restore()
     sea(cr, yw + 6, t, .82); a = on(t, .2); put(cr, kv.get('top', 'Martin Daniels'), 960, 190, 92, HEAD, IVORY, a, 'c', sh=.9); put(cr, str(k) if k else '', 960, 420, 190, CAPX, BRASSL, 1, 'c', sh=.9); put(cr, kv.get('sub', 'shipwrecks, and then this one'), 960, 500, 54, ITAL, IVORY, on(t, s1 + 8 * gap), 'c', sh=.9)
     tag(cr, 'DRAWING', 'As the society counts them', on(t, .3))
 
@@ -350,7 +350,7 @@ def sonar_(kind):
 def sonar(cr, t, d, kv):
     """look = 1 the blur with ribs, 2 the little ship; go = how fast the picture runs; s1 = the ring round the thing."""
     im = sonar_(int(kv.get('look', 1))); v = fl(kv, 'go', 46); y0 = int(max(0, 330 - v * t)); u = seg(t, 0, fl(kv, 'open', 1.6)); fr = im[y0:y0 + H].copy(); e = int(H * (.35 + .65 * u)); fr[e:] = (fr[e:] * .12).astype(np.uint8); e < H and cv2.line(fr, (0, e), (W, e), (255, 236, 170), 3); blit(cr, cv2.convertScaleAbs(fr, alpha=.92)); cr.set_source_rgba(.02, .03, .05, .55); [cr.rectangle(*q) for q in ((0, 0, W, 34), (0, H - 34, W, 34), (0, 0, 34, H), (W - 34, 0, 34, H))]; cr.fill()
-    if 's1' in kv: s1 = float(kv['s1']); w = ease(seg(t, s1, s1 + .7)); cr.set_source_rgb(*IVORY); cr.set_line_width(6); cr.new_path(); w > 0 and (cr.arc(1380, 780 - y0 - 40, 300, -1.57, -1.57 + 6.283 * w), cr.stroke()); cr.new_path()
+    if 's1' in kv: s1 = float(kv['s1']); w = ease(seg(t, s1, s1 + .7)); cr.set_source_rgb(*IVORY); cr.set_line_width(6); cr.new_path(); w > 0 and (cr.arc(1375, 780 - y0 - (0 if kv.get('look', '1') == '1' else 70), 300, -1.57, -1.57 + 6.283 * w), cr.stroke()); cr.new_path()
     words(cr, kv, t, d); tag(cr, 'DRAWING', kv.get('line', 'How a side-scan sonar would show it'), on(t, .2))
 
 
@@ -382,7 +382,7 @@ def size(cr, t, d, kv):
     """The General Wayne, 56 feet, over the ship on the bottom, almost 20 feet longer."""
     wall(cr, t, 960, 470, 1000, .36, 'plain'); s1, s2, s3 = fl(kv, 's1', .5), fl(kv, 's2', 2), fl(kv, 's3', 3); q = 17.4; x0 = 150
     for n, (L_, y, s, c, nm, lab) in enumerate(((56, 270, s1, BRASSL, 'the General Wayne', '56 feet'), (75, 700, s2, IVORY, 'the ship on the bottom', ''))):
-        a = on(t, s); w = L_ * q; ship(cr, x0 + w / 2, y, w / 2 * .985, c, a, 2, mh=.17); u = ease(seg(t, s + .2, s + 1.1)); yr = y + 165; cr.set_source_rgba(*c, a); cr.set_line_width(5); cr.new_path(); cr.move_to(x0, yr); cr.line_to(x0 + w * u, yr); cr.stroke(); [(cr.move_to(x, yr - 18), cr.line_to(x, yr + 18), cr.stroke()) for x in (x0, x0 + w * u)]; put(cr, nm, x0 + 4, yr + 62, 50, ITAL, c, a, sh=.9); lab and put(cr, lab, x0 + w + 44, yr + 24, 84, HEAD, c, a, sh=.9)
+        a = on(t, s); w = L_ * q; ship(cr, x0 + w / 2, y, w / 2 * .985, c, a, 2, mh=.17); u = ease(seg(t, s + .2, s + 1.1)); yr = y + 165; cr.set_source_rgba(*c, a); cr.set_line_width(5); cr.new_path(); cr.move_to(x0, yr); cr.line_to(x0 + w * u, yr); cr.stroke(); [(cr.move_to(x, yr - 18), cr.line_to(x, yr + 18), cr.stroke()) for x in (x0, x0 + w * u)]; put(cr, nm, x0 + 4, yr + 62, 50, ITAL, c, a, sh=.9); lab and put(cr, lab, x0 + w + 44, yr + 24, 84, HEAD, c, on(t, fl(kv, 'n1', s)), sh=.9)
     a = on(t, s3); xa, xb = x0 + 56 * q, x0 + 75 * q; hot = hexc('#FF9A86'); cr.new_path(); cr.set_source_rgba(*hot, a); cr.set_line_width(5); cr.set_dash([12, 10]); cr.move_to(xa, 480); cr.line_to(xa, 855); cr.stroke(); cr.set_dash([]); cr.rectangle(xa, 849, (xb - xa) * ease(seg(t, s3, s3 + .7)), 13); cr.fill(); put(cr, 'almost', xb + 44, 770, 50, ITAL, hot, a, sh=.9); put(cr, '20 feet', xb + 44, 856, 96, HEAD, hot, a, sh=.9); put(cr, 'longer', xb + 44, 916, 50, ITAL, hot, a, sh=.9); tag(cr, 'DRAWING', 'Lengths to scale', on(t, .3))
 
 
@@ -431,15 +431,15 @@ def stern(cr, t, d, kv):
     s1 = fl(kv, 's1', 99)
     for i in range(7): b = on(t, s1 + i * fl(kv, 'gap', .16), .2); xx = (i - 3) * 108; yy = -58 + abs(i - 3) ** 1.7 * 2.2; b > 0 and (cr.set_source_rgba(1, .80, .30, .55 * b), cr.rectangle(xx - 36, yy - 50, 72, 96), cr.fill(), put(cr, str(i + 1), xx, yy + 18, 56, CAPX, hexc('#7A2A1C'), b, 'c', sh=0))
     cr.restore()
-    if m > 0: ww, hh = 900, 760; fr = camera(picture('video-21/images/%s.jpg' % kv['file']), dict(kv, z=kv.get('z', '1.15>1.24')), t, d, size=(ww, hh))[0]; xx = 1000 + 940 * (1 - m); cr.set_source_rgba(0, 0, 0, .5); cr.rectangle(xx + 10, 134, ww, hh); cr.fill(); blit(cr, fr, int(xx), 120); cr.set_source_rgb(*BRASS); cr.set_line_width(12); cr.rectangle(xx, 120, ww, hh); cr.stroke()
+    if m > 0: ww, hh = 830, 760; fr = camera(picture('video-21/images/%s.jpg' % kv['file']), dict(kv, z=kv.get('z', '1.15>1.24')), t, d, size=(ww, hh))[0]; xx = 1000 + 940 * (1 - m); cr.set_source_rgba(0, 0, 0, .5); cr.rectangle(xx + 10, 134, ww, hh); cr.fill(); blit(cr, fr, int(xx), 120); cr.set_source_rgb(*BRASS); cr.set_line_width(12); cr.rectangle(xx, 120, ww, hh); cr.stroke()
     words(cr, kv, t, d); tag(cr, 'DRAWING' if m < .5 else 'DRAWING, ILLUSTRATION', 'Not the original plan', on(t, .3))
 
 
 def mosaic(cr, t, d, kv):
     """NOAA's photo of the Windiate from above: x = 0 > 1 (stern to bow), zoom; m1.. = when each mast is counted; wheel = when the wheel is ringed."""
-    im = picture('video-21/photos/windiate-photomosaic-noaa.jpg'); ih, iw = im.shape[:2]; q = [float(v) for v in kv.get('x', '.12>.86').split('>')]; f = ease(seg(t, fl(kv, 'c0', 0), fl(kv, 'c1', d))) * .85 + .15 * seg(t, 0, d); x = q[0] + (q[-1] - q[0]) * f; z = [float(v) for v in kv.get('zoom', '1').split('>')]; s = H / ih * (z[0] + (z[-1] - z[0]) * f); cw = W / s; cx = min(max(x * iw, cw / 2), iw - cw / 2) if cw < iw else iw / 2; cy = ih / 2; M = np.float64([[s, 0, W / 2 - cx * s], [0, s, H / 2 - cy * s]]); fr = cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_CUBIC if s > 1 else cv2.INTER_AREA, borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0)); fr = cv2.transform(fr, np.float32([[.80, 0, 0, -4], [0, 1.02, 0, 2], [0, 0, 1.08, 8]])); blit(cr, fr); P = lambda u, v: (u * iw * s + W / 2 - cx * s, v * ih * s + H / 2 - cy * s)
+    im = picture('video-21/photos/windiate-photomosaic-noaa.jpg'); q = [float(v) for v in kv.get('x', '.12>.86').split('>')]; f = ease(seg(t, fl(kv, 'c0', 0), fl(kv, 'c1', d))); f = f if 'c1' in kv else f * .85 + .15 * seg(t, 0, d); small_ = fl(dict(z=kv.get('zoom', '1').split('>')[-1]), 'z', 1) < .7; im = _half(id(im), im) if small_ else im; ih, iw = im.shape[:2]; drift = 1 + (.03 * seg(t, fl(kv, 'c1', d), d) if 'c1' in kv else 0); x = q[0] + (q[-1] - q[0]) * f; z = [float(v) for v in kv.get('zoom', '1').split('>')]; s = H / ih * z[0] * (z[-1] / z[0]) ** f * drift; cw = W / s; cx = min(max(x * iw, cw / 2), iw - cw / 2) if cw < iw else iw / 2; cy = ih / 2; M = np.float64([[s, 0, W / 2 - cx * s], [0, s, H / 2 - cy * s]]); fr = cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_CUBIC if s > 1 else cv2.INTER_AREA, borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0)); fr = cv2.transform(fr, np.float32([[.80, 0, 0, -4], [0, 1.02, 0, 2], [0, 0, 1.08, 8]])); blit(cr, fr); P = lambda u, v: (u * iw * s + W / 2 - cx * s, v * ih * s + H / 2 - cy * s)
     for i, (u, v) in enumerate(((.193, .50), (.470, .52), (.741, .54))):
-        if f'm{i + 1}' in kv: a = on(t, float(kv[f'm{i + 1}']), .3); X, Y = P(u, v); a > 0 and (disc(cr, X, Y, 52, str(i + 1), a, 1), put(cr, 'mast', X, Y + 112, 44, HEAD, BRASSL, a, 'c', sh=1))
+        if f'm{i + 1}' in kv: a = on(t, float(kv[f'm{i + 1}']), .3); X, Y = P(u, v); a > 0 and (disc(cr, X, Y, 46, str(i + 1), a, 1))
     if 'wheel' in kv: w0 = float(kv['wheel']); e = ease(seg(t, w0, w0 + .7)); X, Y = P(.066, .575); cr.set_source_rgb(*BRASSL); cr.set_line_width(7); cr.new_path(); e > 0 and (cr.arc(X, Y, 96, -1.57, -1.57 + 6.283 * e), cr.stroke()); cr.new_path(); put(cr, 'her wheel', X + 120, Y + 16, 54, HEAD, BRASSL, on(t, w0 + .3), sh=1)
     words(cr, kv, t, d); tag(cr, 'REAL PHOTO', 'The Windiate from above. NOAA, photo mosaic by Tane Casserley', on(t, .2))
 
