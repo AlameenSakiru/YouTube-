@@ -13,6 +13,7 @@ Title: **Great Lakes Shipwrecks So Perfect Nobody Is Allowed to Touch Them** (65
 | Archaeology | *Archaeology* magazine, July/August 2009 | https://archive.archaeology.org/0907/underwater/newyork.html |
 | Sea Grant | New York Sea Grant, 2010 | https://www.seagrant.sunysb.edu/articles/1393/great-lakes-shipwrecks-pr-glu-10 |
 | GLSHS | Great Lakes Shipwreck Historical Society, release of 16 December 2026, the finders of the *Tom Boy* | https://shipwreckmuseum.com/the-black-powder-captain-and-the-wreck-of-the-tom-boy/ |
+| WPR | Wisconsin Public Radio, December 2026, with its own interview with the society | https://www.wpr.org/news/145-year-old-downed-ship-found-nearly-intact-in-lake-superior |
 | Michigan | State of Michigan, shipwreck questions and answers | https://www.michigan.gov/egle/faqs/water-resources-protection/shipwrecks , https://www.michigan.gov/egle/about/Organization/Water-Resources/submerged-lands/shipwrecks |
 | Selah | Wisconsin Shipwrecks and the National Register file of the steamer *Selah Chamberlain* | https://wisconsinshipwrecks.org/Vessel/Details/562 , https://npgallery.nps.gov/GetAsset/70ca09f8-3f67-418b-aa2b-62a55bcfb91d |
 | Allen file | National Register file of the *Walter B. Allen* (Wisconsin Historical Society, survey of 2010) | https://npgallery.nps.gov/GetAsset/ec71c2db-18c6-4b1d-a2cd-f29379215316 |
@@ -41,12 +42,13 @@ Title: **Great Lakes Shipwrecks So Perfect Nobody Is Allowed to Touch Them** (65
 | One ship arrested; the circle; up to a million dollars | Court; Ontario law |
 | **Museum.** Order of the ships by date of loss | all, see below |
 | Most ships on our map have a dot, *HMS Ontario* a ring | Atlas (34 of 50 published positions; ring = general area only) |
-| **Room one.** Paint; found in 2025 near Marquette on the third day of a search for an F-101 jet lost in 1962; ribs; dead flat; both masts, rigging on the bowsprit; released 16 December 2026 | GLSHS (the finders; named in the film) |
-| Martin Daniels: born at sea, first shipwreck at 16, "eight other shipwrecks before Tom Boy", black powder from Marquette to mines | GLSHS |
+| **Room one.** Paint; found in 2025 near Marquette on the third day of a search for an F-101 jet lost in 1962; ribs; dead flat; both masts, rigging on the bowsprit; released 16 December 2026 | GLSHS; WPR |
+| "They never found the jet" | WPR |
+| Martin Daniels: born at sea, first shipwreck at 16, "eight other shipwrecks before Tom Boy", black powder from Marquette to mines; another ship within a month, "hauling more black powder" | GLSHS; WPR |
 | 1 August 1880, over 2,000 kegs, hand pump, nearly 5 hours, he and a teenager, yawl, picked up by an incoming steamer | GLSHS; the rescue by the *Selah Chamberlain* also in Selah (which puts the loss in Lake Michigan, after a newspaper of 3 August 1880; the wreck lies in Lake Superior) |
-| Tiller, anchor on her side, hand pump, "very gently settled" | GLSHS |
+| Tiller, anchor on her side, hand pump; planks "split open"; "It's almost like a big hand came out of the sky and gently set it on the bottom of the lake", word for word | GLSHS; WPR |
 | Law: searching, diving, photographs yes; removing, altering, destroying without a permit is a crime | Michigan |
-| Depth and gunpowder not mentioned | GLSHS (not in the text) |
+| The gunpowder "is still in its cargo hold" | WPR (named in the film). The depth (about 300 feet, Fox News, seen in a search only) is not in the film |
 | **Room two.** The *Selah Chamberlain*, sunk 13 October 1886, lies 2 miles northeast of Sheboygan Point in Lake Michigan | Selah |
 | *Walter B. Allen*: April 1880, corn from Chicago, South Manitou Island, tug with a steam pump, past Manitowoc on the 16th, water put out the fires | Allen file; WHS |
 | Alongside five times; less than twenty minutes; so much snow that the place was "not exactly known" | Allen file |
@@ -56,7 +58,7 @@ Title: **Great Lakes Shipwrecks So Perfect Nobody Is Allowed to Touch Them** (65
 | Anchor ("it appears that the remaining anchor was removed by divers, who cut the anchor chain"); wheel at the American Club at Kohler (a hotel); mast toppled, no cause given; three stars 0.7 feet wide, one "removed by looters" | Allen file. The state's web page still says that both masts stand: the file is the survey |
 | Sanctuary of 2021, 36 known wrecks; no moving, taking or damaging | NOAA Wisconsin. **Left out on purpose:** the ban on anchoring was put on hold several times, its start is not proven |
 | **Room three.** *Windiate*: launched 1874, late November 1875, Milwaukee to Buffalo, 21,000 bushels, built for 16,000, nine men, extreme cold and high winds | Thunder Bay |
-| "Few believed" she reached Lake Huron; found 1986 off Presque Isle, upright, masts standing, 180 feet (185 in the text of the same page) | Thunder Bay |
+| "Few believed" she reached Lake Huron; found 1986 off Presque Isle, upright, 180 feet (185 in the text of the same page), "masts still standing" | Thunder Bay. Divers' pages (seen in a search only) say that the mainmast is broken: the film says "with masts still up", not "all three" |
 | Mystery; ice "may have"; steering difficult, then impossible; all lost; lifeboat nearby, off the stern | Thunder Bay |
 | First sanctuary on the Great Lakes (2000); "recovering, altering, destroying, possessing, or attempting to" | Thunder Bay |
 | **Room four.** Found 2003 with a robot while looking for another wreck, off Dunkirk; 170 feet; masts to about 100 feet; 37 degrees; company 2004; warrant of arrest; the name of the case | Court, pages 3 to 6 and 33 |

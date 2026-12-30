@@ -54,3 +54,4 @@ All the research rules in one place (collected 18 December 2026 from the channel
 25. **Never work around a website's bot checks, captchas or rate limits.** No automated fetching of Wikipedia or Wikimedia, and no fetching of YouTube watch pages.
 26. **If the network blocks a site,** ask the user to approve access, or use another official source. Never try other routes around the block.
 27. **Never put the user's personal details** (name, email, channel) in requests to outside sites.
+28. **Before a film says "nobody knows", "they haven't said" or "still", search the news again,** above all for a find of the last weeks. (30 December 2026: the finders' release about the *Tom Boy* was silent about her gunpowder; two weeks of newspapers said that it is still in her hold.)
