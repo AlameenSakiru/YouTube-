@@ -55,7 +55,7 @@ Title: **Great Lakes Shipwrecks So Perfect Nobody Is Allowed to Touch Them** (65
 | About 170 feet (WHS and NOAA: 165), upright; "few schooners ... more intact" | Allen file; WHS |
 | Steam pump on its cart with four wheels, pipes into the hold | Allen file |
 | Found 1975, "when looting was prevalent"; "lightly visited" because of her "extreme depth" | Allen file |
-| Anchor ("it appears that the remaining anchor was removed by divers, who cut the anchor chain"); wheel at the American Club at Kohler (a hotel); mast toppled, no cause given; three stars 0.7 feet wide, one "removed by looters" | Allen file. The state's web page still says that both masts stand: the file is the survey |
+| Anchor ("it appears that the remaining anchor was removed by divers, who cut the anchor chain"); wheel at the American Club at Kohler (a hotel); mast toppled, no cause given; three stars 0.7 feet wide, one "removed by looters" | Allen file. The state's web page (WHS) still says that both masts stand, and the film says so |
 | Sanctuary of 2021, 36 known wrecks; no moving, taking or damaging | NOAA Wisconsin. **Left out on purpose:** the ban on anchoring was put on hold several times, its start is not proven |
 | **Room three.** *Windiate*: launched 1874, late November 1875, Milwaukee to Buffalo, 21,000 bushels, built for 16,000, nine men, extreme cold and high winds | Thunder Bay |
 | "Few believed" she reached Lake Huron; found 1986 off Presque Isle, upright, 180 feet (185 in the text of the same page), "masts still standing" | Thunder Bay. Divers' pages (seen in a search only) say that the mainmast is broken: the film says "with masts still up", not "all three" |
@@ -67,7 +67,7 @@ Title: **Great Lakes Shipwrecks So Perfect Nobody Is Allowed to Touch Them** (65
 | *Caledonia*: 1799, fur trade, armed by the British, captured, with Perry 1813, sold 1815 to two men of Erie, *General Wayne*, last mention 1818 | Court |
 | "nameless 1830s schooner that sank carrying grain"; 56 feet, "nearly 20 feet shorter" | Court |
 | One descendant signed ("great-great-great grandfather"), one refused | Court, pages 15 and 32 |
-| Against slavery, carrying people to Canada: the company's theory; "bald speculation" | Court, page 32 |
+| Against slavery, carrying people to Canada: the company's theory; the three appeals judges: "bald speculation", and it would change nothing | Court, page 32 |
 | Lost on 25 March 2011, appeal decided 5 September 2013 by three judges; name not needed; "utterly forgotten and undisturbed, for at least 150 years"; the state owns her; no reward | Court |
 | New York's law: nothing without written permission | Court, note 5 (Education Law, section 233) |
 | Back hold "not fully excavated" | Court |
@@ -83,13 +83,15 @@ Title: **Great Lakes Shipwrecks So Perfect Nobody Is Allowed to Touch Them** (65
 | 1973, gave up, new partner in 2002, robot built with college students, three years, more than 200 square miles, plans from British and Canadian archives | AP; Finders |
 | Scroll at the bow, anchors, belaying pins, small cannon under the tiller, open hatches, silt | Finders |
 | "If it wasn't for the zebra mussels, she looks like she only sunk last week" | AP, word for word |
-| British Admiralty, war grave; payroll stories and why the finders don't believe them; enough film; place secret because of looters | Finders; Archaeology |
+| British Admiralty, war grave; payroll stories and why the finders don't believe them; enough film | Finders |
+| "Once the area's most sought-after wreck, so its location is being kept secret to protect it from looters" | Archaeology (named in the film) |
 | **The empty stand.** *Alvin Clark*, 105 years, raised 1969, rotted, bulldozer 1994, open to visitors | Video 20 |
 | Mussels "threaten to completely cover the wrecks"; on the figurehead (2008); on *HMS Ontario* | Parks Canada; AP |
 | "As far as anybody knows" all seven are there | last looks on file: *HMS Ontario* 2008, the schooner of Lake Erie 2008, *Scourge* and *Hamilton* 2013 |
 
 ## Checks
 
-- Two independent readers on 30 December: one compared 245 statements with the documents (188 fine, the rest corrected), one read it like a viewer (quicker front, shorter rooms two and three, a look around *HMS Ontario*). New lines of the third version were checked against the same documents.
+- Two independent readers on 30 December: one compared 245 statements with the documents (188 fine, the rest corrected), one read it like a viewer (quicker front, shorter rooms two and three, a look around *HMS Ontario*). The new lines of the third version went back to the first reader: 121 statements checked, 109 fine, 12 corrected (among them the gunpowder of the *Tom Boy*, from Wisconsin Public Radio).
+- News of 2024 to 2026 searched for all seven ships on 30 December: nothing newer that changes a line, except the *Tom Boy*.
 - `tools/humanizer/check.py`: score 0, clean.
 - Living people have no names in the film.
