@@ -1,6 +1,8 @@
 # Video 21: what to make next
 
-**Status: proposed on 29 December 2026, 03:20 UTC, waiting for the owner's yes.** The owner asked: "why do i feel we are moving away from our channel's main core that is why youtube isnt pushing our video / are there not new things on our channel that is trending and would make youtube push it and get views?"
+**30 December: the owner wants the title first. New title and shape in [title-30-dec.md](title-30-dec.md): "Great Lakes Shipwrecks So Perfect Nobody Is Allowed to Touch Them". The title ideas below are out.**
+
+**Status: proposed on 29 December 2026, 03:20 UTC.** The owner asked: "why do i feel we are moving away from our channel's main core that is why youtube isnt pushing our video / are there not new things on our channel that is trending and would make youtube push it and get views?"
 
 ## Is the owner right? Partly, yes
 
