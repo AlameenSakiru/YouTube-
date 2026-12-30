@@ -1,0 +1,18 @@
+[
+ ["3", "a boat out near {marquette} michigan with a sonar", {"marquette": {"mar-KET": "M AA R K EH T", "mar-KEET": "M AA R K IY T"}}],
+ ["4", "the beach at south {manitou} island", {"manitou": {"MAN-ih-too": "M AE N IH T UW", "muh-NEE-too": "M AH N IY T UW"}}],
+ ["4", "they were just past {manitowoc} wisconsin", {"manitowoc": {"MAN-ih-tuh-wock": "M AE N IH T AH W AA K", "man-ih-TOE-wock": "M AE N IH T OW W AA K", "MAN-ih-tock": "M AE N IH T AA K"}}],
+ ["4", "in a hotel in {kohler} wisconsin", {"kohler": {"KOH-ler": "K OW L ER", "KAH-ler": "K AA L ER", "KOOL-er": "K UW L ER"}}],
+ ["5", "the cornelia b {windiate} left milwaukee for buffalo", {"windiate": {"WIN-dee-it": "W IH N D IY IH T", "WIN-dee-ate": "W IH N D IY EY T", "WINE-dee-ate": "W AY N D IY EY T"}}],
+ ["5", "through the straits of {mackinac} and come down", {"mackinac": {"MACK-in-aw": "M AE K IH N AO", "MACK-in-ack": "M AE K IH N AE K"}}],
+ ["5", "divers found her off {presque=presque isle} michigan", {"presque": {"presk EEL": "P R EH S K IY L", "presk ILE": "P R EH S K AY L", "PRESS-kwil": "P R EH S K W IH L"}}],
+ ["6", "a ship called the {caledonia} built in", {"caledonia": {"kal-uh-DOH-nee-uh": "K AE L AH D OW N IY AH", "kuh-LEE-doh-nee-uh": "K AH L IY D OW N IY AH"}}],
+ ["7", "the hamilton and the {scourge} we know", {"scourge": {"SKURJ": "S K ER JH", "SKORJ": "S K AO R JH", "SKOWRJ": "S K AW R JH"}}],
+ ["7", "the last of the {mohicans}", {"mohicans": {"moh-HEE-kunz": "M OW HH IY K AH N Z", "MOH-ih-kunz": "M OW IH K AH N Z"}}],
+ ["7", "an old irishman called {trant} and ned says", {"trant": {"trant, like plant": "T R AE N T", "traunt": "T R AO N T"}}],
+ ["7", "a dentist from st {catharines} ontario", {"catharines": {"KATH-rinz": "K AE TH R IH N Z", "kath-uh-REENZ": "K AE TH ER IY N Z"}}],
+ ["7", "jacques {cousteau} has been to see them", {"cousteau": {"koo-STOH": "K UW S T OW", "KOW-stoh": "K AW S T OW", "KUS-toh": "K AH S T OW"}}],
+ ["6", "its property it {doesn=doesn't} know what she's called", {"doesn": {"doesn't": "D AH Z AH N T", "does": "D AH Z"}}],
+ ["6", "the fifth of september {year=twenty thirteen} three more judges", {"year": {"twenty thirteen": "T W EH N T IY TH ER T IY N", "two thousand thirteen": "T UW TH AW Z AH N D TH ER T IY N", "two thousand and thirteen": "T UW TH AW Z AH N D AH N D TH ER T IY N"}}],
+ {"cornelia": "K AO R N IY L Y AH", "windiate": "W IH N D IY EY T"}
+]
