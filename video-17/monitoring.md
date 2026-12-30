@@ -31,3 +31,4 @@ Rules: no automatic switch at 4%. Judge the Home and Suggested click rate after 
 | 2026-12-26 22:37 | **6,766 public views at 72 hours**, 35 an hour (63 before). Day three brought about 1,400 views, after 2,622 and 2,739 | Change nothing. Next look: 7 days (30 December) |
 | 2026-12-27 06:37 | **Passed 7,000: 7,012 public views at 80 hours**, 29 an hour, +1,096 in 24 hours | Change nothing |
 | 2026-12-29 18:39 | **Passed 8,000 public views (8,005)** at 5 days 20 hours; +276 in the last 24 hours, 13 an hour now | Steady. The 7-day look on 30 December |
+| 2026-12-30 22:37 | **7 days: 8,198 public views** (2,622 on day one, 6,766 after three days), 7 an hour now, +161 in 24 hours. After 7 days: video 12 30,840, video 10 29,161, video 7 9,363, **video 17 8,198**, video 14 6,651, video 11 4,282, videos 13, 15 and 16 594, 418 and 339 | Closed: the best film since video 12, not a breakout. Subject and title worked, change nothing |
