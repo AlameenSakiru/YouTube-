@@ -34,7 +34,7 @@ Number 2 is made from the owner's painting by `video-21/thumbnails/make_thumbs.p
 
 {tags}
 
-Every one of them is typed by people (90 beginnings asked on 31 December: `research/video-21/data/tags-31-dec.csv`); "great lakes ship wrecks" is the common spelling mistake.
+Every one of them is typed by people (227 beginnings asked on 31 December, and the first films for 14 phrases: `research/video-21/tags-31-dec.md`); "great lakes ship wrecks" is the common spelling mistake.
 
 ## Card (only one)
 

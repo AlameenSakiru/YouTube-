@@ -17,10 +17,10 @@ Why: `research/video-21/title-30-dec.md`.
 
 Number 2 is made from the owner's painting by `video-21/thumbnails/make_thumbs.py`. No other film of the channel has a stern, a window or a sign on its picture.
 
-## Description (3800 characters)
+## Description (3946 characters)
 
 ```
-If the bottom of the Great Lakes were a museum, the sign in every room would say do not touch. This film is a walk through it after closing time, with one flashlight. The ships in it went down in 1880, 1875, 1813 and 1780, and one of them sometime after 1834. Most of them are still standing upright, with a pump on its cart, a boat beside the hull, or the gunpowder still in the hold.
+If the bottom of the Great Lakes were a museum, the sign in every room would say do not touch. This film is a walk through it after closing time, with one flashlight. The newest arrival is the Tom Boy, a little schooner with gunpowder in her hold, found in Lake Superior and first shown to the public in December 2026. The oldest ship is HMS Ontario, a British warship that has stood on the bottom of Lake Ontario since 1780. Most of them are still upright, with a pump on its cart, a boat beside the hull, or glass in the windows.
 
 Every one of these shipwrecks has a guard: a state, a court, a circle with a million-dollar fine, or two men who won't say where she is. We meet the ships, the guards, and a sailor called Ned Myers who couldn't swim. And on the way out we stop at an empty stand, because one perfect ship was brought up.
 
@@ -74,11 +74,11 @@ Ontario's rule about the circle: https://www.ontario.ca/laws/regulation/060011
 #GreatLakes #Shipwreck #LakeOntario
 ```
 
-## Tags (497 of 500)
+## Tags (492 of 500)
 
-great lakes shipwrecks, perfectly preserved shipwreck, best preserved shipwrecks, great lakes shipwrecks documentary, hms ontario shipwreck, intact shipwreck, shipwrecks in the great lakes, great lakes ship wrecks, tom boy shipwreck, lake superior shipwreck found, lake michigan shipwrecks, lake huron shipwrecks, lake erie shipwreck, lake ontario shipwrecks, cornelia b windiate, war of 1812 great lakes, ghost ships of the great lakes, forbidden shipwrecks, great lakes files
+great lakes shipwrecks, tom boy shipwreck, hms ontario shipwreck, hms ontario, perfectly preserved shipwreck, best preserved shipwrecks, shipwreck found in lake superior, lake ontario shipwrecks, lake erie shipwreck, lake huron shipwrecks, lake michigan shipwrecks, shipwrecks in the great lakes, sunken ships in the great lakes, great lakes shipwrecks documentary, great lakes ghost ships, intact shipwreck, great lakes ship wrecks, cornelia b windiate, great lakes files
 
-Every one of them is typed by people (90 beginnings asked on 31 December: `research/video-21/data/tags-31-dec.csv`); "great lakes ship wrecks" is the common spelling mistake.
+Every one of them is typed by people (227 beginnings asked on 31 December, and the first films for 14 phrases: `research/video-21/tags-31-dec.md`); "great lakes ship wrecks" is the common spelling mistake.
 
 ## Card (only one)
 
