@@ -5,7 +5,7 @@ const { Document, Packer, Paragraph, TextRun, HeadingLevel, AlignmentType, PageB
 const [OUT, PROMPTS, THUMBS, OPTS] = process.argv.slice(2);
 const opt = OPTS ? JSON.parse(fs.readFileSync(OPTS, "utf8")) : {};
 const prompts = fs.readFileSync(PROMPTS, "utf8").trim().split("\n");
-const thumbs = fs.readFileSync(THUMBS, "utf8").trim().split("\n");
+const thumbs = THUMBS === "-" ? [] : fs.readFileSync(THUMBS, "utf8").trim().split("\n");      // "-" = no thumbnail page
 const FONT = "Arial", INK = "1F2933", MUTED = "5B6675", ACCENT = "1F5A7A";
 const run = (t, o = {}) => new TextRun({ text: t, font: FONT, size: o.size ?? 22, color: o.color ?? INK, bold: o.bold });
 const para = (t, o = {}) => new Paragraph({ spacing: { after: o.after ?? 120, line: 276 }, children: [run(t, o)] });
@@ -21,15 +21,17 @@ const children = [
   step("Set your Flow tool to the wide 16:9 shape and the highest image quality your plan allows."),
   step("Go to the next page. Select from the first word of the first prompt to the last word of prompt " + prompts.length + ", copy, and paste it into your tool."),
   step(opt.order || "Each prompt is one paragraph, so it pastes as one line. Line 1 is image 001, line 2 is image 002, and so on."),
-  step("Run the thumbnail prompts on the last page separately."),
+  ...(thumbs.length ? [step("Run the thumbnail prompts on the last page separately.")] : []),
   step("Send me the images when they are done, whatever the tool names them. I will match each one to its shot."),
   para("Do not copy this first page into your tool. If your tool needs an empty line between prompts, tell me and I will send that version.", { color: MUTED, after: 0 }),
   new Paragraph({ children: [new PageBreak()] }),
   ...prompts.map(promptPara),
-  new Paragraph({ children: [new PageBreak()] }),
-  h("Thumbnail prompts (run separately)", HeadingLevel.HEADING_2),
-  para("Save them as " + thumbs.map((_, i) => "thumb-" + (i + 1)).join(", ").replace(/, ([^,]*)$/, " and $1") + ".", { color: MUTED, after: 200 }),
-  ...thumbs.map(promptPara),
+  ...(thumbs.length ? [
+    new Paragraph({ children: [new PageBreak()] }),
+    h("Thumbnail prompts (run separately)", HeadingLevel.HEADING_2),
+    para("Save them as " + thumbs.map((_, i) => "thumb-" + (i + 1)).join(", ").replace(/, ([^,]*)$/, " and $1") + ".", { color: MUTED, after: 200 }),
+    ...thumbs.map(promptPara),
+  ] : []),
 ];
 
 const doc = new Document({
