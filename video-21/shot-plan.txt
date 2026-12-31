@@ -4,22 +4,22 @@
 # beam = x,y,radius@when|... in the picture (0 to 1). file=NNN = video-21/images/NNN.jpg
 
 == 1
-G|-|about five hundred feet down|pic; file=001; z=1.55>1.10; fy=.46; dim=.05; soft=.55; lamp=.9; beam=.10,.72,.30@0|.30,.60,.34@2.2|.50,.44,.46@~seven_windows-.4; run=0>500,feet down@.1-~lake_ontario
+G|-|about five hundred feet down|pic; file=001; z=1.50>1.06; fy=.50; fy2=.44; dim=.06; soft=.55; beam=.505,.72,.36@0|.40,.50,.36@2.0|.50,.32,.56@~seven_windows-.4; run=0>500,feet down@.1-~lake_ontario
 G|-|it was june of two|pic; file=002; z=1.02>1.10; cap=June 2008@.3
-G|-|they'd seen a longboat go|pic; file=003; z=1.04>1.12; dim=.22; beam=.30,.62,.46@0|.46,.60,.46@1.6
-G|-|and then a rudder and|pic; file=001; z=1.30>1.22; fy=.60; fy2=.46; dim=.16; beam=.50,.84,.30@0|.18,.44,.34@~now_the_lights+.4|.80,.44,.34@~of_a_warship+.2
-G|-|she'd been down there since|pic; file=001; z=1.60>1.85; fx=.46; fy=.42; big=1780; bz=200; bs=~seventeen_eighty; by=930; bc=b
-G|-|she was leaning over to|pic; file=004; z=1.02>1.12; dim=.28; beam=.50,.72,.42@0|.50,.40,.44@~both_her_masts|.52,.16,.40@~tops_of_them; run=0>70,feet@~more_than-~seventy_feet+.5@110,900
-G|-|they could see cannons and|pic; file=005; z=1.10>1.22; dim=.22; beam=.46,.62,.36@0|.72,.42,.26@~her_bell
+G|-|they'd seen a longboat go|pic; file=003; z=1.04>1.12; dim=.22; beam=.34,.66,.44@0|.50,.66,.46@1.6
+G|-|and then a rudder and|pic; file=001; z=1.34>1.22; fy=.66; fy2=.40; dim=.16; beam=.505,.72,.30@0|.26,.31,.30@~now_the_lights+.4|.76,.31,.30@~of_a_warship+.2
+G|-|she'd been down there since|pic; file=001; z=1.86>2.05; fx=.50; fy=.36; big=1780; bz=200; bs=~seventeen_eighty; by=940; bc=b; marks=.410,.30,.082@~two_of_her|.589,.30,.082@~two_of_her+.35
+G|-|she was leaning over to|pic; file=004; z=1.02>1.12; dim=.45; beam=.50,.70,.46@0|.50,.36,.50@~both_her_masts|.50,.20,.42@~tops_of_them; run=0>70,feet@~more_than-~seventy_feet+.5@110,900
+G|-|they could see cannons and|pic; file=005; z=1.10>1.22; fy=.56; dim=.32; beam=.64,.78,.38@0|.807,.82,.28@~her_bell
 G|-|she was hms ontario the|pic; file=006; z=1.02>1.12; plate=HMS Ontario^Lost 31 October 1780@~hms_ontario
-G|-|her finders call her the|pic; file=004; z=1.30>1.42; fy=.44; big=The oldest|confirmed shipwreck|in the Great Lakes; bz=96; bs=~the_oldest; bx=1810; bal=r; by=720; sub=as her finders say; sz=46; ss=~the_oldest+1.2
+G|-|her finders call her the|pic; file=004; z=1.30>1.42; fx=.42; fy=.46; dim=.34; beam=.36,.55,.60@0; big=The oldest|confirmed shipwreck|in the Great Lakes; bz=96; bs=~the_oldest; bx=1810; bal=r; by=720; sub=as her finders say; sz=46; ss=~the_oldest+1.2
 G|-|one of the two engineers|pic; file=002; z=1.28>1.42; fy=.45; big=35 years; bz=170; bs=~thirty_five; bc=b; by=900
 G|-|they came home with more|pic; file=003; z=1.40>1.30; dim=.30; beam=.55,.50,.60@0; big=80 minutes of film; bz=112; bs=~eighty_minutes; by=900
 G|-|and they told the newspapers|plan; real=1; v=43.62,-77.9,5.4 > 43.50,-78.25,3.9; c1=9; notag=0; big=Where is she?; bs=~except_where; be=~off_the_southern; bz=140; by=330; bx=960; bal=c; fog=43.44/-78.95,43.50/-78.4,43.42/-77.72@~southern_shore; labs=^Lake Ontario,43.78/-77.9,.2,0,0,74|Niagara,niagara,~niagara_and,-20,62,56|Rochester,rochester,~rochester,0,72,56
 G|-|that was more than eighteen|pic; file=009; z=1.02>1.12; big=18 years; bz=130; bs=~eighteen_years; by=900
 G|-|there are other ships like|plan; ships=47.1/-87.6@~other_ships|43.6/-87.0@~other_ships+.3|44.7/-82.6@~other_ships+.6@3|42.3/-81.3@~other_ships+.9|43.30/-79.75@~other_ships+1.2|43.60/-78.75@~other_ships+1.4|43.78/-77.3@~other_ships+1.7; ss=46; big=Not so much as a nail; bs=~so_much_as; bz=92; by=170; bx=1840; bal=r
 G|-|they stand on the bottom|mosaic; x=.90>.36; zoom=1.05
-G|-|you'd expect to find a|pic; file=007; z=1.02>1.12; dim=.34; beam=.62,.18,.34@0|.60,.40,.46@~every_one|.30,.62,.36@~a_ticket_booth-.4; full=~a_ticket_booth+.5
+G|-|you'd expect to find a|pic; file=007; z=1.02>1.12; dim=.36; beam=.50,.20,.34@0|.64,.46,.48@~every_one|.50,.68,.36@~a_ticket_booth-.4; full=~a_ticket_booth+.5
 G|-|what they've got instead is|pic; file=008; z=1.03>1.12
 G|-|one of the ships was|pic; file=035; z=1.02>1.12
 G|-|two of them have a|rope; s1=~have_a_circle; s2=99; s3=99; big=$1,000,000; bs=~a_million; bx=1160; by=720; bz=112; bc=b; sub=is the highest fine; ss=~a_million+.5
@@ -27,166 +27,170 @@ G|-|and hms ontario has two|pic; file=009; z=1.30>1.42; fy=.55
 G|-|this film is about those|pic; file=010; z=1.02>1.16; dim=.30; beam=.50,.70,.40@0|.50,.42,.50@2.4; full=3.4
 
 == 2
-G|-|so let's say that the|pic; file=010; z=1.10>1.26; dim=.34; beam=.24,.50,.46@.3|.76,.50,.46@~is_a_museum+.6
+G|-|so let's say that the|pic; file=010; z=1.10>1.26; dim=.34; beam=.19,.46,.50@.3|.81,.46,.50@~is_a_museum+.6
 G|-|and the sign in every|flip; file=010; p=Do not touch@~do_not_touch-.2; y=540
 G|-|there are six rooms and|plan; nums=~six_rooms-.2; ns=.22; room=1@~the_farther_in|2@~the_farther_in+.7|3@~the_farther_in+1.4|4@~the_farther_in+2.1|5@~the_farther_in+2.8
 G|-|one of the rooms has|pic; file=032; z=1.03>1.12
-G|-|in another one a sailor|pic; file=011; z=1.03>1.14; dim=.30; beam=.46,.62,.42@0; full=~he_can't_swim
+G|-|in another one a sailor|pic; file=011; z=1.03>1.14; dim=.30; beam=.41,.68,.42@0; full=~he_can't_swim
 G|-|and the last room isn't|plan; nums=-9; v=44.6,-81.8,14 > 43.70,-78.4,6.4; c1=2.6; six=~isn't_on; room=6@~isn't_on+1.2
-G|-|just inside the entrance there's|pic; file=012; z=1.02>1.12; dim=.24; beam=.50,.86,.40@0|.50,.56,.50@~an_empty_stand
-G|-|it belongs to a ship|pic; file=012; z=1.26>1.40; fy=.62
+G|-|just inside the entrance there's|pic; file=012; z=1.02>1.12; dim=.24; beam=.37,.80,.40@0|.47,.62,.52@~an_empty_stand
+G|-|it belongs to a ship|pic; file=012; z=1.26>1.40; fx=.44; fy=.64
 G|-|most ships on our wall|atlas; dots=~a_solid_dot-.6; me=~hms_ontario; qr=~the_map_and
 
 == 3
-G|-|room one is lake superior|pic; file=013; z=1.02>1.14; dim=.24; beam=.50,.55,.44@0|.42,.58,.30@~still_paint; plate=Room one^Lake Superior@.3-4.6@tl
+G|-|room one is lake superior|pic; file=013; z=1.02>1.14; dim=.24; beam=.44,.46,.50@0|.50,.68,.30@~still_paint; plate=Room one^Lake Superior@.3-4.6@tl
 G|-|the great lakes shipwreck historical|pic; file=013; z=1.36>1.46; fx=.46; fy=.46; plate=First shown^December 2026@~middle_of_december@bl
 G|-|the year before it had|plan; real=1; v=47.2,-87.2,6.6 > 46.75,-87.3,3.6; labs=Marquette,marquette,~marquette-.2,-24,58,58|^Lake Superior,47.15/-86.2,.1,0,0,70; grid=46.62,-87.32,46.86,-86.75@~with_a_sonar-~an_air_force+2; cap=2025@.2
-G|-|looking for an air force|pic; file=014; z=1.03>1.14; dim=.40; beam=.50,.50,.60@0|.52,.18,.36@~air_force_jet; full=~went_down; big=Lost in 1962; bs=~nineteen_sixty; bz=100
+G|-|looking for an air force|pic; file=014; z=1.03>1.14; dim=.40; beam=.60,.50,.60@0|.38,.17,.36@~air_force_jet; full=~went_down; big=Lost in 1962; bs=~nineteen_sixty; bz=100
 G|-|on the second day the|sonar; look=1; s1=~something_like; cap=Day two@.2
 G|-|the third day was dead|sonar; look=2; s1=~a_little_ship; cap=Day three@.2; go=40
-G|-|she was sitting upright with|pic; file=013; z=1.12>1.24; fy=.42; dim=.26; beam=.50,.60,.42@0|.50,.24,.40@~both_her_masts|.80,.46,.28@~on_her_bowsprit
-G|-|they never did find the|pic; file=014; z=1.44>1.58; fx=.52; fy=.24
+G|-|she was sitting upright with|pic; file=013; z=1.12>1.24; fy=.42; dim=.26; beam=.46,.62,.42@0|.51,.24,.40@~both_her_masts|.28,.48,.28@~on_her_bowsprit
+G|-|they never did find the|pic; file=014; to=014b@~find-.1; z=1.44>1.58; fx=.42; fy=.24
 G|-|she was the tom boy|flip; file=013; p=Tom Boy^50 feet · lost 1 August 1880@.1; y=560
 G|-|and she'd belonged to a|pic; file=015; z=1.04>1.14; fx=.46
 G|-|martin daniels was born at|tally; first=~first_shipwreck; s1=~counts_eight-.2; gap=.24; top=Martin Daniels; sub=shipwrecks, and then this one
-G|-|in the end he came|pic; file=015; z=1.22>1.34; fx=.58; fy=.60
+G|-|in the end he came|pic; file=015; z=1.24>1.36; fx=.32; fy=.62
 G|-|he carried it from marquette|plan; real=1; v=47.5,-87.7,10 > 47.4,-87.6,8.6; way=marquette,46.9/-87.1,47.6/-87.4,47.48/-87.9@.3-3@ship2|marquette,46.75/-86.8,46.5/-86.0,46.65/-85.3@1.2-4@dash; labs=Marquette,marquette,.1,-20,56,54|^the mines,46.75/-89.2,~the_mines,0,0,60
 G|-|on the first of august|pic; file=016; z=1.02>1.12; cap=1 August 1880@.2; big=2,000 kegs of gunpowder; bs=~two_thousand; bz=96; by=890
-G|-|the crew was daniels and|pic; file=016; z=1.24>1.36; fy=.55; dim=.32; beam=.46,.52,.40@0|.52,.52,.30@~one_hand_pump
-G|-|they worked it for nearly|pic; file=016; z=1.60>1.80; fx=.52; fy=.52; big=5 hours; bz=170; bs=~five_hours; bc=b
-G|-|then they got into the|pic; file=017; z=1.02>1.13; dim=.36; beam=.34,.62,.38@0|.70,.42,.42@~a_steamer|.20,.34,.30@~the_tom_boy
-G|-|within a month daniels had|pic; file=015; z=1.40>1.24; fx=.34; fy=.55; big=A month later; bs=.3; bz=92
-G|-|it's almost like a big|pic; file=018; z=1.02>1.16; plate=The shipwreck society^to Wisconsin Public Radio@~somebody_from
-G|-|some of her planks have|pic; file=019; z=1.02>1.12; dim=.20; beam=.30,.66,.36@0|.36,.42,.36@~the_tiller
-G|-|and an anchor hanging off|pic; file=013; z=1.75>1.90; fx=.66; fy=.60; dim=.25; beam=.66,.60,.28@0
-G|-|and that pump the guard|pic; file=019; z=1.44>1.60; fx=.62; fy=.46; dim=.16; beam=.62,.46,.30@0
-G|-|the guard in this room|pic; file=008; z=1.16>1.28; fx=.46; plate=Guard^the law of Michigan@~the_law
+G|-|the crew was daniels and|pic; file=016; z=1.24>1.36; fy=.56; dim=.32; beam=.50,.58,.38@0|.512,.58,.24@~one_hand_pump
+G|-|they worked it for nearly|pic; file=016; z=1.60>1.80; fx=.52; fy=.56; big=5 hours; bz=170; bs=~five_hours; bc=b
+G|-|then they got into the|pic; file=017; z=1.02>1.13; dim=.36; beam=.50,.62,.38@0|.64,.36,.42@~a_steamer|.31,.44,.32@~the_tom_boy
+G|-|within a month daniels had|pic; file=015; z=1.46>1.28; fx=.66; fy=.42; big=A month later; bs=.3; bz=92
+G|-|it's almost like a big|pic; file=018; z=1.02>1.12; plate=The shipwreck society^to Wisconsin Public Radio@~somebody_from
+G|-|and gently set it on|pic; file=018; z=1.55>1.72; fx=.55; fy=.56
+G|-|some of her planks have|pic; file=019; z=1.02>1.12; dim=.20; beam=.42,.80,.36@0|.66,.55,.36@~the_tiller
+G|-|and an anchor hanging off|pic; file=013; z=1.75>1.90; fx=.44; fy=.64; dim=.25; beam=.44,.66,.32@0
+G|-|and that pump the guard|pic; file=019; z=1.44>1.60; fx=.44; fy=.46; dim=.16; beam=.44,.44,.36@0
+G|-|the guard in this room|pic; file=008; z=1.16>1.28; fx=.46; plate=Guard^the law of Michigan@~the_law@tr
 G|-|you may search for ships|sign; head=The law of the State of Michigan; i=+Search for ships@~search_for|+Dive to them@~dive_to_them|+Take their picture@~take_their|-Break or take anything@~break_anything; foot=without a permit, that is a crime@~that's_a_crime
-G|-|and the gunpowder is still|pic; file=020; z=1.02>1.20; dim=.10; soft=.5; beam=.50,.40,.24@0|.50,.56,.40@~still_in_her
+G|-|and the gunpowder is still|pic; file=020; z=1.02>1.20; dim=.10; soft=.5; beam=.53,.30,.28@0|.53,.62,.44@~still_in_her
 
 == 4
-G|-|the steamer that picked those|pic; file=017; z=1.40>1.52; fx=.72; fy=.44
+G|-|the steamer that picked those|pic; file=017; z=1.40>1.54; fx=.64; fy=.40
 G|-|is lying in room two|plan; nums=-9; v=45.42,-84.1,22.6 > 44.9,-86.0,15; c1=5; room=1@-9|2@.5; way=in12@0-2.6@walk; labs=the steamer,43.80/-87.45,~herself_now-.6,60,-44,56
-G|-|the ship we've come to|pic; file=021; z=1.02>1.10; dim=.24; beam=.30,.60,.42@0|.60,.55,.50@1.4; full=2.6; plate=Walter B. Allen^Lost 16 April 1880@~walter_b
+G|-|the ship we've come to|pic; file=021; z=1.02>1.10; dim=.24; beam=.24,.62,.42@0|.55,.55,.50@1.4; full=2.6; plate=Walter B. Allen^Lost 16 April 1880@~walter_b
 G|-|in april of that same|plan; real=1; v=43.4,-86.9,8.8 > 44.15,-86.6,6.4; way=chicago,42.9/-87.3,44.2/-86.7,manitou@~from_chicago-~put_her_on+.8@ship2; labs=Chicago,chicago,.2,-20,60,54|South Manitou Island,manitou,~south_manitou-.3,34,-24,54; cap=April 1880@.2
-G|-|a tug came out set|pic; file=022; z=1.02>1.12; dim=.42; beam=.30,.54,.40@0|.66,.50,.34@~a_steam_pump; full=~in_tow
+G|-|a tug came out set|pic; file=022; z=1.02>1.12; dim=.42; beam=.26,.64,.38@0|.63,.52,.32@~a_steam_pump; full=~in_tow
 G|-|they were just past manitowoc|plan; real=1; v=44.35,-87.0,4.8 > 44.15,-87.3,3.6; way=manitou,44.75/-86.6,44.35/-87.1,44.0/-87.42@.1-3.4@ship2; labs=Manitowoc,manitowoc,~manitowoc-.2,-24,14,58|South Manitou Island,manitou,.1,-26,-22,46
 G|-|and the waves came over|pic; file=023; z=1.02>1.16; splash=.2
 G|-|the tug had to come|pic; file=024; z=1.02>1.10; big=5 times; bz=170; bs=~five_times; bc=b
 G|-|less than twenty minutes later|pic; file=024; z=1.24>1.40; fx=.60; fy=.55; white=~it_was_snowing-~say_exactly+1.2
 G|-|she landed on her keel|pic; file=021; z=1.10>1.22; fy=.55; run=0>170,feet down@.3-~seventy_feet+.4; dim=.36; beam=.50,.60,.55@0
 G|-|and the state of wisconsin|say; file=021; q=“there are few schooners|on the bottom of the Great Lakes@~on_the_bottom|more intact than this one”@~more_intact; who=Wisconsin Historical Society; sz=82
-G|-|the steam pump is on|pic; file=025; z=1.02>1.12; dim=.24; beam=.50,.46,.38@0|.50,.70,.34@~four_wheels|.74,.62,.34@~its_pipes
-G|-|divers found her in nineteen|pic; file=021; z=1.34>1.44; fx=.40; fy=.55; big=1975; bz=170; bs=~nineteen_seventy; bc=b
+G|-|the steam pump is on|pic; file=025; z=1.02>1.12; dim=.24; beam=.58,.42,.38@0|.66,.62,.32@~four_wheels|.50,.74,.36@~its_pipes
+G|-|divers found her in nineteen|pic; file=025b; z=1.50>1.66; fx=.72; fy=.36; dim=.14; soft=.5; beam=.60,.42,.28@0|.755,.31,.40@.9; big=1975; bz=170; bs=~nineteen_seventy; bc=b
 G|-|the archaeologists who measured her|pic; file=021; z=1.50>1.36; fx=.62; fy=.60; dim=.30; beam=.40,.62,.32@0|.74,.62,.32@~got_off_lightly; cap=The report of 2010@.3
-G|-|her last anchor is gone|pic; file=026; z=1.02>1.16; dim=.16; beam=.46,.40,.30@0|.52,.62,.32@~cut_the_chain
-G|-|her wheel went up in|pic; file=027; z=1.10>1.02; dim=.50; beam=.50,.40,.44@0; full=2.4; plate=Kohler, Wisconsin@~kohler@br
-G|-|one of her masts was|pic; file=021; z=1.44>1.56; fx=.60; fy=.50; dim=.20; beam=.60,.52,.34@0
-G|-|and there used to be|pic; file=028; z=1.16>1.04; dim=.14; beam=.28,.42,.24@.2|.50,.42,.24@~across_her_stern|.72,.42,.24@~eight_inches
-G|-|there are two left|pic; file=028; z=1.34>1.50; fx=.68; fy=.44; dim=.10; beam=.72,.42,.26@0
+G|-|her last anchor is gone|pic; file=026; z=1.02>1.16; dim=.16; beam=.515,.34,.32@0|.52,.64,.30@~cut_the_chain
+G|-|her wheel went up in|pic; file=027; z=1.10>1.02; dim=.50; beam=.486,.36,.42@0; full=2.4; plate=Kohler, Wisconsin@~kohler@br
+G|-|one of her masts was|pic; file=021; z=1.50>1.62; fx=.76; fy=.52; dim=.24; beam=.80,.555,.34@0|.61,.36,.48@~still_has_it-.3
+G|-|and there used to be|pic; file=028; z=1.45>1.32; fx=.50; fy=.45; dim=.14; beam=.353,.45,.22@.2|.497,.45,.22@~across_her_stern|.634,.45,.22@~eight_inches
+G|-|there are two left|pic; file=028; z=1.50>1.75; fx=.58; fy=.45; dim=.12; beam=.60,.45,.34@0
 G|-|she has a guard now|plan; real=1; v=43.9,-86.9,4.6 > 43.85,-87.2,3.4; fog=43.36/-87.72,43.75/-87.52,44.18/-87.36@~national_sanctuary-.6@.55@g; labs=Manitowoc,manitowoc,.2,-24,14,50|Sheboygan,sheboygan,.3,-24,14,50; note=National sanctuary^since 2021@~national_sanctuary@1100,220; big=36 wrecks; bs=~thirty_six; bz=130; bx=1780; bal=r; by=860
 G|-|if you're good enough to|sign; file=021; head=Wisconsin Shipwreck Coast^National Marine Sanctuary; i=+Dive down and look at her@~go_down|-Everything else@~that's_all; sz=74
 
 == 5
 G|-|the ship in room three|plan; nums=-9; v=45.3,-84.5,15 > 45.2,-84.5,13.6; ships=45.05/-82.85@.2@3; room=3@.1|2@~in_room_two-.4; way=44.9/-83.2,45.55/-83.9,straits,45.7/-85.4,44.6/-86.8,43.9/-87.0@~supposed_to-~in_room_two+.5@dash
-G|-|in the last days of|pic; file=029; z=1.02>1.13; plate=Cornelia B. Windiate^Milwaukee, November 1875@~cornelia
+G|-|in the last days of|pic; file=029; z=1.82>1.94; fx=.74; fy=.26; fx2=.70; fy2=.62; plate=Cornelia B. Windiate^Milwaukee, November 1875@~cornelia@br
 G|-|she was built to carry|grain; s1=~thousand_bushels; s2=~twenty_one
-G|-|it was bitterly cold and|pic; file=030; z=1.02>1.10
+G|-|it was bitterly cold and|pic; file=030; z=1.85>2.00; fx=.72; fy=.34
 G|-|to get to buffalo she|plan; nums=-9; v=44.9,-84.4,15.5; way=milwaukee,44.3/-87.0,45.55/-85.8,straits@.6-~straits_of+.3@ship3|straits,45.5/-83.6,44.4/-82.6,43.3/-82.25,porthuron@~come_down-~through_lake_huron+.6@dash; labs=Milwaukee,milwaukee,.1,-24,14,50|Buffalo,buffalo,.3,26,34,50|the straits,straits,~straits_of,20,-44,46; ss=66
 G|-|she never got there and|plan; nums=-9; v=44.8,-84.4,14.4 > 44.7,-85.2,11; room=2@~few_people; ships=44.45/-86.8@.1@3; labs=^somewhere here?,43.9/-85.25,~few_people+.8,0,0,56; ss=66
-G|-|in nineteen eighty six divers|plan; real=1; v=45.4,-83.4,5.2 > 45.38,-83.3,3.6; ring=presque,~divers_found+.4,60; labs=Presque Isle,45.35/-83.48,~off_presque,-24,16,60|^Lake Huron,45.05/-82.7,.1,0,0,66; cap=1986@.2
+G|-|in nineteen eighty six divers|plan; real=1; v=45.4,-83.4,5.2 > 45.38,-83.3,3.6; ring=presque,~divers_found+.4,60; labs=Presque Isle,45.35/-83.48,~off_michigan,-24,16,60|^Lake Huron,45.05/-82.7,.1,0,0,66; cap=1986@.2
 G|-|she was standing upright in|mosaic; x=.14>.50; zoom=1.0>.445; c1=~with_masts+.2; m1=~masts_still; m2=~masts_still+.35; m3=~masts_still+.7; cap=180 feet down@~a_hundred_and
 G|-|as if she'd come in|pic; file=031; z=1.02>1.12
 G|-|that's lake huron for more|plan; nums=-9; v=45.3,-84.5,14 > 45.2,-84.0,12; room=3@0; ships=45.25/-83.0@-1@3; ss=74; big=110 years; bz=130; bs=~a_hundred_and; bx=1820; bal=r; by=200
-G|-|what happened to her is|pic; file=031; z=1.24>1.36; fy=.48; dim=.22; beam=.30,.50,.40@0|.66,.46,.40@2
-G|-|the sanctuary that looks after|pic; file=030; z=1.14>1.24; fx=.56
-G|-|in that kind of cold|pic; file=030; z=1.50>1.66; fx=.70; fy=.44
+G|-|what happened to her is|pic; file=031; z=1.24>1.36; fy=.50; dim=.22; beam=.40,.48,.42@0|.60,.58,.42@2
+G|-|the sanctuary that looks after|pic; file=030; z=2.05>2.25; fx=.74; fy=.44
+G|-|in that kind of cold|pic; file=030; z=2.40>2.60; fx=.60; fy=.62
 G|-|until the ship won't do|mosaic; x=.10>.06; zoom=2.1>2.3; wheel=~what_the_wheel
-G|-|all nine of them were|pic; file=031; z=1.40>1.52; fx=.40; fy=.66; dim=.16; beam=.50,.40,.36@0|.24,.80,.24@~their_boat
-G|-|the guard here is another|pic; file=008; z=1.30>1.40; fx=.44; plate=The oldest sanctuary^on the Great Lakes@~the_oldest
+G|-|all nine of them were|pic; file=031; z=1.40>1.52; fx=.62; fy=.66; dim=.16; beam=.52,.55,.36@0|.744,.85,.26@~their_boat
+G|-|the guard here is another|pic; file=008; z=1.30>1.40; fx=.44; plate=The oldest sanctuary^on the Great Lakes@~the_oldest@tr
 G|-|you may not recover any|sign; head=Thunder Bay^National Marine Sanctuary; i=-Recover any part@~not_recover|-Alter it@~alter_it|-Destroy it@~destroy_it|-Possess it@~possess_it|-Try@~not_try; sz=64
-G|-|the boat stays where it|pic; file=031; z=1.90>2.10; fx=.24; fy=.80; dim=.18; beam=.24,.80,.26@0
+G|-|the boat stays where it|pic; file=031; z=1.90>2.10; fx=.74; fy=.82; dim=.18; beam=.744,.85,.28@0
 
 == 6
-G|-|there's a judge at the|pic; file=032; z=1.02>1.12; dim=.30; beam=.50,.60,.42@0
-G|-|this is lake erie and|pic; file=033; z=1.04>1.16; dim=.14; beam=.20,.50,.36@0|.60,.46,.40@~has_no_name-.4; plate=Room four^Lake Erie@.2-3@tl
+G|-|there's a judge at the|pic; file=032; z=1.02>1.12; dim=.30; beam=.50,.64,.44@0
+G|-|this is lake erie and|pic; file=033; z=1.04>1.16; dim=.14; beam=.245,.55,.34@0|.50,.52,.48@~has_no_name-.4; plate=Room four^Lake Erie@.2-3@tl
 G|-|in two thousand three a|plan; real=1; v=42.5,-80.4,6.4 > 42.6,-79.8,4.2; labs=Dunkirk,dunkirk,~dunkirk-.2,20,62,58|Buffalo,buffalo,.3,24,10,50|^Lake Erie,42.25/-81.4,.1,0,0,66; grid=42.50,-79.95,42.68,-79.35@.5-4; cap=2003@.2
-G|-|and his robot found him|pic; file=033; z=1.20>1.34; fx=.60; dim=.10; soft=.55; beam=.92,.66,.20@0|.58,.50,.50@1.4
+G|-|and his robot found him|pic; file=033; z=1.20>1.34; fx=.46; dim=.10; soft=.55; beam=.24,.56,.24@0|.50,.50,.54@1.4
 G|-|she was standing in a|pic; file=033; z=1.02>1.10; run=0>170,feet@.2-~seventy_feet+.3; re=~with_the_tops; big=100 feet above her masts; bz=88; bs=~a_hundred_feet; by=250; bx=1810; bal=r
 G|-|down there it stays as|pic; file=034; z=1.02>1.12; big=37 °F; bz=150; bs=~of_a_refrigerator; bc=b; bx=1810; bal=r
 G|-|he started a company and|pic; file=035; z=1.02>1.10; plate=Arrested^August 2004@~had_her_arrested
-G|-|that really is the word|pic; file=035; z=1.26>1.40; fx=.52; fy=.44
+G|-|that really is the word|pic; file=035; z=1.26>1.40; fx=.47; fy=.56
 G|-|the case was called northeast|doc; z=.62>1.02; y=.40; y2=.458; c0=.6; c1=3.4; hl=.355,.3475,.29,.0205@~northeast_research|.125,.4470,.75,.0200@~one_shipwrecked|.125,.4662,.75,.0200@~one_shipwrecked+.7
 G|-|new york told the court|doc; z=.98>1.06; y=.60; hl=.39,.6040,.22,.0205@~state_property-1.2
-G|-|the company said that it|pic; file=012; z=1.10>1.22; dim=.30; beam=.50,.58,.52@0
-G|-|first it had to find|pic; file=033; z=1.50>1.66; fx=.52; fy=.56; dim=.12; beam=.36,.56,.26@0|.60,.56,.26@~on_her_anywhere
-G|-|so the divers went through|pic; file=036; z=1.02>1.10; dim=.26; beam=.20,.55,.34@0|.40,.50,.40@1.2
-G|-|she had wheat and barley|pic; file=036; z=1.16>1.26; dim=.20; beam=.18,.48,.28@0|.36,.60,.26@~hickory_nuts
+G|-|the company said that it|pic; file=012; z=1.10>1.22; fx=.46; dim=.30; beam=.45,.62,.54@0
+G|-|first it had to find|pic; file=033; z=1.50>1.66; fx=.46; fy=.62; dim=.12; beam=.36,.67,.26@0|.50,.67,.28@~on_her_anywhere
+G|-|so the divers went through|pic; file=036; z=1.02>1.10; dim=.26; beam=.26,.40,.36@0|.42,.64,.42@1.2
+G|-|she had wheat and barley|pic; file=036; z=1.16>1.26; fy=.46; dim=.20; beam=.25,.40,.32@0|.527,.42,.26@~hickory_nuts
 G|-|and the archaeologists said that|pic; file=037; z=1.02>1.14; big=Whiskey; bz=150; bs=~whiskey-.2; bc=b
-G|-|there were watches and brass|pic; file=036; z=1.24>1.36; fx=.60; dim=.18; beam=.50,.42,.24@0|.66,.62,.22@~brass_buttons|.86,.40,.26@~furniture|.62,.36,.22@~two_compasses
-G|-|the newest coin was from|pic; file=036; z=1.70>1.84; fx=.72; fy=.66; big=1834; bz=190; bs=~eighteen_thirty; bc=b
-G|-|they also found that somebody|pic; file=033; z=1.40>1.30; fx=.40; fy=.60; dim=.08; soft=.6; beam=.50,.60,.30@0; off=~had_gone_down+1.2
-G|-|the company thought that it|pic; file=038; z=1.02>1.12; plate=Caledonia^built 1799@~the_caledonia
-G|-|and when the war of|pic; file=038; z=1.28>1.40; fx=.44; big=1812; bz=170; bs=~eighteen_twelve; bc=b
+G|-|there were watches and brass|pic; file=036; z=1.24>1.36; fx=.56; fy=.60; dim=.18; beam=.26,.65,.28@0|.49,.755,.20@~brass_buttons|.87,.58,.28@~furniture|.57,.60,.26@~two_compasses
+G|-|the newest coin was from|pic; file=036; z=1.85>2.05; fx=.62; fy=.72; big=1834; bz=190; bs=~eighteen_thirty; bc=b
+G|-|they also found that somebody|pic; file=033; z=1.40>1.30; fx=.46; fy=.58; dim=.08; soft=.6; beam=.43,.62,.34@0; off=~had_gone_down+1.2
+G|-|the company thought that it|pic; file=035; z=1.85>2.05; fx=.64; fy=.44
+G|-|there was a ship called|pic; file=038; z=1.02>1.12; plate=Caledonia^built 1799@~the_caledonia@br
+G|-|and when the war of|pic; file=038; z=1.40>1.54; fx=.68; fy=.48; big=1812; bz=170; bs=~eighteen_twelve; bc=b
 G|-|the americans captured her and|pic; file=039; z=1.02>1.13; big=Lake Erie, 1813; bz=96; bs=~lake_erie
 G|-|after the war two men|flip; p=Caledonia^built 1799@.1|General Wayne^Erie, Pennsylvania, 1815@~the_general|^@~no_more_word
-G|-|if this was the caledonia|pic; file=039; z=1.34>1.46; fx=.44; fy=.55
-G|-|the state said that she|say; q=“nameless 1830s schooner@~nameless|that sank carrying grain”@~that_sank; who=The State of New York, in court
+G|-|if this was the caledonia|pic; file=039; z=1.34>1.46; fx=.52; fy=.56
+G|-|the state said that she|say; file=035; q=“nameless 1830s schooner@~nameless|that sank carrying grain”@~that_sank; who=The State of New York, in court
 G|-|its expert had compared the|size; s1=.3; n1=~fifty_six; s2=~and_this_ship; s3=~almost_twenty
 G|-|so the company went looking|family; big=Who owns her?; bs=.2; be=~it_found_a-.2; bx=960; by=520; bal=c; bz=150; s1=~a_woman; s2=~great_great; s3=~one_of_the
-G|-|and she signed over to|pic; file=041; z=1.30>1.42; fy=.62
+G|-|and she signed over to|pic; file=041; z=1.30>1.42; fy=.56
 G|-|a descendant of the other|flip; p=The other family^asked to sign, too@.1|No@~said_no; file=035
-G|-|there was one more thing|pic; file=033; z=1.10>1.20; fx=.46; dim=.22; beam=.30,.55,.40@0|.60,.50,.44@2.4; big=Why did nobody look for her?; bs=~never_go; bz=84
-G|-|the company had an answer|pic; file=035; z=1.42>1.30; fx=.46
+G|-|there was one more thing|pic; file=033; z=1.10>1.20; fx=.48; dim=.22; beam=.43,.64,.38@0|.58,.36,.48@2.4; big=Why did nobody look for her?; bs=~never_go; bz=84
+G|-|the company had an answer|pic; file=035; z=1.42>1.30; fx=.48; fy=.55
 G|-|they'd both been against slavery|pic; file=040; z=1.02>1.12
-G|-|across the lake to canada|pic; file=040; z=1.30>1.42; fx=.44; fy=.56
+G|-|across the lake to canada|pic; file=040; z=1.30>1.42; fx=.56; fy=.55
 G|-|the company lost in twenty|pic; file=041; z=1.02>1.10; cap=2011@~twenty_eleven-.2-~on_the_fifth; plate=5 September 2013@~fifth_of_september@bl
-G|-|they called the story about|say; file=041; q=“bald speculation”@~bald_speculation; who=U.S. Court of Appeals, 2013; sz=150; ws=~bald_speculation+.8
-G|-|they didn't need to know|pic; file=033; z=1.02>1.12; dim=.18; beam=.56,.50,.44@0
-G|-|she'd been lying at the|say; file=033; q=“utterly forgotten@~utterly_forgotten|and undisturbed,@~and_undisturbed|for at least 150 years”@~for_at_least; who=U.S. Court of Appeals, 2013; sz=112
-G|-|and nobody had ever come|pic; file=033; z=1.34>1.44; fy=.42; dim=.20; beam=.50,.42,.46@0
-G|-|that made her an abandoned|flip; file=033; p=^@.05|State of New York^the owner of this ship@~belongs_to_the
-G|-|the company didn't get the|pic; file=012; z=1.36>1.24; fy=.58
+G|-|they called the story about|say; file=041; q=“bald speculation”@~bald_speculation; who=U.S. Court of Appeals, 2013; sz=150; x=270; ws=~bald_speculation+.8
+G|-|they didn't need to know|pic; file=032; z=1.36>1.50; fx=.50; fy=.62; dim=.30; beam=.50,.66,.50@0
+G|-|she'd been lying at the|say; file=037; q=“utterly forgotten@~utterly_forgotten|and undisturbed,@~and_undisturbed|for at least 150 years”@~for_at_least; who=U.S. Court of Appeals, 2013; sz=112
+G|-|and nobody had ever come|pic; file=033; z=1.34>1.44; fy=.42; dim=.20; beam=.55,.36,.48@0
+G|-|that made her an abandoned|flip; file=041; p=^@.05|State of New York^the owner of this ship@~belongs_to_the
+G|-|the company didn't get the|pic; file=012; z=1.36>1.24; fx=.44; fy=.62
 G|-|in new york you may|sign; head=The law of the State of New York; i=-Dig in her@~dig_in_her|-Damage her@~damage_her|-Take anything out of her@~take_anything; foot=without written permission@~without_written
 G|-|so as far as we|pic; file=033; z=1.12>1.02; dim=.26; beam=.50,.50,.50@0
-G|-|the divers never finished emptying|pic; file=037; z=1.14>1.30; dim=.12; beam=.44,.56,.30@0|.52,.56,.36@~hickory_nuts
-G|-|new york knows that she's|pic; file=033; z=1.62>1.80; fx=.54; fy=.56; dim=.08; beam=.40,.56,.24@0|.60,.56,.24@~it_doesn't_know
+G|-|the divers never finished emptying|pic; file=037; z=1.14>1.30; dim=.12; beam=.30,.55,.30@0|.51,.62,.38@~hickory_nuts
+G|-|new york knows that she's|pic; file=033; z=1.62>1.80; fx=.44; fy=.64; dim=.08; beam=.36,.69,.24@0|.49,.69,.26@~it_doesn't_know
 
 == 7
-G|-|there are two ships in|pic; file=052; z=1.02>1.12; dim=.26; beam=.36,.62,.46@0|.76,.30,.36@~and_the_scourge; plate=The Hamilton@~the_hamilton@bl||The Scourge@~and_the_scourge@br
-G|-|because a sailor called ned|pic; file=011; z=1.04>1.18; dim=.26; beam=.46,.62,.40@0; plate=Ned Myers@~ned_myers
-G|-|thirty years later he told|pic; file=051; z=1.02>1.10; cap=1843@.2; plate=James Fenimore Cooper@~james_fenimore@br
-G|-|it's lake ontario on the|pic; file=042; z=1.02>1.12; cap=7 August 1813@.2
+G|-|there are two ships in|pic; file=052; z=1.02>1.10; dim=.30; beam=.60,.62,.52@0|.24,.32,.36@~and_the_scourge; plate=The Hamilton@~the_hamilton@br||The Scourge@~and_the_scourge@ml
+G|-|because a sailor called ned|pic; file=011; z=1.04>1.18; dim=.26; beam=.41,.68,.40@0; plate=Ned Myers@~ned_myers@br
+G|-|thirty years later he told|pic; file=051; z=1.02>1.12; fx=.40; cap=1843@.2
+G|-|that was james fenimore cooper|pic; file=051; z=1.44>1.56; fx=.74; fy=.50; plate=James Fenimore Cooper@.2@br
+G|-|it's lake ontario on the|pic; file=042; z=1.02>1.10; cap=7 August 1813@.2
+G|-|the american fleet and the|pic; file=042; z=1.62>1.62; fx=.34; fx2=.70; fy=.46; fy2=.46
 G|-|ned says that it was|pic; file=042; z=1.20>1.32; fy=.60; big=“as smooth as|a looking-glass”; bs=~as_smooth; bz=100; by=800
 G|-|and that the british were|pic; file=042; z=1.50>1.64; fx=.70; fy=.48
 G|-|he was on the american|pic; file=043; z=1.02>1.10; plate=The Scourge^ten guns@~the_scourge
-G|-|she tipped so easily that|pic; file=043; z=1.30>1.42; fx=.44; fy=.42
-G|-|the captain told them to|pic; file=011; z=1.02>1.10; fx=.60
-G|-|ned lay down next to|pic; file=011; z=1.36>1.50; fx=.46; fy=.62
-G|-|what woke him was big|pic; file=011; z=1.70>1.60; fx=.40; fy=.60; dim=.12; soft=.6; beam=.40,.58,.24@0; off=~couldn't_see
+G|-|she tipped so easily that|pic; file=043; z=1.30>1.42; fx=.64; fy=.42
+G|-|the captain told them to|pic; file=011; z=1.02>1.10; fx=.52
+G|-|ned lay down next to|pic; file=011; z=1.36>1.50; fx=.42; fy=.68
+G|-|what woke him was big|pic; file=011; z=1.90>1.75; fx=.40; fy=.60; dim=.12; soft=.6; beam=.385,.58,.26@0; off=~couldn't_see
 G|-|he told tom that it|say; file=011; q=“This is nothing.@~this_is_nothing|We're neither pepper nor salt.”@~we're_neither; who=Tom Goldsmith; dim=.16; blur=8; sz=108; ws=~this_is_nothing+.4
 G|-|ned had one foot on|pic; file=044; z=1.02>1.12; flash=~lightning_came,~the_wind_came+.9; boom=~lightning_came+.7
 G|-|in less than a minute|pic; file=045; z=1.02>1.12; creak=.3; boom=~broken_loose
-G|-|he climbed out onto the|pic; file=045; z=1.34>1.54; fx=.52; fy=.50; dim=.20; beam=.44,.52,.30@0|.62,.50,.28@~as_far_as; splash=~and_jumped+.4
+G|-|he climbed out onto the|pic; file=045; z=1.34>1.54; fx=.58; fy=.52; dim=.20; beam=.57,.55,.30@0|.72,.51,.28@~as_far_as; splash=~and_jumped+.4
 G|-|ned myers couldn't swim|pic; file=046; z=1.02>1.05; dim=.03; lamp=99; beam=.5,.5,.3@0; big=Ned Myers couldn't swim.; bs=.2; bz=104; bx=960; by=560; bal=c
-G|-|he went down and came|pic; file=046; z=1.04>1.24; dim=.03; soft=.5; lamp=~something_hard; beam=.50,.52,.40@0; splash=.1
-G|-|it was the ship's own|pic; file=046; z=1.30>1.40; dim=.16; beam=.54,.52,.46@0
+G|-|he went down and came|pic; file=046; z=1.04>1.24; dim=.10; soft=.5; lamp=~something_hard; beam=.53,.56,.36@0; splash=.1
+G|-|it was the ship's own|pic; file=046; z=1.30>1.40; dim=.16; beam=.48,.52,.46@0
 G|-|he'd tied it to her|pic; file=047; z=1.02>1.14
 G|-|and it should have gone|pic; file=047; z=1.60>1.74; fx=.48; fy=.55
-G|-|somebody must have let go|pic; file=046; z=1.12>1.06; dim=.10; beam=.66,.56,.34@0
-G|-|he got three men into|pic; file=048; z=1.02>1.10; dim=.40; beam=.40,.55,.50@0; big=3; bz=230; bs=~three_men; bc=b; be=~the_fourth_one
-G|-|the fourth one swam up|pic; file=048; z=1.26>1.38; fx=.60; fy=.55; plate=Tom Goldsmith@~it_was_tom
-G|-|tom bailed and ned hauled|pic; file=048; z=1.50>1.40; fx=.36; fy=.55; dim=.34; beam=.62,.55,.34@0|.34,.60,.36@~ned_hauled
-G|-|another american ship took them|pic; file=049; z=1.02>1.12; dim=.40; beam=.62,.32,.40@0; full=2.6; plate=Trant@~called_trant@br
-G|-|he sent the boat straight|pic; file=049; z=1.30>1.42; fx=.50; fy=.34; dim=.26; beam=.50,.30,.34@0|.74,.52,.26@~glass_of_grog-.6
-G|-|the boat came back with|pic; file=049; z=1.44>1.34; fx=.34; fy=.70; dim=.26; beam=.34,.74,.40@0
+G|-|somebody must have let go|pic; file=046; z=1.16>1.08; fx=.54; dim=.10; beam=.60,.42,.36@0
+G|-|he got three men into|pic; file=048; z=1.02>1.10; dim=.40; beam=.42,.54,.48@0; big=3; bz=230; bs=~three_men; bc=b; be=~the_fourth_one
+G|-|the fourth one swam up|pic; file=048; z=1.30>1.42; fx=.42; fy=.58; plate=Tom Goldsmith@~it_was_tom@br
+G|-|tom bailed and ned hauled|pic; file=048; z=1.50>1.40; fx=.48; fy=.55; dim=.34; beam=.55,.46,.28@0|.39,.56,.34@~ned_hauled
+G|-|another american ship took them|pic; file=049; z=1.02>1.12; dim=.40; beam=.47,.36,.42@0; full=2.6; plate=Trant@~called_trant@br
+G|-|he sent the boat straight|pic; file=049; z=1.30>1.42; fx=.48; fy=.38; dim=.26; beam=.44,.34,.32@0|.55,.39,.24@~glass_of_grog-.6
+G|-|the boat came back with|pic; file=049; z=1.44>1.34; fx=.56; fy=.70; dim=.26; beam=.57,.75,.40@0
 G|-|in the morning another ship|pic; file=050; z=1.02>1.12
-G|-|two of the schooners had|pic; file=050; z=1.34>1.44; fx=.50; fy=.56
+G|-|two of the schooners had|pic; file=050; z=1.34>1.44; fx=.50; fy=.66
 G|-|that's no news at all|say; file=050; q=“That's no news at all!@.1|For I have picked up twelve.”@~for_i_have; who=Trant, by Ned Myers' account, 1843; sz=108
 G|-|sixteen men were saved from|total; s1=.1; s2=.8; s3=1.3; s4=~saved_from; s5=~more_than_fifty
-G|-|the two of them landed|pic; file=052; z=1.10>1.22; run=0>300,feet down@.3-~hundred_feet+.4; cap=Found 1973@~found_them
-G|-|the hamilton has guns on|pic; file=052; z=1.50>1.62; fx=.36; fy=.62; dim=.24; beam=.36,.60,.34@0
-G|-|and the scourge has a|pic; file=053; z=1.02>1.14; dim=.14; beam=.40,.50,.36@0|.54,.46,.44@~carved_figure
+G|-|the two of them landed|pic; file=052; z=1.10>1.22; fx=.56; run=0>300,feet down@.3-~hundred_feet+.4; cap=Found 1973@~found_them
+G|-|the hamilton has guns on|pic; file=052; z=1.60>1.74; fx=.58; fy=.62; dim=.24; beam=.60,.60,.38@0
+G|-|and the scourge has a|pic; file=053; z=1.02>1.14; dim=.14; beam=.27,.50,.36@0|.50,.46,.44@~carved_figure
 G|-|jacques cousteau has been to|pic; file=053; z=1.30>1.42; fy=.44; big=1980  ·  1990; bz=120; bs=.4; bc=b; sub=visitors with robots and submarines
 G|-|the rest of us won't|plan; real=1; v=43.45,-79.3,3.4 > 43.36,-79.5,2.4; ring=hs,~the_ships_belong,54; labs=Hamilton,43.256/-79.87,~called_hamilton-.3,0,72,60|Toronto,toronto,.2,20,-20,50|^Lake Ontario,43.50/-79.05,.1,0,0,60
 G|-|and their guard is a|rope; s1=.2; s2=~almost_half; s3=99
@@ -194,50 +198,52 @@ G|-|without a license you can't|sign; head=The law of Ontario; i=-Dive@~can't_di
 G|-|only one other wreck on|rope; s1=-3; s2=-3; s3=-3; s4=~the_edmund-.4
 
 == 8
-G|-|the last door has no|pic; file=009; z=1.02>1.14; dim=.20; beam=.24,.40,.36@0|.52,.44,.40@~just_a_wall-.6
+G|-|the last door has no|pic; file=009; z=1.02>1.14; dim=.20; beam=.14,.42,.36@0|.50,.56,.44@~just_a_wall-.6
 G|-|this is hms ontario the|pic; file=004; z=1.02>1.12; dim=.10; soft=.55; beam=.50,.70,.40@0|.50,.42,.60@1.0; plate=HMS Ontario^1780@.2
 G|-|the british built her on|plan; real=1; v=43.9,-77.0,5.4 > 44.0,-76.6,3.8; ring=carleton,~an_island,56; labs=Carleton Island,carleton,~an_island+.2,-30,-46,56|^St. Lawrence River,44.50/-75.72,~st_lawrence,0,0,46|^Lake Ontario,43.62/-77.6,.1,0,0,66
 G|-|and when they launched her|pic; file=006; z=1.02>1.12; cap=May 1780@~may_of-.2; big=80 feet, 22 guns; bs=~the_biggest; bz=96
-G|-|she had twenty two guns|pic; file=006; z=1.44>1.56; fx=.54; fy=.60; dim=.42; beam=.40,.60,.32@0|.66,.60,.32@1.8
+G|-|she had twenty two guns|pic; file=006; z=1.44>1.56; fx=.52; fy=.58; dim=.42; beam=.42,.64,.30@0|.62,.64,.30@1.8
 G|-|all summer long she carried|plan; real=1; v=43.7,-77.7,5.0; way=niagara,43.55/-78.3,43.75/-77.3,44.05/-76.45@.1-2.4@ship2; labs=Niagara,niagara,.1,-20,62,50|Carleton Island,carleton,.1,-30,-40,46; ss=56
 G|-|on the thirty first of|pic; file=054; z=1.02>1.13; cap=31 October 1780@.2
-G|-|and that evening a gale|pic; file=054; z=1.36>1.50; fx=.66; fy=.40; dark=.45@.6; boom=~a_gale
-G|-|the next day some of|pic; file=055; z=1.02>1.10; dim=.34; beam=.30,.56,.44@0|.50,.70,.34@~a_few_hats|.72,.70,.26@~her_compasses; full=~her_compasses+.8
-G|-|a few days later they|pic; file=055; z=1.40>1.52; fx=.66; fy=.34
+G|-|and that evening a gale|pic; file=054; z=1.36>1.50; fx=.66; fy=.40; dark=.32@.6; boom=~a_gale
+G|-|the next day some of|pic; file=055; z=1.02>1.10; dim=.34; beam=.52,.58,.44@0|.43,.82,.30@~a_few_hats|.87,.82,.26@~her_compasses; full=~her_compasses+.8
+G|-|a few days later they|pic; file=055; z=1.62>1.80; fx=.28; fy=.52
 G|-|the british searched the shore|pic; file=056; z=1.02>1.14
-G|-|because their biggest ship was|pic; file=056; z=1.40>1.54; fx=.50; fy=.62
+G|-|because their biggest ship was|pic; file=056; z=1.40>1.54; fx=.58; fy=.66
+G|-|that was the first time|pic; file=056; z=2.20>2.40; fx=.55; fy=.70
 G|-|we don't even know how|lists; s1=~the_british_list-1.4; s2=~eighty_eight; l1=~somebody_at; l2=~a_hundred_and; l3=~some_thirty; s3=~have_any_prisoners
-G|-|one of our two engineers|pic; file=002; z=1.12>1.24; fx=.40; cap=1970s@~early_nineteen
-G|-|in two thousand two he|pic; file=057; z=1.02>1.13; cap=2002@.2
+G|-|one of our two engineers|plan; real=1; v=43.62,-78.3,5.0 > 43.55,-78.35,4.3; way=43.40/-78.95,43.52/-78.8,43.40/-78.65,43.52/-78.5,43.40/-78.35,43.52/-78.2,43.42/-78.05@.4-~gave_up-.6@dash; cap=1970s@~early_nineteen; big=He gave up.; bs=~gave_up-.15; bz=120; bx=960; by=250; bal=c; labs=Niagara,niagara,.1,-20,62,50|^Lake Ontario,43.72/-77.75,.1,0,0,62
+G|-|in two thousand two he|pic; file=057; z=1.04>1.18; fy=.60; cap=2002@.2
 G|-|it took them three years|plan; real=1; v=43.6,-78.2,4.6 > 43.55,-78.25,4.0; grid=43.36,-78.95,43.64,-77.75@.1-5.6; labs=Niagara,niagara,.1,-20,62,50|Rochester,rochester,.1,0,72,50; big=200 square miles; bz=110; bs=~two_hundred; bx=960; by=250; bal=c
-G|-|but he'd got her plans|stern; s1=~they_saw_the-1.0; gap=.20; file=001; s2=~how_they_knew; fy=.44
-G|-|and then they had a|pic; file=005; z=1.02>1.12; dim=.18; beam=.20,.50,.30@0|.24,.36,.30@~carved_scroll-.2
-G|-|one anchor is in its|pic; file=005; z=1.26>1.36; fx=.44; fy=.60; dim=.18; beam=.42,.50,.28@0|.50,.82,.28@~dropped_down-.4
-G|-|many of the pins that|pic; file=058; z=1.04>1.14; dim=.18; beam=.80,.42,.32@0|.46,.52,.30@~small_cannons|.40,.84,.36@~her_hatches
+G|-|but he'd got her plans|stern; s1=~they_saw_the-1.0; gap=.20; file=001; s2=~how_they_knew; z=1.00>1.07; fy=.36
+G|-|and then they had a|pic; file=005; z=1.04>1.14; fx=.44; dim=.18; beam=.14,.50,.30@0|.32,.41,.32@~carved_scroll-.2
+G|-|one anchor is in its|pic; file=005; z=1.26>1.36; fx=.52; fy=.56; dim=.18; beam=.58,.44,.30@0|.46,.72,.28@~dropped_down-.4
+G|-|many of the pins that|pic; file=058; z=1.04>1.14; dim=.20; beam=.775,.39,.34@0|.36,.62,.28@~small_cannons
+G|-|her hatches are open but|pic; file=058; z=1.50>1.72; fx=.62; fy=.80; dim=.18; beam=.61,.79,.38@0
 G|-|there was a writer who'd|pic; file=004; z=1.10>1.22; fy=.52; dim=.28; beam=.40,.60,.46@0|.58,.44,.46@2
-G|-|if it wasn't for the|say; file=004; q=“If it wasn't for the zebra mussels,@.1|she looks like she only sunk|last week.”@~last_week; who=The author of a book about her, 2008; sz=92; dim=.42; blur=3
+G|-|if it wasn't for the|say; file=004; q=“If it wasn't for the zebra mussels,@.1|she looks like she only sunk@~she_looks|last week.”@~last_week; who=The author of a book about her, 2008; sz=92; dim=.42; blur=3
 G|-|and then the two engineers|pic; file=009; z=1.16>1.34; fx=.52; dim=.36; beam=.52,.46,.50@0; creak=.4; boom=~shut_the_door+.2
-G|-|for years she'd been the|pic; file=059; z=1.02>1.12; dim=.24; beam=.30,.60,.36@0|.54,.52,.42@~army's_payroll-.4
+G|-|for years she'd been the|pic; file=059; z=1.02>1.12; dim=.24; beam=.29,.68,.36@0|.69,.68,.28@~there_were_books-.2|.505,.53,.46@~army's_payroll-.4
 G|-|the engineers don't believe in|plan; real=1; v=43.85,-77.6,5.2; way=carleton,43.9/-76.9,43.6/-78.0,43.36/-79.0@.6-~way_to_fort+.8@dash|niagara,43.48/-78.6@~just_left-.4-~just_left+1.2@ship2; labs=Fort Niagara,niagara,.1,-20,66,52|Carleton Island,carleton,.1,-30,-40,46|^the money,43.78/-78.45,~the_money,0,0,60; ss=56
 G|-|but the place is kept|plan; real=1; v=43.55,-78.3,3.8 > 43.55,-78.3,3.3; fog=43.44/-78.95,43.50/-78.4,43.42/-77.72@.1; note=Place withheld^to protect her from looters@~kept_secret@620,170; labs=Niagara,niagara,.1,-20,62,50|Rochester,rochester,.1,0,72,50
 G|-|the engineers have enough film|pic; file=004; z=1.30>1.20; dim=.10; beam=.52,.44,.52@0|.56,.40,.34@3; off=~to_go_back+.1
 
 == 9
-G|-|on the way out we|pic; file=012; z=1.02>1.10; dim=.24; beam=.50,.56,.50@0|.50,.86,.30@~the_alvin_clark; plate=Alvin Clark^1846@~the_alvin_clark@bc
+G|-|on the way out we|pic; file=012; z=1.02>1.10; dim=.24; beam=.47,.62,.52@0|.37,.76,.30@~the_alvin_clark; plate=Alvin Clark^1846@~the_alvin_clark@br
 G|-|she'd stood on the bottom|pic; file=video-20/images/004.jpg; z=1.04>1.12; big=105 years; bz=130; bs=~a_hundred_and; bc=b
 G|-|and in nineteen sixty nine|pic; file=video-20/images/050.jpg; z=1.02>1.12; cap=1969@.2
 G|-|in the air she rotted|pic; file=video-20/images/055.jpg; z=1.02>1.12; cap=1994@~a_bulldozer
 G|-|the people who raised her|pic; file=video-20/images/051.jpg; z=1.02>1.12
 G|-|and the company in room|pic; file=033; z=1.20>1.10; dim=.30; beam=.56,.50,.50@0
 G|-|the lake keeps a ship|pic; file=021; z=1.02>1.12; dim=.24; beam=.40,.56,.46@0
-G|-|as long as people leave|pic; file=013; z=1.14>1.04; dim=.20; beam=.50,.52,.50@0
-G|-|there's one visitor that the|pic; file=060; z=1.40>1.24; fx=.44; fy=.56
-G|-|and they don't read signs|pic; file=060; z=1.08>1.02
-G|-|they're on the figure on|pic; file=053; z=1.10>1.22; dim=.24; beam=.52,.46,.42@0
+G|-|as long as people leave|pic; file=013; z=1.14>1.04; dim=.20; beam=.46,.50,.52@0
+G|-|there's one visitor that the|pic; file=060; z=1.42>1.26; fx=.58; fy=.60
+G|-|and they don't read signs|pic; file=060; z=1.70>1.86; fx=.60; fy=.43
+G|-|they're on the figure on|pic; file=053; z=1.10>1.22; dim=.24; beam=.50,.47,.44@0
 G|-|parks canada says that they|say; file=053; q=“threaten to completely cover@~threaten_to|the wrecks”@~and_the_hamilton; who=Parks Canada; dim=.46; blur=4
-G|-|so there may come a|pic; file=018; z=1.10>1.30; fy=.50
+G|-|so there may come a|pic; file=018; z=1.10>1.30; fx=.52; fy=.42
 G|-|as far as anybody knows|plan; ships=47.1/-87.6@~all_seven-1.4|43.6/-87.0@~all_seven-1.1|44.7/-82.6@~all_seven-.8@3|42.3/-81.3@~all_seven-.5|43.30/-79.75@~all_seven-.2|43.60/-78.75@~all_seven+.1|43.78/-77.3@~all_seven+.4; ss=46
 G|-|if you'd been the judge|pic; file=032; z=1.10>1.24; fy=.52; big=The company,|or the state?; bs=~the_company; bz=120; by=760
-G|-|and if there's a star|pic; file=061; z=1.02>1.16; dim=.52; beam=.50,.50,.60@0; full=1.6
-G|-|the walter b allen would|pic; file=028; z=1.24>1.40; fx=.64; fy=.44; dim=.08; beam=.72,.42,.24@0
+G|-|and if there's a star|pic; file=061; z=1.14>1.30; fx=.51; fy=.34; dim=.50; beam=.51,.24,.36@0; full=2.0
+G|-|the walter b allen would|pic; file=028; z=1.24>1.40; fx=.58; fy=.45; dim=.08; beam=.634,.45,.26@0
 G|-|have it back|end; file=012; n1=We drained Green Bay|the ship they brought up; n2=The Ironton|perfectly preserved since 1894

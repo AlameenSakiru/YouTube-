@@ -47,9 +47,9 @@ def beam_mask(cx, cy, r, soft=.42, squash=.96):
     x, y = _grid(); q = np.hypot((x - cx) / r, (y - cy) / (r * squash)); m = np.clip((1 + soft - q) / (2 * soft), 0, 1); m = m * m * (3 - 2 * m); return m * (1 - .20 * np.exp(-((q - .55) / .18) ** 2) * .5)
 
 
-def light(im, m, dim=.30, warm=1.0):
-    """Darkens a picture to dim and lights it where the mask is 1 (a little warmer there, a little bluer in the dark)."""
-    lo = np.float32((.82, .94, 1.12)) * dim; hi = np.float32((1.07, 1.01, .90)) if warm else np.float32((1, 1, 1)); k = lo + m[..., None] * (hi - lo); k = cv2.resize(np.clip(k * 200, 0, 255).astype(np.uint8), (W, H), interpolation=cv2.INTER_LINEAR); return cv2.multiply(im, k, scale=1 / 200)
+def light(im, m, dim=.30, warm=1.0, gain=1.0):
+    """Darkens a picture to dim and lights it where the mask is 1 (a little warmer there, a little bluer in the dark); warm = 0: cold light under water; gain = how strong."""
+    lo = np.float32((.82, .94, 1.12)) * dim; hi = (np.float32((1.07, 1.01, .90)) * warm + np.float32((.99, 1.02, 1.01)) * (1 - warm)) * gain; k = lo + m[..., None] * (hi - lo); k = cv2.resize(np.clip(k * 150, 0, 255).astype(np.uint8), (W, H), interpolation=cv2.INTER_LINEAR); return cv2.multiply(im, k, scale=1 / 150)
 
 
 def tremble(t, s=1.0): return 7 * s * (math.sin(t * 1.7) + .6 * math.sin(t * 2.9 + 1)), 5 * s * (math.sin(t * 1.3 + 2) + .6 * math.sin(t * 3.3))      # a hand never holds a light quite still

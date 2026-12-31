@@ -62,11 +62,14 @@ def _half(k, im):
     return _HALF[k]
 
 
+WRECK = {1, 3, 4, 5, 7, 13, 19, 20, 21, 25, 26, 28, 31, 33, 37, 52, 53, 58, 60}               # the paintings of wrecks: cold and strong light
+
+
 def lit(fr, P, S, kv, t, d):
     """The flashlight on a picture: beam = x,y,r@t|...  (x, y in the picture, 0 to 1; r = share of its height); dim = how dark the rest is."""
     if 'beam' not in kv: return fr
-    x, y, r = travel(kv, t); dx, dy = tremble(t); sx, sy = P(x, y); a = on(t, fl(kv, 'lamp', -1), .25); all_ = on(t, float(kv['full']), .9) if 'full' in kv else 0; dim = fl(kv, 'dim', .30); dim += (1 - dim) * all_
-    return light(fr, beam_mask(sx + dx, sy + dy, r * S, fl(kv, 'soft', .40)) * a, dim)
+    x, y, r = travel(kv, t); dx, dy = tremble(t); sx, sy = P(x, y); a = on(t, fl(kv, 'lamp', -1), .25); all_ = on(t, float(kv['full']), .9) if 'full' in kv else 0; n = re.fullmatch(r'(\d{3})b?', kv.get('file', '')); cold = bool(n) and int(n[1]) in WRECK; dim = .12 + .88 * fl(kv, 'dim', .30); dim += (1 - dim) * all_
+    return light(fr, beam_mask(sx + dx, sy + dy, r * S, fl(kv, 'soft', .40)) * a, dim, 0 if cold else .8, 1.30 if cold else 1.15)
 
 
 def words(cr, kv, t, d):
@@ -85,12 +88,14 @@ def words(cr, kv, t, d):
 
 def lightning(fr, t, T):
     """Dark night, and at each of these moments one flash that lights everything."""
-    k = .34 + sum((1.05 * math.exp(-(t - q) * 5) + .5 * math.exp(-abs(t - q - .22) * 16)) for q in T if t >= q); return cv2.convertScaleAbs(fr, alpha=min(1.5, k), beta=26 * max(0, k - .8))
+    k = .52 + sum((.95 * math.exp(-(t - q) * 5) + .5 * math.exp(-abs(t - q - .22) * 16)) for q in T if t >= q); return cv2.convertScaleAbs(fr, alpha=min(1.5, k), beta=26 * max(0, k - .8))
 
 
 def pic(cr, t, d, kv):
     """file = a picture (a number = video-21/images/NNN.jpg); z, fx, fy = the camera; beam, dim, full = the flashlight; words, plates; real = who took it."""
-    f = kv['file']; f = 'video-21/images/%s.jpg' % f if re.fullmatch(r'\d{3}', f) else f; fr, P, S = camera(picture(f), kv, t, d); fr = lit(fr, P, S, kv, t, d); 'dark' in kv and (fr := cv2.convertScaleAbs(fr, alpha=1 - float(kv['dark'].split('@')[0]) * on(t, float((kv['dark'] + '@0').split('@')[1]), .7))); 'flash' in kv and (fr := lightning(fr, t, [float(q) for q in kv['flash'].split(',')])); 'white' in kv and (fr := cv2.addWeighted(fr, 1 - .86 * (w := ease(seg(t, *rng(kv['white'])))), np.full_like(fr, (214, 222, 230)), .86 * w, 0)); 'off' in kv and (fr := cv2.convertScaleAbs(fr, alpha=1 - .97 * on(t, float(kv['off']), .9))); blit(cr, fr)
+    f = kv['file']; f = 'video-21/images/%s.jpg' % f if re.fullmatch(r'\d{3}b?', f) else f; fr, P, S = camera(picture(f), kv, t, d)
+    if 'to' in kv: g, _, w = kv['to'].partition('@'); u = ease(seg(t, float(w), float(w) + .7)); u > 0 and (fr := cv2.addWeighted(fr, 1 - u, camera(picture('video-21/images/%s.jpg' % g), kv, t, d)[0], u, 0))      # to = a second picture that takes its place
+    fr = lit(fr, P, S, kv, t, d); 'dark' in kv and (fr := cv2.convertScaleAbs(fr, alpha=1 - float(kv['dark'].split('@')[0]) * on(t, float((kv['dark'] + '@0').split('@')[1]), .7))); 'flash' in kv and (fr := lightning(fr, t, [float(q) for q in kv['flash'].split(',')])); 'white' in kv and (fr := cv2.addWeighted(fr, 1 - .86 * (w := ease(seg(t, *rng(kv['white'])))), np.full_like(fr, (214, 222, 230)), .86 * w, 0)); 'off' in kv and (fr := cv2.convertScaleAbs(fr, alpha=1 - .97 * on(t, float(kv['off']), .9))); blit(cr, fr)
     if 'marks' in kv:                                          # a ring round a thing in the picture: x,y,r@t|...
         for q in kv['marks'].split('|'): p, _, w = q.partition('@'); x, y, r = [float(v) for v in p.split(',')]; sx, sy = P(x, y); u = ease(seg(t, float(w), float(w) + .55)); cr.set_line_width(7); cr.set_line_cap(cairo.LINE_CAP_ROUND); [(cr.set_source_rgba(*c, a), cr.new_path(), cr.arc(sx + o, sy + o, r * S, -math.pi / 2, -math.pi / 2 + 2 * math.pi * u), cr.stroke()) for c, a, o in (((0, 0, 0), .5, 4), (BRASSL, 1, 0)) if u > 0]
     if 'count' in kv:                                          # numbers that appear on things: x,y@t|x,y@t...
@@ -108,9 +113,9 @@ def back(cr, kv, t, d, t0):
 
 def say(cr, t, d, kv):
     """q = line@when|line@when ...: the words; who = who, where, when; * at the start of a line: our words, small."""
-    Q = [v.partition('@') for v in kv['q'].split('|')]; T0 = [float(w) for _l, _a, w in Q if w]; t0 = T0[0] if T0 else .1; back(cr, kv, t, d, t0); sz = fl(kv, 'sz', 94); lh = sz * 1.34; y0 = fl(kv, 'y', 520 - lh * (len(Q) - 1) / 2 + sz * .2); x = fl(kv, 'x', 210); a0 = on(t, max(.1, t0 - .5)); put(cr, '“', x - 118, y0 + sz * .62, sz * 2.3, HEAD, BRASS, a0 * .9, sh=.5); w0 = t0
+    Q = [v.partition('@') for v in kv['q'].split('|')]; T0 = [float(w) for _l, _a, w in Q if w]; t0 = T0[0] if T0 else .1; back(cr, kv, t, d, t0); sz = fl(kv, 'sz', 94); lh = sz * 1.34; y0 = fl(kv, 'y', 520 - lh * (len(Q) - 1) / 2 + sz * .2); x = fl(kv, 'x', 210); a0 = on(t, max(.1, t0 - .5)); put(cr, '“', x - 118 * max(1, sz / 100) ** 1.35, y0 + sz * .62, sz * 2.3, HEAD, BRASS, a0 * .9, sh=.5); w0 = t0
     for i, (l, _, w) in enumerate(Q):
-        w0 = float(w) if w else w0 + .25; a = on(t, w0, .45); own = l.startswith('*'); l = l.lstrip('*'); put(cr, l, x + 12 * (1 - a), y0 + i * lh, sz * (.60 if own else 1), BODY if own else ITAL, BRASSL if own else IVORY, a, sh=.9)
+        w0 = float(w) if w else w0 + .25; a = on(t, w0, .45); own = l.startswith('*'); l = l.lstrip('*'); l = l[1:] if i == 0 and l.startswith('“') else l; put(cr, l, x + 12 * (1 - a), y0 + i * lh, sz * (.60 if own else 1), BODY if own else ITAL, BRASSL if own else IVORY, a, sh=.9)
     yb = y0 + lh * (len(Q) - 1) + sz * 1.0; u = ease(seg(t, max(fl(kv, 'ws', .8), t0 - .3), max(fl(kv, 'ws', .8), t0 - .3) + .8)); cr.set_source_rgba(*BRASS, .9 * u); cr.rectangle(x, yb, 150 * u, 4); cr.fill(); kv.get('who') and put(cr, kv['who'], x, yb + 62, 42, BODY, BRASSL, u, sh=.9); tag(cr, kv.get('kind', 'QUOTED'), kv.get('line', 'Word for word'), on(t, .3))
 
 
