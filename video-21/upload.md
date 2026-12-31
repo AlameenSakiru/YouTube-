@@ -12,10 +12,10 @@ Why: `research/video-21/title-30-dec.md`.
 
 ## Thumbnails (both in A/B Testing)
 
-1. **`video-21/thumbnails/thumb-1-since-1780.jpg`**: SINCE 1780, the stern of HMS Ontario with her seven windows. Two of them aren't broken: that is true, her finders saw it.
+1. **`video-21/thumbnails/thumb-3-sank-in-1780-owner.jpg`**: SANK IN 1780, the owner's own picture (31 December): the stern of HMS Ontario with seven windows, two of them unbroken (her finders saw it). A thin third mast was taken out, because she had two. Earlier version: `thumb-1-since-1780.jpg`.
 2. `video-21/thumbnails/thumb-2-do-not-touch.jpg`: the brass sign under the mussels. There is no such sign in the lake; the picture is labelled ILLUSTRATION, like the museum in the film.
 
-Both are made from the owner's paintings by `video-21/thumbnails/make_thumbs.py`. No other film of the channel has a stern, a window or a sign on its picture.
+Number 2 is made from the owner's painting by `video-21/thumbnails/make_thumbs.py`. No other film of the channel has a stern, a window or a sign on its picture.
 
 ## Description (3800 characters)
 
