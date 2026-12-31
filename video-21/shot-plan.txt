@@ -230,10 +230,10 @@ G|-|the engineers have enough film|pic; file=004; z=1.30>1.20; dim=.10; beam=.52
 
 == 9
 G|-|on the way out we|pic; file=012; z=1.02>1.10; dim=.24; beam=.47,.62,.52@0|.37,.76,.30@~the_alvin_clark; plate=Alvin Clark^1846@~the_alvin_clark@br
-G|-|she'd stood on the bottom|pic; file=video-20/images/004.jpg; z=1.04>1.12; big=105 years; bz=130; bs=~a_hundred_and; bc=b
-G|-|and in nineteen sixty nine|pic; file=video-20/images/050.jpg; z=1.02>1.12; cap=1969@.2
-G|-|in the air she rotted|pic; file=video-20/images/055.jpg; z=1.02>1.12; cap=1994@~a_bulldozer
-G|-|the people who raised her|pic; file=video-20/images/051.jpg; z=1.02>1.12
+G|-|she'd stood on the bottom|pic; file=video-20/images/004.jpg; z=1.04>1.12; big=105 years; bz=130; bs=~a_hundred_and; bc=b; line=From our film about Green Bay
+G|-|and in nineteen sixty nine|pic; file=video-20/images/050.jpg; z=1.02>1.12; cap=1969@.2; line=From our film about Green Bay
+G|-|in the air she rotted|pic; file=video-20/images/055.jpg; z=1.02>1.12; cap=1994@~a_bulldozer; line=From our film about Green Bay
+G|-|the people who raised her|pic; file=video-20/images/051.jpg; z=1.02>1.12; line=From our film about Green Bay
 G|-|and the company in room|pic; file=033; z=1.20>1.10; dim=.30; beam=.56,.50,.50@0
 G|-|the lake keeps a ship|pic; file=021; z=1.02>1.12; dim=.24; beam=.40,.56,.46@0
 G|-|as long as people leave|pic; file=013; z=1.14>1.04; dim=.20; beam=.46,.50,.52@0

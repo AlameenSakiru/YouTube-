@@ -2104,7 +2104,7 @@
   "kind": "G",
   "style": "-",
   "cue": "she'd stood on the bottom",
-  "desc": "pic; file=video-20/images/004.jpg; z=1.04>1.12; big=105 years; bz=130; bs=~a_hundred_and; bc=b",
+  "desc": "pic; file=video-20/images/004.jpg; z=1.04>1.12; big=105 years; bz=130; bs=~a_hundred_and; bc=b; line=From our film about Green Bay",
   "optional": false,
   "gid": "G211",
   "word": 26
@@ -2114,7 +2114,7 @@
   "kind": "G",
   "style": "-",
   "cue": "and in nineteen sixty nine",
-  "desc": "pic; file=video-20/images/050.jpg; z=1.02>1.12; cap=1969@.2",
+  "desc": "pic; file=video-20/images/050.jpg; z=1.02>1.12; cap=1969@.2; line=From our film about Green Bay",
   "optional": false,
   "gid": "G212",
   "word": 45
@@ -2124,7 +2124,7 @@
   "kind": "G",
   "style": "-",
   "cue": "in the air she rotted",
-  "desc": "pic; file=video-20/images/055.jpg; z=1.02>1.12; cap=1994@~a_bulldozer",
+  "desc": "pic; file=video-20/images/055.jpg; z=1.02>1.12; cap=1994@~a_bulldozer; line=From our film about Green Bay",
   "optional": false,
   "gid": "G213",
   "word": 58
@@ -2134,7 +2134,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the people who raised her",
-  "desc": "pic; file=video-20/images/051.jpg; z=1.02>1.12",
+  "desc": "pic; file=video-20/images/051.jpg; z=1.02>1.12; line=From our film about Green Bay",
   "optional": false,
   "gid": "G214",
   "word": 75
