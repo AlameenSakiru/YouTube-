@@ -520,7 +520,7 @@ def fx(g):
     if kind == 'card': ev += [(.05, 'steps:1.2')] + ([(1.2, 'creak'), (2.0, 'creak')] if kv['n'] != '8' else [(1.4, 'click')])
     if kind == 'plan': ev += [(rng(q.split('@')[1])[0], 'steps:%.2f' % min(6.0, rng(q.split('@')[1])[1] - rng(q.split('@')[1])[0])) for q in kv.get('way', '').split('|') if '@walk' in q] + [(rng(q.split('@')[1])[0], 'pencil') for q in kv.get('way', '').split('|') if q and '@walk' not in q] + [(q, 'pencil') for q in at('six')] + [(.05, 'paper')] + [(q, 'pencil') for q in whens('grid') + whens('fog')]
     if kind == 'pic':
-        ev += [(max(0, float((q + '@0').split('@')[1])), 'knock') for q in kv.get('plate', '').split('||') if q] + [(q, 'tick') for q in whens('count')] + [(q, 'pencil') for q in whens('marks')] + [(max(.05, fl(kv, 'lamp', 99)), 'click')] * ('lamp' in kv) + [(q, 'gun') for q in at('gun')] + [(q, 'boom') for q in at('boom')] + [(q, 'creak') for q in at('creak')] + [(q, 'water:2.4') for q in at('splash')]
+        ev += [(max(0, rng((q + '@.5').split('@')[1])[0]), 'knock') for q in kv.get('plate', '').split('||') if q] + [(q, 'tick') for q in whens('count')] + [(q, 'pencil') for q in whens('marks')] + [(max(.05, fl(kv, 'lamp', 99)), 'click')] * ('lamp' in kv) + [(q, 'gun') for q in at('gun')] + [(q, 'boom') for q in at('boom')] + [(q, 'creak') for q in at('creak')] + [(q, 'water:2.4') for q in at('splash')]
     if kind == 'flip': ev += [(max(.05, float(q.split('@')[1])), 'knock') for q in kv['p'].split('|')]
     if kind == 'sign': ev += [(.15, 'knock')] + [(q, 'pencil') for q in whens('i')]
     if kind in ('doc', 'lists', 'stern', 'atlas'): ev += [(.05, 'paper')]
