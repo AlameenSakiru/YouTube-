@@ -90,6 +90,22 @@ def sign(o):
     a = o.astype(np.float32); hi = np.roll(L, (3, 3), (0, 1)) * (1 - L) * m; a = a * (1 - .55 * hi[..., None]) + np.float32((150, 214, 240)) * .55 * hi[..., None]; k = (L * m * .86)[..., None]; return np.clip(a * (1 - k) + (a * .10 + np.float32((8, 16, 24))) * k, 0, 255).astype(np.uint8)
 
 
+def nocliff(im):
+    """Picture 24: there is no lighthouse on a cliff off Manitowoc. Snow, night and lake behind the two ships."""
+    a = im.astype(np.float32); cliff = mask([[(652, 356), (656, 338), (690, 326), (700, 318), (708, 290), (735, 280), (772, 276), (792, 246), (838, 244), (846, 226), (890, 222), (893, 165), (898, 112), (936, 112), (944, 218), (958, 200), (1049, 194), (1049, 398)], [(815, 118), (905, 118), (905, 172), (815, 162)]], 0)
+    q_ = lambda L: [(u / 2.608 + 560, v / 2.608 + 60) for u, v in L]                             # outlines, read from a copy 2.6 times the size
+    men = mask([q_(L) for L in ([(302, 690), (310, 670), (332, 667), (344, 685), (342, 705), (362, 712), (377, 770), (374, 798), (412, 845), (403, 869), (385, 862), (345, 824), (333, 838), (329, 869), (294, 868), (291, 853), (312, 843), (304, 800), (317, 775), (311, 730), (302, 710)],
+        [(465, 712), (470, 697), (487, 692), (505, 700), (508, 718), (503, 730), (518, 740), (532, 775), (543, 813), (534, 822), (528, 826), (512, 838), (522, 868), (546, 893), (541, 905), (518, 917), (508, 890), (490, 852), (447, 882), (411, 864), (418, 852), (470, 830), (479, 806), (463, 814), (453, 802), (476, 778), (480, 735), (467, 726)],
+        [(655, 772), (656, 752), (668, 745), (688, 744), (698, 758), (695, 782), (694, 792), (706, 808), (723, 868), (713, 880), (700, 848), (690, 884), (692, 905), (706, 962), (700, 975), (678, 978), (680, 955), (655, 885), (592, 910), (566, 890), (574, 882), (642, 852), (645, 824), (590, 824), (581, 806), (612, 802), (660, 787)],
+        [(618, 958), (660, 960), (735, 982), (742, 945), (766, 938), (772, 985), (788, 940), (786, 916), (740, 916), (733, 902), (782, 884), (778, 862), (784, 841), (803, 835), (822, 846), (824, 868), (836, 884), (846, 884), (840, 864), (855, 853), (878, 858), (880, 884), (924, 930), (934, 916), (924, 912), (940, 894), (936, 806), (944, 802), (998, 806), (1004, 748), (1022, 734), (1078, 754), (1082, 798), (1110, 800), (1108, 778), (1110, 740), (1086, 738), (1086, 730), (1112, 716), (1112, 688), (1126, 679), (1142, 686), (1143, 706), (1154, 760), (1156, 776), (1186, 784), (1206, 690), (1216, 622), (1232, 614), (1240, 600), (1248, 562), (1268, 566), (1275, 600), (1275, 1840), (590, 1840)])], 0)
+    m = np.clip(cv2.dilate(cliff, np.ones((9, 9))) - men, 0, 1); known = np.clip(1 - np.maximum(cv2.dilate(m, np.ones((7, 7))), cv2.dilate(men, np.ones((7, 7)))), 0, 1); known[:, :600] = 0; known[:, 1046:] = 0; known[430:] = 0; known[:44] = 0; num = np.zeros_like(a); den = np.zeros((H, W, 1), np.float32); smooth = cv2.medianBlur(im, 9).astype(np.float32)
+    for q in (9, 22, 55, 110): b = cv2.GaussianBlur(known, (0, 0), q)[..., None]; num += cv2.GaussianBlur(smooth * known[..., None], (0, 0), q) / q ** 2.4; den += b / q ** 2.4
+    f = cv2.GaussianBlur(num / np.maximum(den, 1e-7), (0, 0), 8); r = np.random.default_rng(24); y, x = np.mgrid[0:H, 0:W].astype(np.float32); f *= (1 - .38 * np.clip((x - 760) / 290, 0, 1))[..., None]; c = cv2.GaussianBlur(r.normal(0, 1, (H, W)).astype(np.float32), (0, 0), sigmaX=34, sigmaY=11); f *= (1 + .13 * c / c.std())[..., None]
+    sn = np.zeros((H, W), np.float32)
+    for _ in range(210): q = r.uniform(.8, 2.6); cv2.circle(sn, (int(r.uniform(690, 1046) * 8), int(r.uniform(112, 372) * 8)), int(q * 8), float(r.uniform(.25, 1)), -1, cv2.LINE_AA, 3)
+    f += (cv2.GaussianBlur(sn, (0, 0), 1.1) * 62)[..., None] * np.float32((.92, .97, 1.0)) + r.normal(0, 1.5, (H, W, 1)).astype(np.float32); k = np.clip(cv2.GaussianBlur(m, (0, 0), 3.0) * (1 - cv2.GaussianBlur(men, (0, 0), .7)), 0, 1)[..., None]; return np.clip(a * (1 - k) + f * k, 0, 255).astype(np.uint8)
+
+
 def repair(n, im):
     if n in SIGN: im = cover(im, SIGN[n])
     if n == 12: im = gone(im, (812, 272, 842, 298))
@@ -102,6 +118,7 @@ def repair(n, im):
     if n == 21: im = strokes(im, (1246, 726, 1350, 764), 5, light=True, k=11, grow=2)
     if n == 38: c = cv2.morphologyEx(im, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (13, 13))); c = cv2.GaussianBlur(c, (0, 0), 2.2).astype(np.float32); y, x = np.mgrid[0:H, 0:W].astype(np.float32); c *= (.86 + .018 * np.sin(y * 2.1 + x * .22))[..., None]; m = mask([[(991, 465), (1056, 453), (1062, 459), (1062, 464), (1056, 470), (994, 480), (990, 474)]], 1.1)[..., None]; im = np.clip(im * (1 - m) + c * m, 0, 255).astype(np.uint8)
     if n == 1: im = slide(im, [(531.5, 215.5), (550, 215.5), (550, 240), (531.5, 240)], 0, -31, .8); im = slide(im, [(555.5, 214), (574.6, 214), (574.2, 239.5), (555, 239.5)], 1, -31, .8); im = slide(im, [(777, 246), (796, 246), (796, 270), (777, 270)], 0, -31, 1.0)      # two windows aren't broken: every pane has its glass
+    if n == 24: im = nocliff(im)
     if n == 28: im = stern(im)
     if n == 52: im = empty_deck(im)
     if n == 58: im = shade(im, [(570, 180), (700, 180), (700, 262), (570, 312)], .42, 9)              # her tiller is known, a wheel is not

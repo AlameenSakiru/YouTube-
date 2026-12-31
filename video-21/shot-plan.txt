@@ -184,9 +184,9 @@ G|-|tom bailed and ned hauled|pic; file=048; z=1.50>1.40; fx=.48; fy=.55; dim=.3
 G|-|another american ship took them|pic; file=049; z=1.02>1.12; dim=.40; beam=.47,.36,.42@0; full=2.6; plate=Trant@~called_trant@br
 G|-|he sent the boat straight|pic; file=049; z=1.30>1.42; fx=.48; fy=.38; dim=.26; beam=.44,.34,.32@0|.55,.39,.24@~glass_of_grog-.6
 G|-|the boat came back with|pic; file=049; z=1.44>1.34; fx=.56; fy=.70; dim=.26; beam=.57,.75,.40@0
-G|-|in the morning another ship|pic; file=050; z=1.02>1.12
-G|-|two of the schooners had|pic; file=050; z=1.34>1.44; fx=.50; fy=.66
-G|-|that's no news at all|say; file=050; q=“That's no news at all!@.1|For I have picked up twelve.”@~for_i_have; who=Trant, by Ned Myers' account, 1843; sz=108
+G|-|in the morning another ship|pic; file=050; z=1.72>1.90; fx=.86; fy=.74
+G|-|two of the schooners had|pic; file=050; z=1.90>2.15; fx=.505; fy=.76
+G|-|that's no news at all|say; file=050; z=1.72>1.80; fx=.14; fy=.76; q=“That's no news at all!@.1|For I have picked up twelve.”@~for_i_have; who=Trant, by Ned Myers' account, 1843; sz=108
 G|-|sixteen men were saved from|total; s1=.1; s2=.8; s3=1.3; s4=~saved_from; s5=~more_than_fifty
 G|-|the two of them landed|pic; file=052; z=1.10>1.22; fx=.56; run=0>300,feet down@.3-~hundred_feet+.4; cap=Found 1973@~found_them
 G|-|the hamilton has guns on|pic; file=052; z=1.60>1.74; fx=.58; fy=.62; dim=.24; beam=.60,.60,.38@0

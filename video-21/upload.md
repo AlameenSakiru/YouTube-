@@ -10,9 +10,12 @@ Second title for A/B Testing: Seven Perfect Ships Lie in the Great Lakes. Nobody
 
 Why: `research/video-21/title-30-dec.md`.
 
-## Thumbnail
+## Thumbnails (both in A/B Testing)
 
-SINCE 1780: the two-masted warship standing in the dark. (Final file: see `video-21/thumbnails/`.) The words don't answer the title.
+1. **`video-21/thumbnails/thumb-1-since-1780.jpg`**: SINCE 1780, the stern of HMS Ontario with her seven windows. Two of them aren't broken: that is true, her finders saw it.
+2. `video-21/thumbnails/thumb-2-do-not-touch.jpg`: the brass sign under the mussels. There is no such sign in the lake; the picture is labelled ILLUSTRATION, like the museum in the film.
+
+Both are made from the owner's paintings by `video-21/thumbnails/make_thumbs.py`. No other film of the channel has a stern, a window or a sign on its picture.
 
 ## Description (3800 characters)
 
@@ -31,9 +34,9 @@ CHAPTERS
 5:21 Room two: the Walter B. Allen, Lake Michigan
 7:29 Room three: the Cornelia B. Windiate, Lake Huron
 9:13 Room four: the ship that was arrested, Lake Erie
-13:22 Room five: Ned Myers and two warships of 1813
-17:36 Room six: the secret of HMS Ontario
-20:31 The empty stand: the Alvin Clark
+13:21 Room five: Ned Myers and two warships of 1813
+17:35 Room six: the secret of HMS Ontario
+20:30 The empty stand: the Alvin Clark
 
 WATCH NEXT
 We Drained Lake Michigan's Green Bay (the story of the Alvin Clark): https://youtu.be/za8JE9ly-kk
