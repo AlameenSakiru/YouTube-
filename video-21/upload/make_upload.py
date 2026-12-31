@@ -13,7 +13,9 @@ Length {mm(tl['end'])} with the 20-second end screen. **Altered content: Yes** (
 
 Great Lakes Shipwrecks So Perfect Nobody Is Allowed to Touch Them
 
-Second title for A/B Testing: Seven Perfect Ships Lie in the Great Lakes. Nobody Is Allowed to Touch Them
+Second title for A/B Testing (the owner's, 31 December; not in the first 24 hours): Why These Great Lakes Shipwrecks Are So Closely Guarded
+
+Third, if needed: Seven Perfect Ships Lie in the Great Lakes. Nobody Is Allowed to Touch Them
 
 Why: `research/video-21/title-30-dec.md`.
 
