@@ -22,7 +22,7 @@ G|-|they stand on the bottom|mosaic; x=.90>.36; zoom=1.05
 G|-|you'd expect to find a|pic; file=007; z=1.02>1.12; dim=.36; beam=.50,.20,.34@0|.64,.46,.48@~every_one|.50,.68,.36@~a_ticket_booth-.4; full=~a_ticket_booth+.5
 G|-|what they've got instead is|pic; file=008; z=1.03>1.12
 G|-|one of the ships was|pic; file=035; z=1.02>1.12
-G|-|two of them have a|rope; s1=~have_a_circle; s2=99; s3=99; big=$1,000,000; bs=~a_million; bx=1160; by=720; bz=112; bc=b; sub=is the highest fine; ss=~a_million+.5
+G|-|two of them have a|rope; s1=.25; s2=99; s3=99; big=$1,000,000; bs=~a_million; bx=1160; by=720; bz=112; bc=b; sub=is the highest fine; ss=~a_million+.5
 G|-|and hms ontario has two|pic; file=009; z=1.30>1.42; fy=.55
 G|-|this film is about those|pic; file=010; z=1.02>1.16; dim=.30; beam=.50,.70,.40@0|.50,.42,.50@2.4; full=3.4
 
@@ -172,8 +172,8 @@ G|-|he told tom that it|say; file=011; q=“This is nothing.@~this_is_nothing|We
 G|-|ned had one foot on|pic; file=044; z=1.02>1.12; flash=~lightning_came,~the_wind_came+.9; boom=~lightning_came+.7
 G|-|in less than a minute|pic; file=045; z=1.02>1.12; creak=.3; boom=~broken_loose
 G|-|he climbed out onto the|pic; file=045; z=1.34>1.54; fx=.58; fy=.52; dim=.20; beam=.57,.55,.30@0|.72,.51,.28@~as_far_as; splash=~and_jumped+.4
-G|-|ned myers couldn't swim|pic; file=046; z=1.02>1.05; dim=.03; lamp=99; beam=.5,.5,.3@0; big=Ned Myers couldn't swim.; bs=.2; bz=104; bx=960; by=560; bal=c
-G|-|he went down and came|pic; file=046; z=1.04>1.24; dim=.10; soft=.5; lamp=~something_hard; beam=.53,.56,.36@0; splash=.1
+G|-|ned myers couldn't swim|pic; file=046; z=2.60>2.20; fx=.86; fy=.50; fx2=.80; fy2=.60; dim=.24; lamp=99; beam=.5,.5,.3@0; big=Ned Myers couldn't swim.; bs=.2; bz=104; bx=960; by=560; bal=c
+G|-|he went down and came|pic; file=046; z=2.20>1.24; fx=.80; fy=.60; fx2=.50; fy2=.50; dim=.26; soft=.5; lamp=~something_hard; beam=.53,.56,.36@0; splash=.1
 G|-|it was the ship's own|pic; file=046; z=1.30>1.40; dim=.16; beam=.48,.52,.46@0
 G|-|he'd tied it to her|pic; file=047; z=1.02>1.14
 G|-|and it should have gone|pic; file=047; z=1.60>1.74; fx=.48; fy=.55
