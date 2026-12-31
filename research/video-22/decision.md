@@ -8,7 +8,7 @@
 - **Second title for the A/B test:** Why Did a Ship With New Cars Aboard Sink on a Calm Morning in Lake Michigan?
 - **Thumbnail:** the real photo of her going down (3 December 1924), words SUNK ON PURPOSE?, small tag "REAL PHOTO, 1924" (first idea: `video-22/thumbnails/idea-1-real-photo.jpg`; for the final one a round picture of a 1925 car in the wreck, bottom right)
 
-**The story in short.** A ship with about two dozen new cars leaves the Sturgeon Bay canal in the morning, fills with water and sinks at about 11:30. All 27 aboard are saved. Two ships offer her a tow, the captain says no. She never sends a radio call. The owners are in debt, the ship is insured for $350,000. The next summer the insurers send five divers from New York down to 200 feet, with a new gas that had only been tested on guinea pigs: helium. They report an open valve in the stern. First jury: no agreement. Second jury: for the owners. The appeals court orders a third trial. On 19 September 1928 both sides drop the case. The film never says who did it, because no court ever did.
+**The story in short.** A ship with about two dozen new cars leaves the Sturgeon Bay canal in the morning, fills with water and sinks at about 11:30. All 27 aboard are saved. Two ships offer her a tow, the captain says no. She never sends a radio call. The owners are in debt, the ship is insured for $350,000. The next summer the insurers send five divers from New York down to 200 feet, breathing a new gas, helium, with diving tables that had only been tested on guinea pigs. They report an open valve in the stern. First jury: no agreement. Second jury: for the owners. The appeals court orders a third trial. On 19 September 1928 both sides drop the case. The film never says who did it, because no court ever did.
 
 ## Why this one: numbers of today
 
@@ -70,7 +70,7 @@ The viewer sits in the jury box. One piece of evidence after another is laid on 
 |---|---|
 | The bottom of Lake Superior | Two giant hits this month (551,062 and 339,442), but the middle of 18 films is 2,832, most copy one title word for word; our own video 9 tells the true story (1,712 views) |
 | **Plan B: the *Fitzgerald*'s twin, the *Arthur B. Homer*,** cut in half and made longer in the winter of 1975 to 1976 | A good story, but the sister-ship films are small (48,941 in 11 months, 28,723 in 4 years, 2,473 in a day), and our second *Fitzgerald* film in a row (19) has 260 views |
-| The freighter *Michipicoten* that cracked in 2024 | 98,490 in a day for one film, then 9,876, 536 and 104 for the next ones; we would be number five |
+| The freighter *Michipicoten* that cracked in 2024 | 98,490 in a day and 72,722 in four weeks, but at least five films are already there (17,512, 9,876 and 104 for others); we would come late |
 | Freighters that never sail again | 91,866 for one, 9,060 and 6,141 for the next; our own film about a living ship (11) has 4,663 |
 
 ## How sure
