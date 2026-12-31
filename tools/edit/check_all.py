@@ -1,12 +1,12 @@
 """One look at every finished clip: empty moments, moments in which nothing moves, dark moments, very long shots, missing frames.
 
-    VIDEO=video-21 python3 -I tools/edit/check_all.py [START STEP]     # after build.py shots; START STEP splits the work (0 4, 1 4, ...)
+    VIDEO=video-21 python3 -I tools/edit/check_all.py [START STEP]     # after build.py shots; START STEP splits the work (0 4, 1 4, ...); ONLY="G59 G60" looks at these shots alone
 
 Same limits as check_empty.py (0.8 s) and check_still.py (3 s), but every clip is read only once. Dark = mean brightness under 7 of 255 for a second or longer."""
 import json, os, subprocess, sys, numpy as np
 from concurrent.futures import ThreadPoolExecutor
 B = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', os.environ.get('VIDEO', 'video-21'), 'build', ''); T = json.load(open(B + 'timeline.json'))['shots']; mm = lambda t: '%d:%04.1f' % (t // 60, t % 60); R = 5; W, H = 192, 108
-S = T[int(sys.argv[1])::int(sys.argv[2])] if len(sys.argv) > 2 else T; M = np.ones((H, W), bool); M[:26, :36] = False; M[94:, :90] = False
+S = T[int(sys.argv[1])::int(sys.argv[2])] if len(sys.argv) > 2 else T; S = [s for s in S if s['gid'] in os.environ['ONLY'].split()] if os.environ.get('ONLY') else S; M = np.ones((H, W), bool); M[:26, :36] = False; M[94:, :90] = False
 
 
 def longest(v):
