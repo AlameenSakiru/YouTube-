@@ -82,7 +82,7 @@ Every one of them is typed by people (227 beginnings asked on 31 December, and t
 
 ## Card (only one)
 
-Link, https://greatlakesfiles.gumroad.com/l/shipwreck-atlas, at **2:46**. Title: "Great Lakes Shipwreck Atlas". Message: "The Atlas in this film". Teaser: "Her empty ring on the map".
+Link, https://greatlakesfiles.gumroad.com/l/shipwreck-atlas, at **2:49**. Title: "Great Lakes Shipwreck Atlas". Message: "The Atlas in this film". Teaser: "Her empty ring on the map".
 
 ## End screen: 22:17 to 22:37
 

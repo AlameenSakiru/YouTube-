@@ -38,7 +38,7 @@ Every one of them is typed by people (227 beginnings asked on 31 December, and t
 
 ## Card (only one)
 
-Link, https://greatlakesfiles.gumroad.com/l/shipwreck-atlas, at **{mm(at['T'] + 10)}**. Title: "Great Lakes Shipwreck Atlas". Message: "The Atlas in this film". Teaser: "Her empty ring on the map".
+Link, https://greatlakesfiles.gumroad.com/l/shipwreck-atlas, at **{mm(at['T'] + 12.3)}**. Title: "Great Lakes Shipwreck Atlas". Message: "The Atlas in this film". Teaser: "Her empty ring on the map".
 
 ## End screen: {mm(e['T'])} to {mm(tl['end'])}
 
