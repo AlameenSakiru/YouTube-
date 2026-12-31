@@ -3,6 +3,7 @@
 Fake signatures and lettering go away, two of the seven windows have all their glass, the third star of the Walter B. Allen is only a pale mark,
 nobody walks on the deck of the Hamilton, the sign in picture 60 says DO NOT TOUCH, picture 14 exists a second time without the jet (014b),
 because they never did find it, and picture 25 with more light on the diver (025b). The paintings of wrecks get more light, for small screens.
+Picture 21 has one standing mast and one that lies over the cabin (the report of 2010); 021b is the owner's painting with both masts, for the words "still has it standing". 033b = the empty name board, very close.
     python3 tools/gfx/video21_retouch.py SOURCE_DIR [number ...]      reads CH01_SHOT001.jpg ... (1376 x 768), writes video-21/images/001.jpg ...
 """
 import os, sys, numpy as np, cv2
@@ -106,6 +107,23 @@ def nocliff(im):
     f += (cv2.GaussianBlur(sn, (0, 0), 1.1) * 62)[..., None] * np.float32((.92, .97, 1.0)) + r.normal(0, 1.5, (H, W, 1)).astype(np.float32); k = np.clip(cv2.GaussianBlur(m, (0, 0), 3.0) * (1 - cv2.GaussianBlur(men, (0, 0), .7)), 0, 1)[..., None]; return np.clip(a * (1 - k) + f * k, 0, 255).astype(np.uint8)
 
 
+def fallen(im):
+    """Picture 21: the second mast doesn't stand any more (the report of 2010); the long timber over the cabin and the rail is what is left of it."""
+    a = im.astype(np.float32); G = lambda x, q: cv2.GaussianBlur(x, (0, 0), q); g = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)
+    mast = mask([[(842, 184), (864, 178), (870, 198), (880, 206), (877, 222), (886, 232), (882, 240), (900, 254), (898, 268), (899, 290), (884, 286), (866, 262), (856, 300), (843, 362), (833, 420), (826, 452), (824, 462), (819, 456), (815, 464), (809, 454), (805, 463), (800, 458), (801, 440), (811, 396), (823, 338), (834, 282), (835, 268), (838, 250), (816, 240), (818, 230), (836, 236), (839, 231), (828, 228), (832, 220), (843, 224), (846, 204)]], 0)
+    zone = mask([[(824, 456), (838, 380), (852, 300), (862, 244), (900, 244), (906, 280), (1068, 436), (1056, 446), (1012, 452), (985, 455), (930, 464), (880, 470), (826, 474)]], 0); keep = mask([[(830, 477), (880, 468), (930, 460), (985, 451), (1015, 448), (1064, 443), (1200, 426), (1330, 410), (1330, 540), (826, 540)]], .8)[..., None]; thin = np.maximum(cv2.morphologyEx(g, cv2.MORPH_TOPHAT, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (9, 9))), cv2.morphologyEx(g, cv2.MORPH_BLACKHAT, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (9, 9)))); m = np.maximum(mast, ((thin > 2) & (zone > .5)).astype(np.float32)); m = cv2.dilate(cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((5, 5))), np.ones((5, 5)))
+    water = mask([[(700, 150), (1090, 150), (1090, 420), (1066, 432), (1010, 440), (930, 454), (832, 462), (780, 466), (700, 470)]], 0); known = np.clip(water - cv2.dilate(m, np.ones((5, 5))), 0, 1); num = np.zeros_like(a); den = np.zeros((H, W, 1), np.float32); smooth = cv2.medianBlur(im, 5).astype(np.float32)
+    for q in (5, 11, 24, 50): b = G(known, q)[..., None]; num += G(smooth * known[..., None], q) / q ** 2.6; den += b / q ** 2.6
+    f = G(num / np.maximum(den, 1e-8), 7) + np.random.default_rng(21).normal(0, 1.1, (H, W, 1)).astype(np.float32); k = np.clip(G(m, 1.6) * 1.25, 0, 1)[..., None] * (1 - keep); return np.clip(a * (1 - k) + f * k, 0, 255).astype(np.uint8)
+
+
+def board(im):
+    """Picture 33b: very close to the stern of the ship without a name, the empty board fills the picture (2752 x 1536). Fine grain follows the planks."""
+    x0, y0, w = 392, 424, 372; h = w * H / W; a = cv2.resize(tone(im, 56)[int(y0):int(y0 + h), x0:x0 + w].astype(np.float32), (2 * W, 2 * H), interpolation=cv2.INTER_CUBIC); q = 2 * W / w; a = cv2.GaussianBlur(a, (0, 0), 2.2); a = a + .9 * (a - cv2.GaussianBlur(a, (0, 0), 7)) + .35 * (a - cv2.GaussianBlur(a, (0, 0), 22))
+    r = np.random.default_rng(33); n = r.normal(0, 1, (2 * H + 400, 2 * W + 400)).astype(np.float32); g = cv2.GaussianBlur(n, (0, 0), sigmaX=46, sigmaY=1.5); g = g / g.std() + .7 * (lambda v: v / v.std())(cv2.GaussianBlur(n[::-1], (0, 0), sigmaX=120, sigmaY=3.4)); g = cv2.warpAffine(g, cv2.getRotationMatrix2D((W + 200, H + 200), -5.0, 1), (2 * W + 400, 2 * H + 400), borderMode=cv2.BORDER_REFLECT)[200:200 + 2 * H, 200:200 + 2 * W]
+    P = [((x - x0) * q, (y - y0) * q) for x, y in [(466, 506), (472, 494), (486, 488), (530, 488), (600, 494), (660, 503), (684, 514), (697, 534), (700, 552), (697, 563), (680, 562), (580, 552), (478, 541), (468, 524)]]; m = np.zeros((2 * H, 2 * W), np.float32); cv2.fillPoly(m, [np.int32(P)], 1.0); m = cv2.GaussianBlur(m, (0, 0), 7)[..., None]; a = a * (1 + .085 * g[..., None] * m + .022 * g[..., None] * (1 - m)); f = cv2.GaussianBlur(n[:2 * H, :2 * W], (0, 0), .9); return np.clip(a + (f / f.std() * 2.2)[..., None], 0, 255).astype(np.uint8)
+
+
 def repair(n, im):
     if n in SIGN: im = cover(im, SIGN[n])
     if n == 12: im = gone(im, (812, 272, 842, 298))
@@ -115,7 +133,7 @@ def repair(n, im):
     if n == 3: im = strokes(im, (1214, 712, 1340, 768), 4, light=True, k=11, grow=2)
     if n == 8: im = strokes(im, (1254, 696, 1312, 742), 5, light=True, k=9, grow=1)
     if n == 13: im = strokes(im, (1232, 716, 1340, 766), 5, light=True, k=11, grow=2)
-    if n == 21: im = strokes(im, (1246, 726, 1350, 764), 5, light=True, k=11, grow=2)
+    if n == 21: im = fallen(strokes(im, (1246, 726, 1350, 764), 5, light=True, k=11, grow=2))
     if n == 38: c = cv2.morphologyEx(im, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (13, 13))); c = cv2.GaussianBlur(c, (0, 0), 2.2).astype(np.float32); y, x = np.mgrid[0:H, 0:W].astype(np.float32); c *= (.86 + .018 * np.sin(y * 2.1 + x * .22))[..., None]; m = mask([[(991, 465), (1056, 453), (1062, 459), (1062, 464), (1056, 470), (994, 480), (990, 474)]], 1.1)[..., None]; im = np.clip(im * (1 - m) + c * m, 0, 255).astype(np.uint8)
     if n == 1: im = slide(im, [(531.5, 215.5), (550, 215.5), (550, 240), (531.5, 240)], 0, -31, .8); im = slide(im, [(555.5, 214), (574.6, 214), (574.2, 239.5), (555, 239.5)], 1, -31, .8); im = slide(im, [(777, 246), (796, 246), (796, 270), (777, 270)], 0, -31, 1.0)      # two windows aren't broken: every pane has its glass
     if n == 24: im = nocliff(im)
@@ -128,5 +146,5 @@ def repair(n, im):
 if __name__ == '__main__':
     src = sys.argv[1]; want = [int(q) for q in sys.argv[2:]] or range(1, 62); os.makedirs(OUT, exist_ok=True)
     for n in want:
-        im = cv2.imread(os.path.join(src, 'CH01_SHOT%03d.jpg' % n)); assert im.shape == (H, W, 3), (n, im.shape); r = repair(n, im); r = tone(r, 47 if n in WRECK else LIGHT.get(n, 0)); g = (model if n in MODEL else painted)(r); cv2.imwrite(os.path.join(OUT, '%03d.jpg' % n), sign(g) if n == 60 else g, [cv2.IMWRITE_JPEG_QUALITY, 90]); n == 25 and cv2.imwrite(os.path.join(OUT, '025b.jpg'), painted(bright(r, [(960, 100), (1190, 100), (1190, 470), (1050, 470), (1040, 300), (960, 280)], 2.3, 26, 3)), [cv2.IMWRITE_JPEG_QUALITY, 90]); n == 14 and cv2.imwrite(os.path.join(OUT, '014b.jpg'), model(nojet(r)), [cv2.IMWRITE_JPEG_QUALITY, 90]); print(n, end=' ', flush=True)
+        im = cv2.imread(os.path.join(src, 'CH01_SHOT%03d.jpg' % n)); assert im.shape == (H, W, 3), (n, im.shape); r = repair(n, im); r = tone(r, 47 if n in WRECK else LIGHT.get(n, 0)); g = (model if n in MODEL else painted)(r); cv2.imwrite(os.path.join(OUT, '%03d.jpg' % n), sign(g) if n == 60 else g, [cv2.IMWRITE_JPEG_QUALITY, 90]); n == 21 and cv2.imwrite(os.path.join(OUT, '021b.jpg'), painted(tone(strokes(im, (1246, 726, 1350, 764), 5, light=True, k=11, grow=2), 47)), [cv2.IMWRITE_JPEG_QUALITY, 90]); n == 33 and cv2.imwrite(os.path.join(OUT, '033b.jpg'), board(im), [cv2.IMWRITE_JPEG_QUALITY, 90]); n == 25 and cv2.imwrite(os.path.join(OUT, '025b.jpg'), painted(bright(r, [(960, 100), (1190, 100), (1190, 470), (1050, 470), (1040, 300), (960, 280)], 2.3, 26, 3)), [cv2.IMWRITE_JPEG_QUALITY, 90]); n == 14 and cv2.imwrite(os.path.join(OUT, '014b.jpg'), model(nojet(r)), [cv2.IMWRITE_JPEG_QUALITY, 90]); print(n, end=' ', flush=True)
     print()

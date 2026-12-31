@@ -724,7 +724,7 @@
   "kind": "G",
   "style": "-",
   "cue": "one of her masts was",
-  "desc": "pic; file=021; z=1.50>1.62; fx=.76; fy=.52; dim=.24; beam=.80,.555,.34@0|.61,.36,.48@~still_has_it-.3",
+  "desc": "pic; file=021; to=021b@~still_has_it-.2; z=1.50>1.62; fx=.76; fy=.52; dim=.40; beam=.74,.56,.40@0|.61,.36,.50@~still_has_it-.3",
   "optional": false,
   "gid": "G73",
   "word": 273
@@ -964,7 +964,7 @@
   "kind": "G",
   "style": "-",
   "cue": "this is lake erie and",
-  "desc": "pic; file=033; z=1.04>1.16; dim=.14; beam=.245,.55,.34@0|.50,.52,.48@~has_no_name-.4; plate=Room four^Lake Erie@.2-3@tl",
+  "desc": "flip; file=032; p=Room four^Lake Erie@.1|^@~has_no_name",
   "optional": false,
   "gid": "G97",
   "word": 9
@@ -984,7 +984,7 @@
   "kind": "G",
   "style": "-",
   "cue": "and his robot found him",
-  "desc": "pic; file=033; z=1.20>1.34; fx=.46; dim=.10; soft=.55; beam=.24,.56,.24@0|.50,.50,.54@1.4",
+  "desc": "pic; file=033; z=1.04>1.12; fx=.47; dim=.10; soft=.55; beam=.24,.56,.26@0|.50,.50,.62@1.2",
   "optional": false,
   "gid": "G99",
   "word": 36
@@ -994,7 +994,7 @@
   "kind": "G",
   "style": "-",
   "cue": "she was standing in a",
-  "desc": "pic; file=033; z=1.02>1.10; run=0>170,feet@.2-~seventy_feet+.3; re=~with_the_tops; big=100 feet above her masts; bz=88; bs=~a_hundred_feet; by=250; bx=1810; bal=r",
+  "desc": "depth; s1=~seventy_feet; s2=~a_hundred_feet; run=0>170,feet@.2-~seventy_feet+.2@110,900; rz=170",
   "optional": false,
   "gid": "G100",
   "word": 44
@@ -1064,7 +1064,7 @@
   "kind": "G",
   "style": "-",
   "cue": "first it had to find",
-  "desc": "pic; file=033; z=1.50>1.66; fx=.46; fy=.62; dim=.12; beam=.36,.67,.26@0|.50,.67,.28@~on_her_anywhere",
+  "desc": "pic; file=033b; z=1.02>1.12; fx=.48; fy=.46; dim=.34; beam=.28,.42,.42@0|.62,.50,.42@~on_her_anywhere",
   "optional": false,
   "gid": "G107",
   "word": 156
@@ -1124,7 +1124,7 @@
   "kind": "G",
   "style": "-",
   "cue": "they also found that somebody",
-  "desc": "pic; file=033; z=1.40>1.30; fx=.46; fy=.58; dim=.08; soft=.6; beam=.43,.62,.34@0; off=~had_gone_down+1.2",
+  "desc": "pic; file=036; z=2.10>2.00; fx=.87; fy=.56; dim=.10; soft=.6; beam=.87,.57,.34@0; off=~had_gone_down+1.2",
   "optional": false,
   "gid": "G113",
   "word": 229
@@ -1234,7 +1234,7 @@
   "kind": "G",
   "style": "-",
   "cue": "a descendant of the other",
-  "desc": "flip; p=The other family^asked to sign, too@.1|No@~said_no; file=035",
+  "desc": "flip; p=The other family^asked to sign, too@.1|No@~said_no",
   "optional": false,
   "gid": "G124",
   "word": 423
@@ -1254,7 +1254,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the company had an answer",
-  "desc": "pic; file=035; z=1.42>1.30; fx=.48; fy=.55",
+  "desc": "pic; file=035; z=1.95>2.05; fx=.88; fy=.60",
   "optional": false,
   "gid": "G126",
   "word": 458
@@ -1324,7 +1324,7 @@
   "kind": "G",
   "style": "-",
   "cue": "and nobody had ever come",
-  "desc": "pic; file=033; z=1.34>1.44; fy=.42; dim=.20; beam=.55,.36,.48@0",
+  "desc": "pic; file=033; z=1.95>1.80; fx=.60; fy=.20; dim=.16; beam=.585,.22,.42@0",
   "optional": false,
   "gid": "G133",
   "word": 582
@@ -1364,7 +1364,7 @@
   "kind": "G",
   "style": "-",
   "cue": "so as far as we",
-  "desc": "pic; file=033; z=1.12>1.02; dim=.26; beam=.50,.50,.50@0",
+  "desc": "plan; nums=-9; v=42.7,-80.9,9.5 > 42.6,-80.5,7.8; room=4@0; ships=42.45/-79.85@.15; ss=90",
   "optional": false,
   "gid": "G137",
   "word": 641
@@ -1384,7 +1384,7 @@
   "kind": "G",
   "style": "-",
   "cue": "new york knows that she's",
-  "desc": "pic; file=033; z=1.62>1.80; fx=.44; fy=.64; dim=.08; beam=.36,.69,.24@0|.49,.69,.26@~it_doesn't_know",
+  "desc": "flip; file=033; p=State of New York^the owner of this ship@.1|^@~it_doesn't_know",
   "optional": false,
   "gid": "G139",
   "word": 672

@@ -6,7 +6,7 @@ through it after closing time with one flashlight. Kinds of shots (spec: "kind; 
   plan    the floor plan: the lakes drawn as rooms with walls and doors; way = a walk or a voyage, room = lit rooms, six = the hidden room
   sign    the rule of a guard on an enamel sign, with ticks and crosses
   say     words somebody really said or wrote
-  (more kinds further down: card, flip, tally, sonar, grain, family, size, lists, rope, stern, doc, mosaic, sum, atlas, end)
+  (more kinds further down: card, flip, tally, sonar, grain, family, size, depth, lists, rope, stern, doc, mosaic, sum, atlas, end)
 Every frame says what it is: ILLUSTRATION, DRAWING, PLAN, REAL PHOTO, or the document it quotes.
 """
 import os, json, math, functools, re
@@ -391,6 +391,27 @@ def size(cr, t, d, kv):
     a = on(t, s3); xa, xb = x0 + 56 * q, x0 + 75 * q; hot = hexc('#FF9A86'); cr.new_path(); cr.set_source_rgba(*hot, a); cr.set_line_width(5); cr.set_dash([12, 10]); cr.move_to(xa, 480); cr.line_to(xa, 855); cr.stroke(); cr.set_dash([]); cr.rectangle(xa, 849, (xb - xa) * ease(seg(t, s3, s3 + .7)), 13); cr.fill(); put(cr, 'almost', xb + 44, 770, 50, ITAL, hot, a, sh=.9); put(cr, '20 feet', xb + 44, 856, 96, HEAD, hot, a, sh=.9); put(cr, 'longer', xb + 44, 916, 50, ITAL, hot, a, sh=.9); tag(cr, 'DRAWING', 'Lengths to scale', on(t, .3))
 
 
+def depth(cr, t, d, kv):
+    """The ship on the bottom, seen from the side and to scale: 170 feet of water (s1) and 100 feet over the tops of her masts (s2). The robot goes down to her."""
+    s1, s2 = fl(kv, 's1', 1.6), fl(kv, 's2', 4); q, Y0 = 4.8, 150; yb = Y0 + 170 * q; f = ease(seg(t, .1, s1 + .1)); k = ease(seg(t, s1 - .5, s1 + .6)); z = 1.0 + .06 * t / max(d, .1); g = cairo.LinearGradient(0, 0, 0, H)
+    for v, c in ((0, '#14222C'), (Y0 / H - .001, '#6D8D98'), (Y0 / H, '#37809C'), (.34, '#1B5068'), (.62, '#0D2E42'), (1, '#040D16')): g.add_color_stop_rgb(v, *hexc(c))
+    cr.save(); cr.translate(1100, 640); cr.scale(z, z); cr.translate(-1100, -640); cr.set_source(g); cr.rectangle(-80, -80, W + 160, H + 160); cr.fill(); r = np.random.default_rng(170)
+    for _ in range(90): x, y = r.uniform(0, W), Y0 + 30 + r.uniform(0, 780); cr.set_source_rgba(.8, .93, 1, r.uniform(.04, .16)); cr.new_path(); cr.arc(x + 14 * math.sin(t * .4 + y), y + 6 * t, r.uniform(1, 2.6), 0, 7); cr.fill()
+    cr.new_path(); cr.move_to(-90, H + 90); cr.line_to(-90, yb + 14); [cr.line_to(x, yb + 5 * math.sin(x / 130) + 4 * math.sin(x / 47 + 1) + (6 if abs(x - 1100) > 260 else 2)) for x in range(-90, W + 120, 20)]; cr.line_to(W + 90, H + 90); cr.close_path(); cr.set_source_rgb(*hexc('#1C2629')); cr.fill()
+    cr.set_line_width(4); cr.set_source_rgba(.82, .95, 1, .8); cr.new_path(); [cr.line_to(x, Y0 + 3 * math.sin(x / 70 + t * 1.4)) for x in range(-90, W + 110, 20)]; cr.stroke()
+    xb, yB = 620, Y0 + 3 * math.sin(620 / 70 + t * 1.4); xr, yr = xb + 210 * f, Y0 + 26 + (yb - 205 - Y0 - 26) * f                                                    # boat, cable, robot
+    if k > 0: L = cairo.LinearGradient(xr, yr, xr + 560, yr + 90); L.add_color_stop_rgba(0, .80, .95, 1, .62 * k); L.add_color_stop_rgba(1, .55, .80, .95, 0); cr.new_path(); cr.move_to(xr + 14, yr); cr.line_to(xr + 600, yr - 130); cr.line_to(xr + 600, yr + 250); cr.close_path(); cr.set_source(L); cr.fill()
+    ship(cr, 1130, yb - 40, 178, mix(hexc('#10222E'), hexc('#DDE4D8'), .18 + .82 * k), 1, 2, mh=1.08); cr.set_source_rgba(*mix(hexc('#10222E'), hexc('#DDE4D8'), .18 + .82 * k), 1); cr.set_line_width(5); cr.set_line_cap(cairo.LINE_CAP_ROUND); cr.new_path(); cr.move_to(1130 + 172, yb - 66); cr.line_to(1130 + 250, yb - 92); cr.stroke()
+    cr.new_path(); cr.set_source_rgba(.92, .80, .35, .9); cr.set_line_width(2.5); cr.move_to(xb, yB); cr.curve_to(xb + 10, yB + (yr - yB) * .5, xr - 70 * f, yr - 60 * f, xr, yr - 8); cr.stroke(); rrect(cr, xr - 17, yr - 11, 34, 22, 5); cr.set_source_rgb(*hexc('#E3B62F')); cr.fill(); [(cr.new_path(), cr.set_source_rgba(1, 1, .92, 1), cr.arc(xr + 17, yr + o, 4, 0, 7), cr.fill()) for o in (-5, 5)]
+    cr.set_source_rgb(*hexc('#E9E4D6')); poly(cr, [(xb - 84, yB - 20), (xb + 92, yB - 26), (xb + 70, yB + 9), (xb - 74, yB + 9)]); cr.fill(); cr.rectangle(xb - 30, yB - 58, 62, 36); cr.fill(); cr.set_source_rgb(*hexc('#2C4657')); cr.rectangle(xb - 22, yB - 50, 44, 14); cr.fill(); cr.set_source_rgb(*hexc('#E9E4D6')); cr.rectangle(xb - 2, yB - 92, 4, 36); cr.fill()
+    a = on(t, s2 - .15); xm, yt = 1130 - .34 * 178, yb - 40 - 1.5 * 1.08 * 178
+    if a > 0:
+        u = ease(seg(t, s2 - .15, s2 + .6)); cr.set_source_rgba(*BRASSL, a); cr.set_line_width(5); cr.new_path(); cr.move_to(xm, Y0 + 12); cr.line_to(xm, Y0 + 12 + (yt - 14 - Y0 - 12) * u); cr.stroke(); poly(cr, [(xm - 11, Y0 + 30), (xm, Y0 + 8), (xm + 11, Y0 + 30)]); cr.fill()
+        if u > .97: poly(cr, [(xm - 11, yt - 30), (xm, yt - 8), (xm + 11, yt - 30)]); cr.fill()
+        put(cr, '100 feet', xm + 44, 400, 124, HEAD, BRASSL, a, sh=.9); put(cr, 'over the tops of her masts', xm + 48, 464, 52, ITAL, IVORY, on(t, s2 + .4), sh=.9)
+    cr.restore(); words(cr, kv, t, d); tag(cr, 'DRAWING', 'Depth and ship to scale', on(t, .3))
+
+
 @functools.lru_cache(2)
 def deep(kind=0):
     """The dark lake floor from above."""
@@ -493,7 +514,7 @@ def end(cr, t, d, kv):
     qr(cr, 1600, 232, 230, a); put(cr, 'The Atlas', 1600, 526, 46, HEAD, IVORY, a, sh=.9); para(cr, 'link under|this video', 1600, 578, 38, 260, BODY, IVORY, a, 1.2, sh=.9)
 
 
-SHOTS = dict(pic=pic, say=say, plan=plan, card=card, flip=flip, sign=sign, lists=lists, doc=doc, tally=tally, sonar=sonar, grain=grain, family=family, size=size, rope=rope, stern=stern, mosaic=mosaic, total=total, atlas=atlas, end=end)
+SHOTS = dict(pic=pic, say=say, plan=plan, card=card, flip=flip, sign=sign, lists=lists, doc=doc, tally=tally, sonar=sonar, grain=grain, depth=depth, family=family, size=size, rope=rope, stern=stern, mosaic=mosaic, total=total, atlas=atlas, end=end)
 
 
 # ---------------------------------------------------------------- putting it together
@@ -535,6 +556,7 @@ def fx(g):
     if kind == 'tally': ev += [(fl(kv, 's1', 1) + i * fl(kv, 'gap', .32), 'tick') for i in range(8)]
     if kind == 'sonar': ev += [(q, 'ping') for q in np.arange(.3, d - .8, 2.4)]
     if kind == 'grain': ev += [(q, 'pencil') for q in at('s1', 's2')]
+    if kind == 'depth': ev += [(.3, 'ping'), (fl(kv, 's1', 1.6), 'click'), (fl(kv, 's2', 4), 'pencil')]
     if kind == 'family': ev += [(fl(kv, 's2', 1.4) + (fl(kv, 's3', 3.4) - fl(kv, 's2', 1.4)) * i / 4, 'tick') for i in range(5)]
     if kind in ('size', 'rope', 'total'): ev += [(q, 'pencil') for q in at('s1', 's2', 's3', 's4') if q < 90]
     if kind == 'stern': ev += [(fl(kv, 's1', 99) + i * fl(kv, 'gap', .16), 'tick') for i in range(7)]

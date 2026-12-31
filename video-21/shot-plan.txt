@@ -82,7 +82,7 @@ G|-|divers found her in nineteen|pic; file=025b; z=1.50>1.66; fx=.72; fy=.36; di
 G|-|the archaeologists who measured her|pic; file=021; z=1.50>1.36; fx=.62; fy=.60; dim=.30; beam=.40,.62,.32@0|.74,.62,.32@~got_off_lightly; cap=The report of 2010@.3
 G|-|her last anchor is gone|pic; file=026; z=1.02>1.16; dim=.16; beam=.515,.34,.32@0|.52,.64,.30@~cut_the_chain
 G|-|her wheel went up in|pic; file=027; z=1.10>1.02; dim=.50; beam=.486,.36,.42@0; full=2.4; plate=Kohler, Wisconsin@~kohler@br
-G|-|one of her masts was|pic; file=021; z=1.50>1.62; fx=.76; fy=.52; dim=.24; beam=.80,.555,.34@0|.61,.36,.48@~still_has_it-.3
+G|-|one of her masts was|pic; file=021; to=021b@~still_has_it-.2; z=1.50>1.62; fx=.76; fy=.52; dim=.40; beam=.74,.56,.40@0|.61,.36,.50@~still_has_it-.3
 G|-|and there used to be|pic; file=028; z=1.45>1.32; fx=.50; fy=.45; dim=.14; beam=.353,.45,.22@.2|.497,.45,.22@~across_her_stern|.634,.45,.22@~eight_inches
 G|-|there are two left|pic; file=028; z=1.50>1.75; fx=.58; fy=.45; dim=.12; beam=.60,.45,.34@0
 G|-|she has a guard now|plan; real=1; v=43.9,-86.9,4.6 > 43.85,-87.2,3.4; fog=43.36/-87.72,43.75/-87.52,44.18/-87.36@~national_sanctuary-.6@.55@g; labs=Manitowoc,manitowoc,.2,-24,14,50|Sheboygan,sheboygan,.3,-24,14,50; note=National sanctuary^since 2021@~national_sanctuary@1100,220; big=36 wrecks; bs=~thirty_six; bz=130; bx=1780; bal=r; by=860
@@ -110,23 +110,23 @@ G|-|the boat stays where it|pic; file=031; z=1.90>2.10; fx=.74; fy=.82; dim=.18;
 
 == 6
 G|-|there's a judge at the|pic; file=032; z=1.02>1.12; dim=.30; beam=.50,.64,.44@0
-G|-|this is lake erie and|pic; file=033; z=1.04>1.16; dim=.14; beam=.245,.55,.34@0|.50,.52,.48@~has_no_name-.4; plate=Room four^Lake Erie@.2-3@tl
+G|-|this is lake erie and|flip; file=032; p=Room four^Lake Erie@.1|^@~has_no_name
 G|-|in two thousand three a|plan; real=1; v=42.5,-80.4,6.4 > 42.6,-79.8,4.2; labs=Dunkirk,dunkirk,~dunkirk-.2,20,62,58|Buffalo,buffalo,.3,24,10,50|^Lake Erie,42.25/-81.4,.1,0,0,66; grid=42.50,-79.95,42.68,-79.35@.5-4; cap=2003@.2
-G|-|and his robot found him|pic; file=033; z=1.20>1.34; fx=.46; dim=.10; soft=.55; beam=.24,.56,.24@0|.50,.50,.54@1.4
-G|-|she was standing in a|pic; file=033; z=1.02>1.10; run=0>170,feet@.2-~seventy_feet+.3; re=~with_the_tops; big=100 feet above her masts; bz=88; bs=~a_hundred_feet; by=250; bx=1810; bal=r
+G|-|and his robot found him|pic; file=033; z=1.04>1.12; fx=.47; dim=.10; soft=.55; beam=.24,.56,.26@0|.50,.50,.62@1.2
+G|-|she was standing in a|depth; s1=~seventy_feet; s2=~a_hundred_feet; run=0>170,feet@.2-~seventy_feet+.2@110,900; rz=170
 G|-|down there it stays as|pic; file=034; z=1.02>1.12; big=37 °F; bz=150; bs=~of_a_refrigerator; bc=b; bx=1810; bal=r
 G|-|he started a company and|pic; file=035; z=1.02>1.10; plate=Arrested^August 2004@~had_her_arrested
 G|-|that really is the word|pic; file=035; z=1.26>1.40; fx=.47; fy=.56
 G|-|the case was called northeast|doc; z=.62>1.02; y=.40; y2=.458; c0=.6; c1=3.4; hl=.355,.3475,.29,.0205@~northeast_research|.125,.4470,.75,.0200@~one_shipwrecked|.125,.4662,.75,.0200@~one_shipwrecked+.7
 G|-|new york told the court|doc; z=.98>1.06; y=.60; hl=.39,.6040,.22,.0205@~state_property-1.2
 G|-|the company said that it|pic; file=012; z=1.10>1.22; fx=.46; dim=.30; beam=.45,.62,.54@0
-G|-|first it had to find|pic; file=033; z=1.50>1.66; fx=.46; fy=.62; dim=.12; beam=.36,.67,.26@0|.50,.67,.28@~on_her_anywhere
+G|-|first it had to find|pic; file=033b; z=1.02>1.12; fx=.48; fy=.46; dim=.34; beam=.28,.42,.42@0|.62,.50,.42@~on_her_anywhere
 G|-|so the divers went through|pic; file=036; z=1.02>1.10; dim=.26; beam=.26,.40,.36@0|.42,.64,.42@1.2
 G|-|she had wheat and barley|pic; file=036; z=1.16>1.26; fy=.46; dim=.20; beam=.25,.40,.32@0|.527,.42,.26@~hickory_nuts
 G|-|and the archaeologists said that|pic; file=037; z=1.02>1.14; big=Whiskey; bz=150; bs=~whiskey-.2; bc=b
 G|-|there were watches and brass|pic; file=036; z=1.24>1.36; fx=.56; fy=.60; dim=.18; beam=.26,.65,.28@0|.49,.755,.20@~brass_buttons|.87,.58,.28@~furniture|.57,.60,.26@~two_compasses
 G|-|the newest coin was from|pic; file=036; z=1.85>2.05; fx=.62; fy=.72; big=1834; bz=190; bs=~eighteen_thirty; bc=b
-G|-|they also found that somebody|pic; file=033; z=1.40>1.30; fx=.46; fy=.58; dim=.08; soft=.6; beam=.43,.62,.34@0; off=~had_gone_down+1.2
+G|-|they also found that somebody|pic; file=036; z=2.10>2.00; fx=.87; fy=.56; dim=.10; soft=.6; beam=.87,.57,.34@0; off=~had_gone_down+1.2
 G|-|the company thought that it|pic; file=035; z=1.85>2.05; fx=.64; fy=.44
 G|-|there was a ship called|pic; file=038; z=1.02>1.12; plate=Caledonia^built 1799@~the_caledonia@br
 G|-|and when the war of|pic; file=038; z=1.40>1.54; fx=.68; fy=.48; big=1812; bz=170; bs=~eighteen_twelve; bc=b
@@ -137,22 +137,22 @@ G|-|the state said that she|say; file=035; q=“nameless 1830s schooner@~nameles
 G|-|its expert had compared the|size; s1=.3; n1=~fifty_six; s2=~and_this_ship; s3=~almost_twenty
 G|-|so the company went looking|family; big=Who owns her?; bs=.2; be=~it_found_a-.2; bx=960; by=520; bal=c; bz=150; s1=~a_woman; s2=~great_great; s3=~one_of_the
 G|-|and she signed over to|pic; file=041; z=1.30>1.42; fy=.56
-G|-|a descendant of the other|flip; p=The other family^asked to sign, too@.1|No@~said_no; file=035
+G|-|a descendant of the other|flip; p=The other family^asked to sign, too@.1|No@~said_no
 G|-|there was one more thing|pic; file=033; z=1.10>1.20; fx=.48; dim=.22; beam=.43,.64,.38@0|.58,.36,.48@2.4; big=Why did nobody look for her?; bs=~never_go; bz=84
-G|-|the company had an answer|pic; file=035; z=1.42>1.30; fx=.48; fy=.55
+G|-|the company had an answer|pic; file=035; z=1.95>2.05; fx=.88; fy=.60
 G|-|they'd both been against slavery|pic; file=040; z=1.02>1.12
 G|-|across the lake to canada|pic; file=040; z=1.30>1.42; fx=.56; fy=.55
 G|-|the company lost in twenty|pic; file=041; z=1.02>1.10; cap=2011@~twenty_eleven-.2-~on_the_fifth; plate=5 September 2013@~fifth_of_september@bl
 G|-|they called the story about|say; file=041; q=“bald speculation”@~bald_speculation; who=U.S. Court of Appeals, 2013; sz=150; x=270; ws=~bald_speculation+.8
 G|-|they didn't need to know|pic; file=032; z=1.36>1.50; fx=.50; fy=.62; dim=.30; beam=.50,.66,.50@0
 G|-|she'd been lying at the|say; file=037; q=“utterly forgotten@~utterly_forgotten|and undisturbed,@~and_undisturbed|for at least 150 years”@~for_at_least; who=U.S. Court of Appeals, 2013; sz=112
-G|-|and nobody had ever come|pic; file=033; z=1.34>1.44; fy=.42; dim=.20; beam=.55,.36,.48@0
+G|-|and nobody had ever come|pic; file=033; z=1.95>1.80; fx=.60; fy=.20; dim=.16; beam=.585,.22,.42@0
 G|-|that made her an abandoned|flip; file=041; p=^@.05|State of New York^the owner of this ship@~belongs_to_the
 G|-|the company didn't get the|pic; file=012; z=1.36>1.24; fx=.44; fy=.62
 G|-|in new york you may|sign; head=The law of the State of New York; i=-Dig in her@~dig_in_her|-Damage her@~damage_her|-Take anything out of her@~take_anything; foot=without written permission@~without_written
-G|-|so as far as we|pic; file=033; z=1.12>1.02; dim=.26; beam=.50,.50,.50@0
+G|-|so as far as we|plan; nums=-9; v=42.7,-80.9,9.5 > 42.6,-80.5,7.8; room=4@0; ships=42.45/-79.85@.15; ss=90
 G|-|the divers never finished emptying|pic; file=037; z=1.14>1.30; dim=.12; beam=.30,.55,.30@0|.51,.62,.38@~hickory_nuts
-G|-|new york knows that she's|pic; file=033; z=1.62>1.80; fx=.44; fy=.64; dim=.08; beam=.36,.69,.24@0|.49,.69,.26@~it_doesn't_know
+G|-|new york knows that she's|flip; file=033; p=State of New York^the owner of this ship@.1|^@~it_doesn't_know
 
 == 7
 G|-|there are two ships in|pic; file=052; z=1.02>1.10; dim=.30; beam=.60,.62,.52@0|.24,.32,.36@~and_the_scourge; plate=The Hamilton@~the_hamilton@br||The Scourge@~and_the_scourge@ml
