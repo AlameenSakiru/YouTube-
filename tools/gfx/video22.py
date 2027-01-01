@@ -253,7 +253,7 @@ def wheel(cr, t, d, kv):
 
 def ruler(cr, t, d, kv):
     """The real stick and the real strip of steel beside a ruler, 150 screen points to the inch. s1 stick measured, s2 steel comes, s3 the eighth, s4 hands."""
-    blit(cr, table(t)); S = 168.0; s1, s2, s3, s4 = [fl(kv, k, 99) for k in ('s1', 's2', 's3', 's4')]; z = 1 + .03 * t / max(d, 1); cr.save(); cr.translate(W / 2, H / 2); cr.scale(z, z); cr.translate(-W / 2, -H / 2); x0, up = 300, -140 * ease(seg(t, s2 - .6, s2 + .2)); k = S / 400
+    blit(cr, table(t)); S = 168.0; s1, s2, s3, s4 = [fl(kv, k, 99) for k in ('s1', 's2', 's3', 's4')]; z = .93 + .05 * ease(seg(t, 0, 7)) + .04 * t / max(d, 1); cr.save(); cr.translate(W / 2, H / 2); cr.scale(z, z); cr.translate(-W / 2, -H / 2); x0, up = 300, -140 * ease(seg(t, s2 - .6, s2 + .2)); k = S / 400
     def scan(name, M_, clip, a=1.0):
         im = pyr(name, 1); q = im.astype(np.float32); hsv = cv2.cvtColor(im, cv2.COLOR_RGB2HSV); m = np.clip((hsv[..., 1].astype(np.float32) - 34) / 30, 0, 1) if name == 'stick' else np.clip((168 - cv2.cvtColor(im, cv2.COLOR_RGB2GRAY).astype(np.float32)) / 26, 0, 1); return im, m
     # stick: in the scan it runs from x 185 to 3910, the notch is at 1547 (400 points to the inch)
@@ -380,7 +380,11 @@ SHOTS = dict(pic=pic, sheet=sheet, prints=prints, say=say, vote=vote, wheel=whee
 def render_spec(desc, gid=None):
     kind, kv = spec(desc); fn = SHOTS[kind]
 
-    def go(cr, t, d): cr.new_path(); fn(cr, t, d, kv)
+    def go(cr, t, d):
+        cr.new_path()
+        if kind in ('vote', 'sides'):                                  # a slow step towards the table, so that the list never stands still
+            z = 1 + (.0075 if kind == 'vote' else .0052) * min(t, 9) + .0028 * max(0, t - 9); y0 = 560 if kind == 'vote' else 40; cr.save(); cr.translate(W / 2, y0); cr.scale(z, z); cr.translate(-W / 2, -y0); fn(cr, t, d, kv); cr.restore()
+        else: fn(cr, t, d, kv)
     return go
 
 
