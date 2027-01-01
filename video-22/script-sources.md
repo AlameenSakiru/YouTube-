@@ -72,7 +72,7 @@ The three files of the court case belong to law case 13039, U.S. District Court,
 | Groves's stick, the string, the notch cut by Eiven | N330 to N332, N347 |
 | The strip of steel, an eighth of an inch to spare; marked with a cold chisel; the 24-inch wrench; a quarter turn; "wide open" | N306, N307, N315, N317; E150 |
 | The second valve (bilge suction), open | N334, N348. One typed line on N335 says "closed", against the same man's words on the page before: most likely a typing mistake, not used |
-| **Exhibit Four.** The plaintiffs: the bank as trustee, Thompson's company, the receiver. Judge Paul Jones. First jury October 1925, second from 15 February 1926, six days | N452, N453; E62, E65 |
+| **The insurers' table.** The plaintiffs: the bank as trustee, Thompson's company, the receiver. Judge Paul Jones. First jury October 1925, second from 15 February 1926, six days | N452, N453; E62, E65 |
 | The hull: $169,700, a figure set by the insurers | N27, N453, N471 |
 | The stick passed to the jury; the lost glove; "three whole working days" | N332; N274, N276, N277 |
 | Radio: two calls, no answer; "no such orders from his captain" | N163, N164 |
@@ -101,7 +101,7 @@ The three files of the court case belong to law case 13039, U.S. District Court,
 | **Six inches.** Ten Nashes, five Kissels, six Rollins; the Nash 43 feet away; the Kissel by the elevator; steering wheels, drinking fountain, mousetrap | NR section 7, pages 5 to 13 |
 | The car of 1979, the broken line, the dump | NR section 8, pages 32 and 33 |
 | **Our own measurement.** The Archives' scans are 400 dots to the inch (checked: letter paper comes out at 8.5 by 11 inches). Stick: 9.35 inches long, from the notch to the long end 5.9 inches. Steel: 5⅞ inches, plus the eighth of an inch to spare = 6.0. Reinhartsen's hands: six inches. All three measure the height of the wheel above the yoke | E147, E148, E150; N306, N322, N332 |
-| Shut two or three inches, open seven or eight (Diersen); open eight to ten (Donaldson) | N282; N400 |
+| Shut two or three inches, open seven or eight (Diersen, for the insurers); open eight to ten (Donaldson, for the owners). So the film says only: not shut, not wide open | N282; N400 |
 | The hole in the grating, divers with rebreathers could not get through, the camera, white walls, yellow engine, silt | NR section 7, page 14 |
 
 ## Left out on purpose
