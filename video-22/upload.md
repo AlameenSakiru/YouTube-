@@ -68,7 +68,7 @@ From 272 beginnings asked on 1 January 2027: `research/video-22/tags-1-jan.md`.
 
 ## Card (only one)
 
-Link, https://greatlakesfiles.gumroad.com/l/shipwreck-atlas, at **4:12**. Title: "Great Lakes Shipwreck Atlas". Message: "The wall map in this film". Teaser: "Find Door County on the map".
+Link, https://greatlakesfiles.gumroad.com/l/shipwreck-atlas, at **4:20**. Title: "Great Lakes Shipwreck Atlas". Message: "The wall map in this film". Teaser: "Find Door County on the map".
 
 ## End screen: 26:35 to 26:55
 
