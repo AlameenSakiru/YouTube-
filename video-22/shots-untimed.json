@@ -724,7 +724,7 @@
   "kind": "G",
   "style": "-",
   "cue": "he'd been at it for",
-  "desc": "sheet; file=n125; cam=.58,.40,1.0|.58,.455,.78@1.8; hl=.68,.398,.18,.026@.3|.20,.430,.70,.026@~half_an_hour|.20,.461,.72,.026@~came_running; rot=.5; snd=bell@~the_bells",
+  "desc": "sheet; file=n125; cam=.58,.40,1.0|.58,.455,.78@1.8; hl=.68,.398,.18,.026@.3|.20,.430,.655,.026@~half_an_hour|.20,.461,.655,.026@~came_running; rot=.5; snd=bell@~the_bells",
   "optional": false,
   "gid": "G73",
   "word": 65
@@ -974,7 +974,7 @@
   "kind": "G",
   "style": "-",
   "cue": "at eleven twenty five by",
-  "desc": "pic; file=030; z=1.04>1.2; tag=11:25 a.m.@~eleven@tl*100; snd=water:4@.2",
+  "desc": "pic; file=030; z=1.04>1.2; tag=11:25 a.m.@~eleven@1290,190*100; snd=water:4@.2",
   "optional": false,
   "gid": "G98",
   "word": 540
