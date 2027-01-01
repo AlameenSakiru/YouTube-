@@ -1,0 +1,2402 @@
+[
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "a ship was going down",
+  "desc": "pic; file=neg07; z=1.02>1.16; fy=.46; snd=horn@.3",
+  "optional": false,
+  "gid": "G01",
+  "word": 0
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "with new cars chained to",
+  "desc": "pic; file=004; z=1.30>1.42; fx=.70; fy=.62",
+  "optional": false,
+  "gid": "G02",
+  "word": 8
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "and help was already there",
+  "desc": "pic; file=neg08; z=1.0>1.12; fy=.585",
+  "optional": false,
+  "gid": "G03",
+  "word": 15
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "and it had a towline",
+  "desc": "pic; file=002; z=1.05>1.14; fx=.55",
+  "optional": false,
+  "gid": "G04",
+  "word": 27
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "the ferry's captain cupped his",
+  "desc": "pic; file=001; z=1.04>1.16; q=\u201cGive us a line,@~give_us|we will pull you in.\u201d@~we_will_pull; who=the captain of the ferry; qx=900; qy=640",
+  "optional": false,
+  "gid": "G05",
+  "word": 41
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the captain of the",
+  "desc": "say; file=neg10; fy=.52; q=\u201cWe have nothing@~we_have_nothing|to pull on.\u201d@~to_pull_on; who=the captain of the sinking ship; side=o; sz=104",
+  "optional": false,
+  "gid": "G06",
+  "word": 59
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "her name was the lakeland",
+  "desc": "pic; file=neg05; z=1.05>1.18; fx=.48; fy=.52; tag=The Lakeland^3 December 1924@~lakeland@tl*88",
+  "optional": false,
+  "gid": "G07",
+  "word": 74
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "ten feet away from the",
+  "desc": "pic; file=002; z=1.55>1.70; fx=.30; fy=.34; tag=Elliott Jacobson^radio man, 21 years old@~elliott@1000,820*74",
+  "optional": false,
+  "gid": "G08",
+  "word": 79
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "he took fourteen pictures of",
+  "desc": "prints; p=neg04,400,310,560,-4@.1|neg08,960,300,540,3@.5|neg11,1520,320,560,-2@.9|neg13,420,760,580,2@1.3|neg07,990,770,600,-3@1.7|neg06,1540,760,580,3@2.1; tag=14 pictures@~fourteen+.6@690,540*100",
+  "optional": false,
+  "gid": "G09",
+  "word": 105
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "in the first ones she's",
+  "desc": "pic; file=neg08; z=1.6>1.8; fx=.52; fy=.515",
+  "optional": false,
+  "gid": "G10",
+  "word": 113
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "then the stern sits lower",
+  "desc": "pic; file=neg13; z=1.25>1.38; fx=.50; fy=.525",
+  "optional": false,
+  "gid": "G11",
+  "word": 119
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the bow starts to",
+  "desc": "pic; file=neg06; z=1.10>1.24; fx=.55; fy=.57",
+  "optional": false,
+  "gid": "G12",
+  "word": 124
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "and in the last one",
+  "desc": "pic; file=neg01; z=1.5>1.9; fx=.72; fy=.54; ring=.68,.545,.055,.03@~half_of_her",
+  "optional": false,
+  "gid": "G13",
+  "word": 130
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "he said later that he'd",
+  "desc": "sheet; file=envelope; cam=.5,.5,1.25|.5,.60,.95@2.5; hl=.285,.425,.335,.095@1.2",
+  "optional": false,
+  "gid": "G14",
+  "word": 141
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "everybody got off one man",
+  "desc": "pic; file=003; z=1.04>1.16; fx=.55; fy=.55",
+  "optional": false,
+  "gid": "G15",
+  "word": 155
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "but the cars went down",
+  "desc": "pic; file=059; z=1.05>1.16; fx=.5; tag=Nash, Kissel, Rollin^models of 1925@~nashes@bl",
+  "optional": false,
+  "gid": "G16",
+  "word": 174
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "and they're still in there",
+  "desc": "pic; file=058; z=1.04>1.18; fx=.45",
+  "optional": false,
+  "gid": "G17",
+  "word": 191
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "sixteen insurance companies refused to",
+  "desc": "sheet; file=insurers; cam=.5,.22,1.15|.48,.45,.95@3; rot=.8; tag=16 companies^\u201cno\u201d@~sixteen+.5@1080,300*96",
+  "optional": false,
+  "gid": "G18",
+  "word": 203
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "they sent divers down two",
+  "desc": "pic; file=barge; z=1.02>1.10; fy=.55",
+  "optional": false,
+  "gid": "G19",
+  "word": 211
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "and into her engine room",
+  "desc": "pic; file=barge; z=3.0>3.5; fx=.52; fy=.755; ring=.518,.748,.05,.075@.7",
+  "optional": false,
+  "gid": "G20",
+  "word": 218
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the divers swore in",
+  "desc": "pic; file=039; z=1.04>1.18; tag=\u201cWide open\u201d^say the divers@~wide_open-.2@bl",
+  "optional": false,
+  "gid": "G21",
+  "word": 223
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "her chief engineer swore that",
+  "desc": "pic; file=050; z=1.04>1.18; tag=\u201cI saw him close it\u201d^says the engineer@~watched_it@bl*70",
+  "optional": false,
+  "gid": "G22",
+  "word": 242
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "so jacobson's souvenirs ended up",
+  "desc": "pic; file=006; z=1.06>1.22; fx=.55; fy=.62",
+  "optional": false,
+  "gid": "G23",
+  "word": 258
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "they've been kept ever since",
+  "desc": "prints; p=valve,520,420,860,-3@.1|n221,1240,470,560,4@~hundreds_of_pages|receipt,1560,820,560,-5@2.6|letter,930,720,460,2@3.1; lab=COURT FILE^National Archives",
+  "optional": false,
+  "gid": "G24",
+  "word": 271
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "and a stick of wood",
+  "desc": "sheet; file=stick; cam=.5,.5,1.12; rot=.6; tag=Exhibit 10@~stick@1180,830*80",
+  "optional": false,
+  "gid": "G25",
+  "word": 287
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "the national archives have scanned",
+  "desc": "prints; p=chart-door,420,420,720,-3@.1|ship,1240,250,1100,2@.4|list62,1560,700,440,4@.8|order,1080,740,440,-3@1.2|steel,620,850,420,3@1.6|verdict,200,820,520,-4@2; lab=COURT FILE^National Archives; tag=900 pages@~nine_hundred@690,540*100",
+  "optional": false,
+  "gid": "G26",
+  "word": 300
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "there are three answers she",
+  "desc": "vote; ask=You are the jury@.1; s=~she_sprang,~somebody_made,~somebody_did",
+  "optional": false,
+  "gid": "G27",
+  "word": 325
+ },
+ {
+  "sec": 1,
+  "kind": "G",
+  "style": "-",
+  "cue": "put your first guess in",
+  "desc": "vote; ask=Your first guess?@-1; s=-1,-1,-1; pen=.8; foot=Put it in the comments. One word is enough.@.2",
+  "optional": false,
+  "gid": "G28",
+  "word": 344
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "she was launched in cleveland",
+  "desc": "pic; file=008; z=1.04>1.16; fx=.62; tag=Cleveland, 1887@~eighteen_eighty@bl",
+  "optional": false,
+  "gid": "G29",
+  "word": 0
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "she carried iron ore and",
+  "desc": "sheet; file=ship; cam=.5,.5,1.06|.6,.5,.7@4; rot=-.5; tag=iron ore, then passengers@~iron_ore@560,880*66",
+  "optional": false,
+  "gid": "G30",
+  "word": 19
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "in nineteen nineteen a man",
+  "desc": "pic; file=neg12; z=1.02>1.14; fx=.55; fy=.48; tag=Merwin Thompson^buys her in 1919@~merwin@tl",
+  "optional": false,
+  "gid": "G31",
+  "word": 29
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "so he tore out the",
+  "desc": "pic; file=009; z=1.04>1.16; fx=.42",
+  "optional": false,
+  "gid": "G32",
+  "word": 51
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "it was big enough for",
+  "desc": "pic; file=010; z=1.04>1.18; fx=.45",
+  "optional": false,
+  "gid": "G33",
+  "word": 63
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "they drove the cars in",
+  "desc": "pic; file=011; z=1.06>1.20; fx=.6; fy=.55",
+  "optional": false,
+  "gid": "G34",
+  "word": 84
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "other boats in that trade",
+  "desc": "pic; file=011; z=1.9>2.1; fx=.16; fy=.72",
+  "optional": false,
+  "gid": "G35",
+  "word": 107
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "and the lakeland had a",
+  "desc": "pic; file=neg02; z=1.30>1.45; fx=.55; fy=.25",
+  "optional": false,
+  "gid": "G36",
+  "word": 122
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "the ones on her last",
+  "desc": "pic; file=004; z=1.05>1.15; fx=.35; tag=Milwaukee, Chicago^to Detroit@~milwaukee@bl",
+  "optional": false,
+  "gid": "G37",
+  "word": 132
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "the rollins were made by",
+  "desc": "pic; file=011; z=2.3>2.5; fx=.52; fy=.66; tag=Rollin^Cleveland, closed in 1925@~rollins@bl",
+  "optional": false,
+  "gid": "G38",
+  "word": 152
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "the kissels came from hartford",
+  "desc": "pic; file=013; z=1.25>1.38; fx=.45; fy=.55; tag=Kissel^Hartford, Wisconsin@~kissels@bl",
+  "optional": false,
+  "gid": "G39",
+  "word": 169
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "kissel had made a little",
+  "desc": "pic; file=012; z=1.04>1.20; fx=.45; fy=.6; tag=The Gold Bug^Amelia Earhart had one@~gold_bug@bl",
+  "optional": false,
+  "gid": "G40",
+  "word": 175
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "the ones in the lakeland",
+  "desc": "pic; file=013; z=1.55>1.75; fx=.42; fy=.58",
+  "optional": false,
+  "gid": "G41",
+  "word": 192
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "nash went on making cars",
+  "desc": "pic; file=014; z=1.04>1.18; fx=.5; tag=A Nash in your family?^Tell us in the comments@~if_there_was@bl*84",
+  "optional": false,
+  "gid": "G42",
+  "word": 219
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "nineteen twenty four had been",
+  "desc": "pic; file=neg09; z=1.05>1.18; fx=.5; fy=.56; dark=.25; tag=1924: a loss@~lost_money@tl*88",
+  "optional": false,
+  "gid": "G43",
+  "word": 240
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "she was insured for three",
+  "desc": "bars; i=Insured for,350,$350^000,b@~insured_for|What the insurers' expert says she was worth,125,$125^000,g@~a_hundred_and|What Thompson says it costs to replace her,500,$500^000,r@~half_a_million",
+  "optional": false,
+  "gid": "G44",
+  "word": 269
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "and he used to have",
+  "desc": "bars; i=1922,450,$450^000,g@.3|1923 and 1924,350,$350^000,b@~he'd_cut_it",
+  "optional": false,
+  "gid": "G45",
+  "word": 316
+ },
+ {
+  "sec": 2,
+  "kind": "G",
+  "style": "-",
+  "cue": "if you have our wall",
+  "desc": "atlas; cam=.5,.5,1.05|.36,.52,.42@~look_for+1.6|.335,.52,.26@~about_halfway; ring=.3345,.522,.022,.022; me=~about_halfway+.3; qr=~the_map_and-.3",
+  "optional": false,
+  "gid": "G46",
+  "word": 334
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "on the last evening of",
+  "desc": "pic; file=015; z=1.04>1.18; fx=.55; fy=.6; tag=30 November 1924@~last_evening@tl",
+  "optional": false,
+  "gid": "G47",
+  "word": 0
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "her captain was john mcneeley",
+  "desc": "sheet; file=form; cam=.5,.32,1.0|.42,.335,.72@1.6; hl=.283,.322,.185,.022@~mcneeley; rot=-1",
+  "optional": false,
+  "gid": "G48",
+  "word": 9
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "she was nearly empty he",
+  "desc": "pic; file=004; z=1.7>1.9; fx=.2; fy=.6; tag=19 cars by his count^22 found by divers@~nineteen@1020,830*70",
+  "optional": false,
+  "gid": "G49",
+  "word": 23
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "a big ship with that",
+  "desc": "pic; file=neg05; z=1.5>1.65; fx=.36; fy=.50; tag=2 1/2 feet of water^in the hold@~two_and_a@1000,860",
+  "optional": false,
+  "gid": "G50",
+  "word": 37
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "she ran into a gale",
+  "desc": "pic; file=016; z=1.04>1.16; fx=.4; snd=water:3@.2",
+  "optional": false,
+  "gid": "G51",
+  "word": 73
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "it's called navy pier now",
+  "desc": "pic; file=016; z=1.35>1.50; fx=.75; fy=.62; tag=Municipal Pier, Chicago^Navy Pier today@.15@bl*70",
+  "optional": false,
+  "gid": "G52",
+  "word": 89
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the next day at noon",
+  "desc": "sheet; file=chart-north; cam=.30,.86,.55|.25,.78,.42@4; rot=-.8; way=.228/.985,.232/.88,.238/.745@.3-5",
+  "optional": false,
+  "gid": "G53",
+  "word": 107
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "and they decided to get",
+  "desc": "pic; file=017; z=1.04>1.18; fx=.4",
+  "optional": false,
+  "gid": "G54",
+  "word": 135
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "that canal cuts right through",
+  "desc": "sheet; file=chart-canal; cam=.70,.66,.95|.68,.68,.5@2.5; way=.80/.775,.743/.734,.70/.695,.632/.636@1-4.6; ring=.629,.634,.03@~wide_place; labs=the turning basin,.629,.634,~wide_place+.3,60,-60,54; rot=-.6",
+  "optional": false,
+  "gid": "G55",
+  "word": 149
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "it was still dark and",
+  "desc": "pic; file=017; z=1.8>2.0; fx=.22; fy=.80; tag=4 inches of new ice@~four_inches@bl",
+  "optional": false,
+  "gid": "G56",
+  "word": 171
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the lakeland was more than",
+  "desc": "pic; file=018; z=1.04>1.14; fx=.45",
+  "optional": false,
+  "gid": "G57",
+  "word": 187
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "for part of that time",
+  "desc": "sheet; file=basin; cam=.47,.5,1.02|.28,.52,.6@2.6; ring=.14,.627,.04@~caught_on; labs=here,.14,.66,~caught_on+.4,40,60,60; rot=.5",
+  "optional": false,
+  "gid": "G58",
+  "word": 208
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "then word came up from",
+  "desc": "pic; file=019; z=1.06>1.24; fx=.5; fy=.5",
+  "optional": false,
+  "gid": "G59",
+  "word": 229
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "they got them clear again",
+  "desc": "pic; file=018; z=1.6>1.45; fx=.58; fy=.42",
+  "optional": false,
+  "gid": "G60",
+  "word": 251
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "a sea cock is a",
+  "desc": "sheet; file=valve; cam=.40,.48,.95|.32,.45,.62@3; rot=-.6",
+  "optional": false,
+  "gid": "G61",
+  "word": 269
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "you open it when you",
+  "desc": "wheel; h=2.5|7.5@~lake_to_come|2.5@~you_shut_it; tag=Open: the lake comes in@~lake_to_come@1170,300*56",
+  "optional": false,
+  "gid": "G62",
+  "word": 281
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "the one that all the",
+  "desc": "sheet; file=layout; cam=.45,.45,1.0|.42,.33,.42@3; ring=.424,.285,.045@2.4; rot=-.5; tag=the sea-cock^10 inches, on the blueprint@3@1120,830*70",
+  "optional": false,
+  "gid": "G63",
+  "word": 306
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "it sat down in the",
+  "desc": "pic; file=020; z=1.04>1.22; fx=.5; fy=.42",
+  "optional": false,
+  "gid": "G64",
+  "word": 320
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "if it was open and",
+  "desc": "sheet; file=layout; cam=.45,.46,.68; ring=.424,.285,.04@.4|.449,.636,.035@~second_valve; labs=1,.40,.24,.5,-20,0,84|2,.43,.66,~second_valve+.2,-20,10,84; rot=-.5",
+  "optional": false,
+  "gid": "G65",
+  "word": 345
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "mcneeley said in court that",
+  "desc": "pic; file=020; z=1.9>2.1; fx=.36; fy=.42",
+  "optional": false,
+  "gid": "G66",
+  "word": 367
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "they lay in the canal",
+  "desc": "pic; file=021; z=1.04>1.18; fx=.4",
+  "optional": false,
+  "gid": "G67",
+  "word": 377
+ },
+ {
+  "sec": 3,
+  "kind": "G",
+  "style": "-",
+  "cue": "at about seven the next",
+  "desc": "sheet; file=chart-door; cam=.56,.60,.34|.60,.585,.28@3; way=.528/.591,.5587/.622,.585/.617@.5-6.5; tag=3 December, 7 a.m.@.4@bl; rot=-.4",
+  "optional": false,
+  "gid": "G68",
+  "word": 404
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "she'd been out for an",
+  "desc": "sheet; file=chart-door; cam=.61,.58,.28; way=.5587/.622,.61/.611,.645/.573,.673/.535@.2-3.6; tag=the real pencil marks^of the witnesses@1.2@bl*66; rot=-.4",
+  "optional": false,
+  "gid": "G69",
+  "word": 0
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "mcneeley sent word to the",
+  "desc": "pic; file=024; z=1.05>1.18; fx=.45",
+  "optional": false,
+  "gid": "G70",
+  "word": 13
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "there was a man on",
+  "desc": "pic; file=022; z=1.04>1.16; tag=Alfred Viola^he shoveled coal@~alfred@bl",
+  "optional": false,
+  "gid": "G71",
+  "word": 28
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "he was too scared to",
+  "desc": "pic; file=022; z=1.45>1.62; fx=.5; fy=.5",
+  "optional": false,
+  "gid": "G72",
+  "word": 47
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "he'd been at it for",
+  "desc": "sheet; file=n125; cam=.58,.40,1.0|.58,.455,.78@1.8; hl=.68,.398,.18,.026@.3|.20,.430,.70,.026@~half_an_hour|.20,.461,.72,.026@~came_running; rot=.5; snd=bell@~the_bells",
+  "optional": false,
+  "gid": "G73",
+  "word": 65
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "by then mcneeley had taken",
+  "desc": "pic; file=023; z=1.04>1.22; fx=.5",
+  "optional": false,
+  "gid": "G74",
+  "word": 92
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "he went to the engineer",
+  "desc": "sheet; file=n056; cam=.53,.55,1.0|.53,.665,.78@1.8; hl=.20,.625,.68,.030@~one_of_his|.20,.656,.69,.030@~opened_a_valve|.20,.687,.63,.030@~letting_water; rot=.5",
+  "optional": false,
+  "gid": "G75",
+  "word": 119
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "the engineer had a look",
+  "desc": "sheet; file=n056; cam=.53,.665,.78|.53,.72,.78@1; hl=.20,.718,.66,.028@.9|.20,.749,.62,.028@1.6; rot=.5",
+  "optional": false,
+  "gid": "G76",
+  "word": 147
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "he turned her around for",
+  "desc": "sheet; file=chart-door; cam=.61,.58,.28; way=.673/.535,.640/.573,.612/.603@.3-3.4@b; rot=-.4",
+  "optional": false,
+  "gid": "G77",
+  "word": 164
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "and he blew four blasts",
+  "desc": "pic; file=025; z=1.04>1.16; fx=.42; snd=horn@~four_blasts-.2|horn@~four_blasts+1.2",
+  "optional": false,
+  "gid": "G78",
+  "word": 180
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "what the second mate of",
+  "desc": "pic; file=neg10; z=1.02>1.12; fx=.35; fy=.52; tag=The Cygnus says:^a mile out into the lake@~about_a_mile@tl*70",
+  "optional": false,
+  "gid": "G79",
+  "word": 192
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "two men on the ferry",
+  "desc": "pic; file=neg11; z=1.3>1.45; fx=.4; fy=.45; tag=The ferry says:^she just stopped@~swung_around@tl*70",
+  "optional": false,
+  "gid": "G80",
+  "word": 218
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "mcneeley said that he didn't",
+  "desc": "pic; file=025; z=1.5>1.7; fx=.72; fy=.45",
+  "optional": false,
+  "gid": "G81",
+  "word": 231
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "wherever she'd been going there",
+  "desc": "sheet; file=chart-north; cam=.30,.76,.34; ring=.2702,.748,.016@.5; labs=200 feet of water,.2702,.748,~two_hundred,60,-50,66; rot=-.6",
+  "optional": false,
+  "gid": "G82",
+  "word": 249
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "that's when the ferry came",
+  "desc": "sheet; file=n221; cam=.56,.60,1.0|.56,.66,.74@2; hl=.25,.614,.55,.030@.9|.645,.706,.28,.030@2.0|.25,.737,.05,.030@2.4; rot=-.5",
+  "optional": false,
+  "gid": "G83",
+  "word": 263
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "his top deck had been",
+  "desc": "pic; file=026; z=1.04>1.18; fx=.5",
+  "optional": false,
+  "gid": "G84",
+  "word": 287
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "it would have had to",
+  "desc": "lean; ang=30|45@~lying_so; cap=so far@~so_far_over-99",
+  "optional": false,
+  "gid": "G85",
+  "word": 308
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "and there were only five",
+  "desc": "pic; file=026; z=1.9>2.1; fx=.62; fy=.55; tag=5 men left@.3@bl",
+  "optional": false,
+  "gid": "G86",
+  "word": 334
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "they did go and look",
+  "desc": "pic; file=027; z=1.04>1.2",
+  "optional": false,
+  "gid": "G87",
+  "word": 344
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "so he told them to",
+  "desc": "pic; file=neg02; z=1.9>2.2; fx=.72; fy=.29; ring=.68,.297,.075,.022@.5",
+  "optional": false,
+  "gid": "G88",
+  "word": 360
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "he climbed in after them",
+  "desc": "pic; file=028; z=1.04>1.2; fx=.42",
+  "optional": false,
+  "gid": "G89",
+  "word": 370
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "as captain larsen saw it",
+  "desc": "pic; file=028; z=1.55>1.7; fx=.34; fy=.42; q=\u201cI had no right@~i_had_no|to steal the vessel from him.\u201d@~to_steal; who=the captain of the ferry; qy=720",
+  "optional": false,
+  "gid": "G90",
+  "word": 388
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "it went on for about",
+  "desc": "pic; file=neg12; z=1.25>1.4; fx=.55; fy=.475",
+  "optional": false,
+  "gid": "G91",
+  "word": 418
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "then she began to settle",
+  "desc": "pic; file=029; z=1.04>1.22",
+  "optional": false,
+  "gid": "G92",
+  "word": 426
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "in one of jacobson's pictures",
+  "desc": "pic; file=neg14; z=1.15>1.3; fx=.55; fy=.46; ring=.58,.498,.14,.022@~coast_guard's",
+  "optional": false,
+  "gid": "G93",
+  "word": 444
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "and behind it there's a",
+  "desc": "pic; file=neg02; z=1.8>2.1; fx=.42; fy=.27; ring=.435,.288,.022,.040@~stream_of",
+  "optional": false,
+  "gid": "G94",
+  "word": 464
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "in the next ones she's",
+  "desc": "pic; file=neg13; z=1.05>1.18; fx=.5; fy=.525",
+  "optional": false,
+  "gid": "G95",
+  "word": 484
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "and then her bow is",
+  "desc": "pic; file=neg06; z=1.25>1.4; fx=.52; fy=.57; labs=the Cygnus,.20,.555,~the_cygnus,10,-70,58",
+  "optional": false,
+  "gid": "G96",
+  "word": 493
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "in the last one there's",
+  "desc": "pic; file=neg01; z=1.0>1.05; fy=.62; ring=.66,.545,.10,.022@~very_small",
+  "optional": false,
+  "gid": "G97",
+  "word": 510
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "at eleven twenty five by",
+  "desc": "pic; file=030; z=1.04>1.2; tag=11:25 a.m.@~eleven@tl*100; snd=water:4@.2",
+  "optional": false,
+  "gid": "G98",
+  "word": 540
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "the air that was trapped",
+  "desc": "pic; file=030; z=1.6>1.85; fx=.5; fy=.4; snd=boom@.9",
+  "optional": false,
+  "gid": "G99",
+  "word": 553
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "two days later in a",
+  "desc": "sheet; file=letter; cam=.5,.3,1.0|.52,.53,.72@~i_think; hl=.47,.243,.38,.020@.9|.39,.529,.43,.018@~i_think|.23,.5445,.43,.018@~a_plate; rot=.8",
+  "optional": false,
+  "gid": "G100",
+  "word": 568
+ },
+ {
+  "sec": 4,
+  "kind": "G",
+  "style": "-",
+  "cue": "a few days after that",
+  "desc": "sheet; file=form; cam=.5,.4,1.05|.56,.88,.72@~where_it; hl=.532,.898,.105,.024@~unknown; rot=-.8",
+  "optional": false,
+  "gid": "G101",
+  "word": 604
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "by the next summer the",
+  "desc": "pic; file=barge; z=1.0>1.12; fy=.5; tag=Summer 1925@~next_summer@tl",
+  "optional": false,
+  "gid": "G102",
+  "word": 0
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "and a navy officer on",
+  "desc": "pic; file=032; z=1.04>1.16; fx=.55; tag=Clarence Tibbals^U.S. Navy, on leave@~clarence@bl",
+  "optional": false,
+  "gid": "G103",
+  "word": 15
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "in the middle of august",
+  "desc": "pic; file=031; z=1.04>1.14; fx=.5",
+  "optional": false,
+  "gid": "G104",
+  "word": 36
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "it came up with red",
+  "desc": "pic; file=031; z=1.7>1.95; fx=.72; fy=.74",
+  "optional": false,
+  "gid": "G105",
+  "word": 60
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "two days later their barge",
+  "desc": "sheet; file=chart-north; cam=.31,.835,.36; ring=.2702,.748,.014@.6|.336,.935,.011,.060@1.4; labs=position of the Lakeland,.2702,.748,.9,50,-40,50; rot=0",
+  "optional": false,
+  "gid": "G106",
+  "word": 78
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "two hundred feet was a",
+  "desc": "pic; file=035; z=1.3>1.1; fx=.45; fy=.5; tag=200 feet@~two_hundred@bl*100",
+  "optional": false,
+  "gid": "G107",
+  "word": 88
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "the helmet was the size",
+  "desc": "pic; file=032; z=1.6>1.8; fx=.56; fy=.52; tag=belt: 80 pounds@~eighty_pounds@1060,880",
+  "optional": false,
+  "gid": "G108",
+  "word": 100
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "they had about fifteen minutes",
+  "desc": "pic; file=033; z=1.04>1.18; tag=15 minutes@~fifteen@bl",
+  "optional": false,
+  "gid": "G109",
+  "word": 114
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "with the swell they could",
+  "desc": "pic; file=barge; z=1.5>1.65; fx=.42; fy=.72; tag=1 day in 3@~one_day@tl",
+  "optional": false,
+  "gid": "G110",
+  "word": 145
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "they'd brought helium along which",
+  "desc": "pic; file=034; z=1.04>1.18",
+  "optional": false,
+  "gid": "G111",
+  "word": 157
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "every one of the five",
+  "desc": "pic; file=034; z=1.5>1.65; fx=.5; fy=.55",
+  "optional": false,
+  "gid": "G112",
+  "word": 186
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "the first man down was",
+  "desc": "pic; file=035; z=1.5>1.7; fx=.38; fy=.55; tag=Stephen Drellishak^once down to 306 feet@~stephen@1000,860*70",
+  "optional": false,
+  "gid": "G113",
+  "word": 194
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "it took them two weeks",
+  "desc": "sheet; file=layout; cam=.45,.48,1.0|.38,.50,.46@2.4; ring=.33,.505,.085,.085@1.8; labs=the engine,.33,.42,2,-10,-30,56; rot=-.5; tag=two weeks@~two_weeks@1200,860*84",
+  "optional": false,
+  "gid": "G114",
+  "word": 209
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "they went in from above",
+  "desc": "pic; file=036; z=1.04>1.2; fx=.55",
+  "optional": false,
+  "gid": "G115",
+  "word": 222
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "it was dark in there",
+  "desc": "pic; file=005; z=1.04>1.2",
+  "optional": false,
+  "gid": "G116",
+  "word": 255
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "drellishak told the court about",
+  "desc": "pic; file=037; z=1.04>1.24; q=\u201cThe work bench@~every_time|would follow you.\u201d@~it_would_follow-.3; who=Stephen Drellishak, diver; qx=120; qy=760",
+  "optional": false,
+  "gid": "G117",
+  "word": 264
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "when his window fogged up",
+  "desc": "pic; file=042; z=2.3>2.6; fx=.45; fy=.23",
+  "optional": false,
+  "gid": "G118",
+  "word": 285
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "on september fourth harry reinhartsen",
+  "desc": "pic; file=033; z=1.8>2.0; fx=.62; fy=.42; tag=Harry Reinhartsen^4 September 1925@~harry@bl",
+  "optional": false,
+  "gid": "G119",
+  "word": 303
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "he went through the hole",
+  "desc": "sheet; file=layout; cam=.42,.40,.50; way=.355/.505,.39/.43,.42/.33@.2-2.8; ring=.424,.285,.035@2.7; rot=-.5",
+  "optional": false,
+  "gid": "G120",
+  "word": 314
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "so he took a hammer",
+  "desc": "pic; file=038; z=1.04>1.24; fx=.42; fy=.55; tag=\u201cmy overcoat pocket\u201d@~overcoat@1040,860",
+  "optional": false,
+  "gid": "G121",
+  "word": 340
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "he climbed down with a",
+  "desc": "pic; file=039; z=1.06>1.3; fx=.5; fy=.45",
+  "optional": false,
+  "gid": "G122",
+  "word": 360
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "but when a valve like",
+  "desc": "wheel; h=2.5|6@~standing_up; shut=.5; mt=?",
+  "optional": false,
+  "gid": "G123",
+  "word": 388
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "he had nothing to measure",
+  "desc": "pic; file=040; z=1.04>1.24; fx=.5",
+  "optional": false,
+  "gid": "G124",
+  "word": 416
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "then his time was up",
+  "desc": "pic; file=033; z=1.04>1.2; fy=.4",
+  "optional": false,
+  "gid": "G125",
+  "word": 447
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "when he was back on",
+  "desc": "say; q=\u201cI measured my hands@.4|after I got up@1.2|and made it@1.8|six inches.\u201d@~six_inches; who=Harry Reinhartsen, diver; side=i",
+  "optional": false,
+  "gid": "G126",
+  "word": 452
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "he'd been wearing heavy woolen",
+  "desc": "pic; file=032; z=2.2>2.5; fx=.14; fy=.82",
+  "optional": false,
+  "gid": "G127",
+  "word": 469
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "after him they took down",
+  "desc": "pic; file=041; z=1.04>1.2; tag=Hubert Groves, diver@~hubert@bl",
+  "optional": false,
+  "gid": "G128",
+  "word": 475
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "and because he couldn't get",
+  "desc": "sheet; file=stick; cam=.5,.5,1.1|.40,.45,.45@1.6; ring=.380,.30,.10@~cut_the; labs=the notch,.38,.30,~cut_the+.4,50,-70,60; rot=.4",
+  "optional": false,
+  "gid": "G129",
+  "word": 508
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "drellishak had a strip of",
+  "desc": "sheet; file=steel; cam=.25,.485,1.25|.125,.485,1.0@2.5; rot=-90; tag=Exhibit 11^the ship's name, cut with a chisel@~ship's_name@bl*72",
+  "optional": false,
+  "gid": "G130",
+  "word": 526
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "he'd also taken a wrench",
+  "desc": "pic; file=042; z=1.04>1.24; fx=.45; fy=.45",
+  "optional": false,
+  "gid": "G131",
+  "word": 556
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "it would go a quarter",
+  "desc": "wheel; h=6|5.9@1|5.9@2; tag=a quarter turn to \u201cshut\u201d^not at all to \u201copen\u201d@~a_quarter@1170,300*52",
+  "optional": false,
+  "gid": "G132",
+  "word": 583
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "he turned it back to",
+  "desc": "pic; file=039; z=1.5>1.7; fx=.52; fy=.48",
+  "optional": false,
+  "gid": "G133",
+  "word": 614
+ },
+ {
+  "sec": 5,
+  "kind": "G",
+  "style": "-",
+  "cue": "two of them found the",
+  "desc": "sheet; file=layout; cam=.45,.50,.62|.45,.62,.36@1.8; ring=.449,.636,.045@1.4; labs=the second valve,.449,.636,~second_valve,70,40,54; rot=-.5",
+  "optional": false,
+  "gid": "G134",
+  "word": 627
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the insurance companies still wouldn't",
+  "desc": "pic; file=043; z=1.04>1.16; tag=Cleveland, October 1925@~that_october@bl",
+  "optional": false,
+  "gid": "G135",
+  "word": 0
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the first jury couldn't agree",
+  "desc": "sheet; file=list65; cam=.5,.35,1.25|.5,.30,1.0@2; rot=1.2; tag=First trial:^no verdict@~couldn't_agree@1080,640*88",
+  "optional": false,
+  "gid": "G136",
+  "word": 37
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "in february nineteen twenty six",
+  "desc": "sheet; file=list62; cam=.5,.35,1.2|.5,.26,.95@3; rot=-1; tag=Second trial^February 1926@~nineteen_twenty@1080,640*88",
+  "optional": false,
+  "gid": "G137",
+  "word": 42
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "it was about the insurance",
+  "desc": "bars; i=All her insurance,350,$350^000,g@.2|Her hull: what the trial is about,169.7,$169^700,b@~a_little_under",
+  "optional": false,
+  "gid": "G138",
+  "word": 62
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the insurers had the divers",
+  "desc": "prints; p=steel,520,500,560,-3@.1|stick,1240,430,1080,3@~the_strip+.6|n322,1380,800,460,-4@~passed_the; lab=COURT FILE^National Archives",
+  "optional": false,
+  "gid": "G139",
+  "word": 88
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "they'd had one of the",
+  "desc": "pic; file=044; z=1.04>1.2; fx=.5",
+  "optional": false,
+  "gid": "G140",
+  "word": 106
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the clerk of the court",
+  "desc": "pic; file=044; z=1.6>1.8; fx=.38; fy=.45; tag=\u201c3 whole working days\u201d@~three_whole@bl",
+  "optional": false,
+  "gid": "G141",
+  "word": 130
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "then they asked about the",
+  "desc": "pic; file=045; z=1.25>1.4; fx=.34; fy=.55",
+  "optional": false,
+  "gid": "G142",
+  "word": 147
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "jacobson had called him twice",
+  "desc": "pic; file=002; z=1.2>1.35; fx=.35; fy=.4; snd=morse@~twice-.6",
+  "optional": false,
+  "gid": "G143",
+  "word": 163
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "when the man came over",
+  "desc": "pic; file=045; z=1.8>2.0; fx=.32; fy=.68; tag=\u201cno such orders^from his captain\u201d@~his_captain@1000,860*66",
+  "optional": false,
+  "gid": "G144",
+  "word": 175
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "mcneeley thought that a rock",
+  "desc": "sheet; file=letter; cam=.52,.53,.80; hl=.39,.529,.43,.018@.6|.23,.5445,.43,.018@1.4; rot=.8",
+  "optional": false,
+  "gid": "G145",
+  "word": 206
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "a month before the first",
+  "desc": "pic; file=046; z=1.04>1.2",
+  "optional": false,
+  "gid": "G146",
+  "word": 239
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "they found soft mud and",
+  "desc": "sheet; file=basin; cam=.30,.47,.66; ring=.20,.628,.07,.045@~soft_mud|.185,.285,.05,.05@~old_wooden; labs=soft mud,.20,.68,~soft_mud,30,80,60|an old wreck,.19,.22,~old_wooden,40,-50,60; rot=.5; tag=no rock@~no_rock@1260,860*96",
+  "optional": false,
+  "gid": "G147",
+  "word": 267
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "and there were the pictures",
+  "desc": "prints; p=neg12,520,400,760,-3@.1|neg11,1360,400,740,3@.4|neg10,960,800,760,-1@.8",
+  "optional": false,
+  "gid": "G148",
+  "word": 282
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "most of the lakeland's men",
+  "desc": "lean; ang=30|40@~or_forty|45@~or_forty_five; cap=say the men on board@.4-99",
+  "optional": false,
+  "gid": "G149",
+  "word": 287
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "that was why they'd had",
+  "desc": "pic; file=026; z=1.3>1.45; fx=.55; fy=.45",
+  "optional": false,
+  "gid": "G150",
+  "word": 314
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the insurers had asked a",
+  "desc": "pic; file=047; z=1.04>1.2; fx=.55; tag=Professor Danforth@~danforth@bl",
+  "optional": false,
+  "gid": "G151",
+  "word": 330
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "and he made it eleven",
+  "desc": "lean; ang=45|11.5@.5; cap=by the photograph@1.4-99",
+  "optional": false,
+  "gid": "G152",
+  "word": 344
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "then he tried it another",
+  "desc": "lean; ang=0|11.5@~worked_it_out; boats=~how_high; cap=from the boats@~worked_it_out-99",
+  "optional": false,
+  "gid": "G153",
+  "word": 353
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "he called it a surprising",
+  "desc": "say; q=\u201ca surprising@.3|corroboration\u201d@1.2; who=Professor Raymond Danforth; side=i; sz=110",
+  "optional": false,
+  "gid": "G154",
+  "word": 395
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "the government's steamboat inspectors had",
+  "desc": "sheet; file=suspended; cam=.5,.45,1.05|.5,.78,.80@~for_a_year; rot=.6; tag=suspended for a year@~for_a_year@1060,300*70",
+  "optional": false,
+  "gid": "G155",
+  "word": 401
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "his company had gone right",
+  "desc": "sides; l=Divers: the valve was open@.6|The radio kept silent@1.6|No rock in the basin@2.6|11 1/2 degrees^not 45@3.6|Still on the payroll@~payroll",
+  "optional": false,
+  "gid": "G156",
+  "word": 424
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "so that was the insurers'",
+  "desc": "sides; l=Divers: the valve was open@-1|The radio kept silent@-1|No rock in the basin@-1|11 1/2 degrees^not 45@-1|Still on the payroll@-1",
+  "optional": false,
+  "gid": "G157",
+  "word": 466
+ },
+ {
+  "sec": 6,
+  "kind": "G",
+  "style": "-",
+  "cue": "if you'd been on that",
+  "desc": "vote; ask=What would you sign now?@.1; s=.1,.35,.6; pen=1.6; foot=Write it down before you hear the other side.@~write_it",
+  "optional": false,
+  "gid": "G158",
+  "word": 472
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the other side had an",
+  "desc": "pic; file=neg07; z=1.15>1.28; fx=.5; fy=.46; tag=\u201cShe sprang a leak\u201d^say the owners@~simple_one@tl",
+  "optional": false,
+  "gid": "G159",
+  "word": 0
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "and she'd been slammed against",
+  "desc": "pic; file=016; z=1.6>1.75; fx=.3; fy=.6",
+  "optional": false,
+  "gid": "G160",
+  "word": 18
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "and she'd been caught on",
+  "desc": "pic; file=018; z=1.25>1.35; fx=.55; fy=.4",
+  "optional": false,
+  "gid": "G161",
+  "word": 29
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "a man who'd helped to",
+  "desc": "pic; file=008; z=1.5>1.65; fx=.55; fy=.35",
+  "optional": false,
+  "gid": "G162",
+  "word": 47
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "a foreman from the yard",
+  "desc": "pic; file=048; z=1.04>1.24; fx=.5; fy=.6",
+  "optional": false,
+  "gid": "G163",
+  "word": 62
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "there's a photograph in the",
+  "desc": "pic; file=fellowcraft; z=1.0>1.10; tag=The Fellowcraft^5 October 1924@~fellowcraft@tl",
+  "optional": false,
+  "gid": "G164",
+  "word": 91
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "her captain blamed the iron",
+  "desc": "pic; file=049; z=1.04>1.2; fx=.4",
+  "optional": false,
+  "gid": "G165",
+  "word": 117
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "while she moved up and",
+  "desc": "pic; file=fellowcraft; z=1.7>2.0; fx=.35; fy=.72; ring=.257,.755,.045@~seventeen|.338,.724,.045@~seventeen+.25|.405,.692,.042@~seventeen+.5|.457,.676,.04@~seventeen+.75|.562,.630,.032@~seventeen+1; tag=17 holes@~seventeen@1160,880*100",
+  "optional": false,
+  "gid": "G166",
+  "word": 131
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "she was about an hour",
+  "desc": "pic; file=049; z=1.5>1.7; fx=.75; fy=.5",
+  "optional": false,
+  "gid": "G167",
+  "word": 148
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "now the fellowcraft was built",
+  "desc": "pic; file=fellowcraft; z=1.35>1.45; fx=.58; fy=.45; tag=wood, not steel@~was_steel@bl",
+  "optional": false,
+  "gid": "G168",
+  "word": 174
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "she isn't in the record",
+  "desc": "pic; file=006; z=1.5>1.65; fx=.35; fy=.62",
+  "optional": false,
+  "gid": "G169",
+  "word": 186
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "nobody in that courtroom had",
+  "desc": "pic; file=043; z=1.35>1.5; fx=.5; fy=.4",
+  "optional": false,
+  "gid": "G170",
+  "word": 205
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the divers had all been",
+  "desc": "pic; file=barge; z=1.9>2.1; fx=.48; fy=.68; tag=hired by the insurers@~hired@tl",
+  "optional": false,
+  "gid": "G171",
+  "word": 215
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "and only one man came",
+  "desc": "pic; file=024; z=1.5>1.7; fx=.38; fy=.55; tag=James Hidden^chief engineer@~james@bl",
+  "optional": false,
+  "gid": "G172",
+  "word": 225
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "he'd been on the ship",
+  "desc": "lean; ang=5|14@1|20@3; num=0; cap=weight on the high side@~some_weight-99",
+  "optional": false,
+  "gid": "G173",
+  "word": 250
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "so he opened the sea",
+  "desc": "wheel; h=2.5|7.5@~opened_the; tag=10 or 15 minutes@~ten_or@1180,300*60",
+  "optional": false,
+  "gid": "G174",
+  "word": 275
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "it didn't help and so",
+  "desc": "pic; file=050; z=1.2>1.36; fx=.4; tag=Howard Clark^oiler@~howard@bl",
+  "optional": false,
+  "gid": "G175",
+  "word": 297
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "i saw him close it",
+  "desc": "sheet; file=n115; cam=.52,.44,.80; hl=.66,.437,.16,.028@.1|.20,.467,.15,.028@.5|.39,.467,.31,.028@~i_stood; rot=-.5",
+  "optional": false,
+  "gid": "G176",
+  "word": 314
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "he'd even heard it thump",
+  "desc": "wheel; h=7.5|2.5@~it_came; tag=\u201cshut\u201d^he swears@~it_came+.3@1180,300*60; snd=knock@~it_came+.8",
+  "optional": false,
+  "gid": "G177",
+  "word": 326
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "after that the captain came",
+  "desc": "sheet; file=n115; cam=.52,.36,.80; hl=.74,.315,.14,.028@~pump_her|.20,.346,.11,.028@~like_hell; rot=-.5",
+  "optional": false,
+  "gid": "G178",
+  "word": 335
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "that's the stream of water",
+  "desc": "pic; file=neg02; z=2.0>2.3; fx=.42; fy=.27; ring=.435,.288,.022,.040@.5",
+  "optional": false,
+  "gid": "G179",
+  "word": 352
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "so two men had stood",
+  "desc": "pic; file=050; z=1.6>1.75; fx=.55; fy=.35",
+  "optional": false,
+  "gid": "G180",
+  "word": 360
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "clark had been in sturgeon",
+  "desc": "pic; file=barge; z=2.4>2.7; fx=.62; fy=.66; tag=Clark was here@~on_the_barge@tl",
+  "optional": false,
+  "gid": "G181",
+  "word": 368
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the court kept lists of",
+  "desc": "prints; p=list62,330,520,430,-3@.1|list63,760,540,430,2@.4|list65,1190,520,430,-2@.7|list66,1610,540,430,3@1; lab=COURT FILE^the witnesses of both trials, both sides; tag=Howard Clark: on none@~he_isn't_there@620,880*78",
+  "optional": false,
+  "gid": "G182",
+  "word": 391
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "neither side called him and",
+  "desc": "pic; file=051; z=1.04>1.2; fx=.62",
+  "optional": false,
+  "gid": "G183",
+  "word": 414
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "then there was the rock",
+  "desc": "pic; file=052; z=1.04>1.14; fx=.45",
+  "optional": false,
+  "gid": "G184",
+  "word": 424
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "a piece of rock gets",
+  "desc": "pic; file=052; z=1.8>2.0; fx=.42; fy=.3",
+  "optional": false,
+  "gid": "G185",
+  "word": 450
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "there was a boulder lying",
+  "desc": "pic; file=052; z=1.5>1.75; fx=.22; fy=.72; q=\u201cTaken out of the@~taken_out|Steamer Orinoco\u201d@~steamer; who=painted on the boulder; qx=980; qy=640; cps=60",
+  "optional": false,
+  "gid": "G186",
+  "word": 474
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "it was true that the",
+  "desc": "sheet; file=basin; cam=.47,.47,.95; rot=.5; tag=no rocks here@~no_rocks@bl",
+  "optional": false,
+  "gid": "G187",
+  "word": 497
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "but from the canal that",
+  "desc": "pic; file=053; z=1.04>1.18; tag=48 boulders@~forty_eight@bl*100",
+  "optional": false,
+  "gid": "G188",
+  "word": 509
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "and by the figures in",
+  "desc": "sheet; file=n267; cam=.58,.68,.95|.58,.775,.80@2; hl=.50,.733,.40,.028@.6|.24,.766,.66,.028@1.2|.24,.800,.44,.028@1.8; rot=.4; tag=5 inches under her@~five_inches@1040,300*80",
+  "optional": false,
+  "gid": "G189",
+  "word": 524
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "the pictures weren't as simple",
+  "desc": "pic; file=002; z=1.5>1.65; fx=.35; fy=.3",
+  "optional": false,
+  "gid": "G190",
+  "word": 542
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "had sent out a radio",
+  "desc": "sheet; file=n167; cam=.55,.70,1.0|.55,.82,.78@2; hl=.60,.823,.28,.028@~forty_five; rot=-.5; snd=morse@.3",
+  "optional": false,
+  "gid": "G191",
+  "word": 555
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "even the judge wondered about",
+  "desc": "pic; file=054; z=1.5>1.65; fx=.5; fy=.7",
+  "optional": false,
+  "gid": "G192",
+  "word": 571
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "larsen the ferry's captain had",
+  "desc": "pic; file=001; z=1.5>1.65; fx=.28; fy=.5; tag=\u201cI don't blame the captain\u201d@~didn't_blame@bl*70",
+  "optional": false,
+  "gid": "G193",
+  "word": 593
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "they also wanted to know",
+  "desc": "sheet; file=valve; cam=.36,.42,.72|.33,.27,.52@3; rot=-.6; ring=.318,.18,.10@~the_top_of; tag=half an hour^in a dry dock@~half_an_hour@1060,860",
+  "optional": false,
+  "gid": "G194",
+  "word": 622
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "tibbals who'd been in charge",
+  "desc": "pic; file=036; z=1.3>1.45; fx=.5; fy=.5; tag=7 weeks^200 feet down@~seven_weeks@bl",
+  "optional": false,
+  "gid": "G195",
+  "word": 669
+ },
+ {
+  "sec": 7,
+  "kind": "G",
+  "style": "-",
+  "cue": "even the arithmetic came out",
+  "desc": "sides; l=Divers: the valve was open@-1|The radio kept silent@-1|No rock in the basin@-1|11 1/2 degrees^not 45@-1|Still on the payroll@-1; r=A night at the pier^17 holes in another ship@.4|\u201cI saw him close it\u201d@1|48 boulders in the canal@1.6|45 degrees^say those who were there@2.2|She went down too fast@~gone_down_too",
+  "optional": false,
+  "gid": "G196",
+  "word": 694
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "judge jones talked to the",
+  "desc": "pic; file=054; z=1.04>1.18",
+  "optional": false,
+  "gid": "G197",
+  "word": 0
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "to say that owners have",
+  "desc": "say; q=\u201ca very serious charge\u201d@~a_very_serious; who=Judge Paul Jones to the jury; sz=92",
+  "optional": false,
+  "gid": "G198",
+  "word": 20
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "if they'd had a hand",
+  "desc": "pic; file=043; z=1.9>2.1; fx=.5; fy=.36; tag=Owners did it:^not a cent@~a_cent@bl",
+  "optional": false,
+  "gid": "G199",
+  "word": 37
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "but suppose that the valve",
+  "desc": "sheet; file=n473; cam=.60,.42,.95|.60,.38,.82@2; hl=.25,.363,.66,.028@~open_because|.25,.395,.66,.028@~careless; rot=.5; tag=Careless crew:^insurance pays@~been_careless+.5@1180,880*66",
+  "optional": false,
+  "gid": "G200",
+  "word": 49
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "or suppose that one of",
+  "desc": "sheet; file=n473; cam=.60,.47,.82; hl=.67,.428,.24,.028@.6|.25,.461,.64,.028@1.2|.25,.495,.69,.028@~behind_the; rot=.5; tag=Behind the owners' backs:^insurance pays@~the_insurance@1100,880*60",
+  "optional": false,
+  "gid": "G201",
+  "word": 64
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "on february twenty third the",
+  "desc": "sheet; file=verdict; cam=.5,.45,1.0|.60,.66,.70@~wrote_the; ring=.46,.605,.27,.045@~wrote_the+.5|.73,.765,.09,.04@~own_name; rot=-.8",
+  "optional": false,
+  "gid": "G202",
+  "word": 97
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "they'd found for the owners",
+  "desc": "sheet; file=verdict; cam=.62,.50,.62; ring=.78,.515,.12,.045@.5; labs=the owners,.78,.515,.9,-40,-90,64; rot=-.8",
+  "optional": false,
+  "gid": "G203",
+  "word": 119
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the way the judge had",
+  "desc": "pic; file=006; z=1.25>1.4; fx=.6; fy=.62",
+  "optional": false,
+  "gid": "G204",
+  "word": 134
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the insurers appealed and in",
+  "desc": "sheet; file=opinion; cam=.5,.40,1.0|.49,.50,.72@4; rot=.5; tag=Court of Appeals^June 1927@~nineteen_twenty@1180,300*72",
+  "optional": false,
+  "gid": "G205",
+  "word": 157
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "for them it all came",
+  "desc": "sheet; file=opinion; cam=.49,.50,.72; hl=.17,.464,.63,.0145@.5|.17,.479,.46,.0145@1|.64,.479,.17,.0145@~if_it_was_shut|.17,.494,.64,.0145@~if_it_was_shut+.5; rot=.5",
+  "optional": false,
+  "gid": "G206",
+  "word": 175
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "and if it was open",
+  "desc": "sheet; file=opinion; cam=.49,.56,.72; hl=.17,.554,.63,.0145@.5|.17,.569,.63,.0145@~a_careless|.17,.584,.63,.0145@~behind_the|.17,.599,.63,.0145@~the_only_thing; rot=.5",
+  "optional": false,
+  "gid": "G207",
+  "word": 194
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "so it would all have",
+  "desc": "pic; file=055; z=1.04>1.16; tag=A third trial?@~third_time@bl",
+  "optional": false,
+  "gid": "G208",
+  "word": 241
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "that's where the trail ended",
+  "desc": "pic; file=055; z=1.5>1.65; fx=.3; fy=.55",
+  "optional": false,
+  "gid": "G209",
+  "word": 252
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "but there's more in the",
+  "desc": "sheet; file=summons; cam=.5,.4,1.15|.5,.45,.95@3; rot=-1; tag=June 1928^back to Cleveland@~nineteen_twenty_eight@1080,820*80",
+  "optional": false,
+  "gid": "G210",
+  "word": 282
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "they were all going to",
+  "desc": "pic; file=051; z=1.5>1.65; fx=.68; fy=.5",
+  "optional": false,
+  "gid": "G211",
+  "word": 309
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "we don't think that they",
+  "desc": "sheet; file=order; cam=.52,.30,1.1|.55,.53,.80@~by_agreement; hl=.35,.473,.56,.020@~by_agreement|.18,.5225,.55,.020@~dismissed; ring=.80,.215,.12,.055@~september; rot=-.6",
+  "optional": false,
+  "gid": "G212",
+  "word": 319
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "the judge has signed it",
+  "desc": "sheet; file=order; cam=.52,.68,.85; ring=.70,.572,.17,.030@.3; labs=both sides,.60,.70,~the_lawyers,60,0,64; rot=-.6",
+  "optional": false,
+  "gid": "G213",
+  "word": 356
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "what they'd agreed on isn't",
+  "desc": "pic; file=055; z=1.25>1.4; fx=.7; fy=.6",
+  "optional": false,
+  "gid": "G214",
+  "word": 369
+ },
+ {
+  "sec": 8,
+  "kind": "G",
+  "style": "-",
+  "cue": "and no court ever settled",
+  "desc": "wheel; h=2.5|7.5@1.2|2.5@2.6|7.5@4; tag=open? shut?@.4@1180,300*80",
+  "optional": false,
+  "gid": "G215",
+  "word": 386
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "the cars are still down",
+  "desc": "pic; file=056; z=1.04>1.18",
+  "optional": false,
+  "gid": "G216",
+  "word": 0
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "and they counted ten nashes",
+  "desc": "cars; n=~ten_nashes; k=~five_kissels; r=~six_rollins",
+  "optional": false,
+  "gid": "G217",
+  "word": 16
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "one of the nashes is",
+  "desc": "pic; file=057; z=1.1>1.35; fx=.62; fy=.55; gain=1.35",
+  "optional": false,
+  "gid": "G218",
+  "word": 26
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "one of the kissels is",
+  "desc": "pic; file=058; z=1.1>1.35; fx=.55; fy=.5",
+  "optional": false,
+  "gid": "G219",
+  "word": 46
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "there's a pile of steering",
+  "desc": "pic; file=060; z=1.1>1.25; fy=.6",
+  "optional": false,
+  "gid": "G220",
+  "word": 80
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "there's a drinking fountain with",
+  "desc": "pic; file=059; z=1.5>1.65; fx=.35; fy=.55; q=DRINKING WATER ONLY@~drinking_water; who=a green sign on the wall",
+  "optional": false,
+  "gid": "G221",
+  "word": 86
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "and up in the bow",
+  "desc": "pic; file=061; z=1.35>1.75; fx=.50; fy=.62; tag=a mousetrap@~mousetrap@bl",
+  "optional": false,
+  "gid": "G222",
+  "word": 98
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "there used to be one",
+  "desc": "pic; file=062; z=1.04>1.24; fx=.45; tag=1979@~nineteen@tl*96",
+  "optional": false,
+  "gid": "G223",
+  "word": 109
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "and what they got ashore",
+  "desc": "pic; file=062; z=1.7>1.9; fx=.48; fy=.70",
+  "optional": false,
+  "gid": "G224",
+  "word": 132
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "the stick is in the",
+  "desc": "prints; p=stick,700,360,1120,-2@.1|steel,1440,640,620,3@~the_strip; lab=EXHIBITS 10 AND 11^National Archives; tag=National Archives^Chicago@~chicago@160,800*88",
+  "optional": false,
+  "gid": "G225",
+  "word": 155
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "they were scanned at actual",
+  "desc": "ruler; s1=~from_the_notch+1; s2=~the_steel_is; s3=~eighth_of; s4=~six_inches_is",
+  "optional": false,
+  "gid": "G226",
+  "word": 171
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "so that's three men with",
+  "desc": "prints; p=040,420,500,620,-4@.1|041,1000,520,620,2@.6|042,1560,500,620,4@1.1; lab=ILLUSTRATION^chalk sketches made for this film; tag=6 inches, three times@1.6@600,880*88",
+  "optional": false,
+  "gid": "G227",
+  "word": 234
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "two of her old engineers",
+  "desc": "wheel; h=6; m=99; shut=~two_or_three; open1=~seven_or; open2=~eight_to",
+  "optional": false,
+  "gid": "G228",
+  "word": 250
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "if they remembered it right",
+  "desc": "wheel; h=6; m=.4; shut=-1; open1=-1; open2=-1",
+  "optional": false,
+  "gid": "G229",
+  "word": 308
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "if you've ever worked on",
+  "desc": "sheet; file=valve; cam=.35,.45,.90|.33,.40,.62@4; rot=-.6; tag=Engineers, sailors:^what do you make of 6 inches?@~we'd_like@880,860*76",
+  "optional": false,
+  "gid": "G230",
+  "word": 333
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "the valve itself is still",
+  "desc": "pic; file=064; z=1.3>1.15; gain=1.3",
+  "optional": false,
+  "gid": "G231",
+  "word": 359
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "when the archaeologists got to",
+  "desc": "pic; file=063; z=1.04>1.16; gain=1.1",
+  "optional": false,
+  "gid": "G232",
+  "word": 366
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "they tried to go in",
+  "desc": "pic; file=063; z=1.5>1.7; fx=.72; fy=.35; gain=1.1",
+  "optional": false,
+  "gid": "G233",
+  "word": 399
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "the walls in there are",
+  "desc": "pic; file=063; z=1.45>1.65; fx=.45; fy=.52; gain=1.15",
+  "optional": false,
+  "gid": "G234",
+  "word": 425
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "somewhere under that is the",
+  "desc": "pic; file=064; z=1.1>1.5; fx=.52; fy=.6; gain=1.35",
+  "optional": false,
+  "gid": "G235",
+  "word": 447
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "so was it a leak",
+  "desc": "vote; ask=So what was it?@.1; s=~a_leak,~a_mistake,~on_purpose",
+  "optional": false,
+  "gid": "G236",
+  "word": 477
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "two juries listened to those",
+  "desc": "pic; file=006; z=1.05>1.15; fx=.5",
+  "optional": false,
+  "gid": "G237",
+  "word": 492
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "if you wrote down a",
+  "desc": "vote; ask=Have you changed your mind?@.1; s=-1,-1,-1; pen=1; foot=Tell us what changed it.@~what_changed",
+  "optional": false,
+  "gid": "G238",
+  "word": 504
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "and if you'd like to",
+  "desc": "prints; p=video-12/thumbnails/thumb-4-8-miles-on-ice-user-no-year.jpg,960,500,1360,-1.5@.1; lab=OUR FILM^new cars on the ice of Lake Superior",
+  "optional": false,
+  "gid": "G239",
+  "word": 529
+ },
+ {
+  "sec": 9,
+  "kind": "G",
+  "style": "-",
+  "cue": "that film is right here",
+  "desc": "end; n1=A ship full of new cars^Then the lake froze; n2=Nobody may touch them^The perfect wrecks",
+  "optional": false,
+  "gid": "G240",
+  "word": 553
+ }
+]
