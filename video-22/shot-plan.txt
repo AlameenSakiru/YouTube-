@@ -81,7 +81,7 @@ G|-|she'd been out for an|sheet; file=chart-door; cam=.61,.58,.28; way=.5587/.62
 G|-|mcneeley sent word to the|pic; file=024; z=1.05>1.18; fx=.45
 G|-|there was a man on|pic; file=022; z=1.04>1.16; tag=Alfred Viola^he shoveled coal@~alfred@bl
 G|-|he was too scared to|pic; file=022; z=1.45>1.62; fx=.5; fy=.5
-G|-|he'd been at it for|sheet; file=n125; cam=.58,.40,1.0|.58,.455,.78@1.8; hl=.68,.398,.18,.026@.3|.20,.430,.70,.026@~half_an_hour|.20,.461,.72,.026@~came_running; rot=.5; snd=bell@~the_bells
+G|-|he'd been at it for|sheet; file=n125; cam=.58,.40,1.0|.58,.455,.78@1.8; hl=.68,.398,.18,.026@.3|.20,.430,.655,.026@~half_an_hour|.20,.461,.655,.026@~came_running; rot=.5; snd=bell@~the_bells
 G|-|by then mcneeley had taken|pic; file=023; z=1.04>1.22; fx=.5
 G|-|he went to the engineer|sheet; file=n056; cam=.53,.55,1.0|.53,.665,.78@1.8; hl=.20,.625,.68,.030@~one_of_his|.20,.656,.69,.030@~opened_a_valve|.20,.687,.63,.030@~letting_water; rot=.5
 G|-|the engineer had a look|sheet; file=n056; cam=.53,.665,.78|.53,.72,.78@1; hl=.20,.718,.66,.028@.9|.20,.749,.62,.028@1.6; rot=.5
@@ -106,7 +106,7 @@ G|-|and behind it there's a|pic; file=neg02; z=1.8>2.1; fx=.42; fy=.27; ring=.43
 G|-|in the next ones she's|pic; file=neg13; z=1.05>1.18; fx=.5; fy=.525
 G|-|and then her bow is|pic; file=neg06; z=1.25>1.4; fx=.52; fy=.57; labs=the Cygnus,.20,.555,~the_cygnus,10,-70,58
 G|-|in the last one there's|pic; file=neg01; z=1.0>1.05; fy=.62; ring=.66,.545,.10,.022@~very_small
-G|-|at eleven twenty five by|pic; file=030; z=1.04>1.2; tag=11:25 a.m.@~eleven@tl*100; snd=water:4@.2
+G|-|at eleven twenty five by|pic; file=030; z=1.04>1.2; tag=11:25 a.m.@~eleven@1290,190*100; snd=water:4@.2
 G|-|the air that was trapped|pic; file=030; z=1.6>1.85; fx=.5; fy=.4; snd=boom@.9
 G|-|two days later in a|sheet; file=letter; cam=.5,.3,1.0|.52,.53,.72@~i_think; hl=.47,.243,.38,.020@.9|.39,.529,.43,.018@~i_think|.23,.5445,.43,.018@~a_plate; rot=.8
 G|-|a few days after that|sheet; file=form; cam=.5,.4,1.05|.56,.88,.72@~where_it; hl=.532,.898,.105,.024@~unknown; rot=-.8
