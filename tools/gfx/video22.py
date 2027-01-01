@@ -301,7 +301,7 @@ def lean(cr, t, d, kv):
     cr.rectangle(-44, -560, 88, 230); cr.set_source_rgb(*INK); cr.fill(); bt = []
     for s_ in (-1, 1): cr.new_path(); cr.arc(s_ * 262, -210, 50, 0, math.pi); cr.close_path(); cr.set_source_rgb(*hexc('#C9A46A')); cr.fill_preserve(); cr.set_source_rgb(*INK); cr.stroke(); bt.append(cr.user_to_device(s_ * 262, -160))
     cr.restore(); cr.set_source_rgba(*hexc('#5E8296'), .72); cr.new_path(); cr.move_to(112, 1000); [cr.line_to(x, wy + 9 * math.sin(x * .012 + t * 1.3)) for x in range(112, 1812, 12)]; cr.line_to(1808, 1000); cr.close_path(); cr.fill(); cr.restore()
-    c = RED if v > 25 else BLUE; n = '%.0f°' % v if abs(v - 11.5) > 2 else '11½°'; kv.get('num') != '0' and put(cr, n, 1710, 300, 220, BOLD, c, 1, 'r')
+    c = RED if v > 25 else BLUE; n = '%d°' % abs(round(v)) if abs(v - 11.5) > 2 else '11½°'; kv.get('num') != '0' and put(cr, n, 1710, 300, 220, BOLD, c, 1, 'r')
     for q in kv.get('cap', '').split('|') if kv.get('cap') else (): s, _, w = q.partition('@'); a_, b_ = rng(w); put(cr, s, 1710, 388, 56, MED, INK, on(t, a_, .3) * (1 - on(t, b_, .3)), 'r')
     if 'boats' in kv:
         a = on(t, float(kv['boats']), .5)
