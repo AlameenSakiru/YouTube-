@@ -93,3 +93,15 @@ The word checker comes from [conorbronsdon/avoid-ai-writing](https://github.com/
 ## Using AI well
 
 AI can help with research summaries, outlines, title ideas and a first draft. The final script should be yours: checked facts, your own structure and wording. Videos that are AI-written, AI-voiced and assembled from the same template every time are the kind YouTube's review rejects.
+
+
+## Comments (1 January 2027, the owner: "most of our recent videos ... no comments")
+
+Videos 10 to 21 asked their question only at 93 to 98% of the script; the average viewer leaves after 5 to 7 minutes. Video 4 (419,000 views) asked for a guess at 52%. So from video 22 on:
+- one easy question in the first two minutes, answerable with one word (a guess, a vote);
+- one question about the viewer's own life before minute 5 (a car, a ship, a place);
+- the vote again in the middle, when one side has been heard; at the end: "have you changed your mind?";
+- one question for people who know more than we do (sailors, engineers);
+- never more than five, each in one or two sentences, never "comment for the algorithm", never a promise we don't keep;
+- the pinned comment asks a different question, and the owner answers the first comments.
+This is a test: compare the comments per 1,000 views of video 22 with videos 18 to 21.
