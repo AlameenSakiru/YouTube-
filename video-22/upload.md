@@ -60,11 +60,11 @@ Wisconsin Shipwrecks, Lakeland: https://wisconsinshipwrecks.org/Vessel/Details/3
 #GreatLakes #Shipwreck #LakeMichigan
 ```
 
-## Tags (491 of 500)
+## Tags (500 of 500)
 
-lake michigan shipwrecks, ss lakeland, lakeland shipwreck, great lakes shipwrecks, ship full of cars sinks, ship loaded with cars, old cars underwater, old cars found underwater, car in lake michigan, ship sinking in lake michigan, sunken ships in lake michigan, wisconsin shipwreck, door county shipwrecks, bottom of lake michigan, nash motors, 1920s cars, hard hat diver, court case documentary, great lakes shipwrecks documentary, great lakes files
+ship full of cars sinks, lake michigan sunken ships, lake michigan shipwrecks, ss lakeland shipwreck, ship carrying cars sinks, ship loaded with cars, ship sinking in lake michigan, old cars found underwater, old cars underwater, great lakes shipwrecks documentary, great lakes shipwrecks, what's at the bottom of lake michigan, lake michigan mystery, shipwreck documentary, wisconsin shipwreck, 1920s cars, nash motors, kissel, hard hat diver, great lakes files
 
-Nearly all are typed by people (55 beginnings asked on 1 January 2027); "ss lakeland" and "lakeland shipwreck" are the ship's own name, "great lakes files" the channel's.
+From 272 beginnings asked on 1 January 2027: `research/video-22/tags-1-jan.md`.
 
 ## Card (only one)
 
