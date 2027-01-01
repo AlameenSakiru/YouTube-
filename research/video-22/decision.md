@@ -51,7 +51,7 @@ Other official sources: National Register nomination, 80 pages (https://npgaller
 
 ## Shape (new for us): the evidence table
 
-The viewer sits in the jury box. One piece of evidence after another is laid on the table: the photos in the order they were taken, the baggage boat, the missing radio call, the refused tow, the rock that nobody found, the stick, the valve; then the other side: brittle old steel, leaks, a pump inlet full of mud. Then what the jury was not allowed to see. Then the page that ended it.
+The viewer sits in the jury box. One piece of evidence after another is laid on the table: the photos in the order they were taken, the baggage boat, the missing radio call, the refused tow, the rock that nobody found, the stick, the valve; then the other side: brittle old steel, leaks, a pump inlet full of mud. Then (corrected on 1 January: the jury did see the inspectors' letter, with a warning from the judge) what each side leaves out. Then the page that ended it.
 
 **Look:** everything real is black and white (photos, letters, blueprints); everything painted is in coloured chalk, like a sketch from a courtroom. So nobody can take a painting for a photo. About 35 pictures from the owner instead of 61.
 
