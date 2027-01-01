@@ -6,9 +6,9 @@ Length 26:55 with the 20-second end screen. **Altered content: Yes** (AI voice, 
 
 ## Title
 
-A Ship Carrying New Cars Sank in Lake Michigan. Then Came the Trial.
+New Cars Are Still Inside This Lake Michigan Shipwreck. Was It Sunk on Purpose?
 
-Second title for A/B Testing (not in the first 24 hours): New Cars Are Still Inside This Lake Michigan Shipwreck. Divers Swore a Valve Was Open
+Live since about 20:30 UTC on 1 January 2027. The first 40 minutes it was "A Ship Carrying New Cars Sank in Lake Michigan. Then Came the Trial." (the owner: "I am not feeling the title at all"; it had the same shape as video 12 and hid the best part of the film). No further change in the first 24 hours. For A/B Testing later: "Was This Lake Michigan Ship Sunk on Purpose? Her New Cars Are Still Inside".
 
 ## Thumbnails (both in A/B Testing)
 
