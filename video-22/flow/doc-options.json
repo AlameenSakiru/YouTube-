@@ -1,0 +1,7 @@
+{
+ "video": 22,
+ "videoTitle": "A Ship Carrying New Cars Sank in Lake Michigan. Then Came the Trial.",
+ "title": "Video 22 Flow images",
+ "summary": "64 image prompts, then 3 prompts for the thumbnail on the last page. Save each image as 001.jpg, 002.jpg and so on (16:9), in the order of this list. Save the thumbnail pictures as thumb-1.jpg, thumb-2.jpg and thumb-3.jpg.",
+ "order": "Each prompt is one paragraph, so it pastes as one line. Line 1 is image 001, line 2 is image 002, and so on. There are two looks: colored CHALK SKETCHES like a courtroom artist draws, and realistic PAINTINGS of the wreck today. Check every image: no letters or numbers, and no faces. Look closely at the hands in image 040: five fingers each."
+}
