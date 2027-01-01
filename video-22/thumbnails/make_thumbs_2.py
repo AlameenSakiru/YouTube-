@@ -19,7 +19,7 @@ def tab(d, t, X, Y, z, bg, fg, al):
 tab(d, '1924', 0, 0, 104, '#FFFFFF', '#14181C', 'l'); tab(d, 'TODAY', 1280, 0, 104, '#C4261D', '#FFFFFF', 'r')
 def ill(d, t, X=24): f = ImageFont.truetype(F2, 17); w = d.textlength(t, font=f); d.rounded_rectangle((X, 680, X + w + 20, 708), 5, fill=(8, 10, 16)); d.text((X + 10, 684), t, font=f, fill='#FFFFFF')
 ill(d, 'ILLUSTRATION'); im.save(os.path.join(D, 'thumb-3-half-new-half-wreck.jpg'), quality=94)
-p = cv2.imread(os.path.join(D, '../real/neg05.jpg')); H, W = p.shape[:2]; print(W, H); w = .80 * W; h = w * 9 / 16; X, Y = .075 * W, .262 * H
+p = cv2.imread(os.path.join(D, '../real/neg05.jpg')); H, W = p.shape[:2]; print(W, H); w = .74 * W; h = w * 9 / 16; X, Y = .095 * W, .215 * H
 q = cv2.resize(p[int(Y):int(Y + h), int(X):int(X + w)], (1280, 720), interpolation=cv2.INTER_AREA); g = cv2.cvtColor(q, cv2.COLOR_BGR2GRAY).astype(np.float32); lo, hi = np.percentile(g, (1, 99)); g = np.clip((g - lo) / (hi - lo), 0, 1) ** .95
 q = (np.stack([g * .93, g * .98, g], -1) * 255).astype(np.uint8); im = Image.fromarray(cv2.cvtColor(q, cv2.COLOR_BGR2RGB)).convert('RGBA')
 t = Image.new('RGBA', (660, 300), (0, 0, 0, 0)); e = ImageDraw.Draw(t); e.polygon([(70, 20), (640, 20), (640, 280), (70, 280), (10, 200), (10, 100)], fill='#EBCB8B', outline='#7A5A1E', width=5); e.ellipse((36, 120, 96, 180), fill='#B5382A'); e.ellipse((55, 139, 77, 161), fill='#2A1D12')
