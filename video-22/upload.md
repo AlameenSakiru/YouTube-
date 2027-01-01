@@ -1,5 +1,7 @@
 # Video 22 upload details
 
+**Public since 1 January 2027, 19:50 UTC (8:50 PM Nigeria):** https://youtu.be/RbLlDL0JN-k
+
 Length 26:55 with the 20-second end screen. **Altered content: Yes** (AI voice, sketches and paintings made with AI tools).
 
 ## Title
