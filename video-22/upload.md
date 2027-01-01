@@ -18,7 +18,7 @@ Not used: `thumb-1-sunk-on-purpose.jpg` (video 18 already has these words, and t
 ## Description
 
 ```
-On December 3, 1924, a radio man stood at the rail of a car ferry with a Kodak and took fourteen pictures of a ship going down. She was the steamer Lakeland, off Sturgeon Bay, Wisconsin, in Lake Michigan, with new Nash, Kissel and Rollin automobiles in her hold. Everybody got off. The next summer divers went down 200 feet to look at one valve, and what they swore to put her owners and sixteen insurance companies in a courtroom in Cleveland.
+New cars from 1925 are still sitting in a shipwreck at the bottom of Lake Michigan, and two juries in Cleveland were asked if that ship had been sunk on purpose. She was the steamer Lakeland, and she went down off Sturgeon Bay, Wisconsin, on December 3, 1924, with Nash, Kissel and Rollin automobiles on board. Everybody got off, and a radio man on a car ferry took fourteen pictures of her with his Kodak. Sixteen insurance companies refused to pay. The next summer they sent divers 200 feet down to look at one valve, and the divers swore that it was open. Her chief engineer swore that he had seen it shut.
 
 We read the whole court file, more than 900 pages. In this film it's all on the table: the real photographs, the captain's letter, the blueprints, a stick with a notch in it, and the strip of steel with the ship's name. First you hear the insurers, then the owners. You are the jury. Was it a leak, a mistake, or did somebody do it on purpose?
 
