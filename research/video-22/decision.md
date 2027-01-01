@@ -76,3 +76,13 @@ The viewer sits in the jury box. One piece of evidence after another is laid on 
 ## How sure
 
 No title is safe. What speaks for it: a subject that has just worked twice, our own core, no real rival, and pictures that nobody else shows.
+
+
+## Title, 1 January 2027: the owner's choice
+
+**A Ship Carrying New Cars Sank in Lake Michigan. Then Came the Trial.** (68 characters)
+
+- Our list of 31 December (760 films): 8 titles have the form "... Then ...", 4 of them over 10,000, middle 19,878. The closest one: "They Found a WWII Plane at the Bottom of a Lake. Then the Navy Sued Them", 151,260. Our video 12 (39,249) has the same form.
+- "Carrying" is right, "full of" would be wrong: she was nearly empty (22 cars).
+- B for the A/B test: "New Cars Are Still Inside This Lake Michigan Shipwreck. Divers Swore a Valve Was Open".
+- Thumbnail: the owner's idea, a 1920s car inside the dark wreck in a searchlight, labelled ILLUSTRATION. The owner's words STILL INSIDE are close to STILL LOADED (video 20), so our advice is SUNK ON PURPOSE?

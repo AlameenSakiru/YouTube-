@@ -1,6 +1,6 @@
 # Video 22 script: sources for every claim
 
-Title (working): **New Cars Are Still Inside This Lake Michigan Shipwreck. Divers Found a Valve Open**. Script: [voiceover-sections.json](voiceover-sections.json) (version 2, 1 January 2027).
+Title (the owner's choice, 1 January 2027): **A Ship Carrying New Cars Sank in Lake Michigan. Then Came the Trial.**. Script: [voiceover-sections.json](voiceover-sections.json) (version 2, 1 January 2027).
 
 **Shape:** the evidence table. One ship, one valve, two sides. The film puts the real photographs, letters, blueprints and things from the court file on a table, first for the insurance companies, then for the owners, and lets the viewer be the jury. It never says who was right, because no court ever did.
 
