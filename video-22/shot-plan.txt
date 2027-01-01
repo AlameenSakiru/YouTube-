@@ -20,7 +20,7 @@ G|-|he said later that he'd|sheet; file=envelope; cam=.5,.5,1.25|.5,.60,.95@2.5;
 G|-|everybody got off one man|pic; file=003; z=1.04>1.16; fx=.55; fy=.55
 G|-|but the cars went down|pic; file=059; z=1.05>1.16; fx=.5; tag=Nash, Kissel, Rollin^models of 1925@~nashes@bl
 G|-|and they're still in there|pic; file=058; z=1.04>1.18; fx=.45
-G|-|sixteen insurance companies refused to|sheet; file=insurers; cam=.5,.22,1.15|.48,.45,.95@3; rot=.8; tag=16 companies^“no”@~sixteen+.5@1080,300*96
+G|-|sixteen insurance companies refused to|sheet; file=insurers; cam=.5,.22,1.15|.48,.45,.95@3; rot=.8; tag=16 companies^said no@~sixteen+.5@1080,300*96
 G|-|they sent divers down two|pic; file=barge; z=1.02>1.10; fy=.55
 G|-|and into her engine room|pic; file=barge; z=3.0>3.5; fx=.52; fy=.755; ring=.518,.748,.05,.075@.7
 G|-|and the divers swore in|pic; file=039; z=1.04>1.18; tag=“Wide open”^say the divers@~wide_open-.2@bl
@@ -50,7 +50,7 @@ G|-|nash went on making cars|pic; file=014; z=1.04>1.18; fx=.5; tag=A Nash in yo
 G|-|nineteen twenty four had been|pic; file=neg09; z=1.05>1.18; fx=.5; fy=.56; dark=.25; tag=1924: a loss@~lost_money@tl*88
 G|-|she was insured for three|bars; i=Insured for,350,$350^000,b@~insured_for|What the insurers' expert says she was worth,125,$125^000,g@~a_hundred_and|What Thompson says it costs to replace her,500,$500^000,r@~half_a_million
 G|-|and he used to have|bars; i=1922,450,$450^000,g@.3|1923 and 1924,350,$350^000,b@~he'd_cut_it
-G|-|if you have our wall|atlas; cam=.5,.5,1.05|.36,.52,.42@~look_for+1.6|.335,.52,.26@~about_halfway; ring=.3345,.522,.022,.022; me=~about_halfway+.3; qr=~the_map_and-.3
+G|-|if you have our wall|atlas; cam=.5,.5,1.05|.36,.52,.42@~look_for+1.6|.335,.52,.26@~about_halfway|.392,.565,.26@~the_map_and-.9; ring=.3345,.522,.022,.022; me=~about_halfway+.3; qr=~the_map_and-.3
 
 == 3
 G|-|on the last evening of|pic; file=015; z=1.04>1.18; fx=.55; fy=.6; tag=30 November 1924@~last_evening@tl
@@ -68,7 +68,7 @@ G|-|for part of that time|sheet; file=basin; cam=.47,.5,1.02|.28,.52,.6@2.6; rin
 G|-|then word came up from|pic; file=019; z=1.06>1.24; fx=.5; fy=.5
 G|-|they got them clear again|pic; file=018; z=1.6>1.45; fx=.58; fy=.42
 G|-|a sea cock is a|sheet; file=valve; cam=.40,.48,.95|.32,.45,.62@3; rot=-.6
-G|-|you open it when you|wheel; h=2.5|7.5@~lake_to_come|2.5@~you_shut_it; tag=Open: the lake comes in@~lake_to_come@1170,300*56
+G|-|you open it when you|wheel; h=2.5|7.5@~lake_to_come|2.5@~you_shut_it; tag=Open: the lake comes in@~lake_to_come-~you_shut_it@1170,300*56||Shut: it stays out@~you_shut_it+.35@1170,300*56
 G|-|the one that all the|sheet; file=layout; cam=.45,.45,1.0|.42,.33,.42@3; ring=.424,.285,.045@2.4; rot=-.5; tag=the sea-cock^10 inches, on the blueprint@3@1120,830*70
 G|-|it sat down in the|pic; file=020; z=1.04>1.22; fx=.5; fy=.42
 G|-|if it was open and|sheet; file=layout; cam=.45,.46,.68; ring=.424,.285,.04@.4|.449,.636,.035@~second_valve; labs=1,.40,.24,.5,-20,0,84|2,.43,.66,~second_valve+.2,-20,10,84; rot=-.5
@@ -92,7 +92,7 @@ G|-|two men on the ferry|pic; file=neg11; z=1.3>1.45; fx=.4; fy=.45; tag=The fer
 G|-|mcneeley said that he didn't|pic; file=025; z=1.5>1.7; fx=.72; fy=.45
 G|-|wherever she'd been going there|sheet; file=chart-north; cam=.30,.76,.34; ring=.2702,.748,.016@.5; labs=200 feet of water,.2702,.748,~two_hundred,60,-50,66; rot=-.6
 G|-|that's when the ferry came|sheet; file=n221; cam=.56,.60,1.0|.56,.66,.74@2; hl=.25,.614,.55,.030@.9|.645,.706,.28,.030@2.0|.25,.737,.05,.030@2.4; rot=-.5
-G|-|his top deck had been|pic; file=026; z=1.04>1.18; fx=.5
+G|-|his top deck had been|pic; file=neg05; z=1.55>1.85; fx=.40; fy=.50; ring=.45,.475,.22,.05@~nothing_on
 G|-|it would have had to|lean; ang=30|45@~lying_so; cap=so far@~so_far_over-99
 G|-|and there were only five|pic; file=026; z=1.9>2.1; fx=.62; fy=.55; tag=5 men left@.3@bl
 G|-|they did go and look|pic; file=027; z=1.04>1.2
@@ -153,7 +153,7 @@ G|-|in february nineteen twenty six|sheet; file=list62; cam=.5,.35,1.2|.5,.26,.9
 G|-|it was about the insurance|bars; i=All her insurance,350,$350^000,g@.2|Her hull: what the trial is about,169.7,$169^700,b@~a_little_under
 G|-|the insurers had the divers|prints; p=steel,520,500,560,-3@.1|stick,1240,430,1080,3@~the_strip+.6|n322,1380,800,460,-4@~passed_the; lab=COURT FILE^National Archives
 G|-|they'd had one of the|pic; file=044; z=1.04>1.2; fx=.5
-G|-|the clerk of the court|pic; file=044; z=1.6>1.8; fx=.38; fy=.45; tag=“3 whole working days”@~three_whole@bl
+G|-|the clerk of the court|pic; file=044; z=1.6>1.8; fx=.38; fy=.45; tag=“three whole working days”@~three_whole@bl
 G|-|then they asked about the|pic; file=045; z=1.25>1.4; fx=.34; fy=.55
 G|-|jacobson had called him twice|pic; file=002; z=1.2>1.35; fx=.35; fy=.4; snd=morse@~twice-.6
 G|-|when the man came over|pic; file=045; z=1.8>2.0; fx=.32; fy=.68; tag=“no such orders^from his captain”@~his_captain@1000,860*66
@@ -173,7 +173,7 @@ G|-|so that was the insurers'|sides; l=Divers: the valve was open@-1|The radio k
 G|-|if you'd been on that|vote; ask=What would you sign now?@.1; s=.1,.35,.6; pen=1.6; foot=Write it down before you hear the other side.@~write_it
 
 == 7
-G|-|the other side had an|pic; file=neg07; z=1.15>1.28; fx=.5; fy=.46; tag=“She sprang a leak”^say the owners@~simple_one@tl
+G|-|the other side had an|pic; file=neg07; z=1.15>1.28; fx=.5; fy=.46; tag=She sprang a leak^say the owners@~simple_one@tl
 G|-|and she'd been slammed against|pic; file=016; z=1.6>1.75; fx=.3; fy=.6
 G|-|and she'd been caught on|pic; file=018; z=1.25>1.35; fx=.55; fy=.4
 G|-|a man who'd helped to|pic; file=008; z=1.5>1.65; fx=.55; fy=.35
@@ -191,7 +191,7 @@ G|-|he'd been on the ship|lean; ang=5|14@1|20@3; num=0; cap=weight on the high s
 G|-|so he opened the sea|wheel; h=2.5|7.5@~opened_the; tag=10 or 15 minutes@~ten_or@1180,300*60
 G|-|it didn't help and so|pic; file=050; z=1.2>1.36; fx=.4; tag=Howard Clark^oiler@~howard@bl
 G|-|i saw him close it|sheet; file=n115; cam=.52,.44,.80; hl=.66,.437,.16,.028@.1|.20,.467,.15,.028@.5|.39,.467,.31,.028@~i_stood; rot=-.5
-G|-|he'd even heard it thump|wheel; h=7.5|2.5@~it_came; tag=“shut”^he swears@~it_came+.3@1180,300*60; snd=knock@~it_came+.8
+G|-|he'd even heard it thump|wheel; h=7.5|2.5@~it_came; tag=Shut^he swears@~it_came+.3@1180,300*60; snd=knock@~it_came+.8
 G|-|after that the captain came|sheet; file=n115; cam=.52,.36,.80; hl=.74,.315,.14,.028@~pump_her|.20,.346,.11,.028@~like_hell; rot=-.5
 G|-|that's the stream of water|pic; file=neg02; z=2.0>2.3; fx=.42; fy=.27; ring=.435,.288,.022,.040@.5
 G|-|so two men had stood|pic; file=050; z=1.6>1.75; fx=.55; fy=.35

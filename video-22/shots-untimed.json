@@ -174,7 +174,7 @@
   "kind": "G",
   "style": "-",
   "cue": "sixteen insurance companies refused to",
-  "desc": "sheet; file=insurers; cam=.5,.22,1.15|.48,.45,.95@3; rot=.8; tag=16 companies^\u201cno\u201d@~sixteen+.5@1080,300*96",
+  "desc": "sheet; file=insurers; cam=.5,.22,1.15|.48,.45,.95@3; rot=.8; tag=16 companies^said no@~sixteen+.5@1080,300*96",
   "optional": false,
   "gid": "G18",
   "word": 203
@@ -454,7 +454,7 @@
   "kind": "G",
   "style": "-",
   "cue": "if you have our wall",
-  "desc": "atlas; cam=.5,.5,1.05|.36,.52,.42@~look_for+1.6|.335,.52,.26@~about_halfway; ring=.3345,.522,.022,.022; me=~about_halfway+.3; qr=~the_map_and-.3",
+  "desc": "atlas; cam=.5,.5,1.05|.36,.52,.42@~look_for+1.6|.335,.52,.26@~about_halfway|.392,.565,.26@~the_map_and-.9; ring=.3345,.522,.022,.022; me=~about_halfway+.3; qr=~the_map_and-.3",
   "optional": false,
   "gid": "G46",
   "word": 334
@@ -614,7 +614,7 @@
   "kind": "G",
   "style": "-",
   "cue": "you open it when you",
-  "desc": "wheel; h=2.5|7.5@~lake_to_come|2.5@~you_shut_it; tag=Open: the lake comes in@~lake_to_come@1170,300*56",
+  "desc": "wheel; h=2.5|7.5@~lake_to_come|2.5@~you_shut_it; tag=Open: the lake comes in@~lake_to_come-~you_shut_it@1170,300*56||Shut: it stays out@~you_shut_it+.35@1170,300*56",
   "optional": false,
   "gid": "G62",
   "word": 281
@@ -834,7 +834,7 @@
   "kind": "G",
   "style": "-",
   "cue": "his top deck had been",
-  "desc": "pic; file=026; z=1.04>1.18; fx=.5",
+  "desc": "pic; file=neg05; z=1.55>1.85; fx=.40; fy=.50; ring=.45,.475,.22,.05@~nothing_on",
   "optional": false,
   "gid": "G84",
   "word": 287
@@ -1404,7 +1404,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the clerk of the court",
-  "desc": "pic; file=044; z=1.6>1.8; fx=.38; fy=.45; tag=\u201c3 whole working days\u201d@~three_whole@bl",
+  "desc": "pic; file=044; z=1.6>1.8; fx=.38; fy=.45; tag=\u201cthree whole working days\u201d@~three_whole@bl",
   "optional": false,
   "gid": "G141",
   "word": 130
@@ -1584,7 +1584,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the other side had an",
-  "desc": "pic; file=neg07; z=1.15>1.28; fx=.5; fy=.46; tag=\u201cShe sprang a leak\u201d^say the owners@~simple_one@tl",
+  "desc": "pic; file=neg07; z=1.15>1.28; fx=.5; fy=.46; tag=She sprang a leak^say the owners@~simple_one@tl",
   "optional": false,
   "gid": "G159",
   "word": 0
@@ -1764,7 +1764,7 @@
   "kind": "G",
   "style": "-",
   "cue": "he'd even heard it thump",
-  "desc": "wheel; h=7.5|2.5@~it_came; tag=\u201cshut\u201d^he swears@~it_came+.3@1180,300*60; snd=knock@~it_came+.8",
+  "desc": "wheel; h=7.5|2.5@~it_came; tag=Shut^he swears@~it_came+.3@1180,300*60; snd=knock@~it_came+.8",
   "optional": false,
   "gid": "G177",
   "word": 326
