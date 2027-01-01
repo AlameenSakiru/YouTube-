@@ -10,7 +10,7 @@ Second title for A/B Testing (not in the first 24 hours): New Cars Are Still Ins
 
 ## Thumbnails (both in A/B Testing)
 
-1. **`video-22/thumbnails/thumb-3-half-new-half-wreck.jpg`**: one car, half new, half wreck, with the labels 1924 and TODAY. No big words.
+1. **`video-22/thumbnails/thumb-5-half-new-half-wreck-owner.jpg`**: the owner's own picture (1 January): one car seen from the front, half new, half wreck, with the labels 1924 and TODAY. No big words. First version: `thumb-3-half-new-half-wreck.jpg`.
 2. `video-22/thumbnails/thumb-4-real-photo-tag.jpg`: the real photo of December 3, 1924 with a court tag, NEW CARS INSIDE.
 
 Not used: `thumb-1-sunk-on-purpose.jpg` (video 18 already has these words, and the owner said that it's the same format again) and `thumb-2-still-inside.jpg`.
