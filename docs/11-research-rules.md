@@ -55,3 +55,7 @@ All the research rules in one place (collected 18 December 2026 from the channel
 26. **If the network blocks a site,** ask the user to approve access, or use another official source. Never try other routes around the block.
 27. **Never put the user's personal details** (name, email, channel) in requests to outside sites.
 28. **Before a film says "nobody knows", "they haven't said" or "still", search the news again,** above all for a find of the last weeks. (30 December 2026: the finders' release about the *Tom Boy* was silent about her gunpowder; two weeks of newspapers said that it is still in her hold.)
+
+## Thumbnail formats (the owner, 1 January 2027: "we are basically still using same thumbnail format")
+
+Before a thumbnail is sent, put the last twelve live ones and the new one side by side. The pictures of videos 4 to 21 are nearly all the same format: one dark painting and two or three big words in white and yellow capitals. So from video 22 on: no white-and-yellow words two films in a row, no words that an older thumbnail has (SUNK ON PURPOSE was on video 18 and was offered again for video 22: a mistake), and each film gets its own format. Formats to choose from: half and half (video 22), a real photo with a paper tag, one object very large on a plain colour, a map with one mark, a cutaway, a document with one line marked, no words at all. Judge a new format by its click rate, and keep what wins.

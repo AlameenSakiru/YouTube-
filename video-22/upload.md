@@ -10,10 +10,10 @@ Second title for A/B Testing (not in the first 24 hours): New Cars Are Still Ins
 
 ## Thumbnails (both in A/B Testing)
 
-1. **`video-22/thumbnails/thumb-1-sunk-on-purpose.jpg`**: SUNK ON PURPOSE? The question mark must stay: no court ever said that anybody sank her.
-2. `video-22/thumbnails/thumb-2-still-inside.jpg`: STILL INSIDE, the owner's words.
+1. **`video-22/thumbnails/thumb-3-half-new-half-wreck.jpg`**: one car, half new, half wreck, with the labels 1924 and TODAY. No big words.
+2. `video-22/thumbnails/thumb-4-real-photo-tag.jpg`: the real photo of December 3, 1924 with a court tag, NEW CARS INSIDE.
 
-Both from the owner's painting 058 (the Kissel in the wreck). No other film of the channel has a car under water on its picture.
+Not used: `thumb-1-sunk-on-purpose.jpg` (video 18 already has these words, and the owner said that it's the same format again) and `thumb-2-still-inside.jpg`.
 
 ## Description
 
