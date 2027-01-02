@@ -1,6 +1,6 @@
 # Video 23: what to make next
 
-2 January 2027, 06:45 to 08:30 UTC. The owner: "do a new research, a very deep research for video 23". **Status: proposed, waiting for the owner's yes.**
+2 January 2027, 06:45 to 08:30 UTC. The owner: "do a new research, a very deep research for video 23". **Status: the owner said yes to a ship trapped in the ice (2 January, evening); which ship: the *Michigan* of 1885, unless the owner objects.**
 
 ## The pick: the steamer *Michigan*, trapped in the ice of Lake Michigan (9 February to 19 March 1885)
 
@@ -98,4 +98,14 @@ File: `owner/Video-23-Research.html`. Title: "The Daniel J. Morrell Broke in Two
 **Our own films of this kind:** 13 (the *Bradley* broke in two, two survivors) 644 views; 17 (cracks and inspection) 8,365; 19 (why the *Fitzgerald* didn't add up) 302.
 
 **Our advice:** a good and honest film, and the sister ship makes it different from the 50 others, but not the next one. Keep it for later (24 to 26). Rule 21: judge by recent uploads, not by all-time hits. If it is made: our views come from Home, not from search (2 to 3%), so the title should say what happened before it says a name.
+
+## The owner's second idea, 2 January, evening: the *Arthur M. Anderson* in the ice of Lake Erie, February 2015
+
+"Lake Erie Trapped a Freighter. Then the Icebreaker Needed Help." True in the main points (gCaptain, NBC, CBC in search results; pages not opened yet): stuck off Conneaut, Ohio, for five days, 24 people, the American cutter *Bristol Bay* got stuck as well and was brought back to Cleveland by the Canadian *Griffon*, which then freed the freighter.
+
+**Not as the whole film:** five days without danger are thin for 18 minutes; our only film about this ship (11) has 4,664 views; the clips of 2015 have 3,190 and 4,159 views. The 21,907 views are a short of 76 seconds (the owner says so, too).
+
+**But it goes into the film:** it is the best way to show what this ice can do. A steel freighter of 767 feet, an icebreaker, radio, helicopters, and still five days. In 1885 there was none of that, and it took 38 days. Coast Guard pictures of 2015 are free. Living crew: no names.
+
+**Title, sharper after the owner's wording:** Lake Michigan Trapped a Ship in Ice for 38 Days. How Did All 30 Men Survive? (77 characters, once the newspapers confirm 38 and 30.)
 
