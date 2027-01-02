@@ -105,3 +105,12 @@ Videos 10 to 21 asked their question only at 93 to 98% of the script; the averag
 - never more than five, each in one or two sentences, never "comment for the algorithm", never a promise we don't keep;
 - the pinned comment asks a different question, and the owner answers the first comments.
 This is a test: compare the comments per 1,000 views of video 22 with videos 18 to 21.
+
+## The first three minutes (2 January 2027, from video 22's retention curve)
+
+Video 22 lost half its viewers by 0:45 and another 8 points between 2:00 and 2:30, and then almost nobody until the end. So from video 23 on:
+- the title's promise is spoken in the first 10 to 15 seconds, in plain words;
+- after the opening the story goes straight on with a person doing something. No launch date, builder or owner there: such facts come later, in half a sentence, where the story needs them;
+- nothing slow between 0:45 and 3:00.
+Test: compare the curve of video 23 at 0:45 (22: 54%), 2:30 (39%) and 3:00 (37%).
+

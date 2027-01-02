@@ -1,6 +1,6 @@
 # Video 23 script: sources for every claim
 
-Title (the owner's choice, 2 January 2027): **Why Did Two 600-Foot Great Lakes Sister Ships Break in Half?** Script: [voiceover-sections.json](voiceover-sections.json), version 2 after two readers.
+Title (the owner's choice, 2 January 2027): **Why Did Two 600-Foot Great Lakes Sister Ships Break in Half?** Script: [voiceover-sections.json](voiceover-sections.json), version 3: after two readers, and a faster start after the retention curve of video 22.
 
 **Shape:** two ships side by side, one clock. The left half goes dark at two o'clock.
 
@@ -24,7 +24,7 @@ Title (the owner's choice, 2 January 2027): **Why Did Two 600-Foot Great Lakes S
 | 1 | Crack found on the 30th | CG 24, GPN, BN, BGSU, DAN |
 | 1, 11 | The *Townsend* broke in half, 7 October 1968, about 400 miles SE of St. John's | BGSU, BN, DAN; GLVH says "broke free ... and sank" |
 | 2 | Launched 18 and 22 August 1906; 602 feet; the longest for a few months | GLVH; "the first 600-footers": GPN |
-| 2 | Houses, hatches, cables, holds | CG 18, 19 |
+| 2 | Houses, hatches, cables; coal at Windsor 0705 on the 28th (19 hours before 0200) | CG 18, 19, 20, 27 |
 | 2 | Dry dock February 1966 | CG 33, 34 |
 | 3 | The voyage | CG 19 to 21; last run, ballast: NWS |
 | 3 | The watchman, three cracks, 18 inches | CG 27 |
