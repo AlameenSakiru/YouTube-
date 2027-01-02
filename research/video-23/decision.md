@@ -86,3 +86,16 @@ The film follows one man. Each part starts with a walk over the ice, and a map s
 ## How sure
 
 No title is safe. Ice films either fly or fall, more than other subjects: 14% pass 50,000, and half stay under 114 views. What speaks for ours: a true story that nobody has filmed, the season, our second-best kind of title word ("trapped", "survived" stand on all three big hits), and a white thumbnail on a dark page.
+
+## The owner's own research, 2 January, 17:30 UTC: the *Daniel J. Morrell* and her sister, the *Edward Y. Townsend*
+
+File: `owner/Video-23-Research.html`. Title: "The Daniel J. Morrell Broke in Two. So Did Her Sister Ship."
+
+**Checked in the originals** (Marine Board report, https://asset.library.wisc.edu/1711.dl/27SDBX5PQW3WN8M/E/file-747d3.pdf): right are the fuel stop at Lime Island on 30 November 1966 with the crack at hatch 10 (PDF 24, paragraph 31), about 13 inches of visible crack, at most 1/8 inch open, on 2 December (PDF 35, paragraph 55), and "the exact location of the initiation of the fracture ... is unknown" (PDF 39). The end of the *Townsend* in the Atlantic (BGSU, Lloyd's) I couldn't open today: the site didn't answer.
+
+**Demand, misses included** (searched again at 17:40 UTC): the three big films (1,005,109, 359,155, 258,497) are two to four years old. Of 50 films on this loss from the last twelve months, the middle one has 62 views and **one** is over 10,000 (65,664, just before the 60th anniversary). The two films with the sister-ship idea have 3 and 2 views. For comparison, 116 ice films of one single month: middle 30, seven over 10,000, three over 100,000.
+
+**Our own films of this kind:** 13 (the *Bradley* broke in two, two survivors) 644 views; 17 (cracks and inspection) 8,365; 19 (why the *Fitzgerald* didn't add up) 302.
+
+**Our advice:** a good and honest film, and the sister ship makes it different from the 50 others, but not the next one. Keep it for later (24 to 26). Rule 21: judge by recent uploads, not by all-time hits. If it is made: our views come from Home, not from search (2 to 3%), so the title should say what happened before it says a name.
+
