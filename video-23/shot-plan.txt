@@ -1,0 +1,214 @@
+# kind | style | cue (words in the script where the shot starts) | description
+# Video 23: "two sisters, one clock". Morrell = blue, left. Townsend = gold, right. Drawn by tools/gfx/video23.py. ~word_word = the moment these words are spoken.
+
+== 1
+G|-|on the twenty eighth of|duo; l=001; r=002; slide=1; lz=1.02>1.14; rz=1.02>1.14; cap=28 November 1966^Lake Huron@~nineteen@tc*92; snd=water:5@.1
+G|-|before morning one of them|pic; file=003; z=1.03>1.14; cap=1966@~broke_in@tl*150; snd=creak@1.2|boom@1.6
+G|-|not quite two years later|pic; file=004; z=1.03>1.14; cap=1968@~broke_in@tl*150; snd=creak@1.6|boom@2.0
+G|-|at ten minutes to midnight|duo; l=001; r=002; lz=1.2>1.3; rz=1.2>1.3; tm=23:50; snd=water:4@.1
+G|-|and the captain of the|duo; l=005; r=002; lz=1.05>1.12; tm=23:50; line=~called_the-99; lc=calls@~called_the
+G|-|she was some miles behind|map; v=thumb2; ways=up:m:0-.1:.90-1|up:t:0-.1:.68-.74:10; spots=harb,Harbor Beach,.2,-30,16; tm=23:50; lab=positions approximate
+G|-|this time the townsend's captain|duo; l=005; r=006; lz=1.15>1.2; tm=23:50; line=0-~i_will_call
+G|-|i will call you back|quote; file=006; q=“I will@.05|call you back.”@~call_you; who=the captain of the Townsend; c=t; sz=150; snd=click@1.9
+G|-|he had a good reason|pic; file=007; z=1.03>1.16; snd=water:4@.2
+G|-|and he was trying to get|pic; file=028; z=1.10>1.20
+G|-|he managed it at a|duo; l=005; r=006; tm=23:50@0|24:15@~quarter_past; line=~quarter_past+.4-99; from=r; rc=calls back@~he_called_the
+G|-|they didn't talk for long|duo; l=001; r=007; lz=1.15>1.25; rz=1.1>1.18; tm=24:15; snd=water:4@.1
+G|-|at a quarter to two|duo; l=001; r=008; lz=1.25>1.3; rz=1.05>1.14; rx=.5; tm=24:15@0|25:45@1.6|27:45@~quarter_to#2+1.0; line=1.3-99; dead=2.0; from=r; off=1.5; lc=no answer@~nobody_answered
+G|-|the two of them had|pic; file=020; z=1.04>1.16; cap=launched 4 days apart^August 1906@~four_days@bl*92
+G|-|the townsend came through that|pic; file=009; z=1.04>1.22; cap=the day after^a crack in her deck@~the_day@bl*92; ring=.5,.52,.16@~crack
+G|-|one hatch away from the|deck; nums=0; t=-3; m=.4; x=.9
+G|-|so why both of them|guess; file=003; i=The storm@~the_storm|The steel@~the_steel|Sixty years^of hard work@~sixty_years; ask=Why both of them?@.1; foot=One word in the comments is enough@~one_word
+G|-|for the first ship there's|pic; file=059; z=1.04>1.16; cap=the Morrell^there is an answer@.3@tl*84/m
+G|-|for the second one we'll|pic; file=069; z=1.04>1.18; cap=the Townsend^where the trail stops@.3@tl*84/t
+
+== 2
+G|-|nineteen hours before she broke|pic; file=010; z=1.04>1.15; cap=Windsor, Ontario^Monday, 7 in the morning@~windsor@tl*84
+G|-|and a watchman named dennis|pic; file=011; z=1.04>1.18; cap=Dennis Hale^watchman, 26 years old@~dennis@bl*92
+G|-|his bunk was at the|ship; show=bow@.1; cam=.5,.5,1|.22,.52,1.9@1.6
+G|-|and another one right at|ship; show=stern@.2; cam=.78,.52,1.9
+G|-|in between there's only cargo|ship; show=hatches@~eighteen
+G|-|when hale wanted his supper|pic; file=013; z=1.04>1.18
+G|-|both lifeboats were at that|ship; show=boats@.1|power@~generators; cam=.72,.5,1.5
+G|-|the radio was at the|ship; show=radio@.1|cables@~through_cables
+G|-|that afternoon he was sent|pic; file=016; z=1.04>1.18; snd=water:3@.3
+G|-|he found three cracks that|pic; file=017; z=1.04>1.16; cap=3 leaks@.3@tl*100; snd=water:3@.1
+G|-|farther back the water was|pic; file=044; z=1.1>1.2; cap=1 1/2 feet of water@.5@tl*84/m; gain=.9
+G|-|nobody thought of her as|pic; file=018; z=1.04>1.18; cap=February 1966^Toledo, Ohio@~february@tl*84/m
+G|-|and seven inspectors and surveyors|pic; file=018; z=1.35>1.50; fx=.6; fy=.65
+G|-|they had some dented plates|pic; file=019; z=1.04>1.14
+G|-|then the coast guard's men|page; file=p34; cam=.48,.20,.94; hl=.318,.110,.57,.016@~in_my_opinion|.08,.126,.105,.016@~specified; rot=-.5
+G|-|a lot of families around|pic; file=012; z=1.04>1.16; cap=Was your family on the boats?^Tell us in the comments@~if_yours@bl*84/m
+
+== 3
+G|-|the two sisters were on|pic; file=020; z=1.16>1.30; cap=Buffalo, New York@~buffalo@tl*84
+G|-|empty and they had orders|map; v=erie@0|route@2.2; spots=buf,Buffalo,.1|tac,Taconite Harbor^Minnesota,~taconite,30,70
+G|-|for the morrell it was|map; v=erie; ways=lake1:m:.3-4.5|lake1:t:~the_townsend-9:0-.5:12; spots=buf,Buffalo,.1,-10,-44|det,Detroit,1,-30,16
+G|-|if you have our wall|atlas; cam=.5,.5,1.06|.68,.70,.52@~follow+1|.62,.685,.42@~the_map_and; way=.806/.731,.74/.765,.66/.82,.585/.858,.568/.84,.565/.81,.571/.79,.592/.765,.604/.74,.607/.715,.62/.66,.612/.62,.5965/.59@~with_a_finger-~lake_huron+.5; qr=~the_map_and
+G|-|they had water in their|pic; file=022; z=1.04>1.14
+G|-|at noon on monday the|map; v=huron; ways=up:m:0-.1:0-.03|up:t:0-.1:0-.0:12; wind=315@~northwest-99; tm=12:00; spots=port,Port Huron,.2,30,30; lab=forecast at noon, 28 November
+G|-|in a northwest wind a|map; v=huron; ways=up:m:0-4:.03-.30|up:t:0-4:0-.14:12; wind=315@0; spots=port,Port Huron,.1,30,30; lab=the land keeps the wind off
+G|-|in a north wind she|map; v=huron; ways=up:m:0-4:.30-.45|up:t:0-4:.14-.26:12; wind=180@0; lab=the whole length of the lake
+G|-|at six in the evening|duo; l=013; r=023; tm=12:00@0|18:00@1.1; cap=forecast: north@~changed_to@tc*84; cy=330; lx=.5; dim=.85
+
+== 4
+G|-|at half past eight the|pic; file=023; z=1.04>1.16; cap=Harbor Beach^waves 8 feet@~harbor@tl*84; snd=water:4@.1
+G|-|by ten it was blowing|duo; l=001; r=028; tm=20:28@0|22:00@1.2; lc=50 miles an hour@~fifty; rc=waves: 12 feet@~twelve_feet
+G|-|her captain was so worried|pic; file=024; z=1.04>1.20; cap=nobody walks the deck@~apart@bl*84; snd=water:5@.2
+G|-|for twenty four hours nobody|pic; file=027; z=1.04>1.16; cap=for 24 hours@.3@tl*92; snd=water:3@.2
+G|-|hold a wooden ruler by|pic; file=025; z=1.04>1.16
+G|-|sailors call that hogging push|bend; hog=.1; sag=~push_the
+G|-|a long ship in a storm|pic; file=026; z=1.04>1.16; snd=creak@.5|creak@2
+G|-|these waves were two hundred|angle; w=.4; l=~a_ship_of_six
+G|-|if she takes them at|angle; w=-3; l=-3; turn=.5; words=hogging@~hogging|sagging@~sagging|twisting@~twisted
+G|-|so the thing to do|pic; file=028; z=1.04>1.18; snd=water:4@.1
+G|-|but an empty ship stands|pic; file=007; z=1.12>1.26; fx=.45
+G|-|they'd talked about turning back|map; v=thumb2; ways=up:m:0-.1:.78-.80|up:t:0-.1:.55-.57:10; wind=190@0; spots=harb,Harbor Beach,.2,-30,16; cap=turn back?@.3@tr*84; tm=22:30
+G|-|but to turn around a|angle; w=99; l=99; turn=.8; to=88; c=t; words=right across@~right_across|the waves@~right_across+.3
+G|-|up the coast was thunder|map; v=huron; ways=up:m:0-.1:.78-.84|up:t:0-.1:.57-.64:10; spots=tbay,Thunder Bay,.3,-30,16; wind=190@0
+G|-|the captain of a third|pic; file=029; z=1.04>1.16; cap=the Benson Ford@~benson@tl*84; snd=horn@.2
+G|-|he heard them on the|duo; l=005; r=006; lz=1.3>1.35; rz=1.25>1.3; line=.2-99
+G|-|at ten to twelve the|duo; l=005; r=006; lz=1.2>1.25; rz=1.1>1.2; tm=23:50; line=.3-~hung_up
+G|-|because his bow had just|pic; file=007; z=1.25>1.38; fx=.45; cap=more than 20 degrees@~twenty@tl*84; snd=water:3@.1
+G|-|by a quarter past twelve|duo; l=001; r=007; lz=1.1>1.2; tm=24:15@0|26:00@~next_two+.8; rc=65 miles an hour@~sixty_five-~in_the_next|waves: 25 feet@~twenty_five; dim=.9
+G|-|he said afterward that he|pic; file=008; z=1.06>1.18
+G|-|all that night other ships|pic; file=030; z=1.04>1.18; snd=creak@.5
+G|-|before her captain could turn|pic; file=030; z=1.30>1.42; fx=.45
+G|-|another was spun around at|pic; file=029; z=1.25>1.40; fx=.55
+G|-|a coast guard cutter had|pic; file=031; z=1.04>1.18; snd=knock@1.0|knock@1.5
+G|-|and she couldn't get into|map; v=huron; ways=up:g:0-.1:0-0; spots=harb,Harbor Beach,.1,-30,16|port,Port Huron,~port_huron,-30,16; wind=190@0; lab=where they ran for shelter
+
+== 5
+G|-|dennis hale had gone to|pic; file=033; z=1.5>1.6; fx=.35; fy=.5; dark=.35; cap=the Morrell^half past nine@.4@tl*84
+G|-|he could hear the anchors|pic; file=032; z=1.04>1.18; snd=knock@.6|knock@1.5
+G|-|around two o'clock he was|duo; l=033; r=002; lz=1.15>1.2; rz=1.1>1.2; tm=24:15@0|26:00@1.0; snd=boom@~loud_bang
+G|-|a few minutes later there|pic; file=033; z=1.05>1.22; snd=boom@.9|knock@1.9
+G|-|he tried the lamp over|pic; file=033; z=1.55>1.65; fx=.35; fy=.35; snd=click@1.0|click@1.5
+G|-|he grabbed his life jacket|pic; file=034; z=1.40>1.28; fy=.75; fx=.5
+G|-|at the other end all|pic; file=034; z=1.55>1.65; fy=.30; fx=.5
+G|-|and the middle of the|pic; file=034; z=1.20>1.02; snd=creak@.6
+G|-|he ran back for his|pic; file=033; z=1.35>1.5; fx=.6; fy=.6; dark=.25
+G|-|as hale saw it the|deck; m=~at_the_edge; t=999; nums=0
+G|-|he could hear metal cracking|pic; file=035; z=1.04>1.20; snd=creak@.3|creak@1.8
+G|-|that was the side where|ship; show=cables@-3|break@~deck_opened|dark@~the_lights
+G|-|so the men at the|pic; file=036; z=1.04>1.10; dark=.15
+G|-|why she hadn't answered the|duo; l=038; r=008; tm=25:45; line=.3-99; dead=.9; from=r
+G|-|both lifeboats were on the|pic; file=014; z=1.04>1.14
+G|-|at the front they had|pic; file=036; z=1.12>1.28
+G|-|hale thought it took about|pic; file=003; z=1.10>1.24; cap=about 8 minutes@~eight@tl*84; snd=creak@1.5
+G|-|then the back half with|pic; file=037; z=1.04>1.18; snd=creak@.8|boom@2.2
+G|-|the bow went down about|pic; file=038; z=1.04>1.16; snd=water:4@.2
+G|-|the stern didn't when he|pic; file=039; z=1.03>1.16
+G|-|with her lights still on|pic; file=039; z=1.30>1.22; fy=.55
+G|-|it turned out later that|map; v=thumb2; ways=up:m:0-.1:.98-1; spots=wreck,the break^about 2 a.m.,.1,34,10,m; cap=about 5 miles apart@~five@tr*84/m; tm=26:00; cy=800
+G|-|hale and three other men|pic; file=040; z=1.04>1.18
+G|-|he was wearing a coat|pic; file=040; z=1.25>1.38; fy=.4; dark=.3
+G|-|on wednesday at four in|pic; file=041; z=1.04>1.18; cap=38 hours later@~thirty_eight@tl*100
+G|-|there had been twenty nine|pic; file=041; z=1.25>1.36; fx=.4; dark=.35; cap=29 people^1 lived@.3@bl*100
+
+== 6
+G|-|for most of that time|duo; l=038; r=008; off=.1; tm=25:45@0|27:45@~called_twice; line=1-99; dead=1.6; from=r
+G|-|the company's ships were supposed|pic; file=042; z=1.04>1.16; cap=Cleveland^Tuesday, 9 a.m.@~cleveland@tl*84
+G|-|it was a quarter past|pic; file=042; z=1.25>1.40; fx=.45; cap=Wednesday, 12:15 p.m.^the Coast Guard is told@.4@tl*84
+G|-|by then the townsend was|pic; file=043; z=1.04>1.16
+G|-|on tuesday her crew had|pic; file=044; z=1.04>1.18; cap=almost 4 feet of water@~four_feet@tl*84/t
+G|-|the captain was surprised because|pic; file=044; z=1.35>1.45; fx=.5; fy=.6
+G|-|it must have leaked out|pic; file=016; z=1.25>1.36; snd=water:2@.2
+G|-|on wednesday the day the|map; v=soo; ways=on:t:.2-4; spots=lime,Lime Island,~lime_island,-34,16,t|soo,Sault Ste. Marie,.3,-30,0; lab=route approximate
+G|-|her captain was told that|pic; file=045; z=1.04>1.16
+G|-|so they had a closer|pic; file=046; z=1.04>1.20
+G|-|it started at the front|deck; t=.3; m=999; nums=0
+G|-|until that moment he hadn't|pic; file=046; z=1.35>1.50
+
+== 7
+G|-|a coast guard inspector came|pic; file=047; z=1.04>1.16; cap=13 inches@~thirteen@tl*110
+G|-|at its widest it was|pic; file=048; z=1.04>1.18; cap=1/8 inch@~eighth@tl*110
+G|-|the broken edge had a|pic; file=049; z=1.04>1.18
+G|-|it had come from underneath|pic; file=009; z=1.25>1.40; ring=.5,.52,.16@.6
+G|-|then he went through the|pic; file=015; z=1.04>1.16; gain=.95
+G|-|and an old crack about|pic; file=015; z=1.35>1.5; fx=.4
+G|-|apart from that the report|page; file=p36; cam=.50,.29,.95; hl=.594,.248,.122,.016@~surprisingly|.345,.313,.565,.016@~nothing_that; rot=.4
+G|-|the coast guard took away|pic; file=050; z=1.04>1.16; cap=only on a tow^with nobody aboard@~only@bl*84
+G|-|navy planes searched lake huron|pic; file=051; z=1.04>1.16
+G|-|in january a cutter moored|pic; file=052; z=1.04>1.16; cap=January 1967@.3@tl*84
+G|-|it was the morrell's stern|pic; file=053; z=1.03>1.18; lab=ILLUSTRATION^the wreck, from the divers' report
+G|-|she was sitting nearly upright|pic; file=054; z=1.04>1.16; lab=ILLUSTRATION^the wreck, from the divers' report
+G|-|on the right hand side|deck; m=.5; t=999; nums=0
+G|-|the townsend had cracked at|deck; m=-3; t=.3; nums=-1; x=~one_hatch
+G|-|the crack in the ballast|twins; tank=~tank#2; m=~in_the_morrell; t=.3
+G|-|the investigators were careful with|page; file=p40; cam=.52,.25,.96; hl=.300,.233,.345,.015@~although|.215,.248,.42,.015@~same_weakness; rot=-.4
+G|-|that's both ships if you've|guess; file=009; i=The storm@.1|The steel@.2|Sixty years^of hard work@.3; ask=Changed your guess?@~if_you've; foot=Tell us before the laboratory does@~tell_us
+
+== 8
+G|-|there was an argument about|pic; file=055; z=1.04>1.16
+G|-|a man who'd worked on|bars; i=The deck watchman of 1965 said,500,hundreds,m@~hundreds|Dennis Hale said,1000,1000+,t@~a_thousand|The investigators thought,12,a dozen,r@99; lab=LEAKING RIVETS^from the sworn testimony
+G|-|the wheelsman said he'd never|pic; file=055; z=1.3>1.42; fx=.55; cap=the wheelsman: no@.4@tl*92/m
+G|-|the investigators thought that some|bars; i=The deck watchman of 1965 said,500,hundreds,m@-3|Dennis Hale said,1000,1000+,t@-3|The investigators thought,12,a dozen,r@~a_dozen; lab=LEAKING RIVETS^from the sworn testimony
+G|-|then there was the storm|pic; file=028; z=1.10>1.22
+G|-|the morrell had been through|pic; file=056; z=1.04>1.16; cap=November 1958^Lake Superior@~november@tl*84/m; snd=water:4@.2
+G|-|when the wind reached a|pic; file=056; z=1.35>1.5; fx=.4; cap=100 miles an hour@.4@tl*92/m||waves: 25 feet@~twenty_five@bl*92/m; snd=water:4@.1
+G|-|she came home from that|pic; file=056; z=1.25>1.38
+G|-|on the eighteenth the carl|map; v=superior; spots=brad,Carl D. Bradley^18 November 1958,~carl,34,10,r; cap=our film about her: see the card@~we've_made@bl*60; lab=position approximate
+G|-|and there was her age|pic; file=057; z=1.04>1.18
+G|-|in nineteen oh six that|steel; b=~after_sixty; p=~less_than
+G|-|if somebody guessed that she'd|pic; file=057; z=1.3>1.42; fx=.5; cap=not rust@~wasn't@tl*120/r
+
+== 9
+G|-|those pieces went to a|pic; file=058; z=1.04>1.16; cap=Columbus, Ohio^1967@~columbus@tl*84
+G|-|good steel bends before it|pic; file=059; z=1.05>1.12; cap=bends@~bends@110,820*110/t||snaps@~snap@1180,820*110/m
+G|-|taffy does the same thing|pic; file=060; z=1.04>1.16
+G|-|and if you leave it|pic; file=061; z=1.04>1.16; snd=knock@~breaks_like
+G|-|for the morrell's steel that|therm; s=.3; air=~the_air; lake=~the_lake
+G|-|the cold can't have been|pic; file=028; z=1.2>1.3; gain=.9
+G|-|a crack also needs a|pic; file=062; z=1.04>1.22; cap=a notch@~a_notch@tl*110
+G|-|or a dent from an|pic; file=010; z=1.5>1.65; fx=.5; fy=.4
+G|-|they couldn't prove where this|page; file=p39; cam=.50,.56,.96; hl=.265,.5475,.16,.015@.9|.585,.546,.32,.015@~most_likely; rot=.4
+G|-|and you'd think that a|pic; file=035; z=1.35>1.5
+G|-|this one went from hole|pic; file=063; z=1.04>1.18; snd=paper@1.5
+G|-|so what was your guess|guess; file=034; i=The storm@.1|The steel@.2|Sixty years^of hard work@.3; ck=~it's_on,99,99; lab=THE OFFICIAL LIST^Safety Board, 1968; ask=So what was your guess?@.1
+G|-|those waves put more strain|pic; file=001; z=1.35>1.5; snd=creak@.6
+G|-|if you said the steel|guess; file=034; i=The storm@-3|The steel@-3|Sixty years^of hard work@-3; ck=-3,~list_as_well,~a_point; lab=THE OFFICIAL LIST^Safety Board, 1968
+G|-|because the safety board named|page; file=p04; cam=.50,.30,.95; hl=.455,.2925,.285,.016@~fatigue; rot=-.4
+G|-|there was one more thing|pic; file=064; z=1.04>1.18
+G|-|for a ship that long|page; file=p04; cam=.50,.22,.95; hl=.242,.1655,.44,.016@.8; rot=.3
+G|-|the board's answer was all|guess; file=003; i=The storm@.05|The steel@.1|Sixty years^of hard work@.15|The design^decided on paper@.2; ck=.3,.4,.5,.6; lab=THE OFFICIAL LIST^Safety Board, 1968; ask=All of it, on one night@.2
+
+== 10
+G|-|the townsend had the same|pic; file=050; z=1.2>1.32
+G|-|in february of nineteen sixty|pic; file=065; z=1.04>1.16; cap=Washington^February 1968@~february@tl*84
+G|-|the cracks in her sister|page; file=p05; cam=.5,.46,.96; hl=.116,.4345,.75,.0155@.7|.116,.414,.74,.0155@~similar_tragedy; rot=.3
+G|-|three of the five members|page; file=p06; cam=.50,.72,.94; hl=.155,.733,.60,.0155@~was_fractured; rot=-.4
+G|-|neither captain had any reason|duo; l=005; r=008; lz=1.1>1.2; rz=1.1>1.2
+G|-|even if the morrell's captain|pic; file=005; z=1.15>1.28
+G|-|he still couldn't have judged|pic; file=001; z=1.5>1.6; fx=.55
+G|-|the coast guard had gone|pic; file=066; z=1.04>1.16
+G|-|they picked sixteen old freighters|fleet; s=.1; bad=~two_of; cap=16 examined@.3@tl*92||2 needed repairs@~two_of@1060,190*92/r
+G|-|the average freighter on the|pic; file=066; z=1.25>1.38; cap=45 years old^on average@~forty_five@tl*92
+
+== 11
+G|-|the townsend had been tied|pic; file=050; z=1.04>1.14; fx=.5; cap=sold for scrap^September 1968@~sold_for@tl*84
+G|-|two tugs brought her down|pic; file=067; z=1.04>1.16
+G|-|on the first of october|pic; file=068; z=1.04>1.16; cap=Quebec^1 October 1968@~quebec@tl*84; snd=horn@.3
+G|-|they were going to a|map; v=out@0|atlantic@2; ways=sea:t:.2-9:0-.45; spots=que,Quebec,.1,20,70|san,Santander^Spain,~spain,-10,70; hs=.9
+G|-|on the seventh there was|pic; file=069; z=1.04>1.18; cap=7 October@~seventh@tl*100; snd=water:4@.1
+G|-|the townsend broke loose from|pic; file=070; z=1.04>1.16; snd=boom@.8
+G|-|and she broke in half|pic; file=004; z=1.06>1.20; snd=creak@.2|boom@.8
+G|-|about four hundred miles southeast|map; v=atlantic@0|grave@2; ways=sea:t:0-.1:.98-1; spots=stj,St. John's,.2,-30,0|loss,the Townsend,.4,40,10,t|titanic,Titanic,~titanic,40,60,g; lab=positions approximate; hs=1
+G|-|the records don't agree on|pic; file=004; z=1.28>1.38; cap=One file: she sank^Bowling Green State University@~a_university@bl*78
+G|-|a history page about the|pic; file=071; z=1.04>1.16; cap=Another: half of her got to Spain^“apparently”, says Boatnerd@~the_back@bl*72
+G|-|none of the records we|pic; file=069; z=1.25>1.36
+G|-|back in nineteen sixty six|page; file=p36; cam=.5,.50,.96; hl=.16,.4745,.77,.0155@~agreed|.064,.4905,.85,.0155@~agreed+1; rot=.4
+G|-|we couldn't find out if|pic; file=009; z=1.15>1.28; cap=repaired?@~repaired#1@tl*110
+G|-|we don't even know if|deck; nums=0; t=.2; m=999
+G|-|so we can't tell you|duo; l=003; r=004; lz=1.05>1.16; rz=1.05>1.16; cap=same cause? not proved@~we_haven't@tc*84
+G|-|what they shared is on|duo; l=001; r=002; lz=1.1>1.2; rz=1.1>1.2; lc=1906, 602 feet@~same_size-~they'd_cracked|cracked at hatch 11@~they'd_cracked; rc=1906, 602 feet@~same_size-~they'd_cracked|cracked at hatch 10@~they'd_cracked
+G|-|the morrell sank before the|duo; l=038; r=043; off=~before_the; lz=1.1>1.2
+G|-|her sister lived long enough|pic; file=069; z=1.06>1.20; fy=.45
+
+== 12
+G|-|the morrell's stern is still|pic; file=053; z=1.20>1.06; lab=ILLUSTRATION^the wreck, from the divers' report
+G|-|divers who've been inside say|pic; file=072; z=1.04>1.18; cap=Did you work in an engine room?^Tell us what it was like@~if_you_ever@bl*76/m; lab=ILLUSTRATION^the wreck, from a diver's account
+G|-|she came to rest pointing|map; v=thumb2; ways=up:m:0-.1:.99-1; spots=wreck,the Morrell,.1,34,10,m; lab=position approximate
+G|-|so she hadn't turned very|pic; file=053; z=1.25>1.45; fx=.6; lab=ILLUSTRATION^the wreck, from the divers' report
+G|-|she was half a ship|pic; file=073; z=1.02>1.20; snd=horn@6.5
+G|-|minnesota|end; n1=New Cars Are Still Inside^this Lake Michigan shipwreck; n2=The Shipwreck That Proved^Two Survivors Right
