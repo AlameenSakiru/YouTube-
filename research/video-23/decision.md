@@ -127,7 +127,7 @@ File: `owner/Video-23-Research.html`. Title: "The Daniel J. Morrell Broke in Two
 
 **The pattern of the biggest ones:** "How" + number of men + place + **one strange thing that you can see**: "How 22 Men Survived an Antarctic Winter Under Two Upside-Down Boats" 1,470,844; "How 2 Men Survived an Arctic Winter Under a Roof of Walrus Skin" 738,459; "How 2 Men Survived an Arctic Winter in a Stone Hole Eating Only Polar Bear" 440,794; "How 13 Men Stayed Warm for 3 Years Inside a Ship Frozen in Arctic Ice" 700,711.
 
-**A title alone doesn't do it:** "How 13 Men Stayed Warm for 3 Years in a Ship Frozen on Purpose" has 679 views, the same story and nearly the same words as the film with 700,711. What is missing in it is the place.
+**A title alone doesn't do it:** "How 13 Men Stayed Warm for 3 Years in a Ship Frozen on Purpose" has 679 views, the same story and nearly the same words as the film with 700,711. The place is missing in it, but that is only a guess. Clearer: "3 Years Trapped in Arctic Ice. How Did 13 Men Survive Aboard the Fram?" has 826,653 views on one channel and, word for word the same, 4,941 on another. So the thumbnail, the film and luck count as well.
 
 **Our strange thing:** they walked home from a ship in the middle of Lake Michigan.
 
