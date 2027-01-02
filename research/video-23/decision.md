@@ -4,7 +4,8 @@
 
 ## The pick: the steamer *Michigan*, trapped in the ice of Lake Michigan (9 February to 19 March 1885)
 
-- **Title:** How 30 Men Survived 38 Days Trapped in Lake Michigan's Ice
+- **Title (corrected on 2 January, proposed to the owner):** A Ship Trapped in Lake Michigan's Ice for 38 Days. How Did All 30 Men Survive?
+- First title, wrong: "How 30 Men Survived 38 Days Trapped in Lake Michigan's Ice". Seventeen men walked ashore after about a week, so the ship was trapped for 38 days, not all the men; and the word "ship" was missing.
 - **Second title for the A/B test:** Trapped in Lake Michigan's Ice for 38 Days. One Man Walked Out for Tobacco, and Came Back
 - **Thumbnail, a new format:** seen from high above, a small black steamship alone in endless white ice, one thin line of footprints leading away; a small red label DAY 38, nothing else. Nearly all our pictures are dark; this one is white.
 
