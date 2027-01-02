@@ -15,6 +15,8 @@ Live since about 20:30 UTC on 1 January 2027. The first 40 minutes it was "A Shi
 1. **`video-22/thumbnails/thumb-5-half-new-half-wreck-owner.jpg`**: the owner's own picture (1 January): one car seen from the front, half new, half wreck, with the labels 1924 and TODAY. No big words. First version: `thumb-3-half-new-half-wreck.jpg`.
 2. `video-22/thumbnails/thumb-4-real-photo-tag.jpg`: the real photo of December 3, 1924 with a court tag, NEW CARS INSIDE.
 
+3. `video-22/thumbnails/thumb-6-ship-and-cars.jpg` (2 January): the ship going down in 1924 on top, her cars on the bottom today. Made because the car alone had a click rate of 2.8% after 10 hours: it shows no ship and no lake.
+
 Not used: `thumb-1-sunk-on-purpose.jpg` (video 18 already has these words, and the owner said that it's the same format again) and `thumb-2-still-inside.jpg`.
 
 ## Description
