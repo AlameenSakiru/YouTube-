@@ -496,7 +496,7 @@ def fx(g):
     if kind == 'ship': ev += [(float(q.partition('@')[2]), 'creak' if q.startswith('break') else 'tick') for q in kv.get('show', '').split('|') if q]
     if kind == 'bend': ev += [(fl(kv, k, 999), 'creak') for k in ('hog', 'sag', 'loop')]
     ev += [(q, 'pencil') for k in ('hl', 'ring') for q in W_(k)] + [(q, 'tick') for q in W_('cap')]
-    for q in kv.get('snd', '').split('|') if kv.get('snd') else (): s, _, w = q.partition('@'); w = float(w or .2); ev += [(w, s)]
+    for q in kv.get('snd', '').split('|') if kv.get('snd') else (): s, _, w = q.partition('@'); w = float(w or .2); ev += [(w, 'horn:1.2:q' if s == 'horn' else s)]
     return [(max(0, t), k) for t, k in ev if -.5 <= t < d - .05]
 
 
