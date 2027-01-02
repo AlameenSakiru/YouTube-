@@ -136,3 +136,10 @@ File: `owner/Video-23-Research.html`. Title: "The Daniel J. Morrell Broke in Two
 - To confirm in the papers of 1885: 30 men; that all of them came ashore on foot (George Sheldon's last trip was partly by yawl).
 - It fits the thumbnail: the line of footprints leading away from the ship.
 
+
+## The Anderson once more (2 January, evening): "Why Couldn't an Icebreaker Reach This 767-Foot Ship on Lake Erie?"
+
+- **The facts hold:** gCaptain (https://gcaptain.com/canadian-coast-guard-frees-trapped-freighter-on-lake-erie/): "a failed attempt to reach the vessel last week by the USCGC Bristol Bay", low on food and fuel, 8 to 10 feet of ice in places; NBC (https://www.nbcnews.com/news/us-news/two-canadian-coast-guard-ships-sent-rescue-u-s-freighter-n310196): the cutter itself got stuck; "no ships are in danger".
+- **"Why" + a Great Lakes freighter is strong:** 25 films of the last five weeks, middle 1,558, 8 over 10,000, 4 over 50,000. But those winners are about the state of a ship (not sailed since 1981, cracked open, parked since 2009).
+- **The closest films, an icebreaker and a stuck ship, all failed:** "Why Couldn't This Icebreaker Reach 19 Stuck Ships?" 10 views, "Why an Icebreaker Raced Past a Trapped Freighter" 84, "Why Did the Rescue Icebreaker Sail Right Past the Stuck Ship?" 295, "How an Icebreaker Opened a Route for a 650-Foot Freighter" 467, "Why 19 Great Lakes Ships Had to Wait for Days" 2,803.
+- **Advice:** the *Michigan* stays video 23, the *Anderson* is a part of it. A "Why" film about a freighter is a good candidate for video 24 or 25.
