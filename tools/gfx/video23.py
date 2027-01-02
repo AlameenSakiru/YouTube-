@@ -226,7 +226,7 @@ def geo():
     o['isle'] = list(z['lake_isle']); return o
 
 
-VIEWS = {'lakes': (-84.3, 45.0, 19.5), 'route': (-84.7, 44.75, 17.8), 'erie': (-81.1, 42.75, 7.2), 'huron': (-82.5, 44.0, 6.6), 'thumb': (-82.55, 43.75, 3.4), 'thumb2': (-82.45, 44.05, 3.0), 'soo': (-83.8, 45.7, 5.6), 'atlantic': (-38.0, 46.0, 84.0), 'out': (-62.0, 46.5, 46.0), 'grave': (-47.0, 44.5, 26.0), 'superior': (-86.5, 45.9, 11.5)}
+VIEWS = {'lakes': (-84.3, 45.0, 19.5), 'route': (-84.7, 44.75, 17.8), 'erie': (-81.1, 42.75, 7.2), 'huron': (-82.5, 44.0, 6.6), 'thumb': (-82.55, 43.75, 3.4), 'thumb2': (-82.45, 44.05, 3.0), 'soo': (-83.8, 45.7, 5.6), 'atlantic': (-38.0, 46.0, 84.0), 'out': (-62.0, 46.5, 46.0), 'grave': (-47.0, 44.5, 26.0), 'superior': (-86.5, 45.9, 11.5), 'straits': (-85.5, 45.55, 4.6), 'break': (-82.86, 44.24, .95)}
 my = lambda lat: math.log(math.tan(math.pi / 4 + math.radians(lat) / 2))
 
 
@@ -246,7 +246,7 @@ def world(cr, lon, lat, span):
 
 
 PLACES = {'buf': (-78.90, 42.86), 'det': (-83.12, 42.22), 'win': (-83.05, 42.31), 'port': (-82.42, 43.00), 'harb': (-82.62, 43.85), 'barq': (-82.79, 44.02), 'wreck': (-82.833, 44.265), 'tbay': (-83.25, 45.00), 'lime': (-84.00, 46.08), 'soo': (-84.35, 46.50), 'tac': (-90.92, 47.52), 'que': (-71.20, 46.82), 'stj': (-52.70, 47.56), 'loss': (-46.5, 42.7), 'san': (-3.8, 43.47), 'colb': (-79.25, 42.88), 'tol': (-83.5, 41.7), 'titanic': (-49.95, 41.73), 'sup': (-88.0, 47.9), 'brad': (-85.6, 45.65)}
-WAYS = {'lake1': [(-78.95, 42.85), (-80.2, 42.45), (-81.5, 41.95), (-82.6, 41.85), (-83.12, 42.10), (-83.10, 42.27)], 'river': [(-83.10, 42.27), (-82.95, 42.35), (-82.72, 42.45), (-82.52, 42.62), (-82.48, 42.85), (-82.42, 43.02)], 'up': [(-82.42, 43.02), (-82.36, 43.35), (-82.42, 43.72), (-82.55, 43.95), (-82.833, 44.265)], 'on': [(-82.833, 44.265), (-83.05, 44.75), (-83.25, 45.35), (-83.75, 45.80), (-83.95, 46.02)], 'rest': [(-83.95, 46.02), (-84.15, 46.25), (-84.35, 46.50), (-84.75, 46.55), (-85.2, 46.85), (-86.6, 47.3), (-88.2, 47.75), (-90.9, 47.5)],
+WAYS = {'stern': [(-82.833, 44.265), (-82.865, 44.30), (-82.90, 44.332)], 'lake1': [(-78.95, 42.85), (-80.2, 42.45), (-81.5, 41.95), (-82.6, 41.85), (-83.12, 42.10), (-83.10, 42.27)], 'river': [(-83.10, 42.27), (-82.95, 42.35), (-82.72, 42.45), (-82.52, 42.62), (-82.48, 42.85), (-82.42, 43.02)], 'up': [(-82.42, 43.02), (-82.36, 43.35), (-82.42, 43.72), (-82.55, 43.95), (-82.833, 44.265)], 'on': [(-82.833, 44.265), (-83.05, 44.75), (-83.25, 45.35), (-83.75, 45.80), (-83.95, 46.02)], 'rest': [(-83.95, 46.02), (-84.15, 46.25), (-84.35, 46.50), (-84.75, 46.55), (-85.2, 46.85), (-86.6, 47.3), (-88.2, 47.75), (-90.9, 47.5)],
         'canal': [(-84.35, 46.50), (-83.95, 46.02), (-83.25, 45.35), (-82.5, 44.2), (-82.42, 43.02), (-82.52, 42.62), (-83.1, 42.2), (-82.0, 41.9), (-79.3, 42.8), (-79.2, 43.25), (-76.5, 43.8), (-75.3, 44.7), (-73.6, 45.5), (-71.2, 46.82)], 'sea': [(-71.2, 46.82), (-69.3, 48.1), (-65.5, 49.3), (-62.0, 48.6), (-59.8, 47.4), (-56.0, 46.0), (-52.0, 44.6), (-46.5, 42.7)], 'spain': [(-46.5, 42.7), (-35.0, 44.0), (-20.0, 44.6), (-8.5, 44.3), (-3.8, 43.47)]}
 
 
@@ -280,11 +280,11 @@ def map_(cr, t, d, kv):
         v_ = q.split(','); x, y = P(*PLACES[v_[0]]); t0, t1 = rng(v_[2]); a = on(t, t0, .3) * (1 - on(t, t1, .3)); dx, dy = (float(v_[3]), float(v_[4])) if len(v_) > 4 else (30, 16); c = COL[v_[5]] if len(v_) > 5 else WHITE; sz = float(v_[6]) if len(v_) > 6 else 52
         if a <= 0: continue
         e = out(seg(t, t0, t0 + .5)); cr.new_path(); cr.arc(x, y, 26 * e + 8 * math.sin(t * 3) * (v_[0] in ('wreck', 'loss')), 0, 7); cr.set_source_rgba(*c, .25 * a); cr.fill(); cr.arc(x, y, 10, 0, 7); cr.set_source_rgba(*c, a); cr.fill(); L = v_[1].split('^'); [put(cr, l, x + dx, y + dy + i * sz * .86, sz if i == 0 else sz * .72, BOLD if i == 0 else MED, c if i == 0 else WHITE, a, 'r' if dx < 0 else 'l', sh=.9) for i, l in enumerate(L)]
-    for (x, y), g, c, n in ends: hull(cr, x, y, g, fl(kv, 'hs', 1.15), c, half=n == 'spain')
+    for (x, y), g, c, n in ends: hull(cr, x, y, g, fl(kv, 'hs', 1.15), c, half=n in ('spain', 'stern'))
     if 'wind' in kv:
         for q in kv['wind'].split('|'):
             g, _, w0 = q.partition('@'); t0, t1 = rng(w0); a = on(t, t0, .4) * (1 - on(t, t1, .4)); u = math.radians(float(g)); cr.set_line_cap(cairo.LINE_CAP_ROUND)
-            for i in range(26): r1, r2 = (i * 379 % 1000) / 1000, (i * 617 % 1000) / 1000; z = ((t * .35 + r1) % 1); L_ = 90; X = (r2 * 1.5 - .25) * W + math.sin(u) * (z - .5) * 1500; Y = (r1 * 1.4 - .2) * H - math.cos(u) * (z - .5) * 1500; cr.move_to(X, Y); cr.line_to(X + math.sin(u) * L_, Y - math.cos(u) * L_); cr.set_line_width(5); cr.set_source_rgba(*WHITE, .32 * a * math.sin(math.pi * z)); cr.stroke()
+            for i in range(60): r1, r2, r3 = (i * .6180) % 1, (i * .7549 + .31) % 1, (i * .5698 + .17) % 1; z = (t * .35 + r3) % 1; L_ = 130; X = (r1 * 1.5 - .25) * W + math.sin(u + math.pi) * (z - .5) * 700; Y = (r2 * 1.5 - .25) * H - math.cos(u + math.pi) * (z - .5) * 700; cr.move_to(X, Y); cr.line_to(X + math.sin(u + math.pi) * L_, Y - math.cos(u + math.pi) * L_); cr.set_line_width(6); cr.set_source_rgba(*WHITE, .42 * a * math.sin(math.pi * z)); cr.stroke()
     if 'tm' in kv: clock(cr, fl(kv, 'cx', 1700), fl(kv, 'cy', 190), 112, tm_at(kv['tm'], t), on(t, .1, .3))
     over(cr, kv, t, lambda x, y: (x * W, y * H), H); label(cr, 'MAP', kv.get('lab', 'routes approximate'), on(t, .15))
 
@@ -400,7 +400,9 @@ def guess(cr, t, d, kv):
     else: ground(cr); grid(cr)
     I = [q.rpartition('@') for q in kv['i'].split('|')]; C = [float(v) for v in kv.get('ck', '').split(',')] if kv.get('ck') else []; n = len(I); w = (W - 200 - (n - 1) * 40) / n; cr.save(); zoomed(cr, t, d, .02); 'ask' in kv and (lambda q: put(cr, q[0], W / 2, 220, 92, BOLD, WHITE, on(t, float(q[2] or .2)), 'c', sh=.9))(kv['ask'].partition('@'))
     for i, (s, _, w0) in enumerate(I):
-        e = out(seg(t, float(w0), float(w0) + .45)); x = 100 + i * (w + 40); y = 320; hit = i < len(C) and t > C[i]; c = (BLUE, GOLD, hexc('#C9D4DC'), RED)[i]
+        q_ = on(t, .5 + i * .18, .3) * (1 - on(t, float(w0), .2)) if float(w0) > 1 else 0; x = 100 + i * (w + 40); y = 320
+        if q_ > 0: rrect(cr, x, y, w, 430, 18); cr.set_source_rgba(*NIGHT, .7 * q_); cr.fill_preserve(); cr.set_line_width(3); cr.set_source_rgba(*GREY, .7 * q_); cr.stroke(); put(cr, '?', x + w / 2, y + 290 + 6 * math.sin(t * 2.4 + i), 210, BOLD, GREY, q_, 'c')
+        e = out(seg(t, float(w0), float(w0) + .45)); hit = i < len(C) and t > C[i]; c = (BLUE, GOLD, hexc('#C9D4DC'), RED)[i]
         if e <= 0: continue
         cr.save(); cr.translate(0, 60 * (1 - e)); rrect(cr, x, y, w, 430, 18); cr.set_source_rgba(*NIGHT, .82 * e); cr.fill_preserve(); cr.set_line_width(7 if hit else 3); cr.set_source_rgba(*c, e); cr.stroke(); L = s.split('^'); sz = min(128, (w - 50) / max(1, wid(cr, L[0], 100)) * 100); put(cr, L[0], x + w / 2, y + 190, sz, BOLD, c, e, 'c'); [put(cr, l, x + w / 2, y + 268 + j * 54, min(46, (w - 40) / max(1, wid(cr, l, 46, MED)) * 46), MED, WHITE, e, 'c') for j, l in enumerate(L[1:])]
         if i < len(C): f = ease(seg(t, C[i], C[i] + .35)); cr.set_line_width(20); cr.set_line_cap(cairo.LINE_CAP_ROUND); cr.set_line_join(cairo.LINE_JOIN_ROUND); cr.set_source_rgba(*WHITE, min(1, f * 3)); cr.move_to(x + w / 2 - 50, y + 366); f > 0 and (cr.line_to(x + w / 2 - 50 + 36 * min(1, f * 2.5), y + 366 + 36 * min(1, f * 2.5)), f > .4 and cr.line_to(x + w / 2 - 14 + 72 * (f - .4) / .6, y + 402 - 86 * (f - .4) / .6), cr.stroke()); cr.new_path()

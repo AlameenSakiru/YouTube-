@@ -46,9 +46,9 @@ G|-|empty and they had orders|map; v=erie@0|route@2.2; spots=buf,Buffalo,.1|tac,
 G|-|for the morrell it was|map; v=erie; ways=lake1:m:.3-4.5|lake1:t:~the_townsend-9:0-.5:12; spots=buf,Buffalo,.1,-10,-44|det,Detroit,1,-30,16
 G|-|if you have our wall|atlas; cam=.5,.5,1.06|.68,.70,.52@~follow+1|.62,.685,.42@~the_map_and; way=.806/.731,.74/.765,.66/.82,.585/.858,.568/.84,.565/.81,.571/.79,.592/.765,.604/.74,.607/.715,.62/.66,.612/.62,.5965/.59@~with_a_finger-~lake_huron+.5; qr=~the_map_and
 G|-|they had water in their|pic; file=022; z=1.04>1.14
-G|-|at noon on monday the|map; v=huron; ways=up:m:0-.1:0-.03|up:t:0-.1:0-.0:12; wind=315@~northwest-99; tm=12:00; spots=port,Port Huron,.2,30,30; lab=forecast at noon, 28 November
-G|-|in a northwest wind a|map; v=huron; ways=up:m:0-4:.03-.30|up:t:0-4:0-.14:12; wind=315@0; spots=port,Port Huron,.1,30,30; lab=the land keeps the wind off
-G|-|in a north wind she|map; v=huron; ways=up:m:0-4:.30-.45|up:t:0-4:.14-.26:12; wind=180@0; lab=the whole length of the lake
+G|-|at noon on monday the|map; v=huron; ways=up:m:0-.1:0-.03|up:t:0-.1:0-.0:12; wind=315@~northwest-99; tm=12:00; spots=port,Port Huron,.2,30,30; lab=forecast at noon, 28 November; cap=forecast: northwest wind@~northwest@tl*84
+G|-|in a northwest wind a|map; v=huron; ways=up:m:0-4:.03-.30|up:t:0-4:0-.14:12; wind=315@0; spots=port,Port Huron,.1,30,30; lab=routes approximate; cap=the land is a shelter@~the_land@tl*84
+G|-|in a north wind she|map; v=huron; ways=up:m:0-4:.30-.45|up:t:0-4:.14-.26:12; wind=0@0; cap=north wind: no shelter@.4@tl*84/r
 G|-|at six in the evening|duo; l=013; r=023; tm=12:00@0|18:00@1.1; cap=forecast: north@~changed_to@tc*84; cy=330; lx=.5; dim=.85
 
 == 4
@@ -63,9 +63,9 @@ G|-|these waves were two hundred|angle; w=.4; l=~a_ship_of_six
 G|-|if she takes them at|angle; w=-3; l=-3; turn=.5; words=hogging@~hogging|sagging@~sagging|twisting@~twisted
 G|-|so the thing to do|pic; file=028; z=1.04>1.18; snd=water:4@.1
 G|-|but an empty ship stands|pic; file=007; z=1.12>1.26; fx=.45
-G|-|they'd talked about turning back|map; v=thumb2; ways=up:m:0-.1:.78-.80|up:t:0-.1:.55-.57:10; wind=190@0; spots=harb,Harbor Beach,.2,-30,16; cap=turn back?@.3@tr*84; tm=22:30
+G|-|they'd talked about turning back|map; v=thumb2; ways=up:m:0-.1:.78-.80|up:t:0-.1:.55-.57:10; wind=10@0; spots=harb,Harbor Beach,.2,-30,16; cap=turn back?@.3@tr*84; tm=22:30
 G|-|but to turn around a|angle; w=99; l=99; turn=.8; to=88; c=t; words=right across@~right_across|the waves@~right_across+.3
-G|-|up the coast was thunder|map; v=huron; ways=up:m:0-.1:.78-.84|up:t:0-.1:.57-.64:10; spots=tbay,Thunder Bay,.3,-30,16; wind=190@0
+G|-|up the coast was thunder|map; v=huron; ways=up:m:0-.1:.78-.84|up:t:0-.1:.57-.64:10; spots=tbay,Thunder Bay,.3,-30,16; wind=10@0
 G|-|the captain of a third|pic; file=029; z=1.04>1.16; cap=the Benson Ford@~benson@tl*84; snd=horn@.2
 G|-|he heard them on the|duo; l=005; r=006; lz=1.3>1.35; rz=1.25>1.3; line=.2-99
 G|-|at ten to twelve the|duo; l=005; r=006; lz=1.2>1.25; rz=1.1>1.2; tm=23:50; line=.3-~hung_up
@@ -76,7 +76,7 @@ G|-|all that night other ships|pic; file=030; z=1.04>1.18; snd=creak@.5
 G|-|before her captain could turn|pic; file=030; z=1.30>1.42; fx=.45
 G|-|another was spun around at|pic; file=029; z=1.25>1.40; fx=.55
 G|-|a coast guard cutter had|pic; file=031; z=1.04>1.18; snd=knock@1.0|knock@1.5
-G|-|and she couldn't get into|map; v=huron; ways=up:g:0-.1:0-0; spots=harb,Harbor Beach,.1,-30,16|port,Port Huron,~port_huron,-30,16; wind=190@0; lab=where they ran for shelter
+G|-|and she couldn't get into|map; v=huron; ways=up:g:0-.1:0-0; spots=harb,Harbor Beach,.1,-30,16|port,Port Huron,~port_huron,-30,16; wind=10@0; lab=where they ran for shelter
 
 == 5
 G|-|dennis hale had gone to|pic; file=033; z=1.75>1.85; fx=.12; fy=.35; dark=.15; cap=the Morrell^half past nine@.4@tl*84
@@ -100,7 +100,7 @@ G|-|then the back half with|pic; file=037; z=1.30>1.42; fx=.70; snd=creak@.8|boo
 G|-|the bow went down about|pic; file=038; z=1.04>1.16; snd=water:4@.2
 G|-|the stern didn't when he|pic; file=039; z=1.03>1.16
 G|-|with her lights still on|pic; file=039; z=1.30>1.22; fy=.55
-G|-|it turned out later that|map; v=thumb2; ways=up:m:0-.1:.98-1; spots=wreck,the break^about 2 a.m.,.1,34,10,m; cap=about 5 miles apart@~five@tr*84/m; tm=26:00; cy=800
+G|-|it turned out later that|map; v=thumb2@0|break@2.2; ways=up:g:0-.1:.98-1|stern:m:2.3-6.5; spots=wreck,the break^about 2 a.m.,.1,40,60,m; cap=about 5 miles@~five@tr*92/m; lab=distance from a diver's account, direction simplified
 G|-|hale and three other men|pic; file=040; z=1.04>1.18
 G|-|he was wearing a coat|pic; file=040; z=1.25>1.38; fy=.4; dark=.3
 G|-|on wednesday at four in|pic; file=041; z=1.04>1.18; cap=38 hours later@~thirty_eight@bl*100
@@ -141,28 +141,29 @@ G|-|that's both ships if you've|guess; file=009; i=The storm@.1|The steel@.2|Six
 
 == 8
 G|-|there was an argument about|pic; file=055; z=1.04>1.16
-G|-|a man who'd worked on|bars; i=The deck watchman of 1965 said,500,hundreds,m@~hundreds|Dennis Hale said,1000,1000+,t@~a_thousand|The investigators thought,12,a dozen,r@99; lab=LEAKING RIVETS^from the sworn testimony
+G|-|a man who'd worked on|pic; file=016; z=1.30>1.45; fx=.48; fy=.6; cap=1965@~nineteen@tl*120/m
+G|-|and painted circles around hundreds|bars; i=The deck watchman of 1965 said,500,hundreds,m@~hundreds|Dennis Hale said,1000,1000+,t@~a_thousand|The investigators thought,12,a dozen,r@99; lab=LEAKING RIVETS^from the sworn testimony
 G|-|the wheelsman said he'd never|pic; file=055; z=1.3>1.42; fx=.55; cap=the wheelsman: no@.4@tl*92/m
 G|-|the investigators thought that some|bars; i=The deck watchman of 1965 said,500,hundreds,m@-3|Dennis Hale said,1000,1000+,t@-3|The investigators thought,12,a dozen,r@~a_dozen; lab=LEAKING RIVETS^from the sworn testimony
 G|-|then there was the storm|pic; file=028; z=1.10>1.22
 G|-|the morrell had been through|pic; file=056; z=1.04>1.16; cap=November 1958^Lake Superior@~november@tl*84/m; snd=water:4@.2
 G|-|when the wind reached a|pic; file=056; z=1.35>1.5; fx=.4; cap=100 miles an hour@.4@tl*92/m||waves: 25 feet@~twenty_five@bl*92/m; snd=water:4@.1
 G|-|she came home from that|pic; file=056; z=1.25>1.38
-G|-|on the eighteenth the carl|map; v=superior; spots=brad,Carl D. Bradley^18 November 1958,~carl,34,10,r; cap=our film about her: see the card@~we've_made@bl*60; lab=position approximate
+G|-|on the eighteenth the carl|map; v=superior@0|straits@3.5; spots=brad,Carl D. Bradley^18 November 1958,~carl,34,10,r; cap=Our film about her^is linked under this video@~we've_made@bl*76; lab=position approximate
 G|-|and there was her age|pic; file=057; z=1.04>1.18
 G|-|in nineteen oh six that|steel; b=~after_sixty; p=~less_than
 G|-|if somebody guessed that she'd|pic; file=057; z=1.3>1.42; fx=.5; cap=not rust@~wasn't@tl*120/r
 
 == 9
 G|-|those pieces went to a|pic; file=058; z=1.04>1.16; cap=Columbus, Ohio^1967@~columbus@tl*84
-G|-|good steel bends before it|pic; file=059; z=1.05>1.12; cap=bends@~bends@110,820*110/t||snaps@~snap@1180,820*110/m
+G|-|good steel bends before it|pic; file=059; z=1.05>1.12; cap=bends@~bends@110,900*110/t||snaps@~stops_bending@1180,900*110/m
 G|-|taffy does the same thing|pic; file=060; z=1.04>1.16
 G|-|and if you leave it|pic; file=061; z=1.04>1.16; snd=knock@~breaks_like
 G|-|for the morrell's steel that|therm; s=.3; air=~the_air; lake=~the_lake
 G|-|the cold can't have been|pic; file=028; z=1.2>1.3; gain=.9
 G|-|a crack also needs a|pic; file=062; z=1.04>1.22; cap=a notch@~a_notch@tl*110
 G|-|or a dent from an|pic; file=010; z=1.5>1.65; fx=.5; fy=.4
-G|-|they couldn't prove where this|page; file=p39; cam=.50,.56,.96; hl=.265,.5475,.16,.015@.9|.585,.546,.32,.015@~most_likely; rot=.4
+G|-|they couldn't prove where this|page; file=p39; cam=.50,.56,.96; hl=.325,.5475,.10,.015@.9|.585,.546,.32,.015@~most_likely; rot=.4
 G|-|and you'd think that a|pic; file=035; z=1.35>1.5
 G|-|this one went from hole|pic; file=063; z=1.04>1.18; snd=paper@1.5
 G|-|so what was your guess|guess; file=034; i=The storm@.1|The steel@.2|Sixty years^of hard work@.3; ck=~it's_on,99,99; lab=THE OFFICIAL LIST^Safety Board, 1968; ask=So what was your guess?@.1
@@ -208,7 +209,7 @@ G|-|her sister lived long enough|pic; file=069; z=1.06>1.20; fy=.45
 == 12
 G|-|the morrell's stern is still|pic; file=053; z=1.20>1.06; lab=ILLUSTRATION^the wreck, from the divers' report
 G|-|divers who've been inside say|pic; file=072; z=1.04>1.18; cap=Did you work in an engine room?^Tell us what it was like@~if_you_ever@bl*76/m; lab=ILLUSTRATION^the wreck, from a diver's account
-G|-|she came to rest pointing|map; v=thumb2; ways=up:m:0-.1:.99-1; spots=wreck,the Morrell,.1,34,10,m; lab=position approximate
+G|-|she came to rest pointing|map; v=thumb2@0|break@4; ways=up:m:0-.1:.99-1; spots=wreck,the Morrell,.1,50,70,m; cap=course: a little west of north@~a_little@tl*84/m; lab=position approximate
 G|-|so she hadn't turned very|pic; file=053; z=1.25>1.45; fx=.6; lab=ILLUSTRATION^the wreck, from the divers' report
 G|-|she was half a ship|pic; file=073; z=1.02>1.20; snd=horn@6.5
 G|-|minnesota|end; n1=New Cars Are Still Inside^this Lake Michigan shipwreck; n2=The Shipwreck That Proved^Two Survivors Right
