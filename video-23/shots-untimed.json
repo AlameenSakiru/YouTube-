@@ -124,7 +124,7 @@
   "kind": "G",
   "style": "-",
   "cue": "at a quarter to two",
-  "desc": "duo; l=001; r=008; lz=1.25>1.3; rz=1.05>1.14; rx=.5; tm=24:15@0|25:45@1.6|27:45@~quarter_to#2+1.0; line=1.3-99; dead=2.0; from=r; off=1.5; lc=no answer@~nobody_answered",
+  "desc": "duo; l=001; r=008; lz=1.25>1.3; rz=1.05>1.14; tm=24:15@0|25:45@1.6|27:45@~quarter_to#2+1.0; line=1.3-99; dead=2.0; from=r; off=1.5; lc=no answer@~nobody_answered",
   "optional": false,
   "gid": "G13",
   "word": 180
@@ -144,7 +144,7 @@
   "kind": "G",
   "style": "-",
   "cue": "the townsend came through that",
-  "desc": "pic; file=009; z=1.04>1.22; cap=the day after^a crack in her deck@~the_day@bl*92; ring=.5,.52,.16@~crack",
+  "desc": "pic; file=009; z=1.04>1.22; cap=the day after^a crack in her deck@~the_day@bl*92; ring=.445,.56,.17@~crack",
   "optional": false,
   "gid": "G15",
   "word": 219
@@ -694,7 +694,7 @@
   "kind": "G",
   "style": "-",
   "cue": "dennis hale had gone to",
-  "desc": "pic; file=033; z=1.5>1.6; fx=.35; fy=.5; dark=.35; cap=the Morrell^half past nine@.4@tl*84",
+  "desc": "pic; file=033; z=1.75>1.85; fx=.12; fy=.35; dark=.15; cap=the Morrell^half past nine@.4@tl*84",
   "optional": false,
   "gid": "G70",
   "word": 0
@@ -714,7 +714,7 @@
   "kind": "G",
   "style": "-",
   "cue": "around two o'clock he was",
-  "desc": "duo; l=033; r=002; lz=1.15>1.2; rz=1.1>1.2; tm=24:15@0|26:00@1.0; snd=boom@~loud_bang",
+  "desc": "duo; l=033; r=002; lz=1.5>1.6; ly=.2; rz=1.1>1.2; tm=24:15@0|26:00@1.0; snd=boom@~loud_bang",
   "optional": false,
   "gid": "G72",
   "word": 20
@@ -724,7 +724,7 @@
   "kind": "G",
   "style": "-",
   "cue": "a few minutes later there",
-  "desc": "pic; file=033; z=1.05>1.22; snd=boom@.9|knock@1.9",
+  "desc": "pic; file=033; z=1.75>1.95; fx=.30; fy=.14; snd=boom@.9|knock@1.9",
   "optional": false,
   "gid": "G73",
   "word": 31
@@ -734,7 +734,7 @@
   "kind": "G",
   "style": "-",
   "cue": "he tried the lamp over",
-  "desc": "pic; file=033; z=1.55>1.65; fx=.35; fy=.35; snd=click@1.0|click@1.5",
+  "desc": "pic; file=033; z=2.1>2.3; fx=.22; fy=.20; snd=click@1.0|click@1.5",
   "optional": false,
   "gid": "G74",
   "word": 46
@@ -744,7 +744,7 @@
   "kind": "G",
   "style": "-",
   "cue": "he grabbed his life jacket",
-  "desc": "pic; file=034; z=1.40>1.28; fy=.75; fx=.5",
+  "desc": "pic; file=034; z=1.9>1.8; fy=.95; fx=.3",
   "optional": false,
   "gid": "G75",
   "word": 62
@@ -754,7 +754,7 @@
   "kind": "G",
   "style": "-",
   "cue": "at the other end all",
-  "desc": "pic; file=034; z=1.55>1.65; fy=.30; fx=.5",
+  "desc": "pic; file=034; z=1.75>1.9; fy=.15; fx=.66",
   "optional": false,
   "gid": "G76",
   "word": 79
@@ -764,7 +764,7 @@
   "kind": "G",
   "style": "-",
   "cue": "and the middle of the",
-  "desc": "pic; file=034; z=1.20>1.02; snd=creak@.6",
+  "desc": "pic; file=034; z=1.45>1.15; fx=.55; fy=.3; snd=creak@.6",
   "optional": false,
   "gid": "G77",
   "word": 88
@@ -774,7 +774,7 @@
   "kind": "G",
   "style": "-",
   "cue": "he ran back for his",
-  "desc": "pic; file=033; z=1.35>1.5; fx=.6; fy=.6; dark=.25",
+  "desc": "pic; file=033; z=1.8>1.95; fx=.72; fy=.35",
   "optional": false,
   "gid": "G78",
   "word": 106
@@ -814,7 +814,7 @@
   "kind": "G",
   "style": "-",
   "cue": "so the men at the",
-  "desc": "pic; file=036; z=1.04>1.10; dark=.15",
+  "desc": "pic; file=036; z=1.04>1.10",
   "optional": false,
   "gid": "G82",
   "word": 212
@@ -864,7 +864,7 @@
   "kind": "G",
   "style": "-",
   "cue": "then the back half with",
-  "desc": "pic; file=037; z=1.04>1.18; snd=creak@.8|boom@2.2",
+  "desc": "pic; file=037; z=1.30>1.42; fx=.70; snd=creak@.8|boom@2.2",
   "optional": false,
   "gid": "G87",
   "word": 286
@@ -934,7 +934,7 @@
   "kind": "G",
   "style": "-",
   "cue": "on wednesday at four in",
-  "desc": "pic; file=041; z=1.04>1.18; cap=38 hours later@~thirty_eight@tl*100",
+  "desc": "pic; file=041; z=1.04>1.18; cap=38 hours later@~thirty_eight@bl*100",
   "optional": false,
   "gid": "G94",
   "word": 409
@@ -1104,7 +1104,7 @@
   "kind": "G",
   "style": "-",
   "cue": "it had come from underneath",
-  "desc": "pic; file=009; z=1.25>1.40; ring=.5,.52,.16@.6",
+  "desc": "pic; file=009; z=1.25>1.40; fx=.45; fy=.45; ring=.44,.40,.10@.6",
   "optional": false,
   "gid": "G111",
   "word": 69

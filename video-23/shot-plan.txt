@@ -14,9 +14,9 @@ G|-|he had a good reason|pic; file=007; z=1.03>1.16; snd=water:4@.2
 G|-|and he was trying to get|pic; file=028; z=1.10>1.20
 G|-|he managed it at a|duo; l=005; r=006; tm=23:50@0|24:15@~quarter_past; line=~quarter_past+.4-99; from=r; rc=calls back@~he_called_the
 G|-|they didn't talk for long|duo; l=001; r=007; lz=1.15>1.25; rz=1.1>1.18; tm=24:15; snd=water:4@.1
-G|-|at a quarter to two|duo; l=001; r=008; lz=1.25>1.3; rz=1.05>1.14; rx=.5; tm=24:15@0|25:45@1.6|27:45@~quarter_to#2+1.0; line=1.3-99; dead=2.0; from=r; off=1.5; lc=no answer@~nobody_answered
+G|-|at a quarter to two|duo; l=001; r=008; lz=1.25>1.3; rz=1.05>1.14; tm=24:15@0|25:45@1.6|27:45@~quarter_to#2+1.0; line=1.3-99; dead=2.0; from=r; off=1.5; lc=no answer@~nobody_answered
 G|-|the two of them had|pic; file=020; z=1.04>1.16; cap=launched 4 days apart^August 1906@~four_days@bl*92
-G|-|the townsend came through that|pic; file=009; z=1.04>1.22; cap=the day after^a crack in her deck@~the_day@bl*92; ring=.5,.52,.16@~crack
+G|-|the townsend came through that|pic; file=009; z=1.04>1.22; cap=the day after^a crack in her deck@~the_day@bl*92; ring=.445,.56,.17@~crack
 G|-|one hatch away from the|deck; nums=0; t=-3; m=.4; x=.9
 G|-|so why both of them|guess; file=003; i=The storm@~the_storm|The steel@~the_steel|Sixty years^of hard work@~sixty_years; ask=Why both of them?@.1; foot=One word in the comments is enough@~one_word
 G|-|for the first ship there's|pic; file=059; z=1.04>1.16; cap=the Morrell^there is an answer@.3@tl*84/m
@@ -79,31 +79,31 @@ G|-|a coast guard cutter had|pic; file=031; z=1.04>1.18; snd=knock@1.0|knock@1.5
 G|-|and she couldn't get into|map; v=huron; ways=up:g:0-.1:0-0; spots=harb,Harbor Beach,.1,-30,16|port,Port Huron,~port_huron,-30,16; wind=190@0; lab=where they ran for shelter
 
 == 5
-G|-|dennis hale had gone to|pic; file=033; z=1.5>1.6; fx=.35; fy=.5; dark=.35; cap=the Morrell^half past nine@.4@tl*84
+G|-|dennis hale had gone to|pic; file=033; z=1.75>1.85; fx=.12; fy=.35; dark=.15; cap=the Morrell^half past nine@.4@tl*84
 G|-|he could hear the anchors|pic; file=032; z=1.04>1.18; snd=knock@.6|knock@1.5
-G|-|around two o'clock he was|duo; l=033; r=002; lz=1.15>1.2; rz=1.1>1.2; tm=24:15@0|26:00@1.0; snd=boom@~loud_bang
-G|-|a few minutes later there|pic; file=033; z=1.05>1.22; snd=boom@.9|knock@1.9
-G|-|he tried the lamp over|pic; file=033; z=1.55>1.65; fx=.35; fy=.35; snd=click@1.0|click@1.5
-G|-|he grabbed his life jacket|pic; file=034; z=1.40>1.28; fy=.75; fx=.5
-G|-|at the other end all|pic; file=034; z=1.55>1.65; fy=.30; fx=.5
-G|-|and the middle of the|pic; file=034; z=1.20>1.02; snd=creak@.6
-G|-|he ran back for his|pic; file=033; z=1.35>1.5; fx=.6; fy=.6; dark=.25
+G|-|around two o'clock he was|duo; l=033; r=002; lz=1.5>1.6; ly=.2; rz=1.1>1.2; tm=24:15@0|26:00@1.0; snd=boom@~loud_bang
+G|-|a few minutes later there|pic; file=033; z=1.75>1.95; fx=.30; fy=.14; snd=boom@.9|knock@1.9
+G|-|he tried the lamp over|pic; file=033; z=2.1>2.3; fx=.22; fy=.20; snd=click@1.0|click@1.5
+G|-|he grabbed his life jacket|pic; file=034; z=1.9>1.8; fy=.95; fx=.3
+G|-|at the other end all|pic; file=034; z=1.75>1.9; fy=.15; fx=.66
+G|-|and the middle of the|pic; file=034; z=1.45>1.15; fx=.55; fy=.3; snd=creak@.6
+G|-|he ran back for his|pic; file=033; z=1.8>1.95; fx=.72; fy=.35
 G|-|as hale saw it the|deck; m=~at_the_edge; t=999; nums=0
 G|-|he could hear metal cracking|pic; file=035; z=1.04>1.20; snd=creak@.3|creak@1.8
 G|-|that was the side where|ship; show=cables@-3|break@~deck_opened|dark@~the_lights
-G|-|so the men at the|pic; file=036; z=1.04>1.10; dark=.15
+G|-|so the men at the|pic; file=036; z=1.04>1.10
 G|-|why she hadn't answered the|duo; l=038; r=008; tm=25:45; line=.3-99; dead=.9; from=r
 G|-|both lifeboats were on the|pic; file=014; z=1.04>1.14
 G|-|at the front they had|pic; file=036; z=1.12>1.28
 G|-|hale thought it took about|pic; file=003; z=1.10>1.24; cap=about 8 minutes@~eight@tl*84; snd=creak@1.5
-G|-|then the back half with|pic; file=037; z=1.04>1.18; snd=creak@.8|boom@2.2
+G|-|then the back half with|pic; file=037; z=1.30>1.42; fx=.70; snd=creak@.8|boom@2.2
 G|-|the bow went down about|pic; file=038; z=1.04>1.16; snd=water:4@.2
 G|-|the stern didn't when he|pic; file=039; z=1.03>1.16
 G|-|with her lights still on|pic; file=039; z=1.30>1.22; fy=.55
 G|-|it turned out later that|map; v=thumb2; ways=up:m:0-.1:.98-1; spots=wreck,the break^about 2 a.m.,.1,34,10,m; cap=about 5 miles apart@~five@tr*84/m; tm=26:00; cy=800
 G|-|hale and three other men|pic; file=040; z=1.04>1.18
 G|-|he was wearing a coat|pic; file=040; z=1.25>1.38; fy=.4; dark=.3
-G|-|on wednesday at four in|pic; file=041; z=1.04>1.18; cap=38 hours later@~thirty_eight@tl*100
+G|-|on wednesday at four in|pic; file=041; z=1.04>1.18; cap=38 hours later@~thirty_eight@bl*100
 G|-|there had been twenty nine|pic; file=041; z=1.25>1.36; fx=.4; dark=.35; cap=29 people^1 lived@.3@bl*100
 
 == 6
@@ -124,7 +124,7 @@ G|-|until that moment he hadn't|pic; file=046; z=1.35>1.50
 G|-|a coast guard inspector came|pic; file=047; z=1.04>1.16; cap=13 inches@~thirteen@tl*110
 G|-|at its widest it was|pic; file=048; z=1.04>1.18; cap=1/8 inch@~eighth@tl*110
 G|-|the broken edge had a|pic; file=049; z=1.04>1.18
-G|-|it had come from underneath|pic; file=009; z=1.25>1.40; ring=.5,.52,.16@.6
+G|-|it had come from underneath|pic; file=009; z=1.25>1.40; fx=.45; fy=.45; ring=.44,.40,.10@.6
 G|-|then he went through the|pic; file=015; z=1.04>1.16; gain=.95
 G|-|and an old crack about|pic; file=015; z=1.35>1.5; fx=.4
 G|-|apart from that the report|page; file=p36; cam=.50,.29,.95; hl=.594,.248,.122,.016@~surprisingly|.345,.313,.565,.016@~nothing_that; rot=.4

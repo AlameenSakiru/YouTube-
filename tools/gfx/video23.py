@@ -54,10 +54,18 @@ def tone(f):
     return TONE.get(f[:3], 'n')
 
 
+def lift(im):
+    """Dark pictures a little brighter, for phones: the darker, the more; the black stays black."""
+    m = float(im.mean()); g = min(1.0, max(.74, .74 + (m - 24) / 110)); x = np.arange(256) / 255; return cv2.LUT(im, np.clip(255 * (x ** g * .96 + x * .04), 0, 255).astype(np.uint8))
+
+
+FOC = {'001': (.24, .5), '002': (.76, .5), '003': (.50, .5), '004': (.66, .5), '005': (.72, .5), '006': (.24, .5), '007': (.27, .5), '008': (.60, .5), '009': (.45, .5), '010': (.20, .5), '013': (.42, .5), '023': (.78, .5), '028': (.53, .5), '033': (.24, .3), '038': (.52, .5), '043': (.36, .5), '053': (.42, .5), '057': (.62, .5), '066': (.5, .5), '068': (.72, .5), '071': (.36, .5)}    # the important place of a picture in a half screen
+
+
 @functools.lru_cache(12)
 def picture(f):
     p = path_of(f)
-    if os.path.exists(os.path.join(ROOT, p)): return load(p)
+    if os.path.exists(os.path.join(ROOT, p)): return lift(load(p)) if re.fullmatch(r'\d{3}[a-z]?', f) else load(p)
     c = {'m': (38, 62, 92), 't': (104, 74, 30), 'n': (70, 76, 82)}[tone(f)]; im = np.full((768, 1376, 3), c, np.uint8); y, x = np.mgrid[0:768, 0:1376]; im = (im * (.6 + .8 * (y / 768))[..., None]).clip(0, 255).astype(np.uint8); cv2.putText(im, f, (560, 410), 0, 3.4, (235, 235, 235), 7, cv2.LINE_AA); return im
 
 
@@ -100,7 +108,7 @@ def caption(cr, s, pos, size, t, t0, c, t1=99):
     a = on(t, t0, .25) * (1 - on(t, t1, .3)); e = out(seg(t, t0, t0 + .45))
     if a <= 0: return
     L = s.split('^'); small = size * .48; big = [l for l in L]; w = max(wid(cr, l, size if i == 0 else small, BOLD if i == 0 else MED) for i, l in enumerate(L)); h = size * .80 + (len(L) - 1) * small * 1.28; X, Y = POS[pos] if pos in POS else (float(pos.split(',')[0]), float(pos.split(',')[1])); X = (W - w) / 2 if X is None else X
-    cr.save(); cr.rectangle(X - 30, Y - size * .76, 9, (h + 6) * e); cr.set_source_rgba(*c, a); cr.fill(); cr.translate(-34 * (1 - e), 0); yy = Y
+    cr.save(); cr.save(); cr.translate(X + w / 2, Y - size * .3 + h * .30); cr.scale(w * .62 + 90, h * .75 + 70); g_ = cairo.RadialGradient(0, 0, 0, 0, 0, 1); [g_.add_color_stop_rgba(q, *NIGHT, .50 * a * (1 - q) ** 1.3) for q in (0, .25, .5, .75, 1)]; cr.set_source(g_); cr.arc(0, 0, 1, 0, 7); cr.fill(); cr.restore(); cr.rectangle(X - 30, Y - size * .76, 9, (h + 6) * e); cr.set_source_rgba(*c, a); cr.fill(); cr.translate(-34 * (1 - e), 0); yy = Y
     for i, l in enumerate(L): put(cr, l, X, yy, size if i == 0 else small, BOLD if i == 0 else MED, WHITE, a, sh=.95); yy += small * 1.28 + (size * .06 if i == 0 else 0)
     cr.restore()
 
@@ -170,7 +178,7 @@ def duo(cr, t, d, kv):
     """l, r = picture files; lz, lx, ly, rz, rx, ry their cameras; tm = the clock; line = a-b radio between them, dead = from then nobody answers; off = the left goes dark; lc, rc = words under each ship."""
     hw = W // 2; e = out(seg(t, 0, .6)) if 'slide' in kv else 1; off = on(t, fl(kv, 'off', 999), 1.2); k0 = fl(kv, 'dim', 1)
     for side, x in (('l', 0), ('r', hw)):
-        f = kv[side]; im, _, _ = cam(picture(f), t, d, gt(kv.get(side + 'z', '1.06>1.16')), gt(kv.get(side + 'x', .5)), gt(kv.get(side + 'y', .5)), hw, H); im = cv2.multiply(im, vignette(hw, H), dtype=cv2.CV_8U); g = k0 * ((1 - .93 * off) if side == 'l' else 1); im = cv2.convertScaleAbs(im, alpha=g) if g < 1 else im; blit(cr, im, x - hw * (1 - e) if side == 'l' else x + hw * (1 - e), 0)
+        f = kv[side]; im, _, _ = cam(picture(f), t, d, gt(kv.get(side + 'z', '1.06>1.16')), gt(kv.get(side + 'x', FOC.get(f, (.5, .5))[0])), gt(kv.get(side + 'y', .5)), hw, H); im = cv2.multiply(im, vignette(hw, H), dtype=cv2.CV_8U); g = k0 * ((1 - .93 * off) if side == 'l' else 1); im = cv2.convertScaleAbs(im, alpha=g) if g < 1 else im; blit(cr, im, x - hw * (1 - e) if side == 'l' else x + hw * (1 - e), 0)
     cr.rectangle(hw - 4, 0, 8, H); cr.set_source_rgb(*NIGHT); cr.fill()
     for side, x, n, c in (('l', hw / 2, 'Morrell', BLUE), ('r', hw * 1.5, 'Townsend', GOLD)):
         a = on(t, .2); q = kv.get(side + 'n', n); w = wid(cr, q, 62) + 60; y = 940; rrect(cr, x - w / 2, y - 56, w, 78, 39); cr.set_source_rgba(*(mix(c, GREY, off * .8) if side == 'l' else c), a); cr.fill(); put(cr, q, x, y + 2, 62, BOLD, INK, a, 'c')
@@ -457,7 +465,7 @@ def card(cr, t, d, kv):
     n = int(kv['n']); L, R, tm = {2: ('010', '009', '7:05'), 3: ('020', '021', '12:00'), 4: ('001', '028', '20:28'), 5: ('033', '023', '24:55'), 6: ('040', '043', '12:15'), 7: ('053', '047', '9:00'), 8: ('055', '058', '9:00'), 9: ('057', '059', '9:00'), 10: ('056', '066', '9:00'), 11: ('034', '068', '17:00'), 12: ('071', '072', '12:00')}[n]
     if not NAMES: NAMES.update({i + 1: s['title'] for i, s in enumerate(json.load(open(os.path.join(V23, 'voiceover-sections.json'), encoding='utf8'))['sections'])})
     hw = W // 2; e = out(seg(t, 0, .55))
-    for f, x, s_ in ((L, 0, -1), (R, hw, 1)): im, _, _ = cam(picture(f), t, max(d, 1), (1.1, 1.18), (.5,), (.5,), hw, H); blit(cr, cv2.convertScaleAbs(cv2.GaussianBlur(im, (0, 0), 4), alpha=.40), x + s_ * 120 * (1 - e), 0)
+    for f, x, s_ in ((L, 0, -1), (R, hw, 1)): im, _, _ = cam(picture(f), t, max(d, 1), (1.1, 1.18), (FOC.get(f, (.5, .5))[0],), (.5,), hw, H); blit(cr, cv2.convertScaleAbs(cv2.GaussianBlur(im, (0, 0), 4), alpha=.40), x + s_ * 120 * (1 - e), 0)
     cr.rectangle(hw - 3, 0, 6, H); cr.set_source_rgba(*WHITE, .25); cr.fill(); sz = min(190, 1560 / max(1, wid(cr, NAMES[n], 100)) * 100); a = on(t, .15, .35); w = put(cr, NAMES[n], W / 2, 600, sz, BOLD, WHITE, a, 'c', sh=.95); q = ease(seg(t, .25, .9)); cr.rectangle(W / 2 - w / 2 * q, 660, w / 2 * q, 10); cr.set_source_rgba(*BLUE, a); cr.fill(); cr.rectangle(W / 2, 660, w / 2 * q, 10); cr.set_source_rgba(*GOLD, a); cr.fill()
 
 
