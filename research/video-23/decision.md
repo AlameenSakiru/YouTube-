@@ -1,6 +1,6 @@
 # Video 23: what to make next
 
-2 January 2027, 06:45 to 08:30 UTC. The owner: "do a new research, a very deep research for video 23". **Status: the owner said yes to a ship trapped in the ice (2 January, evening); which ship: the *Michigan* of 1885, unless the owner objects.**
+2 January 2027, 06:45 to 08:30 UTC. The owner: "do a new research, a very deep research for video 23". **Status (2 January, 19:00 UTC): the sister ships, see the last section. The *Michigan* moves to 9 February, the anniversary.**
 
 ## The pick: the steamer *Michigan*, trapped in the ice of Lake Michigan (9 February to 19 March 1885)
 
@@ -143,3 +143,24 @@ File: `owner/Video-23-Research.html`. Title: "The Daniel J. Morrell Broke in Two
 - **"Why" + a Great Lakes freighter is strong:** 25 films of the last five weeks, middle 1,558, 8 over 10,000, 4 over 50,000. But those winners are about the state of a ship (not sailed since 1981, cracked open, parked since 2009).
 - **The closest films, an icebreaker and a stuck ship, all failed:** "Why Couldn't This Icebreaker Reach 19 Stuck Ships?" 10 views, "Why an Icebreaker Raced Past a Trapped Freighter" 84, "Why Did the Rescue Icebreaker Sail Right Past the Stuck Ship?" 295, "How an Icebreaker Opened a Route for a 650-Foot Freighter" 467, "Why 19 Great Lakes Ships Had to Wait for Days" 2,803.
 - **Advice:** the *Michigan* stays video 23, the *Anderson* is a part of it. A "Why" film about a freighter is a good candidate for video 24 or 25.
+
+## FINAL, 2 January, about 19:00 UTC: two sister ships (the owner's research) with the title pattern that works
+
+The owner: "work on the research from other tool and not be specified on this, we are working with the best".
+
+**My mistake:** I had judged the *Morrell* by 50 films of the last year, one over 10,000. Nearly all of them carry her name in the title, and the one hit doesn't ("In 1966 a 600-Foot Great Lakes Freighter Snapped in Half at 2 AM", 65,683). Counted again for the last two months:
+
+| Title | Films | Middle | Over 10,000 | Over 50,000 |
+|---|---|---|---|---|
+| A broken Great Lakes ship, **named** | 16 | 60 | 0 | 0 |
+| A broken ship, **not named** (without the salt mine film) | 21 | 132 | 3 | 2 |
+| A ship with her length in feet in the title | 35 | 894 | 9 | 5 |
+| "Why" + a Great Lakes freighter (five weeks) | 25 | 1,558 | 8 | 4 |
+
+- "Why Did This 698-Foot Great Lakes Ship Crack Open on a Calm Morning?" 123,448 in three days; it is about the *Michipicoten*, whose crack is the subject of the week.
+- No film has two broken sisters in the title without their names.
+- **Title:** Why Did Two 600-Foot Great Lakes Sister Ships Break in Half?
+- The documents are public domain, in hand and checked; nobody has to download anything.
+- **Against it:** again an investigation with papers, like 22; and our film 13 (the *Bradley*) has 644 views. So the look and the shape must be different from 22: no court, no jury, no evidence table.
+- The steamer *Michigan* in the ice is kept for the days of the story, 9 February to 19 March. The newspapers can wait until then.
+
