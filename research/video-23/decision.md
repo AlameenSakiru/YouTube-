@@ -109,3 +109,30 @@ File: `owner/Video-23-Research.html`. Title: "The Daniel J. Morrell Broke in Two
 
 **Title, sharper after the owner's wording:** Lake Michigan Trapped a Ship in Ice for 38 Days. How Did All 30 Men Survive? (77 characters, once the newspapers confirm 38 and 30.)
 
+## The title, after a comparison of 211 ice films of the last four months (2 January, evening)
+
+`data/ice-titles-2-jan.csv`. 27 winners (50,000 views and more) against 159 that stayed under 5,000. The list is not a fair sample (half of the searches were sorted by views), but the two groups can be compared.
+
+| In the title | Winners | Losers |
+|---|---|---|
+| A place (Arctic, Antarctic, a lake) | 81% | 51% |
+| Starts with "How" | 40% | 22% |
+| A number of men or people | 44% | 35% |
+| "survive" | 51% | 43% |
+| "trapped", "stuck" | 37% | 34% (no difference) |
+| A length of time | 29% | 27% (no difference) |
+| A question mark | 22% | 18% (no difference) |
+| A famous name (Shackleton, Nansen, *Endurance*) | 14% | 35% |
+| A year | 3% | 9% |
+
+**The pattern of the biggest ones:** "How" + number of men + place + **one strange thing that you can see**: "How 22 Men Survived an Antarctic Winter Under Two Upside-Down Boats" 1,470,844; "How 2 Men Survived an Arctic Winter Under a Roof of Walrus Skin" 738,459; "How 2 Men Survived an Arctic Winter in a Stone Hole Eating Only Polar Bear" 440,794; "How 13 Men Stayed Warm for 3 Years Inside a Ship Frozen in Arctic Ice" 700,711.
+
+**A title alone doesn't do it:** "How 13 Men Stayed Warm for 3 Years in a Ship Frozen on Purpose" has 679 views, the same story and nearly the same words as the film with 700,711. What is missing in it is the place.
+
+**Our strange thing:** they walked home from a ship in the middle of Lake Michigan.
+
+- **Title:** How 30 Men Walked Home From a Ship Trapped in Lake Michigan's Ice (65 characters)
+- **B for the A/B test:** Lake Michigan Trapped a Ship in Ice for 38 Days. How Did All 30 Men Survive?
+- To confirm in the papers of 1885: 30 men; that all of them came ashore on foot (George Sheldon's last trip was partly by yawl).
+- It fits the thumbnail: the line of footprints leading away from the ship.
+
