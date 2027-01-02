@@ -19,7 +19,7 @@ Source A: U.S. Coast Guard Marine Board, Commandant's action, National Transport
 | 35 | 2 December: 13 inches of visible crack, at most 1/8 inch open; it began somewhere beneath the hatch coaming |
 | 36 | "surprisingly good" metal; nothing found that explains the crack; certificate withdrawn; she may only be towed, without a crew |
 | 36, 37 | Navy planes find the wreck by magnetism; divers and television from the cutter *Bramble* in January 1967; the break at frame 107, hatch 11, **one hatch from the sister's crack** |
-| 38 | The steel turns brittle below 50°F in the test; the water had 33°F (39) |
+| 38 | The steel turns brittle below 50°F in the test; the AIR had 33°F, the lake 44 to 47°F (17) |
 | 39 | "The exact location of the initiation of the fracture ... is unknown"; most probable at hatch 11, starboard |
 | 5, 6 | February 1968, the Safety Board: the sister "was fractured in the same manner, but to a lesser degree"; "a similar tragedy may occur" |
 | 8 | Sixteen ships examined, two in need of repair; one "remains in a laid-up status" |

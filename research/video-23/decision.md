@@ -144,7 +144,7 @@ File: `owner/Video-23-Research.html`. Title: "The Daniel J. Morrell Broke in Two
 - **The closest films, an icebreaker and a stuck ship, all failed:** "Why Couldn't This Icebreaker Reach 19 Stuck Ships?" 10 views, "Why an Icebreaker Raced Past a Trapped Freighter" 84, "Why Did the Rescue Icebreaker Sail Right Past the Stuck Ship?" 295, "How an Icebreaker Opened a Route for a 650-Foot Freighter" 467, "Why 19 Great Lakes Ships Had to Wait for Days" 2,803.
 - **Advice:** the *Michigan* stays video 23, the *Anderson* is a part of it. A "Why" film about a freighter is a good candidate for video 24 or 25.
 
-## FINAL, 2 January, about 19:00 UTC: two sister ships (the owner's research) with the title pattern that works
+## FINAL (the owner said yes, 2 January, evening; title without "Both"; thumbnail words 1966 and 1968): two sister ships (the owner's research) with the title pattern that works
 
 The owner: "work on the research from other tool and not be specified on this, we are working with the best".
 
