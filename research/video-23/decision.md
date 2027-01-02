@@ -1,0 +1,87 @@
+# Video 23: what to make next
+
+2 January 2027, 06:45 to 08:30 UTC. The owner: "do a new research, a very deep research for video 23". **Status: proposed, waiting for the owner's yes.**
+
+## The pick: the steamer *Michigan*, trapped in the ice of Lake Michigan (9 February to 19 March 1885)
+
+- **Title:** How 30 Men Survived 38 Days Trapped in Lake Michigan's Ice
+- **Second title for the A/B test:** Trapped in Lake Michigan's Ice for 38 Days. One Man Walked Out for Tobacco, and Came Back
+- **Thumbnail, a new format:** seen from high above, a small black steamship alone in endless white ice, one thin line of footprints leading away; a small red label DAY 38, nothing else. Nearly all our pictures are dark; this one is white.
+
+**The story in short.** An iron passenger steamer leaves Grand Haven to help another ship that is stuck in the ice, and gets stuck herself. After a week there isn't enough food for everybody, and seventeen men walk ten hours to the shore at about ten below zero. The porter, George Sheldon, walks to the shore, too, and comes back the next day with cigars, tobacco and newspapers for the others. He does it again, with letters. Meanwhile the whole ice field drifts, with the ship in it, up and down the coast; people on the farms watch her pass. On 19 March the ice crushes her. The crew drags a boat four miles over the ice to a tug that is stuck as well, and days later they walk home. Nobody died. The wreck was found on 11 June 2005, upright, 275 feet down. Thirty years later the same thing happened to Shackleton's *Endurance*, and the whole world knows that story.
+
+## Why this one: numbers of today
+
+1,494 films collected this morning (`data/films-2-jan.csv`); 766 of them long films, 1 to 35 days old. The queries sorted by views make all the shares too high, but they can be compared with each other.
+
+| Subject | Films | Middle views | Over 10,000 | Over 50,000 |
+|---|---|---|---|---|
+| The *Fitzgerald* | 43 | 1,285 | 37% | 18% |
+| Cars or trains in a wreck | 15 | 1,147 | 40% | 6% |
+| A Great Lakes freighter today, parked, idle | 18 | 2,067 | 33% | 11% |
+| Geography of the lakes (no big city, most feared) | 53 | 484 | 30% | 16% |
+| How a freighter works, life of the crew | 16 | 1,835 | 25% | 25% |
+| **A ship in the ice** | 138 | 114 | 23% | **14%** |
+| Bottom of the lake, hidden | 72 | 379 | 23% | 15% |
+| One Great Lakes wreck | 69 | 96 | 14% | 5% |
+| Planes in a lake | 14 | 205 | 7% | 7% |
+
+- Ice hits of the last weeks: "3 Years Trapped in Arctic Ice. How Did 13 Men Survive Aboard the Fram?" 821,627 in two weeks; "How 13 Men Stayed Warm for 3 Years Inside a Ship Frozen in Arctic Ice" 695,824 in two weeks; "Trapped in Arctic Ice for 3 Years" 436,827 in six days. On the lakes: "How They Actually Keep a Great Lakes Freighter From Freezing All Winter" 76,289 in two days.
+- **Misses:** without the sorting by views, 116 ice films of the last month have a middle of 30 views and 7 over 10,000. Most are tiny new channels telling Shackleton or Nansen again.
+- **Ours:** video 12 (new cars, a frozen lake) has 39,250 views, our third best.
+- **Nobody has this story:** the searches "ss michigan 1885 ice lake michigan", "captain prindiville", "ship crushed by ice lake michigan" bring no film about her. One sleep channel has "24 People Trapped on Lake Michigan With Only 9 Days of Food" (438 views, not checked which ship).
+- It is January: the lakes freeze now, and the days of the story are 9 February to 19 March.
+- It is the opposite of video 22: no court, no insurance, no crime, no papers; an adventure outside, and everybody lives.
+
+## Sources
+
+| Source | State |
+|---|---|
+| Michigan Shipwreck Research Association, the finders (https://www.michiganshipwrecks.org/?p=1711): the whole story day by day, names, the wreck | opened, read |
+| Great Lakes Vessel History (https://www.greatlakesvesselhistory.com/?p=4442): trapped 9 February, crushed 19 March, no lives lost | opened, read |
+| **Holland City News, weekly, 14 February to 4 April 1885** (https://digitalcommons.hope.edu/hcn_1885/, numbers 7 to 14) | listed; the files are behind a check for humans, so **the owner has to download them** |
+| Grand Haven, Chicago and Milwaukee papers, Signal Service weather of February and March 1885 | to look for |
+| Tug *Arctic*: Wisconsin Historical Society, field report 2017 (https://wisconsinshipwrecks.org/Files/2017fieldreport.pdf) | opened, not read in full |
+| *Endurance*: Shackleton's own book *South* (1919), on Project Gutenberg | to open |
+
+**Open points:** 38, 40, 42 or 43 days (9 February to 19 March is 38; home on 23 March is 42); 29 or 30 men; how far the walks were; how cold it was. Every one of them has to be in a paper of 1885 before it is said, and above all before "38 days" stays in the title. The finders' photos of the wreck are not free.
+
+**Real pictures:** the newspaper columns of 1885, photos of her sister ship *Wisconsin* and of the tug *Arctic* (rights to check), NOAA's satellite pictures of the lake under ice, Coast Guard icebreakers, Frank Hurley's photographs of the *Endurance*. Everything else from the owner (Flow).
+
+## Shape (new for us): the walker
+
+The film follows one man. Each part starts with a walk over the ice, and a map shows where the ship has drifted in the meantime. A question for the viewers that everybody can answer: would you have walked, or stayed on the ship?
+
+## Plan B, and a good video 24: the *Francisco Morazan* (South Manitou Island, 29 November 1960)
+
+- **Title:** This Ship Has Been Stuck in Lake Michigan Since 1960. Her Owners Were Never Found
+- A German ship of 1922 with eight names in her life, taken by the British as a war prize in 1945. Her 24-year-old captain was on his first command, his pregnant wife on board. She ran onto an island in a snowstorm, over an older wreck. The crew was taken off by the Coast Guard. The islanders ate her canned chicken, the boys found a cargo of model airplanes. In August 1968 the state sued to have her removed; the next day she burned; the suit was dropped. She still stands there, full of birds. "The owners of the Francisco Morazan could never be found" (National Park Service, https://www.nps.gov/places/000/francisco-morazan.htm).
+- Sources opened: the two Park Service pages, NOAA's Mariners Weather Log of August 2006 (https://vos.noaa.gov/MWL/aug_06/shipwreck.shtml), the Manitou Islands Archives (https://www.manitouislandsarchives.org/newsletters/v1n4.pdf; **half of it is invented dialogue, as the author says himself**), Leelanau Ticker. Free photos and film from the Park Service.
+- Rivals: none this year. The Park Service's own film has 22,798 views in six years.
+- **Why not first:** an old ship, insurers, a lawsuit, "was it on purpose": too close to video 22. And the captain may still be alive, so no name and no suspicion.
+- To check: 28 or 29 November, 12 to 14 men, the lawsuit and the fire in the newspapers of August 1968.
+
+## The long list
+
+| Idea | Why not now |
+|---|---|
+| More than 100 freighters frozen in at the Soo, December 1926 | Spectacular, but no single person to follow; the numbers differ (100, 121, 140); video 12 tells the same week. Could be a part of an ice film |
+| The *John Sherwin*, parked since 1981 | 126,538 in four days for another channel, copies every day; we would be late |
+| What's left inside the *Fitzgerald* | 807,583 for one film, five copies already; we have five *Fitzgerald* films, the last one 295 views |
+| The drained Soo Lock | 20,339 in a day for The Bow Screw yesterday; the same title would be a copy |
+| The front of a freighter as a house (*Benson Ford*) | Made yesterday by Keel & Lantern (247 views); short story |
+| A plane that survived Midway and sank in Lake Michigan | True and good, but none of 7 new films is over 10,000, and Navy subjects are weak for us |
+| Two French minesweepers that vanished in Lake Superior in 1918 | Six new films, all under 300 |
+| The *Daniel J. Morrell* (the back half kept sailing) | About 20 films last year, most under 1,500 |
+| Trains on the bottom (*Milwaukee* 1929, *Marquette & Bessemer No. 2*) | 1,142, 679; one hit of 16,259 |
+| Shipwrecks So ... lists | 1,172,952 for one, but that is another channel's format, and video 21 was our museum |
+| Why Lake Huron has no big city, the most feared lake | 341,046 and 274,526, but our films without a ship fail (videos 15 and 16) |
+| How a crew lived on a freighter | 76,289 and 145,619; a good third choice, needs real crew stories |
+| NOAA's ships without a name | 832,090, but that is the ocean, not our lakes |
+| The hidden mountain in Lake Superior | 210,360, now many copies |
+| The *Kamloops* | Keep for December 2027, one hundred years |
+| *Western Reserve*, *Arlington*, *F. J. King*: found lately | One wreck, one story: 5% over 50,000 |
+
+## How sure
+
+No title is safe. Ice films either fly or fall, more than other subjects: 14% pass 50,000, and half stay under 114 views. What speaks for ours: a true story that nobody has filmed, the season, our second-best kind of title word ("trapped", "survived" stand on all three big hits), and a white thumbnail on a dark page.
